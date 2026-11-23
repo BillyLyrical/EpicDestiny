@@ -1,0 +1,36 @@
+[I] High Fantasy / Seventh Son | Heart: 2
+Caster: I: Folk, Abjuration
+Signature: Looks(Unassuming) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+Born to poor folk as the seventh son of a seventh son, you carry the heavy weight of old stories and hearth-side legends. City-bred adventurers may laugh at your rustic ways and call you a rube, but ancient laws of fate bend around you to keep you safe when all other shields fail. You solve problems with country wit, simple charms, and dumb luck that high-born knights cannot comprehend or replicate.
+
+1) Country Cudgel (Combat +STR)
+When you strike a foe with a simple tool, staff, or farm implement, roll+STR.
+ WIN: Deal Harm 2. The blow reveals something about the foe's make-up; gain a Clue.
+ HIT: Deal Harm 1. Choose one: your guard opens to a counter-strike (Harm 1), you drop your weapon, or the foe draws exclusive attention from nearby threats.
+ MISS: Your swing misses and leaves you exposed. The foe strikes back for Harm 2.
+
+2) Old Nan's Tales (Exploration +WIS)
+When you recall a fairy story, rustic superstition, or fireside tale to identify a creature, curse, or ancient ruin, roll+WIS.
+ WIN: You know its exact weakness and the old rules that bind it. Gain two Clues.
+ HIT: You grasp the core truth but choose one: the tale omits a crucial detail, the creature senses you know its true name, or your companions doubt your story.
+ MISS: You mix up two stories and act on a dangerous misconception. The foe gains an opening against you.
+
+3) Simple Charm & Salt (Magic +INT)
+When you draw a salt line across a doorway, braid a straw ward, or whisper a hearth-charm, you create a boundary that dark forces respect. Monsters cannot cross it without breaking the charm visibly and audibly. The charm holds until dawn or until something deliberately shatters it. You may maintain one active charm at a time; starting a new one ends the old.
+
+4) Fated Dodge (Risk +DEX)
+When you duck, stumble, or trip at just the right second to avoid a deadly strike, trap, or spell, roll+DEX.
+ WIN: You evade entirely through sheer dumb luck. The threat's pattern becomes clear; gain a Clue.
+ HIT: You avoid the worst but choose one: you drop a held item, land flat on your back in the mud, or lose your hat and dignity before witnesses.
+ MISS: Your luck runs out for an instant. You take the full force of the blow for Harm 3.
+
+5) Rube's Honesty (Social +CHA)
+When you lean into your rustic manner to disarm suspicion, bypass guards, or appeal to common folk, roll+CHA.
+ WIN: They dismiss you as harmless and trust your earnest nature. Gain a Clue about their real plans or concerns.
+ HIT: They let you pass but choose one: they treat you with patronizing condescension, demand a simple errand first, or keep watchful eyes on your companions.
+ MISS: They assume you are a thief or spy putting on an act. Guards move to detain you.
+
+6) Seventh Born's Miracle (Narrative +WIS)
+When all options are exhausted and you call upon the ancient birthright of the seventh born, choose two effects but pay the price. Effects: a natural hazard turns on your enemies; an ancient curse binding the area breaks instantly; your party escapes an impossible siege through breathtaking coincidence. Price: the strain leaves you physically exhausted for days (Harm 2), your main charm shatters permanently, or fate snaps back with catastrophic bad luck against you personally.
+

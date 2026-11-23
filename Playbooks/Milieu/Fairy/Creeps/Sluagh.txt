@@ -1,0 +1,42 @@
+[II] Fairy / Sluagh | Heart: 2
+Caster: Level II: Necromancy, Curse
+Signature: Looks(Exotic) Background(Outsider) Drive(Survival) Weapon(Exotic) Armour(None) Mobility(Augmented) Kit(Esoteric)
+
+A spectral raven of forgotten sin that hunts the dying to feast on their final breaths and memories. The Sluagh is driven by an insatiable soul-hunger, always one step ahead of dawn, collecting secrets from those who are leaving the world while avoiding the light that would destroy it. Its presence drives animals mad and its stolen souls whisper within it, a chorus of regrets that grows louder with each feeding.
+
+1) Swooping Swarm (Combat +DEX)
+When you dive from a height to attack enemies below, roll+DEX.
+ WIN: Deal Harm 2 to your target and mark it as staggered. You may swoop at up to two additional foes; each takes Harm 1.
+ HIT: Deal Harm 1 to your target but your form destabilises - you take Harm 1 from the impact.
+ MISS: You crash or stall mid-air, dropping any carried items. The GM chooses one enemy who gets a free attack against you at +2.
+
+2) Shadow-Feathers (Stealth +DEX)
+When you hide in shadows or blend with a flock of ravens, roll+DEX.
+ WIN: You become invisible until you act or are attacked. You may slip through gaps no wider than your beak.
+ HIT: You blend in but your presence is felt as a sudden chill; enemies know something unnatural is nearby and grow wary.
+ MISS: Your shadow detaches and wanders off on its own, making you easier to spot until the next rest.
+
+3) Cold Wind's Howl (Magic +INT)
+When you summon a gust of freezing wind from your beak, roll+INT.
+ WIN: All enemies in range are chilled (-1 to their next roll) and pushed back. Choose one target to freeze solid for one round.
+ HIT: The wind chills enemies but creates a loud noise that alerts nearby guards or creatures to your position.
+ MISS: The wind blows backward, chilling your allies or knocking you off balance - take Harm 1.
+
+4) Soul-Snatch (Eldritch +WIS)
+When you target a dying or unconscious creature to steal its final breath, roll+WIS.
+ WIN: You consume the soul and gain one of their memories as a Clue. If they held important knowledge, you learn it.
+ HIT: You snatch the breath but not the soul; the target survives weakened for an hour while you gain only a fragmentary memory.
+ MISS: The soul resists with psychic energy - take Harm 2 and your form flickers visible to all nearby.
+
+5) Carry Away (Narrative +STR)
+When you successfully snatch a soul or breath, you may choose to carry the physical body away instead of consuming it immediately. Roll+STR.
+ WIN: You fly off with the body into shadow; it is gone from the scene and cannot be recovered without a search.
+ HIT: You carry the body but move slowly, leaving a trail of frost that enemies can follow.
+ MISS: The body is too heavy or slippery - you drop it, though your grip leaves a mark of cold that prevents others from moving it for an hour.
+
+6) Call of the Damned (Magic +CHA)
+When you unleash a psychic scream echoing with the voices of souls you've consumed, roll+CHA.
+ WIN: All enemies in range are paralysed by existential dread for one round. Choose one to be permanently haunted (-1 to all rolls until they seek an exorcist).
+ HIT: Enemies are shaken (-2 to their next roll) and one is haunted but can resist with a WIS check.
+ MISS: The scream attracts other Sluagh or undead - 1d4 spectral allies appear who act independently and may attack anyone, including you.
+

@@ -1,0 +1,39 @@
+[I] Underground / Muso | Heart: 3
+Caster: Level I: Illusion
+Signature: Looks(Polished) Background(Underworld) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+A musician who reads the emotional undercurrents of any room and shapes them through rhythm. You trade in secrets whispered over bebop, using performance to manipulate moods, mask activities, and hear what others miss. Your instrument is both art and tool - a saxophone with a hidden blade, piano keys weighted for impact, or strings tuned to frequencies that unsettle the soul.
+
+1) Seductive Rhythm (Social +CHA)
+When you play a song specifically for one person to influence their mood or decision, roll+CHA.
+ WIN: They are completely under your spell; choose 2: they share a secret with you, they ignore someone else's request, they become hostile to another target in the room.
+ HIT: They respond but remain guarded; choose 1 from above.
+ MISS: The song falls flat and insults them; they withdraw or turn on you, and someone nearby notices their reaction.
+
+2) Discordant Note (Combat +INT)
+When you play a jarring sequence of notes to disrupt an enemy's focus during a fight, roll+INT.
+ WIN: The target staggers, dropping whatever they hold; they take Harm 1 from the shock and cannot act until after everyone else.
+ HIT: They flinch and lose their balance momentarily; they must spend their next action recovering rather than attacking.
+ MISS: The noise startles them into aggression; they immediately attack you with renewed fury, dealing Harm 2.
+
+3) Basement Resonance (Exploration +WIS)
+When you listen intently to the ambient sounds of a room or building to find something hidden, roll+WIS.
+ WIN: You pinpoint exactly where the secret is and gain a Clue about what it contains; no one else hears what you hear.
+ HIT: You sense something is there but cannot locate it precisely; gain a Clue that something unusual exists in the structure.
+ MISS: You hear something that isn't really there - a phantom sound that misleads you into searching the wrong place entirely.
+
+4) Cover Song (Stealth)
+When you play a familiar tune to mask another activity like theft or conversation, choose one approach: loud and brash music covers any sound but draws attention to your presence, or subtle background playing goes unnoticed but only masks quiet sounds like whispers or footsteps. The GM determines if your chosen approach succeeds based on what you're trying to conceal.
+
+5) Nocturnal Vibe (Risk +CHA)
+When you use your knowledge of the city's nightlife to navigate a dangerous social space like an exclusive club or rival territory, roll+CHA.
+ WIN: You move through it as if you belong; guards and doormen let you pass without question.
+ HIT: Someone recognises you from before - name them or have the GM decide who. They approach with either a greeting or a grievance, your choice which.
+ MISS: Your presence is noticed by the wrong people; they begin following you or questioning others about who sent you.
+
+6) Lullaby of the Lost (Recovery +CON)
+When you play a soothing melody for a wounded or shaken ally to ease their pain, roll+CON.
+ WIN: They recover from one instance of Harm and feel calm and steady; any minor affliction like fear or confusion leaves them.
+ HIT: The song eases their physical pain but stirs up old memories; they recover from one instance of Harm but become distracted by the past for a moment.
+ MISS: The melody reminds them of something worse; they take Harm 1 from the emotional shock and grow distant from you.
+

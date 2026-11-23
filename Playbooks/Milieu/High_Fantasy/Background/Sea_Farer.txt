@@ -1,0 +1,42 @@
+[I] High Fantasy / Sea Farer | Heart: 2
+Caster I: Weather (Primal), Sonic (Illusion)
+Signature: Looks(Ragged) Background(Trade) Drive(Freedom) Weapon(Light) Armour(None) Mobility(Transport) Kit(Survival)
+
+A weather-beaten sailor from the open ocean, adept at reading shifting tides, boarding enemy ships in brutal close combat, and navigating both stormy waters and treacherous port-town politics. You carry salt in your veins and the horizon in your eyes, bound by debts to crewmates and contacts while craving the freedom of uncharted seas. Your knowledge of sea monsters and ancient aquatic ruins makes you invaluable - and dangerous - to anyone sailing beyond familiar waters.
+
+1) Boarding Slash (Combat +DEX)
+When you swing from rigging or vault into melee to strike a foe, roll+DEX.
+ WIN: Deal Harm 2 and gain a clear position on the enemy ship or deck.
+ HIT: Deal Harm 1 but choose one: lose your footing and slide toward an edge, open yourself to a counter-attack, or draw the attention of another enemy.
+ MISS: Your leap fails; you crash onto the deck taking Harm 2 and the foe strikes first.
+
+2) Read the Tides (Exploration +WIS)
+When you scan the sea, sky, or currents to predict conditions ahead, roll+WIS.
+ WIN: You foresee exact conditions and gain a Clue about hazards, weather shifts, or safe passage.
+ HIT: You get a clear read but choose one: bad weather closes in fast forcing haste, you must take a longer route losing time, or you miss a hidden threat beneath the surface.
+ MISS: You misread the elements; your vessel steers into a gale or treacherous reef and takes Harm 2.
+
+3) Port-Town Contacts (Social +CHA)
+When you work docks, taverns, or markets seeking rumours, crew, or goods, roll+CHA.
+ WIN: You find exactly what you need and gain a Clue about local power structures or hidden deals.
+ HIT: You locate it but choose one: draw the eye of harbormasters and guards, pay extra coin from your purse, or owe a dangerous favour to your contact.
+ MISS: Your inquiries stir up old debts; a rival faction now knows you are in port and moves against you.
+
+4) Rigging Acrobatics (Stealth +STR)
+When you scramble up ropes, leap between roofs, or slip through crowded docks unnoticed, roll+STR.
+ WIN: You reach your target spot safely and quietly, unseen by anyone below.
+ HIT: You make it but choose one: drop an item that clatters loudly, land awkwardly in an exposed spot, or tear your clothes revealing yourself.
+ MISS: A rope snaps or you lose your grip; you fall taking Harm 2 and everyone nearby sees you.
+
+5) Shanty of the Storm (Magic +CON)
+When you sing or whistle an ancient mariner's shanty to influence weather or calm waves, roll+CON.
+ WIN: Winds and waters shift in your favour; choose one: blow away fog obscuring vision, speed up your ship against current, or calm violent seas for safe passage.
+ HIT: The weather responds but choose one: the song strains your voice leaving you hoarse and unable to speak clearly, wind whips unpredictably scattering debris, or it draws attention of aquatic beasts nearby.
+ MISS: The shanty angers sea spirits; a sudden squall strikes your ship dealing Harm 2 and tearing at sails.
+
+6) Deep-Sea Lore (Narrative +INT)
+When you identify a leviathan, sea monster, or ancient aquatic ruin encountered, roll+INT.
+ WIN: You recall its vital vulnerability and gain a Clue about how to wound or escape it.
+ HIT: You know its basic nature but choose one: the information comes with a dire warning of greater danger ahead, you misremember one detail that complicates matters, or knowing this draws the creature's focused attention on you personally.
+ MISS: Your knowledge is false or outdated; your team relies on a fatal mistake and the creature strikes first dealing Harm 2.
+

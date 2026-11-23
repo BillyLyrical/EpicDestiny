@@ -1,0 +1,38 @@
+[III] Action / Corporate Asset | Heart: 3
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Technical)
+
+A cold, high-tech operative accustomed to black-budget tech, non-disclosure agreements, and executive extractions. You are a deniable instrument of corporate power - effective but ultimately disposable, your authority borrowed from faceless back-office executives who can terminate your contract at any moment. Your raids leave no trace; your threats carry the weight of billion-credit litigation. Yet one remote signal could revoke every clearance you hold.
+
+1) Corporate Raid (Combat +DEX)
+When you lead a swift strike on a corporate facility or server room, roll+DEX.
+ WIN: You breach the target zone rapidly, disabling security monitors and disorienting guards. They are too busy recovering to mount an effective response.
+ HIT: You breach the zone but choose one: an automated silent alarm trips, you consume extra decryption charges, or security footage captures a partial facial scan of your team.
+ MISS: The facility goes into immediate lockdown, trapping you in a security bottleneck with armed guards converging on your position.
+
+2) Proprietary Tech (Crafting +INT)
+When you activate, modify, or overclock an experimental black-budget prototype, roll+INT.
+ WIN: The prototype operates at peak efficiency without system errors. You gain a clear tactical advantage from its enhanced performance.
+ HIT: It functions but choose one: it causes system feedback that jams nearby electronics for the rest of the scene, it drains power rapidly and must be replaced soon, or it leaves a distinct energy signature traceable by experts.
+ MISS: The prototype short-circuits and explodes, dealing Harm 2 to you and destroying the device in a shower of sparks and plastic fragments.
+
+3) Legal Threat (Social +CHA)
+When you leverage corporate legal teams, NDAs, or financial ruin to intimidate a target, roll+CHA.
+ WIN: The target complies immediately, terrified of corporate litigation or financial destruction. They do exactly what you demand without further argument.
+ HIT: They yield but choose one: they demand a financial payout before signing off, they report the threat to an internal auditor who will investigate later, or they give up only partial compliance while secretly planning retaliation.
+ MISS: The target calls your bluff and leaks the conversation to press outlets, exposing your corporate backer's involvement in the dispute publicly.
+
+4) Data Extraction (Exploration)
+When you hack into a secure corporate network or physical data terminal using your encrypted datapad and decryption deck, you download target files, schematics, or credentials cleanly without triggering trace-routines. However, counter-hackers will eventually detect the breach; you must leave the location before they triangulate your connection, or face their response.
+
+5) Sub-Dermal Reflexes (Risk +CON)
+When you engage cybernetic or bio-tech implants under extreme physical stress, roll+CON.
+ WIN: Your reflexes surge, allowing you to dodge incoming fire or move with superhuman speed for the duration of the immediate threat.
+ HIT: You react in time but choose one: the implants overheat and deal Harm 1 to you from internal strain, your system battery depletes requiring recharging before next use, or you suffer nerve tremors that make fine motor tasks difficult until rest.
+ MISS: Your implants freeze or glitch, leaving you exposed and immobile for a moment as sparks fly from your sub-dermal jacks.
+
+6) Executive Override (Social +INT)
+When you use high-level corporate clearances to take remote control of a facility's automated defence systems, choose one:
+- You gain total control of turrets, cameras, and blast doors for the rest of the scene, but central command will notice the breach and send their own override team.
+- You lock down specific sections permanently, trapping enemies inside, but your corporate backer loses access to those areas as well.
+- You reroute power from life support to weapons systems, gaining enhanced firepower at the cost of making the environment hostile to everyone including yourself after one scene.
+

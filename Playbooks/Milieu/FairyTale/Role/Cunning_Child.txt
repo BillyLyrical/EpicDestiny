@@ -1,0 +1,38 @@
+[I] FairyTale / Cunning Child | Heart: 1
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A small, soot-stained orphan who slips through the cracks of grand castles and dark forests alike. You turn nursery rhymes into warnings, kitchen grease into lubricant for stolen locks, and your own harmless appearance into a weapon that makes giants blink twice before they realise you have already cut their throat.
+
+1) Slip The Latch (Stealth +DEX)
+When you pick a lock, squeeze through an impossible gap, or creep past sleeping guards, roll+DEX.
+ WIN: You pass completely unheard and unseen, leaving no trace behind you.
+ HIT: You make it through, but choose one: you leave a smudge of soot on the latch for anyone to see, or a marble rolls from your pocket and clatters across the flagstones.
+ MISS: You get wedged halfway through the gap, visible and struggling, as a guard approaches with their lantern raised.
+
+2) Hearth Wisdom (Exploration +WIS)
+When you crawl through chimneys, ventilation shafts, or cellar walls to scout a location, roll+WIS.
+ WIN: You map the layout of every room, learn where all guards stand watch, and discover one hidden passage or secret door that even the owners have forgotten.
+ HIT: You gather useful information about the layout, but choose one: stifling dust coats your eyes (-1 to DEX moves until you can wash), or you overhear unsettling news that puts you on edge for the rest of the scene.
+ MISS: A section of flue collapses behind you, sealing your exit and filling the shaft with choking ash that drifts down to the floor below where guards stand.
+
+3) Gingerbread Tripwire (Crafting +INT)
+When you construct a makeshift trap from kitchen grease, string, marbles, or heavy pots, roll+INT.
+ WIN: The next foe to step into the area is knocked prone and blinded by soot; your allies gain a clear opening against them.
+ HIT: The trap triggers on the intended target, but choose one: it only delays them for a moment as they shake themselves off, or the noise alerts every other foe in the immediate area.
+ MISS: The trap springs early and catches you instead, pinning your leg under heavy debris while your enemies close in.
+
+4) Innocent Face (Social +CHA)
+When an adult or authority figure catches you somewhere you should not be, you can always choose to play the harmless lost child. They must treat you as such unless they spend a Clue or make a deliberate choice to see through it. You may ask them one question or request one small favour while maintaining this appearance.
+
+5) Ankle Biter (Combat +STR)
+When you strike a larger foe from behind or below with a sharp tool, heavy rock, or trip manoeuvre, roll+STR.
+ WIN: You deal Harm 2 and knock the target off-balance; they stumble backward into their own allies.
+ HIT: You deal Harm 1, but choose one: the foe grabs you by the collar before recovering, or your weapon gets stuck in their boot and you must let it go to escape.
+ MISS: Your blow lacks weight and merely annoys them; they turn on you with full attention and deal you Harm 2 before anyone can intervene.
+
+6) Iron Stomach (Risk +CON)
+When you eat poisoned food, crawl through toxic smoke, or hide inside a filthy suffocating space, roll+CON.
+ WIN: You suffer no ill effects and ignore the hazard entirely for this scene.
+ HIT: You endure the hazard, but choose one: a painful coughing fit gives away your position to anyone nearby, or you vomit up your last meal and lose your remaining rations.
+ MISS: The venom or fumes overwhelm you; you collapse unconscious and take Harm 3 before anyone can reach you.
+

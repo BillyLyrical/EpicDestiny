@@ -1,0 +1,42 @@
+[III] Fairy / Grand Weaver | Heart: 3
+Caster: V: Arcane (Spatial), Illusion
+Signature: Looks(Exotic) Background(Outsider) Drive(Ambition) Weapon(Exotic) Armour(Light) Mobility(Augmented) Kit(Esoteric)
+
+The Grand Weaver is an ancient spider-Archfae who sits at the centre of the World-Web, knitting together destinies, fates, and planar pathways into a single vast pattern. With six multifaceted eyes and chitinous porcelain skin, they wear gossamer robes woven from starlight and trail silver thread from their fingertips. Patient and calculating, the Weaver views all living things as threads to be tied, cut, or manipulated in service of their grand design: the Perfect Pattern. But webs are fragile; a single severed thread can unravel everything, and the Weaver knows this better than anyone.
+
+1) Sense the Web (Exploration +WIS)
+When you focus on a person, place, or event to read its threads of destiny, roll+WIS.
+ WIN: You perceive three distinct connections; choose one thread to follow for an automatic success on your next related move.
+ HIT: You perceive two connections; choose one, but the web trembles and something else notices you watching.
+ MISS: The web is clouded; you sense a vibration but cannot locate its source, and it draws unwanted attention toward you.
+
+2) Silk Snare (Combat +DEX)
+When you cast a web of shimmering silk to restrain or trap a foe, roll+DEX.
+ WIN: Target is restrained and takes Harm 1 from constricting silk; they must spend an action to break free (+STR).
+ HIT: Target is hindered (cannot move) until they break free (+STR), but can still attack.
+ MISS: The web misses or is easily avoided; you are left exposed for one turn.
+
+3) Fold Space (Magic +INT)
+When you step through a pathway in the World-Web to move yourself or others instantly, roll+INT.
+ WIN: You and up to two others teleport to a visible location within sight; no one notices the transition.
+ HIT: You teleport, but leave a shimmering trail for 1d4 rounds that reveals your destination.
+ MISS: The path collapses; you arrive at a random nearby location (GM choice) and take Harm 1 from disorientation.
+
+4) Pluck the Strings (Social +CHA)
+When you subtly manipulate someone's desires or fears by plucking their destiny threads, roll+CHA.
+ WIN: The target believes your suggestion is their own idea and acts on it immediately; they cannot resist without a WIS check.
+ HIT: They are conflicted but will likely comply if pushed further; you must spend another move to finalise the effect.
+ MISS: Your manipulation is clumsy; the target becomes suspicious or hostile, and knows they are being influenced.
+
+5) Sever the Thread (Narrative +STR)
+When you decisively cut a creature's connection to its destiny, roll+STR.
+ WIN: Target is instantly banished to a void plane for 1d6 rounds; all their current buffs and summons vanish.
+ HIT: Target is weakened; their attacks deal only Harm 1 and they cannot use any powerful abilities until the end of the scene.
+ MISS: The thread snaps back violently; you take Harm 2 and are stunned for one turn.
+
+6) Unravel and Reweave (Risk +WIS)
+When you attempt to fundamentally rewrite a major event or relationship in the World-Web, roll+WIS.
+ WIN: The event is rewritten as if it never happened; all affected NPCs remember a different history that you specify.
+ HIT: The event is altered but leaves ghost echoes - one person remembers the truth, and the change causes one unintended consequence (GM chooses).
+ MISS: You tear the fabric of fate; an entity from the void emerges at your location and attacks you immediately.
+

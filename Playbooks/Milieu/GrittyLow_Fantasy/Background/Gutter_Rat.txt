@@ -1,0 +1,41 @@
+[I] GrittyLow Fantasy / Gutter Rat | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A city-born survivor who learned to hide, steal, and scheme in alleys and sewers where every scrap is earned and every shadow is a hiding place. Small, wary, and underestimated by those who mistake their ragged appearance for worthlessness - until the broken bottle finds its mark or the secret they overheard brings down an entire operation.
+
+1) Scavenge (Exploration +WIS)
+When you search ruins, alleys, or battlefields for something useful, roll+WIS.
+ WIN: You find exactly what you need - a working lockpick set, fresh wound-dressing, or a coin purse left behind.
+ HIT: You find something but choose one: it is damaged and unreliable, it attracts attention from others nearby, or you are exposed to whatever lurks in the shadows while searching.
+ MISS: Something finds you first - a stray dog, a rival scavenger, or worse. Take Harm 1 and drop what you were carrying.
+
+2) Slip Away (Stealth +DEX)
+When you try to vanish into a crowd, alley, or sewer entrance, roll+DEX.
+ WIN: You are gone before anyone notices. No one can follow you.
+ HIT: You escape but choose one: leave your pack behind, make enough noise that someone hears you go, or draw attention to an ally who stays behind.
+ MISS: You are cornered by pursuers who now know exactly where you are. Take Harm 1 from the struggle.
+
+3) Street Bargain (Social +CHA)
+When you haggle, trade, or negotiate in the underbelly, roll+CHA.
+ WIN: You get what you want at a fair price and they are satisfied with the deal.
+ HIT: They agree but choose one: demand a favour owed later, watch your movements closely for the rest of the day, or offer something suspicious as part of the trade.
+ MISS: The deal collapses - they call guards, report you to their superiors, or simply walk away with everything on the table.
+
+4) Read the Room (Thematic +INT)
+When you study a tavern, market, or gathering for threats and opportunities, roll+INT.
+ WIN: You spot two things: one threat and one opportunity. The GM tells you both.
+ HIT: You spot one thing - either a threat or an opportunity - but acting on it will draw attention to yourself.
+ MISS: You miss something critical. The GM reveals a hidden danger that was obvious in hindsight.
+
+5) Sewer Run (Risk +STR)
+When you navigate sewers, tunnels, or hidden passages beneath the city, roll+STR.
+ WIN: You pass through safely and emerge where you intended, ahead of schedule.
+ HIT: You make it but choose one: something follows you out, you are exposed at the exit with no cover, or you get briefly lost and waste time.
+ MISS: The tunnels betray you - a collapse, trap, or predator catches you. Take Harm 2 and lose any gear not strapped to your body.
+
+6) Cornered Rat (Combat +CON)
+When you are trapped, outnumbered, or backed into a wall and fight back with desperate fury, roll+CON.
+ WIN: You break free or incapacitate one foe. The rest hesitate.
+ HIT: You survive but choose one: take Harm 2, lose something valuable on your person, or anger someone powerful who will remember this.
+ MISS: You are overwhelmed. Take Harm 3 and the GM decides what you lose - gear, dignity, or freedom.
+

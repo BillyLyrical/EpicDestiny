@@ -1,0 +1,41 @@
+[II] Pulp / Freudian Psychiatrist | Heart: 2
+Signature: Looks(Eccentric) Background(Elite) Drive(Curiosity) Weapon(Improvised) Armour(None) Kit(Medical)
+
+A high-society psychoanalyst in a sharp tweed suit who probes minds, asks maddeningly pointless questions, and insists every compulsion stems from suppressed desires. Carries a leather notebook for case studies and a silver-topped cane for precise nerve strikes. Treats allies and enemies alike as fascinating subjects requiring diagnosis.
+
+1) And How Does That Make You Feel? (Social +CHA)
+When you interrupt a tense confrontation or interrogation with a deadpan, seemingly pointless question about feelings or childhood, roll+CHA.
+ WIN: The target is caught off guard and answers honestly, revealing a genuine secret or insecurity they carry.
+ HIT: They answer but grow deeply suspicious of you, watching your every move from now on.
+ MISS: Your question infuriates them; they lunge at you or order their people to seize you immediately.
+
+2) Fixated Diagnosis (Exploration +WIS)
+When you observe an enemy's combat style or an NPC's demeanour to identify their core psychological flaw, roll+WIS.
+ WIN: You pinpoint their key insecurity and its repressed root. Gain a Clue about how to exploit it later.
+ HIT: You spot a genuine mental vulnerability but misinterpret its source; the Clue is narrower than expected.
+ MISS: Your convoluted theory is completely wrong, blinding you to their actual physical threat. They gain the advantage.
+
+3) Inkblot Distraction (Risk +DEX)
+When you toss a stack of notes, inkblot cards, or medical charts into the air to create a chaotic getaway, roll+DEX.
+ WIN: You and your allies slip away into the commotion untouched.
+ HIT: You escape but drop a vital personal belonging or leave behind your notebook with private case files exposed.
+ MISS: The papers scatter but fail to distract anyone; you are caught fumbling with them, taking Harm 1 from their reaction.
+
+4) Clinical Detachment (Recovery +CON)
+When you witness horrific violence, supernatural terror, or diesel-fuelled chaos while remaining utterly unfazed, roll+CON.
+ WIN: You ignore the horror and clear a mental debuff affecting you. Your calm steadies one nearby ally too.
+ HIT: You stay calm but your icy lack of empathy unnerves an ally; they withdraw from you for now.
+ MISS: The veneer shatters; you are exposed to the trauma, taking Harm 1 and babbling nervously about childhood fears for everyone to hear.
+
+5) Subconscious Projection (Narrative +INT)
+When you explain to a villain that their master plan is merely a tragic attempt to overcome parental rejection or sexual frustration, roll+INT.
+ WIN: The villain suffers an existential crisis, freezing in place while you and your allies act freely.
+ HIT: The villain is visibly shaken but their lieutenants step in to take command, keeping the operation going.
+ MISS: Your analysis strikes a nerve, driving the villain into a murderous frenzy; they immediately target you for Harm 3.
+
+6) Cane Subjection (Combat +STR)
+When you use your heavy silver-topped cane to strike a precise nerve point or knee joint during a scuffle, roll+STR.
+ WIN: Deal Harm 2 and choose one: knock the target off their feet, or disarm them instantly.
+ HIT: Deal Harm 1 but you step too close; take a glancing hit for Harm 1 or lose your balance entirely.
+ MISS: Your precise strike misses completely, leaving you open to a heavy counter-stroke for Harm 2.
+

@@ -1,0 +1,41 @@
+[I] Alternatives / Artificer as Dungeoneer | Heart: 2
+Signature: Looks(Eccentric) Background(Trade) Drive(Curiosity) Weapon(Improvised) Armour(Light) Kit(Technical)
+
+A brilliant tinkerer who solves trivial problems with absurdly complex machinery, insisting on the "proper" engineered way when a crowbar would do. Oil-stained and perpetually calculating, they carry an expanding toolkit of half-finished contraptions and believe every obstacle deserves a bespoke mechanical solution rather than brute force or luck.
+
+1) Clockwork Overkill (Crafting +INT)
+When you deploy an absurdly complex gadget to solve a trivial problem like lighting a campfire or wedging a door open, roll+INT.
+ WIN: It works brilliantly and triggers an unexpected secondary benefit - disarming a hidden trap, blinding a guard, or revealing a concealed compartment. You gain a Clue about the environment.
+ HIT: It works, but choose one: it makes a deafening mechanical racket echoing down the hall, its internal gearing shreds itself destroying the gadget, or it inflicts Harm 1 on something nearby you wanted left intact.
+ MISS: The gadget spectacularly fails and reveals your position to every creature within earshot. You gain a Clue about what went wrong for next time.
+
+2) Percussive Maintenance (Risk +STR)
+When a delicate contraption jams at a critical moment and you whack it hard with a heavy brass spanner, roll+STR.
+ WIN: It roars back to life with twice its intended power for the next minute. You gain a Clue about how to maintain it long-term.
+ HIT: It works, but spews scalding steam or high-voltage sparks - you or an adjacent ally take Harm 1.
+ MISS: You break it worse. The spanner is stuck fast, the device is ruined beyond repair, and something explodes dealing Harm 2 to everyone nearby.
+
+3) Right Tool, Right Pocket (Exploration +WIS)
+When you dig into your canvas kit for a mundane tool to handle a specific physical obstacle, roll+WIS.
+ WIN: You pull out the exact item required - masonry chisel, heavy hand-winch, or plumb-line. The obstacle is overcome cleanly and you gain a Clue about similar problems ahead.
+ HIT: You find something that works, but it is awkward, heavy, or wears out immediately upon completing the job.
+ MISS: Your kit is a disaster. You pull out the wrong thing, nothing fits, or you realise you left the essential tool at camp an hour ago.
+
+4) Theoretical Ballistics (Combat +INT)
+When you fire an experimental, over-engineered ranged apparatus at a target, roll+INT.
+ WIN: You deal your weapon damage and inflict a wild physical effect - the target is magnetised to the stone wall, coated in slick gel, or flung backward ten feet.
+ HIT: You hit, but the dramatic recoil or violent electrical backfire puts you in immediate danger or drains the apparatus' power cell completely.
+ MISS: The device malfunctions violently. You take Harm 2 from the backfire, and the projectile goes wildly off course striking something unintended.
+
+5) Over-Engineered to Perfection (Crafting +DEX)
+When you tinker with a simple, perfectly functional tool to make it "better," roll+DEX.
+ WIN: Choose two miraculous upgrades - self-retracting, cuts through solid iron, emits a blinding strobe light. The device works flawlessly and impresses everyone watching.
+ HIT: Choose two upgrades, but the GM assigns a fatal design flaw - weighs thirty pounds, explodes if dropped, or requires rare alchemical oil after every use.
+ MISS: Your "improvement" breaks the tool entirely. It now does something you absolutely did not intend, and everyone sees your mistake.
+
+6) The Hybrid Choice (Risk +STR/+INT)
+When facing a locked vault door, heavy portcullis, or stubborn obstruction, declare your philosophy before rolling. The Artificer Way uses roll+INT with a pneumatic sonic-chisel; the Dungeoneer Way uses roll+STR wedging an iron crowbar into the seam.
+ WIN: It opens cleanly through precision engineering or raw leverage. You gain a Clue about what lies beyond.
+ HIT: It opens, but the high-frequency vibration shatters every glass vial within twenty feet, or you strain your back taking Harm 1 to physical checks until rest.
+ MISS: Either the device breaks, the door resists, or you draw unwanted attention from something lurking nearby that now knows where you are.
+

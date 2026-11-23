@@ -1,0 +1,38 @@
+[I] Action / Infiltrator | Heart: 2
+Signature: Looks(Striking) Background(Underworld) Drive(Survival) Weapon(Light) Armour(Light) Mobility(Augmented) Kit(Subterfuge)
+
+A rooftop-scaling acrobat who bypasses physical security barriers, silent alarms, laser grids, and vault mechanisms. They move through the high places of the city where others only look up, turning every building into a network of paths known to them alone. Their art is entering without arriving, leaving without departing - being physically present in dangerous places while remaining undetected.
+
+1) Shadow Walk (Stealth +DEX)
+When you move across an open, guarded, or sensor-monitored area using shadows, rafters, or high ledges, roll+DEX.
+ WIN: You traverse in total silence without alerting sensors or guards. You are positioned for your next action unseen.
+ HIT: You reach your destination but choose one: drop a piece of minor equipment, a sensor registers a momentary blip, or you are stuck until the next patrol passes.
+ MISS: A motion sensor trips and a spotlight catches you in the open. Guards converge on your position.
+
+2) Mechanical Bypass (Crafting +INT)
+When you pick a physical tumbler lock, bypass an electronic keypad, or cut through reinforced glass, roll+INT.
+ WIN: You open or bypass the mechanism quickly and silently without leaving any sign of entry.
+ HIT: You open the barrier but choose one: the mechanism is damaged and locked open, it takes twice as long, or you trigger a silent counter-timer.
+ MISS: The lock jams, sets off an immediate tamper alarm, or your tool snaps inside the keyhole.
+
+3) Vertical Ascent (Risk +STR)
+When you scale a sheer exterior wall, leap across a high rooftop gap, or climb an elevator shaft using pure physical effort, roll+STR.
+ WIN: You execute the manoeuvre cleanly, reaching your target vantage point or entry node.
+ HIT: You complete the climb but choose one: strain a muscle (Harm 1), cause noise that draws nearby attention, or lose your grip on an item.
+ MISS: You slip and fall, caught mid-ascent by your line or taking a dangerous drop for Harm 2.
+
+4) Alarm Sweep (Exploration +WIS)
+When you inspect a room, corridor, or doorway to locate physical traps, laser grids, or hidden pressure plates, roll+WIS.
+ WIN: You map out every active security sensor in the space and gain a Clue about their trigger patterns.
+ HIT: You spot the primary sensor network but miss a hidden secondary sensor or backup camera.
+ MISS: You misjudge the array and step directly through an active laser beam, triggering the alarm.
+
+5) Death From Above (Combat +DEX)
+When you drop from a ceiling duct, rafter, or high ledge to take down an unsuspecting sentry instantly, roll+DEX.
+ WIN: You strike from above, knocking the target unconscious before they can react or make a sound.
+ HIT: You neutralise the guard but choose one: the impact makes a heavy thud that draws attention, you take Harm 1 from the drop, or the guard's radio emits a loud static squawk.
+ MISS: You miss your target and crash into surrounding furniture while the guard draws their weapon.
+
+6) Breach Path (Permission)
+When you spend time scouting a facility's exterior, rooftop, or ventilation system before an infiltration, establish one breach path through the structure. During that mission, when you reach any point along this path, you may instantly bypass one physical barrier - a door, window, lock, or vertical gap - without rolling or leaving a trace. The path expires when the mission ends or you are captured.
+

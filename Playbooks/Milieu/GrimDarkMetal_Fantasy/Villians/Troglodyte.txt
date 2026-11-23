@@ -1,0 +1,41 @@
+[I] GrimDarkMetal Fantasy / Troglodyte | Heart: 3
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A primitive reptilian cave-dweller who merges seamlessly into stone walls and secretes a foul, sickening musk to weaken foes in tight dungeon passages. Mottled slate skin, pale lidless eyes, hunched stalking posture with a ridge of spiky dorsal fins. Carries a sharpened bone stone-axe and moves with ancient territorial instinct. Views the world through the lens of cave predator: blend, wait, then burst forth in a cloud of stench and crushing stone.
+
+1) Stone-Blend Stalk (Stealth +DEX)
+When you flatten against natural stone to hide from approaching foes, roll+DEX.
+ WIN: You vanish into the rock face. Your next attack or action catches them completely unaware - they cannot react until after you act.
+ HIT: You blend in, but choose one: drop a piece of gear to fit flush, or remain perfectly motionless while danger passes within arm's reach.
+ MISS: A scraping tail or mismatched skin tone gives you away. The nearest foe spots you and moves to strike first.
+
+2) Foul Musk Burst (Risk +CON)
+When you release a violent surge of nauseating stench at nearby living foes, roll+CON.
+ WIN: All adjacent enemies choke and retch, dropping whatever they hold. They cannot attack until the stench clears.
+ HIT: Enemies hesitate and gag, but choose one: an adjacent ally also sickens and misses their next action, or the stench dissipates after a single round of combat.
+ MISS: Your musk glands spasm and backfire. You choke on your own secretion, taking Harm 1 and dropping prone.
+
+3) Primitive Stone-Crush (Combat +STR)
+When you bring down a heavy stone weapon with unbridled force against an enemy, roll+STR.
+ WIN: Deal Harm 2 to the target and crack their armour or shield - they lose one step of protection.
+ HIT: Deal Harm 1, but choose one: your stone weapon chips and deals less harm next time, or you overextend and leave yourself open to a counter-strike.
+ MISS: Your swing misses and the stone weapon shatters against the floor. You are left holding a wooden haft while the enemy advances.
+
+4) Cave Instincts (Exploration +WIS)
+When you read moisture, air currents, or rock formations in deep subterranean passages, roll+WIS.
+ WIN: Ask the GM two questions: Where is fresh water or edible cave life? What structural weakness can be exploited? What living threat passed through recently? Act on the answers with clear advantage.
+ HIT: Ask one question, but your inspection draws the attention of a lurking cave predator that moves to attack.
+ MISS: You misread the rock strata and lead your party toward an unstable ledge or toxic gas pocket - everyone takes Harm 1 from falling debris or choking fumes.
+
+5) Gut-Sickening Latch (Combat +DEX)
+When you spring onto an enemy from above or behind, locking your claws into them while drenching them in musk, roll+DEX.
+ WIN: Deal Harm 2, pin the target prone, and force them to choke on your stench - they cannot cast spells or issue commands until freed.
+ HIT: Deal Harm 1, but choose one: the target draws a sidearm and strikes your exposed belly for Harm 1, or you both tumble down stairs or off a ledge.
+ MISS: The target steps aside and you crash violently into the stone wall, taking Harm 2 from the impact.
+
+6) Savage Scavenge (Recovery +CON)
+When you feed on raw subterranean moss, cave vermin, or monster remains after battle, roll+CON.
+ WIN: Recover up to 3 points of Heart and clear one physical debuff or toxin condition affecting you.
+ HIT: Recover up to 2 points of Heart, but your stomach churns loudly - you cannot attempt to hide for the rest of the scene.
+ MISS: You consume something tainted with dark magic or rot. Take Harm 1 and gain a lingering toxin condition that must be treated.
+

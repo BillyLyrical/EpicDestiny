@@ -1,0 +1,39 @@
+[III] Fairy/Dark Elf | Heart: 3
+Caster: III: Eldritch, Arcane
+Signature: Looks(Exotic) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Augmented) Kit(Subterfuge)
+
+A subterranean predator who weaves webs of political and literal shadow to seize power from the light. Obsidian-skinned with silver hair and bioluminescent tattoos, they move through spider-silk robes and cold smiles, betraying allies as currency while protecting those who remind them of lost kin. Their ambition is vast but their methods are petty: poison in the dark, rumors sown like seeds, secrets revealed at precisely the wrong moment for others. They crave dominance yet operate from hidden positions, always one step behind the curtain they pull.
+
+1) Poisoner's Touch (Stealth +DEX)
+When you apply poison to a weapon or object during a stealthy approach, roll+DEX.
+ WIN: The target is paralysed silently upon first contact; they cannot act until the end of your next turn.
+ HIT: The target is sickened and weakened; they take Harm 1 and must choose whether to reveal themselves screaming for help or press on impaired.
+ MISS: You spill the poison on yourself; you take Harm 2 and the alarm is raised as everyone turns toward you.
+
+2) Web of Intrigue (Social +CHA)
+When you plant a seed of doubt or rumour among a small group, roll+CHA.
+ WIN: The target becomes paranoid of their allies; they refuse to cooperate with them for the rest of the scene and confide in you instead.
+ HIT: The target is suspicious but does not act yet; they ask you pointed questions that might expose your lie if you answer carelessly.
+ MISS: Your rumour is immediately debunked as a clumsy lie; the group turns their suspicion toward you and demands an explanation.
+
+3) Shadow-Step (Risk)
+When you move through shadows or dim light to reposition, you can teleport up to thirty feet to any spot in shadow without rolling. You appear behind your target if one is nearby, and your next attack catches them off guard - they cannot react until after you strike. If you attempt this in bright light or when observed closely, roll+DEX instead; on a MISS you emerge in an unexpected location and are spotted immediately.
+
+4) Cold Betrayal (Narrative +CHA)
+When you reveal a secret alliance or plot to an enemy of your target, roll+CHA.
+ WIN: The target's allies turn on them in the current scene; they are exiled or imprisoned by their own people before anyone can intervene.
+ HIT: The target is socially isolated and loses all support for this encounter, but remains free to flee or fight alone.
+ MISS: Your betrayal is discovered before it takes root; you are branded a traitor by both sides and must face their combined wrath.
+
+5) Eyes in the Pitch (Exploration +WIS)
+When you search a darkened area for hidden threats or secrets, roll+WIS.
+ WIN: You perceive all hidden creatures and traps in the room and identify their nature; you know exactly how to avoid or trigger each one.
+ HIT: You spot one threat but not all; you know something is there but must guess where it lurks and what form it takes.
+ MISS: You are ambushed by something you failed to see; take Harm 2 before you can react.
+
+6) Command the Crawling Flesh (Magic +INT)
+When you weave a spell of necrotic dominance over corpses or undead, roll+INT.
+ WIN: You animate up to three corpses to fight for you for one scene; they act on your turn and follow your commands precisely.
+ HIT: You animate one corpse; it is clumsy and may attack indiscriminately when confused or damaged.
+ MISS: The dead rise but are hostile to everyone, including you; they swarm the area and must be dealt with immediately.
+

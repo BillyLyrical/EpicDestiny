@@ -1,0 +1,42 @@
+[III] Cult Icon | Heart: 3
+Caster: Level I: Illusion (Charm)
+Signature: Looks(Striking) Background(Underworld) Drive(Devotion) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Influence)
+
+A charismatic figurehead of the urban underground whose influence transcends physical force, commanding a subterranean society through performance and perceived divinity. Velvet coats, paint-stained fingers, and exhausted elegance mask the human beneath the icon - for now. Every gesture is choreographed; every word seeds belief in those desperate enough to follow.
+
+1) Bohemian Gospel (Performance +CHA)
+When you preach or perform in a bohemian space to spread your philosophy... roll+CHA.
+ WIN: The crowd is captivated. Choose one: they provide safe harbour, share secrets, or offer resources. You gain a Clue about their hidden concerns.
+ HIT: The crowd is intrigued but divided. Choose one benefit above, but a rival faction takes note and sends observers to watch you.
+ MISS: Your words ring hollow; you are heckled and lose face. A follower's faith wavers visibly before the assembled group.
+
+2) Stage Command (Social +DEX)
+When you take centre stage in a social conflict to redirect attention... roll+DEX.
+ WIN: You seize total control of the room's narrative. Choose who is now "safe" and who is "targeted." The conflict pauses as all eyes turn to you.
+ HIT: You divert attention for one exchange; choose one person to be ignored or focused upon, but the original tension simmers beneath.
+ MISS: Your performance flops; the tension spikes and the original conflict escalates violently against your interests.
+
+3) Devoted Legions (Narrative +CHA)
+When you call upon your followers to act in a coordinated manner... roll+CHA.
+ WIN: A crowd of devoted followers appears within an hour to perform a task such as blockade, distraction, or transport. They act with singular purpose.
+ HIT: A small group arrives immediately but are disorganised; they provide a messy distraction or partial help at best.
+ MISS: Your call is ignored or intercepted by enemies; your location and plans are revealed to the opposition.
+
+4) Cultural Shield (Social +WIS)
+When you use your reputation to protect a person or place from mundane authority... roll+WIS.
+ WIN: The authority figures hesitate or retreat, fearing public backlash of harming an innocent under your protection. The threat is neutralised for one scene.
+ HIT: The authority figure agrees to a temporary truce; they will not attack but will keep a close eye and report back up the chain.
+ MISS: Your reputation fails you; the authority acts decisively and harshly against the protected target without warning or negotiation.
+
+5) Riot Cadence (Combat +STR)
+When you lead a crowd into direct confrontation with an obstacle or enemy... roll+STR.
+ WIN: The crowd surges forward as one entity, overcoming the obstacle through sheer numbers and fervour. You take no Harm.
+ HIT: The crowd clashes; the obstacle is overcome but followers are injured or captured. You may take Harm 1 to protect them from the fallout.
+ MISS: The riot turns on you or collapses into chaos; you are separated from your followers and trapped by the mob's panic.
+
+6) Word of Legend (Thematic +INT)
+When you plant a seed of rumour or truth that will grow into a city-wide belief... roll+INT.
+ WIN: Within 24 hours, the rumour becomes "fact" in public consciousness. It changes NPC behaviour, shifts alliances, or creates new taboos across the district.
+ HIT: The rumour spreads but is distorted; it creates confusion and unintended consequences you must manage. You gain a Clue about how it warped.
+ MISS: The rumour is debunked as a lie; your credibility takes a hit and enemies use this to discredit your entire movement publicly.
+

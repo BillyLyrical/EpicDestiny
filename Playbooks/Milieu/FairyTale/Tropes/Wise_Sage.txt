@@ -1,0 +1,42 @@
+[I] FairyTale / Wise Sage | Heart: 1
+Caster: Level I: Arcane (Runic)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Scholarly)
+
+An eccentric elder figure who spent decades tucked away in a dusty tower surrounded by crumbling tomes. Now out in the wide world, they offer cryptic proverbs, ancient warnings, and childlike wonder at the simplest things, guiding younger heroes through shadows with quiet magic and forgotten lore. Their pockets bulge with dried herbs and spectacles; their ink-stained fingers clutch a knotted ash walking staff that has seen more centuries than most kingdoms.
+
+1) Cryptic Warning (Social +WIS)
+When you drop an obscure proverb or ancient warning to guide a companion or fluster a foe, roll+WIS.
+ WIN: Your words strike with uncanny foresight; the companion gains a Clue about the threat's weakness, and the enemy hesitates in confusion.
+ HIT: The warning lands but choose 1: your companion is left utterly confused by the riddle, or the enemy realises you know their secret.
+ MISS: Your rambling sounds like utter nonsense; the enemy seizes the moment to press their advantage while your allies exchange bewildered glances.
+
+2) Tower Scholar (Exploration +INT)
+When you inspect an ancient ruin, strange constellation, or magical ward to uncover its secrets, roll+INT.
+ WIN: You identify the object's origin, function, and weakness completely; gain a Clue about how to exploit it.
+ HIT: You uncover the lore but choose 1: the sheer age of the secret overwhelms your senses (take Harm 1), or you accidentally trigger a faint magical hum that draws attention.
+ MISS: Your theoretical book-learning fails to match messy reality, setting off a dormant ward; take Harm 2 as ancient defences spring into motion.
+
+3) Staff-Tap Defense (Risk +DEX)
+When you catch an incoming strike on your ash staff or lean out of harm's way with surprising elder agility, roll+DEX.
+ WIN: You turn the strike aside effortlessly, taking no Harm and leaving your opponent off-balance.
+ HIT: You deflect the blow but choose 1: your spectacles slip off your nose into the dust, or your staff takes a deep splintering crack (take Harm 1).
+ MISS: Your old knees give out mid-dodge; you tumble flat in the dirt and take Harm 2 from the full force of the strike.
+
+4) Whack on the Knuckles (Combat +STR)
+When you crack a foolish foe or misbehaving monster over the snout with your walking staff, roll+STR.
+ WIN: You deal Harm 2, stun or disarm the target with old-fashioned discipline, and they retreat in sullen shame.
+ HIT: You deal Harm 1 but choose 1: your swing leaves you winded (take Harm 1), or your staff gets wedged fast in their armour.
+ MISS: Your swing lacks power; the monster laughs and closes in for a proper bite while you fumble with your staff.
+
+5) Clover Tea & Comfort (Recovery +INT)
+When you boil wild herbs and offer a steaming mug with quiet, gentle elder wisdom during a rest, roll+INT.
+ WIN: All companions recover from one instance of Harm each, clear all mental exhaustion or panic, and feel renewed purpose.
+ HIT: Everyone recovers from one instance of Harm but choose 1: the bitter brew tastes terrible (companions grumble and snap at each other), or you burn through your last tea leaves.
+ MISS: You spill the boiling pot; everyone takes Harm 1 from scalding water and ruined clothes, and the peaceful rest is over.
+
+6) Childlike Wonder (Risk +CHA)
+When you stop to admire a simple flower, ancient carving, or flying beetle in the middle of a dangerous area, roll+CHA.
+ WIN: Your total lack of hostility lulls nearby threats into dropping their guard; gain a Clue about their nature or intentions.
+ HIT: The threat pauses in confusion but choose 1: your companions think you have lost your mind (they argue loudly), or you drop a small pouch of precious herbs.
+ MISS: Your distraction leaves you completely wide open; the threat pounces and takes you by surprise, dealing Harm 2 before anyone can react.
+

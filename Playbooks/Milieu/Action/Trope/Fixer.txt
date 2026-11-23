@@ -1,0 +1,38 @@
+[I] Action / Fixer | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(None) Kit(Subterfuge)
+
+You are the phone call everyone makes when they need a problem to disappear. Your rates are exorbitant; your results are guaranteed - or so you tell them, even on the nights you're not sure yourself. You maintain a web of contacts, secrets, and half-buried debts that stretches across every district where money changes hands in the dark. People think you solve problems; really you just move them somewhere less visible, onto someone else's ledger. The trouble is, your own ledger grows longer with each job - favours owed, loose ends waiting to tighten, burned assets plotting from the shadows. You're indispensable until the day you become the problem everyone needs disappeared.
+
+1) I Know a Guy (Social +CHA)
+When you reach into your network for a specific asset - safehouse, forged document, quiet doctor, or blind eye - roll+CHA.
+ WIN: You find exactly what you need immediately; the contact owes you one now.
+ HIT: Found but with a catch - choose 1: costs extra from your own funds, temporary and expires soon, or leaves a trail someone will notice.
+ MISS: Your contact is burned or turned; they reveal your search to whoever asked them first about this asset.
+
+2) Clean Up (Crafting +INT)
+When you erase evidence - security footage, forensic traces, or a witness's memory - or stage a scene to look like something else, roll+INT.
+ WIN: Flawless work; no trace remains and you gain a Clue about who else might have been watching.
+ HIT: Job done but loose end remains - choose 1: partial record survives, suspicious bystander noticed, or trail of resources used.
+ MISS: You've drawn attention to the scene itself; investigators now focus here specifically and you take Harm 1 from rushed work.
+
+3) The Hard Way (Combat +STR)
+When words fail and you need to make a problem physically disappear - quietly, efficiently, without spectacle - roll+STR.
+ WIN: Threat neutralized permanently or incapacitated without sound; the body disappears into routine unnoticed.
+ HIT: Success but not clean - choose 1: witness saw something, camera caught it, or you leave a mark behind.
+ MISS: The problem fights back effectively; you take Harm 2 and the target escapes or calls for backup immediately.
+
+4) Cover Story (Narrative +WIS)
+When you invent a plausible narrative to explain away a shooting, disappearance, or unexplained presence, roll+WIS.
+ WIN: Everyone buys it completely; choose 2: no follow-up questions, investigation closes here, or an ally is protected from suspicion.
+ HIT: They buy it for now but something doesn't add up; a detail will be checked later under pressure.
+ MISS: Your story falls apart publicly; someone contradicts you on record and you become suspect number one.
+
+5) Call In the Debt (Thematic)
+When you invoke a decade-old debt, life-debt, or buried secret against someone powerful who owes you - and you need something impossible from them. They must deliver without question. Choose what they provide: immediate action with full resources committed, or a favour that asks nothing in return now. But mark this down fictionally: they will want their favour returned eventually, on their terms, when it matters most to them.
+
+6) Extraction (Risk +DEX)
+When you pull someone out of a hot zone - hostage, asset, or teammate - under fire or observation, roll+DEX.
+ WIN: Out clean and fast; no casualties, no traces left behind, they're safe in your hands already.
+ HIT: Out but with complications - choose 1: they're wounded (Harm 2), you lost gear, or a signature is left that can be traced.
+ MISS: Extraction goes sideways; they're captured or killed and you're pinned down taking Harm 1 while trying to escape yourself.
+

@@ -1,0 +1,39 @@
+[II] Fairy / Puck | Heart: 1
+Caster: III: Illusion (Glamour), Primal (Flora)
+Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Subterfuge)
+
+A chaotic fey spirit that delights in disrupting mortal order through pranks, shapeshifting, and environmental manipulation. You find mortals fascinating precisely because they are fragile, predictable, and so easily tormented - your eternal toys who never quite grasp the rules of the game you play with them. Your mischief ranges from petty annoyances to existential terror, but even your greatest jokes carry risk: chaos is hard to control, even for those born to wield it.
+
+1) Sour the Harvest (Magic +INT)
+When you sabotage food, drink, or crops with fey magic, roll+INT.
+ WIN: The tainted supplies become poisonous or illusory; anyone who consumes them suffers hallucinations for a full day.
+ HIT: The supplies taste foul and cause nausea but provide no nourishment; your handiwork is obvious to any taster.
+ MISS: You accidentally sour your own provisions too; take Harm 1 from eating tainted food while searching for clean rations.
+
+2) Cruel Prank (Social +CHA)
+When you set up a trick to embarrass or frighten an individual, roll+CHA.
+ WIN: Your target is humiliated or terrified into losing their next action entirely; they stumble over themselves in panic.
+ HIT: Your target is rattled and makes a social mistake, revealing something they meant to keep hidden; they may recognise fey-work at play.
+ MISS: Your prank backfires spectacularly; your target emerges unharmed but now openly hostile toward you, vowing revenge.
+
+3) Lead Them in Circles (Exploration +WIS)
+When you manipulate paths or landmarks to confuse pursuers or guide victims astray, roll+WIS.
+ WIN: Your targets become hopelessly lost for hours, wandering into genuinely dangerous territory from which they cannot escape without aid.
+ HIT: Your targets eventually realise they are lost and find their way back, but arrive at their destination late, stressed, and suspicious of unseen forces.
+ MISS: You lead them in circles but they figure it out; you are spotted fleeing the scene as your ruse collapses.
+
+4) Unseen Sabotage (Stealth +DEX)
+When you manipulate objects or the environment while hidden to cause an accident, roll+DEX.
+ WIN: A major structure or vehicle fails catastrophically - a bridge collapses, a carriage wheel shatters; targets take Harm 2 and are pinned or trapped.
+ HIT: A minor failure occurs - a door jams, a tool breaks, a rope snaps; your targets are delayed and frustrated but not seriously injured.
+ MISS: Your sabotage is clumsy and obvious; you are revealed as the target realises something unseen tampered with their equipment.
+
+5) Haunt Their Sleep (Risk +CON)
+When you haunt a sleeping target's dreams or linger near them through the night, roll+CON.
+ WIN: Your target wakes screaming in terror and cannot sleep again for twenty-four hours; they suffer Harm 1 from exhaustion and dread.
+ HIT: Your target has vivid nightmares and wakes shaken, uneasy about shadows at the edge of their vision; they are jumpy but functional.
+ MISS: You are glimpsed as a shadow in the periphery; your target is uneasy but otherwise unharmed, now wary of sleeping alone.
+
+6) Glimmer and Slip (Permission)
+Once per scene, you may create a distracting spark of light or sound that draws attention away from you for an instant. Use it to slip past guards, escape notice after a prank, or position yourself for your next trick. The distraction lasts only as long as it takes someone to turn their head - enough for you to vanish into the undergrowth or shadows.
+

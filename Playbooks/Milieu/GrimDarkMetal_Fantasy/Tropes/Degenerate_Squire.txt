@@ -1,0 +1,38 @@
+[I] GrimDarkMetal Fantasy / Degenerate Squire | Heart: 2
+Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Influence)
+
+A grotesque, bloat-bellied landholder and professional scoundrel who turns every holy room into farce and every family gathering into blood feud. Driven by lust, spite, and cheap gin, you survive through absurd shamelessness, manipulative cunning, and a baffling ability to drag everyone down to your filthy level. Beneath the buffoonery lies a cold, predatory mind that revels in moral decay.
+
+1) Hedonistic Charisma (Social +CHA)
+When you indulge in vice - drink, gamble, flaunt gold, or flirt shamelessly - to charm or manipulate someone, roll+CHA.
+ WIN: They are captivated by your outrageous charisma and comply with your request. You gain a Clue about their deepest desire.
+ HIT: Choose one: they demand an immediate down-payment before agreeing, or they see through your act and react with cold contempt but still consider your offer.
+ MISS: Your grotesque display draws public outrage; guards or bystanders intervene against you immediately.
+
+2) Moral Contagion (Performance +WIS)
+When you commit a selfish, vile, or absurd act directly in front of onlookers as spectacle, roll+WIS.
+ WIN: Your behaviour breaks their moral resolve; at least one onlooker acts on their own dark impulse, creating chaos among them.
+ HIT: Choose one: they resist but are deeply shaken and hesitate before acting, or they join your vice but hold burning resentment toward you.
+ MISS: Your actions unite the crowd in moral indignation directly against you; they form an angry mob with ropes and torches.
+
+3) Chaotic Influence (Social +INT)
+When you manipulate a victim into acting directly against their own better judgment, roll+INT.
+ WIN: They do exactly as you suggest, convinced it was their own brilliant idea. You gain a Clue about how to exploit them further.
+ HIT: Choose one: they follow your suggestion but realise your manipulation after the act and plot revenge, or they demand you participate alongside them in the deed.
+ MISS: Your scheming is laid bare; they see through you completely and cut ties or draw steel against you on the spot.
+
+4) Web of Deceit (Stealth +INT)
+When you spin a tangled web of lies to cover your tracks, dodge debt, or frame a fall-guy, roll+INT.
+ WIN: Your absurd lies hold up under scrutiny; authorities accept your story and an innocent takes the fall. You gain a Clue about their investigative methods.
+ HIT: Choose one: the lie works for now but a crucial witness saw everything, you drop a signed document at the scene, or maintaining the lie requires constant bribes.
+ MISS: Your story collapses under basic questioning, exposing all your past misdeeds at once to everyone present.
+
+5) Degenerate's Luck (Risk +DEX)
+When you rely on sheer buffoonery and unearned luck to escape a deadly hazard or lethal ambush, roll+DEX.
+ WIN: You duck, trip, or stumble at the exact right moment, escaping completely unscathed while chaos erupts around you.
+ HIT: Choose one: you scramble behind an ally who takes the blow instead (they suffer Harm 1), or you drop your purse and weapon in the mud as you flee.
+ MISS: Your luck runs out spectacularly; you trip into the enemy's blade or hazard and take Harm 2.
+
+6) Puppetmaster (Narrative)
+When someone under your influence from Chaotic Influence faces a critical decision, you may dictate their immediate action without rolling. They execute it without hesitation, entirely bound to your absurd rhythm. However, the spell breaks after this single command - they realise your control and cannot be manipulated by this move again.
+

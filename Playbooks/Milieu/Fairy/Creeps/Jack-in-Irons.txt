@@ -1,0 +1,38 @@
+[II] Fairy / Jack-in-Irons | Heart: 4
+Signature: Looks(Imposing) Background(Outsider) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Foot)
+
+A relentless, chain-bound sentinel of the Feywild roads who harvests heads to adorn its skeletal frame. Bound by ancient oath to guard specific paths, it moves with a clanking, inevitable rhythm that fills travellers with dread. Each severed head on its belt represents a fallen foe and carries whispers of their final moments - trophies that grant both power and burden.
+
+1) Clanking Chains (Social +CHA)
+When you enter a scene and deliberately rattle your chains to command attention, roll+CHA.
+ WIN: All nearby NPCs freeze, unable to act aggressively until after you speak or move. Choose one to be terrified - they must flee or drop what they hold.
+ HIT: Most NPCs grow wary and hesitate before acting. One NPC of your choice is intimidated into silence.
+ MISS: Your chains attract the wrong attention. A hidden observer or rival sentinel takes note of your presence and location.
+
+2) Head-Collection (Exploration)
+When you claim a severed head as a trophy from a fallen foe or ancient cache, you gain one Trophy on your belt. Choose one: learn a secret about its former owner (name, allegiance, or hidden motive); use it to unsettle someone who knew them (they must explain themselves or flee); or add its weight to your chains for greater reach in combat this scene only.
+
+3) Iron Entrapment (Combat +DEX)
+When you hurl your heavy chain to snare a target mid-action, roll+DEX.
+ WIN: The target is bound fast, unable to move or wield weapons requiring two hands. They take Harm 2 from the crushing grip and must spend their next action struggling free.
+ HIT: The target is hindered - they move slowly and strike weakly until they break the links. They take Harm 1.
+ MISS: Your chain misses or snags on something else. You are overextended and cannot move until your next turn, exposed to counterattack.
+
+4) Towering Dread (Social +CON)
+When you stand your ground against a group that hesitates before attacking, roll+CON.
+ WIN: The entire group is suppressed - they cannot initiate combat unless they spend their turn specifically working up the courage to face you.
+ HIT: One member of the group is suppressed; the others are merely cautious and strike weakly in fear.
+ MISS: Your presence emboldens them. They charge with renewed fury, striking harder and faster in their initial assault.
+
+5) Shatter the Path (Risk +STR)
+When you slam your chains or fists into a road, bridge, or structure to break it apart, roll+STR.
+ WIN: The path is destroyed and impassable for several minutes. All creatures on it must make a DEX check or fall prone.
+ HIT: The path is damaged - difficult terrain that slows all who cross it. Creatures must make a DEX check or stumble.
+ MISS: You create a tremendous noise that alerts everything within earshot to your exact position.
+
+6) Deafening Rustle (Exploration +WIS)
+When you listen for movement in the Feywild's unnatural silence, roll+WIS.
+ WIN: You detect the presence, number, and general direction of all hidden creatures within fifty feet.
+ HIT: You sense something nearby but cannot pinpoint it or determine its nature.
+ MISS: A phantom sound distracts you - a trick of the Feywild that leads you astray for a moment.
+

@@ -1,0 +1,41 @@
+[II] Tarot / 5 of Swords | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+The Scavenger profits from the fallout of conflict, picking over the spoils of shattered opponents with cold pragmatism. You care nothing for honour or fair play; every victory is hollow because it costs you something irreplaceable - trust, companionship, or your own soul. Your trail of broken alliances and bitter triumphs grows longer with each win, yet you cannot stop taking what others have lost.
+
+1) Low Blow (Combat +STR)
+When you attack an opponent who is already wounded or distracted, roll+STR.
+ WIN: You devastate them; deal Harm 3 and they drop something valuable or are stunned for the rest of the scene.
+ HIT: Deal Harm 2 but choose one: they counterattack with Harm 1, your weapon's edge dulls, or they identify your pattern and warn others nearby.
+ MISS: They shrug off the blow and turn their full attention to you; deal them Harm 1 but take Harm 2 yourself from their riposte.
+
+2) Claim the Prize (Risk +WIS)
+When you scavenge a battlefield or ruins for valuable items, roll+WIS.
+ WIN: You find something of great value; choose one: it is safe to take, exactly what you needed, or has unexpected utility worth a Clue.
+ HIT: You find something valuable but problematic; choose one: it is cursed or guarded, heavy and slows you down, or draws unwanted attention from scavengers.
+ MISS: You find nothing useful and attract the notice of whatever else is picking through the wreckage; take Harm 1 from exposure to danger.
+
+3) Rub It In (Social +CHA)
+When you publicly humiliate a defeated opponent, roll+CHA.
+ WIN: They are destroyed socially; choose one: their allies lose morale and hesitate to act, they become your permanent enemy, or you gain reputation that precedes you as a Clue.
+ HIT: They are humiliated but dangerous; choose one: they vow revenge, plan something worse behind your back, or warn others about your methods.
+ MISS: Your humiliation attempt backfires; they rally their supporters and you lose face - take Harm 1 from the social sting of failure.
+
+4) Dishonourable Advantage (Risk +INT)
+When you prepare an ambush, set a trap, or cheat in a contest, roll+INT.
+ WIN: You gain a decisive edge; choose one: you know their next move, control the terrain to your advantage, or have a hidden weapon ready for use.
+ HIT: You get your advantage but it is imperfect; choose one: someone notices your preparation, the advantage expires soon, or you must act now or lose it entirely.
+ MISS: Your scheme is exposed before it can take effect; your opponent gains the upper hand and you lose any element of surprise you had planned.
+
+5) Bitter Triumph (Combat +CON)
+When you win a fight but take significant damage in the process, roll+CON.
+ WIN: You stand victorious despite the wounds; choose one: you can still fight effectively, find something valuable on the fallen foe, or send a clear message to others watching.
+ HIT: You win but pay a steep price; choose one: your weapon breaks, you are exhausted and must rest before continuing, or you attract unwanted attention from nearby parties.
+ MISS: The damage overwhelms you after the victory; you collapse taking Harm 3 and leaving yourself vulnerable to further attack from those still standing.
+
+6) Pyrrhic Victory (Narrative +CHA)
+When you achieve a major goal through ruthless means that alienate others, roll+CHA.
+ WIN: You get what you wanted; choose one: an ally becomes your enemy but you gain terrible leverage over them, or you are feared by all who witness it as a Clue.
+ HIT: You get what you wanted but the cost is higher than expected; choose one: you lose reputation among potential allies, sacrifice a valuable resource, or permanently alienate someone important to future plans.
+ MISS: Your ruthless means backfire spectacularly; you achieve nothing and everyone involved turns against you - take Harm 1 from the betrayal of your own scheme.
+

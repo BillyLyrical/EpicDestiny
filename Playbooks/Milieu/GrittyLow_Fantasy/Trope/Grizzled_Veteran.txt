@@ -1,0 +1,41 @@
+[I] GrittyLow Fantasy / Grizzled Veteran | Heart: 3
+Signature: Looks(Ragged) Background(Military) Drive(Survival) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Survival)
+
+A battle-weary survivor who has seen too many friends buried and too many promises broken. You expect the worst from every situation and plan accordingly, carrying the weight of past losses in your hollowed eyes and scarred knuckles. Your pragmatism borders on cynicism, but beneath it burns a fierce need to protect those still young enough to believe in victory.
+
+1) Seen It Before (Exploration +WIS)
+When you study a battlefield, trap, or tactical situation and recognise it from experience, roll+WIS.
+ WIN: You know exactly what is coming. Describe the threat to your allies and take up an advantageous position before they strike.
+ HIT: You sense familiarity but cannot place it. Warn everyone (losing surprise) or stay quiet and hope you are right - if wrong, take Harm 1 from the unexpected blow.
+ MISS: Your memory misleads you. The situation is different this time; describe how your assumption fails and take Harm 1 as the real threat reveals itself.
+
+2) Hard Bargain (Social +CHA)
+When you negotiate for supplies, safe passage, or information with cynical directness, roll+CHA.
+ WIN: You get what you need and they respect your bluntness. They also tell you something useful about the local situation.
+ HIT: They agree but attach a condition. Choose one: you owe them a favour, the price is steeper than expected, or they want something personal from you later.
+ MISS: They refuse or become hostile. You learn why (a Clue about their motives) but now have an enemy where you hoped for a deal.
+
+3) Weary Plod (Exploration +CON)
+When you push through exhaustion, hunger, or environmental hardship without complaint, roll+CON.
+ WIN: You endure and keep moving. Your example emboldens your allies to press on too; they gain fresh resolve.
+ HIT: You keep going but it costs you. Choose one: take Harm 1 from strain, your gear degrades (describe how), or you slow the group down noticeably.
+ MISS: Your body gives out. You collapse and must rest until the situation changes - vulnerable to whatever waits in the dark.
+
+4) Grim Assessment (Combat +INT)
+When you size up an enemy's fighting ability or a group's threat level, roll+INT.
+ WIN: You know exactly what they are capable of. Describe their strengths and weaknesses to your allies before the fight begins.
+ HIT: You see one tell but miss the bigger picture. Choose one: they have a hidden weapon, there are more of them than you thought, or they are stronger than they look.
+ MISS: You underestimate them badly. The enemy exploits this; describe how and take Harm 1 from their opening strike.
+
+5) Old Wound (Combat +STR)
+When you strike an opponent where it hurts most, exploiting a weakness you have seen before, roll+STR.
+ WIN: You cripple them. Deal Harm 2 and choose one more: reduce their effectiveness or create an opening for an ally to strike.
+ HIT: You land the blow but they react violently. Deal Harm 1 but choose one: they counter-attack (take Harm 1), they call for help, or your weapon sticks in them.
+ MISS: They anticipated you. Describe how and take Harm 2 from their response.
+
+6) One Last Lesson (Social +WIS)
+When you share hard-won wisdom with an ally who is about to make a mistake, roll+WIS.
+ WIN: They listen and change course. Their next action succeeds despite the odds, and they gain respect for your experience.
+ HIT: They half-listen. Choose one: they do it anyway but with caution, they resent your interference (tension between you), or they hesitate and lose time.
+ MISS: Your words ring hollow. They ignore you entirely, or worse - you realise your own blind spot as the mistake unfolds before you.
+

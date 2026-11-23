@@ -1,0 +1,35 @@
+[I] Medievalist / The Canons Yeoman | Heart: 2
+Signature: Looks(Ragged) Background(Trade) Drive(Justice) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+Once a hopeful assistant to a charlatan alchemist, you now survive on your wits and knowledge of every trick in the trade. Your face bears the permanent grey pall of lead poisoning, but your eyes remain sharp for deception. You warn others against false miracles while secretly still yearning for genuine transformation - that one true recipe that turns base metal into gold, or death itself into life.
+
+1) Ashen-Faced Skeptic (SOCIAL +INT)
+When someone pitches you a miracle cure, get-rich scheme, or divine revelation, roll+INT.
+ WIN: You identify the specific trick and can name it to anyone who asks.
+ HIT: You see through it but they notice your scrutiny; they will be wary of you now.
+ MISS: They convince you - for now. The GM tells you what detail fooled you.
+
+2) Sleight of Hand Survivor (STEALTH +DEX)
+When you need to palm, switch, or conceal a small object in plain sight, roll+DEX.
+ WIN: Done cleanly; no one notices.
+ HIT: It works but someone catches a glimpse - the GM tells you who and what they saw.
+ MISS: The object is dropped, revealed, or taken by the wrong person.
+
+3) Lead-Poisoned Resilience (THEMATIC)
+You have absorbed enough toxins to make most poisons merely unpleasant. When exposed to poison, disease, or magical corruption, you resist it but your skin darkens and your breath smells of sulphur until you bathe in clean water.
+
+4) Debt of Conscience (NARRATIVE)
+When you expose a fraud and it ruins their livelihood, choose: make amends to them personally (describe how), or the GM names one person they wronged who now holds leverage over you. You cannot ignore this debt; it must be addressed before you leave this location.
+
+5) Recipe for Ruin (CRAFTING +INT)
+When you attempt a dangerous alchemical transmutation, concoction, or repair, roll+INT.
+ WIN: It works, but choose one cost: Harm 1 to yourself, a strange side effect the GM names, or unwanted attention from someone nearby.
+ HIT: It backfires - something breaks, explodes for Harm 2 to you and anyone adjacent, or produces an unexpected result.
+ MISS: Disaster. The GM describes how it goes catastrophically wrong, including at least one of: Harm 3 to you, destroyed materials, or a new threat created.
+
+6) Expose the Charlatan (SOCIAL +CHA)
+When you publicly reveal the workings of a con before an audience, roll+CHA.
+ WIN: The crowd turns on the fraud; they flee or are apprehended and you gain their trust.
+ HIT: They are believed but someone powerful connected to the fraud takes note of you.
+ MISS: You are dismissed as bitter or jealous; the GM names one way this damages your reputation.
+

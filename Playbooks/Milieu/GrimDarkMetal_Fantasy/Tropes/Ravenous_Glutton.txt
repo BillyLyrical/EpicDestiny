@@ -1,0 +1,38 @@
+[II] GrimDarkMetal Fantasy / Ravenous Glutton | Heart: 4
+Signature: Looks(Imposing) Background(Underworld) Drive(Survival) Weapon(Heavy) Armour(Exotic) Mobility(Foot) Kit(Survival)
+
+An obscenely swollen, blubber-draped behemoth whose body is an endless pit of acid, flesh, and greed. Your maw gapes constantly for raw meat, bone, and iron; weapon strikes disappear into deep layers of yellow fat. You move through the world as both predator and bottomless stomach, turning everything you encounter into fuel or treasure to be swallowed whole.
+
+1) Swallow Whole (Combat +STR)
+When you open your massive maw to bite off a limb or swallow a smaller enemy whole, roll+STR.
+ WIN: Deal Harm 3. If the target is a minion-level foe, you swallow them outright and gain a Clue about their weakness.
+ HIT: Deal Harm 2, but choose one: the target lodges in your throat (you speak with a wet gurgle until cleared), your attack leaves you off-balance for the next move, or you take Harm 1 from internal acid burn.
+ MISS: Your jaws snap shut on empty air or hard steel, breaking a tooth. The enemy gains a Clue about your appetite and exploits it.
+
+2) Inexorable Crush (Risk +CON)
+When you throw your massive frame forward to crush foes, doors, or barricades, roll+CON.
+ WIN: You flatten the target for Harm 3 and knock surrounding foes prone. Clear the path completely.
+ HIT: You crush through but your momentum carries you too far. Choose one: get stuck in the wreckage for a turn, drop your weapon, or accidentally crush an item of value in the area.
+ MISS: You trip over your own bulk, crashing face-first and pinning yourself down. Take Harm 2 and the enemy gains a Clue about your footing.
+
+3) Scavenge the Spoils (Exploration +WIS)
+When you scour a battlefield, ruin, or filthy dump for edible matter or swallowed treasure, roll+WIS.
+ WIN: You uncover useful rations, a metal relic, or a potion preserved inside a corpse's belly. Gain 1 Clue about what else might be here.
+ HIT: You find something valuable but extracting it is disgusting. Choose one: take Harm 1 from mild poisoning, spend extra time digging while enemies approach, or ruin a piece of personal gear in the slime.
+ MISS: You swallow a toxic spore or cursed relic by mistake. Take Harm 2 and gain a Clue about your own vulnerability to filth.
+
+4) Unfazed Bulk (Recovery)
+Your grotesque weight absorbs punishment naturally. Treat your body as Armour 2 at all times. When an enemy weapon strikes you and sinks into your blubber, disarm them as the weapon gets stuck in your fat. You can always choose to take a blow meant for someone else, absorbing it into your mass without rolling.
+
+5) Bile-Gush (Magic +INT)
+When you regurgitate a churning stream of stomach acid at a group of foes, roll+INT.
+ WIN: Acid spews in a wide cone. Enemies hit take Harm 2 and their armour corrodes (reduce their Armour by 1 until repaired). Gain a Clue about which foe is most vulnerable to acid.
+ HIT: You spew the acid but the retching is violent. Choose one: you are blinded by your own bile for one round, allies near you take Harm 1 from splash damage, or you fall prone.
+ MISS: The acid burns up your own throat. Take Harm 3 and gain a Clue about your digestive limits.
+
+6) Rancid Presence (Social +CHA)
+When you lean over an NPC, letting the stench of your rotting fat fill their space, roll+CHA.
+ WIN: The NPC is utterly nauseated and broken by terror. They comply with your demands or flee instantly. Gain a Clue about what they fear most.
+ HIT: They yield but react violently. Choose one: they vomit uncontrollably (alerting nearby guards), they draw a hidden dagger in panic, or you must spend a moment of silence to keep them intimidated.
+ MISS: The target is hardened against filth; they view you with pure disgust and attack with renewed fury. They gain a Clue about your reliance on intimidation.
+

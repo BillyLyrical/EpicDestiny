@@ -1,0 +1,37 @@
+[II] Alternatives / Elf as Artificer | Heart: 3
+Caster: Level II: Arcane (Transmutation, Abjuration, Runic, Spatial)
+Signature: Looks(Polished, Striking) Background(Academic, Trade) Drive(Curiosity, Duty) Weapon(Improvised, Light) Armour(Light) Mobility(Foot, Augmented) Kit(Technical, Scholarly, Esoteric)
+
+You are a maker of extraordinary things, an elven artisan whose inventions are as much works of beauty as instruments of practical purpose. Where human artificers rush to solve problems with smoke, sparks and improvised contraptions, you favour patience, balance and the accumulated wisdom of centuries. You carve living wood into intricate mechanisms, grind sunglass lenses to reveal hidden truths, and coax ancient star-iron into devices that hum with restrained power.
+
+1) The Artisan's Eye (EXPLORATION +WIS)
+When you patiently examine a mechanism, artefact or constructed device, studying its materials, craftsmanship and underlying principles, roll+WIS.
+ WIN: Discover its purpose, how it operates and one hidden feature, weakness or vulnerability. Gain a concrete Clue about its maker, history or intended use.
+ HIT: Understand its operation, but discover that disturbing or activating it will attract unwanted attention or trigger a protective mechanism.
+ MISS: Your examination awakens an ancient safeguard, and the device identifies you as an intruder or potential thief.
+
+2) Living Wood, Patient Hands (CRAFTING)
+Given suitable materials, tools and sufficient uninterrupted time, you can fashion a delicate mechanical aid from living wood, sunglass, bone or metal. Describe its appearance and practical purpose. It can perform one modest, repeatable function beyond ordinary craftsmanship, such as carrying a message, illuminating a concealed inscription, detecting nearby movement or manipulating a small object. It cannot independently cast spells or perform complex tasks. Your creations are beautiful, reliable and repairable, but require specialised materials and careful maintenance.
+
+3) The Old Stars Still Sing (MAGIC +INT)
+When you use a star-iron instrument, sunglass lens or ancient tuning mechanism to interact with an unfamiliar magical effect, roll+INT.
+ WIN: Harmonise with the magic, revealing its structure and allowing you to redirect, suppress or safely manipulate one aspect of it.
+ HIT: Achieve the intended alteration, but the device resonates with an unexpected magical frequency, alerting something attuned to that power.
+ MISS: The ancient mechanism responds to something far older than you anticipated. The magic surges uncontrolled, and your instrument becomes permanently altered.
+
+4) A Beautiful Defence (RISK +DEX)
+When you deploy a carefully constructed ward, articulated shield or protective mechanism against an imminent threat, roll+DEX.
+ WIN: The device intercepts the threat, protecting its intended target and creating a safe opening for escape or counterattack.
+ HIT: The protection holds, but the mechanism is damaged and cannot be used again until repaired.
+ MISS: The mechanism fails under pressure. You suffer Harm 2, and the intended target remains exposed to the threat.
+
+5) Clockwork Companion (NARRATIVE)
+You possess a finely crafted mechanical companion, made from living wood, polished metal and carefully balanced gears. It can follow instructions, carry small objects, observe its surroundings and perform simple physical tasks within its construction. It is not intelligent enough to interpret complex instructions or fight independently. Its distinctive temperament, habits and peculiarities are yours to define. If damaged, it can be repaired with appropriate tools and materials, but its delicate mechanisms cannot be replaced by crude substitutes.
+
+6) The Centuries In A Moment (THEMATIC +CON)
+When you must complete delicate construction, repair or calibration under immediate danger, deliberately slowing your breathing and allowing centuries of inherited craft tradition to guide your hands, roll+CON.
+ WIN: Complete the work with extraordinary precision despite the circumstances. Your creation functions perfectly and gains one additional practical refinement.
+ HIT: Complete the work, but sacrifice a valuable component or damage another piece of equipment in the process.
+ MISS: Your patience becomes your undoing. The work is incomplete when the danger arrives, and a delicate component breaks beyond immediate repair.
+ 
+ 

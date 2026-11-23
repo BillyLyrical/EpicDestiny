@@ -1,0 +1,41 @@
+[I] FairyTale / Cunning Peasant | Heart: 2
+Signature: Looks(Ragged) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A dirt-poor farmer with a sharp mind and patched sack of turnips, surviving on folk tricks, stubborn pragmatism, and outsmarting dark spirits at their own game. You appear simple but see through grand posturing to the petty reality beneath. Your spade is your sword, your wits your armour, and every bargain you make carries a hidden twist that even devils overlook.
+
+1) Outwit The Devil (Social +CHA)
+When you offer a wager, riddle, or tricky bargain to a demon, witch, or arrogant noble, roll+CHA.
+ WIN: They accept your terms completely and are bound by ancient magic or pride to uphold their end; gain a Clue about their true nature.
+ HIT: They accept the wager but choose one: they shorten the time limit, or they add a loophole requiring careful attention to bypass.
+ MISS: They realise you are tricking them and take immediate offence, turning your own bargain back on you with worse terms.
+
+2) Turnip Logic (Exploration +WIS)
+When you assess a magical danger or complex situation using plain, practical common sense, roll+WIS.
+ WIN: The GM reveals the simplest, most direct way to bypass or solve the problem without magic or heavy force; gain a Clue.
+ HIT: You find a practical solution but acting on it requires sacrificing a mundane item or performing an embarrassing task.
+ MISS: Your simple logic fails to account for high magic or fairy spite; you take Harm 1 from the unexpected backlash.
+
+3) Play The Fool (Stealth +DEX)
+When you pretend to be a clueless bumpkin to move past guards or eavesdrop on a conversation, roll+DEX.
+ WIN: You are ignored entirely; gather key information or slip into restricted areas unnoticed.
+ HIT: They buy your act but choose one: they give you an annoying errand to clear out, or a guard takes a minor item from your pack as a bribe.
+ MISS: They see through your clumsy act and suspect you of spying; you take Harm 1 from their rough handling.
+
+4) Heavy Spade (Combat +STR)
+When you swing a heavy farming tool or spade with all the brute leverage of field work, roll+STR.
+ WIN: You deal Harm 2 to your target and knock them off their feet, creating space for an ally.
+ HIT: You deal Harm 1 but choose one: your tool gets wedged tight in armour or earth, or you overextend and take Harm 1 yourself.
+ MISS: Your swing misses wide; the target strikes back dealing Harm 2 to you.
+
+5) Old Wife's Remedy (Recovery)
+When you treat a wounded or poisoned companion with mud, pungent herbs, and old folk recipes, choose one:
+- They recover from Harm 1 but taste something so foul they gag for the rest of the scene.
+- You cure a natural poison or disease but consume your entire supply of herbs.
+- They gain renewed energy to push on but break out in an itchy rash that draws attention.
+
+6) The Sack Trick (Narrative +INT)
+When you trick a powerful spirit, monster, or lord into stepping inside a sack, bottle, or iron pot, roll+INT.
+ WIN: The entity is trapped completely until someone intentionally opens the vessel; gain a Clue about how to dispose of it permanently.
+ HIT: The target gets trapped but choose one: the vessel begins to crack and will only hold for three rounds, or it requires your constant grip to keep closed.
+ MISS: The entity realises your trick mid-step and turns the trap on you, squeezing you inside instead.
+

@@ -1,0 +1,41 @@
+[III] The Exalted General | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Influence)
+
+The Exalted General treats war as a game of perfect information where every loss is calculated and every defeat becomes a feint. With cold analytical precision, you transform peasant levies into terrifying war machines through relentless drill, masterful logistics, and tactical genius that turns battlefields into chessboards. Your victories become doctrine taught for centuries; your defeats are merely the enemy walking into traps of your design. You see not men but pieces, not casualties but trade-offs, and in this cold calculus you find a terrible, absolute clarity about how to win.
+
+1) Defeat as a Feint (COMBAT +INT)
+When your forces suffer a setback, retreat, or lose an objective, roll+INT.
+ WIN: The retreat was calculated. The enemy overextends into a trap of your design; gain a Clue about their exposed flank.
+ HIT: You mitigate the loss cleanly, drawing the enemy from cover at the cost of minor rear-guard casualties (Harm 2 to your rearguard).
+ MISS: The retreat turns into a real route. Your baggage train is captured and the enemy presses the advantage relentlessly.
+
+2) Iron Logistics & Drill (RECOVERY +CON)
+When you oversee supply lines, drill routines, or fortification of a field army, roll+CON.
+ WIN: Your troops become a flawless war machine. They ignore march fatigue and double their supply duration for this campaign.
+ HIT: Supplies and discipline hold, but choose one: local civilians are bled dry by requisitions, or officer corruption creates friction in command.
+ MISS: A critical supply depot is intercepted and burns, leaving your forces starving and mutinous (Harm 1 to all troops from exposure).
+
+3) Grand Theater Assessment (EXPLORATION +WIS)
+When you study a campaign map, battle site, or enemy force disposition, roll+WIS.
+ WIN: Ask the GM three precise questions about enemy troop counts, supply bottlenecks, or hidden reserves; gain a Clue to exploit the answers.
+ HIT: Ask one precise question, but the GM reveals a hidden tactical complication you must account for before acting.
+ MISS: Your intel is faulty or deceptive. You misread the enemy's main thrust entirely and commit forces to the wrong position.
+
+4) Drillmaster's Crucible (SOCIAL +CHA)
+When you address a panicked, bloodied, or green force to forge them into hardened veterans, roll+CHA.
+ WIN: They instantly shed all fear, standing like an iron wall; gain a Clue about their unbreakable resolve for the next engagement.
+ HIT: They rally, but choose one: they require immediate material incentives (loot or pay), or they become reckless and hard to control.
+ MISS: Your speech falls flat; the line breaks completely under pressure and routs from the field in disarray.
+
+5) Decisive Masterstroke (COMBAT +STR)
+When you commit your main reserve to execute a pre-planned double-envelopment or flank attack, roll+STR.
+ WIN: The enemy army is completely encircled and shattered; they are forced into unconditional surrender on your terms alone.
+ HIT: You smash their main line, but choose one: your vanguard takes severe losses (Harm 3 to them), or the enemy general escapes with their elite guard.
+ MISS: The reserve is ambushed during the maneuver, turning your masterstroke into a desperate struggle for survival (Harm 2 to your reserve).
+
+6) Siege Architecture Unmade (CRAFTING +INT)
+When you construct siege engines, sap lines, or field redoubts against a fortress or city, roll+INT.
+ WIN: You breach the impregnable defenses in record time with zero waste of life; gain a Clue about the inner layout beyond the walls.
+ HIT: The breach is made, but choose one: it requires massive resource expenditure that strains your logistics, or the defenders establish a brutal secondary choke-point inside.
+ MISS: A subterranean sortie destroys your siege works completely (Harm 2 to engineers) and exposes your assault troops to counter-attack.
+

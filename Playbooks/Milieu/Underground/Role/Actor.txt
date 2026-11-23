@@ -1,0 +1,39 @@
+[I] Underground Actor | Heart: 2
+Caster: I (Glamour, Charm)
+Signature: Looks(Striking) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A master of masks who navigates the urban underground by becoming whoever is needed to survive or succeed. The Actor lives through performance - every interaction is a scene, every identity a costume that can be donned and discarded. They understand that truth is whatever the audience accepts, and they are always ready to deliver the show that convinces. Beneath the greasepaint and borrowed faces lies someone who has forgotten their own name, seeking validation in the applause of strangers and the power to shape reality through artifice.
+
+1) Master of Disguise (Stealth +DEX)
+When you spend time preparing a physical disguise for a specific role or person, roll+DEX.
+ WIN: The disguise is flawless. You pass as that person in any mundane setting until the scene ends. No one notices unless they have reason to scrutinize you closely.
+ HIT: The disguise works but has one flaw - a scent, gait detail, or missing accessory. A keen observer might notice if they focus on you for more than a moment. You must avoid prolonged scrutiny.
+ MISS: Your disguise is poor or blatantly fake. Anyone with basic intuition recognizes you as an impostor immediately. You draw unwanted attention and suspicion from everyone present.
+
+2) Borrowed Identity (Social +CHA)
+When you assume the persona of a known individual to gain access, information, or favour, roll+CHA.
+ WIN: You successfully impersonate them for the duration of the interaction. They treat you exactly as they would the real person - same respect, same familiarity, same trust.
+ HIT: You pass for the person but their behaviour toward you is slightly off - too formal, too casual, or tinged with unease. You get what you need but leave a seed of suspicion that may grow later.
+ MISS: Your acting fails. The target becomes hostile or suspicious and your true identity is potentially exposed to others in the area. They may call for help or confront you directly.
+
+3) The Grand Performance (Performance +INT)
+When you deliver a rehearsed monologue, song, or dance to distract or manipulate a crowd, roll+INT.
+ WIN: You capture the room entirely. Everyone present is mesmerized. Choose one: everyone forgets what they were doing; everyone believes a specific lie you tell during the act; or everyone focuses on a target of your choice while you slip away unnoticed.
+ HIT: You hold their attention but not exclusively. Some are distracted, some skeptical. You achieve one effect above but weaker - only some forget, the lie is partially believed, or only half the crowd focuses on your chosen target.
+ MISS: Your performance bombs. The crowd turns on you with laughter or anger. You become the centre of negative attention and cannot easily leave without facing their ire.
+
+4) Steal the Scene (Combat +STR)
+When you use a sudden, dramatic physical action to disrupt a conflict - throwing a prop, creating a fake accident, or making a spectacular entrance - roll+STR.
+ WIN: You create total chaos that allows your allies to move freely or escape. The combat pauses as everyone reacts to the spectacle. Your allies can reposition, attack, or flee without opposition for one round.
+ HIT: You cause enough confusion to gain a tactical advantage. Choose one: an ally's next attack lands true regardless of cover; you can reposition yourself without drawing fire; or an enemy hesitates long enough for someone else to strike first.
+ MISS: Your stunt fails or backfires. You draw all attention and aggression toward yourself, becoming the primary target for everyone involved in the conflict.
+
+5) Mirroring the Mark (Social +WIS)
+When you spend a scene observing a target to perfectly mimic their mannerisms, speech patterns, and secrets, roll+WIS.
+ WIN: You learn one secret or vulnerability about them that they would never reveal voluntarily. You can use this knowledge later for an automatic success on a social move targeting them - once per session.
+ HIT: You mirror them well enough to blend in as a close associate. They treat you with familiarity and trust, but you gain no deep secret - only surface-level impressions of their mood and desires.
+ MISS: Your mimicry is uncanny and unsettling. The target becomes deeply uncomfortable or suspicious of your motives, watching you warily for the rest of the scene.
+
+6) Stage Presence (Permission)
+When you enter a room or scene, you can project an air of absolute authority or celebrity. Everyone treats you as the most important person present for the duration of the scene - they defer to you, offer information freely, and ignore your companions' lack of status. However, this effect ends immediately if you commit any social faux pas, contradict yourself, or fail to maintain the persona consistently.
+

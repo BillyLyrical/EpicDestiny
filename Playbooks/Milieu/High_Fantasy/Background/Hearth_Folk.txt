@@ -1,0 +1,41 @@
+[I] High Fantasy / Hearth Folk | Heart: 2
+Signature: Looks(Unassuming) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A modest burrow-dweller whose domestic comforts, surprising bravery, and impossible good fortune hold the party together in dark places. Small enough to slip through cracks too narrow for others, armed with kitchen implements and a pipe of sweet leaf, they face dragons with the same plucky determination they bring to mending socks. Their luck is real but finite - eventually even the best streak runs out, leaving just a frightened little person standing where giants should be.
+
+1) Sling & Skillet (Combat +DEX)
+When you attack a foe using a sling, throwing knife, or kitchen implement, roll+DEX.
+ WIN: Deal Harm 2 and gain the advantage of surprise - your next action this scene is unopposed.
+ HIT: Deal Harm 1, but choose one: you draw unwanted attention from nearby foes, lose your footing and stumble back, or drop your weapon at your feet.
+ MISS: Your attack whiffs entirely; the foe strikes first with Harm 2 before you can react.
+
+2) Comforts of Home (Recovery +WIS)
+When you prepare a meal, mend gear, or share stories during a camp or quiet moment, roll+WIS.
+ WIN: Allies who partake recover up to Heart in Harm and gain the advantage of renewed spirits - their next action this scene is unopposed. You also learn one useful detail about your surroundings from the conversation.
+ HIT: Allies recover up to half their Heart in Harm, but choose one: you exhaust your rations for the day, the smell attracts unwanted attention, or you get distracted and miss an important clue.
+ MISS: The meal is ruined or burnt; everyone feels disheartened and takes Harm 1 from disappointment and hunger.
+
+3) Slipped Through the Crack (Stealth +DEX)
+When you squeeze through tight spaces, dodge through a melee, or slip past a guard undetected, roll+DEX.
+ WIN: You pass through safely without raising an alarm or taking harm; you also spot one useful detail about what lies ahead.
+ HIT: You slip through, but choose one: you leave something behind (your choice), make a sharp noise that draws investigation from nearby foes, or end up trapped on the other side until someone helps you.
+ MISS: You get stuck or spotted in plain view; a foe grabs you and takes Harm 1 from your struggle as they pin you down.
+
+4) Uncanny Fortune (Risk +CHA)
+When you rely on sheer blind luck to avoid a trap, falling debris, or a sudden hazard, roll+CHA.
+ WIN: Luck bends in your favour; you escape completely unharmed and notice one clue about how the trap or hazard works that could help others.
+ HIT: You avoid the worst of it, but choose one: a piece of your gear breaks, you tumble into an awkward position taking Harm 1, or an ally takes the hit instead (Harm 2).
+ MISS: Your luck runs out at the worst possible moment; you take Harm 3 and lose something valuable to you.
+
+5) Disarming Hospitality (Social +INT)
+When you attempt to calm a hostile NPC or creature by offering food, drink, or genuine warmth, roll+INT.
+ WIN: They lower their weapon or cease immediate hostility; they reveal one piece of useful information or grant you safe passage through their territory.
+ HIT: They hesitate and accept your offering, but choose one: they demand your entire stash of rations as payment, they accept only if your allies disarm first, or they remain deeply suspicious and watch you closely.
+ MISS: They view your friendliness as an insult or weak trick; they become more hostile and one of them moves to strike you with Harm 2.
+
+6) Brave Little Heart (Risk +CON)
+When you stand firm against a terrifying monster, dragon, or magical aura that strikes dread into others, roll+CON.
+ WIN: You ignore all fear effects; your companions feel emboldened and their next action this scene is unopposed. You also gain one clue about the creature's weakness from observing it closely.
+ HIT: You stand your ground, but choose one: your hands tremble and you fumble your next attempt to act, your weapon drops at your feet, or you draw the monster's sole attention to yourself.
+ MISS: Terror overwhelms you; you freeze in place and take Harm 2 from a panicked stumble or exposed position as foes close in.
+

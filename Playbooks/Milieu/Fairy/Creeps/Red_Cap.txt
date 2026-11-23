@@ -1,0 +1,41 @@
+[II] Fairy / Red Cap | Heart: 4
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+A blood-crazed fey stalker driven by a compulsive need to dye its cap in fresh gore, blending brutal physical power with unsettling supernatural persistence. The Red Cap's hunger is both grand and petty - it promises kills to allies, protects those who do not flinch at its smell, yet can be reduced to delirium when its cap dries out. Its iron-shod boots crush obstacles and foes alike, while its heavy pike pins victims in place for the final soaking.
+
+1) The Stalk (Exploration +DEX)
+When you hunt through territory, leaving no trail but your own hunger, roll+DEX.
+ WIN: You arrive unseen; your prey knows nothing of you until it is too late.
+ HIT: You arrive, but something has noticed - expect an ambush or flight before you strike.
+ MISS: Your heavy footfalls give you away; a foe spots you and takes a free attack.
+
+2) Blood-Face (Social +CHA)
+When you confront someone with your blood-stained visage and jagged teeth, roll+CHA.
+ WIN: They are terrified into submission or flight; they will not oppose you this scene unless provoked.
+ HIT: They are shaken; they yield to a reasonable demand but may fight back if pushed.
+ MISS: Your appearance strikes them as pathetic or repulsive; they react with disgust or immediate violence.
+
+3) Pike-Thrust (Combat +STR)
+When you attack with your heavy pike in close quarters, roll+STR.
+ WIN: Deal Harm 2 and pin the target to a surface; they are restrained until freed.
+ HIT: Deal Harm 1; the target is knocked prone or pushed back five feet.
+ MISS: You overextend; an enemy takes a free attack against you.
+
+4) Iron-Boot Stomp (Risk +STR)
+When you bring your iron-shod boot down on a foe or object, roll+STR.
+ WIN: Deal Harm 3 and destroy the target's armour or cover; they are stunned for one turn.
+ HIT: Deal Harm 1; the target is knocked prone.
+ MISS: Your boot gets stuck in the ground or debris; you are immobile until freed.
+
+5) Soak the Cap (Recovery +CON)
+When you stand over a freshly slain foe and soak your cap, roll+CON.
+ WIN: Your cap is fully soaked; heal Harm 1 as the fresh blood invigorates you.
+ HIT: Your cap is partially soaked; your next attack this turn ignores armour.
+ MISS: The blood is old or thin; your cap remains dry and you take Harm 1 from nausea.
+
+6) Blood-Frenzy (Combat +WIS)
+When you enter battle with a soaked cap, roll+WIS. Your cap dries as the frenzy takes hold.
+ WIN: For this combat, make one additional attack each turn; the first time you take Harm, reduce it by 1.
+ HIT: Make one additional attack each turn, but target the nearest enemy regardless of strategy.
+ MISS: You lose control; attack the nearest creature (friend or foe) until someone is dead or you are incapacitated.
+

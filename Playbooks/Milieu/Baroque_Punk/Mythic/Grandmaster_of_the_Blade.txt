@@ -1,0 +1,41 @@
+[III] Baroque Punk / Grandmaster of the Blade | Heart: 3
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Influence)
+
+Founder of a famed duelling academy who elevates rapier combat to sublime art, commanding an elite fraternity of sworn bravos across Italian city-states. You issue formal challenges that alter political standing, study opponents' styles with geometric precision, and teach the deadly elegance of perfect timing. Your velvet doublets hide silk-mail; your pearl earrings catch court light as you carve through enemies in lethal arcs.
+
+1) Perfect Riposte (COMBAT +DEX)
+When you parry a lethal strike and counter-attack with flawless geometry, roll+DEX.
+ WIN: You deflect completely and strike a critical point. Deal Harm 2 and choose one: disarm the target, inflict a crippling wound (Harm 1 ongoing), or force them to their knees in submission.
+ HIT: You land the counter-strike but the exchange is fierce. Deal Harm 1 and choose one: take glancing damage (Harm 1), your blade becomes locked with theirs requiring a struggle to free, or you must step back onto worse footing.
+ MISS: Your timing is off by a fraction. The enemy blade slips past your guard. Take Harm 2 and the attacker gains initiative, pressing their advantage immediately.
+
+2) Geometry of Death (EXPLORATION +INT)
+When you study an opponent's fighting style, posture, or defensive guard before or during a duel, roll+INT.
+ WIN: You read their exact tell and mechanical flaw. Gain 2 Clues about their technique. Spend one Clue during the fight to bypass their armour completely or grant an ally a clear opening against them.
+ HIT: You spot their primary weakness but exploiting it requires exposing yourself. Choose one: you must fight on bad ground, give up your off-hand dagger, or allow them the first strike.
+ MISS: You misread their intent. They bait you into a deadly trap. Take Harm 1 and they gain a Clue about your own style.
+
+3) Academy Bravos (NARRATIVE +CHA)
+When you call upon your academy's sworn duelists to control a street, protect a noble house, or enforce order, roll+CHA.
+ WIN: Your bravos step forward in pristine formation. Choose two: clear a street of enemy thugs, secure an escape route for your party, or force local guards to stand down out of respect.
+ HIT: The bravos obey but the situation escalates. Choose one: a young apprentice acts recklessly and gets wounded (Harm 2), spend time keeping them disciplined while others advance, or local authorities issue an arrest warrant for unlawful assembly.
+ MISS: Your bravos are ambushed or drawn into a bloody brawl that ruins your academy's standing. Take Harm 1 from the chaos and lose the support of one city-state court permanently.
+
+4) Duel of Honor (SOCIAL +WIS)
+When you issue a formal challenge to a noble, condottiero, or rival master in full view of court, roll+WIS.
+ WIN: They are forced to accept on your terms or suffer absolute social ruin. Choose one: set conditions to exclude armour, secure a high monetary stake, or gain the public favour of the crowd watching.
+ HIT: They accept but dictate a dangerous venue or twist. Choose one: the duel is to the death, they bring hidden bodyguards to the sidelines, or you must fight using an unfamiliar weapon.
+ MISS: They turn the challenge against you, painting you as a murderous brawler before the prince. Lose all social standing in this court and face arrest if you remain.
+
+5) Master's Feint (RISK +CON)
+When you intentionally open your guard to draw an opponent into a devastating blunder, roll+CON.
+ WIN: The target takes the bait completely, committing to a wild strike. You immediately counter-attack and deal Harm 2 before they can recover their balance.
+ HIT: The feint works but they react faster than anticipated. Choose one: take glancing damage as their blade grazes you (Harm 1), lose your balance temporarily requiring a moment to steady, or sacrifice your main-gauche to lock their steel.
+ MISS: They see through the feint and strike straight into your open guard. Take Harm 3 and they gain momentum for another attack.
+
+6) Art of the Impossible (CRAFTING +INT)
+When you invent a new secret fencing pass, stance, or technique to defeat an otherwise invincible defence or monster, roll+INT.
+ WIN: The new technique operates with fatal perfection. You permanently gain the secret pass, allowing you to bypass specific magical or physical immunities in combat against this type of foe.
+ HIT: The pass works but puts extreme physical stress on your body. Choose one: suffer a lingering wound (Harm 1 ongoing), lose your balance after using it, or the secret technique becomes known to rival schools through onlookers.
+ MISS: The experimental technique fails catastrophically, shattering your weapon or breaking your arm. Take Harm 2 and you cannot use this technique again for a month.
+

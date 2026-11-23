@@ -1,0 +1,41 @@
+[I] Pulp / Serial Killer | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Medical)
+
+A chilling predator who haunts gaslit alleyways, leaving grisly artistic signatures while evading law enforcement through surgical intellect. Each murder is a performance requiring meticulous preparation, flawless execution, and theatrical staging that taunts authorities into futile pursuit. The killer craves infamy yet must remain anonymous, an unsolved myth whose work inspires city-wide hysteria.
+
+1) Surgical Strike (Combat +DEX)
+When you strike an unsuspecting target with a concealed blade or razor, roll+DEX.
+ WIN: You sever a key artery or tendon silently. The target drops without sound. Take a Clue about their personal effects.
+ HIT: You deal Harm 2 but choose one: the target gasps audibly, blood stains your clothes visibly, or your blade sticks fast requiring two hands to free.
+ MISS: Your blade grazes bone. The target screams and fights back, dealing you Harm 1 as they thrash.
+
+2) Vanish in the Smog (Stealth +DEX)
+When you slip away into fog, dark alleys, or crowds after committing a deed, roll+DEX.
+ WIN: You disappear entirely. No footprint, no witness, no trace of your passage remains.
+ HIT: You escape but choose one: you drop a small personal item behind you, a bloodhound picks up your scent at the alley mouth, or you must abandon your planned route through familiar territory.
+ MISS: You step into a dead-end where a police patrol waits. They spot you and give chase immediately.
+
+3) Anatomical Precision (Exploration +INT)
+When you examine a corpse, medical file, or crime scene to deduce vulnerabilities, roll+INT.
+ WIN: Ask the GM two questions: What is this target's hidden physical weakness? What exact tool produced these marks? Where will they be most vulnerable tonight? You gain a Clue about their routine.
+ HIT: Ask one question but your examination takes longer than expected - someone approaches to investigate the delay.
+ MISS: Your analysis misreads the evidence entirely. The GM reveals what you overlooked and how it matters now.
+
+4) Eerie Calm (Recovery +CON)
+When you force your pulse to slow amidst panic, gruesome scenes, or police searches, roll+CON.
+ WIN: You project absolute composure. Clear one debuff or physical shock affecting you. Take a Clue about what others in the room are hiding from their fear.
+ HIT: You maintain composure but choose one: internal strain weakens your grip until you rest, your hands tremble slightly when not observed, or an onlooker notes your disturbing lack of emotion and remembers it.
+ MISS: Your predatory urge breaks through. Everyone nearby sees the monster beneath and reacts in terror - some flee, some attack.
+
+5) Mocking Epistle (Performance +CHA)
+When you send a cryptic letter or macabre message to newspapers or police, roll+CHA.
+ WIN: The public grips with hysteria. Police search the wrong district for days. Take a Clue about which detective now obsesses over catching you.
+ HIT: You create panic but choose one: a sharp detective identifies your regional dialect in the writing, extra patrols appear in your primary haunt tonight, or a rival criminal publicly takes credit for your work.
+ MISS: The letter contains an unintended forensic clue - paper source, ink type, or handwriting analysis narrows the search to your immediate circle within hours.
+
+6) Macabre Theatre (Narrative +WIS)
+When you stage a gruesome anatomical display to send a message to syndicates or authorities, roll+WIS.
+ WIN: The display paralyses your enemies with horror. Choose two: a local gang abandons their turf in dread, law enforcement locks down the wrong district for days, or a key rival surrenders without fighting. Take a Clue about who will investigate this personally.
+ HIT: The display terrifies but choose one: it attracts a famous federal investigator to the case, an ally recognises your signature and confronts you privately, or a retaliatory bounty on your head doubles immediately.
+ MISS: The display fails to intimidate. Instead it outrages the public, sparking a relentless city-wide manhunt with every precinct involved.
+

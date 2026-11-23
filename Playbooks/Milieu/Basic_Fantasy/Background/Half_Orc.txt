@@ -1,0 +1,35 @@
+[II] Basic Fantasy / Half-Orc | Heart: 4
+Signature: Looks(Imposing) Background(Outsider) Drive(Protection) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+A powerful, rugged wanderer who channels monstrous strength and a terrifying battle presence to smash dungeon obstacles and protect companions. Feared for their tusks and scars, they prove their worth through savage muscle while craving the acceptance of those brave enough not to flinch at their appearance. Their grand war cries and brutal strikes often overreach, yet their loyalty to fellow outcasts runs deeper than any wound.
+
+1) Tusk & Cleave (Combat +STR)
+When you wade into close quarters with a heavy weapon or brutal unarmed strike, roll+STR.
+ WIN: You deal Harm 3 and choose one: knock the target to the ground, or force them to drop what they hold.
+ HIT: You deal Harm 2, but choose one: your weapon lodges in their armour, you expose your flank, or you take a counter-strike for Harm 1.
+ MISS: Your wild swing misses and leaves your guard completely open; the enemy strikes first for Harm 2.
+
+2) Darkvision (Exploration +WIS)
+When you use your darkvision to navigate pitch-black tunnels or stalk hidden threats, roll+WIS.
+ WIN: You spot lurking enemies, pit traps, or hidden paths in absolute darkness and gain a clear route forward.
+ HIT: You spot the danger, but choose one: you must get uncomfortably close to verify it, or you make enough noise to alert nearby sentries.
+ MISS: A sudden glare or shift in shadows disorients you; you stumble into an unseen hazard for Harm 1 and lose your bearings.
+
+3) Terrifying Roar (Social +CHA)
+When you flex your formidable physique or let out a bloodcurdling war cry to cow onlookers, roll+CHA.
+ WIN: Foes back away, drop their guard, or answer your demands directly without further resistance.
+ HIT: They break or hesitate, but choose one: they view you as a mindless monster and refuse all parley, or they summon reinforcements to handle you.
+ MISS: Your display fails to intimidate them; the nearest foe charges you immediately for Harm 1.
+
+4) Iron Frame (Recovery +CON)
+When severe physical trauma, pain, or poison would slow you down, you can push through it by sheer endurance. Choose one cost: suffer a deep ache that leaves you off-balance on your next action, or buckle your armour so it offers no protection until repaired. For the remainder of the scene, ignore the effects of physical harm or debuffs as if they never happened.
+
+5) Wall-Breaker (Risk +STR)
+When you exert your massive strength to smash through stone walls, tear open portcullises, or break heavy chains, roll+STR.
+ WIN: You shatter the obstacle cleanly, opening a new path for your party and gaining a momentary advantage over anyone on the other side.
+ HIT: You break through the barrier, but choose one: the collapse creates a deafening noise that draws attention from far off, or you strain your arms so badly you cannot lift heavy objects until rested.
+ MISS: The obstacle holds firm; the recoil jars your joints and you take Harm 1 while remaining stuck against it.
+
+6) Outcast's Vengeance (Thematic +CON)
+When you would be felled by a blow that should kill - a Harm 5 strike, or when your wounds finally overwhelm you - this move fires automatically. You stagger but remain standing at one point of Heart, and immediately strike back at your attacker for Harm 2. If you were already wounded when this triggered, you also gain a Clue about how the enemy fights: their rhythm, their weakness, or their fear.
+

@@ -1,0 +1,38 @@
+[III] Underground Writer | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A journalist who weaponizes secrets to manipulate power structures in the urban underground. You trade in dirt and scandal, cultivating sources, gathering compromising information, and publishing exposes that can make or break careers, organizations, and even the city itself. Your pen is your weapon, your typewriter your arsenal, and every story you tell reshapes the balance of power - whether through subtle blackmail or front-page revelation.
+
+1) Scribe of Scandals (Social +WIS)
+When you interview a source or observe a social gathering to gather gossip, roll+WIS.
+ WIN: You learn a specific, usable secret about your target and gain a Clue.
+ HIT: You learn the secret but the source becomes suspicious; they will be harder to approach again.
+ MISS: You are caught eavesdropping or asking too many questions; your reputation as a nosey hack grows, making future sources wary.
+
+2) Underground Network (Social)
+You maintain contacts throughout the city's underworld. When you need information about an organization, individual, or event in the demi-monde, one of your sources can provide it without rolling. The GM determines what they know based on their position and access - typically one specific fact or lead relevant to your investigation.
+
+3) Blackmail Letter (Risk +CHA)
+When you send an anonymous threat to a target using a secret you possess, roll+CHA.
+ WIN: The target complies with your demand and you keep the secret.
+ HIT: The target complies but is now actively hunting you or your sources; they burn their bridges.
+ MISS: The target recognises your style and retaliates immediately - either legally (police report) or physically (hitman).
+
+4) Toxic Column (Narrative +INT)
+When you write a scathing piece designed to ruin a specific person's reputation in the underground, roll+INT.
+ WIN: The target is socially exiled from the demi-monde. You gain leverage over their future actions.
+ HIT: The target's reputation is damaged, but they fight back publicly, creating a scandal that draws heat to you as well.
+ MISS: Your column is debunked or legally challenged; you lose all secrets associated with the story and your credibility takes a hit - the GM may call for an extra roll before anyone believes your next story.
+
+5) Press Print (Narrative +INT)
+When you publish a massive expose that targets an entire organization or power structure, roll+INT.
+ WIN: The organization collapses or is forced into a public trial/scandal; the status quo of the city changes. You gain two Clues from the chaos.
+ HIT: The organization survives but is severely weakened and paranoid; they will target you specifically for elimination.
+ MISS: Your printing press is raided, your notes are seized, or the story is suppressed by higher powers before it hits the streets.
+
+6) Unvarnished Truth (Thematic +CON)
+When you are pressured to bury a story or take a bribe to stay silent, roll+CON.
+ WIN: You publish the truth regardless of the cost; your name becomes synonymous with honesty in the underground, and sources are more willing to approach you openly.
+ HIT: You publish a diluted version that saves your skin but ruins the story's impact; you lose one secret associated with the piece.
+ MISS: You take the bribe or succumb to threats; you are now compromised - every time you publish, the GM may reveal that someone powerful knows about your deal.
+

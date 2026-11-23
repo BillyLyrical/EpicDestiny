@@ -1,0 +1,41 @@
+[I] Action / Survivor | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+You have been shot, poisoned, drowned, and left for dead seven times. You are still here; they are not. Your body is a map of every close call, your hands scarred from gripping whatever kept you alive. You fight dirty because fair fights kill you. You trust no one who hasn't bled beside you, and you measure loyalty in lives owed rather than words spoken. Every wound teaches you something new about how to survive the next one.
+
+1) Not Dead Yet (Recovery +CON)
+When you have been knocked down, left for dead, or counted out—and you claw your way back to your feet against all odds, roll+CON.
+ WIN: You are back on your feet and moving. Clear one wound or consequence. The enemy did not expect this; they hesitate as you rise.
+ HIT: You are back, but barely. Choose 1: you stagger unsteadily (they can target you easily), you leave a trail of blood behind you, or you drop something important in your rush to stand.
+ MISS: Your body gives out again. You collapse and the enemy moves in for the killing blow—or they decide you are finished and walk away, leaving you exposed.
+
+2) Dirty Fighter (Combat +STR)
+When you fight without rules—using a chair, a handful of dirt, a groin kick, or any cheap shot available to you, roll+STR.
+ WIN: You land a devastating blow. Deal Harm 2 and choose 1: they are blinded by dust in their eyes, they drop their weapon, or they stumble back off-balance.
+ HIT: You hit, but overcommit. Deal Harm 1 and choose 1: you are exposed to a counter-attack, your own weapon breaks, or you earn their undivided hatred.
+ MISS: Your trick fails. They see it coming and punish you—deal Harm 2 to you as they strike back.
+
+3) Read the Scars (Social +CHA)
+When you intimidate, gain respect, or win a listening ear by showing your history—lifting your shirt, rolling up a sleeve, or telling a story of survival, roll+CHA.
+ WIN: They believe you have survived the worst. Choose 1: they back down and yield to you, they open up and share information, or they offer their help.
+ HIT: They are impressed but want proof. Choose 1: they demand a fight to test you, they ask for a story they can verify with others, or they watch you warily from now on.
+ MISS: They think you are full of it. Your reputation takes a hit—they mock you openly and tell anyone who will listen that your scars are fake.
+
+4) Gut Feeling (Exploration +WIS)
+When your experience of surviving ambushes makes you suspicious of a situation that seems too easy or quiet, roll+WIS.
+ WIN: You spot the danger clearly. Warn an ally of the specific threat and position yourself to avoid it entirely.
+ HIT: You sense something but cannot pinpoint it. Choose 1: act cautiously and lose momentum (they gain time), or act boldly and walk into it knowingly.
+ MISS: Your instincts are wrong. The trap springs perfectly—you are caught completely off guard with no warning at all.
+
+5) Unexpected Resource (Crafting +INT)
+When you scavenge through the wreckage of a previous fight or search the pockets of someone who is already dead, roll+INT.
+ WIN: You find exactly what you need—a lighter, flare, spare magazine, wire, pill. It works perfectly and is enough for two uses.
+ HIT: You find something but it is flawed. Choose 1: it is one use only, it is broken and needs fixing first, or it is not quite right for the situation.
+ MISS: You find nothing useful. You have wasted precious time searching while the situation worsens around you.
+
+6) The Last Laugh (Risk +DEX)
+When you are cornered, outnumbered, or presumed dead—and you turn the tables with a desperate, reckless move, roll+DEX.
+ WIN: You pull it off. Choose 2: escape to safety, take out a key threat (Harm 3), or gain a significant advantage that helps all your allies.
+ HIT: You succeed but at a cost. Choose 1: you take Harm 2 in the process, you lose all your gear in the scramble, or you leave behind evidence that can be traced back to you.
+ MISS: Your gambit fails. The enemy uses your desperation against you—they capture you, wound you badly (Harm 3), or set a new trap based on your predictable move.
+

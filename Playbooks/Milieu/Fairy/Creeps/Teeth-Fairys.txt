@@ -1,0 +1,42 @@
+[I] Fairy / Teeth-Fairys | Heart: 1
+Caster: II: Flora, Fauna
+Signature: Looks(Exotic) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Augmented) Kit(Subterfuge)
+
+A swarm-minded fae predator that harvests biological trophies from the sleeping and waking alike. Driven by an insatiable hunger that transcends morality, you creep through night spaces with needle-fingers and iridescent wings, prying teeth and bones free to feed yourself and your hive-mind siblings. Your delicate form belies a predatory appetite; each trophy carries not just nourishment but memories and powers you can taste. The hunger never truly ends - it merely shifts from biological need to gourmet curiosity about what new "flavors" of bone might reveal.
+
+1) Creeping Crawl (Stealth +DEX)
+When you sneak toward a sleeping or unaware target to harvest from them, roll+DEX.
+ WIN: You reach them unseen and unheard; they remain asleep.
+ HIT: They stir but don't wake; you must work faster or risk waking them.
+ MISS: You wake them; they see you and react immediately with alarm or attack.
+
+2) Needle-Pry (Combat +STR)
+When you attempt to extract a tooth or bone from a living creature, roll+STR.
+ WIN: The trophy comes free cleanly; the target feels nothing and stays asleep.
+ HIT: You get it but cause pain; the target wakes screaming or struggles against you.
+ MISS: Your needle-finger snaps or gets stuck; the target grabs you in agony and calls for help.
+
+3) Sleep-Pollen (Magic +INT)
+When you release your pheromones to put targets to sleep before harvesting, roll+INT.
+ WIN: All nearby creatures fall into deep magical slumber for an hour.
+ HIT: They become drowsy and sluggish but not fully asleep; they resist waking slowly.
+ MISS: The pollen attracts unwanted attention or fails entirely, revealing your position.
+
+4) Swarm-Buzz (Social +CHA)
+When you coordinate your hive-mind siblings to intimidate or distract targets, roll+CHA.
+ WIN: The humming vibration overwhelms them; they're stunned for a moment or flee in terror.
+ HIT: They're distracted and hesitant but not fully overcome by the noise.
+ MISS: The buzz draws more enemies toward you, mistaking it for a greater threat approaching.
+
+5) Bone-Hunger (Risk +CON)
+When you consume a harvested trophy to fuel yourself and the hive, roll+CON.
+ WIN: You heal Harm 1 and feel satisfied; your hunger is sated for now.
+ HIT: You heal but the hunger lingers; you're still ravenous and distracted by it.
+ MISS: The trophy is toxic or cursed; take Harm 2 and become sickened until you rest.
+
+6) Extract the Trophy (Narrative +WIS)
+When you attempt to harvest a specific high-value bone or tooth with special significance, roll+WIS.
+ WIN: You extract it and learn one secret memory or power associated with it.
+ HIT: You get the trophy but not its secrets; the act is messy and noticed by others.
+ MISS: The target's essence fights back; you're cursed with Hunger-Debt - consume three trophies within a day or suffer permanent weakness.
+

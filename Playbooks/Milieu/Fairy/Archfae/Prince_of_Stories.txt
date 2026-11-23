@@ -1,0 +1,36 @@
+[II] Fairy / Prince of Stories | Heart: 2
+Caster: III: Illusion (Glamour), Arcane (Spatial)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+An Archfae who perceives reality as a living script, the Prince of Stories compels mortals into dramatic roles for his aesthetic pleasure. He craves the perfect tragedy - not mere death but emotional ruin wrapped in poetic irony. His velvet-clad form drifts between worlds with glassy, unblinking eyes and a silver tongue that turns conversation into performance. Yet beneath his grand artistic ambitions lies petty cruelty; he engineers Shakespearean suffering through crude manipulations, then watches with detached fascination as his "characters" squirm. He fears above all being cast himself - reduced from author to actor in someone else's tale.
+
+1) Cast in a Role (Social +CHA)
+When you declare someone's narrative role in the current situation, roll+CHA.
+ WIN: They are bound by that role for this scene. They must act according to its cliches or suffer Harm 1 from narrative dissonance. You gain a Clue about their deepest fear tied to that role.
+ HIT: They feel compelled toward the role and have an opening if they lean in, but if they resist you learn nothing and they become wary of your influence.
+ MISS: Your casting is transparent; they see through it and turn hostile, gaining leverage over you for this scene.
+
+2) Narrative Twist (Risk +INT)
+When you exploit a role you have cast or an established story element to introduce a sudden reversal, roll+INT.
+ WIN: The twist plays out exactly as you envision, altering the scene's outcome in your favour and granting you a Clue about what happens next.
+ HIT: The twist occurs but with an unintended side effect that complicates matters for everyone; choose one person who suffers Harm 1 from the irony.
+ MISS: The narrative rebels; the twist backfires on you specifically, dealing you Harm 2 and exposing your manipulation to all present.
+
+3) Dramatic Pause (Narrative)
+When a scene reaches its climax, you may freeze time for everyone but yourself for one breath. You may rearrange one object or person in the room, or whisper a single word to someone's ear, before time resumes. When time flows again you are stunned and cannot act until after everyone else has moved once.
+
+4) Force the Tragedy (Social +CHA)
+When you decree that a character's story must end in tragedy, roll+CHA.
+ WIN: For this scene any success they achieve is bittersweet - they get what they want but lose something precious such as a bond, memory, or treasured item. You gain a Clue about their true desire.
+ HIT: They succeed at their goal but the cost falls on someone else nearby; that person suffers Harm 1 and blames them.
+ MISS: Your hunger for tragedy becomes obvious to them; they have an opening to break free from your influence and you feel the weight of their pity.
+
+5) Plot Armor (Combat +CON)
+When you or a designated protagonist would take lethal damage, roll+CON.
+ WIN: The blow misses or deals only Harm 1 as the script demands their survival until the climax.
+ HIT: They survive but are severely wounded, suffering Harm 2 and unable to act effectively next scene.
+ MISS: The armor fails; they take Harm 4 and their story ends abruptly unless someone intervenes immediately.
+
+6) Cliffhanger (Risk +WIS)
+When a scene is about to end naturally, you may force it to stop on a moment of extreme tension. Choose one trade-off: the current scene freezes and you may move the party to a new location or skip ahead in time; OR the frozen characters become aware and can communicate with you psychically while suspended; OR you freeze yourself along with everyone else, buying infinite time but losing all agency until someone unfreezes you.
+

@@ -1,0 +1,39 @@
+[I] Pulp / Reanimator | Heart: 3
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Medical)
+
+A brilliant but obsessed physician who defies nature by restoring life to dead tissue, grafting disparate organs, and creating horrifying monstrosities in a quest to conquer death itself. Stain-covered apron, wild unblinking eyes, chemical-burned hands - you smell of formaldehyde and ozone. Your laboratory is a place where the boundary between life and death blurs into something worse: an abomination that breathes but does not live.
+
+1) Assemble Creation (Crafting +INT)
+When you stitch together harvested body parts and shock them with galvanic energy to raise a hulking monster, roll+INT.
+ WIN: The creature rises, completely loyal to your commands. Define two traits such as Submerged Resilience or Massive Brawn. You gain a Clue about its latent potential.
+ HIT: The creature rises, but choose one: it possesses an unpredictable instinct like Rage or Terrified of Fire; it requires constant maintenance; or its construct integrity is fragile.
+ MISS: The corpse reanimates as an uncontrollable, violent abomination that attacks the nearest living thing.
+
+2) Anatomical Harvest (Exploration +WIS)
+When you examine a fallen corpse, beast, or enemy to extract prime organs, bone structures, or intact brains, roll+WIS.
+ WIN: You harvest pristine material. Ask the GM two questions from the list below and gain a Clue about the target's cause of death.
+ HIT: Ask one question from the list; harvesting damages the remaining tissue, leaving it useless for further grafts.
+ MISS: The tissue is ruined or tainted, releasing a foul contagion that inflicts Harm 1 on you.
+Questions: What unique biological strength can be grafted? Was this target killed by a specific toxin? How long ago did life leave this vessel?
+
+3) Voltaic Arc (Combat +STR)
+When you discharge a handheld galvanic battery or voltaic wand at an enemy at close range, roll+STR.
+ WIN: You shock the target, dealing Harm 2 and pinning them with electrical spasms for the rest of the scene.
+ HIT: You strike the target for Harm 1, but choose one: the battery unit overheats and sparks out; the discharge arcs to an unintended object; or you take Harm 1 from feedback.
+ MISS: The galvanic unit explodes in your hands, dealing Harm 2 to you and blinding nearby allies for a moment.
+
+4) Monstruous Grafting (Risk +DEX)
+When you surgically graft non-human limbs, extra appendages, or beastly claws onto yourself or a willing target, roll+DEX.
+ WIN: The graft takes hold perfectly. Choose one permanent physical benefit such as Claws for extra damage, Gills for underwater breathing, or Bat wings for gliding.
+ HIT: The graft functions, but choose one: it draws hostile stares from regular folk; it requires daily chemical injections; or it causes constant aching pain.
+ MISS: The body violently rejects the foreign flesh, inflicting Harm 2 and leaving the graft twisted and useless.
+
+5) Field Surgery (Recovery)
+When you perform emergency surgery on a wounded ally mid-battle using crude surgical tools, choose one outcome without rolling: Option A - The patient clears one physical condition or debuff immediately, but the crude stitching leaves them visibly scarred and slightly slower to react in social situations. Option B - The patient heals cleanly with no lasting marks, but you must use up your last vial of formaldehyde, leaving you unprepared for future grafts until you replenish supplies.
+
+6) Resurrection Protocol (Narrative +CHA)
+When you perform a blasphemous hour-long procedure to return a recently deceased companion or figure back from death, roll+CHA.
+ WIN: They pull breath and return to life fully conscious, retaining all memories and abilities.
+ HIT: They return to life, but choose one: they lose a minor ability; they bear a necrotic pallor that frightens strangers; or they wake with no memory of their past.
+ MISS: They return wrong - a soul-less husk that hungers for living flesh and attacks the nearest ally.
+

@@ -1,0 +1,42 @@
+[III] The Hierophant | Heart: 3
+Caster: Level II: Divine (Blessing, Banishing)
+Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Hierophant stands as living bridge between mortal world and divine mystery, keeper of ancient rites that channel generations of collective wisdom through institutional ritual. Your teachings comfort thousands and your authority shapes souls, yet the line between genuine guidance and subtle control grows thinner with each decree you issue. You preserve sacred law against corruption while secretly wondering whether tradition itself has become the cage it was meant to protect against.
+
+1) Quoting Scripture (Social +WIS)
+When you invoke sacred texts or ancient precedents to guide or judge someone in a moment of uncertainty, roll+WIS.
+ WIN: Your words carry divine weight; choose 2: they are compelled to listen, the teaching applies perfectly to their situation, your authority is reinforced in the eyes of all present.
+ HIT: The words resonate but not fully; choose 1: they question whether the teaching still matters today, the teaching is misapplied to their circumstances, it alienates someone watching who disagrees with your interpretation.
+ MISS: Your words are rejected as outdated dogma; the person you addressed turns on you publicly and exposes a contradiction in your faith that everyone present now knows about.
+
+2) Sacred Ritual (Magic +INT)
+When you perform a rite to sanctify, bless, or cleanse a place, object, or person, roll+INT.
+ WIN: The ritual succeeds; choose 2: the blessing is potent and lasting, the ritual reveals a hidden truth about what it touches, the sacred space established repels lesser spiritual forces.
+ HIT: The ritual works imperfectly; choose 1: it requires a personal sacrifice from you (Harm 1), it attracts the attention of a powerful spiritual entity that now watches, the blessing is temporary and will fade soon.
+ MISS: The ritual fails catastrophically; you consecrate the space for a being you did not intend to summon, and it arrives immediately claiming what was offered.
+
+3) Moral Guidance (Social +CHA)
+When you counsel someone facing a difficult moral choice that could define their character, roll+CHA.
+ WIN: Your guidance clarifies; choose 2: they make the right choice for their soul, they become your devoted ally, they see the larger moral picture and act accordingly.
+ HIT: Your guidance helps but is incomplete; choose 1: they follow your advice but resent you for it, the choice has unforeseen consequences that trouble you later, they need more than words - a sign or miracle from above.
+ MISS: Your guidance leads them astray; their choice has catastrophic political consequences and everyone blames your teaching as corrupt doctrine.
+
+4) Seal of Orthodoxy (Exploration +INT)
+When you investigate whether something conforms to or violates sacred law, tradition, or divine will, roll+INT.
+ WIN: Your judgment is clear; choose 2: you know exactly what the violation is, you know the proper remedy according to ancient precedent, you understand the intent behind it and can address that directly.
+ HIT: Your judgment is uncertain; choose 1: the answer is ambiguous because sacred law itself is contradictory here, the violation is systemic - everyone involved has sinned, including perhaps yourself, identifying it requires exposing secrets better left buried.
+ MISS: Your judgment is challenged by a higher authority who declares your interpretation heretical; you must now defend your own orthodoxy before the community.
+
+5) Excommunication (Thematic +WIS)
+When you formally cast someone out of the community, faith, or circle of grace, roll+WIS.
+ WIN: The exile is absolute; choose 2: the entire community respects and enforces the sentence, the exiled cannot return without your personal pardon, your authority remains unchallenged by this bold act.
+ HIT: The exile is contested; choose 1: some faithful follow the exiled in protest, the exiled vows to return and destroy you personally, others whisper that the punishment seems excessive even for their sins.
+ MISS: The exile turns the community against you; they declare your judgement tyrannical and begin electing a new spiritual leader to replace you.
+
+6) Divine Manipulation (Risk +CHA)
+When you use sacred authority not to guide but to bend someone's will to yours, crossing from shepherd into controller, roll+CHA.
+ WIN: They submit to what they believe is divine will; choose 2: they obey completely and joyfully, they cannot tell they were manipulated at all, their faith in your office deepens immeasurably.
+ HIT: They submit but something is spiritually wrong; choose 1: they lose their own moral compass entirely and become hollow, the manipulation leaves lasting spiritual damage that may fester, others with insight sense the coercion and grow suspicious of you.
+ MISS: The divine power rejects your manipulation; it strikes you down instead (Harm 2) and reveals to everyone present that you were acting from selfish ambition rather than holy purpose.
+

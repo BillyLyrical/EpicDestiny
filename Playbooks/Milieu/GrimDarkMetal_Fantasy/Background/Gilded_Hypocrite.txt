@@ -1,0 +1,41 @@
+[I] GrimDarkMetal Fantasy / Gilded Hypocrite | Heart: 2
+Signature: Looks(Polished) Background(Trade) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A crisp-collared merchant, magistrate, or guild master who presents an impeccable, pious facade to high society while indulging in grotesque corruption behind closed doors. You profit from others' desperation, hide your vices beneath spotless velvet and perfume, and will sacrifice any companion to preserve your own skin and reputation.
+
+1) Concealed Treachery (Combat +DEX)
+When you strike at an unsuspecting or distracted foe using a hidden blade, coat-pistol, or weighted cane, roll+DEX.
+ WIN: Deal Harm 3 and slip back into the shadows unnoticed.
+ HIT: Deal Harm 2 but choose one: your pristine clothes are bloodstained (invoking suspicion), you drop your hidden weapon, or they land a retaliatory strike for Harm 1.
+ MISS: Your attack is parried effortlessly, leaving you exposed. They seize the advantage and deal you Harm 2.
+
+2) Pillars of the Community (Social +CHA)
+When you leverage your fake reputation, generous donations, or respectable standing to pass through security, demand audience, or deflect suspicion, roll+CHA.
+ WIN: They accept your credentials completely, granting passage, access, or benefit of the doubt without further questioning.
+ HIT: They show deference but choose one: you must pay a heavy bribe, you are assigned a suspicious guard escort, or your access is strictly time-limited.
+ MISS: A rumor of your degenerate secret reaches their ears and they order your immediate arrest.
+
+3) Audit the Soul (Exploration +WIS)
+When you study a person, business establishment, or contract to uncover hidden corruption, greed, or illicit dealings, roll+WIS.
+ WIN: You identify their primary financial vulnerability or dirty secret. Gain one Clue about how to exploit it.
+ HIT: You spot a flaw but choose one: guards notice your prying, you must spend coin to verify the lead, or you reveal a clue about your own vices.
+ MISS: You miscalculate entirely and fall right into a legal trap set for you by them.
+
+4) Predatory Terms (Narrative +INT)
+When you offer a desperate party or NPC assistance, gold, or safety in exchange for a signed contract or formal oath, roll+INT.
+ WIN: They accept your terms. When you enforce the contract later, they must comply without argument.
+ HIT: They sign but choose one: you must provide immediate material aid first, they insist on an escape clause, or their desperation draws unwanted attention from rivals.
+ MISS: They recognize the predatory nature of your offer and reject it with deep anger, turning others nearby against you.
+
+5) Vice Den Sanctuary (Recovery +CON)
+When you take time to indulge in your dark habits - gambling, rare toxins, forbidden feasts - in a hidden den of corruption, roll+CON.
+ WIN: You clear all physical and mental debuffs and recover from up to Harm 2 as the indulgence clears your mind.
+ HIT: You recover but choose one: you lose a valuable personal item or large sum of coin, you contract a lingering sickness requiring medical attention before your next major exertion, or a rival catches you in the act.
+ MISS: You indulge too deeply and wake up robbed and wounded for Harm 1 in some filthy alleyway.
+
+6) Golden Parachute (Risk +STR)
+When a situation goes terrible and you push a companion, servant, or bystander into harm's way to secure your own escape, roll+STR.
+ WIN: You escape the danger completely unscathed, leaving the sacrificial target to take the brunt of the blow.
+ HIT: You escape but choose one: you leave behind your weapon or money pouch, your remaining allies openly glare at you and mutter insults within earshot, or the survivor swears blood vengeance.
+ MISS: Your attempt fails and both you and the target get pinned down by the incoming threat for Harm 1 each.
+

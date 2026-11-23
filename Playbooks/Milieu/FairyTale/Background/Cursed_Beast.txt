@@ -1,0 +1,41 @@
+[I] FairyTale / Cursed Beast | Heart: 3
+Signature: Looks(Imposing) Background(Elite) Drive(Protection) Weapon(Improvised) Armour(Heavy) Mobility(Foot) Kit(Survival)
+
+A noble or traveller struck by a bitter curse, trapped between mortal grace and predatory instinct. Beneath fur, feathers, or scales beats a human heart that yearns for gentleness while the body craves to rend. The iron collar chafes; the claws itch to strike. Yet when moonlight catches the yellow eyes, something ancient stirs - not merely monster, but guardian of those too fragile for the dark woods.
+
+1) Savage Rend (COMBAT +STR)
+When you hurl your bestial form into melee, striking with razor claws or heavy jaws, roll+STR.
+ WIN: You deal Harm 3 and tear through armour or shields as if paper.
+ HIT: You deal Harm 2 but choose one: your fury leaves you off-balance for the next attack, or you wreck nearby objects in your frenzy.
+ MISS: Your wild strike misses entirely; your soft underbelly hangs exposed to a counter-attack dealing Harm 2.
+
+2) Courtly Manners (SOCIAL +CHA)
+When you offer gentle words, poetry, or refined courtesy despite your fearsome form, roll+CHA.
+ WIN: The target sets aside their terror and grants your request with genuine warmth.
+ HIT: They accept your kindness but choose one: they keep a weapon nervously drawn, or they insist you remain hidden from others.
+ MISS: An involuntary growl escapes; the target flees screaming or strikes at you in panic dealing Harm 1.
+
+3) Track by Scent (EXPLORATION +WIS)
+When you sniff the air or press your muzzle to damp earth to follow a trail, roll+WIS.
+ WIN: You pinpoint the exact path across any terrain and detect hidden ambushers within range.
+ HIT: You find the trail but choose one: the scent of blood clouds your thoughts until you rest, or the path leads into unfamiliar territory.
+ MISS: The scent misleads you straight into a trap or dead end; you lose valuable time.
+
+4) Intimidate with Form (RISK +STR)
+When you bare fangs, swell your chest, and unleash a roar to frighten foes, roll+STR.
+ WIN: Targets freeze, flee in terror, or surrender without raising weapons.
+ HIT: They are cowed but choose one: they call for heavy reinforcements as they retreat, or they fixate on hunting you later.
+ MISS: Your menace fails; the targets fight back with desperate ferocity dealing Harm 2 to you or an ally.
+
+5) Bear the Blow (DEFENSE +CON)
+When you step between a strike and someone else, taking it across your dense hide, roll+CON.
+ WIN: Your monstrous body absorbs the blow completely; no one is harmed.
+ HIT: You take Harm 1 but choose one: your iron collar snaps off in the impact, or the pain sparks wild agitation that distracts you.
+ MISS: The strike pierces your hide deeply; you take Harm 3 and fall to your knees gasping.
+
+6) Understand the Curse (NARRATIVE +WIS)
+When you examine a cursed item, transfigured creature, or enchanted mirror, roll+WIS.
+ WIN: You recognise the exact magic at work and learn what might break it.
+ HIT: You understand the curse but must confront a painful memory of your own transformation; take Harm 1 to your spirit.
+ MISS: The curse's residual magic lashes out, deepening your bestial affliction temporarily; your claws grow longer and harder to control.
+

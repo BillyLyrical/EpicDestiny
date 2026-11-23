@@ -1,0 +1,38 @@
+[II] GrittyLow Fantasy / Bandit | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Rebellion) Weapon(Light) Armour(None) Mobility(Ridden) Kit(Subterfuge)
+
+A mounted highwayman who lives by ambush, speed, and the terror of being caught. You control encounters through positioning and fear rather than brute force, striking from concealment and vanishing before consequences arrive. Bound by your own code yet forever a fugitive, you balance the freedom of the open road against obligations to your crew and those few you protect. Your horse is your lifeline; without it, you are merely another desperate runner on foot.
+
+1) Hold Up the Road (Social +CHA)
+When you stop travelers and demand their valuables at pistol-point or by reputation alone, roll+CHA.
+ WIN: They hand over everything they carry. Choose one: they reveal who hired them to travel this route; they swear never to report you; you take a hostage for later leverage.
+ HIT: They comply but choose one: they keep their most valuable item hidden; a witness escapes to raise the alarm; they recognise your face and will identify you.
+ MISS: One of them draws a weapon or shouts for help. You must fight, flee, or let them go empty-handed.
+
+2) Strike from the Shadows (Combat +DEX)
+When you attack an unaware target from concealment - roadside ditch, dark alley, roof ledge - roll+DEX.
+ WIN: Deal Harm 3 to your target. Choose one: they drop everything they carry; they are stunned and cannot act next round; you vanish before anyone sees your face.
+ HIT: Deal Harm 2 but choose one: your target sees your face clearly; another person nearby notices the attack; you must finish them off or leave a living witness.
+ MISS: Your target was expecting an ambush. They deal Harm 1 to you and take defensive position.
+
+3) Ride Until It Breaks (Exploration +CON)
+When you push your horse beyond normal endurance - fleeing pursuers, racing against time, or chasing quarry across rough terrain - roll+CON.
+ WIN: You reach your destination first or lose all pursuit. Choose one: arrive with time to spare; leave no tracks behind; your horse remains fresh for another ride.
+ HIT: You get there but choose one: your horse collapses exhausted and needs a day's rest; you arrive visible and noisy, drawing attention; you've taken a wrong turn and must backtrack.
+ MISS: Your horse gives out completely or stumbles into trouble. You are on foot with pursuers closing in.
+
+4) The Desperado's Code (Thematic)
+You may make one active deal at any time - a promise to spare someone, return something stolen, or honour an agreement with a rival gang. When you honour such a deal, gain the leverage of their gratitude and word spreads that you keep your word. When you break it, they gain proof of your betrayal and will use it against you publicly. You cannot make another deal until the current one is resolved either way.
+
+5) Vanish into the Dust (Stealth +WIS)
+When you evade pursuit by switching trails, backtracking, or using terrain to disappear - roll+WIS.
+ WIN: You lose them completely and know where they will search next. Choose one: leave a false trail leading elsewhere; find concealed shelter for the night; identify their leader's weakness.
+ HIT: You shake them temporarily but choose one: they will regroup and try again within hours; you've lost your own bearings in unfamiliar territory; you left behind something that identifies you.
+ MISS: They corner you or you lead them to someone you meant to protect.
+
+6) Highway King's Gambit (Risk +CHA)
+When you command a major heist - robbing a noble's caravan, raiding a treasury, or ambushing an armed escort with your crew - roll+CHA.
+ WIN: You take the entire haul and escape cleanly. Your legend grows; word reaches even distant towns. Choose one: secure a massive fortune; eliminate a rival gang in the process; gain a powerful new ally among those you spared.
+ HIT: You get part of the haul but choose one: some of your crew is captured or killed; witnesses will identify you to authorities; the target was bait and real enemies now hunt you.
+ MISS: The heist collapses into disaster - betrayal, overwhelming force, or a trap springs shut on your entire crew.
+

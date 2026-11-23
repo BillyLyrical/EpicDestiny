@@ -1,0 +1,41 @@
+[I] Action / Chinese | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(Light) Kit(Subterfuge)
+
+You are a master of patience - the chess player in a world of checkers. You play the long game, always thinking three moves ahead, and never show your hand until it is too late. Inscrutable, efficient, and lethally precise, you view others as pieces on a board: useful, predictable, or obstacles to be worked around. Your calm efficiency masks intense calculation; you appear passive while orchestrating everything behind the scenes. The tragedy? Sometimes patience becomes paralysis, and your thousand-year plan overthinks a simple problem.
+
+1) The Patient Whisper (Social +CHA)
+When you speak softly to someone who knows your reputation, making a threat or promise that carries weight because of what they know you are capable of, roll+CHA.
+ WIN: They listen and choose 2: comply with your request, reveal information they were hiding, become an asset for future use, or back down from their current position.
+ HIT: They listen but test you - choose 1: they comply but demand proof later, they reveal partial information only, or they agree while planning to betray you.
+ MISS: Your whisper falls flat - they mock you openly and gain leverage over your reputation; the GM gives them a concrete advantage against you.
+
+2) The Dragon's Shadow (Stealth +DEX)
+When you move through an area silently and patiently, waiting for the perfect moment to pass unseen or strike, roll+DEX.
+ WIN: You are invisible - gain access to any location in the area and position yourself anywhere without being detected; leave no trace of your passage.
+ HIT: You are nearly invisible but there is a tell - choose 1: someone notices a reflection or sound but is unsure what it is, you must move slower than planned, or you leave one small trace behind.
+ MISS: Your silence breaks - you are spotted by a guard who raises the alarm; everyone in the area becomes alert and armed, forcing you to fight or flee immediately.
+
+3) Efficiency of Motion (Combat +STR)
+When you strike with perfect economy - no wasted motion, no hesitation, targeting the exact weak point you have identified - roll+STR.
+ WIN: Your strike is devastating - choose 2: deal Harm 3 to your target, disarm them completely, cripple their ability to fight further, or leave them questioning what just happened.
+ HIT: The strike lands but you overextend - choose 1: deal Harm 2 but take Harm 1 yourself, disarm them but lose your footing, or wound them but reveal a weakness in your technique.
+ MISS: Your efficiency fails - they have seen this before and counter it; your opponent inflicts Harm 2 on you and gains the initiative for their next attack.
+
+4) The Art of War (Exploration +INT)
+When you study a battlefield, security system, or opponent long enough to find their fundamental weakness, roll+INT.
+ WIN: You understand them completely - gain 2 Clues about their vulnerabilities and the GM must honour your analysis as accurate for this encounter; you can act on it immediately.
+ HIT: You understand most of it but there is a variable you missed - gain 1 Clue about their weakness but the GM reveals one element you did not account for that complicates things.
+ MISS: Your analysis is incomplete or outdated - the system has changed since you last studied it; the GM reveals a new threat or complication your study failed to predict.
+
+5) Backup Plan (Narrative +WIS)
+When you reveal that you had an alternative plan all along - a secondary exit, hidden asset, or fallback position prepared in advance - roll+WIS.
+ WIN: The backup plan works perfectly - choose 2: escape the current situation entirely, secure your primary objective despite setbacks, avoid casualties among your allies, or gain access to a new resource you prepared for this moment.
+ HIT: The backup plan works but at a cost - choose 1: you escape but lose valuable gear or information, you secure the objective but leave a trace that will be followed later, or you survive but burn a bridge with someone important.
+ MISS: Your backup plan is compromised - it was always a trap set for you; the GM reveals how your preparation was anticipated and gives your enemies a concrete advantage from it.
+
+6) The Thousand-Year Plan (Narrative +CHA)
+When you reveal that this entire situation - the mission, conflict, or betrayal - has been part of your design all along, roll+CHA.
+ WIN: Your long game comes to fruition - choose 2: achieve your ultimate objective for this arc, secure lasting advantage for yourself or your organisation, gain a powerful ally who now owes you, or fundamentally change how the opposition operates going forward.
+ HIT: Your plan works but reveals too much - choose 1: you achieve your goal but make a lasting enemy who now knows your methods, you succeed but become the target of widespread attention, or you win this round but expose your hand for future conflicts.
+ MISS: Your grand design has a fatal flaw - the GM reveals a variable you could not have predicted that undermines everything; you lose your primary advantage and must start over from scratch.
+

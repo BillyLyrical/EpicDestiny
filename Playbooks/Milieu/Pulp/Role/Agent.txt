@@ -1,0 +1,41 @@
+[III] Pulp / Agent | Heart: 3
+Signature: Looks(Polished) Background(Elite) Drive(Duty) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Technical)
+
+A disciplined federal operative who believes order can be imposed on chaos through procedure, evidence, and the unyielding authority of the law. You carry a badge that opens doors and closes careers, but you know it is only as powerful as the people behind you - and they are not always watching. Your trenchcoat hides both your weapon and your doubts; your spectacles obscure the fact that sometimes the book is wrong.
+
+1) Forensic Reconstruction (Exploration +INT)
+When you examine a crime scene or physical evidence for traces of what happened, roll+INT.
+ WIN: You reconstruct the sequence. Ask two questions about weapons used, number of people present, direction of flight, or timing.
+ HIT: You learn one thing but discover an unsettling detail - fresh footprints heading toward your position, or evidence someone else is already investigating.
+ MISS: You contaminate the scene or misread a crucial detail; the GM reveals how your error will cost you later.
+
+2) Tactical Breaching (Combat +STR)
+When you force entry into a barricaded location with explosive or kinetic force, roll+STR.
+ WIN: You crash through cleanly. Choose two: catch defenders by surprise, create cover for allies, secure an immediate objective, disarm a guard.
+ HIT: You breach but choose one: take Harm 1 from defensive fire, your weapon jams temporarily, you are isolated from your squad.
+ MISS: The breach fails catastrophically - you are pinned in the doorway under concentrated fire (Harm 2) and must withdraw or fight at severe disadvantage.
+
+3) Federal Interrogation (Social +CHA)
+When you grill a suspect using official authority, documented facts, or psychological pressure, roll+CHA.
+ WIN: They break. Choose one: reveal an accomplice's location, confess to a key crime, hand over a crucial physical lead.
+ HIT: They talk but bargain - choose one: demand official immunity, give only partial truth, alert an ally before finishing.
+ MISS: They play you for a fool by feeding you information your own superiors already know; the GM reveals what they are really hiding.
+
+4) Wiretap & Surveillance (Stealth +DEX)
+When you set up listening posts, tap phone lines, or tail suspects through crowded streets, roll+DEX.
+ WIN: You remain undetected and gather vital intelligence. The GM tells you one crucial piece of information the target is keeping secret.
+ HIT: You get the info but choose one: your gear is damaged, the suspect realises someone is watching, you lose physical sight of them.
+ MISS: You are spotted or caught red-handed; the GM describes how the target exploits this discovery immediately.
+
+5) Raid Command (Narrative +CHA)
+When you call in federal agents, local police cordons, or armed marshals to lock down an area, roll+CHA.
+ WIN: Total containment. Choose two: block all escape routes, secure heavy firepower, compel suspects to surrender without shots fired.
+ HIT: The cordon holds but choose one: local law demands command control, civilian panic breaks out, a key suspect slips through.
+ MISS: The raid goes wrong or your clearance is revoked; the GM reveals which authority figure betrayed you and why.
+
+6) National Asset Bureaucracy (Narrative +INT)
+When you mobilise high-level federal assets - armoured transports, military requisitions, national wire networks - roll+INT.
+ WIN: You command national-scale assets. Choose three from: seize heavy military equipment, issue a nationwide federal warrant, override any local authority completely, deploy armoured transport for your team, tap into secure government communications.
+ HIT: Assets arrive but choose one: political rival monitors you, budget constraints cut resources, deployment draws press scrutiny.
+ MISS: Your authorisation is suspended by a compromised superior; the GM reveals who and what they want from you.
+

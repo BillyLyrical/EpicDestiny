@@ -1,0 +1,38 @@
+[I] Baroque Punk / Brighella | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Kit(Subterfuge)
+
+A humble valet with the soul of a prince and the methods of a rat. Brighella schemes from behind pantry doors, turning every slight into leverage and every gathering into an opportunity for manipulation. His grand ambitions are expressed through petty means - poisoning wine, slipping drops, greasing doorknobs - yet his capacity for spite knows no bounds. He craves recognition while hiding in plain sight, building empires of influence one whispered suggestion at a time, always just out of reach of the spotlight he secretly yearns for.
+
+1) Whispers in the Pantry (Social +CHA)
+When you subtly manipulate a noble, master, or official into doing your bidding while pretending to serve them, roll+CHA.
+ WIN: They eagerly follow your suggestion, convinced it was their own brilliant idea. You gain a Clue about their private plans.
+ HIT: They take your advice but choose 1: demand you oversee execution personally; express slight suspicion and watch you closely; the action harms an ally they value.
+ MISS: They catch the manipulative edge in your voice, realise you're playing them, and dismiss you with cold contempt that spreads through the room like sour milk.
+
+2) Slipped Drops (Crafting +INT)
+When you prepare a subtle narcotic, paralytic, or truth-serum from common herbs and alchemical dregs, roll+INT.
+ WIN: You craft a dose of pure, undetectable poison or drug. Choose its precise effect: sleep, sickness, intense truthfulness, or temporary blindness.
+ HIT: You craft the dose but choose 1: it takes several minutes to kick in; it leaves an unusual bitter taste that draws attention; you exhaust your rare supply of reagents.
+ MISS: The brew is flawed and toxic, accidentally fuming up and affecting you with Harm 1 or blinding an innocent bystander who now glares at you accusingly.
+
+3) Stiletto in the Ribs (Stealth +DEX)
+When you strike at an unsuspecting or distracted foe from behind with a light blade or sap, roll+DEX.
+ WIN: Deal Harm 2 and choose 1: render them completely silent; slip their pouch or key off their belt; knock them unconscious immediately.
+ HIT: Deal Harm 1 but choose 1: your blade gets stuck in their garments, requiring awkward tugging; they let out a sharp cry before falling; a nearby guard hears the scuffle and turns.
+ MISS: Your strike glides off armour or misses entirely, turning the target around to face you with weapon drawn and a look of genuine surprise at such audacity from someone so small.
+
+4) Tavern Master's Eye (Exploration)
+You always perceive the true social hierarchy in any gathering, seeing who actually commands respect and who merely pretends. When you act on this knowledge to approach, flatter, or undermine someone, you know exactly what will work - no roll needed. However, your insights are limited to social dynamics; you cannot see hidden weapons, traps, or magical effects through this ability alone.
+
+5) Scapegoat's Trap (Risk +INT)
+When a crime, theft, or sabotage is discovered and you attempt to frame a rival, enemy, or innocent fool, roll+INT.
+ WIN: The authorities or aggrieved party are completely convinced. The target is immediately blamed and seized without further investigation.
+ HIT: The frame-job holds for now but choose 1: planted evidence is sloppy and could be traced back to you later; an ally is implicated as an accomplice; the scapegoat vows blood vengeance with genuine conviction.
+ MISS: Your attempt to plant evidence is exposed in the moment, revealing your hand to everyone present including those who would have remained neutral had they not seen such petty treachery.
+
+6) Spiteful Retaliation (Thematic +CON)
+When you endure a public insult, strike, or humiliation without flinching, storing up your spite to ruin the offender later, roll+CON.
+ WIN: Note this person's name and one private weakness. When you next act specifically to sabotage or destroy them within three scenes, deal Harm 2 to their standing, possessions, or body - your choice.
+ HIT: You store the spite but must suffer a physical bruise (Harm 1) or public embarrassment right now that makes your next social interaction awkward and uncomfortable for everyone involved.
+ MISS: Your bitter resentment leaks out visibly in your expression, prompting the aggressor to escalate their violence against you on the spot with Harm 2 delivered personally and with relish.
+

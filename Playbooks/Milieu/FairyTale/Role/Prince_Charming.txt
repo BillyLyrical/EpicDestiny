@@ -1,0 +1,41 @@
+[II] FairyTale / Prince Charming | Heart: 3
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Influence)
+
+A dashing royal swashbuckler who glides through danger with a flashing blade and blinding smile, driven by an unshakeable belief that victory and romance are his birthright. His polished velvet doublet never sees mud, his rapier gleams like captured sunlight, yet beneath the grand airs lies genuine courage - or so he hopes when the curtain falls and the audience stops applauding.
+
+1) Flashing Steel (COMBAT +DEX)
+When you engage a foe in a dazzling duel of rapiers and footwork, roll+DEX.
+ WIN: You deal Harm 2, force them back two paces, and disarm them or knock their weapon aside.
+ HIT: You deal Harm 1, but choose one: you overextend and lose your footing, or the foe scratches your fine clothes with a glancing blow.
+ MISS: Your flashy footwork betrays you; the foe lands a solid strike for Harm 2 and gains the upper hand in the exchange.
+
+2) Blinding Smile (SOCIAL +CHA)
+When you flash a dazzling grin or offer a grand flourish to disarm tension or win over a courtly guard, roll+CHA.
+ WIN: The target is completely charmed; they grant your immediate request or look the other way as you wish.
+ HIT: They are charmed but choose one: they demand a token of your affection in return, or their superior notices and grows suspicious.
+ MISS: Your charm comes off as arrogant and insincere; the target turns cold and hostile, alerting those nearby to your presence.
+
+3) Royal Decree (EXPLORATION +WIS)
+When you analyze a courtly situation, noble hall, or royal guard patrol to find the proper protocol or hidden leverage, roll+WIS.
+ WIN: You learn the exact power dynamic in the room and who holds true authority; gain one Clue about their vulnerabilities.
+ HIT: You understand the power dynamic, but acting on it requires you to publicly align with a faction you dislike.
+ MISS: You misread courtly etiquette, making a severe faux pas that offends the local lord and draws hostile attention.
+
+4) Daring Rescue (RISK +STR)
+When you hurl yourself between danger and an ally or innocent to sweep them out of harm's way, roll+STR.
+ WIN: You carry them to safety, absorbing any residual blow with your sturdy armour; they take no Harm.
+ HIT: You save them but choose one: you take the full brunt of the incoming attack for Harm 2 yourself, or your mount gets spooked and flees.
+ MISS: You both get caught in the hazard; you each take Harm 1 and find yourselves in a worse position than before.
+
+5) Fairytale Entrance (NARRATIVE +CHA)
+When you burst into a room, court, or battlefield at the most dramatic moment possible, roll+CHA.
+ WIN: Everyone stops in shock; allies rally with renewed confidence while foes hesitate, stunned for one round as you take centre stage.
+ HIT: You make a stunning entrance but choose one: you draw the immediate, undivided hostility of the primary villain, or you leave your rear guard exposed.
+ MISS: Your grand entrance goes horribly wrong - you trip over your cape or burst into the wrong room, causing confusion and laughter.
+
+6) The Fated Kiss (RECOVERY +WIS)
+When you bestow a kiss of devotion or whisper words of absolute belief to a fallen or spellbound companion, roll+WIS.
+ WIN: The target revives instantly; all their Harm is healed and sleep, charm, or fear effects vanish from them.
+ HIT: The target revives and breaks the spell, but the magic drains your own stamina; you feel weary until you rest.
+ MISS: The magic fails to awaken them, and the lingering curse surges through your own heart; you take Harm 1 and feel its chill.
+

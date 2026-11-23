@@ -1,0 +1,42 @@
+[I] Basic Fantasy / Cleric | Heart: 3
+Caster: III Divine (Holy, Restoration, Banishing)
+Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Heavy) Armour(Heavy) Mobility(Foot) Kit(Medical, Esoteric)
+
+A stalwart holy warrior clad in heavy armour who smites dungeon evils, repels the undead with a silver symbol, and channels divine miracles to mend the faithful. You channel divine power through prayer and ritual; during rests you may invoke minor miracles like holy light or purified water without rolling. Your faith is tested by every horror in the dark, but your steel and sanctity hold firm against the creeping decay of evil.
+
+1) Turn Undead (Magic +WIS)
+When you hold high your holy symbol and channel divine light to repel undead abominations, roll+WIS.
+ WIN: The holy light blazes forth. All mundane undead flee or cower in terror for the rest of the scene.
+ HIT: The undead are held at bay but choose one: they draw their full malice upon you alone, a powerful undead foe resists and singles you out, or your symbol cracks from the strain.
+ MISS: The divine power flickers out. The nearest undead surges forward and strikes you for Harm 2.
+
+2) Smite Evil (Combat +STR)
+When you strike a foe with your weapon, calling down holy wrath, roll+STR.
+ WIN: Deal Harm 3 to the target. Choose one: drive them back three paces, shatter their shield or armour, or force them to target only you for this exchange.
+ HIT: Deal Harm 2 to the target but choose one: your guard opens to a counter-strike, your weapon rings loudly alerting nearby enemies, or you take Harm 1 recoil.
+ MISS: Your blow glances harmlessly off their hide and they strike back for Harm 2.
+
+3) Lay on Hands (Recovery +CON)
+When you channel holy energy to mend a comrade's wounds, roll+CON.
+ WIN: Your touch heals them of all current Harm or clears one physical debuff. You take no strain.
+ HIT: You heal them of up to Harm 2 but choose one: you absorb part of their pain and take Harm 1, the healing light draws unwanted attention, or your hands shake from exhaustion.
+ MISS: The miracle fails to take root and the strain weakens you. Take Harm 1 and they remain wounded.
+
+4) Divine Sanctuary (Risk +DEX)
+When you throw yourself between an ally and an incoming deadly blow to interpose your shield, roll+DEX.
+ WIN: You completely absorb or deflect the attack for your ally. They take no Harm from it.
+ HIT: You deflect the blow away from your ally but choose one: your shield arm goes numb and you drop your weapon, you lose your footing and stumble back three paces, or your armour takes a deep gouge.
+ MISS: You fail to block in time. Both you and your ally are caught in the strike for Harm 2 each.
+
+5) Righteous Rebuke (Social +CHA)
+When you invoke your deity's holy name to command a villain, corrupt guard, or coward to halt or repent, roll+CHA.
+ WIN: They are struck with spiritual awe or fear. Choose one: they freeze in place, drop their weapons and kneel, or answer one question truthfully.
+ HIT: They pause in hesitation but choose one: they demand proof of divine authority before yielding, their lieutenants press on regardless, or they target you with furious hatred.
+ MISS: They mock your faith openly and harden their heart against you. Their allies gain confidence to attack.
+
+6) Read Holy Omens (Exploration +INT)
+When you examine ancient religious carvings, sacred relics, or pray for guidance regarding a location's history, roll+INT.
+ WIN: You discern two facts about the site's holy or unholy nature, hidden consecrated vaults, or weaknesses of its dark inhabitants. Gain one Clue to act on this knowledge.
+ HIT: You learn one fact but choose one: the knowledge comes with a grim warning you cannot ignore, the divine vision momentarily dazzles your eyes, or dark spirits notice your scrying and stir.
+ MISS: You misread the omen. The dark spirits you disturbed coalesce into a shadow horror that emerges from the walls and attacks your party.
+

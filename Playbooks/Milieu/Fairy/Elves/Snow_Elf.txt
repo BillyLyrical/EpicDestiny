@@ -1,0 +1,39 @@
+[II] Fairy / Snow Elf | Heart: 2
+Caster: III: Primal (Elemental)
+Signature: Looks(Exotic) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+Pale, frost-rimmed recluses from the frozen peaks of the Feywild who sculpt ice into tools and weapons. They crave solitude yet long for warmth they cannot touch; their art is beautiful but ephemeral, melting back to water as all things made by their hands must eventually do.
+
+1) Permafrost Sight (Exploration +WIS)
+When you peer into a frozen landscape or blizzard, roll+WIS.
+ WIN: You perceive all hidden things within sight of the frost - tracks, burrows, concealed creatures, and buried objects. The GM tells you what you find.
+ HIT: You see through it for a short distance but are cold-blinded after; your eyes water as ice crystals sting them.
+ MISS: You see something that isn't there; the GM describes a phantom threat that draws your attention while real danger approaches unnoticed.
+
+2) Whiteout Stride (Stealth +DEX)
+When you move through snow or ice to avoid notice, roll+DEX.
+ WIN: You are unseen and leave no tracks. The snow accepts your weight without complaint.
+ HIT: You are unseen but leave a trail of frost-crystals that can be tracked by those who know what to look for.
+ MISS: You stumble into a frozen hazard - thin ice cracks or a hidden crevasse opens - and take Harm 1 as you scramble free.
+
+3) Frost-Bitten Veil (Social +CHA)
+When you project an aura of chilling indifference to manipulate or intimidate, roll+CHA.
+ WIN: The target is shaken into stillness; they cannot act aggressively for the rest of the scene without first addressing your presence.
+ HIT: They are unsettled but can still act; their next attempt against you falters as hesitation creeps in.
+ MISS: Your coldness reads as fragility or desperation; the target gains confidence and presses harder, gaining leverage over you.
+
+4) Glacier's Sculptor (Crafting +INT)
+When you shape ice into a tool or weapon, roll+INT.
+ WIN: You create a functional object - blade, shield, key, trap mechanism - that holds its form for an hour and performs reliably under pressure.
+ HIT: The object is fragile; it works but breaks after one use, shattering into harmless shards.
+ MISS: The sculpture shatters instantly as you shape it, sending sharp fragments flying; you take Harm 1 from the debris.
+
+5) Freeze the Blood (Combat +CON)
+When you touch a living creature with your ice-cold hand in combat, roll+CON.
+ WIN: Their blood slows to slush; they are paralyzed for a moment and take Harm 2 as frost spreads through their veins.
+ HIT: They are slowed and stiffened, taking Harm 1, but can still struggle against the creeping cold.
+ MISS: The target's blood boils in reaction to your touch; you take Harm 1 as your hand thaws painfully from the sudden heat.
+
+6) Cold Adaptation (Thematic)
+When you stand in deep cold or absorb an ice-based attack, your body adapts. For the rest of the scene, choose one: you leave no tracks in snow, your breath doesn't fog so enemies cannot spot you by sight alone, or you can see through thin layers of ice as if they were glass.
+

@@ -1,0 +1,41 @@
+[I] Two of Cups | Heart: 2
+Signature: Looks(Striking) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Two of Cups is a seeker of sacred bonds who believes true power lies not in solitary strength but in mirrored vulnerability shared between souls. They read people through lingering eye contact, forge alliances through carefully proposed pacts, and confess deep truths to draw out reciprocal secrets. Their greatest strength - linking spirits with a bonded partner to share burdens and act as one - is also their fatal flaw: they cannot exist alone, and those who understand this can exploit the bond itself. They pursue soul-twins with devotional intensity, protecting partners in battle through unbreakable vows while risking everything on perfect synchronicity that may shatter into discord. The comedy lies in their grand romantic posturing; the tragedy in how easily sacred bonds become chains of codependency or weapons wielded by those they trust most.
+
+1) Eye Contact (Social +WIS)
+When you lock eyes with someone for a moment too long, roll+WIS.
+ WIN: You read their current mood and one hidden desire; choose 1: use it to charm them into compliance, use it to threaten them quietly, keep it as leverage for later.
+ HIT: You read their mood but they notice you staring; choose 1: they become wary of your intentions, they become intrigued by your attention, they look away first and hide something.
+ MISS: They see your vulnerability in return; choose 1: they exploit it against you later, they pity you and treat you as weaker, they share what they saw with others nearby.
+
+2) Shared Secret (Narrative +WIS)
+When you confess a deep personal truth to another person, roll+WIS.
+ WIN: They share a secret of equal weight in return; the bond between you solidifies and you both know something no one else does.
+ HIT: They keep your secret but offer nothing back; choose 1: the silence between you grows heavy with unspoken meaning, they feel burdened by your trust, they sense manipulation and grow distant.
+ MISS: They use your secret as leverage later; choose 1: they blackmail you when it suits them, they weaponise it in a public argument, they tell everyone within earshot.
+
+3) Harmonious Pact (Social +CHA)
+When you propose a temporary alliance of mutual benefit to someone, roll+CHA.
+ WIN: They agree and provide specific aid or resources immediately; choose 1: they expect future reciprocity from you, they bond with you personally beyond the deal, they reveal a weakness they need covered.
+ HIT: They agree but demand a price upfront; choose 1: they want a personal favour owed to them, they want sensitive information handed over now, they want a tangible sacrifice made visible.
+ MISS: They refuse, feeling manipulated by your proposal; choose 1: they warn others of your methods openly, they become actively hostile toward you and yours, they report you to an authority figure present.
+
+4) Soul Alignment (Recovery +CON)
+When you link spirits with a bonded partner to share burdens, roll+CON.
+ WIN: You split any Harm taken between you and the partner equally for the scene; neither falls while both stand together.
+ HIT: You take more Harm than them due to your stronger constitution; choose 1: they feel guilty watching you absorb the pain, you feel resentment building beneath the surface, the bond weakens slightly from the imbalance.
+ MISS: The link snaps violently under strain; choose 1: both of you are stunned and vulnerable for a moment, one of you takes Harm 2 from the backlash, the bond between you is severed entirely.
+
+5) Unbreakable Vow (Combat +STR)
+When you swear to protect a bonded partner in the heat of battle, roll+STR.
+ WIN: You ignore the next hit meant for them and take it yourself; they remain unharmed while you bear the blow.
+ HIT: They are protected but you are exhausted from the effort; choose 1: you are winded and slow to react next, you are injured by the strain of holding the vow, you are emotionally drained and distant afterward.
+ MISS: The vow fails under pressure; choose 1: you are incapacitated trying to make it work, the partner takes Harm 1 despite your effort, the broken vow shatters trust between you both.
+
+6) Two Voices as One (Performance +INT)
+When you and a bonded partner act in perfect synchronicity, roll+INT.
+ WIN: You both perform one powerful combined action that neither could achieve alone; choose 1: you strike as one coordinated force, you speak with unified authority that commands attention, you think through the problem together instantly.
+ HIT: The coordination is imperfect but still effective; choose 1: you are both exhausted from forcing the synchronicity, one of you stumbles and breaks rhythm briefly, the effect is diminished but still present.
+ MISS: Your actions clash instead of harmonising; choose 1: you harm each other in the confusion, you expose a shared weakness to observers, the attempted synchronicity shatters into discord.
+

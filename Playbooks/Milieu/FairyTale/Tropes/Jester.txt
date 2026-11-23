@@ -1,0 +1,41 @@
+[I] FairyTale / Jester | Heart: 2
+Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A motley-clad trickster wearing bells and greasepaint, hiding a dangerous vanity and dark inner voice behind cartwheels, puns, and biting satire. They see through every noble's facade and every king's bare pretension, using fast talk, sharp riddles, and subtle shadow-play to turn a court or battlefield upside down. The jester who mocks others' vanity is consumed by their own, and the comedy always borders on cruelty.
+
+1) The King Is Naked (Social +CHA)
+When you drop a sharp pun, biting riddle, or mocking joke to expose a powerful foe's hidden flaw: roll+CHA.
+ WIN: The target loses composure, drops their guard, and reveals one secret or weakness to the party.
+ HIT: The joke lands but choose 1: the target directs murderous wrath solely at you, or their guards seize you immediately.
+ MISS: Your joke strikes too close to a dark truth; the target's icy fury catches your party off-guard and they take Harm 1 from shock.
+
+2) Tumbler's Feint (Combat +DEX)
+When you somersault, leap, and strike with a hidden stiletto or juggling dagger: roll+DEX.
+ WIN: You deal Harm 2 to the target and trip them flat on their face.
+ HIT: You deal Harm 1 but choose 1: your jester's cap gets snagged leaving you off-balance, or you drop one weapon.
+ MISS: Your leap miscalculates; you land at the enemy's feet and they deal Harm 2 to you.
+
+3) Mirror of Vanity (Risk +INT)
+When you use a polished mirror or shadow-play to tempt an enemy's vanity or greed: roll+INT.
+ WIN: The target is hypnotised by visions of their own desire, helpless for a scene; gain one Clue about them.
+ HIT: The trick works but choose 1: the dark shadow whispers a cold temptation into your mind (-1 on your next move), or the mirror cracks.
+ MISS: The temptation backfires, feeding your own vanity; you become spellbound and take Harm 1.
+
+4) Smoke & Bells (Stealth +DEX)
+When you toss smoke-pellets, ring your bells, and use fast talk to slip out of a tight spot: roll+DEX.
+ WIN: You and companions vanish into the smoke, leaving enemies striking at shadows; gain one Clue about their disposition.
+ HIT: You slip away but choose 1: you leave behind your pouch of smoke-pellets, or one ally gets separated in the haze.
+ MISS: The smoke clears too quickly; you are cornered and surrounded by hostile foes who deal Harm 1 to you.
+
+5) Laughter as Medicine (Recovery +WIS)
+When you share a ridiculous tale, clever riddle, or clumsy trick to lift a companion's spirits: roll+WIS.
+ WIN: The target recovers one Heart and clears all fear, despair, or mind-affecting magic.
+ HIT: The target recovers one Heart but choose 1: your joke stings too close to home (-1 on their next social move), or you draw unwanted attention.
+ MISS: Your humour rings hollow, deepening the gloom; the target takes Harm 1 from despair.
+
+6) Read the Motley (Exploration +CHA)
+When you study a room, crowd, or noble court to spot who is lying, terrified, or hiding dark magic: roll+CHA.
+ WIN: The GM answers two questions about hidden motives, secret traps, or vanity-driven weaknesses; gain one Clue.
+ HIT: The GM answers one question but reading the room reveals a dark secret about yourself you wished to stay hidden.
+ MISS: You misread the crowd completely, walking straight into a trap masked as a grand feast; take Harm 1.
+

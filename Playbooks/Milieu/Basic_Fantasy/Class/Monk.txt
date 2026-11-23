@@ -1,0 +1,38 @@
+[I] Basic Fantasy / Monk | Heart: 2
+Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Combat)
+
+A disciplined martial artist who fights unarmed, channeling inner focus through fluid movement and precise strikes. You seek mastery over body and mind, proving that true strength comes from within rather than forged steel. Your calm demeanour masks fierce determination, and you habitually guide others toward discipline while chafing at their reliance on weapons and heavy plate.
+
+1) Iron Fist (Combat +STR)
+When you strike an enemy with an unarmed blow or quarterstaff, roll+STR.
+ WIN: Deal Harm 2 and choose 1: shatter their guard, knock them off balance, or push them back a yard.
+ HIT: Deal Harm 1 and choose 1: you overextend and take a counter-strike (Harm 1), your footing slips, or your attack leaves you pinned in melee.
+ MISS: Your blow glances off, leaving your stance broken. They strike first next exchange.
+
+2) Whirling Deflection (Combat +DEX)
+When you dodge, parry, or redirect an incoming physical or missile attack, roll+DEX.
+ WIN: You completely evade the attack and choose 1: catch a missile weapon, redirect the strike into an adjacent foe, or reposition behind your attacker.
+ HIT: You dodge the worst of it but choose 1: take Harm 1, lose your footing, or drop an item you carry.
+ MISS: You misjudge the timing and take the full force (Harm 2). Your stance is broken.
+
+3) Still Mind (Recovery +CON)
+When you pause to centre your breath and purge toxins or fear, roll+CON.
+ WIN: Recover from Harm 1, purge one poison or fear debuff, and gain composure for the next exchange.
+ HIT: Recover from Harm 1 but choose 1: it takes extra time while danger approaches, you expend vitality (take Harm 1 on your next physical move), or draw unwanted attention.
+ MISS: Internal doubts overwhelm your meditation. You remain shaken and take Harm 1 from lingering venom or panic.
+
+4) Flow Like Water (Exploration +DEX)
+When you run across walls, leap vast gaps, or scale steep surfaces without ropes, roll+DEX.
+ WIN: Cross the obstacle effortlessly and silently. Land in a position of advantage for your next action.
+ HIT: Clear the obstacle but choose 1: land awkwardly (take Harm 1), drop a piece of gear, or alert a nearby sentry with a loose stone.
+ MISS: Lose your footing and fall. Take Harm 2 from the impact.
+
+5) Pressure Point (Risk +INT)
+When you target a specific nerve cluster or vital point on an enemy in melee, roll+INT.
+ WIN: Deal Harm 1 and choose 2: paralyse a limb or sense; they cannot use a special ability for one exchange; disarm them completely.
+ HIT: Deal Harm 1 but choose only 1 option above, and the target retaliates with a forceful counter-strike (Harm 1).
+ MISS: You miss the vital strike, leaving your hand exposed. They grab your wrist and deal Harm 2.
+
+6) Empty Hand Stance (Thematic)
+When you face armed or armoured opponents while completely unarmed and unarmoured, you read their telegraphing movements. They must announce their attack before making it, giving you the chance to dodge or counter first in any exchange where they initiate combat against you.
+

@@ -1,0 +1,38 @@
+[I] Baroque Punk / Lost Pilgrim | Heart: 2
+Signature: Looks(Ragged) Background(Clerical) Drive(Protection) Weapon(Light) Armour(None) Mobility(Foot) Kit(Survival)
+
+A sole teenage survivor of the Children's Crusade who channels the cold grief of lost companions into protection for their chosen family. Hollow-eyed and barefoot, they carry the weight of alpine frost and phantom whispers - a living memorial that both comforts the grieving and unnerves the powerful.
+
+1) Absorb the Frost (Recovery +CON)
+When an adjacent companion would suffer morale collapse, terror, or mental trauma, roll+CON.
+ WIN: You take their fear onto yourself without flinching. They act steady and gain a Clue about what truly frightens them.
+ HIT: You absorb the terror, but it chills your flesh - you suffer Harm 1 or your breath turns to visible frost, alerting nearby foes.
+ MISS: The trauma overpowers you both; they flee in panic while you stagger back with Harm 2 and numb fingers for the scene.
+
+2) Phantom Footsteps (Exploration)
+When you search an area for hidden paths or escape routes through cold terrain, spectral footprints of lost child-crusaders light up the ground ahead of you. You always find at least one safe route or hidden feature, but phantom whispers may draw attention from nearby threats.
+
+3) Cold Comfort (Social)
+When you speak quietly to a traumatised person to build trust, choose one approach:
+- Share your grief; they offer sanctuary or shelter for your family.
+- Speak of the march; they reveal a secret fear of their patron.
+- Sing the hymn; they pledge help but demand a costly promise.
+
+4) Alpine Veil (Stealth +DEX)
+When you slip past guards or pursuers under cover of cold mist or shadows, roll+DEX.
+ WIN: A sudden alpine draft dampens torches and muffles your steps. You pass unnoticed and leave a trail of cold air that confuses pursuers for the scene.
+ HIT: You slip through, but leave behind frosted footprints or a dropped relic that guards will find after you pass.
+ MISS: The mist vanishes suddenly; you're exposed in open view with Harm 1 from torchlight or arrows.
+
+5) Martyr's Bulwark (Risk +CON)
+When you throw your body between a companion and an incoming attack or hazard, roll+CON.
+ WIN: You absorb the blow completely. Your companion gains a Clue about the attacker's weakness and acts without fear for the scene.
+ HIT: You block the threat but take full damage yourself - Harm 2 or your clothing/weapon is ruined.
+ MISS: You miss your window; both you and your companion take the hit (Harm 2 each) and you're knocked prone.
+
+6) Echoes of the March (Narrative +WIS)
+When you invoke the memories of lost children in a place of Church power or historical oppression, roll+WIS.
+ WIN: The environment reshapes around their memory. Choose 2: an official is struck with paralysing remorse; an ancient doorway unseals itself; an Inquisitor's relic temporarily loses its power.
+ HIT: Choose 1 option above, but the effort drains you - a freezing chill settles over everyone present for the scene.
+ MISS: The oppressive authority crushes the spirits; your voice cracks and an Inquisitor or priest marks you as a heretic agitator.
+

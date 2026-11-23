@@ -1,0 +1,41 @@
+[I] GrittyLow Fantasy / Witch Hunter | Heart: 3
+Signature: Looks(Ragged) Background(Clerical) Drive(Devotion) Weapon(Martial) Armour(Light) Kit(Esoteric)
+
+An inquisitor who hunts corruption with silver, alchemy, and self-inflicted pain rather than spells. You convert suffering into fervour, burning relics and interrogating suspects to expose what hides behind the veil of the mundane. Your faith demands purification through fire, and you are willing to endure - or inflict - whatever is necessary to cleanse the world of its taint.
+
+1) True Sight (Exploration +WIS)
+When you study a person, place, or object for signs of corruption, enchantment, or supernatural influence, roll+WIS.
+ WIN: You see the truth clearly. Name the nature of the corruption and how to weaken it. The GM tells you one thing about its source.
+ HIT: You glimpse something real but unsettling. Choose 1: identify the corruption's nature, locate its physical anchor, or know how to weaken it - but the corruption notices your scrutiny.
+ MISS: What you see is not what's there. A false sign leads you astray, or a genuine corruption hides perfectly while something else draws your attention.
+
+2) Silver Strike (Combat +STR)
+When you attack a creature of supernatural origin with silver or alchemically-treated weapons, roll+STR.
+ WIN: Your strike burns through their unnatural flesh. Deal Harm 3 and the wound cannot heal naturally until purified.
+ HIT: You land your blow but pay a price. Deal Harm 2 and choose 1: your weapon is consumed in the strike, they retaliate with supernatural force (they deal Harm 1 to you), or their essence marks you (you gain a Clue about them but suffer Harm 1).
+ MISS: Your silver strikes true but fails to wound. The creature is unaffected by silver and seizes the opening - it deals Harm 2 to you.
+
+3) Burn the Relic (Risk +INT)
+When you destroy a cursed or corrupting object through fire, silver, or alchemical dissolution, roll+INT.
+ WIN: It's destroyed completely. The corruption within shrieks and dies. Choose 1: an ally nearby is freed from its influence, you gain a purified remnant useful later, or the destruction reveals what the relic was hiding.
+ HIT: You destroy it but the process is violent. Choose 1: debris and smoke fill the area (everyone present takes Harm 1), something that used the relic now knows about you, or destroying it takes time while danger approaches.
+ MISS: The relic resists destruction. In its death throes it releases what was sealed inside - a new threat emerges that you must face immediately.
+
+4) Interrogate (Social +CHA)
+When you question a suspect, witness, or captive about dark dealings using inquisitorial methods, roll+CHA.
+ WIN: They break and tell you everything. Learn two of the following: a name, a location, a method used by the corrupt, or a secret that changes your understanding of the situation.
+ HIT: They reveal something useful but hold back. Choose 1: they're lying about one detail (you can detect which), they're terrified of something else entirely, or they'll talk more if you give them what they want first.
+ MISS: They resist or deceive you completely. Worse, your methods alert someone who will interfere - a guard arrives, an ally objects, or the suspect's allies take notice.
+
+5) Flagellant's Fury (Thematic +CON)
+When you strike yourself with scourge, blade, or fist to fuel your fervour before facing corruption, roll+CON.
+ WIN: The pain transforms into power. Your next attack deals Harm 4 instead of its normal amount, and you ignore one wound for the rest of this fight.
+ HIT: The pain fuels you but shows through. Your next attack deals Harm 3, but choose 1: you take Harm 1 from your own strike, an ally is disturbed by the display (they hesitate to help), or the wound is visible and distracting.
+ MISS: The pain overwhelms you instead of empowering you. You're stunned for a moment - everyone nearby sees it - and you take Harm 2 from your own hand.
+
+6) Inquisition (Social +INT)
+When you present evidence of corruption to authorities, a court, or a captain and demand action, roll+INT.
+ WIN: They believe you and act. Choose two: they give you authority over the matter, provide resources for your work, arrest the suspect you name, or clear obstacles blocking your investigation.
+ HIT: They believe you but impose conditions. Choose 1: they want proof you don't currently have (you must obtain it), they restrict how you operate, or the accused has allies who will push back against their decision.
+ MISS: They reject your evidence or turn suspicion on you. You're now under scrutiny yourself - someone is watching your methods and looking for grounds to discredit you.
+

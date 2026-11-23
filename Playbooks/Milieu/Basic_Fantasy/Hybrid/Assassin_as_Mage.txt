@@ -1,0 +1,41 @@
+[I] Alternative / Assassin as Mage | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Mastery) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+An assassin who replaces spellbook solutions with training, poisons, and precise violence. Why waste a spell slot when a knife works fine? This character proves that preparation and technique trump raw magical power, achieving through mundane skill what others accomplish only through arcane study. They move unseen, strike precisely, and leave no trace of magic behind - only the quiet efficiency of mortal hands doing impossible work.
+
+1) Alchemical Sabotage (Crafting +INT)
+When you repurpose poisons, smoke, or reactive compounds to mimic arcane effects, roll+INT.
+ WIN: Create the desired effect cleanly; your reagents function exactly as intended with no waste.
+ HIT: It works but choose one: the mixture is unstable and lasts half as long, it leaves obvious chemical traces, or you must spend extra time stabilising it before use.
+ MISS: Catastrophic miscalculation - acid eats your gear, smoke blinds you first, or the compound detonates unexpectedly dealing Harm 1 to yourself.
+
+2) Counter-Enchantment (Risk +INT)
+When you disable a magical trap, ward, or sigil using mundane tools and technique, roll+INT.
+ WIN: Neutralise it silently and completely; no one will know it was ever active.
+ HIT: It is disarmed but choose one: a physical hazard remains behind, the caster will sense tampering later, or it takes noticeably longer than expected.
+ MISS: You trigger it prematurely on yourself, suffering Harm 2 from the magical backlash.
+
+3) Arcane Misdirection (Social +CHA)
+When you fake magical prowess to intimidate, deceive, or misdirect your mark, roll+CHA.
+ WIN: They believe you are a true mage; gain their trust or fear as appropriate.
+ HIT: The act holds but requires a costly prop - rare poison vials, stolen relics, or an elaborate performance that draws unwanted attention.
+ MISS: You have impersonated a specific wizard who happens to be present in the room, armed and amused by your pretensions.
+
+4) Lockpick Knock (Exploration +DEX)
+When you bypass a lock, barrier, or sealed passage with tools and technique rather than force or magic, roll+DEX.
+ WIN: Open it cleanly and quietly; no alarms sound and no witnesses notice.
+ HIT: You succeed but choose one: it takes too long under pressure, you leave evidence of intrusion behind, or the mechanism is damaged and obviously picked.
+ MISS: The lock is trapped or your pick breaks inside, triggering a silent alarm that summons guards within minutes.
+
+5) Poison Sleep (Combat +WIS)
+When you use alchemical compounds to neutralise, sedate, or incapacitate a target non-lethally, roll+WIS.
+ WIN: Target falls into deep, convincing unconsciousness; they will not wake for hours.
+ HIT: It works but choose one: the dosage is imprecise and they stir too soon, it requires close physical contact to administer, or witnesses notice the unnatural sleep.
+ MISS: The target proves immune or resistant, or your compound backfires dealing Harm 1 to yourself as you fumble with expired reagents.
+
+6) Shadow Divination (Narrative +CHA)
+When you gather intelligence through criminal networks and underworld contacts instead of divination magic, roll+CHA.
+ WIN: Get accurate, detailed answers to two questions from reliable sources who owe you favours.
+ HIT: The information is reliable but your inquiries drew attention; someone now knows you are asking pointed questions about sensitive matters.
+ MISS: The underworld feeds you lethal misinformation or your contact betrays you, selling your location to whoever hired them first.
+

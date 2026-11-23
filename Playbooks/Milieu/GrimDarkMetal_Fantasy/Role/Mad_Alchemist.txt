@@ -1,0 +1,41 @@
+[II] GrimDarkMetal Fantasy / Mad Alchemist | Heart: 3
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Technical)
+
+A twitching, acid-charred rogue philosopher who brews forbidden mutagens, liquid fire, and quicksilver reagents to rewrite the frail limitations of human flesh. Their veins run with alchemical solutions that promise transcendence but deliver grotesque mutation in equal measure. Every experiment is a gamble between perfection and ruin, and they have lost more often than they admit.
+
+1) Volatile Brew (Combat +INT)
+When you hurl a phial of pressurised acid or liquid fire at a target, roll+INT.
+ WIN: The target takes Harm 3 and the caustic runoff creates a hazardous zone that blocks movement.
+ HIT: The reagent hits for Harm 2, but choose one: corrosive splash spreads to an ally (Harm 1), fumes cloud your vision until you clear them, or you ignite your own equipment.
+ MISS: The phial detonates prematurely in your hand. You take Harm 2 and a nearby object or creature takes Harm 1 from the blast.
+
+2) Flesh-Craft Mutagen (Recovery +CON)
+When you inject yourself or a willing ally with a crude mutagen to force physical adaptation, roll+CON.
+ WIN: Choose one immediate benefit lasting until the scene ends: iron-hard skin (ignore Harm 1 once), monstrous adrenaline (your next physical action succeeds despite opposition), or predatory night-sight (you see clearly in darkness).
+ HIT: The mutagen takes effect but the body rejects it violently. Choose one: recipient takes Harm 1 from chemical shock, suffers violent tremors that ruin their next precision task, or gains a temporary horrifying mutation that frightens onlookers.
+ MISS: The dose acts as pure toxin. The target collapses in agony and cannot act until they recover from the poison.
+
+3) Chem-Intimidation (Social +STR)
+When you leverage the terrifying threat of chemical ruin to force compliance, roll+STR.
+ WIN: They back down and yield to your terms immediately. If violence breaks out later, they hesitate first.
+ HIT: They yield but choose one: they call your bluff and demand proof (forcing you to waste a phial), they comply with simmering hatred and plan revenge, or their panic causes a chaotic disturbance that draws attention.
+ MISS: They realise you are volatile and strike first. You take Harm 1 from the surprise attack.
+
+4) Caustic Dissolution (Exploration +INT)
+When you pour concentrated acid onto a massive structure, locked vault, or architectural support, roll+INT.
+ WIN: The barrier melts into slag instantly, opening a clean path or collapsing a ceiling upon your enemies (they take Harm 2).
+ HIT: The acid burns through but the reaction is unstable. Choose one: violent toxic fumes fill the room (everyone takes Harm 1), the collapse is far larger than intended and traps someone, or precious items inside are melted.
+ MISS: The acid reacts unexpectedly with hidden elements in the material, triggering an explosion that takes Harm 2 from everyone nearby including you.
+
+5) Quicksilver Veins (Risk +CON)
+When you undergo a total systemic flush, pumping raw nitre and quicksilver through your blood to survive lethal trauma, roll+CON.
+ WIN: You completely ignore a single lethal blow or poison effect and gain the ability to take one extra physical action instantly before anyone else reacts.
+ HIT: You survive the trauma but your organs begin to fail. Choose one: your vision turns blood-red until you rest, your nerve endings burn out (you cannot recover from Harm naturally for 24 hours), or you collapse as soon as the battle ends.
+ MISS: Your heart stops under the chemical strain. You fall unconscious and vulnerable until someone revives you.
+
+6) Crucible of Ruin (Combat +DEX)
+When you unleash your full arsenal of glass bombs, gas canisters, and liquid fire across an entire battlefield or town square, roll+DEX.
+ WIN: The area becomes a churning hellscape of fire, toxic gas, and melting bone. Enemies within are scattered, blinded, or dissolved (they take Harm 3). Allies operating in the chaos have clear paths through the devastation.
+ HIT: You lay waste to the field but the devastation is uncontainable. Choose one: the chemical fire catches a crucial objective, allies are trapped in the kill-zone and must fight their way out, or the fumes linger permanently in the soil.
+ MISS: A stray shot ignites your entire bandolier. The battlefield erupts around you and everyone within range takes Harm 2 from the chain-reaction explosion.
+

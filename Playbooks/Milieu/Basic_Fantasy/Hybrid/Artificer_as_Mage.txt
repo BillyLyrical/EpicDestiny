@@ -1,0 +1,39 @@
+[II] Alternatives / Artificer as Mage | Heart: 3
+Caster: Level II: Arcane (Evocation, Abjuration, Transmutation, Runic)
+Signature: Looks(Eccentric, Polished) Background(Trade, Academic) Drive(Curiosity, Ambition) Weapon(Improvised, Light) Armour(Light) Mobility(Foot, Augmented) Kit(Technical, Scholarly)
+
+You are an arcano-technician who regards magic as an engineering discipline rather than an act of faith, inspiration or mysterious communion. Where other mages chant incantations, you assemble circuits, tune resonators, measure tolerances and release carefully calibrated energies through devices of your own construction. Your workshop is wherever you happen to be standing, provided there are sufficient scraps, a flat surface and someone willing to hold the other end of the apparatus.
+
+1) Read The Arcane Circuit (EXPLORATION +WIS)
+When you examine a magical effect, artefact or anomaly using instruments, diagrams or experimental tests, roll+WIS.
+ WIN: Identify its operating principle, discover a vulnerability and gain a concrete Clue about its origin or purpose.
+ HIT: Discover how it works, but your investigation activates, disturbs or alerts something connected to it.
+ MISS: Your instruments produce a dangerous feedback reaction. You suffer Harm 1, and the phenomenon becomes unstable.
+
+2) Calibrate The Impossible (MAGIC +INT)
+When you use a specially tuned instrument to modify the behaviour of a spell you are casting, roll+INT.
+ WIN: Alter one concrete aspect of the spell's operation: its trajectory, point of origin, timing or physical manifestation.
+ HIT: Achieve the modification, but the spell also affects an unintended object, person or location.
+ MISS: Your apparatus miscalculates. The spell produces its normal effect in an uncontrolled direction, and your instrument is damaged.
+
+3) The Workshop Is Everywhere (CRAFTING)
+Given suitable scraps, tools and a few minutes, you can construct or repair a mundane mechanical device, improvised tool or single-purpose gadget. Describe its intended function and the materials required. It must have one practical application, cannot reproduce a magical spell, and cannot perform tasks beyond the capabilities of a suitably equipped workshop. Improvised constructions are fragile and may fail under serious strain.
+
+4) Emergency Containment (RISK +CON)
+When you interpose an alchemical vessel, grounding rod or improvised containment device between an uncontrolled magical phenomenon and its intended victims, roll+CON.
+ WIN: Contain or neutralise the immediate phenomenon, protecting everyone in its threatened area.
+ HIT: Contain it, but the vessel becomes unstable and must be moved, discharged or destroyed before it ruptures.
+ MISS: The containment fails spectacularly. You suffer Harm 2, and the phenomenon erupts in a new and dangerous direction.
+
+5) Overclock The Apparatus (COMBAT +DEX)
+When you deliberately push a magical device beyond its safe operating tolerances to overwhelm an enemy, roll+DEX.
+ WIN: Release a devastating discharge, inflicting Harm 3 and disabling one piece of the target's equipment.
+ HIT: Inflict Harm 2, but the device burns out, explodes or becomes unusable.
+ MISS: The apparatus catastrophically backfires. You suffer Harm 2, and everything within immediate reach is endangered by its uncontrolled discharge.
+
+6) Show Your Working (SOCIAL +CHA)
+When you demonstrate an invention or explain a magical phenomenon through a convincing practical experiment to someone whose cooperation you need, roll+CHA.
+ WIN: They accept your explanation and provide access, assistance or information relevant to your proposed experiment.
+ HIT: They agree to cooperate, but insist upon witnessing a further test, demanding guarantees or retaining control of your invention.
+ MISS: Your demonstration exposes an embarrassing flaw. Your audience loses confidence in you, and someone present recognises an opportunity to exploit your work.
+

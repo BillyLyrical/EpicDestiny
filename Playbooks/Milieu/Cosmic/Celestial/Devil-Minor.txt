@@ -1,0 +1,43 @@
+[I] Metaphysical / Devil-Minor | Heart: 2
+Caster: I: Eldritch (Pact)
+Signature: Looks(Exotic) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A low-ranking fiend from the Nine Hells claws upward through petty deals, raw cunning, and unwavering ambition. Still vulnerable to holy power and mortal defiance, you survive by turning every interaction into a potential bargain or trap - always scheming, always climbing, always one step away from being devoured by something greater than yourself.
+
+1) Little Temptation (Social +CHA)
+When you offer a mortal a small deal - a coin, secret, or favour in exchange for a future promise, roll+CHA.
+ WIN: They accept eagerly. The deal binds them and you gain leverage over their choice.
+ HIT: They accept but demand a concession now - choose what they get immediately.
+ MISS: They refuse and call for help or alert others to your presence.
+
+2) Eavesdrop on the Soul (Social +WIS)
+When you observe a mortal closely to sniff out their vice or secret desire, roll+WIS.
+ WIN: Ask two questions from the list below. The target cannot hide these truths.
+ HIT: Ask one question, but you leave a trace of brimstone that alerts them.
+ MISS: You misread them completely and walk into a trap they set for you.
+Pick 2 (or 1 on HIT): What petty greed drives them? What promise have they broken? What item would convince them to deal? Who do they secretly resent? What small lie are they telling themselves?
+
+3) Fiendish Cunning (Risk +INT)
+When you exploit a technicality, loophole, or infernal rule to your advantage, roll+INT.
+ WIN: You outsmart them completely and gain the upper hand in the situation.
+ HIT: It works, but you have shown your hand - others become wary of dealing with you.
+ MISS: You misjudge the rule and your clever plan backfires on you directly.
+
+4) Hellish Resilience (Recovery +CON)
+When you take a hit that would drop a mortal, roll+CON.
+ WIN: Shrug it off. Take no Harm and press forward against the source.
+ HIT: You survive but are marked - bleeding black ichor or leaving a sulfur trail.
+ MISS: The blow is blessed or holy. Take full Harm and lose your footing in the moment.
+
+5) Infernal Red Tape (Narrative +INT)
+When you present a forged or overly complex legal document to delay authorities, roll+INT.
+ WIN: They get bogged down reading the paperwork, granting your party time to slip past.
+ HIT: It delays them, but choose one: they take you in for questioning OR demand a bribe.
+ MISS: They recognise the infernal script immediately and raise the alarm for an impostor.
+
+6) Hellfire Bolt (Combat +STR)
+When you hurl a small ball of green hellfire at a target, roll+STR.
+ WIN: Deal Harm 2. The target must spend their next action putting out flames or take Harm 1.
+ HIT: Deal Harm 1. You also singe yourself for Harm 1 from the backblast.
+ MISS: The fire fizzles pathetically and all who see you laugh at your failure.
+

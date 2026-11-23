@@ -1,0 +1,38 @@
+[II] Baroque Punk / Disinherited Heir | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Revenge) Weapon(Light) Armour(Light) Kit(Influence)
+
+A noble-born outcast stripped of title, land, and birthright by treacherous kin. Armed with sharp courtly etiquette, dangerous ancestral secrets, and an unforgiving grudge, you navigate the treacherous Renaissance world where faded velvet doublets still command respect and a tarnished signet ring can topple houses. Your fall from grace has not dimmed your ambition; it has sharpened it into something colder and more precise.
+
+1) Duellist's Flourish (Combat +DEX)
+When you engage a foe in single combat with rapier or court blade, roll+DEX.
+ WIN: Deal Harm 2. Your fencing leaves them disarmed and off-balance; they must yield ground or drop their weapon.
+ HIT: Deal Harm 1. Choose one: your blade tangles with theirs, you are forced back into poor footing, or you take a glancing cut (Harm 1).
+ MISS: They exploit a flaw in your form. Your opponent lands a clean strike (Harm 2) and gains the initiative for their next action.
+
+2) Courtly Etiquette (Social +CHA)
+When you navigate formal gatherings or noble courts using aristocratic protocol, roll+CHA.
+ WIN: You command immediate respect. Ask two questions: Who holds real power here? Which noble is vulnerable to bribery or blackmail? How can I gain a private audience without suspicion?
+ HIT: Ask one question from the list above.
+ MISS: You commit a severe faux pas recognised by an agent of your usurping relative, who now knows you are present and plotting against them.
+
+3) Ancestral Secret (Exploration +INT)
+When you recall private family lore or noble lineage secrets to inform your actions, roll+INT.
+ WIN: You uncover a critical truth about a hidden vault, court conspiracy, or bloodline flaw. Gain one Clue and use it immediately for advantage.
+ HIT: You learn the information, but choose one: it is partially outdated, acting on it requires confronting a painful memory, or it reveals your presence to a rival spymaster.
+ MISS: Your memory is flawed; the secret was a deliberate falsehood planted by your family's enemies, and your rival exploits this error against you.
+
+4) Faded Prestige (Social)
+When you invoke old oaths to demand shelter, supplies, or assistance from former retainers, choose one consequence they impose: they report your presence to a local lord after you leave, they demand immediate payment or a future favour, or they provide only bare minimum help while watching for betrayal.
+
+5) Poisoned Word (Thematic +INT)
+When you whisper a scandal or lie into the ear of a high-born courtier to damage a rival, roll+INT.
+ WIN: The rumour takes root instantly, ruining your target's standing and turning their allies against them. Gain one Clue about how they will retaliate.
+ HIT: The rumour spreads, but choose one: you must spend an hour covering your tracks, a rival spymaster marks you for future attention, or the target retaliates with social pressure of their own.
+ MISS: Your slander fails and backfires; the court turns on you, and your target gains leverage to expose your true identity and intentions.
+
+6) Challenge to the Usurper (Combat +CHA)
+When you issue a formal public duel or demand of right against a noble rival, roll+CHA.
+ WIN: They must accept or lose all social standing. You gain advantage for the entire duel, and their retainers cannot interfere without breaking custom.
+ HIT: The challenge is accepted, but choose one condition they impose: weapons chosen by your opponent, their champion fights in their place, or hidden tricks are permitted.
+ MISS: They laugh off your challenge, brand you an outlaw, and order their guards to seize you before you can draw steel.
+

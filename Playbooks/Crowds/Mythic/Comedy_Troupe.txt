@@ -1,0 +1,39 @@
+[I] Comedy Troupe | Heart: 2 | Size/Cohesion: Swarming Ensemble / Bouncing Timing
+Signature: Looks(Eccentric) Background(Trade) Drive(Rebellion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+A chaotic ensemble of stooges, straight men, and fast-talking zanies who derail serious affairs with double-talk, pratfalls, and staged absurdity. Because they rely on timing, props, and crowd attention rather than quiet stealth or heavy armour, humourless authority, cramped corners, and routines that wear thin quickly turn bits into real trouble.
+
+1) Who's on First? (Social +CHA)
+When you trap a mark or guard in rapid-fire double-talk and circular cross-purposes, roll+CHA.
+ WIN: They get hopelessly tangled in the bit; gain a Clue about what they hold and slip past their guard.
+ HIT: The confusion sticks, but choose 1: a teammate gets tangled too, or you let slip a small detail.
+ MISS: The routine trips over its own feet; your Cohesion drops to Fractious and foes press in.
+
+2) Eye-Poke Brawl (Combat +STR)
+When you wade into a scuffle with frying pans, mallets, and slapstick roughhousing, roll+STR.
+ WIN: Absurd violence catches them cold; inflict Harm 2 and knock a weapon or key item loose.
+ HIT: You clobber them, but choose 1: suffer Harm 1 from wild swings, or your Size thins as a stooge drops out.
+ MISS: The slapstick backfires hard; your Cohesion drops to Fractious and you suffer Harm 2.
+
+3) Pratfall Escape (Risk +DEX)
+When you scramble out of trouble through exaggerated slips, collisions, and staged tumbles, roll+DEX.
+ WIN: Pursuers pile up behind you; break contact cleanly and gain a Clue about the route ahead.
+ HIT: You slip loose, but choose 1: suffer Harm 1 from a rough landing, or leave gear behind.
+ MISS: The tumble goes sideways; your Cohesion drops to Fractious and you suffer Harm 2.
+
+4) Straight-Man Misdirection (Stealth +INT)
+When you stage a calculated routine or faux argument to pull eyes away from a covert move, roll+INT.
+ WIN: Every eye stays locked on the act; an ally moves unseen and you gain a Clue on the room.
+ HIT: The bit holds attention, but choose 1: draw sharp eyes from guards, or a troupe member gets cornered.
+ MISS: The trick falls flat; your Cohesion drops to Fractious and your covert angle is blown.
+
+5) Exaggerated Double-Take (Exploration +WIS)
+When you play up startled reactions and keen eyes to spot traps, hidden doors, or eavesdroppers, roll+WIS.
+ WIN: You catch the hidden wrinkle; gain a Clue about the secret or hazard and spot a safe angle.
+ HIT: You spot it, but choose 1: draw attention with your reaction, or misread one small detail.
+ MISS: Your loud reaction gives you away; your Cohesion drops to Fractious and you suffer Harm 1.
+
+6) Iron-Headed Stooge (Recovery)
+When a troupe member takes a heavy knock or pratfall and shakes it off with a dizzy spin, clear Harm 1 and steady your Cohesion, though your Size thins if a stooge wanders off dazed.
+
+

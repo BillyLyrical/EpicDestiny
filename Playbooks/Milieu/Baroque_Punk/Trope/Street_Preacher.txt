@@ -1,0 +1,42 @@
+[II] Baroque Punk / Street Preacher | Heart: 2
+Caster: Level II: Divine (Blessing, Restoration)
+Signature: Looks(Imposing) Background(Clerical) Drive(Rebellion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Influence)
+
+You preach a gospel of rebellion, your sermons a mix of scripture and sedition. Your words can inspire riots or soothe souls, and your faith is a weapon against the Church's corruption. But the Inquisition is always watching, and your time is running out.
+
+1) The Sermon of Rebellion (Social +CHA)
+When you preach to inspire the masses or incite rebellion, roll+CHA.
+ WIN: Your words ignite their hearts. Choose one: they charge into action without hesitation; a rival leader yields authority to them; or they reveal a hidden grievance that fuels the cause.
+ HIT: Your words stir their spirits, but choose one: the fervour lasts only until the next bell tolls; your speech draws a Church watcher's notice; or half the crowd doubts while half believes.
+ MISS: Your sermon backfires. The crowd turns on each other in squabbling, or a Church agent steps forward to publicly challenge you.
+
+2) The Preacher's Shield (Magic +WIS)
+When you use your faith to protect others from harm, roll+WIS.
+ WIN: Your faith holds strong. Choose one: absorb Harm meant for another; create a barrier that stops the next attack on them; or cleanse a curse afflicting them.
+ HIT: Your shield works, but choose one: it shatters after blocking once; you take Harm 1 as the strain passes to you; or your display of power draws eyes from across the square.
+ MISS: Your shield fails. The harm strikes through, and your faith attracts a greater threat - perhaps something older than the Church itself.
+
+3) The Word of Truth (Narrative +INT)
+When you speak a truth that others cannot ignore, roll+INT.
+ WIN: Your words resonate deeply. Choose one: inspire the faithful to act; sow doubt among your enemies' ranks; or reveal a hidden truth about their plans.
+ HIT: Your words are heard, but choose one: the effect fades by dusk; your speech draws unwanted attention from authority; or your words awaken fear as well as hope in those who hear them.
+ MISS: Your words falter. They are misunderstood, ignored, or twisted against you by a clever listener.
+
+4) The Inquisition's Shadow (Risk +CHA)
+When you defy the Church or its agents using your faith, roll+CHA.
+ WIN: Your defiance goes unnoticed, and your actions subtly undermine their authority. Choose one: sow doubt among their ranks; weaken their resolve to pursue you; or gain insight into their plans.
+ HIT: Your defiance has an effect, but choose one: they sense something amiss and begin investigating; your actions leave behind evidence linking you; or your methods awaken their suspicion of others nearby.
+ MISS: Your heresy is exposed. The Inquisition turns its full attention on you, and your allies may suffer for your recklessness.
+
+5) The Martyr's Resolve (Thematic +CON)
+When you take a stand against overwhelming odds or sacrifice yourself for a cause, roll+CON.
+ WIN: Your resolve holds strong. Choose one: inspire a desperate last stand that turns the tide; defy death itself and rise again wounded but alive; or your sacrifice breaks the enemy's will to continue.
+ HIT: Your sacrifice works, but choose one: the process leaves you vulnerable to Harm 2; the effect is temporary and fades by nightfall; or your actions mark you as a target for the Church's hunters.
+ MISS: Your sacrifice fails. You are left broken with Harm 3, or your defiance sparks a wider crackdown on all who follow your teachings.
+
+6) The Rebel's Hymn (Recovery +WIS)
+When you use your faith to heal or soothe the souls of the oppressed, roll+WIS.
+ WIN: Your faith shines brightly. Choose one: heal a grievous wound; calm a raging spirit into peace; or inspire hope in the hearts of the faithful that steadies them against despair.
+ HIT: Your faith helps, but choose one: the process leaves you drained and taking Harm 1; the effect is temporary and fades by dawn; or your actions draw unwanted attention from those who fear such power.
+ MISS: Your faith falters. The healing becomes a curse that afflicts them further, or your actions awaken something ancient and malevolent in the shadows.
+

@@ -1,0 +1,42 @@
+[III] High Fantasy / High Templar | Heart: 4
+Caster: Level III: Divine (Holy, Banishing)
+Signature: Looks(Imposing) Background(Clerical) Drive(Judgement) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Esoteric)
+
+A radiant champion of divine judgement who channels absolute holy power through a mortal vessel that burns under the weight. You wield polished plate and a warhammer of light, projecting stern authority while secretly fearing your own faith falters. Your sanctuary's blinding beacon draws exactly what it protects against; your righteous conviction alienates potential allies even as you shield them. Each smite costs flesh, each revelation exacts a price in sense or standing - yet you press on, bound by sacred vows to prove the light's truth through action rather than words.
+
+1) Judgement's Descent (Combat +STR)
+When you strike with holy power, bringing divine fury down upon a foe, roll+STR.
+ WIN: You deal Harm 3 and drive the target back. Choose one: disable their weapon or natural attack; gain a Clue about their weakness.
+ HIT: You land the strike but overreach into the holy fire. Deal Harm 2 to the target, then choose one: expose your flanks to counter-attack; take Harm 1 from radiant feedback; dazzle an adjacent ally who must act last this turn.
+ MISS: Your strike is parried by dark sorcery. The foe deals you Harm 2 and gains a Clue about your sacred vows.
+
+2) Bastion of Grace (Recovery +CON)
+When you plant your feet and channel divine light to shield those around you, roll+CON.
+ WIN: You and all adjacent allies clear one debuff each. The next source of damage affecting any of you is absorbed entirely.
+ HIT: You hold the light steady but it taxes your mortal frame. Allies clear one debuff each, then choose one: take Harm 1 from searing feedback; lock yourself in place until the scene ends; an adjacent ally must spend a Clue to maintain their ward.
+ MISS: The divine barrier breaks under pressure. Each adjacent ally takes Harm 2 and you gain no protection.
+
+3) Edict of Truth (Social +WIS)
+When you project your divine authority to compel a liar or command a crowd, roll+WIS.
+ WIN: The target must speak absolute truth or submit to your command without violence. You learn what they truly intend.
+ HIT: The target complies but choose one: the divine weight draws intense resentment and future enmity; the truth revealed causes immediate panic among bystanders; you must reveal a sacred secret of your own.
+ MISS: Your authority is spurned as arrogant tyranny. The target gains a Clue about your doubts and may act against you openly.
+
+4) Smite the Wicked (Magic +INT)
+When you have struck an extra-planar, necrotic, or tyrannical threat with Judgement's Descent this scene and now unleash full burning potency against it, roll+INT.
+ WIN: You deal Harm 5 that bypasses all armour and mundane immunities. The target is permanently branded or banished from the area.
+ HIT: The foe is severely scorched but the holy blast is volatile. Deal Harm 3 to the target, then choose one: the fire burns away a piece of your equipment; you suffer divine exhaustion and must rest before acting again; collateral radiant damage scorches the surrounding area, dealing Harm 1 to all within it.
+ MISS: The profane energies reflect the light back into your soul. You take Harm 3 and the target gains a Clue about how to resist holy power.
+
+5) Sanctuary of the Sun (Thematic +CHA)
+When you consecrate an area to form an inviolable haven against dark forces, choose one sacrifice:
+- Drain two Clues to seal it instantly; no fiend or undead may cross the threshold for the rest of the session.
+- Bleed your own vitality, taking Harm 2 now but maintaining the sanctuary indefinitely until you leave it.
+- Make the sanctuary visible from miles away, drawing mortal besiegers but guaranteeing protection against supernatural threats.
+
+6) Wrathful Presence (Narrative +STR)
+When you reveal your radiant majesty to terrify an invading force or break the morale of a corrupt court, roll+STR.
+ WIN: Enemies falter, lay down weapons, or flee in terror. Allies gain confidence and may act first this turn.
+ HIT: The enemy line falters but choose one: their champion steps forward in a desperate challenge; your allies act with overconfident recklessness, ignoring caution; the display costs you Harm 1 as your mortal body strains.
+ MISS: Your presence fails to intimidate, emboldening the enemy. They gain a Clue about your limits and press their advantage.
+

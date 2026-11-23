@@ -1,0 +1,42 @@
+[II] King of Cups | Heart: 3
+Caster: Level II: Primal (Weather)
+Signature: Looks(Imposing) Background(Elite) Drive(Duty) Weapon(Light) Armour(Light) Kit(Influence)
+
+The King of Cups commands through composed presence rather than force, steadying others' turmoil with serene authority while suppressing their own volcanic emotions beneath the surface. You guide people through darkness they cannot face alone, absorbing their pain into your carefully maintained calm - but every tempest you quell adds pressure to your own chalice. Your tragedy is the gap between public composure and private turbulence: the moment you crack under everyone else's weight is when your suppressed storm erupts catastrophically. You are both healer and emotional tyrant, offering solace while quietly controlling through guilt and leverage, destined either to overflow or shatter.
+
+1) Steady Hand (Social +CHA)
+When you extend calm authority to someone in emotional turmoil, roll+CHA.
+ WIN: They are steadied; choose one: they regain focus, trust you completely, or share their burden with you.
+ HIT: They are calmer but not resolved; choose one: they are grateful, dependent on your presence, or sceptical of your motives.
+ MISS: Your composure cracks under the weight; choose one: they see your own turmoil, lose faith in you, or you are shaken and exposed.
+
+2) Emotional Shield (Combat +CON)
+When you absorb the emotional impact of an attack or event for yourself or nearby allies, roll+CON.
+ WIN: You are unaffected; choose one: allies nearby are protected, the attacker is unsettled by your calm, or you gain a Clue about their intent.
+ HIT: You absorb some of it; choose one: you are slightly shaken but standing, drained and slower to react, or vulnerable to the next blow.
+ MISS: The shield fails catastrophically; you are overwhelmed, exposed, and take Harm 1 as the emotion spills over to allies nearby.
+
+3) Wise Counsel (Narrative +INT)
+When you offer guidance based on emotional insight to someone facing a difficult choice, roll+INT.
+ WIN: Your counsel is heeded; choose one: they avoid a trap, gain an advantage in their situation, or owe you a lasting debt of gratitude.
+ HIT: Your counsel is heard but not fully trusted; choose one: they are grateful but sceptical, act on it partially, or question your understanding.
+ MISS: Your counsel proves wrong due to your own blind spot; choose one: you lose credibility, the recipient is harmed by following it, or you are publicly questioned.
+
+4) Temper the Storm (Magic +WIS)
+When you channel your composure to calm a supernatural emotional disturbance affecting a group or place, roll+WIS.
+ WIN: The disturbance is quelled; choose one: the area is pacified, restless spirits are soothed, or a curse binding them is weakened.
+ HIT: The disturbance is reduced but not gone; choose one: it is contained temporarily, weakened to a manageable level, or shifts elsewhere entirely.
+ MISS: The storm turns on you as its focus; choose one: you are overwhelmed and take Harm 2, marked by the disturbance, or it intensifies around you.
+
+5) Diplomatic Mastery (Risk +CHA)
+When you negotiate between hostile parties using emotional intelligence rather than force or threats, roll+CHA.
+ WIN: An agreement is reached; choose one: both sides are satisfied, you gain a new ally among them, or you learn a secret they were hiding.
+ HIT: A partial and fragile agreement forms; choose one: one side is satisfied while the other is reluctant, terms favour you but may be broken, or hostilities pause temporarily only.
+ MISS: The negotiation fails spectacularly; choose one: both sides turn their anger on you, your position is exposed as manipulative, or the conflict deepens beyond repair.
+
+6) Sovereign of Quiet Depths (Thematic +WIS)
+When you assert ultimate authority over an emotional or spiritual crisis that would break lesser souls, roll+WIS.
+ WIN: The crisis is resolved through your presence alone; choose one: you are obeyed without question, feared into submission, or revered as a living legend.
+ HIT: The crisis is contained but your authority is tested; choose one: you are challenged by a rival claimant, respected but not truly believed in, or feared yet resented for your power.
+ MISS: Your authority is questioned at its foundation; choose one: you are openly defied and humiliated, the crisis deepens beyond your control, or your suppressed tempest erupts visibly, taking Harm 2 as it tears through your composure.
+

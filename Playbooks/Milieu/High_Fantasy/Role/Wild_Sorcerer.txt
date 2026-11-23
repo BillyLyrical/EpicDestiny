@@ -1,0 +1,36 @@
+[I] High Fantasy / Wild Sorcerer | Heart: 2
+Caster: III (Evocation, Transmutation)
+Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Improvised) Armour(None) Kit(Esoteric)
+
+A vessel of unrefined arcane energy who channels innate bloodline power through volatile, unpredictable surges. Their magic crackles with raw potential - tremendous when it lands, catastrophic when it misfires. They pursue mastery over forces that resist control, proving their gift to a world that fears what it cannot comprehend.
+
+1) Chaos Bolt (Magic +CHA)
+When you hurl a bolt of unrefined magic at a target, roll+CHA.
+ WIN: Deal Harm 2 infused with fire, frost, lightning or force - your choice. The blast leaves the air crackling.
+ HIT: Deal Harm 1, but choose 1: the recoil knocks you prone; wild energy alters a nearby object unpredictably; or all nearby foes turn hostile toward you.
+ MISS: The bolt detonates prematurely, dealing Harm 2 to you and igniting everything within arm's reach.
+
+2) Arcane Feedback (Risk +CON)
+When you absorb or ride the shockwave of a spell or explosion, roll+CON.
+ WIN: You channel the energy safely into your body, negating all harm from it. Your veins glow briefly with borrowed power.
+ HIT: You withstand the force but choose 1: your clothing catches fire; your senses ring and you cannot hear clearly until the scene ends; or energy arcs into a nearby ally dealing them Harm 1.
+ MISS: The surge overwhelms you, dealing Harm 3 to you and leaving you stunned - you must act last this turn.
+
+3) Sorcerous Intuition (Exploration)
+You instinctively feel wild magic flowing around you at all times. When you focus your attention on it, ask the GM one question about magical sources, unstable points, or dangers in the area.
+
+4) Unstable Ward (Combat +WIS)
+When you project a reactive barrier of wild force to protect yourself or an adjacent companion from an attack, roll+WIS.
+ WIN: You deflect the incoming strike completely. The barrier shimmers and pops harmlessly into nothingness.
+ HIT: You block the blow but choose 1: the barrier shatters into blinding sparks that dazzle everyone nearby; the kinetic force pushes both you and the attacker back several paces; or you take Harm 1 from force bleed-through.
+ MISS: The ward buckles instantly, releasing a destructive pop that deals Harm 2 to you and leaves your companion fully exposed.
+
+5) Polymorphic Shift (Magic +DEX)
+When you alter physical matter or a living creature's form with a surge of transmutation magic, roll+DEX.
+ WIN: You transfigure the target briefly - turning a blade to tin, a lock to wax, or a creature into a small harmless animal. The change lasts until the scene ends.
+ HIT: The target shifts but choose 1: the transformation lasts only moments; the change leaks onto a nearby object as well; or you suffer physical exhaustion and must act last this turn.
+ MISS: The spell alters the wrong target, reshaping an ally or yourself instead of your intended mark.
+
+6) Cataclysmic Flare (Thematic)
+When you abandon all restraint to unleash your bloodline's full power in a moment of desperation or triumph, choose 1: Devastate everything within sight with wild magic, dealing Harm 3 to all foes but taking Harm 2 from the backlash yourself; OR clear a path for yourself and allies through any obstacle, permanently scarring the landscape with glowing fissures that remain visible for days.
+

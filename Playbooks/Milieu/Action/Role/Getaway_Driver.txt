@@ -1,0 +1,41 @@
+[II] Action / Getaway Driver | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Survival) Weapon(Light) Armour(Light) Mobility(Vehicle) Kit(Technical)
+
+A cool-headed wheelman who thrives when everything else is falling apart. You see the road as a living thing that can be bent, broken, or outrun - and you trust your hands on the wheel more than anyone's plan. Your passengers depend on you to turn panic into an exit strategy, even if it means taking them through places they'd rather not go.
+
+1) Bootlegger Turn (Risk +DEX)
+When you execute a high-speed J-turn, drift around a tight corner, or weave through crowded traffic to break pursuit, roll+DEX.
+ WIN: You slip away cleanly, gaining distance and breaking line-of-sight from your pursuers.
+ HIT: You pull it off but choose one: scrape barriers that damage the vehicle's exterior, jolt your passengers so badly they take Harm 1, or blow out a tire lining that slows you down.
+ MISS: The car spins into a wall or barrier; everyone inside takes Harm 2 and the vehicle is disabled until repaired.
+
+2) Pit Maneuver (Combat +STR)
+When you slam your vehicle into a hostile car, motorcycle, or transport to spin them out of the chase, roll+STR.
+ WIN: You strike their weak point and send them crashing off the roadway while keeping perfect control of your own ride.
+ HIT: You disable the hostile vehicle but choose one: your frame takes heavy damage (it can absorb only Harm 1 more before breaking down), you get tangled alongside them until someone frees you, or your steering wheel wobbles so badly you must drive slower.
+ MISS: The impact backfires; your car flips and everyone inside takes Harm 3.
+
+3) Hotwire & Rig (Crafting +INT)
+When you hotwire a civilian vehicle, bypass an electronic ignition lock, or jury-rig a damaged engine in the field under pressure, roll+INT.
+ WIN: You get it running cleanly within seconds without triggering alarms or onboard tracking systems.
+ HIT: The vehicle starts but choose one: the horn blares continuously, the engine runs hot and limits your top speed, or it takes long enough that pursuers close the distance.
+ MISS: You fry the electrical harness or trip a silent GPS lock; the car won't start and authorities are alerted to your exact location.
+
+4) Route Mapping (Exploration +INT)
+When you study a city grid, highway system, or facility map to plan an extraction route before the action begins, roll+INT.
+ WIN: You chart an optimal escape corridor and gain two Clues about weak points in pursuer coverage and hidden shortcuts they won't expect.
+ HIT: You find a solid route but gain only one Clue, and choose one: it includes narrow risky chokepoints where you could be trapped, or construction forces a detour through unfamiliar streets.
+ MISS: Your route leads straight into a dead end or heavy traffic gridlock; you waste precious time while pursuers gain the advantage.
+
+5) Thread the Needle (Risk +WIS)
+When you navigate your vehicle through an active firefight, collapsing debris, or moving heavy traffic while protecting your passengers, roll+WIS.
+ WIN: You slip through the hazard completely unscathed, shielding everyone aboard from hostile fire and falling wreckage.
+ HIT: You clear the danger zone but choose one: small-arms fire punctures a passenger window (they take Harm 1), debris damages the radiator so the vehicle will overheat soon, or cargo shifts dangerously and someone must brace it with their body.
+ MISS: Your car takes a direct hit; you and all occupants take Harm 2 and the vehicle is damaged.
+
+6) Mobile Platform (Combat +DEX)
+When you hold your vehicle steady at high speeds so an ally can shoot accurately, jump onto another roof, or deploy gear from the windows or roof, roll+DEX.
+ WIN: You provide a rock-solid platform; their shot lands true, they make the jump cleanly, or the gear deploys exactly as intended.
+ HIT: You hold the line but choose one: maintaining stability forces you into oncoming traffic, side-fire strikes your door and you take Harm 1, or your tires wear out rapidly so the vehicle must stop soon to change them.
+ MISS: A sudden bump throws your ally off balance; they miss their shot, fall short of their target, or deploy gear the wrong way.
+

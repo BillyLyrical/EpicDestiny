@@ -1,0 +1,42 @@
+[II] GrimDarkMetal Fantasy / Feral Jester | Heart: 3
+Caster: I: Sonic, Chaos
+Signature: Looks(Ragged) Background(Underworld) Drive(Rebellion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A twitching, bell-adorned savage whose foul obscenities and unnerving ventriloquism drive victims to violent, asphyxiating laughter. You crawl through sewers and court chambers alike, exposing the filth beneath dignity with mockery, tumbling, and madness. Your rusted marotte stinks of piss and offal; your cap jingles with stolen bronze bells. Where you pass, authority cracks like rotten wood - and something worse laughs in its place.
+
+1) Throw The Voice (Stealth +DEX)
+When you project your voice into a distant corner, object, or person's mouth using dark ventriloquism, roll+DEX.
+ WIN: The sound seems completely genuine and originates exactly where you want it to; enemies move toward it in confusion, leaving their positions exposed.
+ HIT: The voice projects successfully but draws unwanted suspicion; choose 1: you drop a small gear item, or a sharp-eared guard spots your twitching lips.
+ MISS: Your voice cracks horrifically, revealing your true position to everyone nearby.
+
+2) Wall-Bouncing Tumbler (Risk +DEX)
+When you throw your limbs wildly to cartwheel, spring off crumbling walls, or tumble through danger, roll+DEX.
+ WIN: You twist through the hazard effortlessly, avoiding all harm and landing directly behind your intended target.
+ HIT: You scramble through but take Harm 1 from a sprain or land prone at your destination.
+ MISS: You miscalculate your vault and slam headfirst into hard stone; take Harm 2 and lie dazed on the ground.
+
+3) Bile & Obscenities (Social +CHA)
+When you spew a barrage of vile, profane insults and crude gestures at a target, roll+CHA.
+ WIN: The target loses all composure, breaks formation to attack you wildly, ignoring every other threat in sight.
+ HIT: You enrage them but draw the ire of everyone nearby; choose 1: guards target you exclusively, or an ally loses face by association.
+ MISS: Your insults offend a dark god; the target turns their wrath upon your allies instead.
+
+4) Filth-Smeared Bladder (Combat +STR)
+When you flail wildly with a heavy, piss-filled bladder-stick to disorient a foe in melee, roll+STR.
+ WIN: The foul impact stuns; deal Harm 2 and choose 1: knock them prone, or blind them with reeking sludge until the next exchange ends.
+ HIT: You land the blow but sludge gets everywhere; deal Harm 1 and the gross splatter covers you too, making you an obvious target.
+ MISS: Your strike ruptures on your own armour, soaking you in stench; take Harm 1 from the recoil.
+
+5) Fatal Hysteria (Magic +CHA)
+When you unleash a cackling, dark Sonic curse that forces a foe to laugh uncontrollably, roll+CHA.
+ WIN: The target bursts into violent laughter, falls prone and helpless, suffocating; deal Harm 2 as they choke on their own breath.
+ HIT: They start laughing uncontrollably but the magic strains your mind; they are incapacitated for one exchange while you take Harm 1 from mental strain.
+ MISS: The curse reflects back into your own throat; you begin laughing uncontrollably, fall prone, and take Harm 1 as your ribs ache.
+
+6) The Court Of The Absurd (Narrative +INT)
+When you hijack a serious trial, council, or military briefing with manic, chaotic clowning, roll+INT.
+ WIN: You completely derail proceedings; dignitaries argue amongst themselves while you slip away or rewrite the immediate agenda to suit your needs.
+ HIT: You break up the serious atmosphere but guards react with lethal force; choose 1: escape in the confusion leaving your gear behind, or accept a beating (take Harm 2).
+ MISS: The tribunal sees past your antics and orders your party seized immediately by armed guards.
+

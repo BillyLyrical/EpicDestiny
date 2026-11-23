@@ -1,0 +1,41 @@
+[II] Alternatives / Mage as Rogue | Heart: 2
+Caster: Level II: Illusion (Glamour, Charm, Divination), Arcane (Spatial, Transmutation)
+Signature: Looks(Unassuming, Eccentric) Background(Academic, Underworld) Drive(Curiosity, Ambition) Weapon(Light, Improvised) Armour(None, Light) Mobility(Foot, Augmented) Kit(Subterfuge, Scholarly, Esoteric)
+
+You are a spell-thief, a practitioner of the arcane arts who considers an unlocked door a personal insult and an unattended secret an irresistible temptation. You prefer subtlety to spectacle, shadows to open battle, and a well-placed illusion to a thousand fireballs. Your magic makes you difficult to see, harder to remember and occasionally impossible to locate, while your nimble fingers and inquisitive mind take care of the mundane details.
+
+1) The Unseen Entrance (STEALTH +DEX)
+When you use an illusion, charm or spatial trick to infiltrate a guarded location, bypassing a specific obstacle or watcher, roll+DEX.
+ WIN: You pass the obstacle unnoticed and discover a concealed entrance, useful hiding place or unexpected route nearby.
+ HIT: You get inside, but leave behind a magical trace or an unexplained disturbance that someone can investigate.
+ MISS: Your illusion fools the immediate watchers, but you enter a place where someone or something is already waiting for you.
+
+2) Fingers Of The Unseen (CRAFTING +INT)
+When you use a subtle magical manipulation to open a lock, retrieve a small object or disable a delicate mechanism from a distance, roll+INT.
+ WIN: Complete the task without touching the mechanism or leaving physical evidence.
+ HIT: Complete the task, but the mechanism makes an unmistakable sound, leaves a magical signature or becomes temporarily unusable.
+ MISS: Your magic activates the mechanism incorrectly, trapping the object, triggering an alarm or revealing your interference.
+
+3) Nobody Worth Remembering (MAGIC +CHA)
+When you weave a subtle glamour around yourself to alter how others perceive your appearance, identity or presence, roll+CHA.
+ WIN: Those who encounter you accept your assumed appearance or overlook your presence, provided your behaviour remains plausible.
+ HIT: The glamour holds, but someone notices a discrepancy and becomes suspicious of your identity.
+ MISS: Your glamour produces an unexpected impression. Someone recognises you as a person they fear, hate or desperately wish to find.
+
+4) The Convenient Distraction (SOCIAL +WIS)
+When you use an illusion, planted suggestion or carefully timed magical disturbance to redirect someone's attention, roll+WIS.
+ WIN: Your target commits to the distraction, leaving an opening for you or an ally to act unnoticed.
+ HIT: The distraction works, but the target investigates the wrong thing in a way that threatens someone nearby.
+ MISS: Your target recognises the manipulation and becomes convinced that someone in the immediate vicinity is responsible.
+
+5) Slip Between The Moments (RISK +DEX)
+When you use a spatial distortion or sudden illusion to escape an immediate threat, roll+DEX.
+ WIN: Disappear from your current position and reappear somewhere nearby that offers concealment or escape.
+ HIT: Escape the immediate threat, but leave behind something important or emerge somewhere exposed.
+ MISS: Your escape goes horribly wrong. You suffer Harm 2 and reappear within reach of the very danger you were trying to avoid.
+
+6) The Stolen Thought (EXPLORATION +WIS)
+When you subtly probe someone's thoughts through an illusion, enchanted conversation or carefully planted suggestion, roll+WIS.
+ WIN: Discover a concealed intention, remembered detail or secret the target has been trying to hide. Gain a concrete Clue.
+ HIT: Discover something useful, but the target senses an intrusion and becomes aware that someone has been probing their mind.
+ MISS: You uncover a memory that was never meant to be found. Your target becomes aware of the intrusion, and something within that memory becomes aware of you.

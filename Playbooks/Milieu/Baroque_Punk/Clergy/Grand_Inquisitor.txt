@@ -1,0 +1,42 @@
+[III] Baroque Punk / Grand Inquisitor | Heart: 4
+Caster: III: Divine (Holy, Banishing)
+Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Influence)
+
+The supreme commander of the Holy Office who wields papal decrees, torturous scrutiny, and legions of witch-hunters to purge heresy and burn whole cities in the name of divine order. Clad in crimson cardinal robes with an iron-bound papal seal, this fanatical ascetic carries the scent of incense and ash wherever they go, their cold gaze missing nothing that strays from absolute dogma.
+
+1) Papal Interdict (Social +CHA)
+When you read a solemn decree of excommunication or blockade against a city, noble house, or guild, roll+CHA.
+ WIN: The target is legally and spiritually outlawed. Their allies desert them, local guards refuse to obey them, and you gain a Clue about their hidden weaknesses.
+ HIT: The interdict takes hold but causes severe turmoil. Choose one: religious riots erupt in the streets, local merchants raise prices on your forces, or a powerful cardinal demands you rescind the decree.
+ MISS: The decree is rejected as false or tyrannical. Your political standing crumbles and the target gains leverage over you - they can name one of your agents for arrest.
+
+2) Questioning the Sinful (Exploration +INT)
+When you examine a suspect, relic, or occult document to extract the truth through scrutiny or torture, roll+INT.
+ WIN: You uncover exact truths, names of co-conspirators, and hidden dark motives. Gain two Clues.
+ HIT: You learn the core secret but at a cost. Choose one: the subject dies or goes mad before revealing everything, you uncover a truth that directly implicates one of your allies, or witnesses must be bribed or silenced with church assets.
+ MISS: The suspect deceives you with half-truths and curses your name as a tyrant. They gain the upper hand in the interrogation and can demand one concession from you.
+
+3) Scourge of Orthodoxy (Combat +STR)
+When you wade into battle wielding sanctified iron against heretics, monsters, or rebels, roll+STR.
+ WIN: Deal Harm 2 to your target. Choose one: drive them to their knees in repentance, shatter their dark weapon, or inspire adjacent allies who gain a Clue about the enemy's tactics.
+ HIT: Deal Harm 1 to your target but expose yourself to mortal harm. Choose one: take Harm 1, your holy robes are torn and you fight without armour next turn, or you are separated from your bodyguard.
+ MISS: Your strike is turned aside, exposing you to the enemy's retaliatory strike. Take Harm 2 and the enemy gains a Clue about your fighting style.
+
+4) Cleansing Flame (Magic +WIS)
+When you channel divine judgement to ignite holy fire upon corrupted ground, heretical shrines, or demonic entities, roll+WIS.
+ WIN: Holy flame engulfs the area, destroying occult magic and dealing Harm 3 to dark entities within range.
+ HIT: The fire burns bright but spreads wildly. Choose one: historical relics or valuable libraries burn in the blaze, an innocent bystander is caught in the flames and takes Harm 2, or you must spend church assets to control the inferno.
+ MISS: The dark forces quench your holy fire or turn the flames back upon your party. Your allies take Harm 1 and the occult presence grows stronger.
+
+5) Trial of Endurance (Risk)
+When you subject yourself to extreme hardship, poison, or torture to prove your divine favour or withstand an assault, choose one trade-off:
+- Take Harm 2 and gain a Clue about what truly corrupts this place or person.
+- Take Harm 1 and force one nearby NPC to reveal their deepest fear or secret sin aloud.
+- Take no Harm but accept that onlookers now question your divine protection; you lose face with the faithful present.
+
+6) Network of Informants (Narrative +INT)
+When you call upon the vast spy network of the Holy Office to manipulate political events across Italy, roll+INT.
+ WIN: You learn of an impending coup, dark ritual, or noble betrayal before it occurs and gain two Clues to alter its outcome or arrest the ringleaders.
+ HIT: You get the intelligence but your spies are exposed. Choose one: lose leverage over a local magistrate as your agents are executed, a rival prince discovers your spying, or the information is partially corrupted by double agents - one Clue is false.
+ MISS: Your network gives you false intelligence, leading your forces into a deadly ambush. Take Harm 1 and the enemy gains two Clues about your movements.
+

@@ -1,0 +1,41 @@
+[I] The Fool | Heart: 2
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+The sacred fool who tumbles off the edge of the known world with empty pockets and an open heart. Your naïveté is your shield and your danger - you cannot see the cliff but you dance upon its edge. Where others calculate risk, you leap; where they scheme in shadows, you speak aloud what everyone thinks. You are protected by purest innocence, which means you survive things that should kill you and create disasters no one planned for.
+
+1) Leap of Faith (Risk +DEX)
+When you throw yourself into danger without knowing what lies below, roll+DEX.
+ WIN: You land on your feet; choose 2: find something useful, avoid all harm, make an ally in the process.
+ HIT: You survive but barely; choose 1: separated from group, lose something valuable, attract unwanted attention.
+ MISS: The ground catches you hard - take Harm 3 and whatever was below is now your problem.
+
+2) Fool's Candour (Social +CHA)
+When you speak brutal truth to someone in power, roll+CHA.
+ WIN: Your honesty disarms them; choose 2: they reveal a secret, lower their guard, agree to your terms.
+ HIT: They are shaken but not convinced; choose 1: demand proof of sincerity, dismiss you as mad, call for guards.
+ MISS: Your words strike too deep - take Harm 1 and they now see you as an enemy.
+
+3) Lucky Serendipity (Narrative +WIS)
+When you reach for the one thing you need in a desperate moment, roll+WIS.
+ WIN: Your hand finds it; choose 2: exactly what needed, belongs to someone important, carries unexpected blessing.
+ HIT: You find something close; choose 1: damaged, not yours to keep, comes with complication.
+ MISS: You grab the wrong thing entirely - take Harm 1 and whatever you grabbed is now your problem.
+
+4) Walk the Wire (Exploration +DEX)
+When you cross a dangerous threshold with absolute confidence, roll+DEX.
+ WIN: You pass through unscathed; choose 2: discover hidden route, leave no trace, inspire ally to follow.
+ HIT: You make it across but consequences follow; choose 1: threshold closes behind you, alert something lurking there, lose nerve partway.
+ MISS: The threshold claims you - take Harm 2 and whatever guards the way now knows your name.
+
+5) Truth Unvarnished (Narrative +INT)
+When you cut through illusion, magic, or deception with sheer unfiltered perception, roll+INT.
+ WIN: The truth is laid bare; choose 2: see full picture, know who benefits from lie, find source of deception.
+ HIT: You see part of the truth; choose 1: illusion fights back, truth implicates ally, seeing costs you something.
+ MISS: The illusion traps you - take Harm 1 and now you believe what it shows you.
+
+6) The Last Laugh (Risk +CON)
+When you gamble everything on one absurd impossible gambit, roll+CON.
+ WIN: It works beyond all reason; choose 2: gain unlikely ally, turn enemy's weapon against them, escape the impossible.
+ HIT: It half-works; choose 1: exposed and vulnerable, plan requires sacrifice, someone else pays price for your gamble.
+ MISS: The gamble fails catastrophically - take Harm 3 and everyone watching now knows you're finished.
+

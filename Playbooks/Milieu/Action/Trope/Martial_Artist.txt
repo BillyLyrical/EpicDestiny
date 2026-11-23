@@ -1,0 +1,41 @@
+[I] Action / Martial Artist | Heart: 3
+Signature: Looks(Striking) Background(Elite) Drive(Mastery) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Combat)
+
+You move like water and hit like thunder. Your body is the weapon, your discipline the edge - no gun needed when precision and flow can shatter any defence. You read opponents before they strike, turn chairs into clubs, and meditate through chaos while others panic. But mastery demands constant proof; every fight tests whether your philosophy survives contact with reality.
+
+1) Reading the Opponent (Combat +WIS)
+When you study an enemy's stance, breathing, or tells before they attack, roll+WIS.
+ WIN: You know their next move. Spend a Clue to dodge it entirely or set up a counter that deals Harm 2.
+ HIT: You sense their opening but committing costs you - take Harm 1 from exposure or let them land first for Harm 1.
+ MISS: They fake you out and strike true for Harm 2; they now know your rhythm too.
+
+2) Improvised Arsenal (Risk +DEX)
+When you grab a random object and wield it as a weapon with flair, roll+DEX.
+ WIN: Choose 2: disarm them, knock them back, deal Harm 1, create an opening for an ally to strike.
+ HIT: You connect but the object breaks or flies from your grip - choose 1: you're off-balance (they get a free attack), you expose yourself (take Harm 1), or they catch it and hold it on you.
+ MISS: It shatters, misses, or backfires - take Harm 1 and they seize the moment to press their advantage.
+
+3) The Unseen Step (Stealth +DEX)
+When you move through a crowd, room, or guarded area with absolute silence, roll+DEX.
+ WIN: You're invisible. Choose 2: reach your objective unseen, avoid all detection, reposition an ally silently.
+ HIT: You're quiet but leave a trace - a scuff mark, disturbed object, or flicker of movement someone will notice later.
+ MISS: Spotted. Guards converge on you and your target escapes or prepares for you.
+
+4) One-Inch Punch (Combat +STR)
+When you deliver a devastating short-range strike from clinch or grapple range that should ignore armour, roll+STR.
+ WIN: You break through their defence - deal Harm 3 and choose 1: they're stunned for the next round, drop their weapon, or thrown back several feet.
+ HIT: You deal Harm 2 but must commit your whole body - you're off-balance and exposed to a counterattack.
+ MISS: You telegraph it; they counter and grapple you or disarm you completely.
+
+5) The Final Showdown (Social +CHA)
+When you challenge a worthy opponent to one-on-one unarmed combat with everything at stake, roll+CHA.
+ WIN: You dominate and defeat them, earning their respect or fear. Allies gain confidence - they can act decisively in the scene without hesitation.
+ HIT: You win but at cost - take Harm 2, burn through your energy (can't use another move this scene), or reveal a personal vulnerability to onlookers.
+ MISS: You lose; they defeat you publicly and their reputation grows while yours crumbles among those watching.
+
+6) Flurry of Blows (Performance)
+When you unleash a rapid flurry of strikes against one foe, pick your trade-off before striking:
+- Take Harm 1 from overextension; deal Harm 2 and they're winded for the next round.
+- Expose yourself to everyone else; deal Harm 3 but any other enemy may strike you freely this turn.
+- Burn all momentum; deal Harm 2, force them back several feet, but you cannot pursue or act again until they move first.
+

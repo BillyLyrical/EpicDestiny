@@ -1,0 +1,41 @@
+[II] The Chariot | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Superior) Mobility(Vehicle) Kit(Combat)
+
+You are the unstoppable force of pure will made manifest, driving forward through any opposition with destruction and creation harnessed to a single purpose. You do not ask permission; you advance, and the world rearranges itself around your trajectory. Your discipline is iron, your gaze fixed eternally on the destination no one else can reach. But momentum has its price: you cannot stop, you cannot change direction easily, and those who follow your path may not survive what you crush in your wake.
+
+1) Unstoppable Charge (COMBAT +STR)
+When you throw yourself at the enemy with absolute commitment, roll+STR.
+ WIN: You break through their formation, deal Harm 3 to the first target you strike, and reach your objective.
+ HIT: You break through but take Harm 2 from the impact, or your charge carries you past your objective into new danger.
+ MISS: Your charge is stopped dead; you take Harm 3 and lie exposed while enemies close in.
+
+2) Eye on the Goal (EXPLORATION +WIS)
+When you fix your sight on the objective and ignore all distractions, roll+WIS.
+ WIN: You find the quickest route, avoid every trap along the way, and gain a Clue about what awaits at the destination.
+ HIT: You reach the goal but miss something vital along the path, or arrive exhausted with Harm 1.
+ MISS: A false trail leads you astray; you waste precious time and take Harm 1 from exposure to the elements or predators.
+
+3) Iron Discipline (THEMATIC +CON)
+When you suppress fear, pain, or doubt through sheer willpower, roll+CON.
+ WIN: Your discipline holds absolutely; you overcome the obstacle and your composure steadies shaken allies.
+ HIT: Your discipline wavers momentarily; take Harm 1 from the strain, or an enemy notices your weakness and exploits it later.
+ MISS: Your discipline breaks; you falter visibly, take Harm 2, and enemies press their advantage with renewed confidence.
+
+4) Reining the Beasts (RISK +WIS)
+When you bring a rampaging creature or chaotic force under your control, roll+WIS.
+ WIN: You command it fully; direct its attacks and understand its nature completely.
+ HIT: You gain partial control; it obeys but is resentful, targets the wrong thing briefly, or your grip on it is temporary.
+ MISS: It breaks free entirely and turns on you or your allies for Harm 2 before fleeing or attacking again.
+
+5) Momentum of Victory (SOCIAL +CHA)
+When you press a tactical advantage to force surrender or compliance, roll+CHA.
+ WIN: The enemy capitulates fully; they yield resources, information, or territory without further resistance.
+ HIT: They yield partially; they negotiate terms unfavourable to you, retreat to fight another day, or comply while plotting revenge.
+ MISS: Your pressure backfires; they rally against you with fresh determination and seize the initiative.
+
+6) The Juggernaut (RISK +STR)
+When you abandon all concern for collateral damage to achieve your objective, roll+STR.
+ WIN: Nothing stops you; you achieve your objective completely and destroy everything in your path.
+ HIT: You achieve the objective but at terrible cost; allies take Harm 2, or the terrain is devastated irreversibly.
+ MISS: The destruction is total including your own position; you take Harm 3 and lose something precious to you forever.
+

@@ -1,0 +1,42 @@
+[II] Fairy / Iron Elf | Heart: 3
+Caster: III: Runic
+Signature: Looks(Ragged) Background(Outsider) Drive(Rebellion) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Technical)
+
+An exiled elven smith who binds the raw essence of the Feywild into cold iron machines and weapons to defy tradition and survive. Soot-streaked and scarred, they carry the metallic scent of ozone and oil, their forge-eye lens glowing as they perfect creations that nature itself would reject. Every piece they craft carries a cost in essence or memory, fueling an industrial rebellion against the "pure" magic of their former kin.
+
+1) Forge The Unnatural (Crafting +INT)
+When you spend time crafting a tool or weapon from cold iron, sacrificing something of value to power it, roll+INT.
+ WIN: The item is a masterpiece; it functions beyond expectation and its craftsmanship speaks for itself to anyone who examines it.
+ HIT: The item works but bears an obvious flaw - choose one: it requires constant attention, or it will break under stress.
+ MISS: The forge backfires; you take Harm 2 from shrapnel or heat and the materials are ruined.
+
+2) Cold Metal Strike (Combat +STR)
+When you strike a Fey creature with a cold iron weapon, roll+STR.
+ WIN: You deal Harm 3 and the target staggers, losing their footing.
+ HIT: You deal Harm 2; their innate magic flickers weakly for the scene.
+ MISS: Your weapon chips or jams; the target presses forward against you.
+
+3) Runic Resonance (Magic +INT)
+When you etch a rune onto an object or surface to create a lingering effect, roll+INT.
+ WIN: The rune holds firm and its power endures until the scene ends.
+ HIT: The rune works but is unstable; it triggers once then dissipates into ash.
+ MISS: The rune backfires on you; you suffer the effect's cost or damage yourself.
+
+4) Break The Binding (Risk +DEX)
+When you use your tools to dismantle a magical construct or break a Fey enchantment, roll+DEX.
+ WIN: The binding shatters instantly; the released energy crackles around you, invigorating.
+ HIT: You break it but the release causes a backlash; take Harm 2.
+ MISS: The binding holds and lashes out; you are restrained until someone frees you.
+
+5) Spark And Bellows (Performance +CHA)
+When you use a mechanical device to project an illusion or sound, roll+CHA.
+ WIN: The illusion or sound is convincing and holds everyone's attention without question.
+ HIT: It works but glitches occasionally, giving sharp-eyed observers reason to doubt.
+ MISS: The device malfunctions with a loud clatter, drawing every eye in the room toward you.
+
+6) Overclock The Soul (Narrative +CON)
+When you push your mechanical creations or yourself beyond their limits for a singular purpose, roll+CON.
+ WIN: You achieve something extraordinary, though your body or creation bears permanent strain.
+ HIT: You reach your goal but pay a lasting price - choose one: a chronic wound, a broken primary tool, or the loss of a cherished memory.
+ MISS: The overload causes catastrophic failure; everyone nearby takes Harm 3 and you collapse unconscious.
+

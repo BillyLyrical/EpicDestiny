@@ -1,0 +1,44 @@
+[III] GrimDarkMetal Fantasy / Tomb Lich | Heart: 3
+Caster: III: Divine (Banishing), Eldritch (Necromancy, Curse, Void)
+Signature: Looks(Imposing) Background(Clerical) Drive(Ambition) Weapon(Exotic) Armour(Heavy) Mobility(Foot) Kit(Esoteric)
+
+A terrifying, bandage-wrapped monarch risen from an ancient necropolis, wielding black magic and terrible curses. Your dried flesh is vulnerable to a single spark of fire, yet you command the dead with absolute authority. You pursue eternal dominion over life and death, reclaiming lost empire through necromantic power while your pitch-soaked wraps constantly threaten to ignite from stray torches or holy radiance.
+
+1) Choke of the Tomb-Rot (COMBAT +CON)
+When you strike a foe with your withered hands or blow grave-dust into their face, roll+CON.
+ WIN: You deal Harm 2. Their flesh begins to decay; they must act through rotting joints and failing muscles for the rest of the scene.
+ HIT: You deal Harm 1 and inflict Tomb-Rot, but your dry wraps tear - choose one: you overextend and leave yourself open to a counterattack, your armour breaks, or an attacker gains a clear shot at you.
+ MISS: Your strike misses wide. The target seizes the opening and deals you Harm 2 as they press their advantage.
+
+2) Hex of the Broken Pharaoh (MAGIC +INT)
+When you utter an ancient curse against a foe who dares strike or defy you, roll+INT.
+ WIN: Choose one: their weapon shatters on their next hit, their spell backfires on them, or they suffer Harm 1 whenever they take violent action this scene.
+ HIT: The curse takes hold but taxes your decayed throat - choose one: suffer Harm 1, lose your voice for the scene (cannot cast spoken spells), or the target learns they are cursed and becomes desperate.
+ MISS: The curse rebounds on your necrotic core. You suffer Harm 2 and the target gains confidence against you.
+
+3) Gaze of Ancient Majesty (SOCIAL +CHA)
+When you brandish your royal symbol and glare at mortals through your golden mask, roll+CHA.
+ WIN: Choose one: they reveal vital information, drop their arms in submission, or flee the chamber.
+ HIT: They hesitate but choose one: a strong-willed leader rallies them against you, they attack from range out of panic, or they demand a blood sacrifice to submit.
+ MISS: They recognise your undead nature without awe and react with holy fury - they deal you Harm 1 as they strike at you with righteous zeal.
+
+4) Sandstorm Shroud (RISK +DEX)
+When you raise your sceptre to summon a swirling vortex of choking black sand, roll+DEX.
+ WIN: The area is engulfed in blinding sand. Enemies are blinded and disoriented while you and allies gain cover.
+ HIT: The sandstorm rages but is hard to control - choose one: your allies are also blinded and must act blindly, your pitch-soaked wraps catch fire if torches are nearby (suffer Harm 2), or the storm disperses after only a moment.
+ MISS: The vortex spins wild, tearing at your linen wrappings and blowing away your holy relics. You suffer Harm 1 and lose your sceptre temporarily.
+
+5) Command the Dust (MAGIC)
+Requires: You have used Choke of the Tomb-Rot this session.
+When you chant in the dialect of forgotten empires to animate skeletons, mummies, or swarms of scarabs from the earth, choose one:
+- Your undead thralls absorb an attack meant for an ally (they take Harm 3 instead).
+- They block a doorway or passage against pursuers.
+- They drag down an enemy, dealing them Harm 2 and pinning them in place.
+But you must pay a price - choose one: the thralls crumble after performing their task, they smash nearby fragile gear or artefacts, or they consume your life force (you suffer Harm 1).
+
+6) Decree of Abyssal Damnation (NARRATIVE +WIS)
+When you declare a permanent dynastic curse upon a bloodline, city district, or fortress, roll+WIS.
+ WIN: The location or bloodline is blighted. Crops rot, water turns to dark bile, and those under the curse suffer continuous misfortune until a specific ritual is performed. You gain a Clue about what will break the curse.
+ HIT: The curse settles but demands an immediate price - choose one: your maximum Heart is reduced by 1 until the curse is lifted, your location is marked by divine hunters, or an ally suffers a lingering affliction (Harm 1 that cannot be healed normally).
+ MISS: The weight of the god-kings collapses on you. Your holy symbol shatters and you suffer Harm 3 as the curse partially takes hold of you instead.
+

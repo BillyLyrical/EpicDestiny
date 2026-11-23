@@ -1,0 +1,38 @@
+[I] Underground / Speed-Freak | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Subterfuge)
+
+A twitching bundle of fried nerves and widened pupils who converts dangerous hyperactivity into lightning-fast reflex actions before anyone else can react. Constantly on edge, perpetually seeking the next fix to keep the tremors at bay, they move through the world in a blur of kinetic chaos - too fast for most people to track, but burning themselves out with every surge.
+
+1) Twitch Reflex (Combat +DEX)
+When an attack or hazard targets you, roll+DEX.
+ WIN: You dodge perfectly and immediately slip past your attacker into a better position.
+ HIT: You avoid the damage but stumble back, dropping whatever you are holding.
+ MISS: The blow lands for Harm 2 and your jittery nerves make you flinch visibly to everyone nearby.
+
+2) Hyperactive Focus (Exploration +INT)
+When you search a chaotic or fast-moving situation for something specific, roll+INT.
+ WIN: You spot exactly what you need and know where it is headed next.
+ HIT: You find it, but your frantic searching draws the attention of one nearby observer who now watches you.
+ MISS: Your focus shatters; you latch onto a false detail that leads you astray.
+
+3) Jitterbug Dash (Stealth +DEX)
+When you move quickly through a crowded or obstructed area while under pressure, roll+DEX.
+ WIN: You weave through the chaos unseen and arrive at your destination ahead of everyone else.
+ HIT: You reach your destination but one observant person catches sight of you passing by.
+ MISS: You collide with someone or something, causing a scene that draws all nearby attention to you.
+
+4) Amphetamine Rush (Risk +CON)
+When you pop a stimulant to push yourself beyond normal limits, roll+CON.
+ WIN: Your body surges with energy; you can act twice before anyone else reacts.
+ HIT: You get one burst of extra speed, but your hands shake violently afterward.
+ MISS: The dose hits too hard; you seize up for a moment and take Harm 1 from cardiac stress.
+
+5) Overclocked Brain (Narrative +CHA)
+When you use your manic intensity to convince someone of something urgent or absurd, roll+CHA.
+ WIN: They are swept up in your energy and agree to your request right away.
+ HIT: They are confused but willing; they will go along if you offer them something tangible in return.
+ MISS: Your intensity comes across as threatening; they back away from you, wary or hostile.
+
+6) Still Water (Thematic)
+When you need to appear calm or unconscious, you can slow your breathing and heart rate until you seem dead. This takes a moment to set up but once achieved, even close inspection will not reveal that you are alive.
+

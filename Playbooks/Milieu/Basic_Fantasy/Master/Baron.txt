@@ -1,0 +1,42 @@
+[III] Basic Fantasy / Baron | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Ridden) Kit(Influence)
+
+A battle-tested warrior who commands a stone keep and leads heavy cavalry to clear the wilderness, applying grand feudal forms to practical dungeon-crawling problems. Your barony grows through systematic conquest and governance, but peasants revolt over grain prices while monsters approach, and your solemn authority is constantly tested by the petty realities of ruling actual people rather than abstract subjects.
+
+1) Feudal Charge (Combat +STR)
+When you lead a mounted or heavy infantry charge into an enemy battle line, roll+STR.
+ WIN: You shatter their formation. Deal Harm 3 to the front rank and your forces take position behind them, cutting off retreat.
+ HIT: You break through but choose one: your mounts suffer (no cavalry moves until rested), you are isolated from your garrison, or your heavy armour is dented (-1 Armour forward).
+ MISS: The enemy spearline holds. Your charge stalls and the GM places a new threat in your exposed flank.
+
+2) Barony Taxes & Levies (Social +CHA)
+When you inspect your lands to collect taxes, supplies, or muster fresh levies from peasants, roll+CHA.
+ WIN: You fill the baronial coffers and arm your garrison. Gain a Clue about regional threats and your troops are battle-ready.
+ HIT: You gather resources but choose one: local unrest grows among peasants, a rival lord claims border infringement, or you spend heavily on bribe-gifts to keep peace.
+ MISS: A tax revolt erupts or monster raids have impoverished the peasantry. Your coffers are empty and the GM reveals what the peasants know that you do not.
+
+3) Hex-Sweeping Patrol (Exploration +WIS)
+When you lead crossbowmen and men-at-arms into an uncharted or monster-infested wilderness hex, roll+WIS.
+ WIN: You clear the hex of major threats and map its strategic value. Your forces hold the area and you gain a Clue about deeper dangers beyond.
+ HIT: You secure the hex but choose one: you discover a deep-rooted lair requiring siege, an ambush wounds your scouts (Harm 1 to patrol), or environmental hazards stall progress.
+ MISS: Your patrol is lured into a deadly trap. The GM reveals what ambushed them and places your forces at immediate disadvantage.
+
+4) Architect of the Realm (Crafting +INT)
+When you commission construction of a keep, tower, or fortification, choose one:
+- Stone Keep: Substantial gold cost; provides secure rest for party and garrison, immune to surprise attacks below Harm 3.
+- Watchtower Network: Moderate cost; grants early warning (a Clue) when enemies approach within two hexes.
+- Reinforced Palisade: Low cost; blocks monster incursions but can be burned or undermined by determined foes.
+Construction takes time proportional to scale. Rivals may sabotage during building - the GM will test your defences before completion.
+
+5) Garrison Bastion (Recovery +CON)
+When you retreat behind stone walls to rally your garrison and tend wounded troops, roll+CON.
+ WIN: Your troops recover fully. All PCs in the keep restore their Heart and your defences are restored.
+ HIT: You hold the keep but choose one: siege engines batter outer walls (defences weakened), supplies run low (must forage or trade soon), or traitors attempt to open gates.
+ MISS: Enemy forces breach the courtyard wall before preparations complete. Your garrison is scattered and you must fight in close quarters within your own keep.
+
+6) High Feudal Mandate (Thematic +CHA)
+When you publicly declare authority over disputed territory or demand fealty from a rival lord, roll+CHA.
+ WIN: They accept your mandate without bloodshed. Choose one: they pay tribute, join as loyal vassals, or cede claims to disputed hexes.
+ HIT: They yield but choose one: they demand a hostage or marriage pact, they agree under duress while plotting treason, or a neighbouring baron takes offence at your expansion.
+ MISS: Your mandate is publicly defied. The rival lord gains support from those who witnessed your overreach, and you must back down or fight for face.
+

@@ -1,0 +1,41 @@
+[II] Underground | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(None) Kit(Subterfuge)
+
+The Underground is an architect of crime who treats the city's systems as puzzles to be solved and exploited. Where others see walls, they see load-bearing calculations; where others see people, they see variables in an equation. Their obsession with precision borders on madness - every plan must execute without deviation from the blueprint, or it is not a plan at all but merely hope dressed up as strategy. They build empires not through force but through leverage: knowing who owes whom, what secrets hide behind which doors, and exactly how much pressure to apply before each piece of the city's machinery breaks in their favour.
+
+1) Analyze Layout (Exploration +INT)
+When you study a building, system, or security routine for an operation, roll+INT.
+ WIN: You identify three distinct vulnerabilities - guard rotation gaps, weak structural points, outdated locks. Pick one to exploit; the GM must honour it as a real opening.
+ HIT: You find one vulnerability and one complication. The complication is real and will matter unless you account for it in your plan.
+ MISS: Your focus breaks. A patrol or routine change you missed now exposes you - Harm 1 from being caught off guard, and the GM reveals an immediate threat.
+
+2) Recruit Specialist (Social +CHA)
+When you approach a potential crew member with an offer they cannot refuse, roll+CHA.
+ WIN: They join your operation and bring a specific skill or resource of your choice. You gain a Clue about their expertise.
+ HIT: They join but demand a contingency favour to be named later. This creates mutual suspicion that may surface at the worst moment.
+ MISS: They refuse and report your approach to authorities or a rival gang. You are now watched, and the GM names who knows you're operating.
+
+3) Forge Credentials (Crafting +INT)
+When you create fake IDs, passes, or documents to bypass security, roll+INT.
+ WIN: The credentials pass any single check perfectly. Use them once per operation without suspicion.
+ HIT: The credentials work for one person, once only. After use they are flagged and cannot be reused.
+ MISS: The forgery is detected immediately upon use. You must flee or face capture - Harm 1 from the scramble to escape.
+
+4) Contingency Plan (Risk +WIS)
+When a plan goes sideways during an operation, you may call a contingency, roll+WIS.
+ WIN: You pivot flawlessly. The current complication is bypassed and your crew gains momentum - the GM must describe how things improve.
+ HIT: You salvage the situation but at a cost: lose a piece of equipment or leave one person behind to cover your retreat.
+ MISS: Your backup plan fails spectacularly. The operation is compromised; you must flee immediately, leaving everything behind.
+
+5) Chessmaster's Move (Narrative +CHA)
+When you manipulate the social landscape to isolate an enemy or force a confrontation, roll+CHA.
+ WIN: You successfully frame or manipulate your target into vulnerability. They are isolated - cannot call for help or backup for one scene.
+ HIT: The target grows suspicious but does not realise they have been played yet. They hesitate before acting, buying you a moment of advantage.
+ MISS: Your manipulation is seen through. The target becomes hostile and alerts others to your presence immediately.
+
+6) Vault Breaker (Stealth +DEX)
+When you attempt to crack a high-security safe or vault, roll+DEX.
+ WIN: You open it silently and leave no trace of entry. The contents are yours without alarm.
+ HIT: You open it but trigger a silent alarm or leave physical evidence - scratches, fingerprints, disturbed dust. The GM decides when this is discovered.
+ MISS: The vault's security triggers a lockdown or loud alarm. Spend one Clue to escape unseen, or face capture with Harm 2 from the security response.
+

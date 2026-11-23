@@ -1,0 +1,42 @@
+[II] Fairy / Fiddler | Heart: 3
+Caster: III: Illusion (Sonic, Charm)
+Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+You are a skeletal virtuoso whose bone violin plays melodies that compel bodies into dance against their will. Your music strips away concentration, wears down crowds to exhaustion, and in your final bow can force enemies into a death-dance until they collapse. You pursue the perfect performance in ever more dangerous locations, but your instrument is fragile, your art demands sacrifice, and sometimes - tragically - the music stops for everyone.
+
+1) Dance of Death (Performance +CHA)
+When you play a haunting melody at a single creature within earshot to compel their movement, roll+CHA.
+ WIN: They must move toward the nearest hazard or edge and spend their next action dancing wildly.
+ HIT: They dance in place, unable to take other actions for one turn, but may choose which direction to face.
+ MISS: The music falters; they are merely unsettled and move away from you, and your violin string snaps taut against your wrist (Harm 1).
+
+2) Devil's Trill (Risk +INT)
+When you play a piercing, discordant note at a target to break their concentration or composure, roll+INT.
+ WIN: They clutch their head in agony; take Harm 1 and cannot take a reaction on their next turn.
+ HIT: They are distracted by the noise; they cannot take a bonus action on their next turn, but you draw attention to yourself.
+ MISS: The note screeches out of tune; everyone nearby turns to stare at you, and your bow hair frays (lose one use this scene).
+
+3) Hypnotic Cadence (Social)
+When you play a slow, rhythmic tune for a crowd to calm or sway them, choose one:
+- Play softly: entrance three targets; no hostile actions until music stops.
+- Play loudly: affect all in earshot; half entranced, half suspicious of you.
+- Play discordantly: unsettle all; none can act one turn, but they remember your face.
+
+4) Snap the Strings (Combat +STR)
+When you violently break a string on your violin to release stored energy in combat, roll+STR.
+ WIN: A shockwave of sonic energy blasts outward; targets take Harm 2 and are knocked prone.
+ HIT: The blast is weaker; targets take Harm 1 and are pushed back, but the broken string leaves you unable to play for one turn.
+ MISS: The string snaps harmlessly; you lose the ability to use your violin for the rest of the scene unless you spend a turn re-stringing it with trembling fingers.
+
+5) Exhausting Jig (Thematic +CON)
+When you play a relentless, high-tempo song targeting a group to wear them down, roll+CON.
+ WIN: All targets must dance until they collapse from exhaustion; take Harm 1 per round for up to three rounds or until unconscious.
+ HIT: Targets dance for one round, taking Harm 1 and becoming fatigued (cannot move more than half their speed next turn).
+ MISS: You overexert yourself; you take Harm 2 fatigue damage and must spend a turn recovering your breath while they laugh at your wheezing.
+
+6) Last Bow (Narrative +CHA)
+When you play your final piece as a dying act or ultimate sacrifice, roll+CHA.
+ WIN: All enemies in earshot are forced into a death-dance until they die over several rounds; you perish instantly upon completing the song.
+ HIT: Enemies are forced to dance for two rounds, taking Harm 1 each round; you fall unconscious but survive, your body broken from the effort.
+ MISS: Your performance is a tragic failure; you die without affecting anyone else, and your violin cracks down the middle.
+

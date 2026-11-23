@@ -1,0 +1,41 @@
+[II] Sell-Out | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(None) Kit(Influence)
+
+A former revolutionary who traded ideals for a seat at the table of power, now operating as a high-society fixer with intimate knowledge of both the establishment and the underground. Tailored suits hide calloused hands; expensive watches tick over memories of street fights. Every advantage carries guilt, every secret is both weapon and wound.
+
+1) Corporate Coin (Social +CHA)
+When you offer a bribe, gift, or financial incentive to sway a decision, roll+CHA.
+ WIN: They accept and grant your request immediately. You gain a Clue about their private interests.
+ HIT: They accept but demand a favour in return of equal weight. Your request is granted, but they now hold leverage over you.
+ MISS: They take the gift and report you to their superiors or authorities.
+
+2) Inside Knowledge (Exploration +INT)
+When you draw on your former life among radicals to recall details about a person, organisation, or system, roll+INT.
+ WIN: You gain precise, current information and earn a Clue that reveals a hidden weakness or connection.
+ HIT: You learn useful but general information. Someone who knows the subject takes notice of your inquiry.
+ MISS: Your memory betrays you; the information is outdated or wrong, leading you into an ambush set by those who know your past.
+
+3) Hollow Shell (Combat +CON)
+When attacked with no immediate way to fight back, roll+CON.
+ WIN: You appear completely broken and defeated. Your attacker loses interest and moves on; you take no Harm.
+ HIT: You take Harm 1 but your attacker believes you are finished. You gain an opening to slip away unnoticed.
+ MISS: You are captured or incapacitated. Your attacker takes you prisoner for interrogation.
+
+4) Two-Faced Deal (Social)
+When you broker an agreement between enemies who distrust each other, choose one:
+- Both sides honour your terms for one scene, but both suspect you of manipulation.
+- One side trusts you completely; the other demands a price later to keep their silence.
+- You secure what you want now, but both factions learn you are playing them and mark you as a target.
+
+5) Bad Conscience (Thematic +WIS)
+When your past catches up to you or guilt overwhelms you in a critical moment, roll+WIS.
+ WIN: You face the ghost of what you did and gain sharp insight into the current situation. Earn a Clue that reveals how to resolve the immediate crisis.
+ HIT: Your guilt freezes you for an instant; the next move you make is hindered as enemies close in or opportunities slip away.
+ MISS: Your breakdown becomes visible - a panic attack, tears, trembling hands. Nearby enemies notice your vulnerability and exploit it.
+
+6) Systemic Access (Stealth +DEX)
+When you use your high-society credentials to enter a restricted area or bypass security, roll+DEX.
+ WIN: You enter undetected and gain a Clue about the location's layout or routines.
+ HIT: You enter but leave a trace - a dropped item, a signature on a log. Security will discover the breach soon.
+ MISS: Your credentials are flagged as fraudulent. Alarms sound and you are pursued by armed guards.
+

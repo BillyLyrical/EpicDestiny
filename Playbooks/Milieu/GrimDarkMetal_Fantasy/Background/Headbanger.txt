@@ -1,0 +1,41 @@
+[I] GrimDarkMetal Fantasy / Headbanger | Heart: 3
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Combat)
+
+A greasy, unwashed youth in a ratty denim vest who blunders through a terrifying, rotting world driven by heavy riffs, unearned confidence, and sheer loud-mouthed stubbornness. They solve delicate problems with noise, charge into danger without planning, and protect companions by refusing to back down - achieving heroism not through skill but through dumb luck and an absolute refusal to die quietly.
+
+1) Windmill Windup (Combat +STR)
+When you thrash your weapon in wide circles and wade into a fight, roll+STR.
+ WIN: Deal Harm 2 to one target and shove nearby lesser foes back out of reach.
+ HIT: Deal Harm 1, but choose: spin dizzy and miss your next attack, drop your weapon, or leave yourself open to an immediate counter-attack.
+ MISS: Your swing misses and the momentum sends you crashing face-first into the dirt; take Harm 1 and a foe strikes you for Harm 2.
+
+2) Ear-Splitting Bellow (Social +CHA)
+When you scream at the top of your lungs to intimidate foes or rally allies, roll+CHA.
+ WIN: Enemies hesitate, shaken by your volume; they must act after everyone else this round while allies gain a clear opening to strike first.
+ HIT: You make a scene but choose: your voice cracks and an enemy laughs at you, every foe in the room turns toward you, or an ally gets startled too.
+ MISS: Your shout sounds like a squeaking pig; enemies laugh and one takes a swing at you for Harm 1 while allies cringe away.
+
+3) Dumb Luck Headbutt (Risk +CON)
+When you throw your head into an incoming blow, trap, or hazard without flinching, roll+CON.
+ WIN: Your thick skull absorbs the impact; reduce the harm by one step and gain a Clue about what struck you.
+ HIT: You survive but choose: lose sight for a moment and fumble your next attempt, ears ring and you miss the next sound, or drop whatever you are holding.
+ MISS: The blow rattles your brain completely; take full harm plus Harm 1 more and fall prone.
+
+4) Gut-Check Intuition (Exploration +WIS)
+When you stop thinking and trust raw instinct to spot danger or find a way through, roll+WIS.
+ WIN: You stumble onto the correct path, trap, or hidden enemy; gain a Clue about it.
+ HIT: You spot something useful but choose: trigger a minor annoyance, break a piece of gear, or separate yourself from the group.
+ MISS: Your instincts lead you straight into trouble; take Harm 1 and reveal your position to any nearby foes.
+
+5) Heavy Metal Thunder (Performance +CHA)
+When you slam your weapon against shield, armour, or stone to create a deafening rhythm, roll+CHA.
+ WIN: The booming resonance disrupts magic in the room; enemy spellcasters lose their focus for one exchange and must restart their casting.
+ HIT: The noise is intense but choose: your weapon chips and deals Harm 1 less until fixed, you deafen yourself temporarily, or distant monsters are attracted.
+ MISS: The impact shatters your weapon or arm protection; take Harm 1 and stand ringing and defenceless.
+
+6) Stage Dive (Combat +DEX)
+When you hurl your body off a ledge, table, or elevated position straight into enemies below, roll+DEX.
+ WIN: You crash onto your target for Harm 2, knocking them and adjacent foes prone.
+ HIT: You land the hit but choose: take Harm 1 from the fall yourself, scatter your gear across the floor, or get pinned under the enemy you squashed.
+ MISS: Nobody catches you; you slam hard onto the floor isolated and vulnerable, taking Harm 2 while a foe strikes for Harm 1.
+

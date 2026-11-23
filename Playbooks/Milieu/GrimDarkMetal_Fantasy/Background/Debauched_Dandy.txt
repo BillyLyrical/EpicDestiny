@@ -1,0 +1,35 @@
+[II] GrimDarkMetal Fantasy / Debauched Dandy | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Influence)
+
+A powder-faced, silk-clad aristocrat of the decaying capital who survives through biting sarcasm, outrageous fashion, and unshakeable entitlement. Where others see ruin, they see an opportunity to prove that style and etiquette endure even as wizard towers crumble into toxic runoff. Their vanity is both armour and weapon; their poise, a deliberate performance against the void.
+
+1) Cutting Wit (Social +CHA)
+When you deliver a razor-sharp satirical insult to humiliate or unnerve a target, roll+CHA.
+ WIN: Your remark leaves them stunned and humiliated. Choose two: they lose their next action in shock; nearby spectators turn against them; you learn one true secret about them from their reaction.
+ HIT: Your insult lands but choose one: you alienate an ally or onlooker; the target attacks you in fury; your remark draws unwanted attention from guards or superiors.
+ MISS: Your insult falls flat and sounds pathetic. The target laughs openly, gains confidence against you, and reveals a mocking truth about your own pretensions.
+
+2) Fashion Forward (Performance +CHA)
+When you stride into a dismal room flaunting extravagant attire to captivate or distract, roll+CHA.
+ WIN: Your style commands the room. Choose two from this list: gain immediate audience with the leader; distract everyone from a secret action by an ally; force a rival to match your extravagance at great cost; make one enemy hesitate in disgust; learn what fashion trend would sway this crowd.
+ HIT: Your style impresses but choose one: you are viewed as an out-of-touch buffoon; your bright clothes draw focused enemy archers; you ruin a delicate piece of silk on a jagged edge.
+ MISS: Your attire offends local customs grotesquely. You are ejected or mocked, and the leader declares you unwelcome in their domain.
+
+3) Duellist's Flourish (Combat +DEX)
+When you fence with rapier or sword-cane using aristocratic poise to strike a foe, roll+DEX.
+ WIN: You deliver a precise, elegant thrust dealing Harm 2. Your opponent stumbles back, disarmed of their composure if not their weapon.
+ HIT: You deal Harm 1 but choose one: you snag your lace sleeve on their armour; your weapon gets parried and you must recover it; mud splashes onto your boots from the struggle.
+ MISS: You over-extend during a flamboyant lunge, stumble into danger, and take Harm 2 from a counter-strike or environmental hazard.
+
+4) Gilded Evasion (Risk +DEX)
+When you're in danger of being splattered with blood or mud while maintaining your aristocratic poise, you may slip through untouched by the filth, repositioning safely behind cover or to a cleaner spot. No roll required; your training and reflexes are assumed. However, if you attempt this while already visibly dishevelled or if the hazard is magical rather than mundane, the GM may require a roll+DEX instead.
+
+5) Absinthe Absolution (Recovery +CON)
+When you swig heavily from your flask of green absinthe mid-crisis, recover 1 Harm and choose one: gain a momentary vision of decay that reveals one hidden threat or weakness; or blurt out a scandalous secret about someone nearby, giving you leverage over them but drawing their suspicion.
+
+6) The Dandy's Code (Social +INT)
+When an enemy or authority figure is bound by any code of honour, etiquette, or tradition - even one they've forgotten - invoke it to demand a favour, ceasefire, or hospitality, roll+INT.
+ WIN: They honour the code out of social fear or tradition. You get what you demanded and your reputation grows among those who value such codes.
+ HIT: They comply but choose one: they demand an immediate expensive favour in return; they hold a deep grudge and plan revenge; they only help halfway, technically satisfying the code's letter.
+ MISS: They mock your dead lineage, treat you like a common beggar, and openly break their own code to spite you - revealing how hollow such traditions have become.
+

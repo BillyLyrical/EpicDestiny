@@ -1,0 +1,39 @@
+[I] Basic Fantasy / Half-Elf | Heart: 2
+Caster: Level I: Charm, Arcane
+Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A wanderer caught between two worlds, the half-elf belongs everywhere and nowhere. Their mixed blood grants them elven grace and longevity alongside human grit and ambition, making them adaptable to any dungeon corridor or courtly intrigue - yet never truly accepted by either race. They learn quickly from everyone they meet, borrowing skills and customs like a magpie collecting shiny trinkets, but this versatility masks a deeper restlessness: the half-elf fears settling down because home is a concept that has always eluded them. Their greatest strength - reading any situation through dual perspectives - is also their weakness, for they see too many angles and sometimes lose sight of which path to take.
+
+1) Blended Strike (COMBAT +DEX)
+When you combine fluid elven footwork with direct human striking power in melee or ranged combat, roll+DEX.
+ WIN: You deal Harm 2 to your target and they stumble back, giving you the open ground.
+ HIT: You deal Harm 1 to your target but your stance breaks; they get a free swing at you before you recover.
+ MISS: You misjudge the timing entirely. Your weapon catches on their guard and you take Harm 1 from their counter-strike.
+
+2) Two-World Insight (EXPLORATION +WIS)
+When you read a room, ancient ruin, or social gathering by drawing on both sylvan intuition and human observation, roll+WIS.
+ WIN: Ask the GM two questions: What here is not what it appears to be? Who or what poses the greatest threat in this space? What recent history shaped this place? You gain a Clue about each answer.
+ HIT: Ask one question from above. Your inspection reveals your presence to whatever lurks nearby, and they now know where you stand.
+ MISS: You misread the signs entirely. You step onto a hidden trigger or walk directly into the path of an ambush; take Harm 1 as it strikes.
+
+3) Quick Study (RISK +INT)
+When you attempt a task, magic check, or physical trick you have seen an ally perform but never tried yourself, roll+INT.
+ WIN: You perform the action cleanly and gain a Clue about how to improve your technique for next time.
+ HIT: You pull it off, but choose one: the attempt is sloppy and takes twice as long; it consumes an extra supply or gear point; you leave behind obvious traces of your amateur work.
+ MISS: Your attempt fails drastically. The lock breaks, the spell backfires, or the mechanism jams shut permanently.
+
+4) Diplomat's Charm (SOCIAL +CHA)
+When you leverage your outsider perspective to calm tense negotiations or sway an unfamiliar faction, roll+CHA.
+ WIN: The target hears you out, lowers their guard, and treats you as a neutral third party. They reveal what they truly want from this situation.
+ HIT: They listen to you but choose one: they demand a specific trade or favour before proceeding; they remain deeply suspicious of your companions even while dealing with you.
+ MISS: Your words strike the wrong chord and offend their traditions. The target turns hostile toward you specifically, and any deal is off.
+
+5) Pass As Either (SOCIAL)
+When you need to enter a place reserved for humans or elves, you can adopt the mannerisms, speech patterns, and appearance of that race. You gain access without rolling. However, if someone who knows both races well scrutinises you directly - asking pointed questions about your upbringing, customs, or history - you must answer convincingly or be exposed as an outsider.
+
+6) Dual Bloodline Resilience (RECOVERY +CON)
+When you fight off toxins, disease, sleep magic, or extreme environmental conditions that would break a single-blooded person, roll+CON.
+ WIN: You shake off the condition entirely and feel renewed; your mixed heritage has fortified you against this particular affliction.
+ HIT: You resist the worst effects but choose one: you are left sluggish and slow until you rest properly; you must consume double rations or drink medicinal draughts to fully recover.
+ MISS: Your dual bloodlines clash within you, causing the effect to hit twice as hard. Take Harm 2 from the combined stress on your body.
+

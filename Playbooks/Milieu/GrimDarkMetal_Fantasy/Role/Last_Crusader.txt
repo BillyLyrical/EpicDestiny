@@ -1,0 +1,38 @@
+[II] GrimDarkMetal Fantasy / Last Crusader | Heart: 4
+Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Heavy) Armour(Heavy) Mobility(Foot) Kit(Combat)
+
+A fanatic sealed in corroded plate armour who wields a massive two-handed flail with holy fury, muttering desperate prayers into a sky that never answers. Their rusted conviction is absolute even as their world decays; they seek salvation through violence and penance alike, seeing heresy in every shadow and mercy in every wound endured.
+
+1) Reckless Cleave (Combat +STR)
+When you swing your heavy flail with wide, indiscriminate fury, roll+STR.
+ WIN: You smash through your target's defences, dealing Harm 3 and knocking them and any adjacent foes to the ground.
+ HIT: Your flail strikes true but choose one: it catches on the environment, leaving you exposed; an ally in the sweep takes Harm 1; or your weapon arm numbs from the impact.
+ MISS: Your wild swing embeds the iron head into stone or a foe's armour. You're disarmed and off-balance.
+
+2) Unyielding Vow (Risk +CON)
+When you brace against an unavoidable incoming attack or hazard through sheer fanatic grit, roll+CON.
+ WIN: You absorb the blow completely; your attacker staggers back from the impact.
+ HIT: You stand your ground but choose one: your armour buckles (reduce your armour by 1), you suffer Harm 1, or you're pinned in place until freed.
+ MISS: Your rusted armour gives way under the stress. You take Harm 2 and are knocked prone.
+
+3) Preach to the Unworthy (Social +CHA)
+When you bellow holy scripture and condemnation to demoralise or command a crowd or enemy force, roll+CHA.
+ WIN: Your targets freeze in awe or terror; you may issue one order that they must obey or attempt to flee.
+ HIT: They break eye contact and falter but choose one: a leader steps forward to challenge you; their fear turns to violent desperation; or you draw the attention of distant observers.
+ MISS: Your fanatical babbling sounds like unhinged madness. Nearby listeners turn hostile or flee in panic.
+
+4) Sentry of the Faith (Exploration +WIS)
+When you scan a location for hidden threats through your obsessive religious lens, roll+WIS.
+ WIN: You detect the concealed danger and learn its exact position and nature; gain 1 Clue about exploiting it.
+ HIT: You sense danger but choose one: you miss its exact location; you misinterpret its nature; or your loud iron movement gives away your presence.
+ MISS: Your fixation on perceived heresy blinds you to immediate physical danger. You take Harm 1 from an unseen source.
+
+5) Silent Litany (Recovery)
+When you kneel amidst the carnage to pray to your silent gods after a battle, you may recover up to 2 Heart. The prayer takes a full minute of stillness during which you're vulnerable; if attacked or disturbed before completing it, you lose any unspent recovery and take Harm 1 from the interruption.
+
+6) Gospel of Despair (Narrative +INT)
+When you force an enemy or NPC to confront the hopeless reality underlying their beliefs, roll+INT.
+ WIN: They break under the revelation, abandoning their current goal or surrendering to your cause.
+ HIT: Their conviction shatters but choose one: they fall into mindless rage; they become a suicidal hazard to all nearby; or they flee into dangerous unknown territory.
+ MISS: They turn your despair back on you; you're shaken and must withdraw from the confrontation, granting them a clear opening against you or your allies.
+

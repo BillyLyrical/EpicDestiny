@@ -1,0 +1,41 @@
+[II] Pulp / Mystic | Heart: 2
+Caster: III: Illusion (Charm), Divination, Void (Curse)
+Signature: Looks(Exotic) Background(Academic) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Augmented) Kit(Esoteric)
+
+A turban-wearing scholar of the unknown who channels Atlantean mantras and bends minds with a single hypnotic gaze. You float above the fray, reading tarot cards to glimpse doom before it strikes, while your glowing third-eye amulet pulses with forbidden knowledge. Your silk robes smell of sandalwood and ozone; your piercing luminous eyes see what others cannot - and sometimes what they should not.
+
+1) Hypnotic Gaze (Social +CHA)
+When you lock eyes with a target and chant low mantras to dominate their concentration, roll+CHA.
+ WIN: They fall under your spell. Choose 1: they freeze in place, drop what they hold, or answer one direct question truthfully.
+ HIT: Their mind falters but fights back - choose 1: they obey for a single second before snapping out of it, they are dazed and take Harm 1 from the mental strain, or they realise what you tried to do.
+ MISS: Their willpower rebounds into you. You take Harm 1 and they act on their own agenda against you.
+
+2) Tarot Premonition (Exploration +WIS)
+When you draw cards to glimpse immediate danger ahead, roll+WIS.
+ WIN: The signs are clear. Ask the GM two questions about upcoming traps, ambushes, or hidden foes, and gain a Clue about how to avoid them.
+ HIT: The cards reveal a glimpse but with ominous imagery - ask one question, but the GM reveals a disturbing complication you must now face.
+ MISS: You stare into the void and it stares back. You take Harm 1 and the GM reveals an unexpected threat that has already begun closing in.
+
+3) Telepathic Shockwave (Combat +INT)
+When you project a blast of raw psychic force at an enemy's mind, roll+INT.
+ WIN: The shockwave hits hard. Deal Harm 2 to them and choose 1: knock them flat, force them to strike an ally, or stun them for the next exchange.
+ HIT: The mental blast connects but strains your brain - deal Harm 1 to them, but you take Harm 1 from a nosebleed and leave yourself open to physical attack.
+ MISS: Their mind is a fortress; your psychic link backfires. You take Harm 2 and they gain the upper hand against you.
+
+4) Trance of Restoration (Recovery)
+When you sit in deep meditation with an injured or shaken ally, choose one:
+- They recover from all current Harm but you absorb their fatigue, taking Harm 1 yourself.
+- You clear a mental debuff affecting them and gain a Clue about its source, but it takes time leaving you both vulnerable to interruption.
+
+5) Mystic Levitation (Risk +DEX)
+When you rise into the air on ethereal currents to glide past hazards or hover above battle, roll+DEX.
+ WIN: You drift gracefully through the air, completely ignoring ground hazards. Gain a Clue about the best position from which to act next.
+ HIT: You levitate but the currents are unstable - choose 1: you get caught in a high draft and float out of position, or you drop a small item as you rise.
+ MISS: The mystic energy collapses mid-air. You take Harm 2 from the fall and land in an exposed spot.
+
+6) Veil of Illusion (Magic +INT)
+When you weave silk and incense to cast a sensory hallucination over enemies, roll+INT.
+ WIN: The illusion takes complete hold. Enemies see, hear, or smell whatever false sight you construct for the entire scene.
+ HIT: The illusion works but has a flaw - choose 1: it flickers if closely inspected, it only affects a single target, or keeping it active requires your absolute concentration so you cannot move.
+ MISS: The illusion shatters immediately, revealing your location and heightening enemy awareness against you.
+

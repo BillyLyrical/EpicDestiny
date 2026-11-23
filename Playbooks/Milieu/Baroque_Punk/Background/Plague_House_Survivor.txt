@@ -1,0 +1,41 @@
+[I] Baroque Punk / Plague House Survivor  | Heart: 3
+Signature: Looks(Ragged) Background(Clerical) Drive(Protection) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Medical)
+
+A weary caregiver who survived the horrors of tending the dying inside sealed quarantine wards, bearing an immune system forged in pestilence and swift bandaging skills. Their waxed leather beak-mask rests on their chest like a grotesque second face, vinegar-soaked linen wrappings cling to their wrists, and their sunken eyes have seen too many bodies stacked in carts. They move with methodical precision through chaos, applying poultices and cauterising wounds while maintaining an unbroken stoic temperament that terrifies townsfolk more than the plague itself. The comedy lies in their ridiculous appearance - a man who smells of dried lavender, vinegar, and pitch, wearing a bird's beak as protection against miasma - yet this absurdity masks genuine expertise earned through sleepless nights nursing strangers back from the grave.
+
+1) Lancet & Censer Strike (COMBAT +STR)
+When you strike a foe with your bone-saw, censer-flail, or heavy surgeon's lancet in close quarters, roll+STR.
+ WIN: Your methodical precision finds the weak joint. Deal Harm 2 and the target stumbles back, off-balance and vulnerable to follow-up strikes.
+ HIT: You deal Harm 1 but the tight space works against you - choose one: your weapon fouls with gore, you take Harm 1 from a counter-strike, or you must give ground.
+ MISS: Your strike glances harmlessly off their armour and they seize the opening to drive you back with a sharp counter-attack dealing Harm 2.
+
+2) Quarantine Triage (RECOVERY +WIS)
+When you bind wounds, apply vinegar wraps, or perform field surgery on a damaged ally under pressure, roll+WIS.
+ WIN: Your hands move with practiced certainty. The target stops bleeding, their breathing steadies, and they can stand and fight again.
+ HIT: You patch them up but the work is crude - choose one: it takes twice as long while danger closes in, they limp forward at reduced speed, or you must use your last clean bandages.
+ MISS: The wound becomes infected despite your efforts, festering into a fever that will claim them within hours unless treated properly.
+
+3) Miasma Resilience (EXPLORATION +CON)
+When you navigate pestilential air, toxic spores, or rot-filled quarantine wards where others would choke and die, roll+CON.
+ WIN: Your forged immune system and waxed coverings protect you completely. You move through with purpose while others falter, gaining a clear path ahead.
+ HIT: You withstand the miasma but your filter herbs burn out and your oilcloth coat is damaged - you can endure this place no longer without fresh supplies.
+ MISS: The rot breaks through your defenses. A violent fever seizes you, your vision swims, and you collapse gasping for clean air.
+
+4) Bedside Truth (SOCIAL +CHA)
+When you speak to a dying, panicked, or delusional target using the quiet authority of a ward caregiver, roll+CHA.
+ WIN: Your deadened nerve and cold composure unnerve them into honesty. They confess their secret, name their fear, or make their final request without deceit.
+ HIT: They speak but time is fleeting - choose one: they require a specific promise before talking, their speech is fragmented and requires deciphering, or you must stay with them until the end.
+ MISS: The target panics, screams for help, or passes away before yielding any information, leaving you alone with your failure.
+
+5) Contagion Isolation (UTILITY +INT)
+When you inspect an infected area, tainted well, or diseased corpse to identify and contain the outbreak, roll+INT.
+ WIN: You identify the exact disease strain, its source, and method of containment. Ask the GM two questions from this list: What treatment will neutralize this strain? How fast is it spreading and who was patient zero? How can we safely pass through without spreading it further?
+ HIT: Ask one question from the list above.
+ MISS: You misidentify the strain or accidentally breach containment, exposing yourself and nearby allies to a more virulent form of the disease.
+
+6) Cauterizing Flame (RISK +DEX)
+When you use a censer-flail, pitch torch, or hot iron to sear away rot and burn foes in battle, roll+DEX.
+ WIN: The fire engulfs the target, dealing Harm 2 and burning away any infectious rot or unnatural parasites clinging to them.
+ HIT: You deal Harm 1 but flame in close quarters is unpredictable - choose one: nearby allies suffer minor singeing (Harm 1), dense smoke fills the area obscuring vision, or your weapon cools down requiring relighting.
+ MISS: The fire flares wildly, burning you for Harm 2 and setting nearby supplies ablaze, trapping everyone inside a growing inferno.
+

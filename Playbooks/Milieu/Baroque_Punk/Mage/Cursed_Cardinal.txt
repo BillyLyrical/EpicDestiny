@@ -1,0 +1,44 @@
+[III] Baroque Punk / Cursed Cardinal | Heart: 3
+Caster: III: Divine, Eldritch
+Signature: Looks(Imposing) Background(Clerical) Drive(Ambition) Weapon(Heavy) Armour(Standard) Kit(Esoteric)
+
+A corrupt ecclesiastical prelate who wields both holy authority and infernal sorcery, drawing forbidden secrets from banned texts to corrupt souls while maintaining the facade of sacred power. Every blessing carries a hidden curse; every decree sows chaos beneath its surface of order.
+
+1) By The Authority Of The Church (Social +CHA)
+When you invoke your ecclesiastical authority to command or coerce someone in their presence, roll+CHA.
+ WIN: They comply immediately. Choose one: they reveal a secret, surrender their position, or you gain lasting leverage over them.
+ HIT: They comply but choose one: they plot betrayal against you later, rival inquisitors notice your heavy-handedness, or onlookers see through your authority as tyranny.
+ MISS: Your authority is rejected; the target turns others present against you and calls for guards or higher ecclesiastical intervention.
+
+2) The Index Of Forbidden Knowledge (Exploration +INT)
+When you consult forbidden texts to uncover a dark secret or solution, roll+INT.
+ WIN: You discover what you seek. Ask one question: What hidden weakness does this target have? What ritual will unseal this obstacle? What entity is at work here? Learn one additional unsettling detail.
+ HIT: You gain the answer but take Harm 1 as the text strains your mind, or draw the attention of an ancient dark force that now knows you are searching.
+ MISS: The texts corrupt your focus; you see maddening visions and lose track of what you sought, while something in the book notices you reading it.
+
+3) Confession Of The Damned (Social +WIS)
+When you hear someone's confession or press them to reveal their darkest burden, roll+WIS.
+ WIN: They confess willingly. Choose one: gain leverage to manipulate or aid them later, learn a secret that could destroy them, or plant a subtle compulsion they will not recognise.
+ HIT: They confess but the weight of their sin infects you - take Harm 1 or suffer lingering doubt on your next action.
+ MISS: The confessor realises your malevolent intent and flies into panicked frenzy, crying out for help while spreading word of what you tried to do.
+
+4) A Blessing And A Curse (Magic)
+When you offer a holy benediction or dark boon to an ally or supplicant, choose one:
+- They gain advantage on their next roll, but suffer Harm 1 from the corrupting power.
+- They resist the next Harm they take, but owe you a binding debt you can call in later.
+- You clear an active affliction from them, but learn a secret about them that could destroy them.
+
+5) The Inquisitor's Gaze (Risk +CHA)
+When you subject a captive or enemy to rigorous spiritual scrutiny or interrogation, roll+CHA.
+ WIN: They break beneath your gaze. Choose one: they answer all questions truthfully, they are paralysed with fear for the rest of the scene, or you discover their deepest guilt and how to exploit it.
+ HIT: They reveal what you want but choose one consequence: the interrogation turns violent, they lie about a key detail, or their spirit breaks entirely leaving them useless.
+ MISS: The target resists and turns the scrutiny back on you, exposing your own hidden corruption to everyone present.
+
+6) A Dark Eucharist (Narrative +WIS)
+When you perform a twisted sacrament using consecrated wine, ash, or blood at a climactic moment, roll+WIS.
+ WIN: Unholy grace fills the scene. Choose one: become invulnerable to mundane attacks for this scene, take mental control of a minor creature or servant, or unleash dark energy dealing Harm 3 to all nearby foes.
+ HIT: You receive the boon but must pay - suffer Harm 2, drain life from an ally (they take Harm 1), or sacrifice a precious holy relic.
+ MISS: The sacrament ruptures the veil; an uncontrolled infernal entity emerges and attacks everyone present, including you.
+
+Death Move: When you die, your corpse combusts in black holy fire. All enemies nearby are blinded and take Harm 2, while all allies gain advantage on their next roll as dark grace shields them.
+

@@ -1,0 +1,41 @@
+[I] Pulp / War Veteran | Heart: 3
+Signature: Looks(Ragged) Background(Military) Drive(Protection) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat,Medical)
+
+A weary, shell-shocked survivor of the Great War who trades high-minded ideals for ruthless military efficiency. The thousand-yard stare remains fixed on horrors witnessed in the mud and gas, yet cold reflexes and iron discipline persist - honed by surviving when better men died. Practical brutality replaces philosophy; every situation becomes a tactical problem to be solved with whatever weapons and terrain are at hand.
+
+1) Over the Top (COMBAT +STR)
+When you lead a direct charge into entrenched enemy positions or heavy crossfire, roll+STR.
+ WIN: You break their line cleanly. Deal Harm 2 to the first target and create an opening for allies to advance through.
+ HIT: You breach the position but take ground at a cost - choose one: take Harm 1, your squad gets pinned down behind cover, or your weapon jams.
+ MISS: You charge straight into a deadly killing zone. Take Harm 2 and the enemy gains the high ground over your position.
+
+2) Shell-Shocked Focus (RISK +WIS)
+When horror, suppression, or psychological trauma threatens to break your mind, roll+WIS.
+ WIN: You retreat into cold, mechanical detachment. Ignore the mental effect entirely and act with clear purpose.
+ HIT: You hold your focus but a flashback takes its toll - choose one: become mute and distant for the scene, drop what you are holding, or lose track of time as minutes pass like seconds.
+ MISS: Your nerves shatter. Freeze in place, paralyzed by terrifying memories of mud and gas, until someone physically shakes you awake.
+
+3) Trench Sweeper (COMBAT +DEX)
+When you clear a tight room, hallway, or choke point using close-quarters weapons, roll+DEX.
+ WIN: You wipe out or disperse the defenders. Deal Harm 2 to one target and force all others back or flee.
+ HIT: You clear the area but it gets ugly - choose one: take Harm 1 from a surprise attack, get trapped in the room with a wounded survivor, or break your weapon in the struggle.
+ MISS: You step into a waiting trap or point-blank counter-attack. Take Harm 2 and lose your footing, dropping prone.
+
+4) Field Medic (RECOVERY +INT)
+When you treat severe wounds under combat conditions using field dressings, roll+INT.
+ WIN: You patch the casualty up efficiently. They recover from one instance of Harm and can move freely again.
+ HIT: You stop the bleeding but supplies run thin - choose one: consume extra medical gear, the treatment leaves them shaken and unable to act next turn, or you leave a noticeable scar.
+ MISS: Your hasty stitching causes infection or severe blood loss. The patient takes Harm 1 and cannot move until properly tended.
+
+5) Laying Wire & Sapping (EXPLORATION)
+When you analyze an area to fortify a defensive position, lay traps, or identify structural weaknesses, choose one:
+- Spend time reinforcing walls and entrances; allies gain cover from incoming fire but enemies can still approach through unguarded paths.
+- Set up tripwires and improvised explosives; the first enemy to trigger them takes Harm 2, but the trap is obvious after it fires.
+- Study the terrain for weak points; you learn one exploitable flaw in the area's defenses or layout that your party can use.
+
+6) Cold Demeanor (SOCIAL +CHA)
+When you use a chilling, unblinking glare and quiet military authority to intimidate or interrogate someone, roll+CHA.
+ WIN: They break under your stare. Choose two: they reveal the raw truth, hand over a key item or weapon, back away without a fight, or agree to your terms immediately.
+ HIT: They yield but resentment festers - choose one: they give only half the truth, alert their allies the moment you turn away, or demand a heavy bribe before cooperating fully.
+ MISS: They mistake your quiet intensity for weakness or panic, attacking immediately or calling for backup without hesitation.
+

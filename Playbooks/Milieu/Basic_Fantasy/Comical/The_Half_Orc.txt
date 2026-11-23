@@ -1,0 +1,41 @@
+[I] Alternatives / The Half-Orc | Heart: 3
+Signature: Looks(Imposing) Background(Outsider) Drive(Survival) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Subterfuge)
+
+The world's most reluctant enforcer - too civilised for orcish warbands and too monstrous for human taverns. Battle-scarred, hulking, perpetually scowling, they've perfected the art of looming menacingly while actually being the most reasonable person in the room. They want to prove their worth to those who underestimate them, collect debts owed for being treated like cattle, and find a place where people look at them without flinching.
+
+1) Yeah, I'll Stand in the Back (COMBAT +STR)
+When you loom menacingly to intimidate someone without saying a word, roll+STR.
+ WIN: They comply immediately, assuming you're the hired killer you definitely aren't.
+ HIT: They panic and do something stupid that helps you, but now they know your face.
+ MISS: They call your bluff - you have to actually hurt them or back down.
+
+2) Quiet Knife (STEALTH +DEX)
+When you exploit a moment of distraction to strike from behind or the shadows, roll+DEX.
+ WIN: Deal Harm 2 and they never see it coming. No alarm, no witnesses.
+ HIT: You sink the blade in for Harm 1, but they make noise or spot your face before dying.
+ MISS: You fumble - they see you coming and deal Harm 1 to you first.
+
+3) Orcs Would've Handled This Better (EXPLORATION +WIS)
+When you explain how monsters or bandits actually operate to people who think they know better, roll+WIS.
+ WIN: Your insight is undeniable - the group gains a Clue about the threat's weakness.
+ HIT: You're right, but people look at you sideways and ask how you know so much.
+ MISS: You accidentally give the enemy ideas through your description.
+
+4) Fine. I'll Do It. (SOCIAL +CHA)
+When you reluctantly take point on a dangerous task because everyone else is arguing, roll+CHA.
+ WIN: Your resigned competence gets it done - gain a Clue about what to do next.
+ HIT: You succeed, but everyone assumes you enjoyed it or were eager for it.
+ MISS: You fail spectacularly, proving everyone's prejudices right and taking Harm 1 in the process.
+
+5) I've Had Worse (RECOVERY +CON)
+When you shrug off pain, poison, or humiliation that would break anyone else, roll+CON.
+ WIN: It barely registers - recover from one instance of Harm 1 as if it never happened.
+ HIT: It hurts, but your tolerance means you're angrier now, not weaker. Take Harm 1 instead of more.
+ MISS: You realise this is worse than anything before - take Harm 2 and feel every bit of it.
+
+6) Nobody Cares What I Think (NARRATIVE +WIS)
+When you mutter a dark truth nobody wants to hear, roll+WIS.
+ WIN: It's too accurate to ignore - the group gains a Clue but they'll still blame you for saying it.
+ HIT: They dismiss you now, only to realise later you were right all along.
+ MISS: They take it as a threat and turn on you - you've made an enemy of the room.
+

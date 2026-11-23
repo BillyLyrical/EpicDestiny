@@ -1,0 +1,42 @@
+[II] High Fantasy / Holy Paladin | Heart: 4
+Caster: II: Divine (Holy, Restoration)
+Signature: Looks(Imposing) Background(Military, Clerical) Drive(Duty, Protection) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Combat, Influence)
+
+A stalwart knight bound by sacred vows who channels divine light to smite evil and shelter companions. Gleaming plate, embossed tabard, and a stern countenance mark them as an instrument of holy justice - unyielding in oath, radiant in wrath, yet perpetually tested by the gap between their lofty code and the messy reality they must navigate.
+
+1) Radiant Smite (COMBAT +STR)
+When you strike a foe while channeling holy energy into your weapon, roll+STR.
+ WIN: Deal Harm 2; the radiant light sears them so they must retreat one step or take Harm 1 more.
+ HIT: Deal Harm 1, but choose: the flash blinds you for your next action, you overextend leaving your flank open to a strike, or nearby enemies turn their attention to you.
+ MISS: Your weapon's radiance flickers out and you miss - the foe strikes back with Harm 1.
+
+2) Vanguard Shield (COMBAT +CON)
+When you interpose yourself to absorb a blow meant for an adjacent companion, roll+CON.
+ WIN: You block the attack completely; your companion takes no harm and gains confidence to press forward.
+ HIT: You take Harm 1 instead of them, but choose: your shield arm is numbed so you cannot wield weapons effectively this scene, you are driven back two steps into a worse position, or your shield cracks and will shatter on the next heavy blow.
+ MISS: Your defence crumbles - both you and your companion take Harm 1 and are knocked off balance.
+
+3) Solemn Vow (SOCIAL +CHA)
+When you speak an oath of protection or truth to an NPC in the name of your order, roll+CHA.
+ WIN: They recognise your sacred word and trust your intention completely; they grant you what you seek or reveal a key piece of information.
+ HIT: They accept your vow but choose one: demand a physical token as guarantee, place a strict condition on your promise, or an observer grows suspicious of your motives.
+ MISS: They mock your oath or view your order with hostility - the situation worsens and they take a hostile action against you or your party.
+
+4) Sense Corruption (EXPLORATION +WIS)
+When you focus your spiritual perception to detect evil, deceit, or supernatural taint nearby, roll+WIS.
+ WIN: Ask the GM two questions: Is there an active curse, fiend, or undead present? Where is the source of corruption closest to us? What sacred or profane power protects this place? You gain a Clue about how to counter it.
+ HIT: Ask one question, but focusing your mind leaves you vulnerable - a malevolent presence notices you and will seek to contact or harm you later.
+ MISS: False visions mislead your senses; you identify the wrong source of corruption and waste time pursuing a false trail while the real threat grows.
+
+5) Aura of Courage (NARRATIVE +CHA)
+When you raise your holy symbol high to rally broken defenders or break supernatural terror across a battlefield, roll+CHA.
+ WIN: All allies within sight are cleansed of fear; they stand firm and press their advantage against the enemy.
+ HIT: Allies are steadied against fear, but choose: every archer and spellcaster focuses on you directly, or your holy symbol becomes scorched and loses its power for this scene.
+ MISS: Your display fails to inspire; allies remain disheartened and one of them breaks rank or flees in panic.
+
+6) Unyielding Oath (THEMATIC +WIS)
+When you refuse to yield or back down because it violates your knightly code, roll+WIS.
+ WIN: You stand firm against all pressure; ignore wound penalties and environmental conditions for the rest of the scene as divine conviction sustains you.
+ HIT: You hold your ground but your stubbornness creates a severe delay or allows an enemy to escape - the party must deal with the consequences.
+ MISS: Your rigid code compromises the group directly, leading them into a trap or causing a key ally to turn against you in frustration.
+

@@ -1,0 +1,35 @@
+[I] Medievalist / The Wandering Friar | Heart: 2
+Signature: Looks(Unassuming) Background(Clerical, Underworld) Drive(Survival, Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence, Subterfuge)
+
+You walk the muddy roads between towns, servant of the Church and your own clever appetite. You charm, cajole, and collect alms, trading blessings, gossip, and absolution for coin or comfort. Your tongue is as sharp as your wit, and you know the secrets of both street and cloister.
+
+1) Silver-Tongued Supplicant (Social +CHA)
+When you seek alms, favours, or information by invoking your holy office, roll+CHA.
+ WIN: You get what you want and more - people are eager to help.
+ HIT: You get what you want, but someone watches suspiciously or attaches a condition.
+ MISS: You're rebuffed and accused of hypocrisy; the crowd turns against you.
+
+2) Blessings for Coin (Magic +WIS)
+When you offer a blessing, relic, or indulgence in exchange for a donation, choose one:
+- Genuine blessing: recipient resists Harm 1 once today.
+- Fake relic: gain coin now, risk exposure later.
+- Indulgence: buyer gains peace, owes you a favour.
+
+3) Confessor of Sinners (Social +INT)
+When you listen to someone's confession and ask one question they must answer honestly, roll+INT.
+ WIN: They reveal their deepest secret; you hold leverage over them.
+ HIT: They confess, but also expose a flaw in your own character or conduct.
+ MISS: Their sin reflects back on you - you're implicated or blamed for it.
+
+4) Streetwise Scholar (Exploration +INT)
+You know the ways of both gutter and cloister. When navigating city streets, avoiding trouble, or recalling local rumours, you find your way without getting lost or noticed. You can also identify which factions control which districts and who to approach for what.
+
+5) Holy Hustler (Performance +CHA)
+When you spin a tale or offer prayer to secure shelter, a meal, or sympathy in any settlement, roll+CHA.
+ WIN: You gain your need plus one of these: a useful rumour, a small gift, or temporary sanctuary from pursuers.
+ HIT: Your basic need is met, but you owe a favour or attract unwanted attention.
+ MISS: Your tale falls flat; you're turned away and mocked by those who heard.
+
+6) Sacred and Profane (Magic +WIS)
+When entering a new place, ask the GM: "What here is sacred, and what is tainted?" The GM must answer honestly. You perceive spiritual residue - where prayers have been said, sins committed, or relics hidden. This insight cannot be faked or concealed from you.
+

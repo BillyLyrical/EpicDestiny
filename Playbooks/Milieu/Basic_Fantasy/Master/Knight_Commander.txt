@@ -1,0 +1,42 @@
+[III] Basic Fantasy / Knight Commander | Heart: 4
+Caster: III: Divine (Holy, Banishing)
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Ridden) Kit(Combat)
+
+An unyielding holy leader who commands a sacred chapter house and mounts righteous crusades against chaotic evil. You guard border settlements with mounted squires, battle-priests, and siege engineers, upholding solemn oaths under severe hardship while your rigid moral code clashes with the lawless world you fight to save.
+
+1) Smite of Righteous Steel (COMBAT +STR)
+When you strike a chaotic evil foe or fiend in melee with your consecrated weapon, roll+STR.
+ WIN: Deal Harm 3 and choose one: knock them back, shatter their shield, or inspire your squires to press the attack.
+ HIT: Deal Harm 2 but choose one: your overextension exposes your flank, your armour dents (Harm 1), or your weapon's blessing dims until cleansed.
+ MISS: Your holy blow is parried and the foe strikes you for Harm 2.
+
+2) Rally the Faithful (SOCIAL +CHA)
+When you call upon borderland settlements or noble allies to join your crusade, roll+CHA.
+ WIN: They answer with men and supplies; your order's readiness visibly improves.
+ HIT: They offer aid but choose one: local lords demand a costly promise, peasant recruits lack proper equipment, or a rival faction accuses you of warmongering.
+ MISS: Your plea triggers a political feud that draws enemy attention to your borders.
+
+3) Fortified Citadel Defence (RECOVERY +CON)
+When you fall back to your chapter house to reinforce defences and mend wounds, roll+CON.
+ WIN: All PCs recover fully; your citadel stands strong and your order regains its spirits.
+ HIT: You secure the citadel but choose one: siege engines batter your outer walls, holy water cisterns run low, or a border post is left unguarded.
+ MISS: Enemy forces breach your outer bailey during the rest period; everyone takes Harm 1.
+
+4) Siege Work of the Chapter (CRAFTING +INT)
+When you direct engineers to construct siege engines or fortify positions, roll+INT.
+ WIN: The works are completed flawlessly and grant a clear tactical advantage against dark fortifications.
+ HIT: The work is finished but choose one: it requires rare timber from dangerous woods, structural flaws need constant upkeep, or cost overruns drain your funds.
+ MISS: A siege engine collapses or enemy raiders destroy the construction site; your engineers take Harm 2.
+
+5) Righteous Lance Charge (RISK +DEX)
+When you lead mounted paladin squires into a full charge against an evil army or horde, roll+DEX.
+ WIN: You shatter the enemy battle line completely and drive them off the field.
+ HIT: You break their line but choose one: your squires take heavy casualties (Harm 2), your mount is injured, or you are cut off from your main unit.
+ MISS: The enemy spear wall stands firm; your charge bogs down and takes Harm 3.
+
+6) Aura of Unyielding Sanity (MAGIC +WIS)
+When you project divine radiant energy to ward off demonic terror or mind corruption, roll+WIS.
+ WIN: You and all adjacent allies are immune to fear, charm, and dark magic effects for the scene.
+ HIT: The aura protects your group but choose one: divine strain weakens your stamina (Harm 1), your holy symbol cracks, or the aura draws all enemy eyes to you.
+ MISS: The divine ward shatters under demonic pressure; everyone nearby takes Harm 2 from psychic assault.
+

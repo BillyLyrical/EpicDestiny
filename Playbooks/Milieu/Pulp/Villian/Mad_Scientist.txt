@@ -1,0 +1,38 @@
+[III] Pulp / Mad Scientist | Heart: 3
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Exotic) Armour(Standard) Kit(Technical)
+
+An unhinged inventor who bends physics, chemistry and energy through bizarre prototypes, high-voltage ray weapons and world-shaking super-weapons. Brilliant but unstable, their creations constantly outpace their control - every triumph risks catastrophic backfire that could destroy them along with everything else.
+
+1) Experimental Ray-Pistol (Combat +DEX)
+When you fire a volatile energy weapon at a target, roll+DEX.
+ WIN: The ray strikes with devastating force. Deal Harm 3 and the target suffers one exotic condition of your choice: disintegrated armour, paralysed for a moment, or frozen in place.
+ HIT: You hit, but choose one: the weapon overheats and must cool before firing again; the beam ricochets to strike an unintended nearby target; you take Harm 1 from electrical feedback.
+ MISS: The ray-pistol suffers catastrophic overload. It explodes in your hands for Harm 2 and is destroyed.
+
+2) Volatile Calibration (Risk +INT)
+When you overclock, modify or repair a complex machine under pressure, roll+INT.
+ WIN: The device functions far beyond its design limits. Choose one: it deals Harm 1 more than normal; it operates twice as fast; it gains an exotic new capability of your description.
+ HIT: It works, but choose one: the device will explode after this scene; it consumes double fuel or power; it unleashes a blinding burst of radiation affecting everyone nearby.
+ MISS: The machine ruptures violently in your face. You take Harm 2 and the device is destroyed.
+
+3) Eureka Deduction (Exploration +WIS)
+When you examine strange technology, exotic radiation or ancient machinery to understand its core mechanism, roll+WIS.
+ WIN: You decipher its secrets instantly. Gain a Clue about how it works and ask the GM one question: How can this be overloaded or destroyed? What powers this device? How could I reverse-engineer this into a weapon?
+ HIT: Ask one question from above, but your probing triggers a minor system disturbance or alarm that draws attention to you.
+ MISS: You misread the energy signature, triggering an immediate defensive reaction against you by the machinery or its guardians.
+
+4) Atmospheric Manipulator (Narrative +STR)
+When you deploy a weather machine, toxic gas emitter or localized earthquake generator to alter an environment, roll+STR.
+ WIN: You reshape the environment across the zone. Choose two: create dense protective cover; paralyse enemy movements with force or fog; short-circuit all electronics in the area.
+ HIT: The machine alters the environment, but choose one: the effect spirals out of control into adjacent zones; the device burns out permanently; your allies are hampered by the environmental strain.
+ MISS: The machine reverses its effect, targeting your own position instead. You take Harm 2 and must deal with the consequences immediately.
+
+5) Doomsday Engine (Thematic)
+When you construct or activate an apocalyptic super-weapon capable of holding an entire region hostage, describe its terrifying mechanism and what it threatens. The GM must honour this as a genuine campaign-level threat that factions will respond to. You gain leverage over any group within range who fears annihilation. However, the engine's power core is unstable - if you attempt to use it twice in one session or push it beyond its described limits, it goes prompt critical and begins melting down your lair.
+
+6) Maniacal Megalomania (Social +CHA)
+When you project your absolute superiority and unhinged intellect to command or cow an entire faction, roll+CHA.
+ WIN: Your terrifying genius freezes them in place. Choose one: they surrender their weapons; they flee in absolute terror; they obey a direct command of yours for the duration of this scene.
+ HIT: They hesitate, but choose one: a fanatic commander orders them to attack anyway despite your display; your own allies are alarmed by your unhinged nature and back away from you; it works only briefly before they recover their nerve.
+ MISS: They view your speech as the ravings of a lunatic and strike with ruthless focus against you.
+

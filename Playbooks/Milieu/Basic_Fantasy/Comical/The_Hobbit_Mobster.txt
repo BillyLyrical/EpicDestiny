@@ -1,0 +1,40 @@
+[II] Alternatives / The Hobbit Mobster | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(Light) Kit(Subterfuge)
+
+"That's a nice breakfast you've got there..."
+
+You are three feet of tailored ambition in a world of six-foot fools. Size is an illusion; authority comes from the ledger, the blade at thigh level, and the quiet understanding that everyone owes something to someone. You run your operations with cold rationality wrapped in formal etiquette - protection rackets dressed as mutual aid, extortion framed as family loyalty. Your enemies never see you coming because they look down, not up. And when they finally notice, it is already too late for their kneecaps.
+
+1) Feet Like Shadows (Stealth +DEX)
+When you slip into a secured location or move unseen through controlled territory, roll+DEX.
+ WIN: You pass completely undetected and gain a Clue about the layout or guards' routines.
+ HIT: You get inside unnoticed but leave behind a subtle trace - a dropped item, scuff mark, or displaced object that could be found later.
+ MISS: A guard spots you and raises an alarm; you must flee or fight immediately.
+
+2) An Offer You Can't Refuse (Social +CHA)
+When you leverage threats or Family reputation to demand cooperation from someone, roll+CHA.
+ WIN: They comply fully without raising an alarm or seeking help.
+ HIT: They comply but demand a counter-promise in return that will bind your operations later.
+ MISS: They refuse and immediately call for backup or alert authorities; you have lost the element of surprise.
+
+3) Read the Ledger (Risk +INT)
+When you case a business, study an operation, or evaluate a mark's assets, roll+INT.
+ WIN: You identify two distinct vulnerabilities or hidden assets and gain a Clue about how to exploit one.
+ HIT: You spot one vulnerability but exploiting it requires paying off a third party or taking on collateral risk.
+ MISS: You overlook a critical detail and walk into an ambush by rival enforcers waiting in the shadows.
+
+4) Kneecap Diplomacy (Combat +CHA)
+When you stand directly beneath someone taller with three inches of sharp steel held at thigh level, roll+CHA.
+ WIN: They immediately see the wisdom in your words. Choose two: they answer truthfully, hand over what you asked for, or back off and leave.
+ HIT: They comply but choose one only from that list.
+ MISS: They do not back down; they draw their own weapon or shout for help, escalating to open violence.
+
+5) Sleeping with the Fishes (Permission)
+When you have positioned yourself unseen behind an unaware target who cannot see you coming, strike without rolling. The target is immediately dead or unconscious - your choice. Clean and quiet; the body can be tucked away in a carpet before anyone notices a thing.
+
+6) Extreme Short-Guy Syndrome (Combat +STR)
+When someone explicitly mocks your height, calls you 'half-pint', or treats you like a child, roll+STR.
+ WIN: You deal Harm 3 on your next melee attack against them. Your pride forbids retreat - you must continue attacking until they are unconscious or begging for forgiveness.
+ HIT: You deal Harm 2 on your next attack against them, but you must attack this round or lose the bonus.
+ MISS: Your rage makes you sloppy; they land a blow first dealing you Harm 1 and gaining the initiative.
+

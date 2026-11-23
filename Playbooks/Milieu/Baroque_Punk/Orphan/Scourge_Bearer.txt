@@ -1,0 +1,35 @@
+[II] Scourge Bearer | Heart: 4
+Signature: Looks(Striking) Background(Clerical) Drive(Protection) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Medical,Esoteric)
+
+Escaped from a cult of radical flagellants who equated pain with love, this severely scarred orphan turns self-mortification into narrative momentum for their companions while learning to accept unconditional warmth. Their blood-stained linen wraps and iron penitent collar mark them as both sinner and saviour - someone who has endured too much and now channels that suffering into protection, sanctuary, and the slow unlearning of abuse.
+
+1) Sacred Mortification (Risk +CON)
+When the party faces a dead-end or impossible obstacle, inflict harm on yourself to generate momentum. roll+CON.
+ WIN: You break through completely - shatter the lock, breach the barricade, or force open the way. Your companions have a clear path forward and you gain a Clue about what lies beyond.
+ HIT: The barrier yields but your body pays the price. Take Harm 2 from the self-inflicted strain; your allies must decide whether to press on or tend you first.
+ MISS: The pain overwhelms you without breaking the obstacle. You collapse bleeding, and whatever waits behind the door now knows you are here.
+
+2) Spectacle of Horror (Social +CHA)
+When you strike yourself or flaunt your horrific scars before advancing enemies, roll+CHA. Choose how you present your suffering:
+ WIN: They recoil in absolute shock. Pick two: enemy group backs down entirely; a superstitious foe drops their weapon and flees; an ally seizes the opening to strike without opposition; you learn what truly terrifies them.
+ HIT: The display staggers them, but one unyielding zealot singles out your blasphemy and targets you exclusively while others hesitate.
+ MISS: Your wounds fail to impress. They press forward with renewed fury, emboldened by your exposed, bleeding frame.
+
+3) Iron Endurance (Combat +STR)
+When you step into the path of an incoming strike meant for an ally, roll+STR.
+ WIN: You absorb the full force without flinching and counter-attack immediately. The attacker takes Harm 2 and stumbles back; your companion remains untouched.
+ HIT: You save your ally but the impact rattles your frame. Take Harm 3; you can still fight but your movements are sluggish until the shock passes.
+ MISS: You fail to absorb the blow cleanly. Both you and your ally take Harm 1, and the attacker presses their advantage with a follow-up strike.
+
+4) Bloodless Comfort (Recovery)
+When you allow a companion to tend your wounds without offering punishment or demanding pain in return, both of you clear one instance of physical or mental strain. If three or more companions witness this exchange, they all clear one instance as well. You gain no mechanical advantage - only the fragile knowledge that gentleness is not a trap.
+
+5) Unmasking the Abuser (Social +INT)
+When you confront a cult leader, corrupt Inquisitor, or tyrant who uses guilt and punishment to control others, roll+INT.
+ WIN: Your raw presence shatters their moral authority. Their followers hesitate or abandon them; you gain a Clue about their deepest shame and they must answer for it publicly.
+ HIT: You shake their authority but the tyrant turns their full fanatic rage directly onto you, declaring you an apostate to be purged.
+ MISS: The tyrant uses your self-loathing against you, twisting your scars into proof of your worthiness as their apprentice once more.
+
+6) Absolution of the Martyr (Thematic)
+When a companion would suffer Harm 3 or greater from a single source, you may transfer that injury onto your own scarred frame instead. Your companion suffers nothing; you take the full harm. If this reduces you to zero Heart, you do not die - you collapse into unconsciousness, your body having absorbed one final blow for those you love.
+

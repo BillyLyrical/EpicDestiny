@@ -1,0 +1,38 @@
+[I] Pulp / Hobo | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Transport) Kit(Survival)
+
+A wandering drifter who knows the rhythm of the iron rails and survives on odd jobs, a stiff drink, and scrappy ingenuity. You've ridden every line in the country, read every chalk mark from coast to coast, and learned that liquid courage is the only medicine worth carrying. Your patchwork coat hides years of hard-won street wisdom, but your habit of knocking back questionable spirits means you're always one bad swig away from disaster - or glory.
+
+1) Hop the Freight (Risk +DEX)
+When you leap onto or off a moving train, truck, or running board in the heat of action, roll+DEX.
+ WIN: You catch the ride effortlessly and position yourself safely. Gain a Clue about your surroundings from the elevated vantage point.
+ HIT: You make it aboard but choose one: drop a piece of gear, take Harm 1 from scrapes, or draw the guard's attention.
+ MISS: You miss your footing and tumble onto the tracks. Take Harm 2 and lose whatever you were carrying.
+
+2) Hobo Glyph Code (Exploration +WIS)
+When you search a neighbourhood, trainyard, or fence line for secret chalk markings, roll+WIS.
+ WIN: You decipher clear signs. Learn two true facts about local threats, safe houses, or generous marks and gain a Clue to act on them.
+ HIT: You read the sign but learn only one detail, and local guards or thugs notice you snooping.
+ MISS: You misread a danger mark for a safe sign. Move into the marked area and take Harm 1 from whatever lurks there.
+
+3) Liquid Courage (Recovery +CON)
+When you knock back a swig of high-proof moonshine, rubbing alcohol, or industrial spirits mid-crisis, roll+CON.
+ WIN: You shake off pain, clear one mental debuff, and feel your nerves steady for the task ahead.
+ HIT: You dull the pain but the cheap rotgut leaves you coughing and unsteady; take Harm 1 from fumes.
+ MISS: The foul brew catches in your throat or poisons your system. Take Harm 2 and lose your next action to retching.
+
+4) Scrappy Brawling (Combat +STR)
+When you swing a walking stick, throw dirt, or strike wild in close quarters, roll+STR.
+ WIN: Deal Harm 2 and choose one: blind them with grit, push them back three metres, or grab an item from their pocket.
+ HIT: Deal Harm 1 but expose yourself; the target strikes you for Harm 1 or knocks you off your feet.
+ MISS: Your wild swing misses completely, leaving you off-balance. The target deals you Harm 2.
+
+5) Odd Job Pitch (Social +CHA)
+When you offer quick, honest labour to an NPC in exchange for shelter, information, or passage, roll+CHA.
+ WIN: They accept your offer and give you what you need upfront. You also learn a useful detail about their business.
+ HIT: They agree but the job is harder, dirtier, or more dangerous than they let on; take Harm 1 from overexertion.
+ MISS: They treat you like a vagrant thief and call the authorities or set dogs on you.
+
+6) Bindle of Tricks (Crafting)
+When you rummage through your pack to jury-rig a temporary tool from trash and wire, describe what scrap you're using. You create one functional item that works for the scene but breaks or is consumed after use. If no appropriate scrap is available, state what's missing instead.
+

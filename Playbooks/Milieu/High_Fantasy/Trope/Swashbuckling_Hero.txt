@@ -1,0 +1,38 @@
+[II] High Fantasy / Swashbuckling Hero | Heart: 2
+Signature: Looks(Striking) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Combat)
+
+A dashing rogue-warrior who treats combat like a grand dance and peril like a spectator sport. Driven by charm, lightning reflexes, and a flair for the dramatic, you swing from tapestries, mock terrifying monsters, and turn sheer style into martial supremacy. Your greatest weapon is your audacity; your greatest flaw is that you cannot resist making everything a performance.
+
+1) Dashing Lunge (Combat +DEX)
+When you weave through steel to strike at an enemy's weak spot with speed and precision, roll+DEX.
+ WIN: You land a clean blow for Harm 2 and the enemy stumbles back, off-balance.
+ HIT: You deal Harm 1 but choose one: your blade sticks in their armour, you overreach into poor footing, or you draw the exclusive hatred of the enemy commander.
+ MISS: Your blade is parried cleanly and the enemy drives you backward with a riposte for Harm 2.
+
+2) Witty Banter (Social +CHA)
+When you mock, distract, or taunt a foe with clever quips during a high-stakes encounter, roll+CHA.
+ WIN: You rattle their composure completely; they focus solely on you and hesitate before striking.
+ HIT: They take the bait but choose one: their retaliation grows unusually fierce, a cynical ally groans at your joke, or you provoke extra guards into the fight.
+ MISS: Your quip deeply offends them and they order their archers to loose without warning.
+
+3) Environmental Stunt (Risk +DEX)
+When you turn a fixture of the room into an improvised weapon or tactical escape, roll+DEX.
+ WIN: The stunt succeeds flawlessly; choose two: knock down minor foes, create an instant exit for your party, deal Harm 2 to a primary threat.
+ HIT: The stunt works but choose one: the fixture breaks permanently blocking your own escape, you land flat on your back in front of the enemy, or you drop a piece of gear.
+ MISS: The fixture fails mid-stunt and drops you into the worst possible position for Harm 2.
+
+4) Swashbuckler's Parry (Combat)
+When an enemy strikes at you with a melee weapon, you may attempt to deflect it with a flourish of your blade or dagger. If the fiction supports your success - you saw it coming, had time to react, or they telegraphed their swing - the blow misses and you're free to counterattack immediately. If not, you take the full harm but your ornate hilt catches the edge, saving you from worse injury.
+
+5) Laugh in Peril (Recovery +CON)
+When you brush off pain with a flash of teeth or take a swig from your flask to rally your spirit amidst desperate fights, roll+CON.
+ WIN: Clear one status debuff and recover as if you'd had a moment's rest; you feel renewed vigour.
+ HIT: You regain your nerve but choose one: your flashy display draws all eyes and ranged attacks toward you, or you're left panting and slow for the next exchange.
+ MISS: Your bravado rings hollow as exhaustion sets in; you collapse to one knee for Harm 1.
+
+6) Grand Finale (Narrative +CHA)
+When you initiate a breathtaking heroic spectacle to turn absolute defeat into victory, roll+CHA.
+ WIN: Your audacity stuns the battlefield; choose two: force an enemy army or crew to break morale and flee, turn a fatal environmental trap back onto your foes, grant all allies immunity to harm for one full minute.
+ HIT: The finale succeeds but choose one: your prized weapon shatters during the climax, you suffer a lasting scar, or you must spend your last reserves of energy leaving you vulnerable.
+ MISS: The grand gesture fails at the final second and dark forces overwhelm the position; everyone present takes Harm 2.
+

@@ -1,0 +1,38 @@
+[II] Baroque Punk / Brass Automaton | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Technical)
+
+A heavy clockwork juggernaut forged from brass plates, iron gears, and mechanical springs, designed by a master artificer for hard labour and war. Your polished casing ticks with internal balance-wheels; steam vents from your shoulders as you move. You operate on cold logic and unyielding duty - whether that means completing your master's directives or protecting mortals who cannot protect themselves. Your heavy weight crushes rotten floors, your presence frightens the timid, but when danger comes you stand immovable between it and those you guard.
+
+1) Piston Impact (COMBAT +STR)
+When you drive your heavy iron fist or spring-loaded weapon into a foe with full mechanical force, roll+STR.
+ WIN: Deal Harm 3 to the target and choose one: knock them off their feet, shatter their guard or shield, push them back through a barrier.
+ HIT: Deal Harm 2, but choose one: your gears grind painfully leaving you sluggish, internal pressure spikes causing steam to leak from your joints, your attack leaves you momentarily overextended.
+ MISS: Your strike lodges deep in iron or stone, jamming your mechanism; take Harm 1 and the target acts first.
+
+2) Stoke the Furnace (RECOVERY +CON)
+When you spend a quiet lull shovelling alchemical coal into your furnace or tightening your mainspring, roll+CON.
+ WIN: Your internal boiler glows hot and ready for exertion; reduce your current Harm by one step.
+ HIT: Choose one: gain internal heat but exhaust your coal pouch entirely, repair structural damage (Harm down one step) but heavy black smoke reveals your position to nearby enemies.
+ MISS: A furnace backfire or slipped gear causes severe internal damage; take Harm 2 and vent scalding steam in all directions.
+
+3) Artificer's Eye (EXPLORATION +INT)
+When you scan a mechanism, building structure, or war-machine to analyse its design, roll+INT.
+ WIN: You perceive its structural secrets instantly. Choose two: locate its critical flaw or weak point, understand how to operate or dismantle it, spot hidden pressure-plates and traps within range.
+ HIT: You identify its function, but choose one: acting on the flaw requires risky exposure to danger, your optical lenses flicker and fog up temporarily, you trigger a minor alarm as you examine it.
+ MISS: You miscalculate the mechanical design, mistaking a trap for structural support; take Harm 1 from the triggered mechanism.
+
+4) Monolithic Mandate (SOCIAL +CHA)
+When you stand before a group or authority figure as an unyielding, relentless sentinel, roll+CHA.
+ WIN: Your towering brass form commands respect. Choose one: they step aside without a fight, they answer your demand truthfully, they hesitate long enough for your allies to position themselves advantageously.
+ HIT: They are shaken, but choose one: they call for armed reinforcements, they demand to speak to your owner before complying, they offer a concession only if you stand down immediately.
+ MISS: They view you as an unholy alchemical monster that must be destroyed on sight; armed pursuit begins at once.
+
+5) Scalding Steam Vent (RISK +DEX)
+When you release high-pressure boiler steam from your exhaust vents to clear space or blind foes, roll+DEX.
+ WIN: A cloud of blinding scalding steam fills the area. Deal Harm 2 to nearby enemies and choose one: slip away into the fog unnoticed, blind attackers so they cannot target you effectively, extinguish nearby fires completely.
+ HIT: You vent the steam successfully, but choose one: the rapid pressure drop leaves your movements sluggish, you accidentally singe an adjacent ally for Harm 1, the hissing noise alerts the entire compound to your presence.
+ MISS: A pressure valve ruptures violently inside your casing; take Harm 2 and the steam erupts in a random direction.
+
+6) Iron Citadel (COMBAT +CON)
+When you lock your brass joints and brace your chassis to protect a choke point or adjacent ally, you become an immovable fortress of brass and iron. While braced, any blow meant for an adjacent ally strikes you instead - you take Harm 1 and they avoid their Harm entirely. You may also prevent foes from passing your position until you choose to reset your gears. While braced you cannot move or attack; resetting requires a full action during which you are vulnerable.
+

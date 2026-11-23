@@ -1,0 +1,41 @@
+[II] Action / Vatican | Heart: 3
+Signature: Looks(Imposing) Background(Clerical) Drive(Duty) Weapon(Martial) Armour(Light) Kit(Influence)
+
+You wear a collar, cassock, and cross. Your faith is a weapon and your authority absolute. You serve the throne of Saint Peter, absolving sinners one bullet at a time while maintaining that it is spiritual work. The faithful revere you; heretics fear you; and you carry the weight of institutional power in your briefcase alongside holy water and encrypted communications.
+
+1) Words of Power (Social +CHA)
+When you speak with Church authority - commanding, blessing, or condemning someone: roll+CHA.
+ WIN: They obey or are profoundly affected. Choose 2: they do what you ask, reveal their sins, break down in confession, or become too terrified to act.
+ HIT: They comply but are conflicted - they will question your authority later or demand proof of your mandate.
+ MISS: Your authority is rejected outright. The person turns on you with renewed conviction against the Church and its agents.
+
+2) The Sword of the Spirit (Combat +STR)
+When you strike a foe with holy intent - blessed gun, consecrated fist, anointed blade: roll+STR.
+ WIN: Your strike is guided by faith. Choose 2: deal Harm 2, disarm them, terrify them into retreating, or leave a mark that forever changes them spiritually.
+ HIT: You land the blow but your faith wavers - take Harm 1 or reveal your Vatican allegiance to nearby bystanders.
+ MISS: Your weapon shatters or you miss entirely; your enemy mocks your faith and presses their advantage with renewed confidence.
+
+3) Confession (Social +WIS)
+When you hear a confession - real or coerced - and use it for leverage, absolution, or information: roll+WIS.
+ WIN: They confess completely. Gain 2 Clues about their deepest secrets, sins, and hidden connections.
+ HIT: They confess partially - gain 1 Clue but they hold back the crucial detail that would truly matter.
+ MISS: They confess nothing or confess a trap; you learn something damaging about yourself instead of them.
+
+4) Vatican Secrets (Exploration +INT)
+When you access the Vatican's archives, history, and hidden knowledge to find what you need: roll+INT.
+ WIN: You find the truth buried in centuries of records. Choose 2: discover a weakness, uncover a secret connection, identify a useful weapon or tool, learn a name that matters.
+ HIT: Find something useful but incomplete - choose only 1 option above.
+ MISS: The secrets are sealed or they were waiting for you; someone notices your research and takes note of your interest.
+
+5) Inquisitor (Risk +INT)
+When you use interrogation, threat, or psychological pressure to extract a confession in the tradition of the Holy Office: roll+INT.
+ WIN: They break completely - confess everything and beg for absolution. Gain 2 Clues about their knowledge and contacts.
+ HIT: They confess something but hold back the crucial detail or are not sincere; gain only 1 Clue.
+ MISS: They defy you or prove innocent; you have committed a mortal sin that will haunt you (take Harm 1).
+
+6) The Power of the Keys (Narrative +CHA)
+When you invoke the Pope's authority - opening doors, releasing prisoners, binding enemies in the name of the Church: roll+CHA.
+ WIN: The authority is absolute. Choose 2: gain entry anywhere, release a prisoner, bind an enemy to obey temporarily, or command a small miracle.
+ HIT: Authority recognised but contested - choose only 1 option; they will report your overreach later.
+ MISS: Your authority is denied or you have exceeded your mandate; you are excommunicated from this location and its faction.
+

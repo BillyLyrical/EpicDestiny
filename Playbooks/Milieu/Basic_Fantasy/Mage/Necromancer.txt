@@ -1,0 +1,42 @@
+[I] Basic Fantasy / Necromancer | Heart: 2
+Caster: III: Eldritch (Necromancy)
+Signature: Looks(Striking) Background(Academic) Drive(Curiosity) Weapon(Light) Armour(None) Kit(Esoteric)
+
+A dark scholar who trades in the currency of death itself. Bones become tools, spirits become informants, shadows become shields, and stolen vitality becomes fuel for survival. You move through torchlit corridors with hollow cheeks and sunken eyes, your obsidian-beaded robes whispering against stone as you perform mortuary rites that make living folk recoil. Your art is feared but practical; you raise skeletal servants to carry packs and trigger pressure plates, commune with corpses to learn dungeon secrets, and command the dead with ancient dialects that echo through tombs.
+
+1) Raise Skeleton (Magic +INT)
+When you perform a mortuary rite over bones to animate a skeletal servant, roll+INT.
+ WIN: A skeleton rises under your complete control. It can carry gear, trigger mechanisms, or strike foes as you command without further rolls.
+ HIT: The skeleton rises but choose one: it is brittle and crumbles after one task, the necrotic flare alerts nearby creatures, or you must spend a moment binding its loyalty.
+ MISS: The bones animate into a hostile mindless thing that attacks the nearest living creature in the chamber.
+
+2) Grave Touch (Combat +STR)
+When you channel tomb frost into your hand and strike a foe in melee, roll+STR.
+ WIN: Deal Harm 2 to the target and their limbs freeze; they move slowly and struggle with fine tasks until warmed.
+ HIT: Deal Harm 1 but choose one: the cold numbs your own arm so you drop what you hold, the target's allies focus on you, or you overextend into danger.
+ MISS: Your hand misses and the necrotic chill coils back into your body; take Harm 1 from internal frostbite.
+
+3) Speak with Dead (Exploration +WIS)
+When you ring a silver bell over a corpse to commune with its lingering spirit, roll+WIS.
+ WIN: The spirit answers two questions truthfully about its death, the surrounding area, or secrets it knew in life.
+ HIT: The spirit answers one question but choose one: its answer is a cryptic riddle, it demands a vow or secret in trade, or the bell's chime echoes down corridors.
+ MISS: You wake an angry shade that wails aloud; nearby creatures hear and investigate while you gain no information at all.
+
+4) Shadow Veil (Thematic +WIS)
+When you wrap yourself and allies in chilling tomb shadows to move unseen, roll+WIS.
+ WIN: Your group slips past guards or traps unnoticed, gaining a clear opening for an ambush or escape.
+ HIT: The shadows cloak you but choose one: the freezing cold deals Harm 1 to everyone, the veil dissolves if anyone speaks, or it attracts shadow-dwelling creatures' attention.
+ MISS: The shadows collapse into a noisy dark explosion that alerts every creature nearby; they all see your group clearly.
+
+5) Dark Command (Social +CHA)
+When you speak in ancient mortuary dialects to command lesser undead or intimidate superstitious folk, roll+CHA.
+ WIN: They obey a simple command or back away in fear, giving you what you want or leaving you alone.
+ HIT: They hesitate but choose one: they demand a sacrifice of blood or coin, their leader resists and rallies them, or maintaining authority requires constant attention.
+ MISS: Your authority fails completely; the undead turn hostile or the superstitious flee to raise an alarm against you.
+
+6) Siphon Life (Recovery +CON)
+When you drain vitality from a recently slain enemy or wounded foe to heal yourself, roll+CON.
+ WIN: You recover from Harm 2 and clear one physical debuff; your skin turns pale but you feel renewed strength.
+ HIT: You recover from Harm 1 but choose one: you suffer a chilling shudder that slows your next action, the essence brings disturbing visions, or nearby allies recoil in disgust.
+ MISS: The life energy turns toxic in your veins; take Harm 2 and gain a lasting physical debuff that plagues you until treated.
+

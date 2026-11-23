@@ -1,0 +1,42 @@
+[II] Fairy / Blood Elf | Heart: 2
+Caster: III: Necromancy, Pact
+Signature: Looks(Striking) Background(Elite) Drive(Survival) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A high-born elf who sustains their immortality by draining the life essence of others, balancing exquisite beauty with a base, insatiable hunger. Their pale skin and crimson eyes betray nothing of the predator within; they move through society with predatory grace, sealing pacts in blood and feeding on the wounded while maintaining an air of aristocratic refinement. But the eternal thirst never ceases - each meal brings only temporary relief, and when their vitality wanes they risk collapsing into anemic ruin or losing control to blood lust entirely.
+
+1) Pulse-Sense (Exploration +WIS)
+When you focus on the heartbeat of a living being within sight, roll+WIS.
+ WIN: You know their current condition, emotional state, and whether they lie or are wounded.
+ HIT: You learn if they're wounded or lying, but feel your own pulse quicken with unsettling awareness of nearby danger.
+ MISS: Your focus slips; you sense only your own racing heart and the GM tells you something troubling about a threat you've overlooked.
+
+2) Siphon Vigor (Combat +CON)
+When you touch a bleeding or wounded foe, roll+CON.
+ WIN: You heal Harm 1 and the target staggers back, weakened and unsteady.
+ HIT: You heal Harm 1 but taste their pain; take Harm 1 yourself from the shock of transferred suffering.
+ MISS: The siphon backfires; you absorb their exhaustion instead, taking Harm 2 and becoming blood-drunk and disoriented for one round.
+
+3) Crimson Aegis (Combat +DEX)
+When attacked while holding your weapon or tool, roll+DEX.
+ WIN: You redirect the attack to an adjacent ally or object of your choice; they take the harm instead.
+ HIT: You block the attack but your robes and skin stain with blood that won't wash out until properly cleansed.
+ MISS: The shield fails; you take Harm 2 and are staggered, dropping whatever you hold.
+
+4) Blood-Pact Binding (Social +CHA)
+When you offer a drop of your blood to seal a promise or contract with another person, roll+CHA.
+ WIN: They are magically bound; breaking the pact causes them physical agony and reveals their betrayal to all present.
+ HIT: They're bound but may break it by sacrificing something of equal value they choose.
+ MISS: The pact binds you instead; you must fulfil the terms or suffer a curse that weakens your magic, as the GM decides.
+
+5) Boiling Veins (Risk +STR)
+When you push your body beyond its limits for one devastating strike, roll+STR.
+ WIN: Your attack deals Harm 3 and ignores armour; the target is left reeling.
+ HIT: Your attack deals Harm 2 but your veins bulge and crack; take Harm 1 from the strain.
+ MISS: You collapse from exhaustion; the GM decides who takes advantage of your fallen state.
+
+6) Flesh Puppet (Magic +INT)
+Requires that you have previously siphoned blood from this foe. When you strike them with intent to control, roll+INT.
+ WIN: You command their next action - attack, move, or drop an item. They obey without question.
+ HIT: They're stunned for one round, frozen in place as your will seizes them briefly.
+ MISS: The connection snaps violently; they become enraged and immediately strike at you with Harm 2.
+

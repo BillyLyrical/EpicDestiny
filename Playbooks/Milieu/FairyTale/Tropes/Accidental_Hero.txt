@@ -1,0 +1,39 @@
+[I] FairyTale / Accidental Hero | Heart: 2
+Signature: Looks(Ragged) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+An ordinary soul swept from a quiet kitchen or garden into a grand, terrifying world. They spend half their time longing for a warm hearth and soft bed, yet when shadows creep close an iron core of quiet bravery keeps them standing for their friends. Their courage is not heroic in the epic sense; it is stubborn, practical, and born of love for simple things.
+
+1) Clumsy Flourish (Combat +DEX)
+When you swing your skillet, stick, or knife in a wild panicked flurry to keep a threat at bay, roll+DEX.
+ WIN: You land a surprisingly solid blow dealing Harm 2 and knock the foe back into a vulnerable position.
+ HIT: You deal Harm 1 but choose one: drop your weapon in the mud, or leave yourself dizzy and off-balance for their next strike.
+ MISS: Your wild swing misses completely; the foe closes distance and deals you Harm 2.
+
+2) Common-Sense Wisdom (Exploration +WIS)
+When you examine a confusing riddle, ancient ruin, or magical trap through simple practical logic rather than arcane lore, roll+WIS.
+ WIN: You spot the obvious structural flaw that scholars missed; bypass it cleanly and gain 1 Clue about its maker's intent.
+ HIT: You find the safe path but choose one: sacrifice a cozy personal item to trigger it, or spend hours on tedious manual labour.
+ MISS: Your simple logic fails against bizarre magic; you set off the trap and take Harm 2.
+
+3) Hearthside Comfort (Recovery +INT)
+When you brew hot tea, mend torn sleeves, or cook a stew for your party during rest on the trail:
+ Everyone recovers from one wound or clears fatigue and fear. You may also spend 1 Clue to have them all feel renewed purpose against their next dread.
+
+4) "I Should Be at Home!" (Risk +CON)
+When a terrifying dragon, giant, or nightmare spell tries to crush your spirit or freeze you in fear, roll+CON.
+ WIN: Your indignation overrides terror; you take no Harm and stand firm while others falter.
+ HIT: You hold your ground but choose one: drop to your knees in shock (foe gets free strike), or lose your breath (cannot speak until next turn).
+ MISS: Terror overwhelms you; you freeze in place, taking Harm 1 while the foe closes to striking range unopposed.
+
+5) Longing Complaint (Social +CHA)
+When you grumble about cold mud, lack of warm pie, or terrible weather to calm a heated argument or bond with a stranger, roll+CHA.
+ WIN: Your relatable homesickness breaks the tension; they yield their point and offer hospitality or information worth 1 Clue.
+ HIT: They warm up but choose one: view you as a helpless child needing babysitting, or demand an embarrassing story about your hometown.
+ MISS: Your complaining annoys them into hostility; they turn on you with Harm 1 worth of contempt or physical aggression.
+
+6) The Quiet Heart's Stand (Narrative +WIS)
+When a grand evil or terrifying tyrant demands that you give up, bow down, or hand over your friends, roll+WIS.
+ WIN: You plant your boots in the dirt and speak with unshakeable ordinary bravery; all allies recover from one wound and the villain must acknowledge you personally before continuing.
+ HIT: Your speech holds the line but choose one: the tyrant focuses their entire wrath solely on you, or your stick cracks under the pressure (lose weapon).
+ MISS: The villain's presence crushes your voice; your party is demoralised and they gain a free strike at anyone they choose.
+

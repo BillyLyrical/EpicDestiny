@@ -1,0 +1,42 @@
+[I] Baroque Punk / Heresiarch | Heart: 3
+Caster: II: Divine, Eldritch
+Signature: Looks(Striking) Background(Clerical) Drive(Rebellion) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A renegade clergyman or cult leader who twists holy scripture, brews drug-laced sacraments, and invokes dark pacts to command fanatical followers in open defiance of the Papacy. They manufacture faith through spectacle and sacrifice, risking everything on the conviction that their forbidden doctrine will ignite a holy war.
+
+1) Fanatical Sermon (Social +CHA)
+When you preach renegade scripture or incite a crowd to righteous fury, roll+CHA.
+ WIN: The crowd erupts in religious frenzy. They riot against Church authorities or defend you with their lives for the scene. You gain a Clue about local Inquisition movements.
+ HIT: The sermon takes root but choose one: the mob destroys nearby infrastructure, Papal guards are alerted to your location, or an innocent bystander is trampled (Harm 1).
+ MISS: The crowd rejects your heresy as Satanic. They seize you and hand you over to the nearest Church authority.
+
+2) Sacrament of Mind & Flesh (Recovery +WIS)
+When you administer a drug-laced sacrament or unholy communion to an ally, roll+WIS.
+ WIN: The recipient is purged of pain, terror, and debuffs. They recover from Harm 1-2 and act with renewed clarity for the scene.
+ HIT: The sacrament works but choose one: the recipient suffers violent visions (describe them), becomes violently ill after combat (Harm 1), or demands another draught immediately.
+ MISS: The sacrament proves toxic. The target suffers Harm 2 and falls into demonic madness, attacking the nearest person.
+
+3) Excommunication & Anathema (Combat +STR)
+When you strike an enemy with a consecrated relic while shouting blasphemous curses, roll+STR.
+ WIN: Deal your damage. The target is struck with spiritual terror; they hesitate before striking you again this fight.
+ HIT: Deal your damage but choose one: expose yourself to a counter-strike, splinter your relic (lose it), or draw additional guards with your shouting.
+ MISS: Your curse rings hollow and your strike misses completely. The target seizes the opening and deals Harm 1 to you before recovering.
+
+4) Decipher Forbidden Apocrypha (Exploration +INT)
+When you study an ancient dark text, occult diagram, or heretical manuscript, roll+INT.
+ WIN: You glean forbidden secrets. Ask the GM two questions from this list: What dark entity can be summoned here? What hidden flaw exists in local Church defences? What ritual sacrifice breaks these wards? The GM honours both as established facts.
+ HIT: Ask one question; the GM honours it as an established fact.
+ MISS: The corrupting words strain your sanity. You learn a horrifying truth that undermines your doctrine, and you suffer Harm 1 from mental anguish.
+
+5) Dark Covenant & Pact (Risk)
+When you offer blood or a soul-pledge to a dark occult entity in exchange for immediate power, choose one:
+ - Grant an ally immunity to physical damage for one exchange; your skin is marked with a permanent occult brand visible to all who look closely.
+ - Invoke a curse that inflicts Harm 2 on an enemy and lingers as rotting flesh; you take Harm 1 from necrotic backlash.
+ - Summon a minor entity to distract or attack foes for one scene; it demands a follower's soul when the scene ends.
+
+6) False Martyrdom (Narrative +CHA)
+When you orchestrate a situation where you or a follower are publicly harmed by Church authorities, roll+CHA.
+ WIN: The act creates a wave of righteous rebellion. Local citizens rise in open revolt against the Inquisition, securing your escape or objective. You gain a Clue about Inquisition leadership weaknesses.
+ HIT: The revolt begins but choose one: innocent followers are slaughtered (describe who), your retreat route is blocked by panicked civilians, or the Inquisition declares martial law across the district.
+ MISS: The public execution breaks your cult's morale. Your remaining followers scatter in terror, and Church authorities declare you a failed pretender.
+

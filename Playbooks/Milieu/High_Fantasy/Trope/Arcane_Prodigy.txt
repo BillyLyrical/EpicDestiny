@@ -1,0 +1,42 @@
+[II] High Fantasy / Arcane Prodigy | Heart: 2
+Caster: III (Arcane)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A child of raw magic who grasps the underlying geometry of existence without studying a single dusty tome. Capable of weaving all domains of magic effortlessly, their boundless overconfidence and naive assumption that they cannot fail often leads to breathtaking triumphs - or legendary, catastrophic misfires. Their spell always works; the question is what else it does along the way.
+
+1) Instant Weave (COMBAT +INT)
+When you fling raw spellfire or instant magical force across any domain without preparation, roll+INT.
+ WIN: Deal Harm 2 to your target. The discharge reveals something about them - gain a Clue.
+ HIT: Deal Harm 1 to your target, but choose one: your clothes catch fire (Harm 1 to yourself), every threat present turns their attention to you alone, or feedback burns your hands and you drop what you're holding.
+ MISS: The spell detonates prematurely. Harm 2 to everyone within arm's reach including yourself. Describe a wild magical effect that complicates the scene for everyone.
+
+2) Read the Weave (EXPLORATION +WIS)
+When you examine a complex ward, glyph, or planar distortion to understand its structure, roll+WIS.
+ WIN: You comprehend its full function, flaw, and bypass method. Gain two Clues about it.
+ HIT: You understand the structure, but choose one: reading it triggers sensory overload that blinds you briefly, or the ward detects your intrusion and alerts its creator.
+ MISS: You miscalculate the core harmonics and inadvertently trigger the trap. Harm 1 to yourself; describe what the trap does.
+
+3) Dazzling Display (SOCIAL +CHA)
+When you weave casual, breathtaking magic to impress, intimidate, or baffle an audience, roll+CHA.
+ WIN: Bystanders are stunned by your raw talent. They grant you what you want or reveal information freely.
+ HIT: They're awed, but choose one: they view you as a dangerous unstable weapon, local mages grow intensely jealous and hostile, or you accidentally set something nearby ablaze - describe it.
+ MISS: The magic surges out of control. Describe the catastrophic result. Harm 1 to yourself from the backlash.
+
+4) Multi-Domain Fusion (MAGIC +INT)
+When you blend two completely separate magical domains simultaneously, roll+INT.
+ WIN: The combined spell produces a devastating dual effect. Describe it and deal Harm 2 to your target(s). Gain a Clue about how these domains interact.
+ HIT: The fusion works but choose one: the competing energies drain you severely (you must rest before casting again), the effect lasts only a heartbeat, or wild energy leaks into the surroundings - describe the unintended effect.
+ MISS: The domains collapse into each other. Describe the spatial tear or transformation that results. Harm 1 to everyone nearby including yourself.
+
+5) Overclock Mana (RISK +CON)
+When you push a spell far beyond safe mortal limits to solve an impossible problem, roll+CON.
+ WIN: The spell achieves legendary scale and potency. Describe its extraordinary effect on the situation.
+ HIT: It succeeds but choose one: your casting focus shatters from the heat, you suffer a deep physical burn (Harm 2 to yourself), or the spell leaves the local fabric of magic permanently scarred and unpredictable.
+ MISS: You lose control completely. Describe the explosion or reality-warping effect that devastates the area. Harm 3 to everyone nearby including yourself.
+
+6) Volatile Aegis (RISK +DEX)
+When an incoming attack or spell threatens you or a close ally and you snap up a reactive magical barrier, roll+DEX.
+ WIN: Your ward absorbs the blow completely. No one is harmed.
+ HIT: The barrier holds but choose one: the kinetic shock knocks you prone, the barrier shatters into dangerous crystal shards (Harm 1 to everyone nearby), or the spell's energy rebounds and strikes its caster for Harm 1.
+ MISS: The barrier reflects or magnifies the attack back onto your party. Harm 2 to the nearest ally; describe how the magic goes wrong.
+

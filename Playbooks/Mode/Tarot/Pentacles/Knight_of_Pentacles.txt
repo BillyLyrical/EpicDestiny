@@ -1,0 +1,41 @@
+[I] Knight of Pentacles | Heart: 3
+Signature: Looks(Imposing) Background(Rural) Drive(Duty) Weapon(Heavy) Armour(Heavy) Mobility(Foot) Kit(Survival)
+
+The Knight of Pentacles embodies the relentless march of will made physical, where duty is performed through sheer bloody-minded endurance. You move forward with slow, unstoppable momentum, immune to distraction and fatigue, your heavy boots leaving a trail of completed tasks in their wake. Yet beneath the patient eyes and steady gait lies the constant tension between purposeful labour and meaningless toil - you risk becoming either the slave who serves without question or the juggernaut who crushes everything that cannot move out of your path. Your mud-caked cloak and calloused hands speak of work done, not glory sought; you prove your worth through what you finish, not what you claim.
+
+1) Steady Trot (Exploration +CON)
+When you maintain a measured pace through difficult terrain or harsh conditions, roll+CON.
+ WIN: You arrive on time with energy to spare; choose one - spot hazards ahead, conserve supplies, inspire companions to keep going.
+ HIT: You endure but at a cost; choose one - take Harm 1 from fatigue, lose half a day, attract unwanted attention from something watching your path.
+ MISS: The pace breaks you; take Harm 2 and state what catches up with you or overtakes your careful route.
+
+2) Check the Harness (Crafting +STR)
+When you inspect, maintain, or reinforce your equipment before a critical use, roll+STR.
+ WIN: Your gear is perfect; choose two - performs better than expected, reveals hidden flaw in enemy gear, inspires confidence in allies who see it.
+ HIT: Adequate but not ideal; choose one - needs more work later, has a limitation you must accept, draws notice from those who know quality equipment.
+ MISS: Equipment fails at the worst moment; take Harm 1 and describe what breaks and how it complicates your situation immediately.
+
+3) Methodical Pace (Narrative +WIS)
+When you break a complex task into manageable steps and execute them in order, roll+WIS.
+ WIN: The plan executes perfectly; choose two - finish ahead of schedule, learn valuable insight from the process, discover shortcuts for future similar tasks.
+ HIT: Executed with difficulty; choose one - takes longer than planned, requires help from an ally, must adapt to unexpected complication mid-task.
+ MISS: Plan reveals a flaw you cannot work around; state what went wrong and how it sets back your goal significantly.
+
+4) Iron Stubbornness (Social +CHA)
+When you endure intense social or psychological pressure without yielding your position or principles, roll+CHA.
+ WIN: Your resolve is absolute; choose two - the pressure breaks against you, inspire allies to stand firm beside you, gain critical time for others to act.
+ HIT: You hold but are tested; choose one - take Harm 1 from strain, lose ground in the argument, attract hostile attention from those who see your rigidity.
+ MISS: Your resolve cracks at the worst moment; state what you concede and how it undermines your position with everyone watching.
+
+5) Relentless Grind (Risk +DEX)
+When you exploit an opening through relentless forward pressure, wearing down resistance by refusing to stop, roll+DEX.
+ WIN: You arrive where you need to be; choose two - arrive with reserves of energy, inspire allies to push forward with you, gain critical intelligence about the situation ahead.
+ HIT: You arrive but are depleted; choose one - need rest before next action, vulnerable to counterattack from those you passed, changed by what you have seen or done.
+ MISS: Your body gives out before you arrive; take Harm 2 and describe how your momentum fails at the crucial moment, leaving you exposed.
+
+6) Unyielding Wall (Combat +STR)
+When you use your body as a barrier to protect others from physical harm, roll+STR.
+ WIN: You absorb the blow completely; choose two - everyone behind you is safe, remain standing and ready for more, create an opening for allies to strike back effectively.
+ HIT: You absorb part of it; take Harm 1 and choose one - staggered and lose next action, must brace before moving again, wound opens old injury that aches.
+ MISS: The impact drives you back; take Harm 2 and describe how your position is compromised, leaving those you meant to protect exposed to the threat.
+

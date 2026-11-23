@@ -1,0 +1,42 @@
+[II] Fairy / Moon Elf | Heart: 2
+Caster: Level II: Illusion
+Signature: Looks(Exotic) Background(Academic) Drive(Curiosity) Weapon(Light) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A nomadic scholar of the stars and tides who translates celestial patterns into prophecy and illusion. With silver hair, pale skin, and glowing eyes, they wear star-patterned robes and lunar jewellery while walking barefoot across any terrain. Driven by curiosity about fate's tapestry, they consult their tide-dial constantly, seeking to predict major events, guide lost souls back from dream-states, and expose long-held illusions that cause harm.
+
+1) Whisper on the Night Breeze (Social +CHA)
+When you attempt to influence someone's mood or decision by whispering lunar secrets, roll+CHA.
+ WIN: They are charmed for one scene; choose two: they obey a simple command, reveal a secret, or feel inexplicable kinship toward you.
+ HIT: They are influenced for one scene; choose one of the above effects.
+ MISS: Your whisper is heard as an eerie hiss; they become suspicious and hostile toward you and your allies.
+
+2) Silver-Lit Path (Combat +DEX)
+When you engage in combat under moonlight or starlight, roll+DEX.
+ WIN: You move with blurring speed; strike twice before they can react, or slip past their guard entirely unharmed.
+ HIT: You gain an opening; your foe must react to your movement before acting, giving you the initiative.
+ MISS: The light bends strangely; you stumble and miss, leaving yourself exposed as they press their advantage.
+
+3) Reflection's Trick (Stealth +DEX)
+When you use mirrors, water, or polished surfaces to create a distracting image of yourself, roll+DEX.
+ WIN: You vanish from sight for one turn; the illusion persists until dispelled or you move.
+ HIT: You create a shimmering duplicate that lasts one round; enemies must target it first before seeing through it.
+ MISS: The reflection shatters, revealing your true position and alerting nearby foes to your presence.
+
+4) Dream-Weaver's Tread (Magic +INT)
+When you step into the Dream Realm to bypass a physical barrier or scout ahead, roll+INT.
+ WIN: You pass through the obstacle unseen; if the current phase is Full Moon, you may bring an object or person with you.
+ HIT: You pass through but leave a shimmering trail that can be tracked; you cannot bring anything with you.
+ MISS: You are trapped in the Dream Realm for 1d4 turns; your physical body lies unconscious and vulnerable.
+
+5) Foresight of the Crescent (Exploration +WIS)
+When you consult the stars or tides to predict a coming event, roll+WIS.
+ WIN: The GM reveals one specific future event within 24 hours that will occur; you gain a Clue about how to act on this knowledge.
+ HIT: You get a vague omen and may ask one question about the immediate future.
+ MISS: Your vision is clouded by an eclipse or storm; you see a terrifying but false omen that misleads your party.
+
+6) Star-Tether (Risk +CON)
+When you anchor yourself to a celestial body to resist a physical or mental force, roll+CON.
+ WIN: You are immovable for one turn; nothing can push, pull, or mentally control you.
+ HIT: You resist the effect but take Harm 1 as the tether strains your form.
+ MISS: The tether snaps; you are flung backward and stunned for one turn.
+

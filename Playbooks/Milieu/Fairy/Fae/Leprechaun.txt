@@ -1,0 +1,39 @@
+[I] Fairy / Leprechaun | Heart: 2
+Caster: I: Illusion (Charm)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Subterfuge)
+
+A solitary cobbler of the fey realms who trades in luck and gold, impossible to capture or outwit. Dressed in a green coat with pointed shoes, this mischievous trickster carries a cobbler's hammer and a hidden pocket that holds more than it should. They pursue rare materials for their craft, protect their hoard from thieves, and delight in drawing mortals into disadvantageous bargains - always smiling, never quite telling the truth.
+
+1) Stroke of Luck (Risk +WIS)
+When you gamble, take a calculated risk, or attempt something with low odds, roll+WIS.
+ WIN: The outcome is exactly what you hoped for. You also gain one Clue about what's coming next.
+ HIT: You get what you want, but it costs you later - the GM names a specific debt or broken tool that will trouble you soon.
+ MISS: The opposite happens catastrophically. Your gold turns to lead, your bet is lost, and you take Harm 1 from the shock.
+
+2) Rainbow-Step (Stealth +DEX)
+When you are pursued, trapped, or need to cross a distance instantly, roll+DEX.
+ WIN: You vanish in a shimmering rainbow arc and reappear up to 50ft away in a safe spot. No one sees where you went.
+ HIT: You teleport, but leave a shimmering trail of light that reveals your general direction for the rest of the scene.
+ MISS: You blink to a random location within 30ft - potentially into a wall, a tree, or the middle of an enemy group. Take Harm 1 from the impact.
+
+3) Pot of Tricks (Risk +INT)
+When you reach into your hidden pot to produce a specific item or effect, roll+INT.
+ WIN: You pull out exactly what you need - a key, a bomb, a map, a specific coin. The item is real and works for one use.
+ HIT: You pull out something similar but flawed - a key that fits the wrong lock, a damp bomb, a map to a place that no longer exists. It may still be useful with creativity.
+ MISS: You pull out a handful of useless pebbles or a very angry, tiny sprite. The "trick" backfires on you immediately and you take Harm 1.
+
+4) Illusion of Riches (Magic +CHA)
+When you display your "pot of gold" to distract, bribe, or deceive, roll+CHA.
+ WIN: The target is mesmerized by the shimmering gold and ignores you for the rest of the scene. You may use this time to escape or reposition.
+ HIT: The target sees the gold but suspects a trick; they are distracted but wary. They will likely try to grab it, giving you one Clue about their greed.
+ MISS: The illusion fails instantly, revealing your true (and often meager) pockets. You are exposed as a fraud and lose all social leverage in the scene.
+
+5) Master Bargainer (Social +CHA)
+When you offer a deal to a sentient being with hidden terms, roll+CHA.
+ WIN: They accept the deal immediately. The terms are exactly as you stated, but they feel they got the better end of it. You gain one Clue about their deepest want.
+ HIT: They accept the deal, but only after demanding a "small" addition or modification that favors them - name what it is.
+ MISS: They see through the trickery and refuse. Your reputation for honesty is permanently damaged in this region; future bargains here start at a disadvantage.
+
+6) Cobbler's Knot (Crafting)
+You can tie a knot that cannot be untied by anyone without your permission; it holds until you choose to release it or the end of the session. You may also repair any broken item with golden thread and magic glue, restoring it to full function once per scene.
+

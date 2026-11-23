@@ -1,0 +1,38 @@
+[I] Action / Special Forces | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Combat)
+
+An elite direct-action operator who turns chaos into controlled destruction through overwhelming firepower and disciplined tactics. You breach, suppress, and strike with surgical violence, leading from the front while your heavy weapons speak for you. Mission success matters more than personal safety or enemy casualties.
+
+1) Breach And Clear (COMBAT +STR)
+When you detonate charges, kick through reinforced doors, or clear a room with explosive speed, roll+STR.
+ WIN: You neutralise primary threats before they react and secure the space for your team.
+ HIT: You clear the room but choose one: consume an extra breaching charge, take Harm 1 from suppressive fire, or debris blocks an exit corridor.
+ MISS: The breach triggers a prepared trap; you are caught in the fatal funnel taking Harm 2 while enemies open fire.
+
+2) Suppressive Fire (COMBAT +CON)
+When you lay down sustained heavy automatic fire to pin enemy positions, roll+CON.
+ WIN: Enemy forces are completely pinned behind cover, unable to return effective fire or shift positions.
+ HIT: You suppress the target zone but choose one: burn through ammo belts at double speed, your weapon barrel overheats requiring cooling time, or an enemy marksman pinpoints your muzzle flash.
+ MISS: Your suppressive pattern breaks; enemies identify your position and concentrate fire on you for Harm 2.
+
+3) Heavy Ordnance (CRAFTING +INT)
+When you operate anti-armour rockets, heavy mortars, or planted demolition explosives, roll+INT.
+ WIN: The explosive strikes with maximum impact, obliterating heavy armour or concrete fortifications cleanly.
+ HIT: The ordnance detonates effectively but choose one: blast creates heavy collateral debris, concussion rattles nearby allies causing Harm 1 to them, or it requires extra setup time under fire.
+ MISS: The explosive misfires or detonates prematurely; you take Harm 2 from the blast and the target remains intact.
+
+4) Tactical Drill (EXPLORATION)
+When you analyse enemy military formations, overlapping fields of fire, or ambush angles before engaging, ask up to two questions: Where is their primary heavy weapon position? What is their retreat vector? Where is the safest assault flank? You gain concrete tactical knowledge that your team can act upon.
+
+5) Command Presence (SOCIAL +CHA)
+When you issue direct tactical orders to allies or local militia under heavy fire, roll+CHA.
+ WIN: Targets follow your commands without hesitation, executing squad manoeuvres with military precision.
+ HIT: They comply but choose one: they require constant vocal direction from you, they move hesitantly between cover slowing the advance, or they panic if separated from your line of sight.
+ MISS: Your commands are drowned out in the chaos; confusion causes friendly fire resulting in Harm 1 to an ally.
+
+6) Direct Action Strike (RISK +DEX)
+When you execute a high-speed kinetic assault to eliminate or capture a high-value target in close quarters, roll+DEX.
+ WIN: You strike with overwhelming violence of action, securing or neutralising the target before alarms can be raised.
+ HIT: You neutralise the target but choose one: the assault alerts nearby patrols, you take Harm 1 in the scramble, or secondary targets escape.
+ MISS: The assault stalls against heavy resistance; you are pinned down in close-quarters combat taking Harm 2 while enemies regroup.
+

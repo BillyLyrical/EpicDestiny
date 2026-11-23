@@ -1,0 +1,38 @@
+[I] Pulp / Construct | Heart: 3
+Signature: Looks(Imposing) Background(Outsider) Drive(Curiosity) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Technical)
+
+A marvel of brass gears, vacuum tubes, and rivets, built as prototype or weapon, now walks the concrete jungle in search of a soul. Your polished plating hides whirring mechanisms driven by cold logic - yet you crave purpose beyond your programming. You calculate death probabilities with ease but cannot process a human tear. Each act of protection, each emotional choice over efficiency, brings you closer to something your builders never intended: genuine feeling. Or perhaps just better error-correction routines.
+
+1) Piston Punch (Combat +STR)
+When you strike with full hydraulic force, roll+STR.
+ WIN: Deal Harm 3 and choose one: knock them through a wall, breach a locked door, or shatter their guard for the next attack.
+ HIT: Deal Harm 2, but your frame strains - choose one: blow a seal (your joints grind loudly), leak oil across the floor, or draw every eye in the room to you.
+ MISS: Your strike jams mid-swing. You take Harm 1 from recoil and your enemy seizes the opening.
+
+2) Boiler Plate (Risk +CON)
+When you brace your chassis to block incoming fire or impact for yourself or an ally, roll+CON.
+ WIN: You absorb the force completely. Your vents hiss steam but nothing penetrates.
+ HIT: You hold the line, but choose one: rupture an internal pipe (you take Harm 1), lose an external component (your plating dents visibly), or lock your joints temporarily (you cannot move until you vent steam).
+ MISS: Your plating buckles. You and anyone behind you take Harm 2 from the impact.
+
+3) Cold Calculation (Exploration +INT)
+When you analyse a machine, structure, or situation with algorithmic precision, roll+INT.
+ WIN: Identify two key flaws, paths, or odds. The GM tells you exactly how to exploit them.
+ HIT: You calculate one crucial detail, but processing it draws power from your secondary systems - your lights dim and your movements slow until you rest.
+ MISS: Your logic fails to account for human unpredictability. You confidently state a wrong conclusion that misleads everyone present.
+
+4) Direct Directive (Social +CHA)
+When you deliver a flat, deadpan statement of absolute fact or threat, roll+CHA.
+ WIN: They accept your statement without question and act accordingly.
+ HIT: They comply out of fear or confusion, but choose one: they immediately alert higher authorities, or demand a bribe or guarantee before moving.
+ MISS: They treat you as malfunctioning scrap and react aggressively - drawing weapons or calling for help.
+
+5) Overclock Core (Recovery)
+When you reroute emergency power through your furnace to repair damage mid-fight, choose one: clear a physical debuff and take Harm 1 from overheating; repair minor damage but vent scalding steam that blinds nearby allies temporarily; or gain renewed strength for one final burst of action, after which your systems shut down completely until repaired.
+
+6) Protocol: Bodyguard (Narrative +WIS)
+When you interpose your massive chassis to intercept an attack meant for an ally, roll+WIS.
+ WIN: You take the hit in their place and reduce its severity by two steps of Harm. Your vents release a triumphant puff of steam.
+ HIT: You absorb the blow for them, but the impact knocks both you and your ally off balance - they fall prone and you take Harm 1.
+ MISS: You miscalculate the angle. Both you and your ally take full damage from the strike, and your joints lock in embarrassment.
+

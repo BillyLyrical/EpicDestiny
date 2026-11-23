@@ -1,0 +1,41 @@
+[II] Baroque Punk / Bragging Bravo | Heart: 2
+Signature: Looks(Striking) Background(Military) Drive(Ambition) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A boastful swashbuckler and duellist who holds stolen condottieri war plans, coaxing brave fools into high-stakes raids so he can claim the ultimate glory. His stories of military valour are wildly embellished, his fencing is more performance than practicality, but his ability to inspire courage in others and seize the spotlight when it matters most makes him invaluable - until someone discovers the truth about where his brilliant strategies actually come from.
+
+1) Flashy Fencing (COMBAT +DEX)
+When you engage in a public duel or melee with rapier and main-gauche, roll+DEX.
+ WIN: You defeat your foe with a spectacular flourish that leaves them disarmed and humiliated before onlookers. They take Harm 2.
+ HIT: You wound them (Harm 1) but choose one: your cloak gets snagged on their weapon, you overextend into an opening for a counter-strike, or another enemy steps forward to challenge you.
+ MISS: Your elaborate flourish fails and leaves you wide open. Your foe takes Harm 1 from your initial thrust but immediately counters with a strike that wounds you (Harm 2).
+
+2) Grand Braggadocio (SOCIAL +CHA)
+When you boast loudly of your spurious deeds to inspire allies or intimidate enemies, roll+CHA.
+ WIN: Your tale grips everyone present. Allies feel emboldened and act with renewed boldness; enemies hesitate, uncertain whether to believe your claims of past valour. You gain a Clue about how the crowd perceives you that you can exploit later.
+ HIT: The crowd is moved but choose one: a rival bravo publicly challenges you to prove it, you make a promise you cannot keep, or an enemy captain marks you as their primary target.
+ MISS: Your boast sounds hollow or ludicrous. You become a laughingstock and provoke an immediate attack from someone who can no longer tolerate your posturing (Harm 1).
+
+3) Consult Stolen Plans (EXPLORATION +INT)
+When you study stolen condottieri maps, garrison schedules, or siege plans before an operation, roll+INT.
+ WIN: You identify two key strategic details - a weak wall section, a shift change window, or the location of a hidden payroll chest. You gain two Clues that your party can exploit during the operation.
+ HIT: You identify one strategic detail and gain one Clue, but choose one: the plans are slightly outdated so the detail may have changed, exploiting it requires precise timing that leaves no margin for error, or acting on it exposes your party to a potential ambush.
+ MISS: The plans are a planted trap or deliberate forgery designed to mislead you. You gain a false Clue and waste time preparing based on incorrect information while the enemy moves against you.
+
+4) Crowd-Pleasing Taunt (PERFORMANCE +CHA)
+When you put on a dramatic performance or hurl scathing insults mid-fight to draw all eyes to yourself, roll+CHA.
+ WIN: Every enemy in the scene fixes their attention on your performance. Your allies gain complete freedom of movement and can reposition, flank, or retreat without interference while the enemies watch you.
+ HIT: You draw their focus but choose one: the enemy boss takes your insult personally and singles you out for a brutal attack, you step onto bad footing that hampers your movement, or an ally gets caught in the crossfire.
+ MISS: Your taunt misses the mark entirely and infuriates the enemy into a furious, uncoordinated onslaught. They abandon their formation and charge at everyone indiscriminately, including your allies (allies take Harm 1 from the chaos).
+
+5) Volatile Escape (RISK +DEX)
+When you swing from a chandelier, leap across rooftops, or tumble through a crowded tavern during a chaotic brawl to escape or reposition, roll+DEX.
+ WIN: You escape cleanly or reach your desired position without taking a scratch, leaving chaos and confusion behind you as you vanish into the night.
+ HIT: You make it but choose one: you drop a piece of gear or your coin purse, you crash into an innocent bystander who witnesses your flight, or you take a minor tumble that leaves you winded (take Harm 1).
+ MISS: Your athletic feat fails spectacularly. You land awkwardly and are trapped, cornered, or injured (Harm 2) while your pursuers close in on you.
+
+6) Claim the Glory (NARRATIVE +INT)
+When a major victory, heist, or battle concludes and you step forward to claim the credit before lords, public, or press, roll+INT.
+ WIN: Everyone believes your account that you were the mastermind and hero. You gain immense political prestige, tangible rewards from grateful patrons, and local nobility now regard you favourably in all future dealings.
+ HIT: You claim the glory but choose one: your allies resent your stealing of the spotlight, the defeated faction places a bounty on your head, or patrons expect you to single-handedly solve the next crisis.
+ MISS: Your lie is exposed in public by someone who was there - an ally, a witness, or even the enemy themselves. Your reputation is ruined and former allies or patrons turn into vengeful foes who feel betrayed by your deceit.
+

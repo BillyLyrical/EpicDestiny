@@ -1,0 +1,39 @@
+[I] Pitchforks | Heart: 1 | Size/Cohesion: Swelling Mob / Fractious Fury
+Signature: Looks(Ragged) Background(Rural) Drive(Rebellion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+A surging, volatile mob of commoners and farmhands driven by bitter grievance, improvised tools, and sheer numbers against local authority. Because they rely on raw mass, folk grit, and sudden fury rather than discipline or armour, narrow bottlenecks, cavalry charges, and shifting tempers quickly turn their momentum into trouble.
+
+1) Torches and Pitchforks (Combat +STR)
+When you surge forward brandishing farm tools, flails, and burning torches against foes, roll+STR.
+ WIN: Your wild charge overwhelms them; inflict Harm 2 and set something ablaze or drive foes back.
+ HIT: You strike hard, but choose 1: suffer Harm 1 from a counter-blow, or your Size thins.
+ MISS: Your surge turns reckless; your Cohesion drops to Fractious and you suffer Harm 1.
+
+2) Improvised Barricade (Crafting +INT)
+When you haul timber, carts, and scrap to throw up hasty cover or block a lane, roll+INT.
+ WIN: Your makeshift barrier holds; gain a Clue about the approach and create a solid defensive position.
+ HIT: The barrier stands, but choose 1: your Size thins from hard labour, or the barricade buckles under pressure.
+ MISS: The wreckage collapses on you; your Cohesion drops to Fractious and you suffer Harm 1.
+
+3) Folk Reckoning (Exploration +WIS)
+When you read local weather, back lanes, or village lore to find a hidden route or danger, roll+WIS.
+ WIN: You spot the real angle; gain a Clue about the area and open a safer path.
+ HIT: You find a way, but choose 1: your Size thins along rough ground, or you miss a hidden hazard.
+ MISS: Bad lore leads you into trouble; your Cohesion drops to Fractious and foes catch you off guard.
+
+4) Mob Surge (Risk +CON)
+When you push a crowded mass through tight streets, gates, or rough ground to reach an objective, roll+CON.
+ WIN: You press through the crush; reach the target cleanly and force defenders to yield space.
+ HIT: You force a path, but choose 1: suffer Harm 1 from the crush, or your Size thins.
+ MISS: The crowd jams or panics; your Cohesion drops to Fractious and you suffer Harm 2.
+
+5) Bawdy Rally (Social +CHA)
+When you shout coarse jokes, work chants, or shared grievances to stir the crowd's spirit, roll+CHA.
+ WIN: Your voice catches fire; your Cohesion rises to Steady Fury and the mob presses forward.
+ HIT: They roar with you, but choose 1: your Size swells with unruly stragglers, or nearby authorities take notice.
+ MISS: Your words fall flat or spark rows; your Cohesion drops to Fractious and you suffer Harm 1.
+
+6) Plunder and Torch (Thematic)
+When you ransack stores, smash tax ledgers, or put a hated symbol to the flame, take a Clue about what is hidden there and force nearby guards or officials to react, though your Size swells with stragglers and your Cohesion turns Fractious.
+
+

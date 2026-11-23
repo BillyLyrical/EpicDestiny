@@ -1,0 +1,41 @@
+[I] Temperance | Heart: 2
+Signature: Looks(Steady, Balanced) Background(Academic) Drive(Protection) Weapon(Light) Armour(None) Kit(Esoteric)
+
+The patient alchemist stands at the intersection of opposing forces, pouring between cups without spilling a drop. You blend fire and water, fury and peace, life and death into remedies that heal what extremism has broken. Your hands are steady, your expression calm, but beneath the moderation lies a terrible capacity: when balance cannot be found, you can impose it by removing one side entirely.
+
+1) Mixing the Fluids (Crafting +WIS)
+When you combine two opposing elements or substances to create something new, roll+WIS.
+ WIN: The blend is perfect; choose 2: it exceeds expectations, serves a purpose neither element could alone, reveals an underlying principle to you.
+ HIT: The blend is imperfect; choose 1: it is unstable and may shift later, has unintended properties, lasts only briefly.
+ MISS: The elements reject each other violently; the mixture explodes or corrodes, dealing Harm 2 to you and anyone nearby.
+
+2) Finding the Middle (Social +CHA)
+When you mediate between two opposing parties who want different things, roll+CHA.
+ WIN: Both sides agree to a lasting compromise that genuinely satisfies their core needs.
+ HIT: Both sides accept reluctantly; choose 1: the truce is fragile and requires enforcement, one party feels cheated and will remember, the resolution creates new obligations for you.
+ MISS: Both sides reject your mediation and turn their anger toward you or each other.
+
+3) Cooling the Flame (Recovery +CON)
+When you step into a volatile situation before it erupts into violence or disaster, roll+CON.
+ WIN: The situation calms; tempers cool, the underlying cause is addressed, no one is hurt.
+ HIT: The situation calms partially; choose 1: the anger is suppressed but not resolved and will resurface, you are drained and take Harm 1, the calm lasts only until the next provocation.
+ MISS: The situation erupts anyway and you are caught in the blast of it, taking Harm 2.
+
+4) Harmonious Blend (Exploration +INT)
+When you seek a path or solution that satisfies seemingly incompatible requirements, roll+INT.
+ WIN: You find an elegant solution; all parties benefit and the resolution reveals a hidden compatibility between them.
+ HIT: The solution works partially; choose 1: one party benefits more than others, it is complex and requires ongoing maintenance, it solves this problem but creates a new minor one elsewhere.
+ MISS: Your proposed path fails entirely, exposing how fundamentally incompatible the requirements truly are.
+
+5) Calming the Waters (Social +CHA)
+When you bring peace to someone or somewhere consumed by turmoil, roll+CHA.
+ WIN: Peace is restored; the turmoil resolves, the person or place is transformed toward lasting calm.
+ HIT: Peace arrives but is fragile; choose 1: the turmoil is suppressed rather than healed and may return stronger, the peace costs you something precious, the person is changed but not truly at rest.
+ MISS: The turmoil overwhelms you too; you find yourself caught in its grip alongside everyone else.
+
+6) Forced Equilibrium (Risk +CON)
+When gentle balancing has failed and you impose order by removing one side entirely, roll+CON.
+ WIN: Balance is imposed through destruction; the conflict ends because one party no longer exists to fight.
+ HIT: Balance arrives at terrible cost; choose 1: what you destroyed was needed after all, survivors will hunt you for what you did, the artificial balance sags under its own weight.
+ MISS: The imbalance collapses everything; both sides are ruined and nothing remains but wreckage.
+

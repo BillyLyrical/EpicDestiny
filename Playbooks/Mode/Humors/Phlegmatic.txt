@@ -1,0 +1,41 @@
+[I] Metaphysical / Phlegmatic | Heart: 2
+Signature: Looks(Unassuming) Background(Academic,Rural,Trade) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly,Survival)
+
+The phlegmatic temperament embodies steady equilibrium in a world of excess and agitation. This character moves through chaos with deliberate calm, dissecting confusion into manageable parts and finding the reasonable path where others see only noise. Their loyalty is quiet but unshakeable, their humor dry and cutting, their presence an anchor that steadies those around them - even when that stability becomes its own kind of burden.
+
+1) Steady Hand (Social +WIS)
+When you remain perfectly composed while others panic, using your calm to read their true reactions, roll+WIS.
+ WIN: You discern what they are really feeling beneath their agitation; gain a Clue about their genuine intentions.
+ HIT: You learn something useful but they notice you studying them and grow wary of your detachment.
+ MISS: Your composure reads as cold indifference; they withdraw or turn hostile, shutting out your understanding entirely.
+
+2) Dissect the Chaos (Exploration +INT)
+When you break down a confusing situation into its component parts to find the logical path through it, roll+INT.
+ WIN: You identify the root cause or key leverage point; gain two Clues about how to resolve the situation.
+ HIT: You find one useful insight but overlook an important emotional or irrational factor at play.
+ MISS: Your analysis is technically correct but practically useless; you waste time while the situation worsens around you.
+
+3) The Reasonable Compromise (Social +CHA)
+When you mediate a dispute by appealing to common sense and mutual benefit rather than passion or force, roll+CHA.
+ WIN: Both parties agree to terms satisfying their core needs; they respect your judgment and remember it fondly.
+ HIT: An agreement is reached but one party harbors quiet resentment or has an unspoken condition attached.
+ MISS: Your compromise pleases no one; both sides feel betrayed by the half-measure and blame you for the failure.
+
+4) Anchor of Routine (Thematic)
+When you establish order in a chaotic environment, choose what you sacrifice for stability:
+- Your flexibility: the routine becomes rigid and hard to adapt when circumstances change unexpectedly.
+- Others comfort: the system works but feels oppressive or unnatural to those forced into it.
+- Your own energy: maintaining equilibrium drains you; take Harm 1 as the weight settles on your shoulders.
+
+5) Quiet Presence (Recovery +WIS)
+When you stand beside an ally in difficulty without drawing attention, offering steady support through mere presence, roll+WIS.
+ WIN: They draw strength from your calm companionship and find their own way forward; they owe you a lasting debt.
+ HIT: Your support helps but they become dependent on you or share their troubles whether you want them to or not.
+ MISS: Your quiet presence is misread as reluctance or judgment; they feel abandoned despite your genuine efforts.
+
+6) Dry Wit (Performance +CHA)
+When you make a dry, understated observation at a tense moment to cut through the noise and reveal what matters, roll+CHA.
+ WIN: The tension breaks; everyone sees the situation clearly for a moment and knows precisely what to do next.
+ HIT: You relieve the tension but offend someone or reveal an uncomfortable truth they would rather ignore entirely.
+ MISS: Your wit falls flat or lands cruelly; the mood sours and people take personal, lasting offense at your remark.
+

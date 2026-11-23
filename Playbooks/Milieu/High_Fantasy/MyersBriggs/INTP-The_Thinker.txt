@@ -1,0 +1,42 @@
+[II] High Fantasy / The Thinker | Heart: 2
+Caster: Level II: Arcane (Abjuration, Transmutation)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Scholarly)
+
+Detached but brilliant, The Thinker (INTP) unlocks forbidden knowledge and wields spells or alchemy with analytical precision. They ponder cosmic truths while summoned constructs handle the fighting, treating allies as variables in a grand equation and reality itself as a hypothesis to be tested. Their razor mind dissects truths others cannot see, yet their detachment often paralyzes them when action is needed most - they dance in dimensions beyond mortal comprehension but stumble over petty social niceties and practical necessities.
+
+1) Detached Hypothesis (Exploration +INT)
+When you pause to analyze a situation before acting, roll+INT.
+ WIN: You identify the most efficient solution AND spot one hidden variable others overlook.
+ HIT: You find an efficient path but it raises a troubling new question that distracts you until resolved.
+ MISS: Your analysis paralyzes you with possibilities; act on instinct and take Harm 1 from your own indecision.
+
+2) Construct of Logic (Magic +INT)
+When you summon a temporary construct to perform a task, roll+INT.
+ WIN: It performs flawlessly until dismissed or the job is done.
+ HIT: Choose one: it has a glaring flaw (fragile, literal-minded, oddly fixated) OR take Harm 1 while maintaining it.
+ MISS: It manifests with a dangerous misinterpretation of your intent and acts against you for a moment.
+
+3) Esoteric Epiphany (Risk +WIS)
+When you spend uninterrupted time studying a mystery, roll+WIS.
+ WIN: Uncover a profound insight - a hidden weakness, forgotten lore, or predictive model of events to come.
+ HIT: The knowledge is incomplete or comes with an unforeseen cost: cursed side effect, obsessed rival, or destabilized reality around you.
+ MISS: You fall into a fugue state; the GM tells you what you think you learned and how wrong you are.
+
+4) Skeptic's Rebuke (Social +CHA)
+When you challenge a lie, illusion, or flawed logic, roll+CHA.
+ WIN: Expose the flaw and exploit it - cancel an effect, turn deception back on its source, or force them to reveal their true aim.
+ HIT: You reveal the truth but it is unsettling; someone must face an unwanted realization that changes their stance.
+ MISS: Your scrutiny triggers a backlash - the lie was a trap and you take Harm 1 from the exposure.
+
+5) Algorithmic Improvisation (Narrative +DEX)
+When plans fall apart and you quickly devise a new approach, roll+DEX.
+ WIN: Your new tactic is eerily effective; describe how you foresaw this outcome and gain an opening against your foe.
+ HIT: It works but you must sacrifice something - equipment, time, or an ally's trust - to make it viable.
+ MISS: Your "solution" creates a worse problem; the GM explains how your logic backfired and you take Harm 1.
+
+6) Cosmic Indifference (Thematic +WIS)
+When you face terror, awe, or overwhelming force, you may choose to detach entirely. Roll+WIS.
+ WIN: You remain perfectly calm, seeing the event as mere data; ask the GM a revealing question about its nature OR project an aura of unsettling serenity that unnerves others nearby.
+ HIT: You suppress your fear but it lingers as a quiet obsession; the GM will tell you when it resurfaces at an inconvenient moment.
+ MISS: Your detachment becomes total - you freeze, lost in contemplation, until someone shakes you violently back to reality (they take Harm 1 from the effort).
+

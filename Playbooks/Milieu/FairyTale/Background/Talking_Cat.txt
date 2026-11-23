@@ -1,0 +1,38 @@
+[I] FairyTale / Talking Cat | Heart: 1
+Signature: Looks(Striking) Background(Underworld) Drive(Curiosity) Weapon(Light) Armour(None) Mobility(Augmented) Kit(Subterfuge)
+
+A sleek, bipedal feline in polished leather boots and feathered cap who glides through shadows with razor-sharp wit. Proud to the point of arrogance yet physically small, this creature compensates for fragility with supernatural jinxes, boundless curiosity, and the uncanny ability to always land on its feet. It treats others as either pets to be manipulated or threats to outwit, earning silent loyalty only through shared warmth by the hearth.
+
+1) Blade & Claw (COMBAT +DEX)
+When you spring into action with rapid rapier thrusts and unsheathed claws against a foe, roll+DEX.
+ WIN: You deal Harm 2, slip past their guard, and gain a clear opening to strike again or retreat.
+ HIT: You deal Harm 1, but choose one: your cap flies off, exposing you to mockery, or you get caught on their armour, slowing your next move.
+ MISS: Your leap carries you right into a counter-strike; take Harm 2 and the foe gains the advantage.
+
+2) Black Cat Jinx (RISK +CHA)
+When you cross a foe's path or lock eyes to drop a subtle bad-luck curse, roll+CHA.
+ WIN: The target suffers an immediate stroke of bad luck - their weapon snaps, they slip on loose gravel, or their armour strap gives way; allies gain a clear opening against them.
+ HIT: Bad luck strikes the target, but magical backlash causes a minor inconvenience for you or a nearby ally.
+ MISS: The jinx bounces back, causing your own footing or gear to fail at the worst moment.
+
+3) Whiskers in the Dark (STEALTH +DEX)
+When you stalk through shadows, balance on narrow fences, or slip past alert sentries, roll+DEX.
+ WIN: You move completely undetected and unheard, reaching your target location without leaving a trace.
+ HIT: You cross safely, but choose one: your collar bell jingles softly, or you leave behind a stray tuft of fur that sharp eyes might notice.
+ MISS: You step on a creaky board or drop an item, alerting everyone nearby to your presence.
+
+4) Cat's Curiosity (EXPLORATION +WIS)
+When you inspect a room, chest, or dark corner that catches your eye, roll+WIS.
+ WIN: You uncover a hidden compartment, secret door, or valuable trinket, and the GM tells you the safest way to extract it.
+ HIT: You find something interesting, but choose one: extracting it triggers a minor trap dealing Harm 1, or you get distracted by something shiny for two rounds.
+ MISS: Your curiosity springs a major hazard directly on yourself; take Harm 2 and describe what went wrong.
+
+5) Purr & Silver Tongue (SOCIAL +CHA)
+When you use sweet words, dramatic bows, and feline charm to flatter or manipulate an NPC, roll+CHA.
+ WIN: The target is utterly captivated by your charm, granting your request or sharing a valuable secret without suspicion.
+ HIT: They are charmed, but choose one: they insist on keeping you as a pet companion, or they demand a valuable shiny trinket in exchange.
+ MISS: Your charm comes off as smug and deceptive, earning immediate distrust or anger from the target.
+
+6) Nine Lives Grace (RECOVERY)
+You can always land on your feet from any fall, regardless of height. Once per adventure, when you would otherwise die from Harm or injury, you may twist at the last instant to survive with only Harm 1 instead; describe how your fur is singed, matted, or your gear ruined as the price of survival.
+

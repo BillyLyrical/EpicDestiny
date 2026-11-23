@@ -1,0 +1,41 @@
+[II] The Burden-Bearer | Heart: 3
+Signature: Looks(Ragged) Background(Trade) Drive(Duty) Weapon(Heavy) Armour(Standard) Kit(Survival)
+
+Bent under the weight of self-imposed duty, you carry everyone's problems to the finish line alone. You refuse to delegate or drop a single stave, driving yourself toward collapse through sheer bloody-minded endurance. Your noble sacrifice becomes both your strength and your trap - you protect others by bearing what they cannot, yet you resent their inability to share the load.
+
+1) Shouldering The Sack (Narrative +CON)
+When you take on a responsibility others have abandoned or refused, roll+CON.
+ WIN: You complete it and choose 2: gain an ally's loyalty, earn lasting respect, finish ahead of schedule.
+ HIT: You complete it but choose 1: Harm 1 from exhaustion, someone resents your interference, you're too drained for anything else today.
+ MISS: The weight crushes you; take Harm 2 and the task stalls or backfires in a way that creates new work.
+
+2) Heavy Stride (Exploration +STR)
+When you push forward carrying your load through hostile territory despite exhaustion, roll+STR.
+ WIN: You reach your destination and choose 2: gain ground on pursuers, inspire companions to keep going, arrive with something intact that should have been lost.
+ HIT: You make it but choose 1: Harm 1 from strain, you're delayed by a forced rest, you lose or damage one item you were carrying.
+ MISS: You collapse; take Harm 2 and your load is scattered or seized while you recover.
+
+3) Refuse The Hand (Social +CHA)
+When you insist on carrying the burden alone despite others offering help, roll+CHA.
+ WIN: You prove your strength and choose 2: earn their grudging respect, maintain full control of the situation, inspire them to tackle their own problems.
+ HIT: You keep going solo but choose 1: you alienate one ally who feels rejected, Harm 1 from pushing too hard alone, they remember this slight later.
+ MISS: Your refusal backfires; take Harm 1 and someone takes matters into their own hands in a way that complicates things for you.
+
+4) Last Mile (Risk +DEX)
+When you pour everything remaining into the final stretch of a grueling task, roll+DEX.
+ WIN: You finish and choose 2: achieve your goal completely, inspire awe in witnesses, prove beyond doubt your mettle.
+ HIT: You cross the line but choose 1: collapse immediately after (unconscious for a scene), Harm 2 from overexertion, the victory is pyrrhic - something vital was lost along the way.
+ MISS: You fall short at the worst moment; take Harm 1 and your failure exposes everyone to whatever you were trying to prevent.
+
+5) Weight Of The World (Thematic +WIS)
+When you take on the emotional suffering of those around you as your own burden, roll+WIS.
+ WIN: They are relieved and choose 2: they owe you a lasting debt, they're freed to act decisively, they gain clarity about their situation.
+ HIT: They find some relief but choose 1: they become dependent on your presence, they resent needing your help, the absorbed pain gives you Harm 1 worth of distraction.
+ MISS: The weight overwhelms you; take Harm 2 and you temporarily lose track of where your own feelings end and theirs begin.
+
+6) Breaking Strain (Narrative +INT)
+When you analyze what's holding something together under pressure, choose 1:
+- Identify its breaking point (gain a Clue about where/how it will fail)
+- See how to reinforce it temporarily (it holds for one more critical stress)
+- Understand who or what is applying the weight (learn the source of pressure)
+

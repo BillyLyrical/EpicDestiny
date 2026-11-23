@@ -1,0 +1,41 @@
+[II] High Fantasy / Folk Hero | Heart: 3
+Signature: Looks(Unassuming) Background(Rural) Drive(Rebellion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Influence)
+
+A champion of the downtrodden whose legendary act of defiance turns ordinary peasants into allies and humble tools into instruments of rebellion. You move among common folk as one of them, speaking plainly and standing firm when tyrants demand submission. Your courage inspires others to rise, but your defiance draws the full weight of oppression down upon you - a price you are willing to pay so that those weaker than yourself might live free.
+
+1) Peasant's Rebuttal (COMBAT +STR)
+When you strike at an oppressor or monster using an everyday tool or militia weapon, roll+STR.
+ WIN: Deal Harm 2 and the foe stumbles back, giving your allies a clear opening to press the attack.
+ HIT: Deal Harm 1 but choose one: your tool notches badly, you overreach and expose yourself to a counter-strike, or another foe turns its full attention on you.
+ MISS: Your strike glances off harmlessly; the foe seizes the moment and deals you Harm 2 while mocking your humble weapon.
+
+2) Hearth Sanctuary (SOCIAL +CHA)
+When you seek shelter, food, or secrecy among common folk in a settlement, roll+CHA.
+ WIN: They welcome you warmly with food, secure lodging, and local gossip; gain one Clue about the settlement's hidden tensions or key figures.
+ HIT: They help but choose one: they risk severe punishment if discovered, demand a favour in return, or a nervous informant spots your arrival.
+ MISS: Fear of retribution makes them turn you away or report your location to local authorities; the GM places an enforcer on your trail.
+
+3) Read the Common Mind (EXPLORATION +WIS)
+When you gauge the mood, tensions, or hidden loyalties of a town's populace, roll+WIS.
+ WIN: You learn two vital details about who holds real influence and what threat frightens them most; gain one Clue to exploit this knowledge.
+ HIT: You learn one detail but choose one: your questioning draws overseers' attention, or you misjudge how desperate their situation truly is.
+ MISS: You trust an informant loyal to the oppressor; they feed you false information and alert local authorities to your presence.
+
+4) Everyday Ingenuity (CRAFTING +INT)
+When you modify a farm tool into a weapon, rig a simple trap, or reinforce a barricade with household materials, roll+INT.
+ WIN: The item functions perfectly; choose one: an ally gains a reliable improvised weapon dealing Harm 2, or the barricade holds firm against a determined assault.
+ HIT: It works but choose one: you must break a useful item to make it, it takes twice as long to construct, or it will hold for only one use before failing.
+ MISS: The contraption breaks apart at a critical moment; whoever relies on it suffers Harm 1 and loses their defensive position.
+
+5) Spark of Rebellion (NARRATIVE +CHA)
+When you deliver a stirring speech or display courage to rouse commoners against an oppressor, roll+CHA.
+ WIN: The populace rises in your support; choose two: create a riotous distraction, open a secret passage through the town, or gain a mob of allies to aid your escape.
+ HIT: They rally but choose one: the uprising turns violent and uncontrolled, local authorities crack down with brutal force, or you must personally stand between them and the guards.
+ MISS: Your speech falls flat or breaks their spirit; fear spreads instead of courage and the oppressor's agents move in to arrest ringleaders including you.
+
+6) Stand for the Many (RISK +CON)
+When you endure harsh punishment, torture, or a crushing blow to protect others from harm, roll+CON.
+ WIN: You withstand the ordeal without breaking; clear one status debuff on an ally and grant all onlookers the confidence to act boldly against their fear.
+ HIT: You endure it but choose one: take Harm 1, suffer lasting fatigue that hampers your next physical effort, or leave a permanent scar that marks you for future recognition.
+ MISS: The burden overwhelms you; you collapse before those who trusted you and the oppressor deals Harm 2 to whoever stands nearest to you.
+

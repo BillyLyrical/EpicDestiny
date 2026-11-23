@@ -1,0 +1,41 @@
+[III] Baroque Punk / Architect General | Heart: 3
+Signature: Looks(Eccentric) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Light) Kit(Technical)
+
+A visionary military engineer who reshapes battlefields with steam-driven war machines, clockwork fortifications, and da Vincian genius. Your workshop is a cathedral of gears and blueprints; your patrons are dukes and princes who fund your ambitions while fearing your creations. You see the world as raw material waiting to be engineered into order - or obliterated by it.
+
+1) Fortification Survey (Exploration +WIS)
+When you study a fortress, wall, or defensive position for structural flaws: roll+WIS.
+ WIN: You identify three exploitable weaknesses. Choose 2: grant an ally a clear path through the defenses, pinpoint where to place demolition charges, or reveal a hidden subterranean channel.
+ HIT: You find one major weakness but exploiting it carries risk. Choose 1: the approach is heavily guarded, requires heavy tools you lack, or leaves your rear exposed to counterattack.
+ MISS: Your calculations are wrong; the structure has been reinforced since your last survey. The defenders gain a Clue about your assault plans.
+
+2) Machina Defensio (Risk +DEX)
+When you rapidly deploy clockwork traps, spring-blade barriers, or flash-powder mines to blunt an attack: roll+DEX.
+ WIN: The automated defenses trigger flawlessly. Choose 1: force the attacker to retreat with Harm 2, disarm and pin them in place, or create a choke point that blocks all pursuit for this scene.
+ HIT: The mechanism slows the enemy but requires your attention. Take Harm 1 from debris or fumes, and you must remain at the device until the threat passes.
+ MISS: A trap detonates prematurely or jams shut. You take Harm 2 and the remaining devices are ruined in the blast.
+
+3) Grand Siege Engine (Combat +INT)
+When you direct a massive clockwork catapult, steam-cannon, or ballista against enemy structures or massed troops: roll+INT.
+ WIN: The engine strikes with devastating precision. Choose 1: collapse a key defensive wall, scatter enemy formations in panic causing them to flee the field, or clear a safe path for allied infantry through the smoke.
+ HIT: The engine delivers a heavy blow but stresses under load. Choose 1: it jams and requires a full scene to clear, the blast produces blinding black smoke obscuring your next action, or you expend rare alchemical fuel from your reserves.
+ MISS: The mainspring snaps violently back toward your position. You take Harm 3 and the engine is destroyed in the recoil explosion.
+
+4) Patron's Commission (Social +CHA)
+When you present blueprints for a grand project to a duke, prince, or wealthy merchant dynasty: roll+CHA.
+ WIN: They are dazzled by your genius and fully fund your venture. Choose 1: receive exclusive rights to local workshops, secure a personal guard escort of armed mercenaries, or gain immunity from guild monopolies in their territory.
+ HIT: They agree to finance the project but attach a troublesome demand. Choose 1: completion deadline halved with penalty for delay, they assign a meddling overseer to your camp, or they claim legal ownership of all resulting designs.
+ MISS: They deem your ideas impossible or blasphemous. Your reputation suffers; other patrons in this region now view you as a risky investment.
+
+5) Self-Automating Bastion (Crafting +CON)
+When you have overseen the fortification of a camp, village, or bridgehead using automated pulleys, iron gates, and clockwork defensive posts for at least one full day: roll+CON.
+ WIN: The position becomes an impenetrable fortress in miniature. Choose 2: allies within gain advantage on all defense rolls here, the stronghold can be held by a handful of defenders against overwhelming numbers, or enemy siege engines cannot breach the perimeter this session.
+ HIT: The bastion holds but maintaining it strains your reserves. Spend one hour each scene keeping mechanisms wound, or accept that a critical gear will overheat and fail during the next major assault.
+ MISS: A structural flaw causes catastrophic section collapse during final testing. You take Harm 2 and the fortification is incomplete; enemies can see its unfinished state from afar.
+
+6) Da Vincian Masterpiece (Narrative +INT)
+When you unveil a completed legendary marvel - steam war galley, ironclad flying machine, or automated siege tower - to alter the strategic balance of the campaign: roll+INT.
+ WIN: The masterpiece operates with terrifying perfection. Choose 2: it crushes enemy forces in its path dealing Harm 4 to all caught within, it grants your faction control over a key territory or waterway, or it inspires such awe that rival factions seek peace terms immediately.
+ HIT: The masterpiece achieves its goal but its complexity makes it unstable. Choose 1: it breaks down irrevocably after this single use, it requires your entire focus leaving you vulnerable to assassination attempts, or it consumes vast material wealth depleting your patron's treasury and goodwill.
+ MISS: The masterpiece fails catastrophically upon activation, turning its destructive force against its creators. You take Harm 3 and the wreckage becomes a monument to your overreach that enemies will mock for years.
+

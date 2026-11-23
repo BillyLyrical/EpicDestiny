@@ -1,0 +1,43 @@
+[I] GrittyLow Fantasy / Guild Cast-off | Heart: 2
+Signature: Looks(Ragged) Background(Trade) Drive(Revenge) Weapon(Improvised) Armour(Light) Kit(Technical)
+
+A skilled artisan expelled from the guilds for illicit methods or dangerous experimentation, carrying forbidden knowledge and a grudge. Scarred hands, stained fingers, bitter eyes - you know your worth despite exile. You craft in shadows, trade on black markets, and wait for the chance to strike back at those who cast you out. Your work is real; they simply feared what it meant.
+
+1) Appraise (Exploration +INT)
+When you examine an object, mechanism, or craftwork for quality, flaws, or secrets, roll+INT.
+ WIN: You identify a flaw and a hidden feature. Exploit one immediately.
+ HIT: You spot one thing, but acting on it draws attention or costs something.
+ MISS: Your assessment is wrong; the GM reveals a hidden danger you missed.
+
+2) Forge Touch (Crafting +STR)
+When you work metal, wood, or leather with practiced hands to create or repair, roll+STR.
+ WIN: You produce something useful and durable. The GM describes its quality.
+ HIT: It works but choose one: it is imperfect, uses scarce materials, or exposes your location.
+ MISS: Your work fails; you take Harm 1 from the effort or ruined tools.
+
+3) Guild Secrets (Narrative +INT)
+When you invoke forbidden guild knowledge, proprietary techniques, or trade secrets to impress or intimidate, roll+INT.
+ WIN: Others are impressed or alarmed. You gain leverage over them this scene.
+ HIT: They believe you but choose one: demand proof, set conditions, or report you later.
+ MISS: The knowledge is outdated or dangerous; the GM reveals an unpleasant truth about it.
+
+4) Haggler's Eye (Social +CHA)
+When you trade, barter, or negotiate in the marketplace, roll+CHA.
+ WIN: You get a fair deal and establish goodwill for future transactions.
+ HIT: They agree but choose one: demand a favour later, inspect your goods thoroughly, or offer something suspicious.
+ MISS: They refuse or call guild inspectors; you lose whatever you brought to trade.
+
+5) Trapcraft (Crafting +DEX)
+When you design, build, or disarm a trap or mechanism, roll+DEX.
+ WIN: It works perfectly. Choose one: it is hidden, non-lethal, or reusable.
+ HIT: It works but choose one: it is noisy, fragile, or crude in appearance.
+ MISS: It fails or backfires; you or your target take Harm 1.
+
+6) Black Market Deal (Social +CHA)
+When you deal with fences, smugglers, or other cast-offs for goods or information, roll+CHA.
+ WIN: They help reliably and discreetly. You gain their trust for future dealings.
+ HIT: They help but choose one: demand a favour, bring unwanted attention, or do it sloppily.
+ MISS: The deal is a setup; guards or guild hunters are waiting when you arrive.
+
+Your exile taught you to learn from failure. When you MISS on any Guild Cast-off move and accept the consequence, note what went wrong. Once this session, when that specific mistake could recur, say "I remember last time" and reroll once.
+

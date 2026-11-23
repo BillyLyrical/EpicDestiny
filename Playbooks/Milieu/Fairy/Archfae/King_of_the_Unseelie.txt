@@ -1,0 +1,42 @@
+[III] Fairy / King of the Unseelie | Heart: 4
+Caster: Level III: Eldritch (Necromancy, Curse, Void)
+Signature: Looks(Imposing, Exotic) Background(Elite, Outsider) Drive(Ambition, Duty) Weapon(Exotic) Armour(Superior) Mobility(Foot) Kit(Esoteric, Influence)
+
+A frozen heart ruling a court of decay, whose power stems from the absolute enforcement of cruel laws and the slow consumption of all warmth. You offer deals that bind mortals to their own ruin, impose stillness upon landscapes, and judge souls with merciless precision. Your mercy is ice - it preserves but immobilises, heals but entombs. Every contract you forge carries a hidden clause; every verdict you pass strips essence away. Yet your sovereignty rests on the same law you impose: clever mortals find loopholes, frost spreads uncontrollably, and the warmth you crave may be the very thing that undoes you.
+
+1) Fine-Print Trap (Social +INT)
+When you offer a mortal a deal or contract with a hidden lethal clause, roll+INT.
+ WIN: They sign willingly; the trap triggers exactly when they are most vulnerable, binding them absolutely.
+ HIT: They sign reluctantly and notice something is off; the trap activates but they gain one Clue about your court's weakness.
+ MISS: They spot the trap and use it against you, turning your own law into a weapon that binds you instead.
+
+2) Winter's Reign (Magic +WIS)
+When you exert your will to impose cold stillness upon a landscape or crowd, roll+WIS.
+ WIN: The area freezes in time for one hour; all creatures must spend their turn breaking free before acting.
+ HIT: A localized blizzard obscures sight and slows movement; enemies take Harm 1 from the cold and cannot approach within five feet of you.
+ MISS: Your frost spreads uncontrollably, freezing your own allies or trapping you in a pillar of ice until someone frees you.
+
+3) Frost-Heart Aura (Combat +CON)
+When you stand your ground against attackers, radiating an aura of absolute zero, roll+CON.
+ WIN: All nearby enemies are Frozen and cannot move or act for one turn; you regain 1 Heart per frozen foe.
+ HIT: Enemies take Harm 2 from the cold and cannot approach within five feet, but one may still strike at range.
+ MISS: Your heart cracks under the strain; you take Harm 2 and the aura vanishes until you rest.
+
+4) Merciless Verdict (Social +CHA)
+When you judge a soul for breach of your law, roll+CHA.
+ WIN: Their essence is stripped away; they become a mindless frost-thrall under your command.
+ HIT: They are cursed with Winter's Mark - they cannot feel warmth and attract predators to them.
+ MISS: Your judgement is overturned by irony or higher power; you suffer the curse instead of them.
+
+5) Cold Mercy (Recovery +CON)
+When you "save" a dying creature by preserving it in ice, roll+CON.
+ WIN: The target is frozen perfectly and healed of all wounds, but enters stasis - they cannot act or move until thawed.
+ HIT: The target is stabilised but falls into deep sleep; they wake with 1 Heart remaining and owe you a debt.
+ MISS: You freeze them solid, killing them instantly as an unintended side effect of your "mercy."
+
+6) Empire of Decay (Narrative +INT)
+When you claim a territory as your sovereign domain, roll+INT.
+ WIN: The land is yours; nature bends to your whim and enemies are outmatched by the terrain itself.
+ HIT: You establish a foothold; the area becomes haunted by your will, making it dangerous for others but not yet fully yours.
+ MISS: Your claim is contested by another Archfae; a war of attrition begins that drains you and your court alike.
+

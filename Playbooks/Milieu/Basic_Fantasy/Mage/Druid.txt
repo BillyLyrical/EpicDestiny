@@ -1,0 +1,42 @@
+[II] Basic Fantasy / Druid | Heart: 3
+Caster: III: Primal (Flora, Fauna, Weather)
+Signature: Looks(Ragged) Background(Rural) Drive(Protection) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A wild guardian of the untamed wilderness who commands forest beasts, manipulates entangling flora, and calls down local weather phenomena to protect nature's balance. Weather-beaten skin beneath an antlered headdress, carrying a birchwood staff and mossy cloak, this druid moves between dungeon corridors and ancient groves with equal purpose.
+
+1) Call of the Wild (Magic +WIS)
+When you imitate a wild creature's call to summon forest animals to your aid, roll+WIS.
+ WIN: A pack of minor beasts arrives and does what you ask - scout ahead, create a distraction, or harass a foe.
+ HIT: The beasts arrive but choose one: they're easily frightened, they draw nearby dungeon wanderers' attention, or you must offer them food to keep them obedient.
+ MISS: Your call attracts a hungry predator instead of allies. It circles the party, waiting for an opening.
+
+2) Entangling Thorns (Combat +STR)
+When you strike the ground with your staff to sprout thick roots and thorny vines beneath foes, roll+STR.
+ WIN: Vines entangle your targets, dealing Harm 1 and immobilizing them. Choose one: strip their shield or armour bonus, knock them flat, or drag one foe into melee range of an ally.
+ HIT: The flora entangles a target but choose one: the vines spread wildly and hinder your allies' movement too, you overexert yourself (take Harm 1), or the vines wither quickly after one round.
+ MISS: The roots snap back at you or fail to take hold. You're exposed and take Harm 1 from thorns whipping past.
+
+3) Beast Tongue (Social +CHA)
+When you speak directly with a wild animal or creature of the forest, roll+CHA.
+ WIN: The beast understands you perfectly and answers two questions truthfully or agrees to a minor favour.
+ HIT: The beast communicates basic impressions but choose one: it demands food or a gift first, its animal mind confuses details, or it alerts its pack to your presence.
+ MISS: The creature misinterprets your intentions as a challenge. It snarls and prepares to attack you or your party.
+
+4) Gust of Wind (Risk +CON)
+When you channel local weather, calling down a sudden gale to blow away gas, douse fires, or push back charging foes, roll+CON.
+ WIN: A powerful blast clears the path and knocks down light foes. Your allies can advance safely through what was blocked before.
+ HIT: The wind blows hard but choose one: it kicks up blinding dust (allies' ranged attacks miss this round), you lose your balance and stumble back, or it consumes a rare herbal ingredient from your pouch.
+ MISS: The storm gale swirls out of control, scattering debris everywhere. Everyone in the area takes Harm 1 from flying stones and wood splinters.
+
+5) Soothing Salve (Recovery +CON)
+When you apply rare forest herbs and primal magic to patch up an injured ally's wounds, roll+CON.
+ WIN: The ally recovers from their injuries completely and any poison or disease affecting them is cured. You suffer no ill effects.
+ HIT: The ally's wounds close but choose one: the herbs take time to work (they're slowed this round), you consume your last rare ingredient, or you absorb a trace of their affliction (take Harm 1).
+ MISS: The herbs react poorly with the injury or corruption. The wound festers and the ally takes Harm 2 instead of healing.
+
+6) Shape of the Predator (Thematic +WIS)
+When you temporarily take on the physical traits or form of a wild beast to achieve a goal, roll+WIS.
+ WIN: You transform fully and gain two advantages: supernatural strength or speed, enhanced senses for tracking, or natural weapons like claws and fangs. Choose any two.
+ HIT: You transform but gain only one advantage, and choose one additional effect: your wild mind makes it hard to distinguish friend from foe this round, you take Harm 1 when shifting back, or the change leaves you exhausted (cannot act next round).
+ MISS: The primal transformation goes awry. You're trapped in a feral frenzy, attacking the nearest creature - ally or enemy alike - until someone deals you Harm 2 to snap you out of it.
+

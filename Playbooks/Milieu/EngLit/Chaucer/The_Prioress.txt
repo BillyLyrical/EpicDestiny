@@ -1,0 +1,36 @@
+[II] Medievalist / The Prioress | Heart: 2
+Caster: Level II: Divine (Blessing)
+Signature: Looks(Polished) Background(Clerical, Elite) Drive(Devotion, Protection) Weapon(None) Armour(Light) Mobility(Foot) Kit(Influence)
+
+You are a high-born nun and leader of your order, trained in the ways of the court as much as the cloister. You move with grace and diplomacy, wielding etiquette as deftly as prayer. Yet beneath your polished surface lies a tangle of contradictions - maternal kindness and naivety, devotion and vanity, mercy and judgement. You are skilled in social intrigue, torn between the sacred and the secular, ever striving to reconcile your heart's desires with your holy vows.
+
+1) Courtly Grace (PERFORMANCE +CHA)
+When you charm, impress, or mediate using courtly manners and etiquette, roll+CHA.
+ WIN: You win admiration and secure a valuable ally or favour.
+ HIT: You succeed but attract envy or suspicion from someone present.
+ MISS: Your manners are seen as affectation; you lose standing and one person turns against you.
+
+2) Cloistered Authority (THEMATIC)
+When you invoke your position as prioress to command obedience from clergy, nobles, or commoners, they must comply or give a reason why not. If they refuse without cause, name one consequence they face - loss of favour, public censure, or spiritual penalty - and the GM honours it.
+
+3) Maternal Instincts (RECOVERY +WIS)
+When you comfort the weak, protect the innocent, or intervene on behalf of the helpless, roll+WIS.
+ WIN: Both you and your charge resist harm; they recover from Harm 1 or gain renewed purpose.
+ HIT: You shield them but take Harm 1 yourself in their place.
+ MISS: You fail to protect them; they suffer Harm 2 and you must publicly account for your failure.
+
+4) Diplomatic Intrigue (EXPLORATION)
+When you navigate court politics, broker peace, or probe through conversation about hidden motives, ask the GM one question about alliances, secrets, or intentions. The answer will be subtle but actionable, and you gain a Clue that can guide your next social manoeuvre.
+
+5) Devout Intercession (MAGIC +WIS)
+When you pray fervently for guidance or a miracle in a moment of crisis, roll+WIS.
+ WIN: You receive a clear sign or minor miracle that directly aids your situation.
+ HIT: You receive a cryptic omen or partial aid; interpret it and act on it before the scene ends.
+ MISS: Your prayers go unanswered and attract unwanted scrutiny from those who doubt faith.
+
+6) Mask of Innocence (SOCIAL +CHA)
+When you feign naivety or innocence to deflect blame, suspicion, or danger, roll+CHA.
+ WIN: Your act is believed; you escape trouble entirely.
+ HIT: You avoid the worst but one person remains unconvinced and watches you closely.
+ MISS: Your duplicity is exposed; you risk scandal and must immediately confess something true about yourself.
+

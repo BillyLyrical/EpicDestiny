@@ -1,0 +1,41 @@
+[III] GrittyLow Fantasy / The Unfelled | Heart: 5
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Ridden) Kit(Combat)
+
+A dread knight whose myth precedes them onto every battlefield - a figure of dented plate and furnace-coal eyes who has never been knocked down. Their presence breaks enemy morale before steel is drawn, yet the weight of that legend binds them rigidly: they cannot retreat, cannot yield, must always stand where others would fall.
+
+1) Iron Stare (Social +CHA)
+Fix a target with a long, silent look to measure their resolve and find their breaking point. roll+CHA.
+ WIN: You see their weakness - know their greatest fear or spot the hesitation that will cost them in the next exchange.
+ HIT: You learn their fear but they notice your scrutiny; they brace themselves against it while you hold the knowledge.
+ MISS: They see through you instead, calling out something true about your own doubt loud enough for everyone nearby to hear.
+
+2) Unstoppable Advance (Combat +STR)
+Charge forward through enemy lines, ignoring blows, arrows, and obstacles in your path. roll+STR.
+ WIN: Reach your target and choose two: deal Harm 3, knock them prone, scatter adjacent enemies, or create an opening for allies to strike.
+ HIT: You reach your target but pay a price - deal Harm 2 yet suffer Harm 1 from the charge itself, or arrive surrounded on all sides.
+ MISS: Your charge falters against something unexpected; you crash into a wall, ditch, or hidden obstacle and lie prone with Harm 2 as enemies close in.
+
+3) Dread Presence (Thematic +CHA)
+Enter a battlefield, room, or negotiation carrying the full weight of your reputation and scars. roll+CHA.
+ WIN: Enemies hesitate or flee - choose one specific target who must yield ground, surrender an item, or back down from their claim.
+ HIT: They are unsettled but one enemy freezes too scared to act while another grows bold enough to challenge you directly.
+ MISS: Your presence is mocked; someone reveals a true story about your past failure that undermines your myth and allies begin to doubt you.
+
+4) Absorb the Blow (Combat +CON)
+Deliberately take a hit meant for an ally or absorb punishment to protect a position. roll+CON.
+ WIN: The blow strikes you but passes through without harm; your armour holds and you remain standing where they expected you to break.
+ HIT: Suffer Harm 1 instead of what they would have taken, but your armour is dented or cracked - lose one step of Armour protection.
+ MISS: The blow staggers you with Harm 2; your weapon clatters away and you must spend a moment recovering before acting again.
+
+5) Warlord's Roar (Performance +STR)
+Bellow a challenge or war cry that shakes the ground and cracks morale on both sides. roll+STR.
+ WIN: All enemies within earshot must choose - flee, surrender, or fight at a disadvantage as they lose their first action to hesitate.
+ HIT: Enemies falter but one ally charges recklessly into danger, or your cry draws attention from something larger lurking nearby.
+ MISS: Your roar cracks the silence and reveals you; hidden enemies emerge while your own voice echoes back distorted, mocking both sides.
+
+6) Unbreakable Oath (Narrative +CON)
+Swear an oath that you will not fall, binding your will to your body through sheer determination. roll+CON.
+ WIN: You cannot be knocked down, stunned, or moved against your will for the rest of the scene; any attempt to force you back fails.
+ HIT: The oath holds but demands a price - you must protect someone specific, fight one enemy alone, or never retreat, or suffer Harm 2 from the strain.
+ MISS: The oath fails and you are knocked down for the first time in memory; everyone present sees it and your myth is publicly broken.
+

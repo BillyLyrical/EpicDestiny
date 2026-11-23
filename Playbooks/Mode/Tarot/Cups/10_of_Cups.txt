@@ -1,0 +1,36 @@
+[II] Oasis Keeper | Heart: 3
+Caster: Level II: Divine (Restoration, Blessing), Primal (Flora)
+Signature: Looks(Striking) Background(Rural) Drive(Protection) Weapon(Light) Armour(None) Mobility(Foot) Kit(Medical)
+
+You are the living haven where weary souls find their feet again. Your sanctuary is not merely walls and roof but a humming aura of calm that makes fear dissolve like morning mist. You welcome strangers with open doors, share your table without counting heads, and mend wounds with patient hands. Yet beneath the flower crown and silver hair lies the shadow of enforced utopia: your gentle words can crush dissent as surely as any blade, and those who dwell too long in your paradise may forget how to face the world beyond your walls. You are both shelter and cage, healer and jailer, depending on whether you choose harmony or merely silence.
+
+1) Open Doors (Social +CHA)
+When you welcome a stranger into your sanctuary and offer them genuine safety, roll+CHA.
+ WIN: They feel truly safe and share a truth they usually hide; the GM tells you one secret about their past or present danger.
+ HIT: They are cautious but stay; choose 1 - they reveal a minor detail of their situation, they test your hospitality with a small request, or they remain guarded but accept your care.
+ MISS: They suspect a trap and become hostile; take Harm 1 from their defensive strike as they flee or fight back.
+
+2) Shared Table (Thematic +WIS)
+When you share food or drink with others in your presence to ease tension or forge bonds, roll+WIS.
+ WIN: Choose 1 - a grudge dissolves completely and the parties become allies for the scene, someone reveals a meal-time secret of real value, or all present gain renewed purpose against their current troubles.
+ HIT: Tension eases but does not vanish; choose 1 - they offer a small favour later, they are calmer but still wary, or one person shares a trivial secret while keeping deeper truths hidden.
+ MISS: The meal goes wrong; someone is sickened by tainted food and takes Harm 1, or trust breaks down and an argument erupts that worsens the original tension.
+
+3) Warm Embrace (Recovery +CON)
+When you offer healing touch to a wounded ally who accepts your care, they recover from one instance of Harm. If the wound is severe (Harm 4 or 5), you must spend a moment describing how their pain transfers into you; take Harm 1 as you absorb what you cannot mend. Your hands glow faintly and the air smells of warm bread and rain.
+
+4) Blessing of Peace (Magic +INT)
+When you cast an aura of non-violence over your sanctuary, declaring it sacred ground where weapons may not be drawn, roll+INT.
+ WIN: No one within the aura can attack another for the duration of the scene; enemies who try find their limbs refusing to move against their will.
+ HIT: Weapons become clumsy and slow; all attacks within the aura deal Harm 1 less, but those affected feel growing frustration that may boil over when the blessing fades.
+ MISS: The blessing backfires into enforced stillness; everyone in the aura becomes frozen with terror for a moment, and any enemy present seizes the opening to strike you first (they make an attack roll against you).
+
+5) Safe Harbour (Exploration +DEX)
+When you seek or create a hidden sanctuary in wild or dangerous terrain, roll+DEX.
+ WIN: You find or fashion a concealed refuge that is safe from pursuit for one full day; the GM describes its location and any resources within it.
+ HIT: You establish temporary shelter but it is not truly hidden; scouts may eventually discover it, though you gain enough time to rest or plan your next move.
+ MISS: The place you choose as sanctuary proves treacherous; take Harm 2 from an ambush, trap, or environmental hazard that exploits the location's weaknesses.
+
+6) Harmony Unbroken (Narrative +WIS)
+When you mediate a conflict between two factions within your domain, offering yourself as neutral ground and judge, you may impose one binding condition on both sides: they must lay down arms for one hour of parley. If either faction breaks this truce while under your mediation, the GM reveals one Clue about their true intentions or hidden agenda that neither party had disclosed to you.
+

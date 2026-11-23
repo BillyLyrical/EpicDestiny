@@ -1,0 +1,42 @@
+[I] Fairy / Wood Elf | Heart: 3
+Caster: Primal III
+Signature: Looks(Exotic) Background(Rural) Drive(Protection) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Survival)
+
+Nomadic sentinels of the Feywild who hunt those who defile the primal heart. They move through forests as ghosts in the leaves, reading the pulse of roots and bark to find paths, prey, and corruption. Their bond with nature is absolute but fickle; they draw power from the forest's health while risking its judgement if they act against its wild, untamed will.
+
+1) Shadow of the Canopy (Stealth +DEX)
+When you move through dense foliage or shadows to avoid detection, roll+DEX.
+ WIN: You are completely unseen and unheard. The GM describes your path as a ghost in the leaves.
+ HIT: You remain hidden but your presence is felt - a rustle, a shifted shadow. A nearby creature notices something is off.
+ MISS: You are spotted or heard. Your position is revealed to those searching for you.
+
+2) Predator's Lunge (Combat +STR)
+When you react to an immediate threat in close quarters using innate predatory instincts, roll+STR.
+ WIN: You strike first and fast, dealing Harm 3 and knocking the target prone.
+ HIT: You trade blows; deal Harm 2 but take Harm 1 from a counter-strike.
+ MISS: Your instinct fails - you overcommit or misjudge distance, leaving yourself open to a counterattack that deals Harm 2.
+
+3) Heartwood Sense (Exploration +WIS)
+When you focus your senses on the forest's pulse to find a path or creature, roll+WIS.
+ WIN: You perceive the safest route and identify any unnatural disturbances within sight. Gain a Clue about what lies ahead.
+ HIT: You find a viable path but it leads through a minor hazard - thorny thicket, unstable bridge, or shallow stream.
+ MISS: The forest feels chaotic; you lose your sense of direction for an hour and the GM reveals one nearby threat.
+
+4) Fey Bargain (Risk +INT)
+When you strike a deal with a Fey creature or forest spirit, roll+INT.
+ WIN: The bargain holds exactly as stated. You gain what was promised without hidden cost.
+ HIT: You get what you asked for but the wording twists slightly - an extra obligation, ambiguous timing, or ironic phrasing that may bite later. Gain a Clue about the twist.
+ MISS: The Fey honours the letter while violating the spirit. You lose something of value and gain a new obligation to them.
+
+5) Speak to the Roots (Magic +WIS)
+When you commune with a plant or tree for information about recent events, roll+WIS.
+ WIN: The plant reveals what it has seen in clear detail. Gain two Clues about recent activity nearby.
+ HIT: You get fragmented impressions - smells, sounds, colours - that are helpful but ambiguous. Gain one Clue.
+ MISS: The plant is dormant or corrupted; it provides no information and warns nearby enemies of your presence.
+
+6) Vanish into Leaffall (Stealth)
+When you use the forest's natural camouflage to disappear from sight in an open area, choose one:
+ - Become effectively invisible for a short time but cannot move without being seen.
+ - Blend perfectly with surroundings while stationary; any movement reveals you immediately.
+ - Disappear completely but the camouflage draws attention to something else nearby as a decoy.
+

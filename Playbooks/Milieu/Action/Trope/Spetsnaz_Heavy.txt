@@ -1,0 +1,38 @@
+[II] Action / Spetsnaz Heavy | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Survival) Weapon(Heavy) Armour(Heavy) Mobility(Foot) Kit(Combat)
+
+A brutal veteran mercenary built like a tank and armed to match, who has walked through mortar barrages laughing because the alternative was screaming. You do not flinch, retreat, or run out of ammunition; you absorb punishment that would kill lesser men and return it with interest while cracking jokes so dark they freeze both friend and foe. Your squad survives because you stand between them and death, grinning wolfishly as shells explode around you.
+
+1) Sweep & Clear (COMBAT +STR)
+When you kick open a door and hose the room with automatic fire, clearing corners with brute efficiency, roll+STR.
+ WIN: You dominate the space. Choose two: all hostiles in the room are neutralized; you secure the room without return fire; you do not hit civilians or allies; you gain a vantage point for the next room.
+ HIT: You clear most of them but one survives and takes cover, or you take a grazing hit (Harm 1). Choose one.
+ MISS: The room is a trap - they were waiting. Two hostiles flank you from behind while another opens fire on your exposed side (Harm 2).
+
+2) Laugh in Face of Death (SOCIAL +CHA)
+When you crack a dry, morbid one-liner while under heavy fire, to your squad, the enemy, or yourself, roll+CHA.
+ WIN: The joke lands perfectly. Choose two: allies feel steadied and act with renewed purpose; enemies hesitate as they try to process it; you draw all incoming fire away from an ally for a moment; you gain a Clue about enemy morale or disposition.
+ HIT: The joke lands but costs you - you are distracted long enough to take Harm 1, or your allies are too stunned by the darkness of it to act immediately. Choose one.
+ MISS: Your joke falls flat or worse, enrages the enemy commander who orders concentrated fire on you (Harm 2).
+
+3) Unbreakable (RECOVERY +CON)
+When you shrug off a wound that would drop a lesser man - a bullet to the vest, shrapnel cut, or concussion - roll+CON.
+ WIN: You shake it off completely. Clear one wound or negative consequence and stand ready for your next action.
+ HIT: You push through but are slowed - take Harm 1 from the effort of moving with the injury still fresh.
+ MISS: Your body betrays you. The wound opens wider (Harm 2) and you stagger, losing your footing momentarily.
+
+4) Heavy Suppression (THEMATIC)
+When you lay down a wall of lead to pin an enemy squad or cover your team's movement, they cannot advance or return effective fire while you maintain it. You are committed to this position - if you stop firing or move, they immediately push forward with renewed aggression.
+
+5) Explosive Entry (COMBAT +DEX)
+When you use a grenade, breaching charge, or rocket to open a door, wall, or rooftop, creating a new entrance, roll+DEX.
+ WIN: The blast works perfectly. Choose two: you breach cleanly without debris; you take out a group on the other side; you create a smoke screen for your team; you cause panic among remaining enemies.
+ HIT: The blast works but catches you in the shockwave (Harm 1), or you are disoriented by the noise and dust, or you draw unwanted attention from elsewhere. Choose one.
+ MISS: The explosive detonates prematurely or fails to breach - either way, you are wounded (Harm 2) and the entrance is blocked by rubble.
+
+6) Mortar Magnet (RISK +WIS)
+When you read the battlefield - the trajectory of incoming shells, the pattern of enemy fire, where to stand or not - roll+WIS.
+ WIN: You predict the next strike accurately. Gain two Clues about upcoming danger and position yourself safely; warn an ally and move them out of harm's way.
+ HIT: You predict the general area but not precisely - you take Harm 1 from debris or blast effects, or lose your footing in the confusion.
+ MISS: You guess wrong. A shell lands where you expected safety (Harm 3) and the shockwave knocks you prone.
+

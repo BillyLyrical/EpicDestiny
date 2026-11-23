@@ -1,0 +1,38 @@
+[II] Action / Mercenary Contractor | Heart: 3
+Signature: Looks(Polished) Background(Military) Drive(Survival) Weapon(Heavy) Armour(Standard) Kit(Technical)
+
+A pragmatic corporate gun-for-hire who evaluates every engagement through hazard risk, contract terms, and guaranteed payout. Cold professionalism masks a deep reliance on squad bonds; they trust the ledger more than any client or handler. When crossfire starts, their tactical firepower becomes everyone's insurance policy - assuming the paperwork holds up.
+
+1) Professional Suppression (COMBAT +STR)
+When you lay down controlled burst fire to pin an enemy position: roll+STR.
+ WIN: You suppress them completely without wasting ammunition; allies can manoeuvre or flank freely.
+ HIT: You suppress them, but choose 1: your weapon barrel runs hot, you burn through extra rounds, or an enemy marksman spots your angle.
+ MISS: Your suppression pattern breaks and exposes your firing position to direct counter-fire; take Harm 2.
+
+2) Risk Assessment (EXPLORATION +WIS)
+When you analyse a target, ambush corridor, or hostile facility for operational risks: roll+WIS.
+ WIN: You evaluate the battlefield cleanly; ask 3 questions from this list and gain Clues to each answer: highest-threat weapon present? primary structural choke point? cleanest exfiltration vector?
+ HIT: Ask only 1 question from that list.
+ MISS: You miscalculate the threat level, leading your squad into an unquantified firezone; take Harm 1 and the GM reveals a hidden danger.
+
+3) Contract Negotiation (SOCIAL +CHA)
+When you leverage corporate terms, hazard clauses, or mercenary reputation to strike a deal with clients or rival contractors: roll+CHA.
+ WIN: They agree to your terms, offering increased pay, tactical support, or safe passage.
+ HIT: They agree, but choose 1: they demand an additional high-risk objective, they pay in non-liquid assets, or they attach an unwanted handler to your squad.
+ MISS: The negotiation breaks down completely, turning the contact hostile and voiding your payment; take Harm 1 from their reaction.
+
+4) Combat Manoeuvre (RISK +DEX)
+When you sprint between cover points or advance under heavy direct fire: roll+DEX.
+ WIN: You reach your target cover position cleanly without taking damage or losing tactical momentum.
+ HIT: You reach cover, but choose 1: take Harm 1 from glancing small-arms fire, drop a piece of non-essential gear, or get pinned momentarily.
+ MISS: Suppressive fire catches you in the open; take Harm 3 and you are stranded in a killzone until allies intervene.
+
+5) Breach of Contract (THEMATIC +DEX)
+When you execute a sudden ruthless strike against a target who broke terms or betrayed your squad: roll+DEX.
+ WIN: You strike with lethal precision, disabling or eliminating the target before they can react.
+ HIT: You land the strike, but choose 1: the attack alerts nearby guards, you take Harm 1 from return fire, or your weapon jams on the final shot.
+ MISS: The target anticipates your attack and counters; take Harm 2 and they escalate into open combat against your squad.
+
+6) Invoke Clause (NARRATIVE)
+When a situation threatens your contract's payout or your squad's survival, you can invoke a specific clause from your employment terms. State which clause and what it entitles you to: emergency supply drop, hazard pay override, legal immunity for one action, or corporate air support. The GM must honour the fiction of that clause, but immediately impose a corresponding obligation: a cost deducted from final payout, a favour owed to your handler, or a complication that arrives later in the session. You may invoke a clause once per scene; each invocation makes your handler more suspicious and less willing to honour future requests.
+

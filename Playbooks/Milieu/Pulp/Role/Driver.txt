@@ -1,0 +1,41 @@
+[I] Pulp / Driver | Heart: 2
+Signature: Looks(Striking) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Vehicle) Kit(Technical)
+
+A cool-headed wheelman who treats high-stakes chases as art. You hotwire any ignition, thread through gridlock at top speed, and turn desperate escapes into calculated performances of rubber, asphalt, and nerve. Your crew scrambles into your backseat when the shooting starts because you always find a way out - even if it means drifting sideways through alleyways or launching over half-built bridges.
+
+1) J-Turn Drift (Risk +DEX)
+When you throw the handbrake to slide your vehicle sideways through tight spaces, around corners, or through blockades, roll+DEX.
+ WIN: You execute the drift flawlessly and emerge clear of danger with momentum for your next move.
+ HIT: The drift works but costs something - choose one: blow through extra fuel, take minor frame damage, or send passengers tumbling (Harm 1).
+ MISS: Your tires lose grip entirely; the vehicle spins out and you crash into whatever is nearest.
+
+2) Slim-Jim Ignition (Stealth +INT)
+When you attempt to hotwire, pop a lock, or start a land vehicle without a key under time pressure, roll+INT.
+ WIN: The engine roars to life in seconds; you take the wheel cleanly and drive off unnoticed.
+ HIT: You get it started messily - choose one: trigger a delayed horn, leave tools jammed in the ignition, or spark a short that disables headlights.
+ MISS: You short out the wiring completely or set off an immediate loud alarm that draws attention.
+
+3) Pit-Stop Patch (Recovery +CON)
+When you jump out during a lull to patch a radiator, swap a flat tire, or slam a dent out of the fender, roll+CON.
+ WIN: You get the vehicle back in pursuit condition and it performs reliably for the rest of the chase.
+ HIT: The patch holds but is fragile - choose one: the fix breaks after one major maneuver, you burn your hands (Harm 1), or you drop a crucial spare part behind.
+ MISS: Your hasty repair snaps a vital bolt or ruins the axle; the vehicle will not move again without proper tools.
+
+4) Steering Wheel Taunt (Social +CHA)
+When you rev your engine, flash your high beams, or honk in rhythm to draw enemy fire away from your crew, roll+CHA.
+ WIN: Enemies focus entirely on your vehicle; your allies gain clear space to act while pursuers target you instead.
+ HIT: You get their attention but they bring heavy firepower - choose one: enemies disable cover around you, or take a sudden volley of gunfire (Harm 2).
+ MISS: Enemies ignore your stunt and press their attack on your exposed allies instead.
+
+5) Ramp & Rampage (Risk +STR)
+When you use a construction ramp, flatbed trailer, or dirt mound to launch your vehicle over an obstacle or barricade, roll+STR.
+ WIN: You clear the gap completely, landing smoothly on the other side with speed and position for your next action.
+ HIT: You make the leap but the landing is brutal - choose one: shatter front suspension (-1 forward until repaired), drop valuable cargo from the trunk, or deal shock damage to everyone inside (Harm 1).
+ MISS: You miss the landing zone entirely, slamming nose-first into the barrier or falling short into rubble.
+
+6) Highway Chess (Narrative +WIS)
+When you analyze traffic patterns, road maps, or alley shortcuts to out-navigate a pursuing fleet, roll+WIS.
+ WIN: You find the ultimate getaway route; spend one Clue to force a pursuing vehicle into a collision or lose all pursuers entirely.
+ HIT: You spot a path but it is tight - choose one: drive through an active pedestrian market, or pursuers stay on your tail until you hit the main highway.
+ MISS: You lead your crew straight into a dead-end alley or blocked bridge with no way back.
+

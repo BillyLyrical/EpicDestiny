@@ -1,0 +1,38 @@
+[II] Basic Fantasy / Noble | Heart: 2
+Signature: Looks(Polished,Imposing) Background(Elite) Drive(Ambition,Duty) Weapon(Light,Martial) Armour(Light) Mobility(Foot) Kit(Influence)
+
+A highborn aristocrat who commands authority through family wealth and political clout, backed by razor-sharp formal duelling technique. They move between torchlit corridors and candlelit courts with equal dignity, expecting the world to recognise their station even when bandits laugh at their title. Their polished manners clash constantly with dungeon mud, their inherited rapier proves useless against numbers, yet they persist in issuing decrees that should work but do not always.
+
+1) Formal Duel (COMBAT +DEX)
+When you engage a single foe in highborn formal swordplay with your duelling blade, roll+DEX.
+ WIN: You deal Harm 2 and choose one: force them to yield and drop their weapon, or disarm them entirely.
+ HIT: You deal Harm 1, but choose one: they land a counter-strike for Harm 1, your stance breaks leaving you open, or you step into bad footing.
+ MISS: Your opponent bypasses your guard cleanly; they strike you for Harm 2 and seize the initiative.
+
+2) Royal Decree (SOCIAL +CHA)
+When you issue an authoritative command backed by your noble title or family seal, roll+CHA.
+ WIN: Your command is obeyed without hesitation. The GM reveals how this obedience creates a new opening for you.
+ HIT: Your command is obeyed, but choose one: it breeds bitter resentment that will surface later, execution creates an unexpected problem, or you must offer a minor concession to make it stick.
+ MISS: Your authority is openly challenged and mocked; the GM reveals who is behind the challenge and what they want from you.
+
+3) Courtly Intrigue (EXPLORATION +INT)
+When you manipulate, inspect, or outmanoeuvre a rival in social settings, roll+INT.
+ WIN: You gain the upper hand. The GM reveals a key secret or plan your rival is pursuing and how to exploit it.
+ HIT: Your manipulation works partially; choose one: it creates a new enemy who notices, you learn only half the truth, or it costs significant coin or favour.
+ MISS: Your rival outsmarts you; they expose your scheme publicly and turn the host noble against your party.
+
+4) Weight of the Crown (RISK +WIS)
+When you grapple with heavy leadership burdens or high-stakes decisions under pressure, roll+WIS.
+ WIN: You find complete clarity and resolve. The GM reveals the wisest course of action and how it benefits your party.
+ HIT: You manage the burden, but choose one: the emotional pressure leaves you shaken and slow to react next time, or your choice creates friction with an ally who disagrees.
+ MISS: The weight overpowers you; you freeze in doubt while the situation worsens, and the GM reveals what opportunity is lost.
+
+5) Deep Pockets (SOCIAL +CHA)
+When you leverage your family fortune to acquire rare gear, hire mercenaries, or buy passage under pressure, roll+CHA.
+ WIN: You secure exactly what you need immediately without overpaying or raising suspicion.
+ HIT: You get what you need, but choose one: local merchants gouge your prices significantly, news of your spending reaches rivals who now know your location, or the quality is questionable and may fail at a critical moment.
+ MISS: Your wealth attracts thieves or swindlers; they rob you or sell useless fakes, and the GM reveals how this loss will impact your party.
+
+6) Heir's Legacy (NARRATIVE)
+When you take direct action to secure your dynasty or family honour at a critical moment, choose one: spend 2 gold coin to bribe officials into supporting your claim, issue a formal challenge that forces rivals to respond publicly, or rally your party with a speech that strengthens their resolve against the current threat.
+

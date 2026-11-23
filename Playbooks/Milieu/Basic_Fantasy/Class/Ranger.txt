@@ -1,0 +1,36 @@
+[II] Basic Fantasy / Ranger | Heart: 3
+Caster: I: Primal
+Signature: Looks(Ragged) Background(Rural) Drive(Protection) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The borderlands need watching. You patrol the dark woods where giants stride and beasts hunt in packs, keeping settlements safe with your bow and wits. You live rough, eat less, and sleep lightly - the wilderness has taught you that comfort is a luxury paid for in blood. Others see only empty forest; you see tracks, signs, and the slow march of things that would devour civilisation if left unchecked. Your longbow bears notches for every great kill, each one a reminder of what waits beyond the torchlight.
+
+1) Tracker's Eye (Exploration +WIS)
+When you follow a trail or read signs of your quarry, roll+WIS.
+ WIN: You find exactly what you seek and learn one weakness of your target.
+ HIT: You find useful tracks but choose one: lose critical time, attract local danger, or uncover an unexpected complication.
+ MISS: The trail leads to a prepared trap; take Harm 1 from exposure.
+
+2) Giant Slayer (Combat +STR)
+When you face a creature larger than human-size in close combat, roll+STR.
+ WIN: Deal Harm 3 and choose one: knock them prone, cripple a limb, or force them to fall back.
+ HIT: Deal Harm 2 but choose one: take Harm 1 in return, your weapon jams, or the fight escalates.
+ MISS: Your attack falters; the creature deals Harm 2 to you.
+
+3) Border Guard (Combat +DEX)
+When you shoot your longbow at a foe entering or fleeing your domain, roll+DEX.
+ WIN: You hit true; deal Harm 2 and pin them in place or force them to drop their gear.
+ HIT: Deal Harm 1 but choose one: draw immediate return fire, exhaust your arrows, or reveal your position.
+ MISS: Your shot misses; the foe gains advantage on their next attack against you.
+
+4) Law of the Wild (Social)
+When you impose your warden's authority on beasts or woodland folk, they must obey one command: stand down, grant passage, or assist without fight. They demand a price - an offering of food, a promise of protection, or your word to return what was taken. Refuse and they turn hostile at once.
+
+5) Trail Ambush (Risk)
+When you have set snares or prepared a hiding position in natural terrain and foes approach, your trap springs. The first foe to trigger it takes Harm 2 and drops their weapon. Allies gain the initiative as enemies are caught off-guard. If multiple foes approach, only the first is trapped; others react with caution.
+
+6) Lone Wolf (Recovery +CON)
+When you make camp alone in dangerous wilderness, roll+CON.
+ WIN: You endure without issue; recover from Harm 1 without rations or rest.
+ HIT: You survive but choose one: your rest is fitful, consume double rations, or an unwanted threat stalks your camp.
+ MISS: The wilderness overwhelms you; take Harm 2 and lose your bearings until dawn.
+

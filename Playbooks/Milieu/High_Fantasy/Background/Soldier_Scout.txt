@@ -1,0 +1,41 @@
+[II] High Fantasy / Soldier Scout | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Ridden) Kit(Survival)
+
+A seasoned military outrider who scouts ahead of the main force, mapping enemy positions and structural weaknesses while directing allies through disciplined tactical orders. They hold forward posts against incoming fire, exploit blind spots with precise skirmish strikes, and read entire battlefields to predict commander moves before they happen.
+
+1) Skirmish Strike (Combat +DEX)
+When you fire a shot or slash from cover while scouting the flank, roll+DEX.
+ WIN: Deal Harm 2 and identify one enemy weakness for your allies to exploit.
+ HIT: Deal Harm 1, but choose: draw focused return fire, lose concealment, or stumble into exposed footing.
+ MISS: Your shot goes wide and exposes your flank; the nearest enemy takes aim at you with Harm 2.
+
+2) Patrol Sweep (Exploration +WIS)
+When you scout unknown territory, enemy camp, or perimeter line ahead of your group, roll+WIS.
+ WIN: You identify all sentries, movement patterns, and blind spots; your allies gain a clear route avoiding detection.
+ HIT: You chart the layout, but choose: delay your party's advance, trigger a minor alarm drawing one patrol closer, or leave cover briefly to confirm details.
+ MISS: You walk straight into an enemy patrol; they spot you first and raise the alarm while closing in with Harm 1 each.
+
+3) Siegecraft & Sappers (Crafting +INT)
+When you analyse or reinforce a wall, breach, siege engine, or trench fortification, roll+INT.
+ WIN: You locate or build a crucial structural leverage point; grant allies cover negating one incoming attack, or create an opening for them to strike without return fire.
+ HIT: You find the point, but choose: it requires heavy labour consuming your party's rations and gear, or it remains stable for only one assault before collapsing.
+ MISS: Your calculations are flawed; a section collapses onto your allies dealing Harm 2 each, or the siege engine misfires at them.
+
+4) Chains of Command (Social +CHA)
+When you invoke military rank, army protocol, or mercenary codes to direct guards or soldiers, roll+CHA.
+ WIN: They recognise your authority and obey your tactical order without question; you may issue one additional command before they act.
+ HIT: They comply, but choose: demand written orders produced within the hour, report your action to a superior officer who will investigate, or obey sluggishly while grumbling about chain of command.
+ MISS: They treat you as a deserter or imposter; two draw weapons and order you to halt while others move to restrain you.
+
+5) Vanguard Hold (Risk +CON)
+When you hold a hazardous forward post or absorb a volley of ranged fire to keep the line intact, roll+CON.
+ WIN: You endure the barrage unharmed and your allies behind you take no damage; direct one ally to advance safely through the fire.
+ HIT: You hold the line, but choose: your shield cracks and will shatter soon, take Harm 1 from grazing shots, or remain pinned in place until the volley ends.
+ MISS: The incoming volley breaks your cover; you take Harm 2 and one ally behind you is exposed to direct fire dealing them Harm 1.
+
+6) Reading the Field (Narrative +WIS)
+When you assess an ongoing battle, siege, or large-scale military engagement to turn the tide, roll+WIS.
+ WIN: You predict the commander's next move and identify how to counter it; choose two: open an escape route for your forces, isolate the enemy commander from their troops, or neutralise a key siege weapon through targeted strike.
+ HIT: You read the field, but choose: heavy casualties fall among your allies, you must personally risk death to act on it, or the opportunity lasts only until the next horn blast.
+ MISS: You misread the battlefield completely; your allies advance into a lethal pincer trap and take Harm 2 each while enemy forces close around them.
+

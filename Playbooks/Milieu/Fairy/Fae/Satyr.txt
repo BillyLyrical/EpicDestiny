@@ -1,0 +1,42 @@
+[II] Fairy / Satyr | Heart: 3
+Caster: I Primal, Illusion
+Signature: Looks(Exotic) Background(Outsider) Drive(Rebellion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+A wild spirit of excess who turns desire into destruction and celebration into riot. Satyrs charge headlong into pleasure without regard for consequence, drinking away pain, seducing the unattainable, and inciting crowds to abandon reason. Every indulgence carries its price - the hangover follows the revelry, the crash comes after the charge - but that never stops them from reaching for more.
+
+1) Riotous Charge (COMBAT +STR)
+When you charge into a crowd or obstacle with reckless abandon, roll+STR.
+ WIN: You crash through, knocking enemies prone and creating an opening for allies.
+ HIT: You break through but take Harm 1 from the impact; the crowd is dispersed but not demoralized.
+ MISS: You trip or are caught; you're restrained until you spend a move to free yourself.
+
+2) Drink it Off (RECOVERY +CON)
+When you drink to wash away pain after taking Harm, roll+CON.
+ WIN: The Harm is gone and you feel invigorated; describe how the alcohol transforms your state.
+ HIT: You reduce the Harm by one step but your limbs feel heavy and slow; describe how this affects your next physical action.
+ MISS: You collapse in a drunken stupor, unconscious until someone shakes you awake or an hour passes.
+
+3) Horns of the Scapegoat (RISK +WIS)
+When targeted by a single attack, roll+WIS to pivot and redirect it.
+ WIN: The attack strikes whatever you point at instead - object, NPC, or creature.
+ HIT: You divert the attack but take Harm 1 as a graze; the original target knows you're there.
+ MISS: The attack hits you squarely for its full Harm; you're stunned until your next turn.
+
+4) Unchecked Appetite (EXPLORATION +CHA)
+When you spot something you desire and act on impulse to seize it, roll+CHA.
+ WIN: You grab it immediately, ignoring social norms; gain a temporary benefit from it.
+ HIT: You get what you want but cause a scene; nearby NPCs are alerted or offended.
+ MISS: Someone who can punish you catches you in the act; take Harm 1 and they now know your name.
+
+5) Igniter of Passions (SOCIAL +CHA)
+When you use music, dance, or rhetoric to incite a crowd, roll+CHA.
+ WIN: The crowd abandons reason - they attack the nearest target or start a riot that lasts until someone kills them all or arrests them.
+ HIT: Some are swayed but others resist; the crowd splits into factions, creating chaos without direction.
+ MISS: Your performance fails; the crowd turns on you personally as a nuisance or threat.
+
+6) Smash the Restraints (NARRATIVE +STR)
+When you encounter a magical barrier, lock, or social restriction and try to shatter it with raw force, roll+STR.
+ WIN: You break it permanently in this area; all witnesses are awestruck.
+ HIT: The restraint breaks but triggers an alarm or counter-curse; describe how this complicates your situation before anyone else notices.
+ MISS: You fail and take Harm 2 from the feedback; the restraint remains intact.
+

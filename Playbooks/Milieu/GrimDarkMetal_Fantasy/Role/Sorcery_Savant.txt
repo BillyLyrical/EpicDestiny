@@ -1,0 +1,36 @@
+[III] GrimDarkMetal Fantasy / Sorcery Savant | Heart: 2
+Caster: IV: Eldritch (Curse), Arcane (Evocation), Chaos
+Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A twitching, static-spitting spell-maggot driven by insatiable hunger for world-ending magic regardless of bloody cost. Veins glow like fuse-wire beneath sallow skin; a searing copper crown is bolted directly to the skull. They vomit sparks when excited, wear tattered silk robes soaked in mercury, and peer through a chipped glass monocular with toothless manic grin. Every spell pushes their fragile body closer to rupture - they are always one overchannelled surge away from melting their own teeth or fusing their jaw shut with molten copper wire.
+
+1) Unstable Arc-Blast (Combat +INT)
+When you hurl pure, chaotic arcane lightning at a target, roll+INT.
+ WIN: Deal Harm 2 to the target. Excess electricity clings to your skin and hair, crackling visibly.
+ HIT: Deal Harm 1 to the target. Choose one: the arc leaps to a nearby ally for Harm 1, your weapon melts slightly, or a storm demon takes notice of you.
+ MISS: The lightning backfires violently into your own eyes. Take Harm 2 and your teeth crack audibly.
+
+2) Flesh-Conduit (Risk)
+When you bleed into an active spell to force it beyond its natural limits, choose one cost before the outcome resolves: take Harm 1 that ignores armour, or your skin turns blackened and glass-brittle until you rest. The spell functions at twice its normal range or power. If the GM decides the strain is too great for even this sacrifice, the spell ruptures instead and you take Harm 2.
+
+3) Taste the Ley-Rot (Exploration +WIS)
+When you open your third eye to sniff out hidden magic, roll+WIS.
+ WIN: You pinpoint the exact source of magic and learn its vulnerability. Gain a Clue about how to exploit or suppress it.
+ HIT: You locate the magic, but sensory overload strikes. Choose one: you are blinded for a minute, or you spill a valuable piece of gear.
+ MISS: You stare directly into the howling void. Take Harm 1 and lose track of your own location until someone guides you back.
+
+4) Commanding Megalomania (Social)
+When you bellow insane, apocalyptic threats at mortals or minor creatures, they must react in one of three ways: obey your immediate command out of terror, break and run in panic destroying something useful as they flee, or realise how unstable you are and attack with desperate feral fury. The GM chooses based on their nature and circumstances.
+
+5) Siphon the Essence (Magic +INT)
+When you drain active magic from a creature, relic, or ongoing spell, roll+INT.
+ WIN: The target magic is drained dry or suppressed. Gain a Clue about its origin and purpose.
+ HIT: You drain the magic, but the surge overloads your nervous system. Take Harm 1 and your hands tremble uncontrollably until you rest.
+ MISS: The magic flows backwards into you. Parasitic arc-worms infest your bloodstream; take Harm 2 and they whisper competing spells in your ear.
+
+6) Shatter the Firmament (Narrative +CHA)
+When you have taken Harm from spell feedback at least twice this scene, you may channel that accumulated agony to tear a rift in reality. Roll+CHA.
+ WIN: The rift opens across the sky. You command one titanic atmospheric effect such as acid rain over an entire city or demon lightning destroying a fortress.
+ HIT: The sky breaks and your command is obeyed, but the dimensional tear remains open permanently, leaking chaotic rot into the region.
+ MISS: The rift opens directly inside your chest. Take Harm 4 and a storm demon claims you as its new vessel.
+

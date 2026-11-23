@@ -1,0 +1,41 @@
+[I] FairyTale / Apprentice | Heart: 2
+Signature: Looks(Ragged) Background(Trade) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+A hard-working shop kid who turns workshop scraps, bent nails, and clever fixes into improvised wonder. Always finding a way to make broken things work just long enough to save the day, even if it means grease on their cheek and sparks in their eyes. They prove themselves not through grand magic but through honest ingenuity applied to ordinary trash.
+
+1) Percussive Maintenance (Combat STR)
+When you strike a broken mechanism, iron guard, or construct with a heavy tool to force it into working or shatter its frame, roll+STR.
+ WIN: You deal Harm 2 and break through its outer shell, gaining a Clue about its inner workings.
+ HIT: You deal Harm 1 but choose one: your tool sparks violently, jamming the mechanism in a dangerous state, or painful vibrations travel up your arm (Harm 1 to yourself).
+ MISS: Your strike bounces off harmlessly and you drop your tool at an enemy's feet.
+
+2) Jury-Rig (Crafting INT)
+When you assemble a temporary gadget, tool, or weapon out of scraps and wire under pressure, roll+INT.
+ WIN: The contraption works flawlessly for the rest of the scene.
+ HIT: It works but choose one: it breaks completely after a single use, it requires your constant attention to operate, or it produces loud metallic clatter that draws nearby attention.
+ MISS: The contraption explodes or snaps back in your face, dealing Harm 1 to you and destroying the materials.
+
+3) Read the Blueprint (Exploration WIS)
+When you examine a complex machine, lock, bridge, or fortification to understand how it works, roll+WIS.
+ WIN: You discover its structural flaw and power source, gaining two Clues about how to disable or sabotage it safely.
+ HIT: You discover its structural flaw but acting on it will require a dangerous tool or produce loud noise that alerts nearby foes.
+ MISS: You misread the design completely and mistake a safety release for a trigger, causing an immediate minor malfunction.
+
+4) Honest Work Ethic (Social CHA)
+When you offer to assist a local merchant, blacksmith, or guard captain with chores or repairs in exchange for shelter, food, or information, roll+CHA.
+ WIN: They take a liking to your hard work, giving you what you need along with a valuable tip or free spare parts.
+ HIT: They accept your help but choose one: they work you to exhaustion (Harm 1 from fatigue), or they pay you in worthless trinkets instead of real payment.
+ MISS: They treat you like a thief casing the shop and chase you off, possibly calling guards.
+
+5) Duck and Cover (Risk DEX)
+When an explosion, collapsing trap, or flying debris threatens the room, roll+DEX.
+ WIN: You dive behind cover, taking no harm and pulling one adjacent ally into safety with you.
+ HIT: You take shelter but choose one: your pack gets pinned under debris (lose one gear item), or you take Harm 1 as glancing debris strikes you while diving.
+ MISS: You get caught out in the open during the blast, taking Harm 2 and knocked prone.
+
+6) Overclock Mechanism (Combat DEX)
+When you force a tool, weapon, or mechanical trap past its intended limits to create a massive effect, roll+DEX.
+ WIN: The item performs a legendary feat such as dealing double damage, blasting open a stone wall, or pinning an entire group of foes, then breaks.
+ HIT: It achieves the feat but choose one: it explodes violently, dealing Harm 1 to you, or it ignites nearby flammable objects creating a new hazard.
+ MISS: The machine misfires immediately without producing the desired effect and shatters uselessly.
+

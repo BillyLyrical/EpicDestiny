@@ -1,0 +1,41 @@
+[I] Underground Immigrant | Heart: 3
+Signature: Looks(Ragged, Exotic) Background(Outsider) Drive(Survival, Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge, Survival)
+
+A newcomer fighting for a foothold in a hostile city. You survive through community bonds, relentless work, and the quiet knowledge that outsiders see what locals have learned to ignore. Your strength lies not in glory but in endurance - in holding on when others let go, in protecting your enclave while remaining invisible to those who would crush it.
+
+1) Unspoken Bond (Social +WIS)
+When you ask a fellow immigrant for help based on shared hardship, roll+WIS.
+ WIN: They provide the help and owe you a favour in return.
+ HIT: They help but demand a specific future favour; name what they want now.
+ MISS: They are too scared to help; your request draws the attention of local authorities or rivals who mark you both.
+
+2) Tenacious Grip (Combat +STR)
+When you grapple or hold onto someone or something in a physical struggle, roll+STR.
+ WIN: You maintain control and can use it as leverage for another action this scene.
+ HIT: You hold on but take Harm 1 from the strain; your grip is secure but costly.
+ MISS: You lose your grip and are exposed to an immediate attack or escape by your opponent.
+
+3) Hard Labour (Risk +CON)
+When you push yourself through grueling physical work or endurance, roll+CON.
+ WIN: You complete the task despite exhaustion.
+ HIT: You finish but take Harm 1 from fatigue; your body protests but obeys.
+ MISS: You collapse or fail the task; someone must help you recover and you cannot act for one scene.
+
+4) Foreign Perspective (Exploration +INT)
+When you analyse a situation using outside knowledge to spot what locals miss, roll+INT.
+ WIN: You identify a critical detail - a hidden path, lie, or weakness - and gain a Clue about it.
+ HIT: You sense something is off but cannot pinpoint it; spend time observing to earn one Clue later.
+ MISS: You misinterpret the signal entirely and lead others into a trap or waste valuable time on a false trail.
+
+5) Family Network (Narrative +CHA)
+When you call upon your network for specialised information or support, roll+CHA.
+ WIN: They provide exactly what is needed without complaint.
+ HIT: They help but it costs them risk or money; resentment builds and they may resent future requests.
+ MISS: Your request triggers a crackdown on your network; lose the trust of key members and attract heat to your enclave.
+
+6) Cultural Roots (Thematic)
+When you perform a tradition or use an heirloom in a stressful moment, choose 1:
+- Speak your native tongue; everyone who understands it acts with renewed courage this scene.
+- Share food from home; those who eat with you are bound to protect each other until the meal ends.
+- Recite an old story; its truth reveals one hidden fact about your current situation as a Clue.
+

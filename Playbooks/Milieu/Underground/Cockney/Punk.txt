@@ -1,0 +1,43 @@
+[I] Underground Punk | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Rebellion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A snarling engine of anti-establishment rage intent on tearing down every social convention in post-war London. The Punk thrives on chaos, noise, and the humiliation of authority figures who think they have the world under control. They fight with whatever is at hand - a brick, a bottle, a length of chain - and believe that if you cannot beat the system, you should at least make it uncomfortable. Behind the spiked hair and safety-pin piercings lies someone fiercely loyal to their crew, willing to take a beating so others can escape. The Punk knows the city's underbelly: the squats, the backstreets, the places where the establishment's reach fades into darkness.
+
+1) Safety-Pin Rage (Combat +STR)
+When you charge an enemy in a confined space wielding improvised weapons, roll+STR.
+ WIN: You slam them against the wall and pin them fast with your chain or bottle; they cannot act until freed.
+ HIT: You land heavy blows but overextend; they get one free attack before being pinned.
+ MISS: You crash into them but miss; they strike you for Harm 2 while you are off-balance.
+
+2) Spit and Venom (Social +CHA)
+When you publicly insult an authority figure to their face, roll+CHA.
+ WIN: They lose their composure entirely, making a visible mistake that your crew can exploit right now.
+ HIT: They seethe with rage but keep control; they single you out for focused attention from here on.
+ MISS: Your words fall flat or amuse them; you look foolish and they gain the upper hand in the exchange.
+
+3) Rebel Yell (Risk +CON)
+When you let out a primal scream to intimidate foes or rally your crew, roll+CON.
+ WIN: Enemies freeze with shock while your allies surge forward with renewed confidence.
+ HIT: The noise draws attention but does not frighten anyone; more enemies start moving toward the sound.
+ MISS: You tear something in your throat; take Harm 1 and speak only in a rasp for the rest of the scene.
+
+4) Anarchy Now! (Narrative +CHA)
+When you incite nearby civilians or lowlifes to turn on the authorities, roll+CHA.
+ WIN: The crowd surges forward as one; enemies must deal with the mob before they can target your crew.
+ HIT: Some join in but the police lock onto you specifically; take Harm 1 from a warning shot or baton strike.
+ MISS: The crowd turns on you for stirring up trouble; they grab and restrain you while authorities watch.
+
+5) Noise and Fury (Performance)
+When you need a diversion, create one through noise - smashing objects, blasting music, or shouting. Choose your approach and its consequence:
+- Loud and brief: Everyone within earshot hears it; the source is hard to pinpoint but attention lasts only moments.
+- Sustained racket: The noise continues for several minutes, drawing steady attention from nearby patrols.
+- Targeted clamour: You focus sound toward a specific direction; those there investigate while others remain unaware.
+
+6) Burn the Rules (Crafting +INT)
+When you sabotage authority infrastructure like phone lines, locks, or vehicles, roll+INT. On a 10+, pick two; on a 7-9, pick one:
+- The system fails completely and silently.
+- Authorities are delayed by at least an hour.
+- Your crew gains a clear escape route.
+- You learn something useful about their operations (gain a Clue).
+On a miss, your sabotage backfires; take Harm 1 and authorities now know exactly where you are.
+

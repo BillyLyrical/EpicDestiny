@@ -1,0 +1,42 @@
+[I] Greek / The Healer | Heart: 2
+Caster: Level I: Divine (Restoration)
+Signature: Looks(Unassuming) Background(Clerical) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Medical)
+
+You mend wounds and soothe souls, carrying the weight of others' suffering onto your own shoulders. Your hands bring life back to broken bodies, but every healing demands a choice about who lives and who is left behind. The gods may answer your prayers, but their silence haunts you as much as any wound you cannot close.
+
+1) Healing Touch (Recovery +WIS)
+When you tend to someone's wounds or ailments with your hands and knowledge, roll+WIS.
+ WIN: Restore Harm 2-3; they are stable and can act normally again.
+ HIT: Restore Harm 1, but choose one: they remain weak and slow, you exhaust yourself (take Harm 1), or the wound draws enemy attention.
+ MISS: The wound worsens - they take Harm 1 more, and you discover something troubling about their condition that unsettles you.
+
+2) Soothe the Soul (Social +CHA)
+When you counsel someone in distress or try to calm a panicked group, roll+CHA.
+ WIN: Choose two: ease their pain, restore their hope so they act bravely, gain their trust and loyalty.
+ HIT: Choose one, but your compassion exposes you - they confide something that puts you at risk, or an enemy notices your attention on them.
+ MISS: Your words fall flat; the person becomes more agitated or suspicious of you, and someone nearby takes offence at your approach.
+
+3) Divine Intervention (Magic +INT)
+When you pray for divine aid in a desperate healing situation, roll+INT.
+ WIN: The gods answer - choose two: miraculous healing (restore Harm 3-4), divine guidance (gain a Clue about the best course of action), protection from one immediate threat.
+ HIT: You receive help, but it comes with a condition - the healed person owes you or the gods a debt, or you must make an offering that costs you something valuable.
+ MISS: The gods are silent; the situation worsens (someone takes Harm 1), and you are left questioning whether they hear you at all.
+
+4) Triage (Risk +WIS)
+When multiple people need help but you can only save some, roll+WIS.
+ WIN: You save as many as possible; those you treat are stable, and your calm judgement inspires others to help too.
+ HIT: You save someone important, but someone else is lost or left behind - name them, and they (or their allies) remember this choice.
+ MISS: The situation spirals - you lose track of who needs what, someone dies that might have lived, and guilt settles over everyone present including you.
+
+5) Burden of Compassion (Thematic +CON)
+When you deliberately absorb another's suffering into yourself to ease their burden, roll+CON.
+ WIN: You ease their burden completely; they feel renewed while you bear the weight, but find strength in your sacrifice.
+ HIT: You help them significantly, but take Harm 1 or suffer emotional strain that makes you withdrawn and quiet for a time.
+ MISS: The suffering overwhelms you - you collapse or become incapacitated (take Harm 2), and they are left wondering if it was worth it.
+
+6) Words of Life (Performance +CHA)
+When you speak to inspire the wounded, fearful, or defeated, roll+CHA.
+ WIN: Your words ignite hope and courage - choose two: restore morale so everyone acts bravely, gain an ally who fights for your cause, turn the tide by making enemies hesitate.
+ HIT: Your words help, but draw unwanted attention from enemies or stir up old wounds and grudges among your listeners.
+ MISS: Your speech falls short; people feel mocked or patronised, and one of them openly challenges you or walks away in disgust.
+

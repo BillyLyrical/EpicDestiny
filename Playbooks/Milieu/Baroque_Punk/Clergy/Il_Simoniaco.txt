@@ -1,0 +1,42 @@
+[II] Baroque Punk / Il Simoniaco | Heart: 2
+Caster: I: Divine (Blessing), Charm
+Signature: Looks(Polished) Background(Clerical) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Influence, Subterfuge)
+
+A corrupt church official who trades sacraments, dispensations, and deathbed absolutions for glittering coin. Heavy silk cassock, fat ringed fingers, cold calculating stare, pouch heavy with ducats. You believe faith is a commodity to be managed like any other trade - priced, sold, and collected with interest. Your greed is well-hidden behind holy posturing, but every transaction risks exposure to those who actually believe.
+
+1) Simoniac's Toll (Social +CHA)
+When you demand a heavy bribe or tithe from a sinner in exchange for absolution or church favour, roll+CHA.
+ WIN: They pay the full sum without question. Gain 1 Clue representing their documented debt to you.
+ HIT: They pay, but choose 1: they surrender heirloom jewels instead of coin, they harbour resentment that will spawn a feud, or news of your corruption reaches a strict Inquisitor.
+ MISS: They refuse and denounce your corruption publicly. You take Harm 1 from their thrown holy water or shattered relic.
+
+2) Vulturous Vigil (Risk +WIS)
+When you hover around a dying noble to alter their last will or strip valuables, roll+WIS.
+ WIN: You secure estate deeds or gold before they expire. Gain 1 Clue and learn 1 vital secret about their family.
+ HIT: You secure the loot, but choose 1: the dying person utters a desperate curse that haunts you, a bitter heir catches you in the act, or you contract a lingering illness (-1 forward on your next physical roll).
+ MISS: The family catches you red-handed and calls the city guard. You must flee, leaving behind your best tools.
+
+3) Audit the Parish (Exploration +INT)
+When you examine an estate, guild-hall, or church vault to locate hidden wealth, roll+INT.
+ WIN: You uncover two hidden stashes of coin, secret ledgers, or illicit transactions. Gain 2 Clues.
+ HIT: You locate one stash or secret, but accessing it requires breaking a seal, paying off a clerk, or causing structural damage that will be noticed.
+ MISS: Your nosing around triggers a hidden trap or exposes your own illegal financial dealings to the authorities. Take Harm 1.
+
+4) Sanguine Indulgence (Recovery +CON)
+When you spend a night indulging in fine wine, rich foods, and luxury purchased with extorted coin, choose 1:
+ - Restore all your Heart and gain clarity for planning your next scheme.
+ - Recover partially but host an extravagant banquet that draws the attention of rivals and potential marks alike.
+ - Indulge secretly in a private chamber, avoiding notice but gaining only minor physical relief.
+
+5) Venal Interdiction (Narrative +WIS)
+When you spend 1 Clue to invoke Church decrees or threats of excommunication against a rival's assets:
+ WIN: The target's property is legally seized or frozen. Dictate one asset they cannot access without paying you a heavy fee.
+ HIT: The decree takes effect, but choose 1: the city council demands a cut, the target hires armed bravos against you, or a higher prelate overrules part of the decree.
+ MISS: Your decree is thrown out as corrupt abuse of office, and you are fined heavily from your own coffers.
+
+6) Sanctified Usury (Social +CHA)
+When you offer high-interest loans to desperate nobles using Church funds, roll+CHA.
+ WIN: They accept your predatory terms. Gain 2 Clues representing binding legal deeds over them.
+ HIT: They accept, but choose 1: they demand a delay on repayment, they offer dubious collateral that may be worthless, or the deal alienates your parish followers who see their suffering.
+ MISS: The borrower defaults immediately and flees with your gold, using armed men to burn the contract behind them.
+

@@ -1,0 +1,40 @@
+[II] Greek / The Smith | Heart: 3
+Signature: Looks(Imposing) Background(Trade) Drive(Curiosity, Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+You are a master artisan whose forge produces marvels sought by gods and mortals alike. Your hands shape the impossible into reality - weapons of terrible power, devices of wondrous function, art that captures souls. But every creation carries its shadow: hidden flaws, unintended consequences, the weight of what you've made living on beyond your control. You are driven to push boundaries, to learn and perfect, knowing full well that brilliance and disaster walk hand in hand at the anvil.
+
+1) Forge The Impossible (Crafting +INT)
+When you craft a device, weapon, or work of art beyond mortal skill, roll+INT.
+ WIN: Your creation is flawless - choose two: it works perfectly, impresses all who see it, grants a powerful boon to its user.
+ HIT: Impressive but flawed - choose one: hidden defect that may fail at critical moment, attracts unwanted attention from collectors or thieves, requires rare material you must now source.
+ MISS: Your ambition outstrips your skill - the creation backfires catastrophically, dealing Harm 2 to you and destroying your materials.
+
+2) Master Of Secrets (Exploration +WIS)
+When you study or analyze a mysterious object, mechanism, or ancient artifact, roll+WIS.
+ WIN: You uncover its secrets - ask the GM two questions about its origins, purpose, powers, or weaknesses.
+ HIT: You learn something useful but it comes with complication - gain one Clue but also discover a hidden danger or curse attached to the object.
+ MISS: The mystery eludes you and mocks your expertise - suffer Harm 1 from frustration and the object reveals nothing.
+
+3) Artisan's Gift (Social +CHA)
+When you bestow a creation upon another to aid or impress them, roll+CHA.
+ WIN: Your gift is cherished - choose two: gain a loyal ally who owes you, win a favour from someone powerful, inspire awe that opens doors for you.
+ HIT: Appreciated but conditional - your recipient accepts the gift but attaches a string: they expect something specific in return or the gift carries an obligation.
+ MISS: Your gift is misunderstood or misused - it backfires socially, offending the recipient or revealing your intentions to rivals.
+
+4) Inventor's Insight (Risk +INT)
+When you solve a practical problem or overcome an obstacle with ingenuity rather than force, roll+INT.
+ WIN: You find an elegant solution that inspires those around you - the problem is solved permanently and others learn from your approach.
+ HIT: You succeed but at a cost - choose one: your solution is temporary and will fail later, it requires a sacrifice of resources or comfort, it draws attention to your methods.
+ MISS: Your plan backfires dramatically - the obstacle worsens and you've exposed your thinking to those watching.
+
+5) Burden Of Creation (Thematic)
+When you face the consequences of your inventions or creations, choose one:
+- Accept responsibility publicly and make amends: gain a Clue about how to improve your work permanently, but suffer Harm 1 from stress and overwork.
+- Blame circumstances or others to deflect criticism: avoid immediate harm but attract a rival who will exploit this weakness against you later.
+
+6) Legendary Workshop (Narrative +DEX)
+When you transform your surroundings into a place of craft and innovation, roll+DEX.
+ WIN: Your workshop becomes a hub of creativity - choose two: gain access to a powerful tool or material, attract skilled allies who want to work with you, inspire awe in visitors.
+ HIT: Impressive but vulnerable - choose one: it draws unwanted attention from thieves or competitors, requires rare materials you must constantly replenish, has a hidden structural flaw.
+ MISS: Your workshop becomes a source of danger - equipment malfunctions or catches fire, dealing Harm 2 to you and destroying your current project.
+

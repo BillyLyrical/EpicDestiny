@@ -1,0 +1,39 @@
+[II] High Fantasy / Natural Druid | Heart: 3
+Caster: Level II: Primal (Flora, Fauna, Weather)
+Signature: Looks(Striking) Background(Rural) Drive(Protection) Weapon(Exotic) Armour(Light) Mobility(Augmented) Kit(Survival)
+
+A dedicated guardian of the natural world who shifts into beast forms and channels the destructive wrath of storms. You wear an antlered headband, mistletoe-woven cloak, and weathered skin stained by earth. Your piercing amber eyes see the balance of life and death that town-dwellers ignore. You protect sacred groves from civilised encroachment, mastering animal forms and calling down tempests to resolve threats that steel cannot touch.
+
+1) Wild Shape (Magic +WIS)
+When you channel primal spirits to shift your body into a beast form, roll+WIS.
+ WIN: You transform cleanly into your chosen animal. Gain its natural abilities for the scene and may retain one minor trait after shifting back.
+ HIT: You transform but choose 1: painful shift (Harm 1), retain a prominent animal trait that hinders you, or slow transformation gives enemies time to react.
+ MISS: Half-transformed and disoriented. You take Harm 2 and sprout mismatched beastly features that confuse allies as much as foes.
+
+2) Calling the Tempest (Combat +CON)
+When you invoke primal elements to hurl lightning or wind at a distant threat, roll+CON.
+ WIN: Elemental force strikes your target for Harm 3. The storm obeys your will completely.
+ HIT: Deal Harm 2 but choose 1: gale winds knock you off balance, lightning scorches an unintended nearby object, or violent sky obscures everyone's vision.
+ MISS: The storm responds unpredictably. A bolt strikes near your companions and they take Harm 1 while the target escapes unharmed.
+
+3) Natural Instincts (Exploration)
+When you consult the natural environment to navigate, sense danger, or locate shelter, ask the GM up to two questions: What unnatural presence lurks nearby? Where is the safest path or hidden shelter? What environmental hazard is about to strike? Each answer grants a Clue. Reading the wild signs takes time; if interrupted you lose your place and must start over.
+
+4) Beast Whisperer (Social +CHA)
+When you speak with wild animals or soothe a frightened beast, roll+CHA.
+ WIN: The beast understands your intent fully. It calms down or shares brief observations about the area. You gain a Clue from its perspective.
+ HIT: The beast listens but choose 1: it demands food or protection in exchange, remains wary of your companions, or gives vague information requiring interpretation.
+ MISS: The beast perceives you as a predator and reacts aggressively, charging at you or your nearest companion for Harm 2.
+
+5) Iron Hide (Risk +CON)
+Requires: You must be in a beast form from Wild Shape. When you thicken your skin with bark, stone, or dense fur to absorb a brutal physical impact, roll+CON.
+ WIN: You shrug off the damage completely. Your natural armour holds firm against the blow.
+ HIT: You absorb the hit but choose 1: your armour cracks (next attack against you deals Harm 2), you are forced to remain in this form until the scene ends, or you are knocked flat.
+ MISS: Your hide fails to harden in time. The impact drives through you for Harm 3 and shatters your concentration, forcing you back into human form.
+
+6) Avatar of the Wilds (Thematic +STR)
+When you completely surrender your mortal frame to embody a primordial force of nature, roll+STR. This may be done once per session.
+ WIN: You become a massive entity - storm elemental, dire beast, or elder treant - for the scene. Your physical presence overwhelms opponents; they must contend with you before acting against others.
+ HIT: You assume the primordial form but choose 1: you cannot distinguish friend from foe without great effort, or your transformation causes massive collateral destruction to the surroundings.
+ MISS: The primal entity consumes your consciousness temporarily. You act on its raw instincts for one round before regaining control, possibly attacking allies or fleeing in panic.
+

@@ -1,0 +1,35 @@
+[II] Medievalist / The Outlaw | Heart: 2
+Signature: Looks(Ragged) Background(Underworld, Rural) Drive(Rebellion, Justice) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+You live beyond the law's reach, hunted by the powerful and beloved by the poor. Whether in deep greenwood or shadowy alleys, you strike at injustice with cunning, courage, and a merry band at your back. Your bow is true, your tricks are clever, and your legend grows with every act of defiance - but betray those you swore to protect and all that glory turns to ash.
+
+1) Arrow of the Greenwood (COMBAT +DEX)
+When you take a careful shot with your bow at a foe or distant target, roll+DEX.
+ WIN: Your arrow strikes true - Harm 2 and disarm them or pin them in place.
+ HIT: You hit for Harm 1 but draw attention from nearby foes or must move to new cover.
+ MISS: Your shot goes wide; you are exposed and a foe takes the opening for Harm 1.
+
+2) Shadow's Refuge (STEALTH)
+When hiding, moving silently, or escaping in wild places or crowded streets, you can always find concealment where others see none. Slip away unseen once per scene without rolling. If a pursuer has already spotted you and is closing fast, roll+INT instead - on 10+ vanish; on 7-9 escape but leave something behind; on 6- they catch up to you.
+
+3) Champion of the Oppressed (SOCIAL)
+When you defend the weak, share stolen goods, or rally the downtrodden, the common folk remember your name. Once per session, call in a favour from them: secure sanctuary for yourself or an ally, inspire a crowd to action, or learn what the streets whisper about your enemies. If you ever betray those you swore to protect, lose this benefit until you make amends publicly.
+
+4) Merry Band (SOCIAL +CHA)
+When you call upon your loyal companions for aid in a tight spot, describe their action and roll+CHA.
+ WIN: They succeed brilliantly, turning the situation decisively in your favour.
+ HIT: They help but at a cost - one is wounded or captured, or they demand something from you later.
+ MISS: They are scattered, caught unawares, or bring unexpected trouble to your door instead of aid.
+
+5) Trickster's Guile (RISK +INT)
+When using disguise, misdirection, or clever ruses to fool authorities or foes, roll+INT.
+ WIN: Your trick works perfectly; you gain leverage, information, or escape entirely unscathed.
+ HIT: It works but someone grows suspicious or you must improvise a new cover story immediately.
+ MISS: You are unmasked and caught in your own scheme - they now know your methods.
+
+6) Forest's Vengeance (COMBAT +WIS)
+When setting traps, sabotage, or leading an ambush in territory you know well, roll+WIS to read the land's possibilities.
+ WIN: Your enemies are caught unawares and suffer heavy losses - Harm 2 to each surprised foe.
+ HIT: The ambush succeeds but at a cost - collateral damage, a narrow escape, or one trap fails.
+ MISS: Your trap is discovered or turned against you; an enemy gains the advantage instead.
+

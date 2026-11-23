@@ -1,0 +1,32 @@
+[I] Medievalist / The Wise Woman | Heart: 2
+Signature: Looks(Unassuming) Background(Rural) Drive(Protection) Weapon(None) Armour(None) Mobility(Foot) Kit(Medical)
+
+You are the village's cunning folk: healer, herbalist, midwife, and counselor. Your knowledge of plants, charms, and the subtle borderlands between magic and medicine makes you both trusted and feared. You walk a fine line between revered advisor and suspected witch, dispensing remedies, wisdom, and sometimes prophecy - valued until something goes wrong, then quickly blamed.
+
+1) Herb-Lore and Healing Hands (Recovery +WIS)
+When you treat wounds, illness, or poison with gathered herbs and folk remedies, roll+WIS.
+ WIN: The patient recovers fully and is less vulnerable to further harm for a time.
+ HIT: The remedy works but leaves a side effect - tell the GM what it is.
+ MISS: The cure fails or worsens things; Harm 1 to you from handling the ingredients.
+
+2) Charms and Wards (Crafting +INT)
+You can craft protective charms, amulets, or simple wards using local materials. When you gift a charm to someone, they are protected from one specific minor misfortune or evil for a day. If the charm is broken or misused before then, the protection ends immediately and suspicion may fall on you.
+
+3) Seer's Sight (Magic +CHA)
+When you perform a ritual of divination - reading signs, dreams, tea leaves, or the wind's whisper - roll+CHA. Ask the GM one question about the future, hidden things, or a person's fate.
+ WIN: You receive a clear vision that provides a Clue to the answer.
+ HIT: The answer comes cryptically; you must interpret it and may misunderstand.
+ MISS: You see something else entirely - a vision of danger approaching you personally.
+
+4) Wise Counsel (Social +WIS)
+When someone seeks your advice and genuinely follows it, they gain a Clue about the situation or are better positioned in their next related action. If your advice is rejected outright, you learn one true thing about why they refused - their fear, pride, or hidden motive.
+
+5) Folk Magic (Risk +DEX)
+When you attempt a small act of magic under pressure - blessing crops quickly, calming a sudden storm, banishing a minor spirit that's already manifesting - roll+DEX.
+ WIN: The magic works as intended, swiftly and cleanly.
+ HIT: It works but with an unexpected consequence - the GM tells you what.
+ MISS: The magic backfires; Harm 1 to you or someone nearby, and unwanted attention is drawn.
+
+6) Outcast's Resilience (Thematic)
+You are used to suspicion and hardship. When shunned, threatened, or driven from a community, you may endure it without breaking - the GM cannot force you to flee or submit through social pressure alone. If expelled entirely, you gain a Clue about who orchestrated it and why.
+

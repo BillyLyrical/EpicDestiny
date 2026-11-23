@@ -1,0 +1,41 @@
+[I] Basic Fantasy / Lizardman | Heart: 3
+Signature: Looks(Exotic) Background(Outsider) Drive(Protection) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Survival)
+
+A semi-aquatic reptilian warrior from ancient swamp tribes, the Lizardman brings primal hunting instincts to dungeon exploration. Mottled green scales and cold yellow eyes mark them as something older than human civilisation - a creature that remembers when waterways ruled the world beneath. They stalk flooded corridors with patient grace, using natural claws and tail as weapons when their carried arms fail. Tribal duty binds them to protect those who cannot swim or read the dangers of submerged passages. Their ways seem primitive to surface dwellers, but ancient instincts prove deadly accurate in the dark places where water gathers and things hunt from below.
+
+1) Submerged Ambush (Stealth +DEX)
+When you spring an attack from concealed water - flooded trench, murky pool, or submerged passage - roll+DEX.
+ WIN: Your strike lands before they see you; deal Harm 2 and knock them off-balance into the water or against a wall.
+ HIT: You hit but your emergence is loud; deal Harm 1 and choose one: you drop your weapon in the splash, or nearby guards turn toward the noise.
+ MISS: You misjudge the depth and thrash to the surface empty-handed; an enemy seizes the opening and deals you Harm 1.
+
+2) Claw and Tail Rend (Combat +STR)
+When you abandon your carried weapon to tear at a foe with bare claws and tail slap in close quarters, roll+STR.
+ WIN: Your claws rake across their face or throat; deal Harm 2 and they must drop what they hold or step back from you.
+ HIT: You scratch them but get tangled up; deal Harm 1 and choose one: your claws snag on heavy armour, or they land a quick counter-stroke for Harm 1 to you.
+ MISS: Your strike skitters off iron or stone; you stumble past them and they deal you Harm 2 before you recover your footing.
+
+3) Marsh Intuition (Exploration +WIS)
+When you study a flooded corridor, subterranean stream, or damp cavern for safe passage, roll+WIS.
+ WIN: You read the water's flow and sediment; gain two Clues about what lies ahead - where it leads, what lurks beneath, whether it is drinkable or deadly.
+ HIT: You learn one thing but disturb something in the depths; gain one Clue and choose one: a submerged shape eyes you from below, or your inspection takes long enough that the party grows restless.
+ MISS: Your foot sinks into hidden mud or a current drags at your leg; you lose your balance and take Harm 1 while the water claims an item you carried.
+
+4) Primal Hiss (Social +CHA)
+When you flare your neck crest and let out a low, guttural hiss to claim territory or warn off intruders, roll+CHA.
+ WIN: They flinch and step back from your presence; the nearest hostile must either retreat or speak first before acting against you.
+ HIT: You startle them but do not break their nerve; choose one: they draw ranged weapons to keep distance, or a leader rallies them with a shouted word.
+ MISS: Your hiss provokes immediate violence from someone fearless; an enemy closes in and deals you Harm 1 before anyone can react.
+
+5) Cold-Blooded Focus (Recovery +CON)
+When you sink into a deep, motionless trance to purge toxins or knit wounds during a rest period, roll+CON.
+ WIN: Your metabolism slows and repairs itself; you clear one poison or injury condition and feel fully restored when you wake.
+ HIT: You heal but remain sluggish; recover from one minor wound but your body stays cold and slow - the first action you take after waking is clumsy and exposed.
+ MISS: You drift too far into torpor; nothing heals, and when danger comes to camp you lie unaware until someone shakes or strikes you awake.
+
+6) Savage Instinct (Risk +WIS)
+When you abandon thought and let pure reptilian reflex guide your body against an unseen danger, roll+WIS.
+ WIN: Your muscles twitch and you move before the blow lands; you completely dodge the trap or ambush and are already in position to strike back.
+ HIT: You evade the worst but not all of it; avoid the main attack but take Harm 1 from debris, splash, or a glancing edge as you scramble clear.
+ MISS: Your instincts misread the threat entirely; you lunge away from safety directly into the path of the blow and take Harm 2.
+

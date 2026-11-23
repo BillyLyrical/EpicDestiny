@@ -1,0 +1,36 @@
+[I] Metaphysical / Lawful Good | Heart: 4
+Caster: Level II: Divine (Holy, Restoration)
+Signature: Looks(Imposing) Background(Clerical,Trade,Rural) Drive(Duty) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival,Medical)
+
+A righteous champion who binds themselves to sacred oaths, wielding law as both shield for the vulnerable and sword against corruption. Their rigid code demands honour above comfort, yet reality constantly tests whether their justice serves truth or merely procedure. They stand between danger and innocents, invoke authority when words fail, and accept that binding vows create vulnerabilities enemies will exploit.
+
+1) Shield of the Innocent (COMBAT +STR)
+When you place yourself between a vulnerable person and harm, roll+STR.
+ WIN: You absorb the attack completely; the protected person is unharmed and you deal Harm 2 to the attacker.
+ HIT: You block most of it but choose one: take Harm 1, the attacker targets someone else nearby, or you are knocked out of position.
+ MISS: Your guard breaks; the attack passes through you to strike the one you protected for Harm 2.
+
+2) Sense Corruption (EXPLORATION +WIS)
+When you enter a place, meet a person, or examine an object to detect evil, roll+WIS.
+ WIN: You perceive the full scope of corruption - its nature, source, and depth. Gain one Clue about how to counter it.
+ HIT: You sense something is wrong but cannot identify it clearly; the GM tells you whether it is spiritual, moral, or physical decay.
+ MISS: The corruption senses you too and reacts immediately by concealing itself deeper or lashing out with Harm 1.
+
+3) Sworn Oath (SOCIAL)
+When you swear a public oath before witnesses, state its specific terms clearly. The GM records it as an active anchor in the fiction. While active, when you act to fulfil it, describe how your conviction shapes the moment - the GM must honour that weight in their response. If you break it, the GM names one concrete way your failure exposes you: a rival seizes advantage, an ally's trust shatters, or a buried debt comes due immediately.
+
+4) Righteous Fury (RISK +DEX)
+When you attack an enemy you believe to be evil with full conviction of your cause, roll+DEX.
+ WIN: Deal Harm 2 and choose two: stun them, knock them back, force retreat, break their weapon or shield.
+ HIT: Deal Harm 1 but they strike back with desperate strength; choose one: take Harm 1 or give ground to avoid it.
+ MISS: Your fury blinds you; you overcommit and the GM names a consequence of your exposed position that endangers an ally.
+
+5) Rally the Faithful (SOCIAL +CHA)
+When you speak with conviction to inspire courage in others who share your cause, roll+CHA.
+ WIN: All allies who hear you act with renewed purpose; each removes one fear or doubt and gains a clear opening against their foe.
+ HIT: They are inspired but one person is moved to action you did not intend - they challenge you, volunteer recklessly, or act on your words in an unplanned way.
+ MISS: Your words falter and doubt creeps in; someone takes your speech as an order that leads them directly into danger.
+
+6) Lay on Hands (RECOVERY)
+When you channel faith through touch to heal a living creature, choose one outcome: they recover from up to Harm 2 of damage and one condition, but you take Harm 1 as phantom wounds; or they recover fully but must confess one doubt aloud that everyone present hears. You may use this move once per scene on any given person.
+

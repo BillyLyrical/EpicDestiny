@@ -1,0 +1,41 @@
+[I] Action / Jap | Heart: 2
+Signature: Looks(Polished) Background(Outsider) Drive(Duty) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+You are a study in controlled violence - disciplined, precise, and bound by an honour code no one else can see. Your blade is sharp, your silence louder than any scream, and you will die before breaking form. You operate in a world that has forgotten tradition, yet you maintain perfect composure even when bowing to enemies who do not understand what they face.
+
+1) The Unseen Blade (Combat +DEX)
+When you strike from concealment - blade, bullet, or silent motion - with no wasted movement, roll+DEX.
+ WIN: Your strike is flawless. Choose 2: it is silent, it kills them instantly, it leaves no trace, or it opens a clear path for an ally to follow.
+ HIT: Your strike lands but is not perfect. You are seen, leave a trace, or only wound them (Harm 1). Choose 1.
+ MISS: Your strike is anticipated and blocked; the target seizes your weapon and strikes back - you take Harm 2.
+
+2) The Code (Social +WIS)
+When you invoke your code of honour to command respect, obedience, or fear from someone who knows its weight, roll+WIS.
+ WIN: They recognise your authority. Choose 2: they comply fully, reveal what they know, show genuine respect, or are too intimidated to act against you.
+ HIT: They comply but will test you later - they demand a visible sign of your honour first.
+ MISS: Your code means nothing to them; they mock it openly and turn on you with contempt.
+
+3) Kata (Recovery +WIS)
+When you perform a ritual, meditation, or form to centre yourself before or after battle, roll+WIS.
+ WIN: You find perfect calm. Clear one physical or mental consequence and gain a clear advantage in your next action - the GM must describe how your composure shifts the situation.
+ HIT: You find some calm but lose time doing so; the moment passes while you centre yourself.
+ MISS: You cannot find your centre; distraction overwhelms you and you fumble your preparation, alerting nearby threats.
+
+4) Silence is Golden (Stealth +DEX)
+When you move without sound or trace - becoming a ghost in the shadows - roll+DEX.
+ WIN: You are invisible to all who watch. Pass any sentry, eliminate one target silently (Harm 5), or reach your destination unseen.
+ HIT: You are nearly invisible but there is a tell - a reflection, scent, or sound that might draw attention if anyone looks closely.
+ MISS: Your silence breaks; you are spotted and the element of surprise is lost to everyone present.
+
+5) Perfect Form (Combat +STR)
+When you execute a strike with perfect technique - no wasted motion, hesitation, or doubt - roll+STR.
+ WIN: The strike is devastating. Choose 2: deal Harm 4, disarm them completely, cripple their ability to fight further, or terrify them into yielding.
+ HIT: The strike lands but you overextend; take Harm 1 and reveal a weakness your opponent can exploit next time.
+ MISS: Your form breaks under pressure; the target counters and you take Harm 2 while losing your footing.
+
+6) Noble Sacrifice (Risk +CON)
+When you take a blow meant for another - ally, civilian, or worthy enemy - because honour demands it, roll+CON.
+ WIN: You absorb the full force and remain standing. The other is unharmed; choose 1: counterattack immediately, inspire them to act boldly, or stand as an immovable shield against further harm.
+ HIT: You take the blow but are wounded (Harm 2); you stagger but stay conscious, buying time for others.
+ MISS: The blow overwhelms you; you fall unconscious and the other is still exposed to danger.
+

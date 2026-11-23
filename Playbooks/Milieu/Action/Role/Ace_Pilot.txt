@@ -1,0 +1,38 @@
+[II] Action / Ace Pilot | Heart: 3
+Signature: Looks(Striking) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Light) Mobility(Vehicle) Kit(Technical)
+
+A daring rotary and fixed-wing aviator who excels at nap-of-the-earth insertions, violent combat extractions, and air-to-ground tactical support. Wears a flight suit with pushed-up sleeves, carries an aviator helmet under one arm, and sports an arrogant, relaxed grin even when enemy fire clips the rotor blades.
+
+1) Hot LZ Extraction (Risk +DEX)
+When you drop into an active firefight to touch skids and pull out your team under fire, roll+DEX.
+ WIN: You hover steady long enough for everyone to board, taking off cleanly without damage.
+ HIT: You extract the team, but choose one: small-arms fire damages non-essential avionics; a passenger takes glancing fire on the ramp (Harm 1); or you must abandon cargo behind.
+ MISS: Heavy ground fire clips your rotor, forcing a hard emergency landing in the hot zone. Everyone aboard takes Harm 2 and the aircraft is grounded until repaired.
+
+2) Danger Close Strafe (Combat +STR)
+When you bring door guns, rocket pods, or auto-cannons to bear on hostiles pinning down your squad, roll+STR.
+ WIN: You obliterate the target squad or emplacement, completely breaking their suppressive fire.
+ HIT: You suppress the target, but choose one: rocket blast backwash creates dense dust obscuring the LZ; you burn through your heavy ordnance for this mission; or shrapnel strikes close to friendly positions (Harm 1).
+ MISS: Your strafe misses the target zone entirely and hits a nearby building or hillside. The enemy regroups while you circle back, losing tactical advantage.
+
+3) Pre-Flight Calibration (Crafting +INT)
+When you spend time tuning avionics, patching engine hoses, or rigging auxiliary fuel tanks on an aircraft in the field, you optimise its performance. Choose one benefit to apply before your next flight: gain a surge of speed for a short burst; extend flight range beyond normal limits; or reinforce the airframe against one structural hit. This preparation must be completed before takeoff and cannot be combined with other calibration benefits on the same aircraft.
+
+4) Contour Flying (Stealth +DEX)
+When you fly below radar coverage, hugging canyons, tree lines, or city streets to insert unseen, roll+DEX.
+ WIN: You reach the insertion zone completely undetected by enemy radar or optical watches.
+ HIT: You stay off the radar, but choose one: structural turbulence rattles the crew (Harm 1); you clip power lines causing minor external damage; or you are forced to land slightly off-target from your intended LZ.
+ MISS: You pop above the radar floor or graze a hillside, sounding anti-air alarms. Enemy fighters scramble and you must immediately break formation or engage.
+
+5) Dogfight & Evade (Risk +WIS)
+When an enemy jet, attack helicopter, or SAM missile locks onto your craft, roll+WIS.
+ WIN: You deploy countermeasures or execute a violent break-turn, causing the threat to pass harmlessly by.
+ HIT: You evade immediate destruction but expose yourself: choose one - you burn your last flare and chaff pod; your aircraft suffers tail-rotor strain (Harm 1 to airframe); or you lose tactical altitude, dropping below cloud cover where visibility is poor.
+ MISS: The missile or enemy cannon scores a direct hit on your aircraft. You take Harm 3 and must make an emergency descent while under continued fire.
+
+6) Top Gun Swagger (Social +CHA)
+When you flex your reputation as an elite aviator to intimidate ground crews, command officers, or air traffic control, roll+CHA.
+ WIN: They give you priority flight clearance, fuel access, or armed air support without question.
+ HIT: They grant your request, but choose one: they file a formal report to your superiors; they demand a dangerous favour in return; or they delay your takeoff by ten minutes for "routine inspection."
+ MISS: They pull your flight privileges and call base security to arrest you on the spot. You must flee or face confinement until the mission window closes.
+

@@ -1,0 +1,41 @@
+[II] GrittyLow Fantasy / Hedge Knight | Heart: 3
+Signature: Looks(Ragged) Background(Military) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Ridden) Kit(Combat)
+
+An itinerant mounted warrior riding between fiefdoms, selling steel and honour to anyone who will pay or needs it. Your dented helm and faded surcoat speak of long roads and hard fights; your warhorse knows the weight of lance and shield. You live by a code - whether that is keeping promises at any cost, securing coin through credible violence, or atoning for past failures. When you swear a formal vow before a witness, it binds you until fulfilled or broken; while an active vow is in play, your fighting takes on supernatural resolve. Your horse is not merely transport but partner and weapon, and every charge risks everything you have built on the road.
+
+1) Mounted Charge (Combat +STR)
+When you spur your horse into a charge with lance or sword against an enemy, roll+STR.
+ WIN: Deal Harm 2 to your target and choose one: knock them prone, scatter nearby enemies, or break through their line.
+ HIT: Deal Harm 1 to your target but choose one: your horse takes Harm 1, you lose the mount's advantage for this fight, or you overcommit and find yourself deep in enemy lines.
+ MISS: Your charge fails - your horse balks, the target sidesteps, or your lance splinters. You take Harm 1 from the impact and your position is exposed.
+
+2) Parry and Counter (Combat +DEX)
+When you deflect a blow with your blade to set up a counter-attack, roll+DEX.
+ WIN: You deflect cleanly and deal Harm 1 to your attacker as they recover from their swing.
+ HIT: You block the worst of it but choose one: your weapon arm is numb and you must drop something; you are pushed back into an obstacle or ally; or the attacker staggers but remains standing.
+ MISS: Your guard breaks and the blow lands true. You take Harm 2 and lose your grip on your weapon.
+
+3) Read Intent (Social +WIS)
+When you study a person's face, posture, or words for signs of honesty, fear, or intent, roll+WIS.
+ WIN: You see through them completely. Choose two: know their true intent, spot a lie they are telling, identify what frightens them, or gauge how far they will go before breaking.
+ HIT: You catch one thing but choose one: you are wrong about the rest; they notice you watching and become guarded; or your read is uncomfortable to voice aloud.
+ MISS: You misread them entirely and they know you were watching. They gain leverage over you - a secret, a favour owed, or simply the upper hand in what comes next.
+
+4) Ride Hard (Exploration +CON)
+When you push yourself or your horse through exhausting travel - long roads, rough terrain, adverse weather - roll+CON.
+ WIN: You arrive ahead of schedule, rested and ready for whatever awaits.
+ HIT: You arrive but choose one: your horse is spent and needs a day's rest; you are stiff and sore, moving clumsily until you sleep; or you arrive disheveled and conspicuous to anyone watching.
+ MISS: The road defeats you. You must stop where you are, and something finds you while stranded - bandits, weather, or worse.
+
+5) Formal Challenge (Social +CHA)
+When you formally challenge a foe - calling them out, demanding single combat, or invoking a code of honour before witnesses - roll+CHA.
+ WIN: They must respond to your challenge. Choose two: the terms favour you; onlookers respect your courage and back down from interfering; the duel begins on your terms with weapons of your choosing.
+ HIT: They accept but choose one: the terms favour them instead; they name a witness who will complicate matters after the fight; or the crowd wants blood you are not willing to spill, pressuring both of you.
+ MISS: They laugh, refuse, or have someone else fight in their place. You have exposed your intentions and lost face before everyone watching.
+
+6) Oathbound (Thematic +CON)
+When you fight in service to an active vow and refuse to retreat or surrender despite wounds, roll+CON.
+ WIN: You fight with supernatural resolve. Deal Harm 1 to your foe, ignore a wound for this exchange, and rally one ally who witnesses your stand.
+ HIT: You hold but the vow's weight shows - choose one: you take a wound you would otherwise dodge; you are locked in place until the fight ends; or the vow's cost becomes clear as a complication emerges related to what you vowed.
+ MISS: The vow breaks you before the enemy does. You falter, take Harm 2, and your commitment is tested publicly - everyone sees you struggle under the weight of your word.
+

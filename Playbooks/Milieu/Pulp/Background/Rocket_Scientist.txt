@@ -1,0 +1,41 @@
+[II] Pulp / Rocket Scientist | Heart: 3
+Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Vehicle) Kit(Technical)
+
+A pipe-smoking aero-engineer armed with thick spectacles, a trusty slide rule, and suspenders, combining high-level orbital mathematics with raw physical grit to blast through obstacles and usher in the space age. This character pursues bold scientific ambition through a mix of elegant calculation and crude force, where every triumph risks spectacular explosive failure.
+
+1) Slide Rule Savant (Exploration +INT)
+When you use your slide rule and scientific knowledge to solve a complex mechanical or structural problem, roll+INT.
+ WIN: Your calculations are flawless. You devise an elegant solution and gain a Clue about the system's weak point.
+ HIT: Your solution works but requires a trade-off - choose one: it needs rare volatile materials, takes significant time, or leaves a temporary structural flaw.
+ MISS: Your calculations are off. The problem escalates rapidly as a pressure valve bursts or a support beam groans under stress.
+
+2) Two-Fisted Engineer (Combat +STR)
+When you use brute force and physical ingenuity to build, repair, or bash a machine under heavy pressure, roll+STR.
+ WIN: Your work holds perfectly. You deal Harm 2 to the target or complete the repair cleanly.
+ HIT: Your repair holds but is unstable - choose one: it requires constant manual attention, takes glancing damage from heat and sparks, or burns through fuel rapidly.
+ MISS: Your creation fails catastrophically. An explosion deals Harm 1 to you and nearby allies as shrapnel flies.
+
+3) Pipe-Smoking Contemplation (Thematic +WIS)
+When you strike a match, puff your pipe, and take a moment to ponder a complex situation or mystery, roll+WIS.
+ WIN: You reach a critical insight. Gain a Clue about the hidden flaw, safest exit, or true source of power at play.
+ HIT: You gain useful information but at a cost - choose one: you waste precious time, draw nearby hostile attention, or burn through your last pipe tobacco.
+ MISS: Your contemplation leads you astray. You misinterpret the problem entirely and act on false assumptions.
+
+4) Rocket Propulsion Gambit (Risk +DEX)
+When you improvise a rocket-powered thruster, jet-pack, or booster to escape danger or reach an objective, roll+DEX.
+ WIN: Your rocket fires flawlessly. You achieve your objective with style and land in a position of advantage.
+ HIT: The rocket works but the flight is precarious - choose one: take Harm 1 from heat and exhaust, land off-target, or drop a piece of held gear.
+ MISS: The rocket engine malfunctions mid-flight. You crash into an obstacle and take Harm 2 as fuel ignites around you.
+
+5) Thrust Suppression Field (Recovery +CON)
+When you use a portable fire-extinguisher, blast-shield, or counter-thrust buffer to absorb an incoming explosion or physical impact, roll+CON.
+ WIN: You neutralise the blast completely. You and nearby allies take no Harm, and you are ready to act immediately after.
+ HIT: You absorb the worst of the impact but take the strain - choose one: take Harm 1, your blast gear shatters, or you get pinned beneath debris.
+ MISS: The buffer fails completely. The blast effect magnifies, dealing Harm 2 to everyone nearby including yourself.
+
+6) "Ignition in Three, Two, One..." (Narrative +INT)
+When you overload a rocket motor, fuel tank, or laboratory reactor to cause a massive controlled blast that clears an entire zone, roll+INT.
+ WIN: The detonation launches precisely as planned. Choose two: wipe out an enemy squad, blast open an escape route, or destroy a massive structural threat.
+ HIT: The launch succeeds but the blast radius is unpredictable - choose one: take Harm 1 diving for cover, trigger a secondary structural collapse, or destroy your own equipment.
+ MISS: The fuel ignites prematurely. You and your allies are blasted before the target is reached, taking Harm 2 as debris rains down.
+

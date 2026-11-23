@@ -1,0 +1,38 @@
+[I] Alternatives / The Halfling | Heart: 1
+Signature: Looks(Unassuming) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A pint-sized paradox of rural cowardice and spectacular luck who stumbles through danger like a startled rabbit with sticky fingers. You survive through snacks, whining, and the universal tendency of dangerous people to ignore what looks like a lost child complaining about missing supper. Your greatest weapon is being underestimated; your greatest vice is never leaving anything behind that you can carry. When you miss on any Halfling move, something fortunate happens by chance - a loose stone distracts your pursuer, your dropped coin clatters loudly enough to mask your escape, or the wind shifts at exactly the right moment.
+
+1) I Ain't Supposed to Be Here (Stealth +DEX)
+When you try to avoid danger by playing pathetic or hiding behind something small, roll+DEX.
+ WIN: They dismiss you entirely. You may steal something small or reposition without notice.
+ HIT: They ignore you but you're in the way - stay put and hope they leave, or move and risk being noticed.
+ MISS: They take pity on you by deciding to kill you first. Take Harm 1.
+
+2) Sling It and Pray (Combat +DEX)
+When you hurl a rock or sling a stone at something you'd rather not approach, roll+DEX.
+ WIN: Direct hit dealing Harm 2. Choose: they don't see where it came from, or you also break something delicate nearby.
+ HIT: It connects for Harm 1, but they definitely know your position now.
+ MISS: You miss and knock over something valuable nearby, drawing attention to yourself. Take Harm 1.
+
+3) Stumble Into Safety (Risk +CON)
+When you narrowly escape disaster through tripping, falling, or fumbling into cover, roll+CON.
+ WIN: You tumble to safety. Gain a Clue about your surroundings as you land.
+ HIT: You escape but drop something important or land somewhere equally dangerous - choose which.
+ MISS: You trip directly into the path of danger, taking Harm 1 and losing whatever you were carrying.
+
+4) Rural Charm (Social +CHA)
+When you try to talk your way out of combat with folksy nonsense or confused innocence, roll+CHA.
+ WIN: They lower their guard enough for you to bolt cleanly away.
+ HIT: They're confused but still angry, now pursuing you slowly - choose to keep talking or run.
+ MISS: They decide you'd make a good hostage. You're captured and taken somewhere inconvenient.
+
+5) Tidy Up First (Thematic +INT)
+When you pause mid-adventure to tidy up, mend something, or cook in life-or-death circumstances, roll+INT.
+ WIN: Your diligence reveals something useful - a hidden item, clue, or morale-boosting meal. Gain a Clue.
+ HIT: You get distracted - finish the task or notice approaching danger, but not both.
+ MISS: Your insistence on proper tidiness lands you directly in someone's crosshairs. Take Harm 1.
+
+6) Always Room for a Snack (Exploration)
+When you forage or rummage for food in hostile, barren circumstances, you find something edible and one small useful item nearby. If the place is truly empty, you find scraps that remind you of home, giving you comfort to press on.
+

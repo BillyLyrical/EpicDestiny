@@ -1,0 +1,42 @@
+[I] Fairy / Pixie | Heart: 2
+Caster: Level I: Illusion (Glamour)
+Signature: Looks(Eccentric, Exotic) Background(Outsider) Drive(Curiosity, Rebellion) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Subterfuge, Esoteric)
+
+A tiny fey spirit who disrupts order through invisibility, pranks, and chaotic alchemy to avoid boredom and capture. You steal shiny objects from the powerful, swap possessions with absurd substitutes, and brew potions from stolen dew and pollen. Your mischief creates complications everywhere you go - pranks escalate into real conflicts, your invisibility fails at critical moments, and mortals sometimes recognise your value as a curiosity worth jarring up. Yet beneath the glittering chaos lies genuine fey cunning; you understand how to exploit fear, confusion, and the gap between appearance and reality.
+
+1) Now You See Me (Stealth +DEX)
+When you vanish into thin air to hide or eavesdrop, roll+DEX.
+ WIN: You are completely invisible for the duration of the scene. Move silently and pass through small gaps. However, you leave a faint trail of shimmering dust that can be tracked by those with WIS 3+ or magical means.
+ HIT: You are invisible until you make a loud noise, move faster than a walk, or interact with an object larger than your hand.
+ MISS: You fail to vanish and instead turn neon pink for the next minute; everyone knows exactly where you are.
+
+2) Switcheroo (Thematic +CHA)
+When you swap a mortal's item with something absurd from your hoard, roll+CHA.
+ WIN: The swap is seamless. The target does not notice until they try to use the item, at which point they are confused for one turn and you may move away unseen.
+ HIT: You successfully swap the items, but the target notices immediately. They will chase you or call for help.
+ MISS: You accidentally swap your own clothing or a vital tool with the target's item. You are now wearing their boots and hat while they have yours.
+
+3) Shrinking Brew (Crafting +WIS)
+When you consume or splash a potion brewed from stolen dew and pollen, roll+WIS.
+ WIN: The target shrinks to one inch tall for one scene; they struggle with ordinary objects and cannot effectively attack larger foes.
+ HIT: The target shrinks to six inches tall for one scene; they are slowed and weakened but still functional.
+ MISS: You accidentally drink the brew yourself; you shrink to one inch for an hour, becoming vulnerable to drafts and small predators.
+
+4) Invisible Sting (Combat +INT)
+When you attack while invisible or hidden, roll+INT.
+ WIN: Deal Harm 2 with your needle-sword; the target is Confused for one turn and cannot take a focused action. You remain hidden.
+ HIT: Deal Harm 1; your invisibility breaks and you are visible until the end of your next turn.
+ MISS: You miss the attack and stumble, knocking over a nearby object that makes a loud noise. All nearby creatures are alerted to your position.
+
+5) Laughter in the Canopy (Narrative +DEX)
+When you use your voice to mimic sounds or create illusions of laughter from multiple directions, roll+DEX.
+ WIN: You convince an NPC that they are being mocked by a group of invisible spirits. They flee in terror or become obsessively focused on finding the source, ignoring other threats for one scene.
+ HIT: The NPC is distracted and unsettled but realises it's a trick. They will be cautious and suspicious for the next hour.
+ MISS: Your mimicry fails miserably; you sound like a coughing toad. The NPC becomes annoyed or aggressive toward the nearest visible creature, likely another PC.
+
+6) Sparkle-Flash (Magic +CHA)
+When you release a burst of concentrated fairy light, roll+CHA.
+ WIN: All targets within ten feet are Blinded for one turn. You may move up to your full speed during this time without triggering reactions.
+ HIT: One target is Blinded for one turn. The flash is bright enough that others see it and know the general direction of the source.
+ MISS: The light fizzles out with a pathetic pop. You are revealed to be holding a handful of damp glitter; you gain no benefit and are now easily spotted.
+

@@ -1,0 +1,38 @@
+[I] Alternatives / Bard as Fighter | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Combat)
+
+A dashing swashbuckler who treats every battlefield like a stage and every kill like a standing ovation. Velvet coat over steel, rapier at hip, stormcloud curls framing grinning scars - this performer craves glory above survival, turning combat into spectacle where wit and style triumph over brute force. They fear being unimpressive more than death itself, and will risk everything for the perfect flourish that makes witnesses gasp.
+
+1) Flourish and Feint (COMBAT +DEX)
+When you open a fight with a dazzling display of blade and bravado, roll+DEX.
+ WIN: Deal Harm 2. Choose one: they hesitate before striking back; their guard is broken so your next attack deals Harm 3; or an ally sees the opening and gains the advantage against another foe.
+ HIT: Deal Harm 1, but your flourish leaves you exposed - their next attack against you deals Harm 3.
+ MISS: Your showboating backfires. They exploit your vanity, dealing Harm 2 to you as you recover your footing.
+
+2) Parry and Riposte (COMBAT +STR)
+When you deflect a blow and counterstrike in the same motion, roll+STR.
+ WIN: Deal Harm 2 and choose one: disarm them; drive them back into their allies; or wound their pride so badly they falter before striking again.
+ HIT: You strike back but overcommit - deal Harm 1 to them, but you are off-balance until your next turn.
+ MISS: Your timing is off. They land their blow for Harm 2 while your riposte whistles through empty air.
+
+3) Cut and Banter (SOCIAL +CHA)
+When you trade barbs with an opponent mid-fight, keeping them talking while you work, roll+CHA.
+ WIN: They are distracted. Choose one: your next attack against them ignores their armour; they reveal a weakness - ask the GM one question about them; or they hesitate long enough for you to reposition safely.
+ HIT: They engage but are not fooled - they fight back while talking and now know your style, gaining the advantage on their next attack.
+ MISS: Your words cut deeper than intended. You have genuinely offended someone who was about to help, or your opponent reads you completely and gains the advantage against you.
+
+4) Duelist's Gambit (NARRATIVE)
+When you have drawn an enemy's fire in combat, you can taunt them into single combat, separating them from their allies. They must focus solely on you until one of you falls or retreats. If they refuse your challenge, they suffer the humiliation and fight at a disadvantage against everyone else present.
+
+5) Stage Dive (RISK +DEX)
+When you leap, tumble, swing, or cartwheel away from danger with theatrical flair, roll+DEX.
+ WIN: You escape harm and reposition dramatically. Describe your stunt. If an ally is nearby, they can follow you to safety without rolling.
+ HIT: You escape but choose one: leave something behind (weapon, dignity, useful item); draw unwanted attention from a greater threat; or end up in a worse position than you started.
+ MISS: The landing does not stick. You are on the ground exposed, taking Harm 2 as your opponents close in unimpressed.
+
+6) Command the Spotlight (NARRATIVE +INT)
+When you perform a bold act in combat that seizes everyone's attention, roll+INT.
+ WIN: For this exchange, you direct the flow of fighting - choose which two opponents engage each other and where they stand. The GM must honour your staging.
+ HIT: You shift focus but the GM chooses one element you missed - an ally is out of position or reinforcements arrive to complicate things.
+ MISS: Your grand design collapses. The enemy seizes initiative, turning your performance into mockery as they gain the advantage against all of you.
+

@@ -1,0 +1,39 @@
+[II] The Magician | Heart: 2
+Caster: Level II: Arcane (Evocation, Transmutation)
+Signature: Looks(Striking) Background(Academic) Drive(Ambition) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Magician bridges spirit and matter through sheer force of will, turning raw potential into deliberate reality. You hold all four tools of creation - cup, sword, wand, coin - and know that every miracle demands its price. Your power lies not in what you can do but in your refusal to accept the world as given; where others see limits, you see materials waiting to be shaped. Yet each working costs something: a drop of blood, a memory, a piece of your future self. You walk between creation and destruction, always reaching for the next greater transformation while paying the accumulating debt.
+
+1) Sleight of Hand (Stealth +DEX)
+When you manipulate an object without anyone noticing, roll+DEX.
+ WIN: The object is yours; choose 2: no one suspects you, you plant something else in its place, you learn its secret purpose.
+ HIT: You take it but it is noticed; choose 1: the owner marks you, you only get part of what you wanted, the object activates when you touch it.
+ MISS: You are caught mid-theft and must drop everything to escape.
+
+2) Name the Element (Magic +INT)
+When you identify the dominant magical energy in a place or creature, roll+INT.
+ WIN: You read the currents perfectly; choose 2: you know how to harness it, you know how to disrupt it, you sense who last channeled it.
+ HIT: You get a partial reading; choose 1: the element resists you, the reading is contaminated, the energy reacts to your attention.
+ MISS: The element lashes out at your intrusion, inflicting Harm 1.
+
+3) Focus the Will (Narrative)
+When you take a moment to center yourself before a decisive action, declare one aspect of the situation with absolute clarity. The GM must honour this declaration as fact for the duration of the scene. You can use this once per session.
+
+4) Binding Word (Social +CHA)
+When you speak with the weight of absolute authority, roll+CHA.
+ WIN: They obey; choose 2: they do exactly as you command, they owe you for the compliance, they cannot tell anyone you forced them.
+ HIT: They resist but bend; choose 1: they comply but resent it, they delay their obedience, they obey the letter but not the spirit.
+ MISS: Your authority is challenged openly and you lose face before everyone present.
+
+5) As Above So Below (Magic +INT)
+When you mirror a natural event to produce a magical effect, roll+INT.
+ WIN: The reflection is flawless; choose 2: the effect exceeds your intention, you leave no trace of magic, you understand the principle behind it.
+ HIT: The effect works but is imperfect; choose 1: it is unstable, it draws attention from the other side, it costs more than expected.
+ MISS: The mirror cracks and the effect rebounds on you, inflicting Harm 1.
+
+6) The Quickening (Risk +CON)
+When you drain life force from a living thing to empower yourself, roll+CON.
+ WIN: The power floods through you; choose 2: you gain a temporary ability, your next action succeeds automatically, the source is permanently weakened.
+ HIT: You gain partial power; choose 1: the source fights back, the power is contaminated with memory, you cannot stop the drain.
+ MISS: The stolen life turns on you and withers within you, inflicting Harm 2.
+

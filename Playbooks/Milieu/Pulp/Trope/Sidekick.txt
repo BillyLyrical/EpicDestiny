@@ -1,0 +1,38 @@
+[I] Pulp / Sidekick | Heart: 3
+Signature: Looks(Unassuming) Background(Trade) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical,Medical)
+
+The sensible, sharp-witted companion who holds the entire crew together with common sense, quick thinking, and an endless supply of practical solutions. While action heroes jump out of planes without parachutes, you're the one who checked the landing site, packed the first-aid kit, and knows how to hotwire the escape truck when everything goes up in flames. You get no glory but everyone would be dead without you - a fact you remind them of constantly, usually while patching their wounds or fixing what they broke.
+
+1) Look Out! (Exploration +DEX)
+When an ally is about to step into hidden danger - a trap, ambush, or falling debris - roll+DEX.
+ WIN: You shove them clear or trip the mechanism early. They take no Harm and both of you land in cover. Gain 1 Clue about the threat's source.
+ HIT: You save them but take the brunt yourself. Choose 1: take Harm 2, drop your primary tool, or get pinned under rubble.
+ MISS: Your warning comes too late. Both you and your ally are caught - take Harm 3 each as debris crashes down around you.
+
+2) Field Repairs & First Aid (Recovery +INT)
+When you patch up a wounded ally or fix damaged gear on the fly, roll+INT.
+ WIN: Your quick work does the trick. Restore 1 Heart to your ally or repair the broken item completely. They gain an opening for their next action.
+ HIT: You fix it but it's jury-rigged. Choose 1: the repair breaks after one use, or you consume your last spare parts and have nothing left.
+ MISS: Your attempt makes things worse - a spark ignites fuel or the wound reopens. Take Harm 1 from shrapnel or blood loss as chaos erupts.
+
+3) I Thought Ahead (Thematic)
+When you have at least 1 Clue and face an unexpected obstacle, spend 1 Clue to declare that you brought exactly what's needed from your satchel - a tool, spare part, or mundane item. The GM tells you how it solves the immediate problem but also one drawback: noisy, single-use, heavy, or attracts attention.
+
+4) Grounded Logic (Social +CHA)
+When you point out the obvious danger in a reckless plan or try to talk down an escalating fight, roll+CHA.
+ WIN: Common sense prevails. Choose 1: an ally gains an opening by taking your advice, or an enemy hesitates as they realise their tactical error.
+ HIT: They hear you but pressure is too high. Choose 1: they agree to a slightly less crazy plan, or you must execute the risky part yourself.
+ MISS: Your lecture is ignored and the reckless action triggers immediate catastrophe - take Harm 2 from the blast or collapse as everyone scrambles for cover.
+
+5) Slip Away (Stealth +DEX)
+When chaos erupts and heavy weapons open fire, roll+DEX to blend into the background.
+ WIN: Enemies ignore you entirely, focusing on bigger threats. You can reposition freely without drawing fire. Gain 1 Clue about enemy positions or weaknesses.
+ HIT: You dodge the worst of it but get separated. Choose 1: cut off on the far side of the room, or drop a valuable item in your rush to hide.
+ MISS: You trip over your own gear in plain sight. An enemy spots you and opens fire - take Harm 3 as bullets whiz past your head.
+
+6) Monkey Wrench in the Works (Risk +STR)
+When you sabotage an enemy machine, engine, or weapon platform, roll+STR.
+ WIN: You disable it smoothly. Choose 1: create a massive noisy distraction, shut down their defences, or cause it to explode on their own line for Harm 4 to nearby enemies.
+ HIT: You sabotage it but get caught in the aftermath. Choose 1: take Harm 2 from blast and scalds, or get trapped inside the control room as alarms blare.
+ MISS: You cut the wrong wire or hit the wrong valve. The machine accelerates its deadly function - everyone nearby takes Harm 3 as gears grind and metal tears apart.
+

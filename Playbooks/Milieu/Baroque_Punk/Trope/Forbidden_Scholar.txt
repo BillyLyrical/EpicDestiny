@@ -1,0 +1,41 @@
+[III] Baroque Punk / Forbidden Scholar | Heart: 2
+Signature: Looks(Ragged) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Scholarly)
+
+You were an assistant in a scriptorium that burned. Your mentors died protecting forbidden gnostic texts, and before they perished they inscribed the heresy directly onto your mind. Now you carry living knowledge that breaks bodies but reveals truths no Inquisitor can suppress. Your seizures are not illness - they are revelation. Your insomnia is not weakness - it is vigilance against the forces that would unmake what you know. You trade your physical wellbeing for absolute truth, and your chosen family depends on both.
+
+1) Agonising Revelation (Risk +CON)
+When trauma or sensory overload triggers an epileptic seizure, roll+CON.
+ WIN: You collapse convulsing but speak one absolute truth about the scene, enemy, or mechanism. Your companions learn it fully and accurately.
+ HIT: The truth comes through your convulsions, but you suffer Harm 1 from biting your tongue or striking the floor.
+ MISS: The seizure overwhelms you; you babble incoherently while an enemy strikes you for Harm 2.
+
+2) Read the Geometry (Exploration +INT)
+When you examine a Da Vincian war-machine, fortification, or complex mechanism for its underlying blueprint, roll+INT.
+ WIN: You perceive the mathematical structure and identify two critical flaws or hidden passages. Your companions gain two Clues about vulnerabilities.
+ HIT: You spot one flaw clearly but the mental calculation gives you a splitting headache; take Harm 1.
+ MISS: The geometry overwhelms your mind with terrifying patterns; you see nothing useful and suffer Harm 1 from the strain.
+
+3) Contract Deciphering (Social +CHA)
+When you study an NPC for signs of demonic, financial, or Inquisitorial binding, roll+CHA.
+ WIN: The hidden lines of ownership become clear. You learn their master's name, the contract's terms, and one exploitable loophole.
+ HIT: You discern the binding but the target senses your scrying and regards you as a threat from now on.
+ MISS: You mistake an illusion or fake debt for a real contract, walking into a social trap that costs your party leverage with them.
+
+4) Scriptorium Ward (Stealth +INT)
+When you draw gnostic ciphers on doors, walls, or floorboards to hide a location, roll+INT.
+ WIN: The ward conceals the area completely. Inquisitorial scouts, demons, and guards pass by without noticing the entrance or occupants.
+ HIT: The ward holds but drawing it consumes your last gall-ink vial and cuts your fingers; you take Harm 1.
+ MISS: The cipher misfires, glowing faintly and drawing pursuers directly to your position within minutes.
+
+5) Structural Flaw Strike (Combat +DEX)
+When you strike a war-machine, heavy armour, or fortified position precisely at its geometric stress point, roll+DEX.
+ WIN: Your blow delivers catastrophic failure to the mechanism. Deal Harm 4 and disable it entirely or breach the wall.
+ HIT: You strike the vulnerability but shattered metal recoils violently; deal Harm 2 and take Harm 1 yourself.
+ MISS: You miss the stress point, jamming your weapon against unyielding metal while an enemy strikes you for Harm 2.
+
+6) The Unwritten Archive (Narrative +WIS)
+When you convert a hidden vault, monastic ruin, or secret cellar into a permanent archive for your chosen family, roll+WIS.
+ WIN: You establish an untouchable repository of knowledge. Inquisitorial scrying cannot detect it, and trauma heals twice as fast within its walls.
+ HIT: The archive is established but protecting its forbidden contents requires one companion to remain stationed there constantly.
+ MISS: Creating the archive triggers a dormant Inquisitorial ward; high purgers learn of your sanctuary's location within days.
+

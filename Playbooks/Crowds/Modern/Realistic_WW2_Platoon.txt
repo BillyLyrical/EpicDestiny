@@ -1,0 +1,39 @@
+[II] Realistic WW2 Platoon | Heart: 4 | Size/Cohesion: Solid Platoon / Disciplined Ranks
+Signature: Looks(Ragged) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+A hardened infantry platoon and its sergeant operating as a disciplined military unit through suppression, flanking, field triage, and chain of command. Because they rely on ammunition, supply lines, and rigid formation rather than lone-wolf stealth or wild improvisation, cut supplies, artillery, and broken command quickly turn hard-won ground into a meat grinder.
+
+1) Rifle Volley (Combat +DEX)
+When you engage targets with disciplined rifle fire and aimed bursts to drop threats, roll+DEX.
+ WIN: Your volleys strike clean; inflict Harm 2 and eliminate a key threat or spotter.
+ HIT: You hit home, but choose 1: suffer Harm 1 from return fire, or your Size thins as ammo runs low.
+ MISS: Your fire draws heavy return; your Cohesion drops to Fractious and you suffer Harm 2.
+
+2) Suppressive Fire (Combat +CON)
+When you lay down heavy machine gun and mortar fire to pin enemies behind cover, roll+CON.
+ WIN: Enemies keep their heads down; open a clear lane for allies and gain a Clue on their layout.
+ HIT: They stay pinned, but choose 1: suffer Harm 1 from a jammed or overheated gun, or your Size thins.
+ MISS: The suppression falters; your Cohesion drops to Fractious and enemies surge forward into a clear position.
+
+3) Fire and Flank (Risk +INT)
+When you pin an enemy front while a manoeuvre element slips around to hit their flank, roll+INT.
+ WIN: You catch them off balance; inflict Harm 2 and force them to abandon cover or yield ground.
+ HIT: The flank bites, but choose 1: suffer Harm 1 under crossfire, or leave the flanking squad exposed.
+ MISS: Your elements get split and pinned; your Cohesion drops to Fractious and you suffer Harm 2.
+
+4) Recon by Fire (Exploration +WIS)
+When you probe suspicious treelines, ruins, or hedgerows with bursts and flares to flush out hidden foes, roll+WIS.
+ WIN: You force their hand; gain a Clue on enemy strength and positions before they strike.
+ HIT: You flush them out, but choose 1: suffer Harm 1 from an ambush, or give away your own position.
+ MISS: You walk into a killing ground; your Cohesion drops to Fractious and you suffer Harm 2.
+
+5) Chain of Command (Social +CHA)
+When you rally shaken riflemen, pass clear orders, and steady the line under fire, roll+CHA.
+ WIN: Order snaps back into place; your Cohesion rises to Disciplined Ranks and allies gain a clear opening.
+ HIT: The line holds, but choose 1: orders get garbled and delay action, or a rank questions command.
+ MISS: Command frays under pressure; your Cohesion drops to Fractious and you suffer Harm 1.
+
+6) Field Triage and Dig-In (Recovery)
+When you pull wounded men under cover, patch casualties, and throw up foxholes or sandbags before the next push, clear Harm 1 and set a fortified position, though your Cohesion drops to Fractious if you leave gear or stragglers behind.
+
+

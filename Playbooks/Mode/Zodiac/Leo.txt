@@ -1,0 +1,38 @@
+[I] Metaphysical / Leo | Heart: 3
+Signature: Looks(Imposing) Background(Rural,Trade) Drive(Ambition) Weapon(Improvised,Light) Armour(None) Mobility(Foot) Kit(Survival)
+
+A radiant sovereign who commands every room through sheer presence, inspiring fierce loyalty while crushing rivals with golden fury. Beneath the polished charisma lies a genuine need to be seen as great - and a quiet terror that someone might look past the performance to find the ordinary person underneath. Your generosity creates networks of debtors; your pride makes you impossible to ignore but vulnerable to exposure when things go wrong.
+
+1) Command The Room (Social +CHA)
+When you assert authority or claim dominance over someone in an uncertain situation, roll+CHA.
+ WIN: They yield completely and follow your lead. You gain a Clue about their true intentions or deepest fear.
+ HIT: They obey but the GM chooses one: they resent you openly, they comply while plotting against you, or they reveal an embarrassing truth about themselves in submission.
+ MISS: They reject your claim and expose a genuine weakness in your position that others notice.
+
+2) Golden Generosity (Narrative +WIS)
+When you give something valuable - wealth, knowledge, protection, or opportunity - to someone who needs it, expecting loyalty in return, roll+WIS.
+ WIN: They become genuinely loyal and owe you a debt they will honour. You gain a Clue about how best to use their gratitude later.
+ HIT: They accept but the GM chooses one: they expect more from you going forward, they tell others what you gave them publicly, or they feel diminished by receiving charity.
+ MISS: Your generosity backfires - they take advantage of it, reject it as patronising, or your gift carries an unexpected cost to you.
+
+3) Brave Performance (Performance +DEX)
+When you perform a daring feat in front of others to demonstrate courage and skill, roll+DEX.
+ WIN: You dazzle everyone present. Choose one: they trust your leadership completely, they overlook a flaw or mistake you have made, or they become eager to follow you into danger.
+ HIT: You impress them but the GM chooses one: you expose yourself to a new threat in doing so, someone envies your success and plots against you, or you overextend yourself physically (take Harm 1).
+ MISS: Your performance falters publicly. The crowd's reaction reveals something uncomfortable about how they truly view you.
+
+4) Pride's Edge (Thematic +CON)
+When you refuse to back down despite insult, injury, or pressure that would make most people yield, roll+CON.
+ WIN: Your unyielding stance forces respect and your position is secured. You gain a Clue about what truly matters to the person pressuring you.
+ HIT: You hold firm but the GM chooses one: your pride wounds someone trying to help, you attract unwanted attention from a more powerful figure, or you miss an opportunity because you focus on maintaining dignity.
+ MISS: Your refusal becomes stubbornness that actively harms your position. Someone calls you out on it and others agree.
+
+5) Fiery Retribution (Risk +STR)
+When you respond to betrayal, insult, or threat with dramatic overwhelming force meant to make an example, roll+STR.
+ WIN: Your response crushes the immediate problem and warns all who watch. Choose one: enemies hesitate before challenging you again, allies feel secure in your protection, or you create an opening for decisive advantage.
+ HIT: You achieve your goal but the GM chooses one: your force was excessive and damaged something valuable, you have made a powerful enemy of someone who witnessed it, or the destruction draws unwanted attention from authorities.
+ MISS: Your retribution spirals out of control - it fails to stop the threat and instead creates a worse situation that you must now deal with.
+
+6) Radiant Presence (Permission)
+When you enter any situation, people notice you immediately. You may declare that your arrival shifts attention toward you and away from someone or something else present. This happens automatically without rolling. However, when you are the focus of everyone's attention, you take Harm 1 if anyone attacks by surprise.
+

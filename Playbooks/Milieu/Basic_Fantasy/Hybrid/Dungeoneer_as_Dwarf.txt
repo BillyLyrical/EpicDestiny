@@ -1,0 +1,38 @@
+[I] Alternatives / Dungeoneer as Dwarf | Heart: 4
+Signature: Looks(Ragged) Background(Trade) Drive(Mastery) Weapon(Heavy) Armour(Light) Kit(Technical)
+
+A surface-dweller who has earned what dwarves are born with - the knowledge of stone, the patience for darkness, and the skill to break or build whatever lies beneath. You carry your expertise in canvas kits and iron tools rather than bloodline, proving yourself through every careful measurement and controlled collapse. Where others see only rock, you see structure, weakness, and path.
+
+1) Mason's Eye (Exploration +WIS)
+When you inspect ancient subterranean stonework for structural secrets, roll+WIS.
+ WIN: Ask the GM two questions about the construction and gain a Clue.
+ HIT: Ask one question, but your chisel tests leave obvious dust trails behind you.
+ MISS: You miss a critical flaw - the floor gives way beneath you, dealing Harm 1.
+
+2) Sapper's Kit (Thematic)
+When you need an excavation tool, surveying device, or climbing aid that fits your kit, you have it. Pull out chisels, wedges, plumb lines, measuring chains, and similar mundane gear without rolling. If you reach for something exotic or magical, roll+WIS to see if you brought the right thing - on a 7+ you have it, on a miss you must improvise with what's in your pack.
+
+3) Leverage Warfare (Combat +STR)
+When you swing heavy sapper tools at armoured foes in close quarters, roll+STR.
+ WIN: Deal Harm 2 and choose one: pry away armour reducing their protection by 1, knock them sprawling, or wedge their weapon against the wall.
+ HIT: Deal Harm 1, but your tool buries itself deep - spend a moment hauling it free before acting again.
+ MISS: You overextend and crash into stone yourself, taking Harm 1.
+
+4) Cavern Respirator (Risk +CON)
+When you strap on filters to face toxic gas or spores, roll+CON.
+ WIN: You breathe easy through the hazard for as long as needed. Gain a Clue about what's producing it.
+ HIT: You survive but the filter clogs - take Harm 1 from choking and must find fresh air soon.
+ MISS: The wrong filter. Take Harm 2 and your vision swims with toxic haze.
+
+5) Counterweight Jam (Crafting +DEX)
+When you disarm heavy stone traps using crowbars and shims, roll+DEX.
+ WIN: You safely disable the mechanism entirely and salvage useful scrap metal. Gain a Clue about who set it up.
+ HIT: The trap is neutralised but permanently locks the passage shut behind you.
+ MISS: The mechanism triggers - falling stone deals Harm 2 to whoever's in the way.
+
+6) Dead Reckoning (Exploration +INT)
+When you consult your instruments to find your way underground, roll+INT.
+ WIN: You know your exact depth and which direction leads to the nearest exit. Gain a Clue about what lies between you and it.
+ HIT: You determine your position but realise the path to surface cuts through monster territory or unstable ground.
+ MISS: Your calculations are wrong - you lead everyone deeper, not out. The air grows colder as you realise it.
+

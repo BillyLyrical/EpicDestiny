@@ -1,0 +1,46 @@
+[III] Basic Fantasy / Archmage | Heart: 3
+Caster: V: Arcane, Elemental
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Scholarly, Esoteric)
+
+A master of ancient high magic commanding an isolated wizard's tower with deep subterranean dungeons. You research realm-altering spells, craft powerful arcane items, and direct a staff of apprentices and guards. Your isolation grants you time for dangerous experiments but leaves you dependent on others for physical tasks and worldly affairs.
+
+1) Arcane Evocation (Magic +INT)
+When you unleash raw arcane fire, lightning, or force at an enemy horde or fortification, roll+INT.
+ WIN: The spell strikes true with massive destruction. You gain a Clue about the target's weak points for future assaults.
+ HIT: The spell blasts the target but choose 1: it drains your stamina (Harm 1 to you), arcane backblast injures nearby allies (they take Harm 1), or it consumes rare reagents from your lab.
+ MISS: The spell fizzles and violently backfires. You take Harm 2 and the GM describes how the magic twists against you.
+
+2) Tower Ward & Sanctum (Recovery +CON)
+When you retreat to your isolated tower to rest, conduct research, and tend your subterranean dungeons, roll+CON.
+ WIN: You restore spellbooks, replenish alchemical supplies, and all allies inside recover fully. Gain a Clue about an approaching threat or opportunity.
+ HIT: You rest and recover but choose 1: an alchemical experiment goes awry in the lower dungeons, an apprentice misreads a warding scroll, or an arcane pulse draws wandering monsters to your tower.
+ MISS: The tower's outer wards break and a subterranean threat breaches the basement. Everyone inside takes Harm 1 as chaos erupts.
+
+3) Scribe High Scroll & Item (Crafting +INT)
+When you spend time in your laboratory crafting a magic item or scribing a high-level scroll, roll+INT.
+ WIN: The creation is completed perfectly and ready for immediate use. You gain a Clue about its hidden potential.
+ HIT: The item is created but choose 1: it requires a rare component found only in deep dungeons, it possesses an unpredictable minor side effect, or it costs double the intended materials.
+ MISS: The magical creation explodes or turns hostile. It deals Harm 2 to you and is destroyed unless someone takes action to contain it.
+
+4) Apprentice Mandate (Social +CHA)
+When you order your wizard apprentices, alchemical assistants, or tower guards to perform a task, roll+CHA.
+ WIN: They execute your order swiftly and efficiently. You gain a Clue about their capabilities for future assignments.
+ HIT: They carry out the task but choose 1: they ruin an expensive reagent set, they require your direct supervision going forward, or they inadvertently spark a rumour among local townsfolk.
+ MISS: An apprentice bungles the ritual or suffers a dangerous alchemical accident. They take Harm 2 and the task fails entirely.
+
+5) Cataclysmic Spellweave (Magic +WIS)
+When you unleash a realm-shattering high ritual to alter weather, annihilate army formations, or tear open planar gateways, roll+WIS. Requires Arcane Evocation.
+ WIN: The grand spell weaves into reality with overwhelming force, achieving your desired effect across the region. You gain a Clue about the magical fabric's response.
+ HIT: The spell succeeds but choose 1: it tears a rift in local space, your arcane tower suffers structural damage, or you are rendered magically exhausted (Harm 2 to you).
+ MISS: Arcane backlash unleashes uncontrolled magical chaos upon the surrounding region. You take Harm 3 and the GM describes the unintended catastrophe.
+
+6) Subterranean Scrying (Exploration +WIS)
+When you gaze into a crystal orb or magical mirror to observe distant hexes, subterranean dungeons, or hidden foes, roll+WIS.
+ WIN: You view the target clearly and learn two critical secrets or tactical layout details. Gain a Clue about their intentions.
+ HIT: You see the target but choose 1: a rival archmage notices your scrying eye, the vision is obscured by magical fog, or viewing the truth strains your mind (Harm 1 to you).
+ MISS: The scrying device projects a terrifying illusion or grants a false vision designed to trap you. You take Harm 1 and act on incorrect information.
+
+Death Move: When you die, choose one plausible option: Final Spellburst - as your mortal form perishes, your soul unleashes an enormous arcane explosion that annihilates all nearby foes and seals the surrounding dungeon floor permanently; allies who survive are shielded by an invulnerable force dome. Or Arcane Phylactery - upon your death, your spirit retracts into a hidden crystal soul-stone within your tower's deepest vault; one PC may retrieve this stone and while held it grants them access to your spell repertoire but they must bring it to your sanctuary to prepare your resurrection.
+
+Apotheosis Move: When you master all arcane domains, map all subterranean dungeons beneath your tower, and scribe the grand spellbook of the realm, choose one plausible option: Tower of Astral Dominance - you transcend mortal wizardry, lifting your stone tower into the sky as a floating citadel of pure magic; you become an immortal Archmage of the Realm who watches over the continent, granting allies access to planar travel and absolute sanctuary. Or Avatar of Pure Arcana - you dissolve your physical body into pure magical energy, becoming an eternal entity of wizardry whose subterranean dungeons transform into a legendary planar nexus; you leave the mortal world to walk the outer planes, leaving behind a legacy of spellbooks and artefacts that shape the magic of the world forever.
+

@@ -1,0 +1,44 @@
+[I] High Fantasy / Arcane Wizard | Heart: 2
+Caster: IV: Arcane (Evocation, Abjuration)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A studious arcane scholar who bends reality through disciplined study and ancient grimoires. You approach magic analytically, preparing carefully but forced to improvise when danger strikes. Your spells carry weight and consequence - every incantation costs something, whether attention, components, or your own stamina. You protect those less versed in the arcane while secretly fearing what you might unleash through overreach.
+
+1) Arcane Missile (Magic +INT)
+When you weave energy from your grimoire to strike a distant target, roll+INT.
+ WIN: Deal Harm 2 and gain a Clue about the target's magical nature.
+ HIT: Deal Harm 1; choose one: enemy archers spot you, your focus overheats (lose next turn), or you consume a vital component.
+ MISS: The spell fizzles and backfires - take Harm 1 from arcane feedback.
+
+2) Protective Ward (Combat +WIS)
+When you project a defensive shield of force to protect yourself or an adjacent companion, roll+WIS.
+ WIN: Absorb the incoming attack completely; no harm to either party.
+ HIT: Absorb most of it; choose one: ward shatters and knocks you back 1 space, suffer Harm 1 from energy bleed, or your shield arm goes numb (lose next action).
+ MISS: The ward buckles instantly - take Harm 2 as the full force strikes through.
+
+3) Arcane Analysis (Exploration +INT)
+When you examine an enchanted object, magical aura, or ritual site, roll+INT.
+ WIN: Ask the GM two questions from this list and gain a Clue about how to exploit your findings.
+ HIT: Ask one question; the study reveals a disturbing truth or triggers a minor arcane pulse that alerts nearby creatures.
+ MISS: You misinterpret the magical flow - take Harm 1 from a dormant curse you disturbed.
+
+Questions: What domain created this? How do I suppress or activate it safely? What hidden cost lies here? Who made this and why? What is its true purpose?
+
+4) Kinetic Deflection (Risk +CON)
+When you push your physical stamina to absorb or redirect an environmental hazard or explosive spell blast, roll+CON.
+ WIN: Ground the force harmlessly; gain a Clue about the source of the magic.
+ HIT: Survive but choose one: concentration breaks (lose next turn), lose footing and fall prone, or clothes/gear catch fire (take Harm 1).
+ MISS: The force overwhelms you - take Harm 3 as it crushes your fortitude.
+
+5) Glyphic Binding (Crafting +DEX)
+When you rapidly trace a magical warding rune onto a surface, roll+DEX.
+ WIN: The rune activates cleanly; choose one: detonate for Harm 2 to all in area, or immobilise the first creature that touches it until broken free.
+ HIT: Rune is set but takes longer than expected OR leaves a visible glowing mark that draws attention.
+ MISS: The rune misfires during inscription - take Harm 1 from arcane backlash and the surface is ruined for future runes.
+
+6) Voice of Command (Social +CHA)
+When you infuse your speech with subtle glamour to compel or overawe an observer, roll+CHA.
+ WIN: The target obeys a single direct command without question.
+ HIT: Target hesitates and complies briefly; choose one: they realise magic was used once it fades, demand immediate recompense, or a nearby onlooker notices the enchantment.
+ MISS: Target perceives the intrusion and becomes hostile - take Harm 1 from their angry reaction.
+

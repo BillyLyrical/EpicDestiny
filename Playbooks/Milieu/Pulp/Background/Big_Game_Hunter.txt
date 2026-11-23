@@ -1,0 +1,41 @@
+[I] Pulp / Big Game Hunter | Heart: 3
+Signature: Looks(Imposing) Background(Outsider) Drive(Ambition) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A rugged explorer and dead-eye marksman who stalks the world's most dangerous beasts and men through unforgiving terrain. Patient in preparation, sudden in violence, this hunter sees every encounter as a test of nerve and skill against nature itself - or what passes for it among civilised society's enemies. They move with deliberate economy, wasting nothing: words, motion, or ammunition.
+
+1) Dead-Eye Shot (Combat +DEX)
+When you take careful aim from a prepared position and fire your heavy rifle at a distant target, roll+DEX.
+ WIN: Your shot finds its mark with devastating precision. Deal Harm 3 to the target and choose one: pin them in place, sever their weapon or limb, or knock them out of cover entirely.
+ HIT: You hit but reveal yourself. Deal Harm 2, then choose one: relocate immediately under fire, take return fire for Harm 1, or your rifle jams requiring a moment to clear.
+ MISS: Your shot misses and ricochets loudly. All nearby enemies now know exactly where you are and focus their attention on your position.
+
+2) Read the Tracks (Exploration +WIS)
+When you study footprints, disturbed earth, or environmental signs to follow a trail, roll+WIS.
+ WIN: You read the trail perfectly. Gain two Clues about what you're tracking - its direction, speed, injuries, or destination.
+ HIT: You find the trail but it leads somewhere unpleasant. Gain one Clue and choose one complication: the tracks lead into an ambush point, terrain slows your party significantly, or weather obscures finer details ahead.
+ MISS: You misread the signs entirely. Your party follows a false trail that ends at a dead end or environmental hazard like a sinkhole or predator's lair.
+
+3) Lay the Snare (Stealth)
+When you have time to prepare a mechanical trap, tripwire, or deadfall in advance, choose its purpose:
+- Damage: The first creature to trigger it takes Harm 2 but can potentially escape if strong enough.
+- Immobilise: The target is caught fast and cannot move until freed, taking no initial harm.
+- Alert: The trap makes loud noise when triggered, warning you of approaching targets but also revealing their presence.
+
+4) Apex Predator (Combat +STR)
+When you close with a beast or savage foe using a machete or hunting knife in brutal hand-to-hand combat, roll+STR.
+ WIN: You overpower them completely. Deal Harm 3 and choose two: avoid their counterattack entirely, force them to flee in terror, or disarm them of their weapon.
+ HIT: The struggle is vicious but you prevail. Deal Harm 2, then choose one complication: take a painful wound for Harm 1, drop your rifle in the scuffle, or get locked in a grappling stalemate requiring another action to break.
+ MISS: The beast overpowers you. It pins you down or disarms you entirely, leaving you vulnerable to its next attack.
+
+5) Master of Terrain (Risk)
+When you lead your party through extreme environments like blizzards, shifting sands, or dense jungle, choose the pace and path:
+- Push hard and fast: Your party arrives quickly but everyone takes Harm 1 from exhaustion and exposure.
+- Take it slow and steady: No harm is taken, but night falls on you exposed in the open with no shelter.
+- Follow established routes: You avoid environmental hazards entirely, but your trail becomes obvious to anyone tracking you - gain one Clue about potential pursuers.
+
+6) The Whites of Their Eyes (Social +CHA)
+When you stare down a charging beast, intimidating thug, or panicking ally using pure unblinking nerve rather than words or weapons, roll+CHA.
+ WIN: They flinch and yield to your gaze. Choose two: an enemy halts their charge completely, a panicking ally regains composure and acts decisively, or a target drops their weapon in fear.
+ HIT: They hesitate but don't fully yield. Choose one complication: they redirect aggression toward someone else nearby, demand a concession before backing down, or will attack again next round if not dealt with.
+ MISS: Your stare means nothing to them. They ignore you entirely and charge right through your position as if you weren't there.
+

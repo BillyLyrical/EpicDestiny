@@ -1,0 +1,38 @@
+[II] GrimDarkMetal Fantasy / Muscle-Bound Barbarian | Heart: 5
+Signature: Looks(Imposing) Background(Rural) Drive(Survival) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Combat)
+
+A towering wall of scarred flesh and dense bone, wielding a massive blood-drenched axe. You think with your biceps, solve complex problems by smashing them, and exist only to carve a swath of red destruction through a dying world. Your dense stupidity is matched only by your relentless violence - you panic at complicated sentences but can punch the Grim Reaper in the face because you do not understand what death is.
+
+1) Great Axe Cleave (Combat +STR)
+When you swing your massive blood-drenched axe in a wide sweeping arc, roll+STR.
+ WIN: You carve through flesh and armour effortlessly - deal Harm 3 to your main target and Harm 1 to a second adjacent foe.
+ HIT: The heavy weapon drags you forward - deal Harm 2 but choose 1: your axe gets stuck in bone or wood for one exchange, or you take Harm 1 from a counter-attack as you overextend.
+ MISS: You swing so wildly that you spin yourself around and lose your footing - take Harm 1 from your own momentum and your target escapes the blow entirely.
+
+2) Muscle Over Mind (Exploration +CON)
+When you encounter a locked door, intricate trap, or puzzle requiring intelligence and decide to smash it instead, roll+CON.
+ WIN: You obliterate the obstacle with sheer brute force - the way is open and nothing remains of what blocked you.
+ HIT: You force your way through but trigger something - choose 1: take Harm 1 from flying debris, break a non-weapon gear item, or alert everyone nearby to your presence.
+ MISS: The obstacle resists and bounces back - take Harm 2 from your own weapon rebounding into you and the mechanism remains intact.
+
+3) Wall of Unfeeling Flesh (Recovery +CON)
+When an attack or spell would deal you Harm 3 or more, roll+CON.
+ WIN: Your dense muscle mass hardens like cured leather - the harm is reduced to Harm 1 and your enemies see their blow fail to penetrate.
+ HIT: You absorb most of it but your body strains - take Harm 2 instead and lose your next action as you stagger under the weight of the impact.
+ MISS: The attack pierces past your muscles entirely - take the full harm plus an additional Harm 1 from internal strain as organs shift within your massive frame.
+
+4) Threatening Flex (Social +CHA)
+When you attempt to intimidate, persuade, or interrogate someone purely by tensing your giant muscles and gripping your axe, roll+CHA.
+ WIN: The target cowers in fear of instant dismemberment - they answer your simple question truthfully or give you what you want immediately.
+ HIT: They are thoroughly intimidated but panic - choose 1: they scream for help, giving away your position to anyone nearby, or they give you false information just to make you leave.
+ MISS: The target realises you are too dumb to notice a trap or trick - they use your slow wit against you and gain the upper hand in the exchange.
+
+5) Whirlwind of Entrails (Combat +DEX)
+When you spin into a mindless screaming hurricane of iron and blood, roll+DEX.
+ WIN: You hack down everything within arm's reach - deal Harm 2 to all surrounding enemies as they fall like wheat before the scythe.
+ HIT: You carve through the group but leave yourself wide open - deal Harm 1 to all nearby enemies but take Harm 1 from counter-attacks as you spin.
+ MISS: You spin out of control and hit solid stone or a heavy pillar, dropping your axe - take Harm 2 and your weapon lies at someone else's feet.
+
+6) Too Dumb to Die (Narrative)
+When an attack or spell would reduce you to zero Heart, your angry blood refuses to stop pumping - ignore the lethal blow entirely and remain at 1 Heart. Your enemies realise they have failed to kill you, and this knowledge shakes their confidence more than any wound could.
+

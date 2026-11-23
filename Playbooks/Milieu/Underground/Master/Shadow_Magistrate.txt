@@ -1,0 +1,38 @@
+[III] Shadow Magistrate | Heart: 3
+Signature: Looks(Polished) Background(Underworld) Drive(Justice) Weapon(Improvised) Armour(None) Kit(Influence)
+
+You are the neutral arbiter of the underworld's unwritten laws, enforcing balance between warring factions to prevent total anarchy. Dressed in a pinstripe suit with scarred hands and calculating eyes, you carry your Seal Ring - the token that authenticates your judgements and summons collectors when needed. You maintain order not through force but through collective fear of the Code itself; when you pass sentence, both sides know to obey or face exile from everything they depend on. Your authority is fragile, built on reputation and the constant threat that if one party breaks faith, all parties will turn on them.
+
+1) Pass Sentence (Social +WIS)
+When you pass judgement on a dispute between underworld parties, roll+WIS.
+ WIN: Both accept your terms; conflict ends and both owe you a favour.
+ HIT: One accepts but feels cheated; they will seek loopholes or revenge later.
+ MISS: Your ruling sparks an immediate blood feud; both sides blame you and turn hostile.
+
+2) Cite the Code (Narrative +INT)
+When you cite an unwritten underworld law to halt a violent action, the actor must choose: stop immediately out of fear of collective punishment, or proceed while knowing all parties now watch and judge them. You gain a Clue about their true allegiance based on which they pick.
+
+3) Bind by Verdict (Thematic +CHA)
+When you force a formal treaty between warring factions, roll+CHA.
+ WIN: A written pact is signed; both are bound by honour and fear for one week. Breaking it means total exile from the underworld.
+ HIT: They agree to truce but hunt for loopholes immediately; peace lasts until next sunset unless you intervene.
+ MISS: Negotiation fails violently; you are caught in crossfire, take Harm 2, and lose your Seal Ring.
+
+4) Step Between Them (Combat +CON)
+When you step physically between combatants to stop a fight, roll+CON.
+ WIN: Both sides stand down from respect or fear; no one is harmed.
+ HIT: They stop but glare at you; one side takes Harm 1 from the interruption and blames you.
+ MISS: You are attacked by both as an intruder; take Harm 3 and drop your cane.
+
+5) Issue Execution Decree (Risk +CHA)
+When you order a specific person's death or exile for breaking the Code, choose one:
+- Name them publicly: The underworld hunts them within 24 hours, but they know it is your decree and will come for you if they survive.
+- Seal the order in confidence: They are dealt with quietly, but if it fails no one knows who issued it - your authority is neither tested nor proven.
+- Bind it to a condition: The decree triggers only when they commit a specific further breach; safer now, but leaves them free until then.
+
+6) Convene the Court (Exploration +INT)
+When you convene a secret tribunal to judge a high-level crime and present gathered evidence, roll+INT.
+ WIN: The court finds legitimacy; you gain 2 Clues about who profits from the crime and the verdict is binding on all factions.
+ HIT: The trial proceeds but is corrupted by bribes or threats; you gain 1 Clue and the outcome is skewed yet still legally binding.
+ MISS: Those fearing the verdict ambush the court; you must flee or fight, taking Harm 2, and lose your gathered evidence.
+

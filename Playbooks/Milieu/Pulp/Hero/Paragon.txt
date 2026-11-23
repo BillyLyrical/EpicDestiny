@@ -1,0 +1,38 @@
+[II] Pulp / Paragon | Heart: 3
+Signature: Looks(Striking) Background(Academic) Drive(Duty) Weapon(Exotic) Armour(Light) Kit(Technical)
+
+A polymathic paragon of human perfection who approaches every crisis with rigorous conditioning, scientific analysis, and absolute moral clarity. You believe calculated excellence can master any chaos, yet your clinical detachment often alienates those you protect while your gadgets betray you at critical moments. Your body is a finely tuned instrument, your mind a precision tool - but both remain stubbornly mortal.
+
+1) Paragon's Might (COMBAT +STR)
+When you exert peak physical force to shatter an obstacle, grapple a massive foe, or break a mechanism, roll+STR.
+ WIN: You achieve your feat with overwhelming power. Choose 1: push your target into another foe, disarm them completely, or clear a path for your allies.
+ HIT: You accomplish the feat but choose 1: take Harm 1 from exertion, break a piece of non-vital gear, or leave yourself exposed to a counter-attack.
+ MISS: Your strength meets equal brute force; take Harm 2 and the GM describes how the structure or foe resists you.
+
+2) Calculated Reflexes (RISK +DEX)
+When you leap into extreme danger such as defusing an explosive mid-air or diving through closing blast doors, roll+DEX.
+ WIN: You execute the manoeuvre flawlessly and gain a Clue about the environment's next threat.
+ HIT: You reach safety but choose 1: drop a vital piece of equipment, take Harm 1 from a glancing hit, or leave an ally in a compromised position.
+ MISS: You miscalculate; land directly in catastrophe and take Harm 3 as the GM describes what strikes you.
+
+3) Indomitable Will (RECOVERY +CON)
+When you shake off toxins, severe trauma, or mental hypnosis through pure physiological discipline, roll+CON.
+ WIN: Clear one debuff or condition instantly and stand steadier than before.
+ HIT: Clear the condition but choose 1: become exhausted (-1 on your next physical action), take Harm 1, or drop whatever you are holding.
+ MISS: Your body succumbs; the condition worsens and you collapse for a moment as the GM describes the strain.
+
+4) Scientific Deduction (EXPLORATION +INT)
+When you analyse an unknown chemical, ancient language, or complex machine on the spot, roll+INT.
+ WIN: You instantly understand its purpose and origin. Ask the GM 2 questions: How can this be dismantled? What secret does it reveal about its creator? What dangerous side-effect does it possess?
+ HIT: Ask 1 question, but your analysis requires extra time or rare materials to verify.
+ MISS: Your deduction misses a volatile element; the GM reveals an unexpected hazard you overlooked.
+
+5) Voice of Reason (SOCIAL +CHA)
+When you appeal to an opponent's logic, sense of honour, or self-preservation to de-escalate conflict, roll+CHA.
+ WIN: They stand down or agree to negotiate peacefully and grant you a Clue about their true intentions.
+ HIT: They hesitate but choose 1: demand an immediate demonstration of good faith, speak only to you alone, or make a heavy demand.
+ MISS: Your calm detachment is mistaken for arrogance; they attack with renewed fury and take Harm 1 from your words stinging them.
+
+6) Tactical Preparation (NARRATIVE)
+Before entering a hostile situation, declare one specific preparation: rigorous conditioning, analysing the opponent's style, or calibrating your equipment. This fictional anchor persists until used or the scene ends. When you act in direct connection to your declared preparation, gain one concrete advantage: ask an extra question on Scientific Deduction, reduce Harm by 1 step on a physical move, or have a gadget function flawlessly once. You may declare only one preparation at a time; declaring a new one replaces the old.
+

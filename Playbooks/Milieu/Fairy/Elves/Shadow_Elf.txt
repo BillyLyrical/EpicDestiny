@@ -1,0 +1,42 @@
+[I] Fairy / Shadow Elf | Heart: 2
+Caster: III: Void, Shadow
+Signature: Looks(Exotic) Background(Outsider) Drive(Survival) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A Fey-born entity that traded its inner light for mastery over shadows and the void between things. Silver-grey skin, hollow eyes, silent footsteps - it moves through twilight realms where fear is currency and hope is prey. The hunger within never ceases; each meal of trepidation only deepens the craving for what was sacrificed.
+
+1) Shadow-Melt (Stealth +DEX)
+When you slip into darkness to hide or move unseen:
+ WIN: You vanish completely until you attack or speak.
+ HIT: Hidden, but leave a trail of cold air; trackers with WIS can follow.
+ MISS: Your shadow detaches and wanders off, leaving you exposed and shivering.
+
+2) Feed on Trepidation (Social +CHA)
+When you confront someone gripped by fear or anxiety:
+ WIN: Drain their fear, calming them into a suggestible state for one action.
+ HIT: They become paranoid and hostile toward you specifically.
+ MISS: You accidentally feed on your own hope; take Harm 1 and feel hollow.
+
+3) Umbral Blade (Combat +STR)
+When you manifest a weapon of solidified shadow to strike:
+ WIN: Deal Harm 2; the target is blinded by darkness for one turn.
+ HIT: Deal Harm 1; the blade flickers, leaving a void-smudge that slows them.
+ MISS: The blade dissolves into mist; the smudge clings to your own hand instead.
+
+4) Slip the Fetters (Risk +CON)
+When you are restrained or trapped and push to phase free:
+ WIN: You slip through the restraint and reappear 10ft away, leaving a lingering chill.
+ HIT: You escape but leave behind a piece of your shadow as a stationary decoy.
+ MISS: You get stuck halfway between forms; paralyzed until someone pulls you out.
+
+5) Darkness Incarnate (Magic +INT)
+When you cast absolute darkness over a large area:
+ WIN: All non-shadow creatures are blinded and terrified for 3 rounds; you see perfectly.
+ HIT: The area dims; enemies' attacks falter, but you cannot use other magic while maintaining this.
+ MISS: The darkness consumes your light source, plunging everyone into total blindness.
+
+6) Twilight Mirror (Narrative +WIS)
+When you force a creature to face its own shadow or reflection:
+ WIN: The target is stunned by their mirrored fears for 2 rounds; they cannot act.
+ HIT: They see a distorted version of themselves and become obsessed, ignoring other threats for 1 round.
+ MISS: You glimpse your own reflection - the light you traded away - and are momentarily entranced.
+

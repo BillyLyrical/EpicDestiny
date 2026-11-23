@@ -1,0 +1,41 @@
+[I] Basic Fantasy / Kobold | Heart: 1
+Signature: Looks(Exotic) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A twitchy, clever subterranean reptile who compensates for physical weakness with deadly mechanical traps, tunnel-sapping, and ruthless pack coordination. Kobolds are small enough to slip through cracks that would stop larger adventurers, and cunning enough to turn any dungeon's architecture against its inhabitants. They work best in swarms, using their numbers and prepared snares to bring down foes far stronger than themselves.
+
+1) Swarm Nipper (Combat +DEX)
+When you strike at a target already engaged in melee with one of your allies, roll+DEX.
+ WIN: Deal Harm 1 and choose one: force the target to turn away from your ally, or trip them prone with your tail.
+ HIT: Deal Harm 1 but overextend - take a glancing counter-blow (Harm 1) or get tangled with your ally, blocking their next attack.
+ MISS: Your strike skitters off their armour; they step on you, dealing Harm 2.
+
+2) Rapid Snares (Crafting +INT)
+When you quickly set up a mechanical trap or tripwire using scrap at hand, roll+INT.
+ WIN: The trap is armed and hidden. You gain 1 Clue representing the trap; spend it when an enemy enters the space to deal Harm 2, hold them in place for one round, or force them to drop their weapon.
+ HIT: The trap is armed but setting it takes extra time or alerts nearby enemies with a loud click.
+ MISS: The trap springs on your own fingers (Harm 1) or fails entirely when needed; the enemy spots the mechanism.
+
+3) Tunnel-Sapper (Exploration +WIS)
+When you examine subterranean stone, timber supports, or cave ceilings to judge stability, roll+WIS.
+ WIN: Ask the GM two questions from this list and know exactly where to act: Where is the weakest point I can strike to cause a localized collapse? Is there a hidden crawlspace behind this wall? What mechanical trigger or trap is built into this structure?
+ HIT: Ask one question, but inspecting the stone causes a small rockfall or loud crack that alerts nearby enemies.
+ MISS: You misjudge the stone, stepping onto a collapsing ledge (Harm 2) or triggering a hidden trap.
+
+4) Dragon-Screech (Social +CHA)
+When you let out a high-pitched screech to rattle an opponent or signal your group, roll+CHA.
+ WIN: Targets in the immediate area are startled and lose focus; you strike first before they recover, and your allies can attack them without fear of counter-blow.
+ HIT: The targets are startled but choose one: the piercing noise draws additional wandering patrols, or your throat strains (cannot screech again this scene).
+ MISS: The screech rings hollow, provoking laughter; an enemy closes distance to strike you first.
+
+5) Squeeze & Scamper (Risk +CON)
+When you scramble through tiny cracks, under furniture, or tight drainage pipes to escape, roll+CON.
+ WIN: You slip away cleanly, ending pursuit and gaining complete cover.
+ HIT: You make it through but choose one: suffer scrapes (Harm 1) or leave behind one piece of equipment stuck in the gap.
+ MISS: You get wedged tight at an awful moment; the enemy strikes you while trapped, dealing Harm 2.
+
+6) Set the Bait (Narrative +CHA)
+When you feign weakness, flee down a hall, or drop shiny trinkets to lure enemies into an ambush, roll+CHA.
+ WIN: The target takes the bait completely, pursuing you straight into your prepared trap or your allies' waiting blades.
+ HIT: The target pursues but choose one: they move faster than expected, closing the gap before you reach safety, or they send a scout ahead first.
+ MISS: The target sees through the ruse and flanks your hidden companions; they must react immediately to avoid being caught.
+

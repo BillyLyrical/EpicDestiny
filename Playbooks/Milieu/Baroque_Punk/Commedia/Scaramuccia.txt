@@ -1,0 +1,41 @@
+[I] Baroque Punk / Scaramuccia | Heart: 2
+Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A sleek black-clad servant whose golden tongue and Spanish swagger spin grand illusions of deadly prowess, yet whose feet are ever greased for instant flight the second steel leaves its scabbard. You project the aura of a famous Madrid sword-master while armed with nothing but a showy prop hilt, relying on performance, poetry, and powder to survive encounters your reputation promises you can win.
+
+1) Golden Tongue of Madrid (Social +CHA)
+When you use grandiloquent Spanish phrasing, foreign titles, and sheer bravado to dupe guards, nobles, or merchants, roll+CHA.
+ WIN: They are completely taken in by your highborn facade. Choose two: they grant immediate entry, lower their price significantly, or share a dangerous piece of gossip.
+ HIT: They buy the performance but choose one: demand an immediate demonstration of your noble status, summon a real Spanish knight to verify your claims, or require a steep deposit before trusting you.
+ MISS: Your fake accent slips and your lies collapse, revealing you as a lowborn fraudulent servant. They seize you for questioning by local authorities.
+
+2) Black-Clad Vanishing (Stealth +DEX)
+When you duck into a dark alcove, drop behind heavy tapestries, or melt into shadows when trouble starts, roll+DEX.
+ WIN: You vanish completely, breaking line of sight and removing yourself from enemy targeting without dropping anything.
+ HIT: You slip out of view but choose one: drop a pouch or item in your rush, land in a noisy cramped hiding spot that limits movement, or an enemy spots where you hid but loses track momentarily.
+ MISS: You stumble over your own long cape, falling flat on your face in front of your foes who now focus their attention on you.
+
+3) Fake Swordplay (Combat +INT)
+When you pull out your showy blunted rapier and put on an elaborate fencing demonstration to trick an opponent into defensive posture, roll+INT.
+ WIN: Your flashy footwork and fake strikes totally intimidate the opponent. They take a purely defensive stance, leaving a clear path open for you to retreat safely.
+ HIT: They hesitate but choose one: call for a real duel on the spot with proper weapons, realize your weapon has no edge and mock you openly, or tire you out so you move clumsily this scene.
+ MISS: The enemy sees through your theatrical flourish and lunges with a lethal real strike, dealing you Harm 2 before anyone can react.
+
+4) Blinding Powder & Run (Risk +DEX)
+When combat breaks out and you hurl ash, pepper, or powder into a foe's eyes to buy time to flee, roll+DEX.
+ WIN: The enemy is temporarily blinded and confused. You and an adjacent ally disengage cleanly without taking Harm.
+ HIT: The powder hits but choose one: wind blows powder back into your eyes; you take Harm 1, or foe swings wildly, grazing you for Harm 1 as you flee.
+ MISS: Your powder misses completely and your foe steps forward to grab you by the throat, dealing you Harm 2 before anyone can intervene.
+
+5) Serenade of Distraction (Performance +CHA)
+When you play a lively lutenist ballad or dramatic song to draw a crowd's or guard patrol's attention away from a crime, roll+CHA.
+ WIN: Everyone in the area is thoroughly captivated by your music. Your allies act completely unseen for the duration of the song.
+ HIT: You hold their attention but choose one: an angry observer demands a specific difficult song you may not know, Church censors suspect your lyrics are heretical and approach you, or your lute string snaps mid-song ending the distraction abruptly.
+ MISS: Your singing is screechy and offensive, turning the crowd into an angry mob that hurls stones at you for Harm 1 each.
+
+6) Shameless Scapegoat (Thematic +INT)
+When you use your fast tongue to blame an innocent party or companion for a catastrophe you caused, roll+INT.
+ WIN: The heat shifts entirely off you, allowing you to slip away scot-free while authorities focus on the new target. You gain a Clue about their reaction.
+ HIT: The blame sticks but choose one: the person you framed realizes what you did and swears bloody revenge, or allies lose respect for you; they ignore your suggestions this scene.
+ MISS: Your lie is so transparently terrible that both the authorities and the person you tried to frame join forces to punish you, dealing you Harm 2 between them.
+

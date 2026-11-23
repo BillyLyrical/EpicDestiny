@@ -1,0 +1,47 @@
+[I] Alternatives / The Elf | Heart: 2
+Caster: Level III: Illusion (Glamour), Arcane (Evocation), Primal (Flora)
+Signature: Looks(Polished, Striking) Background(Elite, Outsider) Drive(Ambition, Survival) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Influence, Esoteric)
+
+A smug, preening disgraced noble who lightens up considerably when drunk, navigating the mortal world with contemptuous grace, fragile dignity, and innate magic.
+
+Cantrips (Tier [0], 1 per class level):
+* Glamourweave: Clean and press your clothes with a haughty flick and a judgmental sigh.
+* Leafstep: Step silently over twigs, leaves, or wet stones without breaking stride.
+* Moonveil: Make a blade or ornament glow faintly with cold silver light.
+* Winewhisper: Sense the nearest bottle of fine drink fit for aristocratic palates.
+* Frostbreath: Chill a cup of wine or fog a glass with an effortless exhale.
+* Lintflick: Brush dust, soot, or mud from a sleeve without looking down.
+
+1. Condescending Authority (Social +INT)
+When you lecture others on their bungling with aristocratic certainty, roll+INT.
+ WIN: They cave in to your plan and give you the lead.
+ HIT: They sulk and resist, but slip up and give you a Clue about their scheme.
+ MISS: You prove their rough method works better, lose face, and take Harm 1.
+
+2. Noble Retreat (Risk +DEX)
+When you bolt from a bad fight while trying to look intentional, roll+DEX.
+ WIN: You slip out of sight with your dignity intact.
+ HIT: You get away, but choose 1: drop a fine item, reveal your bolt-hole, or leave an ally exposed.
+ MISS: You faceplant into mud in full view, taking Harm 1 and losing your footing.
+
+3. Filth Aversion
+When you are forced to touch foul grime or peasant squalor, you may take Harm 1 to keep your hands clean and your station intact.
+
+4. Culturally Immersed (Risk +CON)
+When you drink heavily to lower your standards and mingle with rough company, roll+CON.
+ WIN: You hold your drink and pick up a Clue from loose tongues around you.
+ HIT: You get lively and learn a secret, but choose 1: boast of your bloodline, insult a bruiser, or wake with a throbbing head.
+ MISS: You sing your whole pedigree aloud or pass out, drawing trouble and Harm 1.
+
+5. Forest Communion (Social +WIS)
+When you treat the wild woods as a court or peer and press your ancient bond for counsel or favours, roll+WIS.
+ WIN: The woods give haughty counsel and a Clue or clear a path.
+ HIT: The woods aid you, but choose 1: gossip about your disgrace, demand a gift or debt, or waste time.
+ MISS: The trees laugh at your airs and turn hostile, tangling you in brambles for Harm 2.
+
+6. Aristocratic Command (Social +CHA)
+When you pull rank and breeding to order a subordinate or crowd about, roll+CHA.
+ WIN: They obey right away and clear your path.
+ HIT: They obey grudgingly, but choose 1: botch the job, nurse a grudge, or demand a heavy price.
+ MISS: They defy you openly in front of witnesses, wrecking your standing and costing you Harm 1.
+

@@ -1,0 +1,38 @@
+[II] FairyTale / Oath-Bound Champion | Heart: 3
+Signature: Looks(Polished) Background(Military) Drive(Duty) Weapon(Martial) Armour(Heavy) Mobility(Foot) Kit(Combat)
+
+A knight-errant bound to a sacred oath, walking the dark roads where forests breathe and children outwit the devil. They fight for honour, truth, and duty rather than gold or glory, gladly facing dragons head-on but sooner breaking their own blade than striking an unarmed foe. Their pride is impenetrable armour yet also the rigid trap that forces them into impossible standoffs - announcing themselves before ambushing, refusing to strike sleeping enemies who then sound the alarm, clanking noisily through dungeons in gleaming plate.
+
+1) Formal Challenge (Social +CHA)
+When you sound your horn and step forward to issue a direct, honourable duel to an enemy leader or champion, roll+CHA.
+ WIN: The target accepts single combat; their minions stand down. You gain the field's attention as the sole focus.
+ HIT: They accept but impose one condition favouring them - weapons limited, ground chosen by them, or witnesses required.
+ MISS: They mock your code and order their entire force to swarm you at once.
+
+2) Iron-Cased Vanguard (Risk +CON)
+When you plant your boots, lock your shield, and absorb a crushing attack meant for yourself or a companion, roll+CON.
+ WIN: You deflect the blow completely, taking no Harm. Your stance holds firm against any further immediate assault.
+ HIT: You take the hit but choose one: your shield takes a deep dent (Harm 1 to you), or you are pushed back five paces into rough ground.
+ MISS: Your guard breaks; both you and nearby allies suffer full Harm from the attack.
+
+3) Honest Edge (Combat +STR)
+When you engage an enemy in open, face-to-face weapon combat without using stealth, poison, or backstabbing, roll+STR.
+ WIN: You land a decisive strike dealing your damage and force the target back. Your clean technique leaves them wary of pressing on.
+ HIT: You deal your damage but choose one: your weapon gets bound up with theirs, or you take a glancing counter-blow (Harm 1).
+ MISS: Your predictable, fair approach allows the target to exploit a gap in your stance; they strike first and hard.
+
+4) Unbending Truth (Social +WIS)
+When you speak pure, unvarnished truth to an authority, monster, or judge, refusing to lie or deceive, roll+WIS.
+ WIN: Your absolute honesty commands deep respect, earning you safe passage, aid, or the truth in return. They cannot dismiss your words.
+ HIT: They respect your word but choose one: the truth reveals a tactical vulnerability of yours, or an enemy uses your honesty against you later.
+ MISS: Your rigid honesty insults a proud power; they seize on it to land you in immediate jeopardy.
+
+5) Polish and Vigil (Recovery)
+When you spend a rest polishing your plate, honing your blade, and reflecting on your oaths, you recover 1 Harm, clear all fear or mental strain, and gain one Clue about the nature of your current quest or foe. Your strict vigil leaves you physically stiff; you move slowly until you have had time to stretch and warm up.
+
+6) Sacred Oath of Protection (Narrative +CON)
+When you plant your banner or shield in the soil and swear an open oath to hold a doorway, bridge, or pass, roll+CON.
+ WIN: An impassable zone of iron resolve forms around you; no foe can pass without defeating you first. Your allies feel secure behind you.
+ HIT: You hold the line but choose one: taking the full brunt causes Harm 2 to you, or your banner falls and must be replaced.
+ MISS: The enemy line crashes over your defence, shattering your stance; your party is scattered and exposed.
+

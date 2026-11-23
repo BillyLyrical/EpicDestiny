@@ -1,0 +1,39 @@
+[II] Medievalist / The Hermit-Sage | Heart: 2
+Caster: Level II: Arcane (Abjuration, Transmutation), Primal (Flora)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly, Esoteric)
+
+You dwell in wild places where civilisation thins to mist and memory. Seekers find your hut by accident or desperation; you test them with riddles before sharing what ancient scrolls and patient observation have taught you. Your mind holds lore lost to libraries, your hands brew remedies from herbs that predate kings. You walk the borderlands between science and magic, solitude and revelation, knowing that wisdom costs isolation and prophecy brings dread as often as hope.
+
+1) Lorekeeper's Insight (Exploration +INT)
+When you consult your tomes, memories, or the signs of nature for knowledge of magic, history, or the supernatural, roll+INT.
+ WIN: You recall a vital fact, secret, or solution that changes the situation.
+ HIT: You gain useful but cryptic information; the GM gives you one Clue about what it means.
+ MISS: Your knowledge is flawed or outdated; you act on false information and the GM reveals how it is wrong.
+
+2) Alchemical Artifice (Crafting +INT)
+When you prepare a potion, elixir, or simple magical item from rare herbs and minerals, describe its intended effect and roll+INT.
+ WIN: It works as intended - potent and stable for the duration of the scene.
+ HIT: It works but with a side effect; choose one: limited duration, strange smell that attracts attention, or minor Harm 1 to whoever consumes it.
+ MISS: The concoction fails catastrophically, exploding or transforming into something useless and dealing Harm 2 to you and anyone nearby.
+
+3) Prophetic Trance (Magic +WIS)
+When you meditate, fast, or perform a ritual seeking visions of the future or hidden truths, roll+WIS.
+ WIN: You receive a clear vision showing exactly what will happen or where something is concealed.
+ HIT: The vision is cryptic but real; the GM gives you two Clues that together reveal the truth.
+ MISS: False signs haunt you; you gain one Clue but it leads you astray, and you suffer Harm 1 from exhaustion.
+
+4) Hermit's Refuge (Thematic)
+Your hidden dwelling is protected by wards, traps, and natural barriers. When you retreat there with guests, no pursuer can follow without your permission. If your refuge is discovered or violated against your will, the GM gives everyone present one Clue about what breached it.
+
+5) Riddle of the Ages (Social +CHA)
+When you pose a riddle or philosophical question to someone seeking your help, roll+CHA.
+ WIN: They are enlightened; they gain insight that helps them act wisely in this situation.
+ HIT: They are challenged and confused but intrigued; they must answer honestly before receiving aid.
+ MISS: They are frustrated or angered by the test; they may turn against you or leave without help.
+
+6) Touch of the Otherworld (Risk +WIS)
+When you attempt to commune with spirits, fae, or other supernatural beings beyond mortal sight, roll+WIS.
+ WIN: You gain their guidance or blessing for this task.
+ HIT: You gain insight but attract their attention; they now know your name and location.
+ MISS: You are misled or marked by the otherworld; choose one: Harm 2, a lingering curse the GM describes, or you owe them a favour called in at an inconvenient time.
+

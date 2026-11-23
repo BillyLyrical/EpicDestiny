@@ -1,0 +1,41 @@
+[III] Baroque Punk / Capobanda | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Superior) Mobility(Ridden) Kit(Influence)
+
+A pragmatic commander of ruthless bravos and local militia who trades violence for ducats, authority, and survival amidst the ruinous ambition of bishops and bankers. Cold-eyed and calculating, he treats war as arithmetic - every life expendable, every profit essential. His men follow not from loyalty but from fear of his ledger and promise of plunder.
+
+1) Shake Down (Social +CHA)
+When you leverage your squad's threat to extort coin, rations, or compliance from a town, guild, or traveler, roll+CHA.
+ WIN: They yield fully. You gain what you demanded and they keep quiet about it.
+ HIT: They yield but choose 1: give less than demanded, dispatch messenger to Inquisition or Duke, or your men grow restless from paltry plunder.
+ MISS: They call your bluff. A local guildmaster hires an Inquisitorial investigator against you.
+
+2) Volley & Steel (Combat +STR)
+When you lead your cohort in a coordinated charge or salvo against an enemy position, roll+STR.
+ WIN: You overrun the target and deal Harm 3 to all enemies engaged. Your squad gains clear tactical advantage.
+ HIT: You inflict Harm 2 and force them back, but choose 1: one bravo dies, you overextend into exposed ground, or an ally takes Harm 1 in crossfire.
+ MISS: Your charge stalls into a bloody ambush. Enemies deal Harm 2 to you and your squad scatters with the payroll.
+
+3) Machiavellian Bargain (Narrative +INT)
+When you use militia jurisdiction, local ordinances, or military blackmail to force an official or rival into a treaty, roll+INT.
+ WIN: They sign your terms. Dictate one condition they cannot break without forfeiting public standing or wealth.
+ HIT: They agree but choose 1: demand immediate collateral worth a fortune, hide a legal loophole surfacing later, or alienate your own squad with muttered betrayal.
+ MISS: They turn your maneuvering against you, exposing your crimes to the Inquisition and Ducal court simultaneously.
+
+4) Iron Garrison (Risk +CON)
+When you command your company to hold a narrow plaza, bridge, or breach against overwhelming numbers, roll+CON.
+ WIN: You hold firmly. Enemy forces cannot pass without ruinous losses. Your squad's discipline becomes legendary in this settlement.
+ HIT: You hold but choose 1: half your bravos fall, your fortification crumbles behind you, or you sustain Harm 3 keeping the line intact.
+ MISS: The defensive line collapses. You are trapped inside a burning courtyard surrounded by hostile condottieri dealing Harm 2 to everyone within.
+
+5) Meat Shield (Risk +DEX)
+When you order a subordinate to interpose themselves between you and a lethal incoming attack, roll+DEX.
+ WIN: The minion takes the strike entirely in your place. You gain a clear opening against the attacker.
+ HIT: The minion absorbs the blow but the force knocks you off balance, shattering your guard for your next action.
+ MISS: The minion hesitates or panics. You both take Harm 2 and a ruthless subordinate attempts a sudden coup during battle.
+
+6) Terrifying Reputation (Social +CHA)
+When you display the cold brutality of your company to break enemy morale before blood is shed, roll+CHA.
+ WIN: The enemy hesitates or breaks rank. Choose 2: their commander singles you out for a duel instead of attacking, a squad of footmen flees the field, or your cohort moves first in the coming fight.
+ HIT: They falter but choose 1: their commander singles you out for a duel, or the horror turns local peasantry permanently hostile to your company.
+ MISS: Your cruelty fails to intimidate and hardens their resolve to see you hanged. They attack with renewed fury dealing Harm 2 to your exposed flank.
+

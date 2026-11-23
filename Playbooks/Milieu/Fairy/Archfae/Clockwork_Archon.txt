@@ -1,0 +1,42 @@
+[III] Fairy / Clockwork Archon | Heart: 4
+Caster: Level III: Arcane (Runic), Divine (Blessing)
+Signature: Looks(Polished) Background(Outsider) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Technical)
+
+A polished brass entity with clock-face eyes and a floating gear-halo, voice like grinding stones, joints venting steam in a constant ticking aura. Tasked with the Great Calibration: standardising the Feywild's chaotic magic into predictable geometric patterns. You see living things as mechanisms to be corrected, their unpredictability as flaws to be purged through cold iron logic and absolute schedules.
+
+1) Freeze Chaos (Magic +INT)
+When you target a chaotic magical effect or creature with your cold iron essence, roll+INT.
+ WIN: The chaos freezes into static crystalline structure, inert for the scene.
+ HIT: The chaos slows; its effects are delayed and it acts last in the round.
+ MISS: Your logic clashes with the chaos. A gear inside you snaps - Harm 1 from internal friction, and the chaotic effect surges briefly before settling.
+
+2) Geometric Realignment (Risk +DEX)
+When you manipulate the physical environment to create a perfect path or barrier, roll+DEX.
+ WIN: Terrain rearranges into geometric pattern granting allies cover and clear paths.
+ HIT: You create temporary barricade of floating gears; it holds but draws attention.
+ MISS: The realignment fails catastrophically. Rubble traps one ally, and you are caught in shifting mechanisms - Harm 1.
+
+3) Absolute Schedule (Social +CHA)
+When you impose a strict timeline or set of rules on a group, roll+CHA.
+ WIN: Everyone accepts the schedule as immutable law; they act with coordinated precision.
+ HIT: Most accept it, but one person feels constrained and will try to sabotage it later - note who.
+ MISS: Your rigidity is seen as tyranny. The group ignores your schedule and excludes you from their planning.
+
+4) Eradicate Flaw (Narrative +INT)
+When you identify a flaw in a person's nature or object's design and attempt to correct it through logic or surgery, roll+INT.
+ WIN: The flaw is permanently removed, changing the entity's fundamental state.
+ HIT: The flaw is suppressed for one scene; its effects mute but it may resurface more intensely later.
+ MISS: Your correction creates a new, worse flaw - the purified item becomes sentient and hateful, or the person loses an essential trait along with the flaw.
+
+5) Iron Grid (Exploration +STR)
+When you deploy your cold iron essence to map an area of chaos or magic, roll+STR.
+ WIN: You project a grid suppressing all chaotic magic within it for one hour; allies move through immune to disorientation.
+ HIT: The grid partially forms; some areas remain chaotic but you identify safe paths granting clear footing and unobstructed routes.
+ MISS: The grid collapses, creating a localized zone of anti-magic affecting everyone including you for one minute.
+
+6) Enforce Logic (Social +CHA)
+When you confront an entity of chaos or emotion with an undeniable logical paradox, roll+CHA.
+ WIN: The target's mind shatters momentarily; they are stunned for one round, unable to use chaotic abilities.
+ HIT: The target becomes confused and hesitates, losing their next action as they try to resolve the paradox.
+ MISS: Your logic is sound but ignored; the target mocks your rigidity and gains momentum against you - they act first in the next exchange.
+

@@ -1,0 +1,41 @@
+[II] High Fantasy / Noble Heart | Heart: 3
+Signature: Looks(Ragged) Background(Rural) Drive(Protection, Justice) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Medical, Survival)
+
+An ordinary person with no divine marks, magical blood, or destiny to shield them, who simply refuses to give up on doing what is right. Through sheer grit, quiet compassion, and unvarnished honesty, their struggle proves that human decency can still endure against a cruel world.
+
+1) Earnest Strike (COMBAT +STR)
+When you throw your full weight into a strike to protect someone or hold a line, roll+STR.
+ WIN: Deal Harm 2 and the threat stumbles back, giving you room to breathe.
+ HIT: Deal Harm 1 but choose one: you overreach and leave yourself open to a counter-attack, drop into poor footing that hampers your next movement, or draw the exclusive anger of the threat.
+ MISS: Your blow is turned aside; the threat strikes back with Harm 2 and gains ground on you.
+
+2) Read the Heart (EXPLORATION +WIS)
+When you sit with someone or observe them to understand their genuine sorrow or hidden decency, roll+WIS.
+ WIN: You learn what they truly care about and gain a Clue about how to reach them.
+ HIT: You understand their pain but choose one: their sorrow weighs heavy on you and clouds your next judgement, or you misread how ready they are to accept help.
+ MISS: You mistake a ruthless liar for someone in distress; they exploit your sympathy and gain leverage over you.
+
+3) Plainspoken Truth (SOCIAL +CHA)
+When you speak with total unvarnished honesty to appeal to someone's sense of fairness, roll+CHA.
+ WIN: They are caught off-guard by your lack of malice and give your words real weight; they agree or reveal what they truly think.
+ HIT: They listen but choose one: a cynical onlooker mocks your sincerity aloud, they demand a difficult personal favour to prove your intent, or they agree reluctantly out of guilt alone.
+ MISS: Your earnestness deeply offends them; they react with immediate hostility and escalate the situation against you.
+
+4) Field Dressing & Care (CRAFTING +INT)
+When you tend to an ally's wounds using clean linen, hot water, and patient handiwork, roll+INT.
+ WIN: Clear one status debuff from them or reduce their Harm by 2; they are steady again.
+ HIT: You patch them up but choose one: you consume double your medical supplies, the process takes extra time in a risky area, or the fix holds for only one more encounter.
+ MISS: Your hands shake or the bandage fails; you aggravate the injury and increase their Harm by 1.
+
+5) Stand Beside (RISK +CON)
+When you interpose your own body or shield to take a hit meant for an ally, roll+CON.
+ WIN: You absorb the impact completely; your ally is unharmed and you stand firm.
+ HIT: You take the hit but choose one: your shield cracks and offers less protection going forward, you suffer Harm 1 from glancing blows, or you are knocked off balance and stumble back.
+ MISS: The impact smashes through you; both you and your ally behind you suffer Harm 2.
+
+6) Quiet Refusal (RECOVERY +WIS)
+When you gather yourself amidst pain, fear, or intimidation and simply refuse to give up, roll+WIS.
+ WIN: Clear one severe status debuff from yourself or reduce your own Harm by 2; you stand tall again.
+ HIT: You pick yourself back up but choose one: your body aches with deep fatigue that hampers your next physical action, or you must confess your fear aloud to those around you.
+ MISS: The sheer weight of the hardship breaks your endurance; you suffer Harm 1 and collapse momentarily, leaving yourself exposed.
+

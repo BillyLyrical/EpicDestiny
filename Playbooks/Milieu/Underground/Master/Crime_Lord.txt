@@ -1,0 +1,45 @@
+[III] Crime Lord | Heart: 3
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Vehicle) Kit(Influence)
+
+A ruthless urban boss who rules through fear, bribery, and strategic violence in the city's soot-choked industrial districts. You command enforcers, corrupt politicians, and entire neighbourhoods - but your power rests on a foundation of blood money and broken promises that could collapse at any moment.
+
+1) Territorial Grip (Narrative +CHA)
+When you assert dominance over a location or business, roll+CHA.
+ WIN: They concede and pay tribute; gain a Clue about their operations.
+ HIT: They acknowledge your rule but demand terms; choose to negotiate or order an attack on them (they retaliate with Harm 1).
+ MISS: They challenge your authority openly; fight immediately or retreat, losing the location.
+
+2) Bought Councillor (Social +INT)
+When you leverage a political contact to ignore a crime or influence a vote, roll+INT.
+ WIN: The official does exactly as asked; gain a Clue about their vulnerabilities for future use.
+ HIT: They do it but demand a favour later; choose one: pay them off now (lose a valuable asset), or owe them a favour they'll call in at an inconvenient time.
+ MISS: They are caught taking the bribe; your connection is burned and police begin investigating you directly.
+
+3) Reign of Terror (Risk +WIS)
+When you order a public act of violence to intimidate an entire district, roll+WIS.
+ WIN: The population cowers in fear; gain a Clue about who's still plotting against you from the shadows.
+ HIT: Most are intimidated, but one brave soul survives and reports you; police begin investigating your operation.
+ MISS: The act backfires; it creates a martyr and an armed insurgency forms in the district within days.
+
+4) Enforcer Battalion (Combat +STR)
+When you call in your army for a direct assault on a rival's stronghold, roll+STR.
+ WIN: You seize the location and capture or kill the enemy leader; gain a Clue about their remaining forces.
+ HIT: You take the location but suffer casualties; choose one: lose a valuable lieutenant (Harm 3 to them), or your forces are exhausted and vulnerable for days.
+ MISS: The assault fails; your forces are routed, you lose control of the location, and the rival gains a Clue about your tactics.
+
+5) The Fix (Choice)
+When you use your network to resolve a situation that would normally require persuasion or cover-up, choose one:
+- Spend a valuable asset; the problem vanishes completely.
+- Blame a subordinate; they take Harm 1 but you remain clean.
+- Bribe your way through; gain a Clue about who else can be bought.
+
+6) Ruthless Purge (Narrative +WIS)
+When you order the systematic elimination of all opposition in your territory, roll+WIS.
+ WIN: All rivals are removed; gain a Clue about any remaining threats hiding in plain sight.
+ HIT: Most rivals fall, but one survives and goes underground; they'll strike back at an unexpected moment.
+ MISS: The purge triggers a city-wide crackdown; you lose control of half your territory and police hunt you openly.
+
+Death Move: When you die, your empire collapses into chaos as lieutenants fight for control; the city descends into violence that lasts for weeks.
+
+Apotheosis Move (Tier IV): If you reach Tier IV and survive a Legendary challenge, choose one: The Shadow Mayor - you transcend crime to become the city's invisible ruler, operating with total impunity before retiring into myth. Or The Ghost of the Underworld - your physical form is discarded; you become a spectral entity that haunts the city's veins, manipulating events from the shadows forever.
+

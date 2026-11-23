@@ -1,0 +1,39 @@
+[I] Pulp / Pompous Opportunist | Heart: 1
+Signature: Looks(Eccentric) Background(Academic) Drive(Survival) Weapon(Improvised) Armour(Light) Kit(Subterfuge)
+
+A velvet-jacketed specialist who whines, schemes, and hides behind braver companions while maintaining an air of indispensable scholarly importance. Constantly trembling yet strangely vital when catastrophe strikes, this cowardly opportunist survives by making others do the dangerous work - until desperation forces accidental heroism or spineless betrayal that changes everything.
+
+1) Meatshield Maneuver (Risk +DEX)
+When you dive behind an ally or cover to avoid incoming attack, roll+DEX.
+ WIN: You avoid the attack entirely; your shield takes no Harm either.
+ HIT: You survive but choose one: your shield takes Harm 1, you drop a vital tool, or you end up pinned and prone.
+ MISS: You stumble into the line of fire and take Harm 2; your intended shield is now exposed to danger.
+
+2) Pompous Whine (Social +CHA)
+When you dramatically complain or feign helplessness to manipulate someone, roll+CHA.
+ WIN: They give in to your demands immediately without further argument.
+ HIT: They relent but choose one: assign an ally to watch you closely, demand a heavy favour from you later, or you lose face before the crew.
+ MISS: Your whining infuriates them; they seize control of the situation and impose their own terms on everyone present.
+
+3) Petty Sabotage (Stealth +DEX)
+When you covertly alter a machine, radio, or vehicle to delay an operation, roll+DEX.
+ WIN: The device fails at exactly the moment you choose; gain a Clue about its inner workings.
+ HIT: It works but choose one: obvious physical evidence points to you, it fails earlier than intended, or you break a secondary tool.
+ MISS: You get caught red-handed; the target takes Harm 1 and now knows your petty methods.
+
+4) Reluctant Expertise (Exploration +INT)
+When you examine strange technology or artefacts under severe duress, roll+INT.
+ WIN: You understand it instantly; ask the GM two questions from the list below.
+ HIT: Ask one question, but your panicky tampering triggers a warning siren or minor malfunction that draws attention.
+ MISS: You misread everything entirely, causing an immediate catastrophic fault that takes Harm 2 to someone nearby.
+Questions: How do I turn this off? What is its most dangerous flaw? How can I turn this against my enemies?
+
+5) Hypochondriac Recovery (Recovery +CON)
+When you retreat to nurse injuries and bemoan your frail health, clear one debuff or physical condition but choose one cost: consume a vital medical resource from the team, take Harm 1 from self-pity and exhaustion, or annoy your allies so much they refuse to help you for the rest of the scene.
+
+6) Snitch and Survive (Narrative +WIS)
+When you attempt to sell out your allies or cut a secret bargain with an enemy authority, roll+WIS.
+ WIN: The enemy accepts your offer; you gain freedom of movement in their territory and they spare your life.
+ HIT: They spare you but choose one: treat you as prisoner rather than ally, demand immediate actionable intelligence, or your allies witness the betrayal.
+ MISS: The villain sees through your treachery and orders your disposal; take Harm 3 immediately.
+

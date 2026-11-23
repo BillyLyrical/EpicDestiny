@@ -1,0 +1,41 @@
+[II] Underground Dealer | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+You peddle what people need most and cannot get legally, turning dependency into leverage across the city's shadow economy. Your wares range from illicit substances to whispered secrets, each transaction weaving tighter chains of obligation between supplier, dealer, and customer. You navigate a fragile equilibrium where quality means survival, debts are collected in blood or favour, and every deal carries the seed of its own undoing. The underworld trusts you because you deliver purity when they need it most - and remember exactly who owes what when things go sour.
+
+1) Fixer's Cut (Social +CHA)
+When you negotiate a deal in the underworld, roll+CHA.
+ WIN: You get exactly what you want; the other party feels they got a bargain and will return for more.
+ HIT: You get what you want but they feel cheated. Choose: they report you as unreliable to rivals, or demand double next time.
+ MISS: The deal sours instantly. You lose your product in the transaction and the other party now owes nothing while viewing you as a mark.
+
+2) Chemical Cushion (Risk +CON)
+When you consume your own product to dull pain, fear, or stress before a risky act, roll+CON.
+ WIN: You are immune to Fear or Pain penalties for the scene with no side effects.
+ HIT: You ignore the penalty but suffer a Crash after - exhaustion and tremors that give everyone present a Clue about your dependency.
+ MISS: The product is tainted or you have built tolerance. Take Harm 1 and become Wired; your next action must be aggressive or reckless, chosen by the GM.
+
+3) Street Pedigree (Exploration +WIS)
+When you enter a new district or seek information about the local underworld, roll+WIS.
+ WIN: You know safe houses, local mood, and who holds real power here. Gain a Clue about a hidden cache or valuable contact.
+ HIT: You get basic layout and one wary key contact who will trade info for something specific you must provide later.
+ MISS: You are recognised as an outsider or heat. Exits are watched, prices double, and someone is already following you.
+
+4) Vicious Market (Combat +DEX)
+When forced into a fight in your territory or a crowded area, roll+DEX.
+ WIN: You use the environment to gain advantage - knock over displays, use crowds as cover. Enemy is hindered; move or strike without retaliation this turn.
+ HIT: You create chaos confusing both sides. Everyone nearby takes Harm 1 from the commotion but the enemy still has a clear shot at you.
+ MISS: Your attempt fails spectacularly, drawing more attention and trapping you with the enemy in a worse position than before.
+
+5) Debt Collector (Risk +STR)
+When you move to collect a debt or reclaim stolen property through intimidation or force, roll+STR.
+ WIN: You recover the full amount or item and instil genuine fear. The debtor will avoid you for a week.
+ HIT: You recover half the value or partial item. The debtor is terrified but now considers you a direct threat they must eliminate eventually.
+ MISS: You are outmatched or outmanoeuvred. Lose the debt entirely and gain a Clue that three parties now know you as a soft touch.
+
+6) Pure Cut (Crafting +INT)
+When you spend an hour crafting a signature batch of product for a specific purpose, roll+INT.
+ WIN: You create a unique substance granting a specific one-time advantage such as sleeping for an hour or ignoring pain for ten minutes. This product is gone after use.
+ HIT: The product works but has a noticeable side effect - the sedative causes vivid nightmares, the stimulant causes heart palpitations that give away the user's position.
+ MISS: You waste materials and time. The resulting concoction is useless or dangerous to you; take Harm 1 from fumes or reaction.
+

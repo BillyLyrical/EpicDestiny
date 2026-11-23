@@ -1,0 +1,41 @@
+[II] Baroque Punk / Stitched Abomination | Heart: 5
+Signature: Looks(Imposing) Background(Academic) Drive(Survival) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Medical)
+
+An artificial humanoid assembled from gravedug remnants, stitched together with surgical thread and galvanized to life by storm-lightning and alchemy. You possess a towering patchwork frame reeking of alchemical fluid, dead yellow eyes, and crude copper staples holding your stolen aristocrat cloak in place. Your iron galvanic neck-bolts hum with residual charge as you pursue one desperate goal: proving to yourself and the world that within this monster's shell beats something worthy of being called a soul.
+
+1) Thunderous Slam (COMBAT +STR)
+When you hurl your unnatural bulk and galvanized fists into a foe in melee, roll+STR.
+ WIN: Deal Harm 3 and choose one: knock them prone, send them crashing through a wall, or disarm them completely.
+ HIT: Deal Harm 2 but choose one: your stitches strain making your next attack clumsy, you destroy something critical nearby, or you leave yourself open to a counter-strike.
+ MISS: Your wild swing misses and lodges deep in timber. The foe strikes back with Harm 2 while you struggle free.
+
+2) Corpse-Flesh Resilience (RECOVERY +CON)
+When you push your numb, reanimated body through severe physical trauma, fire, or poison, roll+CON.
+ WIN: You absorb the impact entirely, taking no Harm and emerging unflinching.
+ HIT: You hold together but choose one: a seam pops open leaving you vulnerable to a follow-up strike, an alchemical valve leaks attracting attention, or you drop an equipped item.
+ MISS: Your reanimated tissue fails, causing a severe tear. Take Harm 2 and your arm dangles limply until stitched.
+
+3) Anatomical Memory (EXPLORATION +INT)
+When you examine a dead body, surgical knife mark, or alchemical autopsy note, roll+INT.
+ WIN: You read the dead like an open ledger. Choose two: determine exact cause and time of death, identify the attacker's weapon or signature, learn if the corpse possesses usable organs or relics, gain 1 Clue about recent events.
+ HIT: You learn one detail but choose one: the visceral sight horrifies nearby allies, you ruin the corpse for future harvesting, or you trigger a lingering alchemical trap dealing Harm 1 to all present.
+ MISS: The dead flesh triggers painful misremembered sensory memories from your former lives. Take Harm 1 and gain no useful information.
+
+4) Voice from the Ashes (SOCIAL +CHA)
+When you attempt to communicate with or reason with a frightened, hostile, or superstitious mortal, roll+CHA.
+ WIN: Your booming, grave-like voice strikes awe and pity into their heart. Choose one: they stay their hand entirely, they answer one honest question truthfully, or they offer you temporary sanctuary from pursuers.
+ HIT: They listen but choose one: they demand you leave immediately after speaking, they whisper prayers that attract an Inquisitor within the hour, or they agree only if an ally speaks for you first.
+ MISS: They recoil in utter horror and scream for the witch-hunters. A mob forms within minutes, armed with torches and pitchforks.
+
+5) Lightning Discharge (RISK +CON)
+When you open your Galvanic Core to release stored electrical energy in a wide surge, roll+CON.
+ WIN: Arc lightning leaps from your frame. Deal Harm 2 to all nearby foes and choose two: blind them with a flash for the next turn, short-circuit alchemical war-machines within range, or clear a path through an enemy line.
+ HIT: The surge discharges but choose one: your internal coils overheat (take Harm 1), you inadvertently shock an adjacent ally dealing Harm 1 to them, or your core empties completely leaving you vulnerable.
+ MISS: The electrical discharge backfires into your nervous system. Take Harm 2 and your muscles lock in excruciating agony for the rest of the scene.
+
+6) Alchemical Reconstruction (CRAFTING +INT)
+When you use a quiet hour with surgical tools to repair or upgrade your flesh using harvested parts, make this choice without rolling:
+- Gain razor-sharp bone claws that slice through leather and light armour as if they were cloth, at the cost of burning through all your alchemical thread.
+- Remove one persistent debuff affecting you but leave a grotesquely unstable graft that draws unwanted attention from onlookers.
+- Repair damaged limbs entirely but suffer foreign tissue pain, making it harder to focus on subtle details until removed.
+

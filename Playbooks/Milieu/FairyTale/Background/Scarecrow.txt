@@ -1,0 +1,41 @@
+[I] FairyTale / Scarecrow | Heart: 2
+Signature: Looks(Ragged) Background(Rural) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A patchwork frame of stitched burlap and dry straw brought to life by stray magic, wandering between clumsy buffoonery and surprising flashes of rustic wisdom. You search for a brain, a purpose, or simply an open road - proving that hollow form can house genuine insight while remaining vulnerable to wind, flame, and the cruel laughter of those who underestimate you.
+
+1) Crow-Frightening Rattle (Risk +CHA)
+When you wave your arms and let out a sudden squawk to startle foes, roll+CHA.
+ WIN: Enemies break rank and drop their weapons in confusion.
+ HIT: You startle them but lose balance and tumble over, giving them an opening.
+ MISS: They laugh at your display and step forward to strike you while off-balance.
+
+2) Stuffed Body (Combat +CON)
+When you take a heavy blow from a bludgeon or piercing blade, roll+CON.
+ WIN: The attack passes through dry straw and loose cloth; you suffer no harm.
+ HIT: You absorb the hit but drop essential straw, making you easier to ignite.
+ MISS: The strike cuts your binding ropes, scattering your limbs across the floor.
+
+3) Accidental Brilliance (Exploration +INT)
+When you offer a nonsensical idea about a complex puzzle or secret mechanism, roll+INT.
+ WIN: Your wild guess hits the mark, uncovering the solution or hidden door.
+ HIT: You reveal a useful clue but accidentally trigger a minor cosmetic trap.
+ MISS: Your clumsy prodding sets off the main trap; take Harm 2.
+
+4) Needles & Thread (Recovery +INT)
+When you use coarse twine and scrap cloth to patch up yourself or an ally's wounds, roll+INT.
+ WIN: The target recovers from their injuries and clears any bleeding penalties.
+ HIT: The repair works but the stitching is tight; they move awkwardly until restitched.
+ MISS: The thread snaps, leaving the wound worse off than before.
+
+5) Rustling Philosophy (Social +WIS)
+When you share simple farmyard logic to defuse an argument or comfort a troubled soul, roll+WIS.
+ WIN: The target drops their anger or grief and gains renewed clarity.
+ HIT: They listen but treat you like a simple child, underestimating your insight.
+ MISS: They take your words as an insult and grow cold or hostile toward you.
+
+6) Scattered Straw Stand (Combat +DEX)
+When your body is torn apart in combat, roll+DEX to let the wind carry your straw behind enemy lines.
+ WIN: You reassemble behind them, dealing Harm 3 with a sweeping pitchfork strike.
+ HIT: You reassemble but leave behind an arm or leg; take Harm 1 and fight unarmoured.
+ MISS: The wind scatters your straw too far; you lie helpless as loose rags until gathered.
+

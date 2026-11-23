@@ -1,0 +1,35 @@
+[I] Baroque Punk / Tartaglia | Heart: 2
+Signature: Looks(Eccentric) Background(Clerical) Drive(Justice) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Scholarly)
+
+A spectacled, stuttering magistrate whose bloated legalese and physical bungling turn simple affairs into labyrinthine disasters. You wield iron-gall ink and forgotten statutes as weapons, paralyzing enemies with bureaucratic gridlock while tripping over your own robes. Your authority is absolute on paper - in reality, you are a quivering notary who survives by citing Clause 42-B at the moment of death.
+
+1) Stammering Filibuster (Social +CHA)
+When you stall an interaction with endless legal jargon and repetitive phrasing, roll+CHA.
+ WIN: Listeners are paralyzed by confusion. Choose 2: they step aside, they sign what you present, your allies act unnoticed.
+ HIT: You stall them but choose 1: an impatient guard draws a weapon to silence you, your speech trails off and you must restart from the beginning, they demand a steep processing fee before proceeding.
+ MISS: Your stuttering infuriates the target. They grab you by the collar and drag you toward their superior for immediate questioning.
+
+2) Blind Myopia (Exploration +INT)
+When you peer through thick spectacles to inspect a document, trap, or hidden seal, roll+INT.
+ WIN: You spot the precise flaw, forgery, or mechanical fault. Gain a Clue about how to exploit it.
+ HIT: You find the clue but choose 1: your spectacles fall into the dirt, you mistake a minor detail for a major threat and overreact, you walk directly into a secondary danger while examining.
+ MISS: Your poor eyesight misleads you entirely. You read a deadly trap as a harmless fixture and step onto it, taking Harm 2.
+
+3) Spectacled Bungle (Risk +DEX)
+When you trip, spill ink, or stumble backward during a tense moment, roll+DEX.
+ WIN: Your clumsy fall accidentally disarms a trap, knocks over a key obstacle, or avoids an incoming blow entirely.
+ HIT: You avoid the immediate threat but choose 1: you ruin an important document with spilled ink, your satchel bursts open scattering contents across the floor, you land prone and must crawl to rise.
+ MISS: Your bungle knocks you directly into danger. You take Harm 2 and drop whatever you were holding.
+
+4) Legal Injunction (Narrative)
+When you present an imposing legal writ or municipal ordinance to halt an official's action, they must freeze until higher courts convene - unless the official is corrupt, in which case they pretend to examine it while reaching for their sidearm.
+
+5) Ink-Splashed Defense (Combat +STR)
+When you lash out with a heavy brass seal, hurl ink, or swat with a thick ledger, roll+STR.
+ WIN: Deal Harm 2 and choose 1: blind the foe with black ink so they cannot see you retreat, knock off their helmet exposing their head, force them to stumble over your satchel.
+ HIT: Deal Harm 1 but choose 1: your ledger splinters in half, ink covers your own face obscuring your vision, you overextend and leave yourself open to a counter-strike.
+ MISS: You swing wildly and drop your weapon. The foe takes advantage, dealing Harm 2 to you.
+
+6) Clause 42-B (Performance)
+When you cite an obscure municipal statute to void a contract, debt, or arrest warrant against you or an ally, choose 1: the claim is legally voided on the spot but the opposing party marks you for assassination, OR a magistrate must hear the case tomorrow and imposes a heavy administrative fine in the meantime.
+

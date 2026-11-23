@@ -1,0 +1,42 @@
+[III] High Fantasy / Spellforged Warrior | Heart: 5
+Caster: Level II: Arcane (Runic)
+Signature: Looks(Imposing) Background(Academic) Drive(Perfection) Weapon(Heavy) Armour(Superior) Mobility(Augmented) Kit(Technical)
+
+A warrior whose flesh has been replaced by rune-etched steel and arcane machinery, their soul bound to a living artifact body that hums with internal mana. They channel enchantments through pistons and gears, striking with bone-crushing force while absorbing blows into their core matrix. Yet the same systems that grant them power can misfire, leak raw magic, or lock up entirely - making every triumph a gamble against their own mechanical fragility.
+
+1) Kinetic Overload Strike (COMBAT +STR)
+When you channel internal mana through your enchanted limbs to deliver a devastating blow, roll+STR.
+ WIN: You shatter armour and send the target flying. Deal Harm 3 and choose one: knock down all adjacent foes or gain a Clue about their structural weakness.
+ HIT: Your strike lands true but feedback rattles your system. Deal Harm 2 and choose one: take Harm 1 from internal recoil, your joints lock (-1 on next DEX roll), or your glow reveals hidden watchers.
+ MISS: Your core misfires, leaving you exposed. The target strikes back with Harm 2 and gains the initiative.
+
+2) Aegis Plating Deflection (RECOVERY +CON)
+When an incoming attack or hazard strikes your metal-plated form and you lock your rune-matrix to absorb it, roll+CON.
+ WIN: You completely negate the damage, absorbing the energy safely into your core.
+ HIT: You block the worst of the impact but choose one: take Harm 1 from a localized fracture, your matrix flickers (-1 on next CON roll), or you must spend a Clue to stabilise yourself.
+ MISS: The blow strikes a vulnerable seam in your artifact body. Take Harm 3 and the attacker gains a Clue about your weak points.
+
+3) Scan the Weave (EXPLORATION +INT)
+When you use your internal runic sensors to analyse an enemy spell, magical trap, or structural weakness, roll+INT.
+ WIN: You perceive three exact mechanical or magical truths about the target and gain a Clue to exploit them.
+ HIT: You detect one primary weakness but choose one: data influx fries your optical sensors (-1 on next perception check) or the scan alerts the caster.
+ MISS: Your internal sensors are overwhelmed by feedback. Take Harm 1 and the GM reveals one false reading that misleads you.
+
+4) Sovereign of the Forge (SOCIAL +CHA)
+When you project the raw, terrifying aura of a walking ancient artifact to command obedience or awe, roll+CHA.
+ WIN: Mortals and lesser constructs bow before your mechanical majesty, yielding to your demands without question.
+ HIT: They submit but choose one: their obedience is rooted in superstitious terror, they demand a heavy toll, or the display costs you a Clue.
+ MISS: Your display is seen as an unnatural abomination. The nearest hostile party attacks immediately with Harm 1.
+
+5) Runic Disruption Pulse (MAGIC +WIS)
+When you unleash a shockwave of anti-magic and kinetic force from your core to shatter enemy spells, roll+WIS.
+ WIN: All active spells, magical barriers, and constructs within the area are instantly dispelled or short-circuited.
+ HIT: The magic is disrupted but the pulse drains your system. Choose one: lose passive bonuses until rest, take Harm 1 from feedback strain, or spend a Clue to recover stability.
+ MISS: The pulse rebounds inward, locking up your rune-matrix. Take Harm 2 and all your magical abilities fail until you complete a repair ritual.
+
+6) Armageddon Core Detonation (NARRATIVE +STR)
+When you crack open your internal reactor core to unleash a localized apocalypse of pure arcane-kinetic force, roll+STR.
+ WIN: The blast completely vaporises a fortress wall, enemy battalion, or major environmental hazard, leaving a glowing crater of fused glass.
+ HIT: The blast achieves total destruction but the toll is massive. Choose one: you are knocked offline for twenty-four hours, your maximum Heart permanently reduces by 1, or the radiation corrupts the surrounding area.
+ MISS: The core dumps prematurely, tearing your artifact body apart. Take Harm 5 and all nearby allies take Harm 2 from the blast.
+

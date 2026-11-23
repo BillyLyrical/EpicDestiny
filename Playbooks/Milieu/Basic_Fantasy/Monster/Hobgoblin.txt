@@ -1,0 +1,41 @@
+[II] Basic Fantasy / Hobgoblin | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Martial) Armour(Heavy) Mobility(Foot) Kit(Combat)
+
+A hobgoblin is a disciplined soldier who trades goblinoid chaos for rigid drill and martial order. You lead ranks in tight phalanx formations, barking commands that turn ragged fighters into an unbreakable line. Where other goblins scavenge and squabble, you forge soldiers through iron discipline - proving that even the so-called savages can master tactics, strategy, and the art of holding ground against any foe.
+
+1) Drillmaster's Strike (Combat +STR)
+When you strike at an enemy while standing shoulder-to-shoulder with an ally, roll+STR.
+ WIN: Deal Harm 2. Your ally gains a clear opening against that same target - their next attack ignores the enemy's shield or guard.
+ HIT: Deal Harm 1. Choose one: you overextend and the enemy strikes you for Harm 1, or your ally is exposed and takes Harm 1.
+ MISS: Your strike misses and breaks formation. The enemy strikes both you and your adjacent ally for Harm 1 each.
+
+2) Phalanx Brace (Risk +CON)
+When you lock shields with an adjacent ally to absorb a charge, volley, or crushing blow meant for either of you, roll+CON.
+ WIN: The blow breaks against your combined defence. Neither of you takes Harm and the attacker is pushed back one step.
+ HIT: You hold but choose one: your shield splinters and is destroyed, or you are driven back one step, breaking contact with your ally.
+ MISS: The force shatters your guard. Both you and your ally take Harm 2 and are knocked prone.
+
+3) Tactical Assessment (Exploration +WIS)
+When you study an enemy formation, fortified position, or dungeon chokepoint before engaging, roll+WIS.
+ WIN: You identify two tactical details. Ask the GM two questions from this list and gain a Clue about exploiting your answer: Where is their weak point? Who commands them? What trap or ambush is set?
+ HIT: Ask one question and gain a Clue, but your scrutiny alerts them to your presence.
+ MISS: You misread their strength. They have a reserve force or hidden advantage you failed to spot - the GM reveals it now.
+
+4) Iron Command (Social +CHA)
+When you bark a clear tactical order at an ally who is faltering, confused, or afraid in combat, roll+CHA.
+ WIN: The ally snaps into focus. They immediately recover from one mental effect and gain a Clue about the best immediate action to take.
+ HIT: They steady themselves but carrying out your order puts them directly in harm's way - the GM specifies how.
+ MISS: Your harsh command backfires. The ally hesitates or panics, dropping their weapon or shield.
+
+5) Sound the Signal (Narrative +INT)
+When you blow your signal horn to coordinate a tactical movement by your group across open ground or a large chamber, roll+INT.
+ WIN: All allies can reposition without triggering enemy counter-attacks. You choose where each ally moves within line of sight.
+ HIT: Allies move safely but the loud signal alerts enemies in adjacent rooms or corridors - the GM specifies who and what.
+ MISS: The signal is misread. One ally moves to the wrong position, exposing themselves to a clear attack for Harm 2.
+
+6) No Step Back (Thematic +CON)
+When you stand your ground and rally wavering allies or NPCs against overwhelming odds, roll+CON.
+ WIN: Allies within earshot become unshakeable. They ignore fear effects for the rest of the scene and each can spend a Clue to shrug off one instance of Harm 1-2.
+ HIT: They hold their ground but you must absorb the heaviest enemy strike yourself - take Harm 3 from the next attack on your group.
+ MISS: Your rally fails. The line breaks into disorganized retreat and enemies pursue freely.
+

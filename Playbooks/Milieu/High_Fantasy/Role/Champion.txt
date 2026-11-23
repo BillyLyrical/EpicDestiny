@@ -1,0 +1,41 @@
+[III] High Fantasy / Champion | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Combat)
+
+The gleaming champion who leads from the front, calling out enemy commanders to single combat while surveying battlefields for tactical advantage. Your martial code demands boldness over caution - you leap into danger rather than wait, charge ahead rather than flank, and value honour in defeat as much as victory. This makes you inspiring to allies but a tempting target for enemies who prefer crossbow fire from cover to fair swordplay.
+
+1) Martial Precision (Combat +STR)
+When you strike at an enemy with complete focus and classic martial form, roll+STR.
+ WIN: You deal Harm 2 to your target and they stumble back, giving you the open ground you wanted.
+ HIT: You deal Harm 1 but choose one: your weapon binds momentarily against theirs, you drop your defensive guard, or you draw the immediate wrath of surrounding foes.
+ MISS: Your blow is parried cleanly and your overextended stance leaves you exposed; take Harm 1 from a riposte.
+
+2) Challenge the Strong (Social +CHA)
+When you call out a prominent enemy commander or champion to single combat, roll+CHA.
+ WIN: They accept and step forward, ordering their subordinates to hold back. You gain the open field against them alone.
+ HIT: They accept but set a condition: they take the high ground, strike first, or bring one retainer into the circle.
+ MISS: They mock your call and order their forces to overwhelm you at once; take Harm 2 from the initial volley.
+
+3) Assessment of the Field (Exploration +WIS)
+When you survey a battlefield or contested zone before committing to action, roll+WIS.
+ WIN: Ask the GM two questions: Where is the enemy line weakest? What hidden hazard or terrain advantage can we exploit? Who among the enemies commands the most authority? You gain a Clue about their disposition.
+ HIT: Ask one question from above but your surveying exposes your strategic position to enemy scouts.
+ MISS: You misread the layout entirely; an ambush you failed to spot springs into action and take Harm 1.
+
+4) Heroic Leap (Risk +DEX)
+When you throw yourself over dangerous hazards, broken battlements, or directly into the thick of enemy ranks, roll+DEX.
+ WIN: You land gracefully where intended in an imposing posture; your sudden appearance causes nearby foes to hesitate.
+ HIT: You make it across but choose one: you lose your footing and stumble, an item slips from your belt, or you suffer Harm 1 from the landing.
+ MISS: You crash down hard short of your goal into a terrible position; take Harm 2 and enemies close in on you.
+
+5) Iron Citadel (Combat +CON)
+When you brace your body and weapon to weather a brutal tide of attacks, roll+CON.
+ WIN: You absorb the assault completely, negating all harm from this volley, and your stance holds firm against the pressure.
+ HIT: You hold your ground and negate the damage but choose one: your armour takes heavy wear, you are pinned in place until your next turn, or your stance leaves you winded and slow to react.
+ MISS: Your defensive stance collapses under sheer force; take Harm 2 from the impact.
+
+6) Paragon's Charge (Narrative +CHA)
+When you rally demoralised allies by committing to a dangerous vanguard charge yourself, roll+CHA.
+ WIN: Allies clear their hesitation and follow your lead with renewed confidence; NPC followers hold their line without flinching while PC allies find themselves in better positions to act.
+ HIT: Allies rally and follow but the charge draws every enemy ranged weapon and major threat directly onto you.
+ MISS: Your heroic charge isolates you completely as your allies falter or break rank behind you; take Harm 1 from the exposure.
+

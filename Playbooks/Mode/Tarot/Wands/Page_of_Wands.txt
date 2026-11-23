@@ -1,0 +1,35 @@
+[I] Page of Wands | Heart: 2
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+The Page of Wands is curiosity incarnate, an eager messenger whose naive boldness sparks adventure wherever they go. They explore the world with wide-eyed wonder, stumbling into volatile situations and disrupting stagnant intrigues with fresh energy that forces everyone around them into motion. Their innocent questions reveal hidden truths, their enthusiasm ignites action in those who have grown cynical, and their restless feet carry them to places others fear to tread. But their lack of caution is both gift and curse - they see possibilities where others see only danger, yet this same quality leads them directly into traps designed for someone more careful. They remind everyone around them of what it felt like to be young and fearless, even as they rush toward dangers that wiser folk would avoid.
+
+1) Ask the Question (Social +CHA)
+When you ask a direct, honest question that no one else would dare to ask, roll+CHA.
+ WIN: You get the truth; choose 2: learn a secret, gain an ally's trust, disrupt a deception.
+ HIT: You get a partial truth; choose 1: someone is deceived, you attract unwanted attention, you make someone deeply uncomfortable.
+ MISS: The question backfires; your target turns on you and reveals something damaging about yourself instead.
+
+2) Light the Fuse (Risk +CON)
+When you act on enthusiasm without considering the consequences, roll+CON.
+ WIN: Your boldness pays off; choose 2: spark immediate action from others, gain a temporary ally, learn something crucial.
+ HIT: Your enthusiasm is partial; choose 1: take Harm 1, attract unwanted attention, cause collateral damage to an object or plan.
+ MISS: Your enthusiasm destroys what you meant to help; take Harm 2 and the situation worsens for everyone involved.
+
+3) Eager Footsteps (Exploration)
+When you explore a new place with boundless curiosity and energy, you discover something interesting or useful that others would have missed. However, your restless exploration also draws attention to yourself or disturbs whatever was there before.
+
+4) Unfiltered Curiosity (Narrative +INT)
+When you examine something with genuine, unguarded interest, roll+INT.
+ WIN: You understand it fully; choose 2: learn the truth about it, gain an insight into how to use it, find a hidden purpose for it.
+ HIT: You understand partially but expose yourself; choose 1: someone notices your scrutiny and becomes wary, you become overwhelmed by what you see, you misinterpret one crucial detail.
+ MISS: Your curiosity blinds you to danger; take Harm 1 and whatever you were examining turns against you or reveals something terrible.
+
+5) Unexpected Message (Thematic +WIS)
+When you deliver a message you know will cause chaos but the truth must be told, roll+WIS.
+ WIN: The message lands perfectly; choose 2: the truth is revealed to all present, the situation changes dramatically in your favour, you are rewarded for your courage.
+ HIT: The message is partial or misunderstood; choose 1: it causes panic among some listeners, it is misinterpreted by a key figure, you are blamed for the disruption.
+ MISS: The message is a trap; whoever sent it uses your delivery to pin blame on you and take Harm 2 from their retaliation.
+
+6) Wild Idea (Narrative)
+When you propose a bold, unconventional plan that no one else would consider, choose what it costs you: your reputation if it fails, personal leadership of the effort, or alienating cautious allies. Your idea inspires immediate action and forces everyone present to commit to it without delay.
+

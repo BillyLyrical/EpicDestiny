@@ -1,0 +1,38 @@
+[I] Pulp / Gentleman | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Duty) Weapon(Martial) Armour(Light) Kit(Influence)
+
+An aristocratic master of etiquette, dueling, and high-society clout who views violence as a regulated art and treats their personal word as absolute law. The Gentleman moves through salons and battlefields alike with the same cold, haughty posture, demanding satisfaction for slights real or imagined while protecting those bound to them by loyalty or obligation. Their rigid code elevates them above common brawls but leaves them vulnerable to those who play by no rules at all - a tragicomic tension between grand airs and petty humiliations that defines every encounter.
+
+1) Give Your Word (Narrative +CHA)
+When you make a solemn, binding promise to an ally or neutral party, roll+CHA.
+ WIN: Your word is absolute law. The GM must give you a clear opening to fulfill it despite any disadvantage. You gain a Clue about how to keep your word when obstacles arise.
+ HIT: Your word is accepted but imposes a harsh burden - choose 1: sacrifice a key resource; accept a tight deadline; take on a personal enemy.
+ MISS: Your integrity is publicly doubted through deceit or misfortune. The person you promised gains leverage over you; they may call you out at any time.
+
+2) Demand Satisfaction (Social +CHA)
+When you call out an insult to your honour, a lady's reputation, or your flag, roll+CHA.
+ WIN: The offender yields completely. Choose 1: they issue a humbling public apology; they accept a formal duel on terms you dictate; their allies distance themselves from them in shame.
+ HIT: The offender agrees to duel but sets uncomfortable terms - choose 1: dangerous venue; weapons chosen by rival; allies barred from attending.
+ MISS: The offender laughs off your challenge or brands you a pompous fraud before witnesses. They gain the upper hand socially and may press their advantage immediately.
+
+3) Duel of Honor (Combat +DEX)
+When you engage an enemy in formal single combat without outside interference, roll+DEX.
+ WIN: You win the bout cleanly with flawless technique. Deal Harm 2 to your opponent, restore your honour before witnesses, and their allies hesitate to confront you afterward.
+ HIT: You win but take a blow - choose 1: take Harm 1; your weapon is damaged beyond repair; the defeated opponent pulls a cowardly dirty trick as they fall.
+ MISS: You are bested or struck down through underhanded tactics. Take Harm 2 and your honour before witnesses is compromised; the victor may dictate terms.
+
+4) Fair Play (Risk +WIS)
+When you insist on equal footing before engaging a rival or tackling a dangerous situation, you neutralize one unfair advantage, trap, or environmental hazard affecting you or your opponent. In exchange, surrender something of value to the fiction - choose 1: give up your own positional advantage; allow them first strike; reveal your intentions openly; accept a visible mark or wound as proof of fairness.
+
+5) Noble Demeanor (Social +INT)
+When you use aristocratic etiquette, knowledge of codes, and high-society standing to command respect in formal settings, roll+INT.
+ WIN: High society bends to your presence and proper forms. Choose 2: gain entry to private galas or restricted chambers; silence a commoner's opposition through proper rebuke; identify a forged document or false title without rolling; compel a noble to honour their obligations.
+ HIT: You secure compliance but draw cold disdain - choose 1: rivals mark you as a target for later; you must pay a steep social bribe; you are saddled with an annoying noble companion who follows your every move.
+ MISS: Your behaviour is mocked as pretentious drivel before the assembled company. You lose face and any further attempts to command respect here fail until you depart.
+
+6) Unyielding Integrity (Thematic +CON)
+When you stand firm against torture, mind-altering influences, or lucrative corruption while others watch, roll+CON.
+ WIN: Your resolve is unbreakable. You ignore the effect entirely and your example inspires all allies present; they act with renewed confidence and the GM must show their support concretely.
+ HIT: You resist but the strain takes its toll - choose 1: suffer Harm 1 from stress; take a visible mark of the ordeal that others can see; lose an item of personal significance to the corrupting force.
+ MISS: Your discipline shatters under pressure, causing you to yield to temptation or force before witnesses. The corrupting influence gains a foothold in your life that will resurface later.
+

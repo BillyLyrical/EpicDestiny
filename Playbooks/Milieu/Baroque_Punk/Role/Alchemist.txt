@@ -1,0 +1,42 @@
+[I] Baroque Punk / Alchemist | Heart: 2
+Caster: II: Transmutation, Evocation
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Kit(Technical)
+
+An obsessive chemical scholar who brews corrosive acids, choking smoke, and volatile quicksilver concoctions to alter matter and decimate foes in a Renaissance wracked by superstition. Acid-pitted leather coat, brass safety goggles, fingers stained with reagents, perpetually smelling of sulfur and copper. Treats every situation as an experiment waiting to be conducted.
+
+1) Vitriol Flask (Combat +DEX)
+When you hurl a glass flask of pressurized acid, quicksilver, or Greek fire at a target or doorway, roll+DEX.
+ WIN: The flask shatters on target. Deal Harm 2 and melt nearby physical cover or weapons.
+ HIT: The flask deals Harm 1 but the chemical splash is untamed - choose one: you take Harm 1 from splash-back, acid fumes obscure your sight until cleared, or fire spreads to nearby wooden structures.
+ MISS: The flask drops at your feet and shatters against your own gear. You take Harm 2 and lose the contents.
+
+2) Corrosive Touch & Transmutation (Magic +INT)
+When you apply catalytic quicksilver and caustic agents to transform or rot inanimate matter, roll+INT.
+ WIN: You alter the material's state in seconds - transmute iron bars into brittle slag, turn lead into glass, or neutralize toxic pools.
+ HIT: The transmutation works but reaction heat or fumes take a toll - choose one: it takes several minutes, emits a loud hiss that alerts nearby guards, or you must consume rare catalysts from your kit.
+ MISS: The chemical catalyst backfires, permanently fusing or destroying the object in an unintended way and releasing toxic vapours.
+
+3) Choking Smoke Screen (Stealth +CON)
+When you smash a sulfur smoke pot at your feet to break line of sight and cover an escape or movement, roll+CON.
+ WIN: Dense burning smoke fills the room. You and allies reposition without drawing attacks; enemies in the smoke are blinded and coughing until cleared.
+ HIT: The smoke covers your retreat but choose one: you choke on your own fumes until cleared, companions become separated in the gloom, or the thick smoke alerts the entire garrison.
+ MISS: The smoke pot fails to ignite properly, filling only your lungs with caustic gas. You take Harm 1 and are blinded until cleared.
+
+4) Volatile Detonation (Risk +WIS)
+When you ignite an unstable alchemical charge or rigged quicksilver bomb in close quarters, roll+WIS.
+ WIN: The explosion detonates with catastrophic force. You breach heavy gates or wipe out tight enemy formations while shielding yourself behind your heavy apron.
+ HIT: The bomb achieves its goal but the blast wave hits close to home - choose one: take Harm 2, your hearing is deafened for the scene, or your remaining alchemical supplies are ruined by the blast.
+ MISS: The charge detonates early in your hands. Take Harm 3 and lose all nearby alchemical gear.
+
+5) Counter-Agent Negotiation (Social +CHA)
+When you use the threat of a slow-acting alchemical poison or promise of its rare antidote to leverage an opponent, roll+CHA.
+ WIN: They capitulate to your terms - reveal their employer, grant passage through a guarded zone, or hand over restricted keys and documents.
+ HIT: They yield but demand absolute proof - choose one: you must administer a mild dose to prove potency, they comply but mark you for assassination once cured, or they demand a hostage.
+ MISS: They call your bluff or panic and attack recklessly, preferring death to submission.
+
+6) Transmuter's Elixir (Recovery +INT)
+When you brew and administer an experimental alchemical tonic to cure or mutate a body, roll+INT.
+ WIN: The drinker's body responds instantly - cure all physical poisons and diseases, restore health, or grant them darkvision and kinetic speed for one scene.
+ HIT: The tonic works but causes grotesque side-effects - choose one: the target suffers skin discoloration and agony until rested, violent nausea, or it requires rare catalysts from your kit.
+ MISS: The elixir acts as a severe toxin or causes unstable bodily mutation. The target takes Harm 2.
+

@@ -1,0 +1,41 @@
+[I] Action / Wire Rat | Heart: 2
+Signature: Looks(Ragged) Background(Military) Drive(Curiosity) Weapon(Light) Armour(Light) Kit(Technical)
+
+The Wire Rat is the team's nervous system - perpetually plugged into feeds, tuning frequencies, and piloting remote drones to see what everyone else misses. They know everything happening everywhere except right next to them: they can spot an ambush a mile away but get blindsided by someone walking up behind their chair. Their power lies in distance, trading physical presence for omniscient awareness through screens and speakers. When the drone crashes or the signal dies, all that remains is a fidgeting operator with tangled cables and no eyes.
+
+1) Recon Flight (Exploration +INT)
+When you pilot a drone into unmapped or hostile territory to scout ahead, roll+INT.
+ WIN: You map the area completely - enemy positions, automated defenses, and entry points identified without alerting anyone. Gain a Clue about their layout.
+ HIT: You scout successfully but choose one: the drone's battery runs low (one more flight only), video feed degrades with static (lose detail on distant targets), or a guard hears the rotor whine and looks up suspiciously.
+ MISS: Your drone is spotted and shot down. The enemy now knows someone is watching - they tighten security and post a lookout for aerial surveillance.
+
+2) Comms Intercept (Stealth +WIS)
+When you scan local radio frequencies to tap into enemy tactical channels, roll+WIS.
+ WIN: You intercept their unencrypted comms cleanly. Learn their plans, codes, or weaknesses. Gain a Clue about their intentions.
+ HIT: You tap the feed but choose one: the signal is heavily garbled (partial info only), the enemy uses coded callsigns you do not understand, or counter-intel notices a passive listener and begins monitoring for your transmission.
+ MISS: You accidentally transmit feedback on their frequency. The enemy knows someone is listening and traces the signal back toward your position.
+
+3) Tactical Relay (Social +CHA)
+When you guide an ally through high-risk terrain using real-time drone telemetry and earpiece instructions, roll+CHA.
+ WIN: Your ally receives precise movement calls, navigating past guards and traps without detection or alarm.
+ HIT: Your instructions are clear but choose one: video lag causes split-second delay in callouts, your chatter distracts the ally (they fumble their next action), or the transmission creates RF noise that could be detected by enemy scanners.
+ MISS: You misread the camera angle and give a terrible callout. Your ally walks straight into line of sight or triggers a trap - they take Harm 1 from surprise.
+
+4) Field Patch (Crafting +DEX)
+When you repair a damaged drone, jury-rig a burnt-out antenna, or assemble an electronic gadget under field conditions, roll+DEX.
+ WIN: You restore the gear to full functionality quickly and quietly. It is ready for immediate use.
+ HIT: The gear works but choose one: it is held together with tape and wire (breaks after one use), the repair takes twice as long as expected, or you consume your last spare parts.
+ MISS: Your repair attempt short-circuits the device permanently. It is scrap now - no more flights or signals from it.
+
+5) Signal Jam (Combat +INT)
+When you activate a broadband electronic countermeasure rig to blind enemy sensors, radios, or remote detonators, roll+INT.
+ WIN: All radio comms, remote triggers, and wireless sensors in the sector are fried or suppressed for one scene. Enemy coordination collapses into confusion.
+ HIT: You jam the zone but choose one: your own team's wireless comms go dark too, the jammer's battery drains instantly (one use only), or enemy electronic warfare units trace the jammer's source location.
+ MISS: Your jammer overloads and fries your own headset. Enemy comms remain operational while you are deafened to their chatter for the rest of the scene.
+
+6) Kamikaze Drone (Risk +DEX)
+When you fly a drone rigged with explosives or flashbangs directly into a cluster of hostiles, roll+DEX.
+ WIN: The drone detonates on target, dealing Harm 3 to all in blast radius and blinding or disorienting the squad completely for one round.
+ HIT: The drone hits but choose one: the blast catches secondary structural elements (debris falls), the detonation is slightly off-center (suppresses rather than disables - Harm 2 instead), or your control rig takes feedback damage (Harm 1 to you).
+ MISS: Hostiles shoot the drone down mid-flight right next to your position. You take Harm 2 from the explosion and shrapnel.
+

@@ -1,0 +1,42 @@
+[I] Basic Fantasy / Conjurer | Heart: 2
+Caster: III: Arcane (Spatial)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A daring dimensional scholar who rips open glowing portals to call forth loyal familiars, bound constructs, and ferocious elemental beasts. Your magic is powerful but unreliable - every summoning risks going wrong, from unruly imps to misread runes that draw hostile void spirits. Yet you keep trying, driven by unbound curiosity about the planes beyond our own. You carry silver chalk, a star-metal wand, and velvet pouches of rare incense, always ready to draw circles and burn offerings in the name of discovery.
+
+1) Summon Familiar (Magic +INT)
+When you draw a quick circle in the air to call forth a loyal magical familiar, roll+INT.
+ WIN: The familiar emerges fully bound and ready. It can scout, distract, or deliver messages as you direct.
+ HIT: The familiar arrives but choose one: it is unruly and demands your constant attention, it makes a loud pop that alerts nearby foes, or it appears slightly wrong which unsettles allies.
+ MISS: The portal snaps shut and pulls an aggressive unbound imp into the room instead. It attacks the nearest creature.
+
+2) Call Elemental Beast (Magic +INT)
+When you tear open a wide rift to summon a fierce elemental beast into battle, roll+INT.
+ WIN: The beast charges forth against your enemies. You can direct it to attack, absorb a blow for an ally, or crush obstacles.
+ HIT: The beast arrives but choose one: maintaining the link requires you to stay within sight of the portal, the beast acts recklessly and may target anything moving, or the portal discharge damages nearby structures.
+ MISS: The elemental beast arrives enraged and unmoored from your control. It attacks indiscriminately.
+
+3) Phase Shift (Risk +DEX)
+When you dive through a temporary rift to evade an incoming attack or hazard, roll+DEX.
+ WIN: You slip through space cleanly to a safe spot nearby, untouched by the danger.
+ HIT: You avoid the worst of it but choose one: you drop a held item, you land disoriented and stumble, or the rift leaves a glowing trail that marks your location for a moment.
+ MISS: You get caught in spatial turbulence and emerge at an unexpected location, taking Harm 1 from the jolt.
+
+4) Spatial Tether (Narrative +CHA)
+When you establish a magical link between yourself and an ally or object across a distance, roll+CHA.
+ WIN: Once this scene, you can instantly swap positions with the tethered target or pull them through space to your side.
+ HIT: The link forms but choose one: swapping causes brief nausea that leaves the traveler shaken, it costs you Harm 1 from the strain, or the tether hums audibly, drawing attention.
+ MISS: The tether snaps violently, shocking both ends of the link with Harm 1 each.
+
+5) Dimensional Blast (Combat +STR)
+When you tear open a micro-rift to discharge raw planar energy directly at a foe, roll+STR.
+ WIN: Deal your magic damage and choose one: knock the target back into a wall, pull them into melee range, or blind them with spatial sparks for a moment.
+ HIT: Deal your magic damage but choose one: the portal backlash knocks you flat, you draw immediate target focus from all nearby foes, or you must spend a moment recovering from the strain.
+ MISS: The rift collapses inward, pulling at your own gear or body. You take Harm 1 and lose a held item to the void.
+
+6) Portal Gate (Thematic +WIS)
+When you channel all your arcane strength to open a massive, stable portal across the dungeon, roll+WIS.
+ WIN: A wide gateway opens to a known safe location. Your entire party can step through safely.
+ HIT: The gateway opens but choose one: it remains open for only a few seconds requiring a rushed retreat, maintaining it costs you Harm 1 from exhaustion, or a wandering creature tries to cross from the other side.
+ MISS: The portal anchors to a dark hostile pocket plane instead. A void spirit emerges and attacks your party.
+

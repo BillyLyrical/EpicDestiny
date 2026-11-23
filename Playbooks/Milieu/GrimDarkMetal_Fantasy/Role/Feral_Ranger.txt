@@ -1,0 +1,42 @@
+[I] GrimDarkMetal Fantasy / Feral Ranger | Heart: 3
+Signature: Looks(Ragged) Background(Rural) Drive(Survival) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A grime-crusted, bone-gnawing wildling who stalks the black salt plains and poisoned swamps, hunting storm-warped beasts with feral cunning. You view civilization as a den of weak prey, yet you cannot survive alone in the wastes; your pack is both necessity and irritation. You feast on raw flesh, howl territorial claims that attract bigger predators, and teach the feeble to bite before the salt swallows them whole.
+
+1) Titan-Cleaver Strike (COMBAT +STR)
+When you sink a jagged bone or steel weapon into a foe with raw feral violence, roll+STR.
+ WIN: Deal your damage and rip away their defence - destroy their shield or reduce their armour by one step.
+ HIT: Deal your damage but choose: your weapon lodges in their flesh requiring two hands to wrench free, or they strike back for Harm 1.
+ MISS: You overswing and embed your blade in the ground; your foe closes distance and deals you Harm 2.
+
+2) Sniff the Runoff (EXPLORATION +WIS)
+When you track a creature through the wilds or scout dangerous terrain, roll+WIS. On a WIN ask two questions; on a HIT ask one. The GM answers truthfully from this list:
+- What danger lies immediately ahead?
+- What can I scavenge from what this creature left behind?
+- Where is the safest position to ambush from?
+On a MISS you lead your group into an ambush or pocket of volatile demon-gas; describe the immediate threat.
+
+3) Ghost of the Mire (STEALTH +DEX)
+When you smear yourself with mud, ash, or monster bile to stalk unseen through toxic ruins, roll+DEX.
+ WIN: You move completely undetected into striking distance or past guards without alerting them.
+ HIT: You remain hidden but choose: leave behind a piece of gear as bait, or suffer Harm 1 from burning chemical residue in your camouflage.
+ MISS: Your scent or noisy movement betrays you; the nearest guard spots you and raises the alarm to all within earshot.
+
+4) Gorge on the Foul (RISK +CON)
+When you consume raw corrupted monster flesh, toxic runoff water, or diseased carcass meat to survive, roll+CON.
+ WIN: You ignore hunger, thirst, and non-magical poison for the rest of the day; your body thrives on the corruption.
+ HIT: You stomach the meal but your body wracks with violent convulsions; you must drop everything and retch for a full minute before acting again.
+ MISS: Your throat fills with parasitic sludge-worms that choke off your airway; take Harm 2 and fall prone, gasping.
+
+5) Territorial Howl (SOCIAL +CHA)
+When you unleash an ungodly beastly roar to stake claim over territory or intimidate a pack, roll+CHA.
+ WIN: Foes hesitate in terror; the weakest flee and the strongest must declare their intentions before acting.
+ HIT: The weakest foes flee but the strongest monster singles you out as primary threat and charges you directly.
+ MISS: Your roar draws attention of a larger apex predator lurking nearby that now regards you as prey.
+
+6) Apex Scavenger (CRAFTING +WIS)
+When you harvest the heart, skull, or gland of a dead titan god, demon beast, or rare horror, roll+WIS.
+ WIN: You craft a visceral trophy or weapon component; choose one permanent benefit for your pack from this region's hazards.
+ HIT: You harvest the component but it decays quickly; you must use or craft it before the scene ends or it rots into worthless sludge.
+ MISS: The harvested organ bursts, spraying toxic demon-bile over you and anyone within arm's reach; all affected take Harm 1.
+

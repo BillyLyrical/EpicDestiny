@@ -1,0 +1,38 @@
+[II] Baroque Punk / Anatomist's Ghost | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Medical)
+
+You have stolen the secrets of flesh and bone from dissection tables and graveyards, blending science with sacrilege. Your hands heal grievous wounds or carve open arteries with equal skill; you graft limbs, enhance bodies, and whisper heretical truths that make Inquisitors tremble. But every act of mastery draws attention - from the Church, from restless corpses, and from your own creations when they stir to life. You walk between healing and desecration, always one slip away from becoming a monster yourself or feeding the pyres of the Holy Office.
+
+1) Surgeon's Hand (Recovery +INT)
+When you use anatomical knowledge to heal a wound or inflict injury with surgical precision, roll+INT.
+ WIN: Your work is flawless. Heal Harm 3 or inflict Harm 3 as the fiction demands.
+ HIT: You succeed but choose one: the process leaves you drained and shaken; the effect fades within hours; your tools leave distinctive marks that betray your methods.
+ MISS: Your hand slips. The target takes Harm 1 instead of healing, or your injury misses vital organs entirely. Blood and bone fragments scatter - evidence for any Inquisitor to find.
+
+2) Grave's Secrets (Exploration +WIS)
+When you examine a corpse or dying person to learn what they knew, roll+WIS.
+ WIN: The body yields its truths. Ask the GM three questions about their life, death, or secrets and receive clear answers.
+ HIT: You learn something but choose one: the knowledge comes as fragmented, cryptic impressions; the process leaves you emotionally hollow for a day; the corpse's spirit stirs restlessly nearby.
+ MISS: The dead overwhelm you. Flooded with their final agony and memories not your own - Harm 1 to your mind, and you must flee the body or risk losing yourself entirely.
+
+3) Fleshcraft (Crafting +INT)
+When you graft flesh, bone, or organs to repair, enhance, or create something new from parts, roll+INT.
+ WIN: Your forbidden artistry succeeds. Choose one: restore a lost limb; grant unnatural strength or resilience; fuse parts into a functioning hybrid creature under your control.
+ HIT: The graft takes but choose one: the creation is unstable and may rebel when stressed; visible scars mark the work as heresy; you're physically drained, unable to attempt another graft for days.
+ MISS: The flesh rejects itself. Grafted parts rot or twist into something alien - Harm 2 to whoever bears them, and the abomination draws every eye in the room.
+
+4) Heretic's Knowledge (Social +CHA)
+When you use forbidden anatomical truths to challenge Church authority or sow doubt among its agents, roll+CHA.
+ WIN: Your words strike deep. Choose one: an Inquisitor hesitates and withdraws; a cleric openly questions doctrine before others; you learn the true name of a local Church operative.
+ HIT: You plant seeds of doubt but choose one: they sense your heretical intent and watch you closely; your arguments leave evidence traceable to you; an ally is embarrassed and distances themselves.
+ MISS: Your heresy backfires. The Church agent denounces you publicly, naming your practices as sacrilege - the Inquisition now knows exactly what you do and where you work.
+
+5) Ghost's Veil (Stealth)
+When carrying surgical tools, body parts, or anatomical specimens, you may move through crowded places unseen by ordinary people. They look past you, assuming you're a servant, porter, or madman - someone beneath notice. This does not fool trained Inquisitors or those actively searching for you.
+
+6) Price of Knowledge (Risk +CON)
+When you push your anatomical knowledge beyond safe limits to achieve something extraordinary - halting death, reversing decay, or granting unnatural longevity - roll+CON.
+ WIN: Your body endures the strain and your knowledge prevails. The feat is accomplished as described in the fiction.
+ HIT: You succeed but pay a permanent price. Choose one: a visible physical deformity; chronic pain that worsens over time; inability to sleep without seeing corpses; loss of all natural hair; a voice like grinding bones.
+ MISS: Your body breaks under the strain. Harm 3 to yourself, and the attempt produces only waste flesh and blood - nothing more.
+

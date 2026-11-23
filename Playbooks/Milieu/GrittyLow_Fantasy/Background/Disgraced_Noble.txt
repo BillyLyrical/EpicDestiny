@@ -1,0 +1,43 @@
+[I] GrittyLow Fantasy / Disgraced Noble | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(Light) Kit(Influence)
+
+A fallen aristocrat clinging to faded titles, dangerous secrets, and the memory of a world that once knelt before you. You navigate courts and backstreets alike with ruined dignity, trading on old debts and buried scandals while maintaining the performance of authority you no longer possess. Your power lies not in what you command but in what you know, owe, and can still make others believe.
+
+Fallen Grace: After missing on any Disgraced Noble move, declare that humiliation fuels your next attempt. Take Harm 1 and immediately retry using a different Disgraced Noble move appropriate to the situation. If you miss again, suffer an additional consequence beyond the original failure.
+
+1) Invoke Title (Social +CHA)
+When you call upon your former rank, name, or bloodline to influence someone, roll+CHA.
+ WIN: They defer to your authority and reveal a Clue about their position or plans.
+ HIT: They listen but choose one: demand proof of identity, mock your faded status openly, or set an impossible condition for cooperation.
+ MISS: Your title means nothing here. A guard is called, you are ejected from the premises, or someone reveals they know your family's disgrace.
+
+2) Read the Court (Exploration +WIS)
+When you study a social gathering, negotiation, or power struggle for hidden dynamics, roll+WIS.
+ WIN: You identify two key relationships at play and gain a Clue about exploiting one of them.
+ HIT: You spot one dynamic but acting on it will expose your presence to someone watching carefully.
+ MISS: You misread the room entirely. Someone you assumed was an ally works against you, or you have walked into a trap set for nobles like you.
+
+3) Secrets Kept (Narrative +INT)
+When you reveal, withhold, or leverage a dangerous secret to control a situation, roll+INT.
+ WIN: You dictate the terms of exchange and gain a Clue about what else they are hiding.
+ HIT: They accept your information but choose one: demand additional proof before acting, set a deadline for results, or share the secret with an unintended third party.
+ MISS: The secret is already known to them, or it is false and they know it. Your credibility in this circle is shattered.
+
+4) Faded Elegance (Social +DEX)
+When you move with former grace, use etiquette, or display aristocratic bearing despite your circumstances, roll+DEX.
+ WIN: Others perceive you as someone worth knowing. You gain access to a conversation or location normally closed to you.
+ HIT: You impress them but choose one: someone recognises you from your fallen days, you draw the attention of a rival noble, or you must maintain the facade for hours without breaking.
+ MISS: Your pretence crumbles at the worst moment - a slip of the tongue, torn sleeve, or wrong fork reveals your true station to everyone present.
+
+5) Debt Called (Narrative +CHA)
+When you call in an old favour, obligation, or blood-debt from someone who owes you, roll+CHA.
+ WIN: They honour the debt fully and perform the service without complaint. You gain a Clue about their current situation.
+ HIT: They comply but choose one: demand a counter-favour of equal weight, delay payment until after your immediate need is met, or publicly resent you for reminding them of their obligation.
+ MISS: The debt is denied, forgotten, or twisted against you - they claim you owe them instead and produce evidence to support it.
+
+6) Duelist's Pride (Combat +DEX)
+When you challenge someone to a formal duel or fight with aristocratic precision rather than brute force, roll+DEX.
+ WIN: You win decisively and choose one: wound them (Harm 2), disarm them completely, or force a public concession from them.
+ HIT: You fight evenly but choose one: take a wound yourself (Harm 1), your weapon breaks in the final exchange, or the duel draws unwanted attention from authorities.
+ MISS: You are outmatched and dishonoured - your opponent wounds you (Harm 2) and spares you with contempt, or witnesses see you lose badly to someone beneath your station.
+

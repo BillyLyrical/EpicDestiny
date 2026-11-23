@@ -1,0 +1,38 @@
+[II] Pulp / Badass | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Survival) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+The ultimate action hero - gruff, unstoppable, and effortlessly cool. You punch through walls, outfly squadrons, and march headfirst into explosions without looking back. Your reputation precedes you; enemies tremble at the sight of your aviator sunglasses and twin heavy handguns. But beneath the swagger lies a tragic figure who must keep performing the role of invulnerability, even when wounded, betrayed, or left for dead. You are the one-man army that walks away from nuclear sunsets.
+
+1) One Man Army (COMBAT +STR)
+When you face a horde, squad, or army of enemies by yourself, roll+STR.
+ WIN: You mow them down with effortless style. The survivors flee or surrender; choose one to interrogate or execute.
+ HIT: You take out most of them but suffer Harm 2 and lose your primary ammo clip. The remaining enemies press their attack.
+ MISS: You are overwhelmed, swarmed, and captured. Your weapons are taken from you.
+
+2) Death Defying (RISK)
+When you are struck for Harm 3 or more, you may declare the blow 'didn't land right.' Reduce the Harm by 2. However, until the end of the scene, your wounds fester - the next time you take any Harm, it becomes one step worse on the Harm scale.
+
+3) Do You Feel Lucky, Punk? (SOCIAL +CHA)
+When you intimidate someone with your reputation, your stare, or your weapon pointed at them, roll+CHA.
+ WIN: They do exactly what you want or back off completely without a fight.
+ HIT: They hesitate and try to bargain. Choose one: they give up partial information, or demand a guarantee of safe passage before complying.
+ MISS: They call your bluff or pull a hidden trigger. You take Harm 1 from their surprise attack.
+
+4) I Have A Plan (EXPLORATION +INT)
+When you come up with a daring plan to overcome an obstacle or infiltrate a base, present it and choose your approach:
+- Bold assault: You gain the element of surprise but alert all nearby enemy forces.
+- Stealthy infiltration: You avoid detection but cannot bring heavy weapons or explosives.
+- Social engineering: You pose as someone else; if discovered, you take Harm 2 from their reaction.
+
+5) Master of Arms (COMBAT +DEX)
+When you wield a weapon and choose to become one with it before combat begins, roll+DEX.
+ WIN: For the rest of the scene, while wielding that specific weapon, you may ignore minor malfunctions once per turn (jams, misfires, broken strings).
+ HIT: You gain this benefit but the weapon suffers wear; if you take Harm 3 or more while wielding it, the weapon is destroyed.
+ MISS: The weapon jams, snaps, or gets knocked from your grip on your first use. You must retrieve a replacement before fighting effectively again.
+
+6) I'll Be Back (RECOVERY +CON)
+When you are taken out of action or left for dead, roll+CON to return later in the scene.
+ WIN: You re-enter with a dramatic entrance, full focus, and a classic one-liner that shakes your enemies' confidence. They must react to your arrival before acting.
+ HIT: You come back but carry a serious injury - enemies recognise your vulnerability and focus fire on you first this scene - or a deep grudge (you target the enemy leader exclusively).
+ MISS: You are gone for good. Your body is found later, but you do not return this session.
+

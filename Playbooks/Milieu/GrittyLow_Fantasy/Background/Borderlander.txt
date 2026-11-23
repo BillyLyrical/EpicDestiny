@@ -1,0 +1,41 @@
+[I] GrittyLow Fantasy / Borderlander | Heart: 3
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A hard-bitten survivor of contested borderlands, raised on raids and raids-always, equally at home in fen-mist or blood-mud. You know that civilisation ends where the marshes begin - there, only terrain and oaths matter. You swear blood-pacts with anyone who will listen, invoke forgotten customs to claim advantage, and vanish into the fens when trouble comes knocking. Your honour is as muddy as your boots, but it is real enough.
+
+1) Bog Step (Exploration +DEX)
+When you move through marsh, broken ground, or treacherous footing, roll+DEX.
+ WIN: You pass cleanly and reach your destination ahead of anyone tracking you.
+ HIT: You cross but choose one: your gear gets mired and slows you, you make noise that draws attention, or you leave a clear trail behind you.
+ MISS: The ground gives way beneath you. Take Harm 1 and an enemy or hazard gains the advantage over you.
+
+2) Raider's Instinct (Exploration +WIS)
+When you study a camp, settlement, or group from hiding, roll+WIS.
+ WIN: You identify two vulnerabilities and gain one Clue about their strongest point.
+ HIT: You spot one vulnerability but acting on it will expose your position or cost something valuable.
+ MISS: Your assessment is wrong. The GM reveals a threat you missed that immediately endangers you.
+
+3) Blood Oath (Social +CHA)
+When you swear a binding promise or blood-pact with someone, roll+CHA.
+ WIN: They are bound by honour or fear. You gain leverage - they must act as sworn when called upon.
+ HIT: They agree but choose one: demand a price now, set harsh conditions, or watch you closely for betrayal.
+ MISS: They break faith immediately or twist the oath to bind you instead of themselves.
+
+4) Raiding Party (Combat +STR)
+When you lead or participate in a raid on a caravan, camp, or outpost, roll+STR.
+ WIN: You seize your objective and choose two: avoid casualties among your people, take prisoners, secure the loot, or cover your retreat cleanly.
+ HIT: You take what you came for but choose one: someone is wounded (Harm 2), the enemy rallies to pursue, or you leave clear evidence of who struck.
+ MISS: The raid collapses. Your enemies inflict Harm 3 on you and seize whatever you tried to take.
+
+5) Marsh Guile (Stealth +DEX)
+When you use fens, fog, or marsh to hide yourself or an ally, roll+DEX.
+ WIN: You vanish completely. No one can track or spot you until you choose to reveal yourself.
+ HIT: You are hidden but choose one: your position is compromised if you move, your gear becomes soaked and damaged, or you lose sight of something important.
+ MISS: You are found immediately and an enemy gains a superior position relative to you.
+
+6) Border Law (Narrative +WIS)
+When you invoke old border customs, kinship ties, or territorial rights to settle a dispute, roll+WIS.
+ WIN: Others defer or negotiate on your terms. You gain one Clue about what they fear most.
+ HIT: They listen but choose one: demand proof of your claim, require a hostage, or set harsh terms for agreement.
+ MISS: The customs are forgotten or mocked. Your authority is undermined and the dispute escalates against you.
+

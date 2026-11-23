@@ -1,0 +1,41 @@
+[III] Basic Fantasy / Barbarian Hero | Heart: 4
+Signature: Looks(Imposing,Ragged) Background(Rural) Drive(Rebellion) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A primal warrior forged in slavery and war who seeks absolute freedom, power, and vengeance against civilization's unnatural constraints. You roar into battle, break chains with your bare hands, and swear blood oaths that reshape nations. Your savagery is both weapon and curse - it frees you from bonds but binds you to a path of escalating violence and consequence.
+
+1) No Chains Can Hold Me (Risk +CON)
+When you break free from imprisonment, bonds, or a paralyzing constraint, roll+CON.
+ WIN: You escape unharmed and leave the place ruined or guards incapacitated.
+ HIT: You escape but take Harm 1, lose a piece of gear, or an ally suffers for your escape.
+ MISS: Your escape alerts worse things or breaks something vital; you're caught again but they now fear what you can do.
+
+2) By Crom's Fury (Combat +STR)
+When you enter battle with a roar, channeling primeval rage, roll+STR.
+ WIN: Choose two: Strike down one foe instantly; Terrify others into faltering or fleeing; Shrug off harm this round as if armored in fury.
+ HIT: Choose one above, but your rage blurs your vision - on your next turn you accidentally strike an ally or object.
+ MISS: Your fury leaves you wide open. Take Harm 2, but your reckless charge forces enemies to overcommit against you.
+
+3) Wolves at My Heels (Stealth +DEX)
+When you are hunted by kings, demons, or relentless pursuers across the wilds, roll+DEX.
+ WIN: You turn the tables - ambush them, steal their advantage, or vanish without a trace.
+ HIT: You escape but leave blood trails, stolen goods, or evidence leading to your allies' location.
+ MISS: You're cornered or captured, but your struggle draws attention from an ancient terrible thing that now notices your hunters instead.
+
+4) Steel and Sorcery (Magic +WIS)
+When you defy a wizard's curse, illusion, or supernatural trickery with sheer primal will, roll+WIS.
+ WIN: Your will shatters their magic - the spell fails or backfires harmfully on the caster. You learn one specific weakness of theirs that guarantees death if exploited.
+ HIT: You resist the effect but they mark you for revenge; their magic lingers around you like a shadow.
+ MISS: The curse takes root in your flesh. Take Harm 1 and the GM names one lasting physical or mental complication it causes you. But you discover a fatal flaw in their sorcery that only you can exploit later.
+
+5) King for a Day (Social +CHA)
+When you seize power in a lawless land, claim a throne, or demand obedience through presence and promise, roll+CHA.
+ WIN: They accept your rule - gain temporary loyalty, resources, and safe passage. Issue one command they obey without question this scene.
+ HIT: They obey but an outside power takes interest in deposing you; your authority is fragile and contested.
+ MISS: They reject you outright or call your bluff. However, your audacity convinces a faction within them to back you as a weapon against their rivals - you gain an ally among the disaffected instead of rulership.
+
+6) Blood Oath of the Steppes (Narrative +INT)
+When you swear vengeance upon a king, emperor, or ancient evil - or fulfill an oath made in blood and freedom - roll+INT.
+ WIN: Your vow becomes legend before it's fulfilled. Enemies falter at your name; allies rally behind your cause. The GM must introduce one event that directly aids your path to vengeance.
+ HIT: Your vow is known and feared but draws fate's attention. Choose one benefit above, but something you love or value will be threatened as collateral damage before your vengeance is complete.
+ MISS: The oath binds you too tightly; you become obsessed, neglecting all else. But the GM must ensure your target makes a critical error that brings them within reach of your blade soon.
+

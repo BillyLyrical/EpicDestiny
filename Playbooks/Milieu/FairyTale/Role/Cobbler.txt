@@ -1,0 +1,41 @@
+[I] FairyTale / Cobbler | Heart: 2
+Signature: Looks(Unassuming) Background(Rural) Drive(Craftsmanship) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+A humble craftsman who weaves subtle enchantment into mundane leather, iron, and cobbler's thread. You fix broken soles while stitching enduring fates into the shoes of kings and beasts alike. Your work is small but lasting; your curses are fairytale-true and your repairs outlive empires.
+
+1) Seven-League Stitch (Crafting +INT)
+When you sit down with thread, needle, and stolen moonlight to mend or alter footwear or garments, roll+INT.
+ WIN: The item gains a permanent magical property of your choice (treads on air, never wears down, ignores mud and ice). You gain a Clue about the wearer's future path.
+ HIT: The enchantment takes hold, but choose 1: it fades after three sunrises, or it consumes a valuable material you must replace before your next work.
+ MISS: The thread snaps and the enchantment spoils, leaving the item ruined. You take Harm 1 from the backlash of wasted moonlight.
+
+2) Measure the Sole (Exploration +WIS)
+When you inspect a person's footwear or footsteps left in dust, mud, or snow, roll+WIS.
+ WIN: You learn where they have traveled, their emotional state when they passed, and gain a Clue about their destination or secrets.
+ HIT: You learn where they have traveled, but choose 1: you leave a clear mark of your own presence, or you take too long studying the path and lose track of time.
+ MISS: You misread the tracks completely and follow a false trail into danger. The GM reveals what actually made those prints.
+
+3) Iron Nail Ward (Combat +STR)
+When you hammer cold-iron cobbler's nails into a doorway, weapon, or threshold to hold back harm, roll+STR.
+ WIN: The barrier becomes unyielding; foes cannot cross without incredible effort and allies behind it are safe from the first blow.
+ HIT: The ward holds, but choose 1: the iron heats up and burns your hands (Harm 1), or you use up your supply of nails for this encounter.
+ MISS: The hammer slips, cracking the structure or breaking your tool. You take Harm 1 and the doorway is left weakened.
+
+4) Whispering Thread (Stealth +DEX)
+When you attach a fine thread of enchanted silk to a creature or object without their knowledge, roll+DEX.
+ WIN: You can track their exact location and hear their whispers as long as the thread remains unbroken (up to three days).
+ HIT: You attach the thread, but choose 1: they feel a strange tug and grow suspicious of you specifically, or the thread will break if they cross running water.
+ MISS: You are caught in the act of attaching the thread. They take Harm 1 from your attempt and now watch for your tricks.
+
+5) Dancing Shoes Curse (Narrative +CHA)
+When you slip a cursed piece of leather or a spiteful stitch into someone's footwear or clothing, roll+CHA.
+ WIN: The target is bound by a fairytale curse of your choice (compelled to dance when music plays, unable to lie while standing, forced to follow a specific path).
+ HIT: The curse takes hold, but choose 1: it ends as soon as they remove the item, or they immediately realise you were the one who crafted it and seek you out.
+ MISS: The curse backfires and attaches its binding condition to your own footwear instead. You must now obey it until someone else breaks it for you.
+
+6) Binding Seam (Risk +INT)
+Requires Seven-League Stitch. When you use needle and thread to stitch together two disparate concepts, surfaces, or wounds, roll+INT.
+ WIN: The two things are bound together seamlessly and permanently; if used to heal, the target stabilises instantly and recovers full vigour.
+ HIT: The binding holds, but choose 1: the thread drains your own vitality (you take Harm 1), or the bond creates a strange, unintended side effect that the GM describes.
+ MISS: The stitch tears violently, worsening the gap or wound. Both things are now damaged and you take Harm 2 from magical feedback.
+

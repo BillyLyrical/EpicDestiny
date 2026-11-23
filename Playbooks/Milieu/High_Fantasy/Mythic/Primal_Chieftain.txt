@@ -1,0 +1,38 @@
+[III] High Fantasy / Primal Chieftain | Heart: 4
+Signature: Looks(Imposing) Background(Rural) Drive(Ambition) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+An unstoppable force of nature who leads war bands through sheer martial terror, ancient instinct, and elemental fury. You wear antler crowns and bear-skin cloaks, your chest mapped with ritual scars earned in single combat against rival warlords. Civilised kingdoms tremble at the sound of your war horn because you do not merely fight - you become the wild itself, a primordial predator whose appetite for conquest knows no boundary. Your authority is absolute but fragile, maintained through displays of overwhelming force that always risk unleashing the very chaos you command.
+
+1) Avalanche Cleave (COMBAT +STR)
+When you throw yourself into battle swinging your massive weapon at a foe or formation, roll+STR.
+ WIN: You crush through armour and flesh alike. Deal Harm 3 to the target and knock all adjacent foes prone.
+ HIT: Your strike lands with terrifying force but overextends you. Deal Harm 2, then choose: expose your flank to a counter-attack, lodge your weapon in terrain or shield, or draw every nearby enemy's attention.
+ MISS: Your charge is turned aside by heavy defences. You take Harm 1 from the impact and your momentum betrays you into an exposed position.
+
+2) Blood-Bonded Rally (RECOVERY +CON)
+When you roar and beat your chest to keep wounded allies fighting, roll+CON.
+ WIN: All nearby allies clear one debuff and press on with renewed fury. They gain a Clue about the enemy's weakening morale.
+ HIT: Your allies rally but the effort taxes your vitality. Choose: take Harm 1 strain wound, or your rallying shout alerts distant enemy reinforcements to your position.
+ MISS: Your roar falls on deafened, broken spirits. The nearest ally collapses from exhaustion and you learn they have been fighting past their limit for hours.
+
+3) Terror of the Wilds (SOCIAL +CHA)
+When you flex your primordial aura to intimidate a ruler, commander, or great beast, roll+CHA.
+ WIN: The target is paralysed by fear and yields to your demand or orders their troops to fall back.
+ HIT: They hesitate or comply partially but choose one desperate response: plan an ambush later, send a champion to challenge you to single combat, or unleash an indiscriminate area weapon in panic.
+ MISS: Your display brands you as a mindless savage. The target laughs and emboldens their followers with your overwrought posturing.
+
+4) Call of the Primordial Herd (MAGIC +WIS)
+When you sound your war horn to summon giant beasts or wild spirits, roll+WIS.
+ WIN: A herd of mammoth beasts crashes onto the field, sweeping away enemy units for the scene. You direct their charge.
+ HIT: The beasts arrive but the wild cannot be easily controlled. Choose: they trample friend and foe alike if not directed carefully, disperse after one heavy strike, or you must sacrifice a sacred relic to command them.
+ MISS: Your call summons an ancient, hungry alpha beast that attacks everyone present, including your own vanguard.
+
+5) Eye of the Apex Hunter (EXPLORATION +INT)
+When you read the land, weather, and animal behaviour before committing your war band, choose one: identify three hidden ambushes or hazard zones along the route, anticipate enemy troop movements for the next hour, or detect fine magical details woven into the terrain. Your scrutiny costs time - either your warning forces a hasty detour that squanders the day's march, or you reveal yourself to scouts by lingering at the trailhead.
+
+6) Earthquake Stomp (NARRATIVE +STR)
+When you strike the ground with primordial fury to shatter terrain or fortifications, roll+STR.
+ WIN: The earth splits open. Siege walls crumble and an entire enemy formation is swallowed or scattered.
+ HIT: Massive destruction occurs but the seismic shockwave spreads. Choose: a nearby allied structure is damaged, you suffer physical strain that closes off your next action this scene, or a sleeping elemental horror wakes beneath the earth.
+ MISS: The earth absorbs your strike and rebounds into your limbs. You take Harm 2 from shattered bones in your legs and feet.
+

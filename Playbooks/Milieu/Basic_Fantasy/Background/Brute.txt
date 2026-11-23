@@ -1,0 +1,35 @@
+[I] Basic Fantasy / Brute | Heart: 4
+Signature: Looks(Imposing) Background(Rural) Drive(Protection) Weapon(Heavy) Armour(Heavy) Mobility(Foot) Kit(Survival)
+
+A massive, simple-minded powerhouse with a heart of gold and a stomach of iron who uses sheer size, stubborn obliviousness, and terrifying physical force to protect friends and smash dungeon hazards to splinters. Their grand protector instincts constantly collide with clumsy reality, crushing fragile treasures while saving lives, forgetting what they were asking mid-threat, and accidentally breaking what they mean to guard.
+
+1) Bonecrusher Smash (COMBAT +STR)
+When you swing a heavy weapon or your fists at an enemy with reckless abandon, roll+STR.
+ WIN: You deal Harm 3 and choose one: shatter their shield or weapon, or knock them prone and open to attack.
+ HIT: You deal Harm 2 but choose one: your weapon lodges in stone, you expose yourself to a counter-attack, or you knock down an ally nearby.
+ MISS: You swing wildly, missing entirely. Your enemy strikes first, dealing Harm 1 to you before you can recover.
+
+2) Simple as Stone (RISK)
+When magic or trickery targets you or a companion, choose one: absorb the effect yourself (take Harm 1, they are safe) or stand firm and let it pass through you to them (they take full effect, but you gain a Clue about its source).
+
+3) Is That All You've Got? (PROTECTION +CON)
+When you deliberately step into the line of fire to take an attack meant for a friend, roll+CON.
+ WIN: Reduce their harm to zero and choose one: the attacker's weapon shatters against you, or you learn one physical weakness of the enemy.
+ HIT: You absorb most of the blow; your friend takes Harm 1 instead of full damage, but you are knocked off your feet.
+ MISS: You take the full force without bracing properly. Take Harm 2 and your friend is still hit for Harm 1.
+
+4) Menacing Presence (SOCIAL +CHA)
+When you use your massive size, heavy grunts, or raw strength to threaten someone into submission, roll+CHA.
+ WIN: They do exactly what you want or flee in terror.
+ HIT: They comply out of fear but choose one: they call for help later, they try to trick you with clever words, or they hold a bitter grudge against you.
+ MISS: They see through your simple nature and stand their ground, mocking your size as useless bluster.
+
+5) Bend Bars & Smash Walls (EXPLORATION +STR)
+When you use pure physical muscle to shatter doors, break iron chains, or cave in a stone wall, roll+STR.
+ WIN: You obliterate the obstacle quickly and cleanly without damaging anything valuable inside.
+ HIT: You break through but choose one: the collapse makes a deafening noise that alerts the dungeon, or you strain your shoulders and take Harm 1.
+ MISS: The obstacle holds firm, recoil jarring your bones painfully. Take Harm 1 and it now seems reinforced against you.
+
+6) Heart of Gold (NARRATIVE)
+When you stand by a companion to protect them or lift their spirits with simple loyalty, describe your gesture. Your friend clears one debuff or recovers from Harm 1. If they are down and out, they can still act on their next turn but must move toward you first.
+

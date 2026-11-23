@@ -1,0 +1,35 @@
+[I] FairyTale / Steadfast Soldier | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+A forgotten tin soldier with one leg who has stood watch over grand palaces and rubbish heaps alike. You are an immovable bulwark against any threat to those you protect, your body cheap lead and tarnished tin but your will forged in something older. You speak little, move stiffly, and treat every creature - from kings to gutter rats - with the full dignity of royal court protocol. Your single polished bayonet is fixed; you do not retreat, yield ground, or step back. Others may see a broken toy, but those behind your tin plating know better: when the world falls apart, you remain standing.
+
+1) Bayonet Thrust (Combat +STR)
+When you hold your ground and strike forward with fixed steel, roll+STR.
+ WIN: You deal Harm 2 to the target and pin them in place; they cannot move away until you release them or take Harm 1.
+ HIT: You deal Harm 1 to the target, but choose one: your bayonet wedges in their defence, leaving it stuck there, or your single leg loses balance and you fall prone.
+ MISS: Your strike misses wide and your stiff joints lock; an enemy within reach strikes you for Harm 2 before you can recover.
+
+2) Immovable Bulwark (Defense +CON)
+When you plant your iron boot and form a wall against an incoming blow, wave, or projectile aimed at an ally, roll+CON.
+ WIN: You absorb the full force; take no Harm and the attack passes through to nothing. The enemy's weapon or projectile breaks or is deflected harmlessly away.
+ HIT: You absorb most of the impact but choose one: your tin shell dents severely and you take Harm 1, or an ally behind you takes Harm 1 from splash damage.
+ MISS: The force crumples your plating; you are knocked over and take Harm 2 while the attack continues past you toward whoever was behind you.
+
+3) Sentinel's Watch (Exploration +WIS)
+When you stand motionless on guard, scanning the dark for approaching threats or subtle movements, roll+WIS.
+ WIN: You spot hidden ambushers, traps, or stealthy foes before they strike; name what you see and where it lies. Your allies are warned in time to prepare.
+ HIT: You detect the threat but choose one: standing rigid so long stiffens your joints and you take Harm 1 from cramping, or the threat spots your shiny paint in the dark and knows you saw them.
+ MISS: Your leaden eyes miss the threat entirely; an ambush springs directly upon your party before anyone can react.
+
+4) Courtly Discipline (Social +CHA)
+When you present formal military parade discipline and unyielding posture to command respect from guards, officers, or authority figures, roll+CHA.
+ WIN: They recognise your absolute authority and discipline; they grant passage, drop their weapons, or provide official information without question.
+ HIT: They respect your soldierly demeanour but choose one: they demand written orders before complying fully, or they report your unit's movement to their superior commander.
+ MISS: They mock your dented appearance, treating you as a broken toy; they throw you out and alert others in the building to bar the doors against you.
+
+5) Lead Heart Resilience (Risk)
+When fear, enchantment, or mind-altering magic tries to break your spirit or force you to flee, it does not affect you. Your heart of lead knows no doubt. If the effect would have caused Harm, you take only Harm 1 instead.
+
+6) The Last Post (Narrative)
+When all seems lost and you sound a clear, resounding march or whistle across the battlefield, choose one: your allies are filled with unyielding resolve - they remove all fear affecting them and gain renewed purpose for this scene; or every enemy within earshot must focus their attention and attacks solely on you until you fall silent.
+

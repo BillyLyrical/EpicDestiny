@@ -1,0 +1,41 @@
+[I] FairyTale / Gypsy Wanderer | Heart: 2
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Vehicle) Kit(Survival)
+
+A spirited wanderer whose home is a bright wooden wagon, traveling between kingdoms to barter songs, strange tonics, and ancient hearth-stories. Silver-ringed fingers fiddle with brass trinkets while layered wool shawls billow in the road wind. They know every border guard's weakness, every mountain pass's hidden trail, and which herbs cure what ills. Their tales are tall but true, their hospitality fierce, and their freedom absolute - until someone tries to make them stay.
+
+1) Fireside Ballad (Social +CHA)
+When you sing a traveling song or tell a hearth-story around a campfire or tavern hearth, roll+CHA.
+ WIN: Everyone within earshot drops their guard and shares local secrets freely with you.
+ HIT: You hold the room's attention but choose 1: a local authority figure takes offense at your lyrics, or an unruly listener demands a specific difficult song before they'll listen further.
+ MISS: Your story strikes a bitter chord. Someone in the audience reveals a painful truth about themselves that changes how everyone treats you tonight.
+
+2) Herbalist's Brew (Recovery +INT)
+When you brew a tonic, poultice, or spiced tea using gathered road-herbs for someone suffering, roll+INT.
+ WIN: The drinker recovers from one instance of Harm and is instantly cured of minor ailments, natural poisons, or fatigue.
+ HIT: The brew works but choose 1: the ingredients are foul-tasting and the drinker stumbles unsteadily for a time, or you consume your last batch of rare herbs.
+ MISS: The concoction reacts badly. The drinker suffers Harm 1 from fever or hallucinations instead of healing.
+
+3) Border-Crosser (Exploration +WIS)
+When you inspect a guarded boundary, forgotten mountain trail, or patrol route to find a safe way through, roll+WIS.
+ WIN: You find a hidden crossing or disused path that allows your group to pass completely unnoticed.
+ HIT: You find a way across but choose 1: you must leave behind heavy baggage to fit through, or a toll collector demands a silver piece from each traveler.
+ MISS: You walk straight into a patrol. They seize your goods and demand you explain yourself before they let anyone go.
+
+4) Road-Trade Barter (Social +CHA)
+When you trade trinkets, songs, or small potions with a merchant, guard, or traveler for needed supplies, roll+CHA.
+ WIN: You secure exactly what you need without spending coin and the other party is satisfied.
+ HIT: You make the trade but choose 1: the item is slightly worn or damaged, or the merchant demands a personal story or secret in exchange before handing it over.
+ MISS: The merchant accuses you of peddling counterfeit goods. They call for help and try to detain you until someone arrives.
+
+5) Dust on the Wind (Stealth +DEX)
+When you slip away from a fight, tavern brawl, or tight spot by slipping into a crowd or behind your wagon, roll+DEX.
+ WIN: You vanish completely into the surroundings, leaving no trace behind for pursuers to follow.
+ HIT: You break away safely but choose 1: you drop a small pouch of coin or gear in your haste, or you get separated from the main group and must find them again later.
+ MISS: You trip over your own shawls and fall. Your pursuers close in and grab hold of you before you can scramble back up.
+
+6) Kettle Guard (Combat +STR)
+When you swing a heavy cast-iron kettle, wagon tongue, or camp stool to ward off an attacker threatening your camp, roll+STR.
+ WIN: You deal Harm 2 to the attacker and knock them back away from your immediate camp area.
+ HIT: You deal Harm 1 to the attacker but choose 1: your makeshift weapon breaks in your hands, or you lose your balance and stumble backward into your own gear.
+ MISS: Your swing misses wide. The attacker closes in and deals Harm 2 to you while smashing your camp gear.
+

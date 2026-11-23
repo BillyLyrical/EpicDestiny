@@ -1,0 +1,46 @@
+[III] Alternatives / Dwarf as Paladin | Heart: 4
+Caster: Level II: Divine (Blessing, Banishing)
+Signature: Looks(Imposing) Background(Military, Clerical) Drive(Duty, Protection) Weapon(Martial, Heavy) Armour(Heavy, Superior) Mobility(Foot) Kit(Combat, Influence)
+
+You are the dwarf who stands in the doorway. Other champions chase glory; you keep the terms - hospitality owed, grudges inherited, debts older than the hall you were born under. You swear aloud, palm on stone, before witnesses, and then you do not move: not for fear, not for fire, not for good advice. Your word binds you even when the other side wriggles free, and you would sooner hold a door for the dead than admit the siege is lost. Kin, guests and grudging allies are all your charge; so, inconveniently, is anyone your ancestors promised to shelter.
+
+1) Swear On Stone (SOCIAL +CHA)
+When you name terms aloud before witnesses and set your palm on stone to bind a bargain, roll+CHA.
+ WIN: They swear back. Neither side may strike the other while terms stand; they name one service owed in return.
+ HIT: They agree, but the loopholes are theirs alone. Choose 1.
+ - Give a hostage from your own kin.
+ - Owe a service, named whenever they please.
+ - Pay now: coin, a good weapon, or Harm 1.
+ MISS: They refuse, then quote your terms to the nearest authority. You are bound; they are not.
+
+2) The Door Holds (COMBAT +CON)
+Once per scene, when you plant yourself between an attacker and someone you have sworn to shield, roll+CON.
+ WIN: You take Harm 2, stepped down by armour. Your charge is untouched and free to act; the attacker cannot reach past you.
+ HIT: You take Harm 3, stepped down by armour, and your shield or weapon is spoiled. Your charge lives, but is pinned beside you.
+ MISS: They feint and slip past. You take Harm 2, stepped down by armour; your charge takes Harm 2, and you face the wrong way.
+
+3) The Letter Of The Law (NARRATIVE +INT)
+Once per scene, when you recite the old covenants over a contract, seal, ruin or grievance, roll+INT.
+ WIN: Take 2 Clues: who swore it, who broke it, what is still owed. Any oath-bound party present must confirm your reading aloud.
+ HIT: Take 1 Clue, but the clause cuts both ways: it names a debt your kin owe, and someone here demands it now.
+ MISS: The clause condemns your own house. A witness claims that ancient debt on the spot, and your allies hear them do it.
+
+4) The Word That Stands (THEMATIC)
+Your spoken terms bind you, witness or no. While you keep them, no fear, magic or force can drive you from ground you swore to hold; you must be killed or carried off. Break them and your casting falls silent, and every oath-keeper who hears names you oathbreaker until restitution is paid.
+Once per session, call in a debt sworn to you or your kin. Choose 1.
+ - They muster armed help, and expect the same returned.
+ - They open a gate or vault, and tell your enemies.
+ - They tell the whole truth, and demand public reckoning.
+
+5) Nail The Oath To The Lintel (MAGIC +WIS)
+When you drive an iron nail into a lintel and speak terms of sanctuary or banishment into it, naming who may not cross, roll+WIS.
+ WIN: The ward holds until the nail is drawn, even in your absence. Those you named cannot cross, and their spells die at the line.
+ HIT: It holds, but the terms bind both ways: nothing you named may cross, and neither may you while the nail stands.
+ MISS: The lintel splits. The ward admits the first thing you named and bars all others, including your kin. Take Harm 1 from the backlash.
+
+6) The Covenant Renewed (NARRATIVE)
+Once per session, stand in a hall, hold or bounded district and proclaim an ancient covenant renewed: truce, hospitality, muster or exile. Every leader within must honour those terms in the open until the session ends - gates open to the sworn, blades sheathed at hearths, the muster comes when called, the exiled put out. Choose 1.
+ - You stand surety: every breach inside is yours to answer.
+ - Your kin must garrison it, and cannot campaign elsewhere.
+ - It shelters your enemies' hearths too; they claim sanctuary.
+

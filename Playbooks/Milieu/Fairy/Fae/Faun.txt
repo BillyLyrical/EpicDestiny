@@ -1,0 +1,42 @@
+[II] Fairy / Faun | Heart: 3
+Caster: Level I: Illusion (Sonic)
+Signature: Looks(Exotic) Background(Rural) Drive(Rebellion) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Influence)
+
+A caprine spirit of the wild woods who believes every situation should be a celebration - preferably one involving music, wine, and just enough chaos to make the sober world take notice. You lead others into revelry not through persuasion but through entrancement, your panpipes weaving emotions they did not know they felt. The party is always yours to start, but it is rarely as orderly as you pretend; joy and panic are two notes on the same scale, and you play both with equal skill.
+
+1) Piper's Entrancement (Magic +CHA)
+When you play your pipes to influence a group's mood, roll+CHA.
+ WIN: They follow your lead or succumb to an emotion of your choice for one hour.
+ HIT: They are distracted and hesitant; they cannot coordinate an attack against you for the rest of the scene.
+ MISS: Your music is discordant; the group becomes hostile toward you specifically.
+
+2) Pan's Panic (Risk +WIS)
+When threatened by predators, guards, or authority figures in nature, roll+WIS.
+ WIN: All targets within 30ft either flee in panic for 1d6 rounds or freeze, paralyzed with terror for 1 round.
+ HIT: One target is frightened and retreats from you for 2 rounds.
+ MISS: The panic backfires; you are gripped by irrational terror and must flee the area immediately.
+
+3) Bacchus' Bribe (Social +CHA)
+When you offer wine or spirits to bypass a rule or gain favour, roll+CHA.
+ WIN: They accept and forget your presence for 1 hour, actively helping you avoid detection.
+ HIT: They take the drink but remain suspicious; you pass once but they remember your face.
+ MISS: The drink is poisoned or foul; they become enraged and call for backup.
+
+4) Wild Revelry (Narrative)
+When you start a party in a town, camp, or gathering, choose one:
+- The area becomes a Festive Zone for 1d4 hours; guards are distracted and will not intervene unless provoked.
+- One NPC reveals a secret during the revels, but they will remember who prompted them.
+- You gain cover from pursuit as everyone joins the dancing and drinking.
+
+5) Cloven-Hoofed Leap (Exploration +DEX)
+When you jump or climb in rough terrain to escape or reposition, roll+DEX.
+ WIN: You leap double your normal distance and land silently; you are positioned for a surprise attack or escape route of your choice.
+ HIT: You clear the obstacle but leave a visible trail of disturbed earth and foliage.
+ MISS: You trip or slip, falling prone and making loud noise that draws attention.
+
+6) Headbutt the Threat (Combat +STR)
+When you charge a foe in close quarters, roll+STR.
+ WIN: Deal Harm 2 to the target and knock them prone; if larger than you, they are staggered instead.
+ HIT: Deal Harm 1; you are now grappled with them.
+ MISS: You miss or hit a hard surface, taking Harm 1 yourself and becoming stunned for one turn.
+

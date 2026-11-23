@@ -1,0 +1,38 @@
+[I] Underground Junky | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A street-dweller whose addiction grants a precarious, chemically-fueled edge in the urban underground. You trade long-term health for immediate survival, existing in a cycle of desperate clarity and crushing comedown. Your hollow cheeks and trembling hands betray nothing of the razor focus you achieve when the chemicals hit your bloodstream - or the ruin that follows when they wear off.
+
+1) Desperate Clarity (Exploration +INT)
+When you search the urban sprawl for something specific while high or withdrawing, roll+INT.
+ WIN: You find exactly what you need and identify two nearby resources or threats.
+ HIT: You find it, but it is guarded or hidden behind a complication you must navigate.
+ MISS: You find nothing, and your frantic search attracts the attention of someone who wants to "help" you.
+
+2) Needle Precision (Combat +DEX)
+When you attack with a makeshift weapon while in a state of chemical focus, roll+DEX.
+ WIN: Deal Harm 2. Your target is staggered and cannot react until their next turn.
+ HIT: Deal Harm 1. Choose: spend the moment to reload or reposition, or suffer a crash symptom that distracts you.
+ MISS: Your hand shakes violently. You miss and drop your weapon.
+
+3) Chemical Numbness (Recovery)
+When you face physical pain, fear, or interrogation, you may shut down your nervous system with chemicals. You become immune to the threat for one scene but cannot perceive social cues or subtle dangers until the effect wears off. The GM tells you when it ends.
+
+4) Fixer's Scent (Social +CHA)
+When you try to find another drug user or dealer in a crowd, roll+CHA.
+ WIN: You identify your target immediately and learn their current state and mood.
+ HIT: You locate them, but they are wary. You must offer something of value to approach without alerting them.
+ MISS: You mistake a civilian for a dealer. They react violently or call the authorities.
+
+5) Withdrawal Edge (Risk +CON)
+When you are in active withdrawal and forced into a high-stakes situation, roll+CON.
+ WIN: Your desperation manifests as manic energy. You act first this scene with perfect focus.
+ HIT: You survive the encounter but collapse immediately after. Take Harm 1 and cannot act for one turn.
+ MISS: The withdrawal peaks. You seize up or black out; whoever is nearest to you must decide whether to help or exploit your condition.
+
+6) The Crash (Thematic +WIS)
+When your chemical focus wears off or you run out of supplies, roll+WIS.
+ WIN: You shake it off. Take Harm 1 but remain functional and clear-headed.
+ HIT: You become vulnerable and disoriented. Someone nearby notices and can exploit your weakened state.
+ MISS: Full crash. You must find shelter immediately or face a mental break that exposes your deepest fear to those around you.
+

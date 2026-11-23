@@ -1,0 +1,36 @@
+[II] Basic Fantasy / Paladin | Heart: 4
+Caster: I: Divine (Holy, Restoration, Blessing, Banishing)
+Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Combat)
+
+A devout knight in gleaming plate who smites evil, protects the innocent, and heals through touch and prayer. Their faith is both weapon and vulnerability - conviction makes them shine, but overreach or doubt exposes them to crushing consequences. They stand as a bulwark against darkness, bound by sacred oaths that shape every choice they make.
+
+1) Holy Smite (Combat +STR)
+When you strike an evil, undead, or corrupted foe with your blessed weapon in close combat, roll+STR.
+ WIN: Your blow pierces their defences - deal Harm 3 and choose one: knock them back, break their weapon, or force them to yield ground.
+ HIT: Deal Harm 2 but expose yourself - the GM chooses: you take a counter-strike (Harm 1), your footing slips, or adjacent foes turn on you.
+ MISS: Your strike is turned aside and your guard opens - the foe strikes you for Harm 2.
+
+2) Lay on Hands (Recovery +CHA)
+When you place your hands on a wounded or afflicted target and call upon your deity, roll+CHA.
+ WIN: They recover from their wounds or affliction completely. You gain a Clue about what harmed them.
+ HIT: They are healed but the miracle takes its toll - choose one: you take Harm 1 as you absorb the strain, you draw unwanted attention, or you must rest before healing again.
+ MISS: The divine power fails to manifest and the wound worsens - they take Harm 1 and the GM reveals a complication about their condition.
+
+3) I Am the Law (Social +CHA)
+When you invoke your divine authority to issue an order or command to an NPC, roll+CHA.
+ WIN: Your presence breaks their resolve. They choose one: do exactly what you say, back away slowly and flee, or drop their weapons.
+ HIT: They hesitate but push back - choose one: they obey but demand a concession, they flee while calling for reinforcements, or they attack you recklessly.
+ MISS: They mock your authority and the situation escalates - nearby NPCs take sides against you or an armed guard steps forward to arrest you.
+
+4) Divine Sense (Exploration)
+When you open your senses to detect holy, unholy, or secret presences nearby, ask the GM one question from below and receive a direct answer plus a Clue about how to act on it: Is there anything evil, unholy, or undead nearby? Is there anything hidden, secret, or consecrated in this room? What is the nature of the strongest power present? You may ask an additional question if you have recently prayed or rested.
+
+5) Shield of Faith (Combat +CON)
+When you interpose your shield or body to absorb a blow meant for an ally, roll+CON.
+ WIN: You completely block the threat - neither you nor your ally take Harm. Your stance inspires them; they gain a Clue about how to fight back effectively.
+ HIT: You block the worst of it but pay a price - choose one: you take Harm 2, your shield is dented and less effective, or you are knocked flat.
+ MISS: Your guard fails - both you and your ally take Harm 2 from the blow.
+
+6) Crusader's Oath (Narrative)
+When you swear a sacred oath before an altar or party to complete a holy quest, choose one benefit and one burden. Benefit options: gain a Clue about how best to fulfil your vow; whenever you take direct action toward it the GM must give you a meaningful opening; your allies gain confidence in your leadership. Burden options: incur a divine requirement (fasting, silence, or mercy) that complicates daily life; suffer complications when acting unrelated to your quest; become a target for those who oppose holy causes.
+

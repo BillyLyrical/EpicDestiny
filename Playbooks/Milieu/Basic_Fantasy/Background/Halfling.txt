@@ -1,0 +1,41 @@
+[I] Basic Fantasy / Halfling | Heart: 2
+Signature: Looks(Unassuming) Background(Rural) Drive(Courage) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A small but fearless adventurer who uses nimble footwork, deadly sling accuracy, and uncanny luck to slip past dungeon horrors and trip up giant foes. Where bigger heroes rely on strength and armour, you depend on wit, timing, and the simple truth that even the mightiest creature has a soft spot - if you are brave enough to find it. Your cheerful courage inspires companions, your keen eyes spot dangers others miss, and when all else fails, your sling can still bring down what seems invincible.
+
+1) River-Stone Sting (Combat +DEX)
+When you whirl your sling and launch a stone at a foe:
+ WIN: Deal Harm 2; choose one: knock them off-balance or strike a vital spot for Harm 3.
+ HIT: Deal Harm 2, but choose one: they focus on you now, you drop your reserve stones, or nearby guards hear the shot.
+ MISS: The stone bounces harmlessly away; the foe takes a step toward you.
+
+2) Slip into Shadows (Stealth +DEX)
+When you use cover or distractions to hide from danger:
+ WIN: You vanish completely; your next attack catches them off guard for Harm 3 instead of 2.
+ HIT: You find cover, but choose one: you are pinned in place or you drop a loose item of gear.
+ MISS: You step on something noisy; the foe spots you and moves closer.
+
+3) Underfoot Tumble (Risk +CON)
+When you dive between the legs or under the swing of a larger creature:
+ WIN: You weave past cleanly to a safer position; the creature misses entirely.
+ HIT: You dodge the main blow, but choose one: take Harm 1, end up prone, or drop a held item.
+ MISS: The creature catches you with a heavy foot or club for Harm 3.
+
+4) Plucky Cheer (Social +CHA)
+When you tell a joke, sing, or offer snacks to boost morale in dire moments:
+ WIN: All allies act first on their next turn; the party feels renewed hope.
+ HIT: You bring brief comfort, but choose one: the noise echoes down the tunnel or you consume extra rations.
+ MISS: Your levity rings hollow; the party spirits dip and they hesitate.
+
+5) Plucky Fortune (Thematic +WIS)
+When your small size or lucky timing could make the difference - dodging a falling rock, finding a loose stone that trips a pursuer, or discovering an unexpected escape route:
+ WIN: Describe how fortune smiles on you; the GM must honour your clever use of circumstance.
+ HIT: Fortune helps, but choose one: it costs you something valuable, attracts unwanted attention, or only works because someone else sacrifices their position.
+ MISS: Your luck runs out at the worst moment; describe the ironic twist that makes things worse.
+
+6) Giant Slayer (Combat +STR)
+When you strike at a monster far larger than yourself:
+ WIN: Your blow hits a critical joint or soft spot; deal Harm 4 and knock the beast off its feet.
+ HIT: You land a solid hit for Harm 3, but choose one: the monster swings blindly in pain or your weapon gets stuck.
+ MISS: The giant swats you aside easily for Harm 2.
+

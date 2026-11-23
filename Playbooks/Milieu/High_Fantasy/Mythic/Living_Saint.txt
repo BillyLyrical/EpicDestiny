@@ -1,0 +1,40 @@
+[III] High Fantasy / Living Saint | Heart: 3
+Caster: IV: Divine (Holy, Restoration, Blessing, Banishing)
+Signature: Looks(Striking) Background(Clerical) Drive(Devotion) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+Your body is the price of every miracle. You are not a caster who commands divine power; you are a vessel through which it flows unbidden, and each act of grace cracks your mortal frame a little more. You heal tyrants because the divine does not ask permission. You smite corruption bound to innocents and watch both die. Your hands tremble with power not your own, and when the glory becomes too heavy, you need someone else to carry you. But when catastrophe comes - plague, siege, collapsing sky - you step forward anyway, interposing your breaking body between the world and its end.
+
+1) Hands Upon the Wounded (Recovery +WIS)
+When you lay hands on a dying or broken soul and let grace flow through you unbidden, roll+WIS.
+ WIN: They are healed - their Harm is reduced by 3. The healing is visible to all: light, warmth, the smell of rain. You take Harm 1 as the cost transfers to your body.
+ HIT: They recover partially - reduce their Harm by 1. Choose one: you take Harm 2 as sympathetic wounds; or you glimpse how they will die and gain a Clue about it.
+ MISS: The grace takes but does not give. You absorb their wound fully - take the same amount of Harm they had. A truth about them is revealed to everyone present: a curse, debt, or sin that now rests on your conscience.
+
+2) The Word That Binds (Social +CHA)
+When you speak a divine truth into a conflict and demand it be heard, roll+CHA.
+ WIN: All combatants in earshot pause. Choose two: one enemy lays down arms; one ally finds courage to act boldly; the terrain shifts subtly to favour peace; or one truth is revealed that changes the stakes for everyone.
+ HIT: Your voice carries but not everywhere. Choose one: only one side hears you and acts on it; the pause lasts only a breath before violence resumes; or speaking this truth marks you as enemy of one faction permanently.
+ MISS: Your words ring hollow or too holy. Someone mocks the divine aloud, your voice cracks, or your truth reveals something about yourself that you wished hidden - everyone now knows it.
+
+3) Smite the Ungodly (Combat +STR)
+When you raise your hand or staff against a creature of corruption and let judgement fall, roll+STR.
+ WIN: Deal Harm 3 to the target. It is wreathed in holy fire - it cannot regenerate, shapeshift, or flee for one round. If lesser, it is unmade entirely.
+ HIT: Deal Harm 2. The holy force strikes true but your body bears the recoil. Choose one: your hand blackens and you take Harm 1; you stagger and lose your footing; or the smite draws attention of something greater and darker nearby.
+ MISS: The evil does not flinch. It resists, reflects, or endures - and if bound to an innocent, both die and the crowd saw you do it. Otherwise, your staff cracks or corruption touches you; take Harm 2.
+
+4) Bearing the Scourge (Risk +CON)
+When you interpose your body between a catastrophe and those it would destroy and take it upon yourself, roll+CON.
+ WIN: The harm passes through you and breaks. All others in the area are spared entirely. You take Harm 3 but remain standing. Witnesses gain courage - they can act boldly despite fear.
+ HIT: You absorb the worst but not all. Take Harm 2 and a lasting physical change (grey hair, cracked bone, lost sense). Others take half their would-be Harm. The catastrophe holds for one round only before spilling past you.
+ MISS: The vessel cannot bear it. You take full Harm 4 and fall. The catastrophe continues unabated. Your fall becomes a symbol - everyone sees what the divine cost looks like.
+
+5) The Eye of Providence (Exploration +INT)
+When you close your eyes and open yourself to divine sight, perceiving truth or prophecy, roll+INT.
+ WIN: You see three truths: one hidden in the present, one buried in the past, one branching in the future. Share one freely; the other two cost a physical toll each (Harm 1) to speak aloud.
+ HIT: You see one truth clearly but edged with sorrow. Choose one: you see a death you cannot prevent; you learn a truth that will cost you an ally's trust; or the vision leaves you blind for the rest of the scene.
+ MISS: The divine shows you everything at once. You are overwhelmed - take Harm 1 and speak prophecy you do not understand aloud to everyone present, revealing your confusion as certainty.
+
+6) I Am the Miracle (Thematic)
+When you choose to stop being the vessel and become the miracle itself, surrendering your mortality to divine purpose:
+You dissolve into grace for one scene. Every ally within sight is healed of all Harm. All corruption in the region banishes itself. You speak one final truth that reshapes the world - a war ends, a curse breaks, or reality changes within this bounded place. Choose the price you pay: your body ages decades and you cannot act as mortal again for a full day; you persist only as voice or light bound to one location forever; or you return to flesh but lose all memory of what you saw in that moment.
+

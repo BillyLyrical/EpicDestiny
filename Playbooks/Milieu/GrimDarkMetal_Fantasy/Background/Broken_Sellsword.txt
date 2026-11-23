@@ -1,0 +1,41 @@
+[I] GrimDarkMetal Fantasy / Broken Sellsword | Heart: 3
+Signature: Looks(Ragged) Background(Military) Drive(Survival) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Survival)
+
+A discarded veteran of forgotten wars, wandering the wasteland in notched armour and treating life as a cheap joke. You accept suicidal contracts for immediate coin, viewing violent work as the only miserable currency left. Your body is a ledger of debts paid in blood, your gear held together by lard and spite.
+
+1) Cheap Blood, Cold Iron (COMBAT +STR)
+When you hack through an enemy with crude, unvarnished violence, roll+STR.
+ WIN: You deal Harm 3 and shatter the target's weapon or shield. The next foe who attacks you must first contend with your blade still lodged in their companion.
+ HIT: You land the strike for Harm 2, but choose one: your weapon gets stuck requiring a wrenching pull, you overreach and expose your flank to adjacent foes, or your scavenged gear buckles reducing your armour by one step until repaired.
+ MISS: Your rusted blade notches against stone-hard bone. You are left completely off-balance with your weapon in the wrong place while the enemy presses their advantage.
+
+2) Scraping the Barrel (EXPLORATION +WIS)
+When you scavenge a battlefield, ruined slum, or wizard-tower runoff heap for anything of value, roll+WIS.
+ WIN: You find functional gear, crude rations, and volatile scrap worth trading. The GM gives you two Clues about what lies ahead based on the debris patterns.
+ HIT: You find something usable but choose one: it is filth-covered or mildly toxic inflicting Harm 1 when handled, taking it triggers a trap or cave-in, or a desperate scavenger challenges you for it with drawn steel.
+ MISS: You find only worthless rot and disturb a lurking scavenger threat that now hunts you through the ruins.
+
+3) Work for the Unwanted (SOCIAL +CHA)
+When you leverage your desperate, disposable status to land a dirty job or extract information from the underworld, roll+CHA.
+ WIN: You get the contract or secret on favourable terms with half pay upfront in honest coin. The employer treats you as a professional equal despite your appearance.
+ HIT: You get the job but choose one: the pay is a blatant insult of copper scraps, the employer plans to betray you upon completion, or the task involves an unforgivable atrocity against innocents.
+ MISS: They treat you like vagrant scum and set their hounds or guards on you before you can leave their premises.
+
+4) Veteran of the Mud (RISK +CON)
+When you throw your body into a lethal hazard to reach an objective, roll+CON.
+ WIN: You push through unharmed, securing the position or object ahead of everyone else. The GM gives you one Clue about the hazard's source or weakness.
+ HIT: You cross the hazard but choose one: you suffer Harm 1 from chemical or physical strain, a key piece of gear breaks beyond repair, or you are pinned at the destination unable to retreat.
+ MISS: The hazard overwhelms you entirely. You collapse or are buried under debris while your companions watch helplessly.
+
+5) Meat Shield Protocol (COMBAT +CON)
+When you throw yourself in front of a catastrophic attack meant for an ally or critical objective, roll+CON.
+ WIN: You absorb the hit entirely, taking Harm 2 instead of them. Your ally gains one Clue about the attacker's pattern and can act immediately after you.
+ HIT: You block the blow for your ally but take full damage yourself and choose one: your primary weapon or armour is obliterated, you are knocked unconscious until the end of the scene, or you are permanently scarred by the impact.
+ MISS: You fail to catch the blow cleanly. Both you and your ally take full damage while the attacker presses their advantage against your combined weakness.
+
+6) Cold Cost (NARRATIVE +INT)
+When you evaluate a tactical situation, contract, or fortification through the bitter lens of military expendability, roll+INT.
+ WIN: The GM tells you the absolute cheapest, most brutal path to victory and gives you two Clues about enemy weaknesses or resource locations. You can execute this plan with full confidence.
+ HIT: The GM reveals a viable path but choose one: it requires sacrificing a valuable asset or item, it places an ally in extreme danger, or it guarantees severe collateral damage to civilians or infrastructure.
+ MISS: Your cynical calculations fail to account for unpredictable zeal or magic. The enemy exploits your assumptions and gains the tactical advantage you thought was yours.
+

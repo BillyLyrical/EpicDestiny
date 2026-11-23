@@ -1,0 +1,41 @@
+[I] 4 of Cups | Heart: 2
+Signature: Looks(Unassuming) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+An entity of profound detachment who sees through hollow desire and resists all external influence through a void of interest. Their discernment cuts through glamour and deception, but the same apathy that shields them also isolates them from genuine connection. They weaponise boredom against pursuers, stand immovable when threatened, and refuse temptations others cannot resist - yet each act of detachment risks turning their gift into a prison where nothing matters enough to care about.
+
+1) Heavy Sigh (Social +CHA)
+When you express disappointment or boredom to someone pursuing you or their agenda, roll+CHA.
+ WIN: They abandon their immediate intent; choose one: they leave you alone, they reveal why they care, they turn on a rival instead.
+ HIT: They hesitate and lose focus; choose one: they become slightly deflated, they question themselves aloud, they give you an opening to speak.
+ MISS: They take deep offense; choose one: they aggressively pursue you personally, they rally others against you, they demand you justify your disdain publicly.
+
+2) Turn Away (Risk +WIS)
+When someone offers you something tempting or dangerous and you refuse it, roll+WIS.
+ WIN: You see the hook behind the lure; choose one: you decline cleanly and spot a Clue about their scheme, you warn an ally of the trap, you expose the bait to everyone present.
+ HIT: You recognise the danger but feel tempted; choose one: you take Harm 1 from resisting, you walk away but look back once, you accept a lesser version of the offer.
+ MISS: You accept the offer blindly; choose one: you are bound by hidden terms they control, you lose something valuable to them, you gain an enemy with leverage over you.
+
+3) Cross Arms (Combat +CON)
+When threatened in combat and you stand your ground without attacking, roll+CON.
+ WIN: Your stillness unnerves them; choose one: they hesitate and you act freely, their morale breaks and they retreat, you see their fear and learn a Clue about them.
+ HIT: They are unsettled but press on; choose one: their next attack deals only Harm 1, they target someone else instead, they pause while you position yourself.
+ MISS: Your stillness is mistaken for weakness; choose one: they strike with increased aggression dealing Harm 2, you are targeted first by everyone present, you find yourself surrounded and pinned.
+
+4) Stoic Refusal (Social +WIS)
+When pressured to act against your nature or beliefs, roll+WIS.
+ WIN: The pressure slides off you; choose one: the instigator feels foolish and loses face publicly, bystanders gain respect for you and offer aid, the pressure dissolves entirely.
+ HIT: You refuse but the effort shakes you; choose one: take Harm 1 from the strain, you are momentarily vulnerable to a follow-up demand, your resolve wavers and you must speak your reason aloud.
+ MISS: You cave under pressure; choose one: you lose standing with allies who see it, the instigator gains leverage over your future choices, you act against your beliefs and must live with it.
+
+5) Inner Sanctuary (Magic +INT)
+When you need absolute peace or protection from external influence, roll+INT.
+ WIN: Fold reality inward around you; choose one: noise and magic cease to affect you for the rest of the scene, you gain total immunity to one attack this turn, you see through all illusions nearby and learn a Clue about them.
+ HIT: You create a bubble of stillness; choose one: it protects against one attack but shatters after, it lasts until end of scene but traps you inside, it calms one ally but leaves you exposed.
+ MISS: The sanctuary collapses violently; choose one: you take Harm 2 from psychic backlash, you are stunned and cannot act this turn, the collapse alerts all nearby enemies to your position.
+
+6) Blind Eyed to Gold (Narrative +INT)
+When tempted by greed, power, or material gain that seems too good to refuse, roll+INT.
+ WIN: You see the emptiness of the prize; choose one: you refuse it and learn a Clue about its true nature, you expose the trap to others present, you destroy it and deny everyone access.
+ HIT: You recognise the trap but are curious; choose one: you investigate at the cost of taking Harm 1, you warn others but touch it yourself briefly, you gain a temporary advantage but lose social standing with those who wanted it.
+ MISS: You succumb to the lure; choose one: you are bound by a curse that manifests later, you lose an ally's trust permanently, the prize is an illusion and you have wasted your chance at something real.
+

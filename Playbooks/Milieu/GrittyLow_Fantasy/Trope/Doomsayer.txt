@@ -1,0 +1,42 @@
+[I] GrittyLow Fantasy / Doomsayer | Heart: 2
+Caster: I: Illusion (Divination)
+Signature: Looks(Ragged) Background(Outsider) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+You have seen what is coming, or you think you have. The world is ending, the darkness spreads, and you are the only one honest enough to say it aloud. Whether your visions are genuine prophecy or creeping madness, your certainty terrifies those around you. You warn, you read omens in every shadow, and you face doom without flinching because you already know how it ends.
+
+1) Prophet's Warning (Social +CHA)
+When you shout a warning about impending disaster or betrayal to those around you, roll+CHA.
+ WIN: They believe you and change course immediately. You gain a Clue about what they fear most.
+ HIT: They are shaken but uncertain. Choose 1: they half-believe and act recklessly; they demand proof before acting; they accuse you of causing panic.
+ MISS: They think you are mad. One person nearby turns on you, demanding silence or threatening harm.
+
+2) Read the Omen (Exploration +WIS)
+When you study a strange occurrence, unnatural event, or disturbing pattern for signs of fate, roll+WIS.
+ WIN: You see the threads clearly. Gain 2 Clues about what is happening and why.
+ HIT: You see fragments. Choose 1: you learn the danger but not its timing; you learn the outcome but not the cause; you find a way to prevent it at personal cost.
+ MISS: The vision overwhelms you. Take Harm 1 from shock, and someone nearby notices your distress.
+
+3) Harbinger's Truth (Narrative +INT)
+When you reveal a specific, verifiable detail about someone's future doom directly to them, roll+INT.
+ WIN: You shatter their composure. They must immediately act on their fear - flee, attack, or confess something hidden.
+ HIT: They are shaken but resist. Choose 1: they attack you in panic; they try to bargain with you for more details; they demand proof before believing.
+ MISS: Your prophecy seems wrong to them. They mock you and gain confidence against whatever actually threatens them.
+
+4) Familiar with Fear (Combat +WIS)
+When you face a terrifying enemy or situation and recognise the feeling from your visions, roll+WIS.
+ WIN: Fear is an old friend. You act without hesitation and gain a Clue about the enemy's weakness or next move.
+ HIT: You are steady but the fear still bites. Choose 1: you act effectively but one ally panics; you succeed but with trembling hands that draw attention; you see the pattern but lose your composure visibly.
+ MISS: The fear overwhelms you. Take Harm 1 from panic and freeze or flee for a moment.
+
+5) Embrace the End (Risk +CON)
+When you fight knowing you have seen your own death in visions and it has not come yet, roll+CON.
+ WIN: You are unstoppable. Deal Harm 2 to your enemy and they cannot intimidate or frighten you this scene.
+ HIT: You fight with manic energy. Deal Harm 1 but choose 1: you are reckless and expose yourself; you ignore wounds already taken; you draw all attention to yourself.
+ MISS: Your certainty breaks. Take Harm 2 from a wound you did not expect, and your enemy gains the upper hand.
+
+6) Last Words (Thematic +CHA)
+When you speak to someone who is about to die or make a terrible mistake, roll+CHA.
+ WIN: Your words change them. They gain courage or clarity for their final act, and you learn something vital from them in return.
+ HIT: They listen but it is too late to change course. Choose 1: they ask you to carry a message; they beg you to stop them; they accept their fate with dignity.
+ MISS: They do not listen or understand. They make their mistake, and you are left bearing the knowledge alone.
+

@@ -1,0 +1,42 @@
+[I] Nowhere Man | Heart: 2
+Caster: I: Illusion (Sonic), Spatial
+Signature: Looks(Ragged) Background(Underworld) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A spectral inhabitant of London's hidden infrastructure who navigates the cracks between reality and memory. You witness secrets from the shadows, owe debts you can never repay, and protect those forgotten by society in exchange for their silence about your existence. Your body is translucent, smelling of damp brick and ozone; you wear moth-eaten scarves and mismatched coats stained with soot.
+
+1) Between The Cracks (Social +CHA)
+When you attempt to be ignored or blend into a crowd or environment, roll+CHA.
+ WIN: You are completely unnoticed for one scene; people look through you as if you were air.
+ HIT: You are noticed but dismissed as unimportant, a smudge in the periphery. Move without being stopped.
+ MISS: Someone focuses specifically on you; your presence becomes an anomaly they must investigate.
+
+2) Subterranean Path (Exploration +WIS)
+When you seek a hidden route through urban infrastructure, roll+WIS.
+ WIN: You find a passage that bypasses the intended path entirely, emerging exactly where needed.
+ HIT: You find a route, but it is narrow, dirty, or guarded by something that dislikes intruders.
+ MISS: The path leads to a dead end or place of extreme danger; you are trapped until someone helps.
+
+3) Ethereal Drift (Risk +DEX)
+When you attempt to pass through a solid object such as a wall, door, or grate, roll+DEX.
+ WIN: You slip through effortlessly and silently.
+ HIT: You pass through but leave a shimmering residue or sound behind; someone nearby notices something is off.
+ MISS: You get stuck halfway; your physical form becomes unstable and you take Harm 1 as reality rejects you.
+
+4) Ghost Of The Tube (Stealth)
+When you move through a transit system or tunnel network, choose one:
+- Move unseen with the wind and currents; no one sees you enter or leave.
+- Manifest as a blur to a single person; they remember something but cannot describe it clearly. You gain a Clue about them.
+- Appear fully for a moment then vanish; everyone is alarmed and distracted, giving you an opening to act unseen.
+
+5) Odd Prophecy (Magic +INT)
+When you interpret the signs of urban decay such as graffiti, trash patterns, or flickering lights, roll+INT. On a WIN choose two, on a HIT choose one:
+- Accurately predict a specific event that will happen within one hour.
+- Learn what object or person is most forgotten in this location.
+- Discover where the city's memory has been deliberately erased.
+
+6) Fading Away (Combat +CON)
+When you are targeted by an attack, roll+CON.
+ WIN: You momentarily cease to be solid; the attack passes through you harmlessly. Move up to six metres in any direction as part of this.
+ HIT: Take Harm 1 and attempt to vanish into a nearby shadow or crack on your next turn.
+ MISS: You fail to fade; take full damage and are anchored, unable to use Ethereal Drift or Fading Away for the rest of the scene.
+

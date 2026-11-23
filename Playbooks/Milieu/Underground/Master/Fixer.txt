@@ -1,0 +1,38 @@
+[II] Underground / Fixer | Heart: 3
+Signature: Looks(Unassuming) Background(Underworld) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+The invisible architect of the urban underworld, trading in favours, silence, and untraceable assets to maintain a fragile balance between law and chaos. You fix problems that others cannot see - erasing mistakes, sourcing impossible items, and calling in debts owed by powerful people. Your face is unremarkable, your suit tailored but worn, and your reputation precedes you into every room where deals are struck or secrets buried.
+
+1) Source the Unobtainable (Exploration +INT)
+When you seek a specific illegal item, contact, or piece of information through your network, roll+INT.
+ WIN: You get it exactly as specified, delivered discreetly within the scene.
+ HIT: You obtain it but choose one: it is stolen from a known faction who will trace it, or your source demands you owe them one favour.
+ MISS: Your contact is compromised; you learn nothing and an enemy now knows what you are looking for.
+
+2) The Quiet Word (Social)
+When you need someone in authority to overlook a minor irregularity - unregistered weapons, expired papers, technical violations - your word carries weight. State what you are smoothing over and they accept it without further inquiry. This works once per person per scene.
+
+3) Scrub the Scene (Stealth +DEX)
+When you arrive at a crime or mistake site to erase evidence before authorities do, roll+DEX.
+ WIN: All traces are gone; investigators will find nothing connecting anyone to the event.
+ HIT: You remove obvious evidence but leave one telltale detail - a stray fibre, unfamiliar scent, or smudge that an expert might notice later.
+ MISS: You are interrupted before finishing; investigators arrive to find fresh footprints and disturbed objects pointing back to your client's location.
+
+4) Call in the Debt (Narrative +CHA)
+When you demand a favour from someone who owes you, roll+CHA.
+ WIN: They deliver exactly what you asked for, promptly and without complaint.
+ HIT: They comply but do it grudgingly - their work is sloppy or delayed, and they will remember this slight.
+ MISS: They refuse to pay up; instead they spread word that you are squeezing them, turning mutual acquaintances against you.
+
+5) Pressure Point (Social +WIS)
+When you confront a powerful enemy using knowledge of their secrets, roll+WIS.
+ WIN: Your revelation hits home - they freeze, pale, and back down completely, conceding whatever you demanded.
+ HIT: They are rattled but hold their ground; however, their composure is broken and they will hesitate at the next critical moment.
+ MISS: They see through your bluff or do not care about what you revealed; now they know exactly who is threatening them and will come for you personally.
+
+6) The Big Fix (Narrative +INT)
+When you attempt to erase a major event from public records - a murder, heist, or political scandal - roll+INT.
+ WIN: The event is expunged from all documents; police files, newspapers, and witness statements align with the new reality that it never happened.
+ HIT: Official records are altered successfully, but a few people retain vague memories of what really occurred that they will whisper about for years.
+ MISS: Your efforts backfire; instead of erasing the event you have created a paper trail suggesting cover-up, giving investigators more leads than before.
+

@@ -1,0 +1,38 @@
+[I] FairyTale / Huntsman | Heart: 3
+Signature: Looks(Ragged) Background(Rural) Drive(Protection) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Survival)
+
+A grizzled tracker of the untamed woods who knows that every beast carries a human soul, and every monster can be carved open to save what it swallowed. You wear a leather hood, iron-capped boots, and a blood-stained apron over coarse wool. Your whistling breath marks you as one who has inhaled too much forest smoke. You believe in both mercy and steel - the axe for the wolf that will not change, the open hand for the creature still capable of remembering its name.
+
+1) Read The Spoor (Exploration +WIS)
+When you study tracks, bent twigs, or shed fur in the dark woods, roll+WIS.
+ WIN: You learn the creature's exact nature and current hunger. The GM tells you one thing it fears.
+ HIT: You learn its nature and direction, but choose one: the trail leads into hazardous ground, or the beast knows it is being followed.
+ MISS: You misread the signs and walk straight into an ambush. Take Harm 1 from a surprise attack.
+
+2) Precision Felling (Combat +STR)
+When you strike with your axe aimed at a vital joint or weak point, roll+STR.
+ WIN: Deal Harm 3 and cleave through its armour or disable a natural weapon.
+ HIT: Deal Harm 2, but choose one: your blade wedges tight in the wound, or you leave yourself open to a swift retaliation.
+ MISS: Your strike bounces off thick hide. Take Harm 1 from the recoil and the creature strikes first before you can act again.
+
+3) Tread Without Footprint (Stealth +DEX)
+When you move through briars, dry leaves, or soft snow trying not to be heard, roll+DEX.
+ WIN: You pass completely unseen and unheard, leaving no physical trail behind.
+ HIT: You slip past quietly, but choose one: you drop a minor personal item, or you must leave a clear track for others to follow.
+ MISS: A snapped branch echoes through the forest. Nearby predators turn toward your position.
+
+4) Mirror Of The Soul (Narrative +CHA)
+When you look into a monster's eyes and speak its true name or human nature, roll+CHA.
+ WIN: The creature pauses, forced to confront its origin. Choose one: it hesitates, giving allies an opening, or it reveals its secret motive.
+ HIT: It hesitates briefly but singles you out as its primary threat.
+ MISS: The shadow inside the creature overwhelms your spirit. Take Harm 1 and lose your composure for a moment.
+
+5) Stomach Of The Beast (Risk +CON)
+When you cut open a freshly slain monster to retrieve what it ate, roll+CON.
+ WIN: You extract whatever was swallowed whole unharmed and intact.
+ HIT: You retrieve the object or person, but noxious fluids burn you for Harm 1 or spoil one of your supplies.
+ MISS: The creature's death-throes ruin the contents, or unleash a trapped curse upon you. Take Harm 2.
+
+6) Iron Snare (Crafting)
+When you take time to build a trap from natural materials and cold iron, describe it and choose one: it holds any beast up to wolf-size until cut free; it triggers silently when stepped on; or it leaves no sign of having been set.
+

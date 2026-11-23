@@ -1,0 +1,41 @@
+[II] FairyTale / Wandering Minstrel | Heart: 2
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Influence)
+
+A quick-witted songsmith who wanders the dark woods with a lute on their back, weaving old magic through verse to turn the tides of battle and trick the greedy. They believe fairy tales are real - that story logic governs the world if you know how to invoke it properly. Their power lies not in force but in finding the right words at the right moment, though they learn quickly that fairy tale rules are as cruel as they are wondrous.
+
+1) Tale of the Old Kings (Exploration +WIS)
+When you recall an ancient fable, nursery rhyme, or tavern song to make sense of a strange monster, ruin, or magical phenomenon, roll+WIS.
+ WIN: The GM tells you its true secret and hidden vulnerability. You gain two Clues about the situation.
+ HIT: The GM gives you useful lore, but choose one: the story omits a vital danger, or it warns of bad luck to come that will affect your group.
+ MISS: You recall a twisted version of the legend. Your group follows its advice and walks into an obvious trap set by the creature or place.
+
+2) Silver Lullaby (Performance +CHA)
+When you play a soft, hypnotic melody to calm a beast, lull a guard to sleep, or soothe a panicking crowd, roll+CHA.
+ WIN: The target slips into deep sleep or falls completely pacified until explicitly disturbed or attacked.
+ HIT: The target grows drowsy or calm, but choose one: they rouse at the slightest loud noise, or your music affects an ally as well.
+ MISS: Your tune rings false and irritates the target. They snap awake in full aggression, and if it is a beast, it lets out a howl that draws others nearby.
+
+3) Pied Piper's Stride (Stealth +DEX)
+When you lead your group along a trail while playing a light rhythm to mask footsteps, roll+DEX.
+ WIN: Your entire group moves completely unnoticed through enemy territory, leaving no sound or scent behind.
+ HIT: You slip through, but choose one: you drop a small personal token that could identify you later, or your instrument gets slightly out of tune and will fail at the worst moment.
+ MISS: A misplaced note echoes off the trees. Nearby hunters or guards hear it and begin closing in on your position from multiple directions.
+
+4) Mocking Verse (Combat +INT)
+When you shout a sharp insult, riddle, or satirical rhyme at a foe mid-fight, roll+INT.
+ WIN: The target loses their cool and hesitates, giving an ally the opening to strike before they can react.
+ HIT: The target gets furious and fixates entirely on you, ignoring all other threats in the fight.
+ MISS: Your insult lands poorly and enrages the foe into a wild frenzy. They abandon all caution and charge directly at you, dealing Harm 2 on contact.
+
+5) Thread of Fate (Social +CHA)
+When you spin a compelling yarn to an NPC about their future or secret desire, roll+CHA.
+ WIN: They accept your story as prophecy or truth, altering their immediate goal or granting you a significant favour.
+ HIT: They buy into the story, but choose one: they demand immediate proof of your gift, or they misinterpret it to justify something dangerous.
+ MISS: They recognise your tale as manipulation and take deep offence. They turn hostile and warn others in their faction about you.
+
+6) Fairy-Tale Twist (Narrative +INT)
+When a situation seems hopeless and you invoke the classic rules of story logic, roll+INT.
+ WIN: The GM alters the scene to match the trope you cite, opening an escape hatch or turning a foe's luck against them.
+ HIT: Story logic applies, but fairy tales are cruel. Choose one: it requires a dramatic sacrifice from someone present, or a new iron-clad condition is introduced that will haunt your group later.
+ MISS: The story logic twists against you. Whatever trope you invoked now benefits your enemies concretely - if you cited mercy, they show themselves mercy while crushing you; if you cited luck turning, their fortune improves instead of yours.
+

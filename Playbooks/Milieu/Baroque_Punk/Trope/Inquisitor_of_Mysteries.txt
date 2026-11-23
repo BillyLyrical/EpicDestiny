@@ -1,0 +1,38 @@
+[III] Baroque Punk / Inquisitor of Mysteries | Heart: 3
+Signature: Looks(Ragged) Background(Clerical) Drive(Curiosity) Weapon(Light) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+A Jesuit investigator with ink-blackened nails and quivering hands, documenting miracles the Church wishes forgotten while hunting for a sister vanished into shadow. Armed only with his ledger, a polished quartz lens, and unshakeable certainty that the truth exists even when all authority denies it. His threadbare cassock hides no weapon; his power lies in what he knows and refuses to forget.
+
+1) Le Carte Nere (Exploration +INT)
+When you examine a site of supposed demonic activity or false miracles the Curia wishes to forget, roll+INT.
+ WIN: Choose 3: find physical evidence they burned; learn the name of the thing that did it; realise the "victim" is the monster; add a page to your ledger; discover who ordered the cover-up.
+ HIT: Choose 1 from above.
+ MISS: You find what you seek, but something finds you too. A watcher follows you back to your lodgings.
+
+2) Follow the Thread (Exploration +WIS)
+When you trace connections between seemingly unrelated events - disappearances, strange deaths, odd coincidences - roll+WIS.
+ WIN: You see the pattern clearly. Choose 2: identify one agent of the conspiracy; predict their next move; find a safe house or contact; add a page to your ledger.
+ HIT: You glimpse the pattern but it is incomplete. Choose 1 from above, and take Harm 1 as exhaustion sets in.
+ MISS: You see connections that are not there. A false lead consumes hours and alerts the real culprits.
+
+3) The Blessed Glass (Thematic)
+You carry a lens of polished quartz with a d6 usage die. When you hold it to your eye to look upon a creature or phenomenon that hides its true nature, roll the usage die. On 1-2, step the die down. While above 0, you see its true form - no illusions, glamours, or disguises can fool you. When the die reaches 0, the lens breaks and for one moment you see the truth of all things: your mind shatters temporarily as the GM describes what you perceive.
+
+4) The Rationalist's Folly (Social +CHA)
+When you lay impossible truths upon the desk of a physician or dogmatic Cardinal who refuses to believe, roll+CHA.
+ WIN: They choose one: dismiss you and lose face when proven right; demand proof and give you a dangerous task; or believe you but mark you as heretic to the Holy Office.
+ HIT: Same as WIN, but they also gain an advantage over you - the GM decides what leverage this gives them.
+ MISS: They choose two of the above options.
+
+5) Volo Credere (Narrative +WIS)
+When you petition the General of the Jesuits for access to sealed archives, name what you seek and what you will sacrifice. The GM names what a WIN and HIT deliver, then roll+WIS.
+ WIN: You get what was promised on a WIN.
+ HIT: You get what was promised on a HIT, but your sacrifice is taken immediately.
+ MISS: The General knows what your sister saw, and he smiles. He gives you nothing, takes your sacrifice anyway, and reveals one detail about her fate that breaks your composure.
+
+6) Confront the Abductors (Risk +DEX)
+When you directly face an agent of the conspiracy - not through documents or intermediaries but eye to eye - roll+DEX.
+ WIN: You survive and gain leverage. Choose 2: escape unharmed; wound them enough to slow their pursuit; seize a document or artefact from them; force them to reveal one truth about your sister.
+ HIT: Choose 1, and take Harm 2 or lose something of value - the GM decides.
+ MISS: They have you. The GM describes your capture and what they do with you while you are helpless.
+

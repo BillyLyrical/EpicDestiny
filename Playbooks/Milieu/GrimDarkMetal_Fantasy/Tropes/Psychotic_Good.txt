@@ -1,0 +1,33 @@
+[II] GrimDarkMetal Fantasy / Psychotic Good | Heart: 4
+Caster: Level I: Divine (Holy)
+Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Heavy) Armour(Standard) Kit(Medical)
+
+You are a weeping, fanatical hurricane of unhinged mercy. Driven by a blinding urge to save the innocent and punish the cruel, you do not care if you must burn down the entire province - and yourself with it - to keep a single orphan warm. Armed with self-inflicted wounds, scorched scriptures, and a flail wrapped in thorn-wire, you bring salvation whether people want it or not. Your eyes are bloodshot and wide with holy mania; your flesh is crisscrossed with jagged prayer-slits; a rusted iron halo is riveted directly into your skull-bone. A sobbing smile never leaves your face.
+
+1) Burning Resolve (Combat +CON)
+When you dive in front of an attack meant for someone else, roll+CON.
+ WIN: You take no Harm; the attacker reels back stunned and disoriented.
+ HIT: You absorb the blow but it leaves you bleeding (Harm 1); the attacker hesitates.
+ MISS: You catch the full force across your face and fall prone, dazed and helpless.
+
+2) Righteous Fury (Thematic +CHA)
+When you enter battle against a foe threatening the innocent, you may tear open an old wound on yourself to fuel your rage. Your next attack strikes with devastating force - it will break through light armour or shatter bone - but you cannot retreat or show mercy until that enemy falls or flees.
+
+3) Martyr's Blessing (Recovery +CHA)
+When you destroy something of great personal value to save another, roll+CHA. On a WIN, choose two: they heal all Harm; their wounds close into silver scars; they gain perfect clarity about what must be done next. On a HIT, choose one but you are left with a permanent physical mark that draws unwanted attention. On a MISS, the sacrifice is rejected - both you and them take Harm 1.
+
+4) Unstable Aura (Social +WIS)
+When you enter a tense standoff and let your unhinged holy zeal show, roll+WIS.
+ WIN: Enemies hesitate or flee; allies feel emboldened to act boldly.
+ HIT: Enemies panic and draw weapons immediately; allies gain courage but are also unnerved by your twitching smiles.
+ MISS: Everyone in the room - friend and foe alike - unites to subdue you as a threat.
+
+5) Break to Mend (Risk +INT)
+When you destroy a crucial object or structure to prevent a worse catastrophe, roll+INT.
+ WIN: Your destruction creates an opening your allies can exploit; the greater disaster is averted.
+ HIT: You create the opportunity but leave permanent collateral damage in the region that will fester for years.
+ MISS: The object breaks but the catastrophe happens anyway, made worse by your meddling.
+
+6) Soulfire (Magic +CON)
+When you channel your entire life force into a blinding explosion of holy wrath, you deal Harm 4 to all enemies within sight and are reduced to 0 Heart, falling unconscious but stable. This is your final act of salvation in the scene.
+

@@ -1,0 +1,39 @@
+[II] The Empress | Heart: 3
+Caster: Level II: Primal (Flora)
+Signature: Looks(Striking) Background(Rural) Drive(Protection) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The living womb of the world who brings forth life and abundance from barren ground. Your generosity is boundless, but what you create grows beyond your control - vines strangle as readily as they shelter, and those you nurture become dependent on your endless giving. You radiate raw creative force that inspires devotion and terror in equal measure, forever caught between the mother who protects and the garden that consumes all it touches.
+
+1) Comforting Touch (Recovery +WIS)
+When you place your hands on someone wounded in body or spirit, roll+WIS.
+ WIN: They are healed deeply; the wound leaves no scar and they feel genuinely understood by you.
+ HIT: They are stabilised but weakened; choose one - they become dependent on your presence, the healing is painful, or they can barely move for an hour.
+ MISS: The healing fails and reveals a deeper issue; they take Harm 1 from the failed attempt and you learn something troubling about their condition.
+
+2) Wild Growth (Magic +WIS)
+When you call upon the living world to reshape terrain around you, roll+WIS.
+ WIN: The growth obeys your purpose; it provides shelter, concealment, or a path exactly as intended.
+ HIT: The growth is unruly; choose one - it covers more than intended and traps someone inside, it attracts hungry creatures, or it withers within an hour.
+ MISS: The growth turns feral and attacks everyone nearby, dealing Harm 2 to the closest person before calming.
+
+3) Satiate Hunger (Social +CHA)
+When you share food or comfort that you have personally created with someone in need, roll+CHA.
+ WIN: They are nourished; choose two - they become your ally, they reveal a secret to you, their hostility toward you softens.
+ HIT: They accept but are suspicious; choose one - they think you want something in return, the food changes them slightly, or they tell others of your gift and draw attention.
+ MISS: They reject what you offer and it spoils instantly; they take Harm 1 from spoiled food poisoning and harbour resentment toward you.
+
+4) Radiance of Life (Exploration +DEX)
+When you push through hostile terrain by drawing on your own vitality, roll+DEX.
+ WIN: The land responds to you; choose two - you create a clear path forward, you sense what grows nearby including hidden things, you leave a trail of life that marks the way back.
+ HIT: You push through but are drained; choose one - the land takes too much and you take Harm 1, your path closes behind you trapping those who follow, or you attract something that feeds on vitality.
+ MISS: The land rejects you entirely; you take Harm 2 and find yourself lost in unfamiliar territory.
+
+5) Nurturing Sanctuary (Permission)
+When you establish a protected space for allies to rest and heal, it repels minor threats and accelerates natural healing by half. However, it draws attention from larger predators and cannot protect against deliberate magical assault or fire.
+
+6) Mother's Wrath (Combat +CON)
+When you unleash the raw fury of nature against those who threaten what you have created, roll+CON.
+ WIN: The destruction is absolute; your enemy is shattered and vitality flows back to you, recovering 1 Harm.
+ HIT: The fury is directed but costly; choose one - you cannot control its extent and it damages nearby allies for Harm 1, the land around you is ruined and barren afterward, or you are exhausted and take Harm 2.
+ MISS: The fury turns on you; you take Harm 3 and your creation is damaged beyond repair.
+

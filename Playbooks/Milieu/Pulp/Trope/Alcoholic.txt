@@ -1,0 +1,41 @@
+[I] Pulp / Alcoholic | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A battered, liquor-soaked drifter running from past trauma, surviving on liquid courage and sheer spite in the pulp underworld. Rumpled pinstripe coat, bloodshot eyes, trembling hands - they carry an engraved silver flask as talisman and crutch alike. Each drink numbs the pain of what they've done while blurring the edges of what they'll do next; their grand gestures are undermined by tremors and hangovers, yet somehow they keep standing when all hope seems lost.
+
+1) Bottled Courage (Risk +CON)
+When you take a heavy swig from your flask to steel your nerves before stepping into immediate danger, roll+CON.
+ WIN: The liquor steadies your hand and sharpens your reflexes; you act first and strike true.
+ HIT: You gain courage but the drink clouds your senses; act first but choose: take Harm 1 or miss your target's weak point.
+ MISS: The drink betrays you at the worst moment; you stumble into view of your enemy, who gains the advantage.
+
+2) Liquid Confidence (Social +CHA)
+When you use alcohol-fueled bravado to charm, bluff, or intimidate a mark in an underworld joint, roll+CHA.
+ WIN: Your outrageous nerve pays off; they buy your story completely and grant you what you seek.
+ HIT: They believe you but notice your intoxication; they grant it but demand a favour in return.
+ MISS: Your drunken outburst backfires; they call for their muscle and you must flee or fight.
+
+3) One Day at a Time (Recovery +STR)
+When you actively resist your craving despite overwhelming stress or social pressure, roll+STR.
+ WIN: You push the bottle away and gain clarity; act with renewed focus on your next move.
+ HIT: You hold out but tremors settle in; succeed but take Harm 1 from withdrawal.
+ MISS: The temptation crushes you; you grab a drink and lose track of time until morning.
+
+4) The Spiral (Thematic +INT)
+When you indulge heavily during downtime to escape your past, roll+INT.
+ WIN: You find temporary peace and piece together a useful Clue from fragments of memory.
+ HIT: You escape the pain but wake up owing a debt or missing something valuable.
+ MISS: Your bender draws hostile eyes; someone important sees you at your worst.
+
+5) Morning After (Recovery +CON)
+When you wake up battered and hungover after heavy drinking or a brutal beating, roll+CON.
+ WIN: You shake off the fog through sheer grit; regain Heart 1 and act normally today.
+ HIT: You're functional but carrying the weight; succeed but take Harm 1 for the rest of the day.
+ MISS: Agony incapacitates you; someone takes advantage while you sleep, stealing or breaking something vital.
+
+6) Rock Bottom (Narrative +WIS)
+When you reach your lowest point and must decide whether to give up or keep fighting, roll+WIS.
+ WIN: You discover a burning spark of stubborn hope; recover Heart 2 and inspire an ally to stand with you.
+ HIT: You find reason to go on but someone else pays; succeed but an ally takes Harm 1 meant for you.
+ MISS: Despair consumes you; you surrender your position or give up something precious permanently.
+

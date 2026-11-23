@@ -1,0 +1,42 @@
+[III] Fairy / Lord of the Wild Hunt | Heart: 4
+Caster: III: Primal, Eldritch
+Signature: Looks(Striking) Background(Outsider) Drive(Justice) Weapon(Exotic) Armour(None) Mobility(Ridden) Kit(Esoteric)
+
+You are the Lord of the Wild Hunt, a spectral huntsman riding an undead steed through stormy night skies with a pack of hellhounds at your heels. When you mark prey, the world becomes your hunting ground until capture or claim. Your hollow eyes pierce disguises; your breath comes like winter mist. You pursue those who break nature's laws, collect blood debts, and chase mortals foolish enough to believe they can outrun death.
+
+1) Mark the Prey (Narrative +WIS)
+When you fix your gaze upon a target and designate them as Quarry, roll+WIS.
+ WIN: They are marked for 24 hours; you know their general direction and cannot be misled by illusions or disguises regarding their location.
+ HIT: You know only if they are within the same region (approx. 10 miles) and whether they are moving away from or toward you.
+ MISS: The mark fails and the target becomes aware they are being hunted; they may take precautions.
+
+2) Call the Hounds (Magic +CHA)
+When you summon your pack of hellhounds to a location, roll+CHA.
+ WIN: A pack of spectral hounds appears for one scene; they act as an extension of your will and can track scents through any medium.
+ HIT: Only one hound appears; it is loyal but may be distracted by other smells or threats.
+ MISS: The hounds arrive confused, potentially attacking a nearby innocent or ally instead of tracking.
+
+3) Sky-Rider (Exploration +DEX)
+When you ride your undead steed through the air or over treacherous terrain, roll+DEX.
+ WIN: You move at triple speed and ignore all ground-based obstacles for one scene; those you pass above are terrified.
+ HIT: You move at double speed but must choose which obstacle to ignore - ground hazards or air currents. The other affects you (Harm 1 or lost momentum).
+ MISS: Your steed spooks or is injured; you crash land and take Harm 1.
+
+4) Horn of Doom (Social +CHA)
+When you blow your horn to announce the hunt's beginning or end, roll+CHA.
+ WIN: Allies within earshot press forward without hesitation; enemies falter and must roll+WIS to avoid fleeing in terror.
+ HIT: Only allies gain confidence, or only enemies are shaken (choose one).
+ MISS: The horn's sound attracts unwanted attention from nearby predators or guards.
+
+5) Inescapable Chase (Risk +STR)
+When you pursue a marked target through hazardous terrain, roll+STR.
+ WIN: You ignore all fatigue and environmental penalties for the duration of the chase; the target cannot outrun you by conventional means.
+ HIT: You maintain speed but arrive winded; the target gets one free moment to react before you close in.
+ MISS: You overextend; the target gains a lead, and you are exhausted (cannot use Sky-Rider for one scene).
+
+6) Claim the Soul (Combat +STR)
+When you corner a marked target and deliver a killing blow, roll+STR.
+ WIN: Their soul is bound to your service as a spectral hound or becomes fuel for your steed; they cannot be resurrected by normal means.
+ HIT: The soul is claimed but unstable - it may escape after 1d4 scenes unless you sacrifice another captured soul to anchor it.
+ MISS: The target dies but their soul escapes into the Feywild; you feel a void where the prize should be.
+

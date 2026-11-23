@@ -1,0 +1,38 @@
+[I] FairyTale / Hearth Wife | Heart: 1
+Signature: Looks(Unassuming) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(Light) Kit(Medical)
+
+The steady hands that patch worn boots, stir boiling kettles, and wipe blood from pale brows. She holds the band together through sheer warmth and stubborn care, standing between her charges and the cold dark - bearing her own weeping and exhaustion only in the quiet shadows when everyone else is fast asleep. Her heavy iron ladle has ended more monsters than any sword, though she would never admit it aloud.
+
+1) Willow-Bark & Linen (Recovery +INT)
+When you bind wounds, set bones, or clean injuries with rags and herbal salves, roll+INT.
+ WIN: The wound closes; the target is free of bleeding, poison, or infection. You gain a Clue about what caused the injury.
+ HIT: The wound closes but choose one: the treatment stings terribly (the target takes Harm 1), or you use your last jar of salve.
+ MISS: Your hands tremble from exhaustion and you worsen the injury; the target takes Harm 2.
+
+2) Shielding Apron (Combat +CON)
+When you throw yourself between a monster's strike and a fragile companion, roll+CON.
+ WIN: You absorb the full blow; your companion is unharmed and you gain a Clue about the attacker's weakness from feeling its force.
+ HIT: You take the hit but choose one: your heavy apron tears (you are exposed to the next attack), or you take Harm 2.
+ MISS: The strike crashes past your guard, hurting both you and your companion; each takes Harm 3.
+
+3) Hot Broth & Gentle Words (Social +CHA)
+When you offer a warm mug, gentle touch, or stern motherly advice to defuse hostility, roll+CHA.
+ WIN: The target drops their weapons, wipes their tears, or agrees to peace; they reveal what truly troubles them.
+ HIT: They soften but choose one: they demand a meal for their whole group first, or they spill a dangerous secret onto your shoulders.
+ MISS: They mistake your care for patronising disrespect and strike out in anger; you take Harm 1.
+
+4) Hearth-Ladle Thump (Combat +STR)
+When you swing a heavy iron ladle, oak rolling pin, or hearth tool to protect your charges, roll+STR.
+ WIN: You deal Harm 3, knock the target back, and gain a Clue about its balance or footing.
+ HIT: You deal Harm 2 but choose one: your tool cracks (it breaks on the next swing), or your apron catches on an obstacle, pinning you in place.
+ MISS: Your swing misses wide, leaving you off-balance; the target takes advantage and deals Harm 2 to you.
+
+5) Weep in Private (Risk +WIS)
+When you slip away during a rest to let out your bottled-up grief, exhaustion, and fear alone, roll+WIS.
+ WIN: You clear all mental strain, recover from one wound, and return with unshakeable resolve; you gain a Clue about what truly frightens the party.
+ HIT: You regain composure but choose one: an ally overhears your quiet tears, revealing your hidden burden, or an enemy scout spots your location.
+ MISS: Your grief overwhelms you completely; you weep and cannot move when danger strikes, taking Harm 2.
+
+6) Sanctuary of the Hearth (Narrative)
+When you light a small fire, sweep a clean circle in the dirt, and set a kettle to boil in a hostile place, you create a domain of absolute peace. No monster or dark magic can cross the perimeter until dawn; all allies within rest fully and recover from one wound each. The fire draws curious eyes to the edge, however, and something will come to investigate before morning.
+

@@ -1,0 +1,42 @@
+[I] Baroque Punk / Stigmatist | Heart: 3
+Caster: II Divine (Holy, Sacrifice)
+Signature: Looks(Ragged) Background(Clerical) Drive(Devotion) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A suffering zealot whose open wounds channel genuine divine power. Your stigmata bleed constantly, and every miracle you perform costs flesh. You wear blood-soaked bandages, an iron crown of thorns, and carry a heavy scourge or crucifer. Others see only the grotesque bleeding man; they do not yet understand that your pain is the conduit for light itself.
+
+1) Scourge Of Sacrificial Light (COMBAT +STR)
+When you strike with your whip, flail, or cross while letting your stigmata bleed freely onto the weapon, roll+STR.
+ WIN: Deal Harm 3 and the target is scorched by divine light, knocked prone. Your wounds flare brighter.
+ HIT: Deal Harm 2 but choose one: take Harm 1 from holy strain, your weapon splinters, or you are blinded for a moment (-1 forward on DEX rolls).
+ MISS: The holy light flares wildly and strikes an ally or bystander for Harm 1.
+
+2) Miracle Of Transferred Agony (RECOVERY +WIS)
+When you lay hands on a wounded ally to draw their injuries into your own body, roll+WIS.
+ WIN: They are fully healed. You take Harm 2 as their wounds manifest in your stigmata.
+ HIT: They are mostly healed but choose one: you take Harm 1, you absorb a lingering debuff (-1 forward on next physical roll), or the transfer leaves both of you gasping and unsteady.
+ MISS: The affliction merges with your stigmata violently; you take Harm 2 and they remain wounded.
+
+3) Crown Of Thorns Aura (MAGIC +CON)
+When you press your iron crown to project a shield of divine fire around yourself and nearby allies, roll+CON.
+ WIN: A blinding barrier forms. Enemies crossing it take Harm 1; allies inside gain protection from the next attack they face.
+ HIT: The barrier forms but choose one: you take Harm 1 each round it remains active, distant guards are alerted by the light, or it lasts only briefly before fading.
+ MISS: The divine light backlashes; you take Harm 2 and your wounds bleed profusely.
+
+4) Mortification Of The Flesh (RISK +CON)
+When you endure extreme pain, heat, cold, or torture through sheer religious fanaticism, roll+CON.
+ WIN: You channel the agony into spiritual resolve. Ignore the hazard entirely and gain a Clue about your surroundings from the heightened awareness.
+ HIT: You withstand it but choose one: take Harm 1, your gear is damaged, or you collapse briefly after passing the obstacle.
+ MISS: Your body breaks; take Harm 2 and you are left vulnerable.
+
+5) Aura Of Unbearable Grace (SOCIAL +CHA)
+When you display your bleeding stigmata to awe, terrify, or command a crowd or hostile figure, roll+CHA.
+ WIN: Witnesses fall to their knees in holy terror or reverence. They drop weapons and grant passage without resistance.
+ HIT: The display awes them but choose one: Church inquisitors present deem your stigmata demonic, a fanatic mob forms around you causing chaos, or you must spend a moment recovering from the exertion.
+ MISS: They see only grotesque madness; they turn on you with fear-fuelled rage.
+
+6) Smite The Heretic (MAGIC +WIS)
+When you call down a pillar of holy fire upon a blasphemer, demon, or corrupt monstrosity, roll+WIS.
+ WIN: The target is engulfed in divine flame for Harm 4, ignoring armour. Your stigmata glow with renewed power.
+ HIT: The holy fire strikes but choose one: adjacent allies take Harm 1, the surrounding area catches fire, or you are exhausted (-1 forward on next action).
+ MISS: The pillar misses and strikes an innocent structure or bystander for Harm 2.
+

@@ -1,0 +1,35 @@
+[I] Basic Fantasy / Assassin | Heart: 3
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A cold, precise professional who strikes from darkness and vanishes before the body hits the floor. You trade in silence, poison, and perfect timing - turning dungeon corridors into your private hunting ground where one well-placed blade ends everything without fanfare or witness.
+
+1) Silent Ambush (Combat +DEX)
+When you strike an unaware foe from hiding or close shadows, roll+DEX.
+ WIN: Deal Harm 3 and choose 2: they cannot cry out; your blade slips past their armour; you vanish back into darkness before anyone notices.
+ HIT: Deal Harm 2 but choose 1: they gasp and clutch the wound, drawing eyes; your dagger sticks fast in their ribs; a nearby guard stirs awake.
+ MISS: Your strike glances off or misses entirely. The target spins toward you with weapon drawn and shouts for help.
+
+2) Scope the Mark (Exploration +INT)
+When you spend time watching a target, guard post, or fortress from concealment, roll+INT.
+ WIN: You spot their weakness. Gain 1 Clue about their routine, blind spots, or escape routes that you can use later.
+ HIT: You learn something useful and gain 1 Clue, but choose 1: your observation takes twice as long; you leave a dropped item behind; a patrolling sentry notices movement in the shadows.
+ MISS: Your vantage point is exposed or your assessment proves wrong. A guard spots you peering through the window and begins closing in with his lantern raised.
+
+3) Venom Craft (Crafting +CON)
+When you brew poison from local herbs, monster glands, or dungeon fungi, roll+CON.
+ WIN: You produce a potent dose. Choose its effect: paralyse one limb for a scene; add Harm 1 to your next strike with it; induce silent sleep lasting until disturbed.
+ HIT: The venom works but choose 1: it expires after one use; the target must swallow it rather than be cut by it; brewing leaves distinctive acrid fumes in the air.
+ MISS: The mixture backfires on you as you handle it. You take Harm 1 from toxic vapours or a spilled drop burning your skin.
+
+4) Fade Away (Stealth)
+When you slip into darkness or shadowed cover to break line of sight, choose one cost and vanish completely: leave behind a personal item; squeeze into cramped space limiting your next action; or require an ally to create a distraction. Refuse all costs? Roll+WIS - on 10+ fade free, on 7-9 pick a cost anyway, on 6- remain exposed in the open.
+
+5) Dramatic Infiltration (Narrative +CHA)
+When you attempt to slip into a guarded manor, tavern, or stronghold under disguise, roll+CHA.
+ WIN: You blend in seamlessly as a minor servant, guard, or bystander who has always been there. No one questions your presence.
+ HIT: You enter successfully but choose 1: an NPC recognises you from before; your disguise lacks the proper pass for restricted areas; you are immediately assigned an urgent menial task that keeps you busy.
+ MISS: Your cover is blown before you can act. Guards seize you and drag you toward the dungeon cells while your companions watch helplessly.
+
+6) Death Strike (Risk)
+When you have gained a Clue about a target's weakness and strike at that exact moment of vulnerability while they are unaware or helpless, choose one consequence and deliver a lethal blow that kills instantly without sound or alarm: leave behind an identifying clue; take Harm 1 from their desperate final struggle; or remain visible long enough for nearby guards to spot you fleeing.
+

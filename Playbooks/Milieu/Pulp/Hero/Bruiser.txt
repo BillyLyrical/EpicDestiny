@@ -1,0 +1,41 @@
+[I] Pulp / Bruiser | Heart: 4
+Signature: Looks(Imposing) Background(Underworld) Drive(Justice) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+A square-jawed, bare-knuckle brawler with pectorals of steel who punches villains through brick walls and smiles through the dust. He believes in unyielding morality expressed through raw physical force - justice delivered not by law or logic but by a well-placed right hook. His world is simple: tyrants exist, innocents suffer, and he stands between them like an immovable iron monument.
+
+1) Haymaker (Combat +STR)
+When you wind up and hurl a devastating bare-knuckle punch into a foe, roll+STR.
+ WIN: You plant your fist squarely on target. Deal Harm 3 and choose one: knock them through a light wall or window, disarm them completely, or force them to their knees gasping for air.
+ HIT: You hit them hard but overextend - deal Harm 2 and choose one: expose yourself to a counter-strike, hurt your hand (take Harm 1), or draw the attention of another nearby foe.
+ MISS: Your punch misses wide, striking hard cover or leaving your guard open. The foe deals you Harm 2 as they exploit your opening.
+
+2) Shake It Off (Recovery +CON)
+When you spit blood, crack your neck, and smile through the dust in the heat of battle, roll+CON.
+ WIN: You weather the pain completely. Recover from one instance of Harm and gain a fresh burst of energy - your next physical action this scene deals one extra step of Harm.
+ HIT: You steady yourself but the wear catches up - recover from one instance of Harm but choose one: take a minor physical debuff until rest, drop an item you were carrying, or get pushed back one step.
+ MISS: The pain or shock overwhelms your strength. Take Harm 1 and stumble backward, giving foes a clear opening to press their advantage.
+
+3) Square-Jawed Moralizing (Social +CHA)
+When you plant your feet and lecture a thug, villain, or corrupt officer on basic decency and justice, roll+CHA.
+ WIN: Your unyielding morality rattles their confidence. Choose two: they falter and back down, they hesitate long enough for you to act against them, or nearby onlookers rally to your side.
+ HIT: They listen but react with anger - choose one: they target you exclusively from now on, or they demand a steep physical show of force before listening further.
+ MISS: They laugh in your face or answer your speech with a cheap shot. Take Harm 1 as they strike while you're mid-sentence.
+
+4) Wall-Buster Slam (Exploration +STR)
+When you smash through structural obstacles, reinforced doors, or brick walls using pure brute force, roll+STR.
+ WIN: You shatter the barrier completely, creating a new path or opening. Gain immediate access to whatever lies beyond and deal Harm 1 to anyone caught in the blast of debris.
+ HIT: You break through but it takes an ordeal - choose one: leave yourself exposed on the other side with no cover, take Harm 1 from the strain, or fill the area with blinding dust and debris that obscures vision for everyone present.
+ MISS: The wall holds firm, leaving you bruised and dazed. Take Harm 2 and your hands are raw and bleeding, giving you -1 on your next STR roll this scene.
+
+5) Meat Shield (Risk +CON)
+When you step between an incoming attack, explosion, or spray of bullets and an adjacent ally, roll+CON.
+ WIN: You take the hit square on your chest or shoulder. Completely negate the damage or consequence to your ally; they remain unharmed while you absorb everything yourself.
+ HIT: You block the worst of it for your ally but take full damage yourself - choose one: you are knocked off your feet, your armour splinters and is ruined, or your vision blurs (-1 on your next action this scene).
+ MISS: You fail to step in time; both you and your ally get hit. Take Harm 3 and your ally takes their normal share of the damage as well.
+
+6) Crowd-Clearing Sweep (Combat +DEX)
+When you grab an enemy by the collar and swing them like a club into a crowd of foes, roll+DEX.
+ WIN: You clear the room. Deal Harm 2 to every foe within reach of your swinging victim and knock them all flat on their backs, dazed and struggling to rise.
+ HIT: You toss them around but lose your footing - deal Harm 1 to nearby foes but choose one: drop your weapon or hand-wraps, take glancing Harm 1 from a side attack, or get tangled with the enemy you grabbed.
+ MISS: The enemy slips your grip or overpowers your swing, tackling you instead. Take Harm 2 and find yourself on the ground surrounded by hostile foes closing in.
+

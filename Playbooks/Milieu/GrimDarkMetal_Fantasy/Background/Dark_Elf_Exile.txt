@@ -1,0 +1,42 @@
+[II] GrimDarkMetal Fantasy / Dark Elf Exile | Heart: 3
+Caster: II: Eldritch (Void, Curse)
+Signature: Looks(Striking) Background(Elite) Drive(Revenge) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A bitter, pale-skinned aristocrat from decaying subterranean vaults who hides abyssal trauma behind smudged kohl, laced ruffles, and lethal shadow-sorcery. You speak in tragic tones about the inherent rot of existence while your elaborate sleeves get tangled on door handles. Your grand monologues are interrupted by coughing fits from grave-dust inhalation, yet somehow you still manage to poison your enemies and step through shadows like a fallen god who's forgotten how to be divine.
+
+1) Viper's Kiss (Combat +DEX)
+When you strike from the dark with a poisoned needle, dagger, or crossbow bolt, roll+DEX.
+ WIN: Deal Harm 2 and your venom seeps into their joints - they drop whatever they hold.
+ HIT: Deal Harm 1 but you linger too long admiring the blood - choose one: you lose your hidden position, they draw steel against you immediately, or your venom dose is spent.
+ MISS: Your blade bites empty air and you're exposed in the open - take Harm 2 from their counter-strike.
+
+2) Soliloquy of Despair (Social +CHA)
+When you speak in low, tragic tones to project your overwhelming existential angst onto an NPC, roll+CHA.
+ WIN: The target is overcome with crushing hopelessness - choose one: they drop their guard completely, abandon their post to brood alone, or confess a dark secret to you.
+ HIT: They feel the gloomy weight but lash out - choose one: they become sullenly uncooperative, demand a vice to numb the pain, or mock your melodrama (you gain a Clue about their true character).
+ MISS: Your tragic monologue sounds pathetic and laughable - they mock you openly and one nearby ally turns their back in shame.
+
+3) Shade-Stalker (Stealth +DEX)
+When you slip into shadows, dark corners, or heavy fog to vanish completely, roll+DEX.
+ WIN: You become entirely unseen and gain a clear path to any position within the shadowed area.
+ HIT: You slip into the dark but leave a trace - choose one: you drop a small item behind you, your silks rustle loudly enough to draw attention, or you find yourself cornered in a dead end.
+ MISS: You misjudge the light and step directly into a torch beam - everyone present sees you clearly and takes aim.
+
+4) Read the Ruined Psyche (Exploration +WIS)
+When you observe an individual's posture, scars, or habits to uncover their traumatic past, roll+WIS.
+ WIN: You identify their deepest emotional wound and gain two Clues about how to exploit it.
+ HIT: You spot their pain but it mirrors your own angst - choose one: take Harm 1 from the psychic weight of shared grief, or reveal one of your own past traumas to them.
+ MISS: You misread them completely, mistaking a cold killer for a fellow tragic soul - they notice you studying them and become wary.
+
+5) Abyssal Veils (Magic +INT)
+When you weave shadows and gloom into a physical barrier or obscuring shroud, roll+INT.
+ WIN: Darkness fills the area - foes inside are blinded while you and your allies move freely through it.
+ HIT: The shadows rise but drag cold air with them - choose one: allies inside take Harm 1 from freezing chill, all torch flames in the room extinguish permanently, or the spell drains you for Harm 1.
+ MISS: The shadows collapse on you, choking your breath and trapping you in pitch darkness - take Harm 2 as you struggle to find air.
+
+6) Wither the Spirit (Risk +CON)
+When you open your corrupted veins to release a burst of black, caustic blood at nearby foes, roll+CON.
+ WIN: You suffer Harm 1 but all adjacent enemies take Harm 3 and are blinded by toxic bile.
+ HIT: You deal the damage but the blood loss weakens you severely - choose one: you fall prone on the ground, or your vision turns black and you can't see clearly for the rest of the scene.
+ MISS: Your blood fails to ignite with magic - take Harm 3 from the burst and you're left covered in your own gore, exposed to attack.
+

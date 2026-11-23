@@ -1,0 +1,38 @@
+[I] The Patient Cultivator | Heart: 2
+Signature: Looks(Weathered) Background(Rural) Drive(Duty) Weapon(Improvised) Armour(Light) Kit(Survival)
+
+You labour with quiet faith that seeds planted today will feed generations, measuring progress against natural cycles rather than the frantic clock of those around you. Your hands know soil and season; your eyes read growth in rings and leaves. But patience carries its own shadow - the resentment of counting unearned minutes, the temptation to tear up seedlings and start again when the harvest seems too far off.
+
+1) Lean on the Hoe (Exploration +WIS)
+When you survey land, crops, or a long-term project to assess its progress, roll+WIS.
+ WIN: You see everything clearly; choose 2: know the yield, know the timeline, know what threatens it.
+ HIT: You see partial truth; choose 1: know the health, know the timeline, know the risk.
+ MISS: The soil is poisoned beyond recovery and you discover this too late to save anything planted here.
+
+2) Inspect the Crop (Crafting +INT)
+When you examine a project, resource, or creation for hidden qualities or flaws, roll+INT.
+ WIN: You know its true nature; choose 2: find a hidden flaw, find hidden value, trace its origin.
+ HIT: You see surface truth; choose 1: judge its quality, spot its weakness, estimate its age.
+ MISS: Your inspection reveals an infection that spreads to everything you touch for the rest of the day.
+
+3) Patient Wait (Recovery +CON)
+When you endure a prolonged period of inaction while preparing for the right moment, roll+CON.
+ WIN: The wait pays off; choose 2: gain perfect timing, conserve your energy, learn from observation.
+ HIT: The wait is tested; choose 1: you are tempted to act early, you lose resources waiting, suspicion falls on you.
+ MISS: The moment passes without your noticing and the opportunity closes forever.
+
+4) Speed the Growth (Risk +CHA)
+When you use force, shortcuts, or borrowed power to accelerate a natural process, roll+CHA.
+ WIN: The growth surges; choose 2: gain results early, impress observers, discover new potential in the crop.
+ HIT: The growth is unstable; choose 1: it will collapse eventually, it requires constant feeding, something within it is poisoned.
+ MISS: The accelerated growth destroys the crop entirely and leaves the ground barren for a season.
+
+5) Seasons of Toil (Thematic)
+When you have laboured through hardship across a full cycle - planting, waiting, tending - to complete a long task, you achieve mastery over that domain. You gain deep understanding of its rhythms and earn lasting respect from those who witnessed your endurance. If the cycle is interrupted by outside force, you must start again from seed.
+
+6) Harvest Evaluation (Social +CHA)
+When you present the results of long labour to judges, investors, or the community, roll+CHA.
+ WIN: They are impressed; choose 2: gain their support, secure resources for next season, earn lasting reputation.
+ HIT: They are satisfied but critical; choose 1: they demand changes before approval, they offer less than expected, they question your methods publicly.
+ MISS: They reject your harvest entirely and declare your labour wasted.
+

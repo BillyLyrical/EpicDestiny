@@ -1,0 +1,41 @@
+[I] Basic Fantasy / Barbarian | Heart: 4
+Signature: Looks(Striking) Background(Rural) Drive(Devotion) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Combat)
+
+An untamed warrior from the outer wilderness who relies on feral instincts, ancestral rage, and primal endurance to crush classic monsters in torchlit dungeons. Disdains soft city folk but needs their company; honours tribal spirits through blood sacrifice and glorious triumph. Charges recklessly into combat, roars war cries that echo through corridors, and reads danger from wind, scent, and shadow before it strikes.
+
+1) Feral Frenzy (COMBAT +STR)
+When you abandon all caution and unleash a torrent of wild, brutal strikes against a foe, roll+STR.
+ WIN: You deal Harm 3 to your target and choose one: they drop their weapon in shock, or another adjacent enemy hesitates in fear.
+ HIT: You deal Harm 2 but overextend - the GM chooses: you take Harm 1 from a counter-strike, or every nearby enemy now focuses on you alone.
+ MISS: Your wild swing misses completely; your target strikes back for Harm 2 and gains the initiative while you recover your balance.
+
+2) Thick Hide & Iron Will (RECOVERY +CON)
+When you call upon ancient bloodline endurance to shrug off a debilitating blow, toxic poison, or dark magic spell, roll+CON.
+ WIN: You ignore the harm or effect entirely and stand your ground unshaken by what just struck you.
+ HIT: You endure it but pay a price - choose one: your armour is damaged (step down), you drop whatever you are holding, or you stagger back into a worse position.
+ MISS: Pain breaks through; take Harm 2 and drop to one knee, leaving you open to another strike before you can recover.
+
+3) Primal Instinct (EXPLORATION +WIS)
+When you read the subtle shifts in wind, scent, or shadows to sense danger before it strikes, roll+WIS.
+ WIN: You spot the hidden threat in time and gain a Clue about its nature and exact position relative to your party.
+ HIT: You sense danger but cannot pinpoint it - choose one: pause to search (losing initiative), or charge blindly into the hazard on your own terms.
+ MISS: Your instincts misread the signs; you walk straight into the trap and take Harm 1 before realizing what hit you.
+
+4) Blood-Screaming Roar (SOCIAL +CHA)
+When you let loose an unearthly war cry to intimidate a group of foes or demand submission, roll+CHA.
+ WIN: Foes freeze in terror; choose one: they scatter and flee the area, or the strongest steps forward for single combat while others hold back.
+ HIT: They falter but recover - choose one: they now focus all attacks on you alone, or your roar alerts distant patrols to your exact position.
+ MISS: Your cry rings hollow; enemies respond with savage confidence and close in faster than before, emboldened by your display.
+
+5) Ancestral Calling (NARRATIVE +WIS)
+When you invoke the spirits of war and violence before a dangerous undertaking, roll+WIS.
+ WIN: The ancient spirits grant your boon - choose one: your weapon strikes with unnatural force, spiritual armour coats you against the next blow, or a beast spirit guides your path and reveals what lies ahead.
+ HIT: The spirits grant your boon but demand a price - choose one: suffer Harm 1 as blood sacrifice, owe a favour to be fulfilled before leaving this place, or anger a rival spirit who will watch for weakness.
+ MISS: The ancestral spirits reject your plea; you feel their contempt and take Harm 1 from the backlash of failed communion.
+
+6) Apex Predator (STEALTH +DEX)
+When you stalk a target through pitch-black corridors, dense brush, or treacherous dungeon terrain, roll+DEX.
+ WIN: You catch your prey completely unaware; make your opening attack with the element of surprise and choose your exact position relative to them.
+ HIT: You track them down but give yourself away - choose one: you must leave your companions behind in the dark, or the target now knows exactly where you are and prepares accordingly.
+ MISS: You become the hunted; your quarry spots you first and retreats into a prepared kill-zone of their choosing while your party waits helplessly.
+

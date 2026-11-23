@@ -1,0 +1,43 @@
+[I] Alternatives / The Thief | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+An unlucky gutterpunk pickpocket who survives on audacity, fast fingers, and the debts owed to half the criminal underworld. Pockmarked face, sharp rat-like eyes, wiry frame in scavenged leather with a too-wide grin and perpetual bruise. Greedy but clever, always owing money, always one step from disaster - or so it seems.
+
+1) It's Not Stealing If I Need It More (Stealth +DEX)
+When you lift something in plain sight, roll+DEX.
+ WIN: It's yours; no one notices. You slip away clean.
+ HIT: You get it but leave something incriminating behind - a hair, a smudge, your scent.
+ MISS: The item was worthless, cursed, or very attached to its owner, who now knows you're here.
+
+2) I Know a Guy Who Knows a Guy... (Social +CHA)
+When you leverage underworld connections for help, roll+CHA.
+ WIN: Your contact comes through - for a price you can afford. Gain 1 Clue about their network.
+ HIT: They help but you owe them big; they'll collect when it suits them.
+ MISS: The person you name is dead, an enemy, or very disappointed to see you.
+
+3) Just Let Me Take a Quick Look... (Exploration +INT)
+When you case a location for vulnerabilities, roll+INT.
+ WIN: You spot the perfect weakness and gain 1 Clue about how to exploit it.
+ HIT: You find the weakness but also why it's definitely a trap.
+ MISS: You're already being watched by someone who wasn't supposed to be there.
+
+4) Gambler's Luck (Thematic +WIS)
+When you read someone's tells or trust your gut about risk, roll+WIS. Ask up to 2 questions: Are they lying? What do they want most right now? What are they afraid of losing? How much can I push them?
+ WIN: You read them perfectly and gain 1 Clue about their next move.
+ HIT: Partial read; ask 1 question but they sense you're sizing them up.
+ MISS: Your instincts are dead wrong; the GM reveals a hidden threat you missed.
+
+5) Backstab (Combat +DEX)
+When you attack from behind, above, or by surprise while they're vulnerable, roll+DEX.
+ WIN: Deal Harm 2 and choose one: avoid their counterattack, take something small from them, or reposition to safety.
+ HIT: Deal Harm 1 but they react immediately - the GM makes a move against you.
+ MISS: You miss or expose yourself; take Harm 1 if it worsens your position.
+
+6) Not My First Chase... (Risk +CON)
+When you flee from guards, rivals, or angry merchants, roll+CON.
+ WIN: You slip away clean and gain 1 Clue about their pursuit patterns.
+ HIT: You escape but lose something valuable - gear, cash, or a contact's trust.
+ MISS: You run right into worse trouble than what was chasing you.
+
+When you MISS on any Thief move, your misfortune reveals something: gain 1 Clue about an enemy's weakness, a hidden exit, or someone else's vulnerability that the GM must honour.
+

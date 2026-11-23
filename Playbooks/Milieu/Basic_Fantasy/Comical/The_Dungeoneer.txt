@@ -1,0 +1,41 @@
+[I] Alternatives / The Dungeoneer | Heart: 3
+Signature: Looks(Ragged) Background(Trade) Drive(Duty) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Technical)
+
+A grumbling, unionised trade delver who treats dungeon crawling like a hazardous night shift. Flat cap, oil-stained overalls, sturdy brass lantern, and calloused knuckles define this pragmatist who berates evil mages on contract law and negotiates with monsters over workplace rights. They believe every dungeon beast is an exploited worker waiting for someone to explain their rights - preferably while filing a formal hazard report in triplicate.
+
+1) Torch & Supply Economy (Exploration +WIS)
+When you manage fuel, rations, or illumination for the party in pitch-black depths, roll+WIS.
+ WIN: Your meticulous rationing stretches supplies to last twice as long and reveals one hidden detail about the environment.
+ HIT: Supplies hold but choose 1: loudly berate a wasteful party member, or dip into your personal stash of oil and wicks.
+ MISS: You drop a flask or blow out the lantern; everyone is in darkness and you take Harm 1 from spilled fuel or fumes.
+
+2) Demarcation Dispute (Social +CHA)
+When you attempt to pacify a monster, goblin crew, or dungeon beast by treating them as fellow exploited workers, roll+CHA.
+ WIN: They stop attacking, agree the Dungeon Lord is the real enemy, and let you pass safely or trade information.
+ HIT: They pause hostilities to hear you out but demand a token offering - rations, shiny tools, or tea - before keeping peace.
+ MISS: They take offence at your speech; one strikes while your hands are gesturing and you take Harm 2.
+
+3) Proper Escape Route (Risk +DEX)
+When a dungeon section collapses, a trap triggers, or you need to evacuate a dead end quickly, roll+DEX.
+ WIN: You slip away cleanly, leading your crew through a side shaft or alcove without anyone taking harm.
+ HIT: You escape the main danger but leave behind a piece of non-essential kit or take Harm 1 on the way out.
+ MISS: You get wedged in a narrow pipe or stuck behind fallen timber; an enemy closes in and takes a shot at you for Harm 2.
+
+4) Berate the Hierarchy (Social +INT)
+When you publicly lecture an evil wizard, high cultist, or summoned demon on contract law or labour exploitation, roll+INT.
+ WIN: The target pauses their spell or attack to argue back; your party gains a clear opening against them.
+ HIT: They stop attacking to debate but demand you prove your claims or compensate them for wasting cosmic spell-time.
+ MISS: The demon or arch-mage takes it personally and directs their biggest spell straight at you for Harm 3.
+
+5) Union-Mandated Dodge (Combat +CON)
+When you take a heavy blow while wearing full work safety gear, roll+CON.
+ WIN: You absorb or sidestep the blow completely by ducking into a structural dead-zone; no harm to anyone.
+ HIT: You soak most of the damage but your safety visor or apron breaks; you are vulnerable until repaired at camp.
+ MISS: The blow pins or stuns you; you take Harm 3 and drop whatever you were holding.
+
+6) The Smoko (Recovery +CON)
+When you enforce an absolute fifteen-minute tea break in the middle of an active dungeon delve or battle zone, roll+CON.
+ WIN: Time freezes as everyone sits down for a quiet brew; each party member recovers from one instance of harm.
+ HIT: You force a temporary truce; you recover from one instance of harm but an impatient party member or hostile monster breaks protocol early.
+ MISS: Enemies attack while your thermos is unscrewed; you take Harm 2 and the break is over.
+

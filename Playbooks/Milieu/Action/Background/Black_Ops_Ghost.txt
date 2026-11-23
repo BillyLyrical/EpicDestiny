@@ -1,0 +1,38 @@
+[I] Action / Black Ops Ghost | Heart: 2
+Signature: Looks(Unassuming) Background(Military) Drive(Duty) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A phantom operative whose legal existence was erased from state registers, executing off-the-book wetwork and untraceable black operations. You strike from total concealment, scrub every digital and physical trace of your passage, and maintain plausible deniability for everyone involved - including yourself. Your greatest weapon is that no one can prove you were ever there.
+
+1) Phantom Infiltration (Stealth +DEX)
+When you move through guarded sectors or security systems without being seen, roll+DEX.
+ WIN: You slip past all sensors and guards cleanly, reaching your target sector with no alarms triggered.
+ HIT: You pass the perimeter but choose 1: leave behind non-vital gear, take double the time, or a sensor registers an unverified anomaly.
+ MISS: A security system flags your presence, locking down the corridor and bringing response teams to your location.
+
+2) Untraceable Strike (Combat +INT)
+When you attack a target from total shadow or concealment using prepared tradecraft, roll+INT.
+ WIN: You strike with lethal precision, eliminating the target before they can draw a weapon or sound an alarm.
+ HIT: You strike but choose 1: the target drops noisy gear, blood trace requires rapid cleanup, or your suppressor overheats.
+ MISS: Your strike glances off, exposing your hidden position and initiating open combat.
+
+3) Digital Erasure (Crafting +WIS)
+When you wipe server drives, corrupt forensic logs, or scrub camera footage of an operation, roll+WIS.
+ WIN: You purge all digital records cleanly, leaving investigative teams with a dead database and zero leads.
+ HIT: You erase the footage but choose 1: triggers automated integrity flag, requires burning a single-use scrambler chip, or low-res fragment remains in cache.
+ MISS: The purge fails, triggering a hard lock on the server and uploading your telemetry to central intelligence.
+
+4) Off-Grid Sourcing (Exploration +CON)
+When you locate untraceable safehouses, unregistered armouries, or black-market caches without network queries, roll+CON.
+ WIN: You locate the off-grid asset cleanly. Ask 2 questions: Where is the dead-zone free of cameras? What unregistered supplies are cached here? Where is the blind egress route?
+ HIT: You locate the asset but ask only 1 question from the list.
+ MISS: The location is an active trap set by former handlers to catch rogue ghosts.
+
+5) Plausible Deniability (Social +CHA)
+When you convince authorities, guards, or interrogators that an event was accidental or never occurred, roll+CHA.
+ WIN: They accept the narrative completely, writing off the incident without filing a report or investigation.
+ HIT: They accept it but choose 1: demand physical proof-of-failure to log, keep light watch on area, or demand minor bribe.
+ MISS: They see through the cover story, identifying you as an illegal operative and raising full alarm.
+
+6) Phantom Profile (Thematic)
+You maintain complete official non-existence. When you spend time scrubbing traces or setting up a zero-footprint position before an action, choose one advantage until used: pass biometric scan undetected; vanish from firefight into shadow; leave no forensic evidence at kill site. Advantage expires if your face is captured on public broadcast.
+

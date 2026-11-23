@@ -1,0 +1,42 @@
+[I] Fairy / Sylph | Heart: 1
+Caster: Level I: Primal (Weather)
+Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity, Protection) Weapon(Exotic) Armour(None) Mobility(Augmented) Kit(Esoteric)
+
+A translucent spirit of the high air with hollow bones and eyes like storm clouds, you drift between worlds carrying secrets on your breath. You crave ascent and hidden knowledge while fearing anything that might ground or trap you - caves, cellars, the weight of too many stolen memories. Your voice is often mistaken for wind's mimicry, and only one person truly hears you. You slice foes with invisible blades when their solid, heavy world threatens your breezy freedom.
+
+1) Ride The Updraft (Thematic +DEX)
+When you leap into an air current to reach a high place or escape pursuit, roll+DEX.
+ WIN: You glide effortlessly to any visible point within sight, weightless and in control.
+ HIT: You drift toward your destination but land awkwardly; the GM gives you one complication (you're exposed, you drop something, or someone spots you).
+ MISS: The wind abandons you mid-air; take Harm 1 from the fall and you land where the GM says.
+
+2) Razor-Wind Slice (Combat +STR)
+When you lash out with a blade of compressed air at an enemy, roll+STR.
+ WIN: Deal Harm 2 and the gust knocks them off their feet.
+ HIT: Deal Harm 1; they stumble back but stay standing.
+ MISS: The wind dissipates harmlessly; your opponent strikes first while you're still gathering force.
+
+3) Whispers On The Breeze (Exploration +WIS)
+When you cup your ear and listen to what the wind is carrying, roll+WIS.
+ WIN: The breeze delivers three clear facts about nearby people, places, or plans.
+ HIT: You catch one fragment of truth, but it's tangled with static; ask the GM a question and they answer honestly but obscurely.
+ MISS: The wind whispers something false that sounds convincing; you gain a Clue that turns out to be wrong when tested.
+
+4) Intangible Gust (Risk +CON)
+When a physical attack strikes at you and you let your body thin into air, roll+CON.
+ WIN: The blow passes through you as mist; you drift 10 feet away unharmed.
+ HIT: You take Harm 1 as your form wavers; the attacker sees through you for an instant and knows where to strike next time.
+ MISS: Your concentration shatters; take Harm 2 and you're left gasping, unable to move until after everyone else acts.
+
+5) Steal The Breath (Social +CHA)
+When you reach into someone's chest and pull out their next words before they can say them, roll+CHA.
+ WIN: They open their mouth but no sound comes; they cannot speak or cast verbal spells until the end of the scene.
+ HIT: Their voice drops to a threadbare whisper; anyone who wants to hear them must lean close and listen carefully.
+ MISS: You inhale too greedily; you're left wheezing and can't form words yourself for one round while they stare in horror.
+
+6) Tempest Flight (Magic +INT)
+When you gather the charged air around you and erupt into a personal storm to fly, roll+INT.
+ WIN: You soar at blinding speed, leaving a trail of swirling debris that blocks pursuit; you may make one attack with Razor-Wind Slice during your flight.
+ HIT: The wind carries you far but not where you intended; take Harm 1 from the impact when you finally stop.
+ MISS: Your storm spirals out of control; you're hurled in a random direction and crash, taking Harm 2. Everyone nearby takes cover as hail and branches rain down.
+

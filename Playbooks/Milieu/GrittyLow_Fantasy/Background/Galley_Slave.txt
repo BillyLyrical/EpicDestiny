@@ -1,0 +1,38 @@
+[I] GrittyLow Fantasy / Galley Slave | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Freedom) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+A freed oarsman, salt-crusted and scarred, who knows the lash, the tide, and the price of freedom paid in blood and blisters. They fight with broken wood and chain, read the water like scripture, and speak the pidgin of every port from here to the horizon. Their back remembers every whip; their hands remember every oar. Freedom is not given - it is taken, endured, and defended one stroke at a time.
+
+1) Oar Stroke (COMBAT +STR)
+When you swing a broken oar, chain, or other improvised weapon with full body weight behind it, roll+STR.
+ WIN: Deal Harm 2 and choose one: knock them back two spaces, disarm them, or shove past them to reach another target.
+ HIT: Deal Harm 1 and choose one: your weapon splinters, you are exposed to a counter-attack, or you draw the attention of others nearby.
+ MISS: Your swing misses entirely; your opponent strikes first with Harm 2.
+
+2) Tide Reader (EXPLORATION +WIS)
+When you study currents, harbour charts, or the behaviour of water and ships, roll+WIS.
+ WIN: You identify a safe passage, hidden route, or timing advantage that others would miss; gain one Clue about the area's layout or traffic patterns.
+ HIT: You sense something useful but risky; choose one: take the dangerous path anyway, find an alternative that costs time, or wait and let someone else go first.
+ MISS: You misread the water; a current, tide, or ship movement catches you off guard with Harm 1.
+
+3) Chain Breaker (RISK +STR)
+When you attempt to break free of bonds, chains, or physical captivity through force, roll+STR.
+ WIN: You are free and your bonds are destroyed; gain one Clue about how they were secured or who put them on you.
+ HIT: You break partially but choose one: the noise alerts guards, you tear skin from your wrists (Harm 1), or you leave behind something important.
+ MISS: The chains hold fast; your captors notice and tighten their grip on you.
+
+4) Harbour Tongue (SOCIAL +CHA)
+When you speak the pidgin of ports, docks, and waterfront workers to get information or cooperation, roll+CHA.
+ WIN: They understand completely and respond with honest information or help; gain one Clue about local affairs.
+ HIT: They listen but choose one: demand proof before acting, set conditions for their help, or watch you closely afterward.
+ MISS: They do not understand - or worse, they think you are mocking them and call for guards.
+
+5) Endure the Lash (RECOVERY +CON)
+When you have just suffered Harm from a wound, punishment, or exhaustion, you can push through it without resting. Recover one step of Harm immediately, but mark that your body is strained; if you suffer any more Harm before the end of the scene, take an additional Harm 1 on top of whatever else strikes you.
+
+6) Desperate Swim (RISK +DEX)
+When you dive into water to escape danger or reach safety through the sea, roll+DEX.
+ WIN: You reach safety and emerge with one Clue about what is in the water or along the shore.
+ HIT: You make it but choose one: you are exhausted and cannot act immediately, you lose a piece of gear to the depths, or something in the water notices you.
+ MISS: The water betrays you; a current drags you under with Harm 2.
+

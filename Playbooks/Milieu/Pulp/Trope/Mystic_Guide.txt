@@ -1,0 +1,42 @@
+[I] Pulp / Mystic Guide | Heart: 3
+Caster: I-III: Folk, Divination
+Signature: Looks(Unassuming) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A soft-spoken practitioner of ancient folk wisdom and spiritual insight who sees through the city's diesel haze to guide lost souls. You read omens in smoke and cards, soothe panic with deadpan calm, and lay wards of salt and charm against things that should not cross certain thresholds. Your walking stick conceals brass knuckles; your tea tin holds protective herbs. You speak truths people are not yet sure they want to hear.
+
+1) Read the Omens (Exploration +WIS)
+When you observe subtle shifts in smoke, cards, or shadows to sense danger ahead, roll+WIS.
+ WIN: Ask the GM two direct questions about impending danger or hidden motives; they must answer truthfully. You gain a Clue.
+ HIT: Ask one question, but interpreting the sign requires a personal sacrifice - take Harm 1 or reveal something private about yourself.
+ MISS: The signs are distorted and sinister. A threat you failed to foresee strikes first, dealing Harm 1 to you or an ally.
+
+2) Soothing Words (Social +CHA)
+When you speak with deadpan calm to a panicked, enraged, or terrified person, roll+CHA.
+ WIN: They settle down immediately, willing to listen to reason or stand down. You gain their trust for the scene.
+ HIT: They calm but demand something in return - a promise, information, or they reveal something that puts you at risk.
+ MISS: Your quiet demeanour infuriates them further. They lunge at you or shout an accusation that draws unwanted attention.
+
+3) Ward Against Evil (Magic +INT)
+When you lay down a hasty ward of salt, symbols, or folk charms across a doorway or arch, roll+INT.
+ WIN: No hostile entity or thuggish enemy can cross the threshold uninvited for the scene.
+ HIT: The ward holds but degrades - the next attack that breaches it deals Harm 1 to you as well.
+ MISS: The ward breaks instantly and backfires on your senses. You take Harm 1 and are disoriented until the end of the scene.
+
+4) Blend into the Background (Stealth +DEX)
+When you step into the shadows of an art deco alley or crowd to avoid notice, roll+DEX.
+ WIN: You become completely invisible to pursuers, slipping away quietly.
+ HIT: You escape notice but leave behind a personal item or clue that can be tracked later.
+ MISS: You step straight into a guard's path or trigger a trap. They spot you and move to apprehend you.
+
+5) Laying on Hands (Recovery +CON)
+When you press a poultice or warm hand to an injured ally's wounds, roll+CON.
+ WIN: The ally clears one physical debuff or recovers from Harm 1-2. You gain insight into their condition as a Clue.
+ HIT: The ally heals but you absorb their pain - take Harm 1 yourself.
+ MISS: The injury resists your care and worsens under pressure. They take Harm 1 additional.
+
+6) Turn the Tide (Combat +STR)
+When you step into the fray with your walking stick to protect a fallen companion, roll+STR.
+ WIN: You strike with uncanny leverage, pushing the attacker back and dealing them Harm 2. Your companion is safe for now.
+ HIT: You push the enemy back and deal Harm 1, but your staff splinters or you take Harm 1 in return.
+ MISS: Your intervention fails, leaving both you and your companion exposed. The attacker deals Harm 2 to one of you.
+

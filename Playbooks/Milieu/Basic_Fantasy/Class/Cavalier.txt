@@ -1,0 +1,41 @@
+[II] Basic Fantasy / Cavalier | Heart: 3
+Signature: Looks(Polished) Background(Elite) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Ridden) Kit(Combat)
+
+A high-born martial champion clad in polished plate, riding a faithful steed and bound by duty to protect the weak. You charge boldly into battle, issue formal challenges to enemy champions, and interpose your shield between harm and those weaker than yourself. Your chivalric code demands honour even when it costs you tactically - you insist on fair combat against foes who know nothing of such niceties, and your noble posturing often collides with the petty realities of dungeon life where goblins ignore formalities and ogres shatter lances like kindling.
+
+1) Thunderous Charge (COMBAT +STR)
+When you spur your steed or sprint headlong with weapon levelled into an enemy line, roll+STR.
+ WIN: You crash through their ranks, dealing Harm 2 to the first target and knocking it prone. The rest of the formation breaks back a step.
+ HIT: You strike true for Harm 1, but choose one: your weapon wedges in their armour, you overextend and take Harm 1 from a counter-strike, or your mount stumbles and you must dismount.
+ MISS: Your lance shatters against their thick hide or heavy armour; you are disarmed and surrounded by recovering enemies.
+
+2) Shield Wall (COMBAT +CON)
+When you interpose your shield to absorb incoming attacks meant for yourself or an adjacent ally, roll+CON.
+ WIN: You block the blow completely; the attacker staggers back from the impact and must choose a new target.
+ HIT: You hold the line but choose one: your shield arm numbs; you drop what you held, your shield buckles and will shatter on the next heavy blow, or you are driven back one step into an obstacle.
+ MISS: The crushing blow splinters your shield and breaks your arm; you take Harm 2 and can no longer wield your shield effectively this scene.
+
+3) Knight's Challenge (SOCIAL +CHA)
+When you shout a formal challenge to compel an enemy leader or champion into single combat, roll+CHA.
+ WIN: The foe accepts your duel and cannot willingly attack anyone else or move away until the fight ends. You gain first strike in the encounter.
+ HIT: The target focuses on you but choose one: their bodyguards press closer to support them, or the enemy demands specific terms for the fight that disadvantage you.
+ MISS: Your challenge is mocked or ignored; the enemy leader orders their archers to volley down at your mount instead of engaging honourably.
+
+4) Faithful Steed (EXPLORATION +WIS)
+When you guide your mount through tight dungeon corridors, across unstable ground, or past terrifying monsters, roll+WIS.
+ WIN: You and your steed pass through swiftly and safely; the mount senses danger ahead and warns you with a nervous whinny.
+ HIT: You make it through but choose one: your steed panics and loses its footing, dropping an item of gear, or the noise alerts nearby dungeon threats to your position.
+ MISS: Your steed rears in terror or trips on the hazardous ground; you take Harm 1 from the fall and your mount is trapped or spooked away.
+
+5) Code of Honor (THEMATIC +WIS)
+When you strictly uphold your knightly code in a situation where lying, retreating, or dishonour would offer an easy advantage, roll+WIS.
+ WIN: Your unwavering integrity inspires those around you; allies gain courage and the enemy hesitates, giving you the tactical edge.
+ HIT: You uphold your code but choose one: you suffer a distinct tactical disadvantage, an enemy exploits your honesty to set a trap, or an ally pays a cost for your idealism.
+ MISS: Your insistence on honour prevents practical action; the evil wizard completes their spell while you debate the propriety of a sneak attack.
+
+6) Unyielding Stand (NARRATIVE +CON)
+When you plant your feet and refuse to give ground to protect a doorway, choke point, or fallen ally against overwhelming numbers, roll+CON.
+ WIN: You form an impassable barrier; no enemy can pass you this exchange and allies behind you gain confidence to act boldly.
+ HIT: You hold the choke point but choose one: take Harm 1 from glancing blows of the horde, your armour suffers damage that will slow you later, or you are locked in place until the pressure eases.
+ MISS: The overwhelming tide breaks your defence; you take Harm 2 and are trampled back, isolating you from your allies.
+

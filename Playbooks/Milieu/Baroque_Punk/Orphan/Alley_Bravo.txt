@@ -1,0 +1,38 @@
+[I] Alley Bravo | Heart: 3
+Signature: Looks(Striking) Background(Underworld) Drive(Revenge) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Combat)
+
+Child of a murdered duelist, you wield lethal bladecraft to dictate the terms of every fight. Your velvet mask and cold metallic rhythm keep the world at arm's length - until you must lower your guard around those you protect. The alley taught you that honour is a weapon; intimacy is the wound it leaves behind.
+
+1) Dictate the Engagement (COMBAT)
+When you enter single combat against a clear threat, state two terms of engagement: "Nobody touches my ally." "We both draw blood but I take their weapon." "I force them backward into a trap or off a ledge." "I take the hit meant for another and sever their sword-arm." The terms come to pass. You cannot use social moves until you sheath your steel.
+
+2) Cold Rhythm (EXPLORATION +WIS)
+When you study an opponent's stance, weapon weight, or combat layout before steel is drawn, roll+WIS.
+ WIN: You read their martial rhythm perfectly. Ask the GM two questions about their fighting style, hidden weapons, or tactical weaknesses; they answer truthfully.
+ HIT: You discern one key weakness, but reading them exposes your position to nearby sentries.
+ MISS: You misread their intent and step into a pre-arranged alley trap. Take Harm 1.
+
+3) Unmasking Intimacy (RECOVERY +CHA)
+When you drop your sword-mask, sheath your rapier, and open up to a companion during downtime, roll+CHA.
+ WIN: You lay down the burden of your metallic rhythm. Both you and your companion clear one physical stress or mental debuff.
+ HIT: You find quiet solace, but sharing your trauma brings back vivid memories of the alley massacre. Take Harm 1.
+ MISS: The vulnerability terrifies you; you snap into a hostile, guarded posture and alienate your companion.
+
+4) Alley Footwork (STEALTH +DEX)
+When you weave through narrow urban corridors, night shadows, or crowded plazas to reposition, roll+DEX.
+ WIN: You move like a phantom along the cobbles, completely slipping past line of sight. Gain a Clue about nearby threats.
+ HIT: You reach your position but leave behind a trace - choose one: metallic clatter of steel against stone, torn shred of your duelling cloak, or distinct boot-scuff.
+ MISS: Your footing slips on slick cobblestones, leaving you cornered and exposed to incoming blades. Take Harm 1.
+
+5) Riposte of Steel (COMBAT +STR)
+When an enemy lunges at you or a nearby ally with brute force, roll+STR.
+ WIN: You catch their force on your guard and turn it back on them. Deal Harm 2, disarm the target, and knock them prone.
+ HIT: You parry the blow but the impact rattles your frame - choose one: take Harm 1, lose your balance, or drop your main-gauche dagger.
+ MISS: Your blade is beaten aside by sheer force, leaving you defenseless against a heavy follow-up attack. Take Harm 2.
+
+6) Provoke the Challenge (SOCIAL +CHA)
+When you hurl a biting insult or challenge the honour of a noble bravo, captain, or executioner, roll+CHA.
+ WIN: They are blinded by pride and forced into single combat with you, ignoring all other party members. Gain a Clue about their true objective.
+ HIT: They accept but demand unfair conditions - choose one: bodyguards surround the perimeter, the duel takes place on unstable ground, or you must fight without armour.
+ MISS: They refuse to dignify you with a duel and order their archers or mercenaries to cut you down where you stand. Take Harm 2.
+

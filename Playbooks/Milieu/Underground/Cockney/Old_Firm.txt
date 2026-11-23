@@ -1,0 +1,38 @@
+[III] Old Firm | Heart: 3
+Signature: Looks(Polished) Background(Underworld) Drive(Legacy) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+A veteran crime lord who rules the urban underground through accumulated secrets, calculated violence, and an unshakeable belief in tradition. You have survived decades of betrayals by knowing when to speak, when to strike, and which debts are worth collecting. Your authority rests not on force alone but on the weight of history you carry - every scar, every favour owed, every body buried speaks for you when words fail.
+
+1) Harsh Truths (Social +WIS)
+When you confront someone with a secret they thought was buried, roll+WIS.
+ WIN: They are shaken and must answer your next question truthfully or flee the room. You gain leverage over them.
+ HIT: They deflect or lie poorly; you know they are lying but they buy time to alert others.
+ MISS: Your accusation is seen as a bluff or threat; they become hostile and may strike first.
+
+2) Matriarch's Command (Narrative)
+When you give an order to a subordinate or peer within your territory, they obey immediately. You may choose one complication: they grumble openly about doing it under protest, they will resist later unless checked, or they inform others of the order before carrying it out.
+
+3) Dark Advice (Thematic +INT)
+When you provide guidance on a criminal venture based on your decades of experience, roll+INT. Choose one outcome:
+- The plan is flawless; the next move related to it succeeds automatically.
+- You spot the flaw others miss; gain a Clue about what will go wrong.
+- Your advice intimidates the crew into confidence; they act bolder than usual.
+
+4) Sovereign Word (Performance +CHA)
+When you mediate a dispute between two parties in your parlour, roll+CHA.
+ WIN: Both accept your judgement and leave peacefully; each faction owes you a favour.
+ HIT: They agree to a temporary truce but remain resentful and watch for weakness.
+ MISS: The dispute escalates into violence or a permanent rift that weakens the underground.
+
+5) Settling the Score (Combat +STR)
+When you personally execute someone who has betrayed the Firm, roll+STR.
+ WIN: Clean execution that sends a message; all witnesses are intimidated and keep quiet.
+ HIT: The target fights back or begs; the act is messy and creates a scene others will discuss.
+ MISS: You hesitate or fail; the target escapes or retaliates, damaging your reputation.
+
+6) Blood Memory (Exploration)
+When you recall a detail about a location or person from your past to solve a current problem, choose one:
+- Remember a critical detail (hidden passage, weakness, secret connection) for immediate advantage.
+- Recall fragmented information; gain a Clue but need another piece to make it useful.
+- The memory is outdated or misleading; you act on wrong information that leads into danger.
+

@@ -1,0 +1,41 @@
+[I] Pulp / Ex Con | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A cynical, battered ex-con who has seen every jail cell in the state. You survive on cheap instinct, low cunning, and a complete lack of shame. Your body is worn out but your spite keeps you upright. You fight dirty, lie pathetically, and shift blame onto anyone nearby. The underworld knows your face - some as a useful contact, most as a petty thief who will sell them out for a flask of rye.
+
+1) Cheap Shot (COMBAT +STR)
+When you strike an unsuspecting, pinned, or distracted foe from behind or with a dirty trick, roll+STR.
+ WIN: Deal Harm 2 and knock them prone or blind them temporarily.
+ HIT: Deal Harm 1 but expose yourself - take glancing damage, lose your footing, or your cheap weapon breaks.
+ MISS: You swing wide, leaving yourself totally open to a brutal counter-attack.
+
+2) Slippery Bastard (STEALTH +DEX)
+When you attempt to slip out of cuffs, squirm through a tight gap, or melt into a crowd while pursued, roll+DEX.
+ WIN: You slip away cleanly and gain a clear path to safety unobserved.
+ HIT: You escape but leave something behind - drop a personal item, take Harm 1, or lead pursuers toward an ally.
+ MISS: You get stuck in a dead end where the heat finds you quickly.
+
+3) Sob Story (SOCIAL +CHA)
+When you spin a pathetic lie, play the victim, or whine about your failing health to lower someone's guard, roll+CHA.
+ WIN: They pity you completely and give you what you want without suspicion.
+ HIT: They fall for it but offer patronising charity instead, issue a strict warning, or demand to watch you closely.
+ MISS: They see through your pathetic act immediately and treat you with open disgust.
+
+4) Case the Joint (EXPLORATION +INT)
+When you scope out a bank, mansion, or syndicate club for weak security and loot, roll+INT.
+ WIN: You map out the vulnerabilities and gain two Clues about entry points, valuables, or guard schedules.
+ HIT: You find one vulnerability but draw suspicion - a guard marks your face or security is tighter than expected.
+ MISS: You walk right onto a surveillance camera or into a guard patrol.
+
+5) Too Tough to Die (RISK +CON)
+When you take a beating, poison, or gunshot that would drop a better man, surviving on sheer spite, roll+CON.
+ WIN: You shrug off the blow and choose two: gain an opening to retaliate, recover from Harm 1, or play dead to trick your attacker.
+ HIT: You stay on your feet but suffer - take Harm 1, move sluggishly next turn, or drop your held weapon.
+ MISS: Your aged body finally gives out under the force and you collapse.
+
+6) Flea-Pit Network (NARRATIVE +CHA)
+When you dive into the criminal underworld to locate fences, hired muscle, or illicit contraband, roll+CHA.
+ WIN: You find exactly who or what you need with no paper trail.
+ HIT: You find them but underworld favours cost - they demand double the price, an old loan shark spots you, or the gear is faulty.
+ MISS: An old enemy from your past runs the joint and recognises you immediately.
+

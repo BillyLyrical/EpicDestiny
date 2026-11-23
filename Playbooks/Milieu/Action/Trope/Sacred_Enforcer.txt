@@ -1,0 +1,39 @@
+[I] Action / Sacred Enforcer | Heart: 3
+Caster: I: Divine (Holy)
+Signature: Looks(Eccentric) Background(Clerical) Drive(Duty) Weapon(Martial) Armour(Standard) Kit(Subterfuge)
+
+You serve a shadow order older than nations, wielding secrets that predate gunpowder. Your faith is a weapon, your rites are armour, and your mandate is absolute. The world does not know you exist, but they have felt your hand in the sudden death of corrupt officials, the disappearance of threats, the quiet protection of those marked for providence. You move between ancient ritual and modern warfare, carrying blessed sidearms while wearing tactical vests over cassocks. Your sacred oath demands perfection: complete the mission, leave no trace, never waver in faith - even when your gun jams or your bodycam keeps recording.
+
+1) Ordained Violence (Combat +STR)
+When you strike a foe with holy intent - gun blessed, blade consecrated, fist marked - knowing they deserve it, roll+STR.
+ WIN: Deal Harm 2. Choose 2: they are disarmed, knocked back, marked for your tracking, or too terrified to act against you.
+ HIT: Deal Harm 1 but your faith wavers. Take Harm 1 yourself, lose your weapon, or reveal your affiliation to bystanders.
+ MISS: Your strike misses and your blessed gun jams. The enemy laughs at your superstition while gaining the initiative.
+
+2) Psalm of Silence (Stealth +WIS)
+When you move through shadow whispering a prayer that suppresses sound - footsteps, breathing, weapon - roll+WIS.
+ WIN: You move like a ghost. Pass any enemy unseen and make one kill silent; your actions leave no trace.
+ HIT: You are quiet but imperfect. A creak or drop of holy water betrays you to one person who notices something is wrong.
+ MISS: Your prayer falters. You are heard clearly, someone calls for backup while pointing directly at you.
+
+3) Instrument of Providence (Social +CHA)
+When you speak with your order's authority to command or terrify someone who knows and fears the name, roll+CHA.
+ WIN: They obey without question. Choose 2: give you what you want, forget you were there, become a loyal asset, too terrified to betray you.
+ HIT: They comply but will need convincing later - demanding proof of your authority or recording your words for leverage.
+ MISS: Your authority is rejected. They expose you to others present and summon those who would see you dead.
+
+4) The Old Ways (Crafting)
+You know ancient rites that ward against intrusion and evil. Before a mission, spend time consecrating a location with psalm-inscribed chalk and holy water. While in this warded space, enemies hesitate, losing their first action to paralyzing dread; hidden threats reveal themselves as flickers of light; your allies can rest without fear of ambush. The ward lasts until the first drop of blood is spilled within it.
+
+5) Absolution (Recovery)
+When you lay hands on an injured person and speak the old words to grant peace or healing, choose one:
+- Remove their most recent wound; take Harm 1 yourself as you absorb their pain.
+- Ease their suffering so they can act again this scene; become exhausted and unable to act after.
+- Grant them peace in death if dying; your faith is tested and you must confess a personal doubt aloud to all present.
+
+6) No Witnesses (Combat +DEX)
+When you eliminate a target and ensure no trace links back to your order, roll+DEX.
+ WIN: The target is erased. Choose 2: no evidence remains, no witnesses saw anything, no alarms triggered, no trail leads back.
+ HIT: The target dies but a loose end remains - a security feed captured it or their journal describes you in detail.
+ MISS: You kill the target but your bodycam is still running and uploading to the cloud. Your order's involvement becomes public knowledge.
+

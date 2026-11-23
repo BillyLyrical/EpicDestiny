@@ -1,0 +1,35 @@
+[I] High Fantasy / Minor Noble | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(Light) Kit(Influence)
+
+A younger child of a minor noble house who cannot inherit the family estate, relying on courtly poise, signet rings, and blade finesse to carve out their own legacy. They move through high society with haughty assessment, always calculating how each encounter might advance their standing or expose their rivals' weaknesses. Their greatest fear is being dismissed as merely a spoiled aristocrat with no real worth beyond birthright.
+
+1) Duellist's Lunge (COMBAT +DEX)
+When you strike with speed and courtly finesse in single combat, roll+DEX.
+ WIN: Deal Harm 2 to your opponent and step back out of reach.
+ HIT: Deal Harm 1, but choose one: lower your guard against a counter-attack or draw the attention of another foe.
+ MISS: Your flourish is turned aside; take Harm 2 from their riposte.
+
+2) Family Connections (SOCIAL +CHA)
+When you present your family crest to secure lodging, audiences, or passage, roll+CHA.
+ WIN: Secure high-class treatment and official access with no further demands.
+ HIT: Gain access but choose one: draw the eye of a family rival, pay a costly gift, or provide written proof of your house's standing.
+ MISS: Your house name earns scorn; you are turned away and noted as an imposter by local officials.
+
+3) Courtly Protocol (EXPLORATION +WIS)
+You always know the correct etiquette for any formal gathering and can identify breaches instantly. When you notice someone breaking protocol, you may call it out to embarrass them or use it as leverage in negotiations without rolling.
+
+4) Patronage & Allowance (CRAFTING +INT)
+When you requisition fine gear or expert retainers on your house's credit, choose one: obtain exactly what you need now and send the bill to your family, causing future tension, or get slightly inferior substitutes delivered immediately at no cost to anyone else.
+
+5) Entitled Command (SOCIAL +CHA)
+When you invoke aristocratic authority to direct guards, servants, or mercenaries, roll+CHA.
+ WIN: They obey your command immediately; you may also order one retainer to hold a dangerous position against their better judgement.
+ HIT: They comply but choose one: demand immediate coin, report your imperious behaviour to a superior, or mock your lack of actual rank behind your back.
+ MISS: They ignore your command entirely and inform the ruling magistrate that an unlanded pretender is giving orders in their district.
+
+6) Noble Decree (NARRATIVE +INT)
+When you invoke high feudal law or regional heraldry to halt an execution, seize an asset, or force a truce, roll+INT.
+ WIN: Your legal decree is recognized; choose two: grant all allies safe passage, freeze an opponent's legal authority, or summon a unit of house guards to enforce the order.
+ HIT: The decree holds but choose one: a higher-ranking noble prepares a legal challenge, it sparks a feud with a rival house, or you must personally stand guard over its enforcement.
+ MISS: Your decree is declared invalid or treasonous; the ruling magistrate orders your arrest and seizes any assets you brought to back the claim.
+

@@ -1,0 +1,38 @@
+[I] Pulp / Movie Star | Heart: 2
+Signature: Looks(Polished, Striking) Background(Elite) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+A silver-screen icon who trades studio lights for diesel fumes, leveraging cinematic charisma, stunt training, and star power to tackle real-world danger. They treat every crisis as a scene to be performed, every enemy as a mark to dazzle, and every escape as a chance for the perfect entrance. Their glamour is genuine but filtered through obsession with how it looks rather than whether it works - until reality forces them to prove that method acting has made them truly dangerous.
+
+1) Cinematic Stunt (Risk +DEX)
+When you swing from a drape, dive through glass, or leap from a moving vehicle to reach a position of advantage, roll+DEX.
+ WIN: You land perfectly in position, gaining the upper hand. Take Harm 0 and claim a Clue about your surroundings.
+ HIT: You make it but choose one: take Harm 1, drop an item, or tear your clothes.
+ MISS: You misjudge and crash down, taking Harm 2 and landing in plain sight of enemies.
+
+2) Autograph Distraction (Social +CHA)
+When you flash a dazzling smile to charm guards, fans, or reporters into letting you pass, roll+CHA.
+ WIN: They are entranced, giving you free passage and revealing where the real authority is.
+ HIT: They hesitate but demand an autograph, photo, or favour first - your party must wait while you oblige.
+ MISS: They turn out to be critics or rival fans who aggressively corner you; take Harm 1 from the scuffle.
+
+3) Stage Combat (Combat +STR)
+When you engage in close-quarters brawling using theatrical punching techniques and heavy props, roll+STR.
+ WIN: Deal Harm 2 and choose one: knock them into a breakable object, disarm them, or clear space for an ally.
+ HIT: Deal Harm 1 but overact - leave yourself open to a counter-attack or trip over scenery.
+ MISS: Your choreographed strike misses; your opponent takes the initiative and deals you Harm 1.
+
+4) "I Played One on Screen" (Exploration)
+When you recall specialized technical knowledge from a film role you once researched to operate complex machinery, aircraft, or locks, you know two vital facts about how it works and can act on them immediately. However, choose one cost: your Hollywood embellishments confuse the real mechanics (your party must verify before acting), or you attract unwanted attention by working too loudly and theatrically.
+
+5) Camera-Ready Pose (Performance +CHA)
+When you stand resolute in the face of terror, flashing a deadpan grin for cameras or onlookers to steady your allies, roll+CHA.
+ WIN: Allies who witness your composure clear one mental debuff each and gain confidence to act boldly.
+ HIT: You inspire your allies but your flashy posture draws all enemy ranged fire toward you; take Harm 1.
+ MISS: Your bravado rings hollow; an ally loses nerve and freezes, while enemies press their advantage.
+
+6) Roll the Credits (Risk +DEX)
+When you deliver a final explosive strike or shot to cap off a scene against a primary threat, roll+DEX.
+ WIN: Deal Harm 3 to the target and claim the moment as your triumph - all present remember it.
+ HIT: Deal Harm 2 but your grand finale exhausts you; you cannot act again this scene without resting.
+ MISS: Your big finish misses, turning potential victory into chaos; the target retaliates with Harm 2.
+

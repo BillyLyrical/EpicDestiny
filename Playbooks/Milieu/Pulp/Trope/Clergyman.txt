@@ -1,0 +1,42 @@
+[I] Pulp / Clergyman | Heart: 2
+Caster: Level I: Divine (Banishing)
+Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+An unyielding preacher of the cloth who walks among sinners to cast out demons, extort tithes for the cause, and deliver fiery sermons that shake the wicked. Heavy black cassock, silver pectoral cross, worn leather Bible clutched like a weapon. Speaks in thunderous declarations about hellfire while calculating whether the local merchant will donate enough to keep the parish lights on.
+
+1) Sermon of Brimstone (Social +CHA)
+When you preach loudly about impending judgment to a crowd or target, roll+CHA.
+ WIN: They are struck with fear or guilt; halt their actions or surrender what they hold.
+ HIT: They stop and listen, but choose one: a skeptic calls your bluff aloud, or your harsh words draw the attention of armed guards.
+ MISS: Your sermon enrages them; they turn on you as a group and close in.
+
+2) Banish the Fiend (Magic +WIS)
+When you brandish a holy symbol and recite scripture to drive away a malevolent entity, roll+WIS.
+ WIN: The entity recoils from your words, taking Harm 1 and retreating from the area.
+ HIT: The entity retreats, but the strain of channeling divine power leaves you shaken; take Harm 1.
+ MISS: Your holy barrier cracks; the entity surges forward and strikes you for Harm 2.
+
+3) Demand the Tithe (Exploration +INT)
+When you demand a charitable donation or tithe from a guilty NPC, roll+INT.
+ WIN: They hand over coin, supplies, or access out of guilt or religious duty.
+ HIT: They give a reduced offering but demand a spiritual favour in return - confess a sin publicly or attend their service.
+ MISS: They laugh at your extortion attempt and have you thrown out; word spreads that you are a fraud.
+
+4) Righteous Smite (Combat +STR)
+When you strike a wicked foe with your heavy Bible or iron-tipped staff, roll+STR.
+ WIN: Deal Harm 2 and choose one: knock them off their feet, shatter their weapon, or force them to retreat.
+ HIT: Deal Harm 1 but your swing leaves you open; the foe strikes back for Harm 1.
+ MISS: Your strike misses wide; you stumble forward and take Harm 1 from overextending.
+
+5) Rite of Exorcism (Narrative +CON)
+When you perform an intense ritual to cleanse a person or object of demonic possession, roll+CON.
+ WIN: The dark force is cast out completely; the host stands unharmed and clear-eyed.
+ HIT: The entity is expelled but lashes out as it leaves; choose one: the host takes Harm 1, or you take Harm 1 from its final strike.
+ MISS: The ritual backfires; the possession deepens and spreads to a nearby bystander.
+
+6) Anoint the Faithful (Recovery +DEX)
+When you apply holy oil and utter a prayer over an injured ally, roll+DEX.
+ WIN: The ally recovers from Harm 1-2 and clears one physical debuff.
+ HIT: The ally heals but you absorb part of their burden; take Harm 1 as their wound transfers to you.
+ MISS: Your blessing fails; the wound festers and the ally takes Harm 1 from infection.
+

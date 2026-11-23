@@ -1,0 +1,42 @@
+[II] GrittyLow Fantasy / Occultist | Heart: 2
+Caster: II (Arcane: Runic, Eldritch: Curse)
+Signature: Looks(Ragged) Background(Academic) Drive(Curiosity) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A dark scholar who trades sanity and flesh for forbidden knowledge. You study what should remain hidden, infiltrate through forged identities and shadowed passages, and pay escalating personal prices for power that ordinary magic cannot provide. Your hands tremble from the cost, but you keep reading anyway.
+
+1) Forbidden Insight (Exploration +INT)
+When you study a text, rune, relic, or place for hidden occult knowledge, roll+INT.
+ WIN: The knowledge reveals itself completely. You understand it, know how to use it, and see its dangers.
+ HIT: You learn something true but choose one: the knowledge is partial, it costs you Harm 1 as your body rebels, or it changes how you see reality - mark a Clue about the world's nature.
+ MISS: The knowledge is a trap. Something that should not be known notices you looking. It moves closer to you.
+
+2) Shadow Step (Stealth +DEX)
+When you step between shadows to vanish, reposition, or slip through impossible spaces, roll+DEX.
+ WIN: You vanish completely and choose two: reposition advantageously, set up an ambush, escape pursuit, or appear somewhere unreachable.
+ HIT: You vanish but choose one: someone sees you mid-vanish, you arrive weakened - mark a Clue that you are vulnerable, or you leave something behind.
+ MISS: The shadow rejects you. Something else living in the dark takes your place for a moment - it looks at everyone present with your face.
+
+3) Forged Identity (Social +CHA)
+When you assume a false identity through forged papers, magical disguise, or constructed persona, roll+CHA.
+ WIN: The identity is perfect. Choose two: gain access to restricted areas, learn secrets from those who trust you, avoid all suspicion, or establish lasting trust with your target.
+ HIT: The identity holds but choose one: someone notices a detail that does not quite fit, the identity has a history you did not account for, or maintaining it costs you - mark a Clue that you must drop the act soon.
+ MISS: The identity collapses. You are recognised as an imposter, or worse - the real person you are impersonating arrives and they are angry about being replaced.
+
+4) Blood Sigil (Magic +CON)
+When you inscribe a symbol in your own blood to empower an attack, ward, or curse, roll+CON.
+ WIN: The sigil blazes with power. Deal Harm 3 through the sigil and choose two: the target is weakened, marked so you can track them, cursed with ongoing harm, or their magic is suppressed.
+ HIT: The sigil works but choose one: you lose blood (take Harm 1), the sigil is fragile - one strong hit destroys it, or the power is less than intended (deal only Harm 2).
+ MISS: The sigil fails and the blood calls something. Choose one: you are drained (Harm 2), the sigil burns you (Harm 1 plus it is destroyed), or something answers the call - mark a Clue that an entity now knows your location.
+
+5) Mirror Walk (Risk +WIS)
+When you step through a reflective surface to travel, spy, or escape, roll+WIS.
+ WIN: You pass through cleanly. Choose two: arrive at another mirror within line of sight, observe a location unseen, carry an object or ally through, or leave the mirror cracked so no one else can follow.
+ HIT: You pass through but choose one: you arrive disoriented - mark a Clue that you are vulnerable, something follows you through, or the mirror shatters behind you with no return path.
+ MISS: The mirror rejects you and your reflection looks back with its own intentions. It steps out of the glass while you remain trapped inside for a moment - long enough for it to take your place in the world.
+
+6) Price of Knowledge (Thematic, non-roll)
+When you push your magic past safe limits - improvising a spell, combining effects, or casting without preparation - you may pay the Price for greater effect. Choose one cost and gain its corresponding benefit:
+- Your body pays (take Harm 1): The spell takes immediate, physical form with brutal force.
+- Your mind pays (you hallucinate for the rest of the scene): The spell bends reality itself rather than just affecting objects.
+- You forget something to make room for the magic (lose a Quirk or narrative detail - the GM chooses): The spell achieves what should be impossible, transcending normal limits.
+

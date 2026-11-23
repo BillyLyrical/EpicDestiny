@@ -1,0 +1,41 @@
+[I] Basic Fantasy / Goblin | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A twitchy, quick-witted subterranean scavenger who survives through cunning rather than strength. You use stealth, dirty tricks, and makeshift traps to outsmart bigger, deadlier dungeon threats. Your oversized ears twitch at every sound; your jagged dagger is always within reach. You crave shiny things and safe retreats, proving that small and clever beats big and dumb every time.
+
+1) Dirty Shank (Combat +STR)
+When you strike an enemy from behind, while distracted, or from higher ground, roll+STR.
+ WIN: Deal Harm 2. Choose one: slip away into shadows without triggering a counter-attack, or disable their weapon hand so they cannot attack until the next round.
+ HIT: Deal Harm 1. Your blade sticks in their armour and you must wrench it free, leaving your hands empty for this round.
+ MISS: You overreach and stumble forward. The enemy grabs you by the throat and deals you Harm 2.
+
+2) Cobble Trap (Crafting +INT)
+When you rapidly assemble a makeshift trap from dungeon debris, wire, grease, or caltrops, roll+INT.
+ WIN: The trap is set and hidden. Gain a Clue about where enemies will walk next. When an enemy enters the area, they trip prone and take Harm 1.
+ HIT: The trap is set but noisy. Enemies within earshot hear it click into place and become wary of that spot.
+ MISS: The trap snaps shut on your own fingers as you finish setting it. You take Harm 1 and the trap is ruined.
+
+3) Slink in Shadows (Stealth +CHA)
+When you attempt to move unseen through a torchlit room or guarded corridor, roll+CHA.
+ WIN: You slip past completely unnoticed. Gain a Clue about what the guards are discussing or watching for.
+ HIT: You reach cover but drop a coin that clatters loudly. The nearest guard turns to look at you, though they do not yet see your face.
+ MISS: Your cowl catches on a rusty nail and tears with a loud rip. Two guards spot you and begin running toward your position.
+
+4) Mocking Babble (Social +WIS)
+When you shout insults or make obnoxious noises to provoke an enemy into acting recklessly, roll+WIS.
+ WIN: The target loses their cool entirely. They focus on you alone, ignoring your allies, and charge directly at you without raising their shield.
+ HIT: The target takes the bait but remains cautious. They advance toward you slowly while keeping their weapon raised and shield up.
+ MISS: Your taunt offends a powerful foe nearby who was not your intended target. They turn their attention to you with cold, deliberate malice.
+
+5) Scuttle Away (Risk +CON)
+When you dive through tight crawlspaces or scramble through hazardous terrain to escape danger, roll+CON.
+ WIN: You shake off pursuit entirely and reach a safe hidden nook out of sight.
+ HIT: You escape the main threat but suffer scrapes from the rough stone. Take Harm 1.
+ MISS: You get wedged in a tight gap between two walls. You cannot move forward or back until someone helps pry you loose.
+
+6) Nose for Shiny (Exploration +DEX)
+When you carefully search a dungeon room or pile of rubble for secret stashes, traps, or valuable trinkets, roll+DEX.
+ WIN: Ask the GM two questions from this list and take your answers as fact: Where is the most valuable thing hidden here? What trap protects it? Which direction offers the safest escape route?
+ HIT: Ask one question from the list above. However, your searching takes time and reveals something nasty watching you from the shadows.
+ MISS: You trigger a hidden needle or pick up a worthless cursed trinket that begins to burn your palm. Take Harm 1.
+

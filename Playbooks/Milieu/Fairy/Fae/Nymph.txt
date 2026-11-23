@@ -1,0 +1,42 @@
+[II] Fairy / Nymph | Heart: 2
+Caster: Level II: Primal (Flora, Weather, Elemental)
+Signature: Looks(Striking) Background(Outsider) Drive(Protection) Weapon(Exotic) Armour(None) Mobility(Augmented) Kit(Esoteric)
+
+A spirit of wild nature whose luminous beauty masks a volatile power that can drown or dazzle the unwary. You protect your sacred glade with seductive danger, luring mortals into pacts while purging unnatural corruption from your domain. Your allure is genuine but predatory; you desire to preserve balance yet create obsession wherever you go.
+
+1) Overwhelming Beauty (Social +CHA)
+When you consciously project your true nature to influence others, roll+CHA.
+ WIN: They are captivated; choose two: they obey a simple command, reveal a secret, or become obsessed with you for the scene.
+ HIT: They are dazzled; choose one: they hesitate and lose their next action, or they are charmed and will not attack you this scene.
+ MISS: Your beauty is perceived as uncanny and predatory; they recoil in revulsion and will avoid you at all costs.
+
+2) Vapor Step (Stealth +DEX)
+When you dissolve into mist or steam to move unseen, roll+DEX.
+ WIN: You relocate up to thirty feet instantly and are undetectable until you reform; the next attack against you misses entirely.
+ HIT: You become a blur of motion; you can pass through small gaps but leave a trail of condensation that marks your path.
+ MISS: You dissipate too far and reform in an awkward spot, leaving you exposed and unable to use Stealth for one turn.
+
+3) Siren's Beckoning (Magic +INT)
+When you call out to lure someone toward your domain, choose one:
+- They follow blindly for a short time; they cannot resist unless shaken by pain or loud noise.
+- They approach cautiously but are distracted and curious; you gain a Clue about their intentions.
+- Your voice carries on the wind to all nearby; everyone hears it, not just your target.
+
+4) Cascade of Pure Emotion (Narrative +WIS)
+When you project a raw elemental emotion onto a scene, roll+WIS.
+ WIN: All creatures in the area are overwhelmed by that emotion for one turn; choose whether they flee in terror, weep uncontrollably, or become paralyzed with bliss.
+ HIT: One target is affected; it grants them an opening to act on that emotion but causes confusion to all others nearby.
+ MISS: The emotion backfires; you are overwhelmed by the opposite feeling and must spend your next turn recovering.
+
+5) Elemental Wash (Combat +CON)
+When you summon a surge of your element to clear a path or area, roll+CON.
+ WIN: All targets in the area are knocked prone and take Harm 2; the terrain becomes difficult for three turns.
+ HIT: You push targets back ten feet and they take Harm 1; one target is left dazed and vulnerable.
+ MISS: The surge is uncontrolled; you are caught in its wake and take Harm 2, while your element lingers unpredictably.
+
+6) Wild Surge (Risk +CHA)
+When you channel raw, unfiltered nature energy through yourself, choose one:
+- Unleash a blast dealing Harm 3 to all targets in a cone; mark that you are exhausted and cannot use Magic moves until you rest.
+- Create a localized effect hindering movement or vision for two turns; take Harm 1 as the energy burns you from within.
+- Overwhelm a single target with your power; they take Harm 4 but you reveal your true form to all present, losing any disguise or glamour.
+

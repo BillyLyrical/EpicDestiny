@@ -1,0 +1,38 @@
+[I] GrimDarkMetal Fantasy / Guttersnipe | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A twitchy, foul-smelling alley-prowler who measures life in copper bits, stolen trinkets, and the next fix of Black-Sap or Grave-Dust. Armed with a rusty shiv, a pocket full of filth, and a nervous tic that never quits, the Guttersnipe survives where better men rot. They are not noble, clean, or brave - but when the mud gets thick and blades start flashing in the dark, nobody moves faster or strikes dirtier. Their addiction is both curse and fuel: the twitching desperation that makes them unreliable also makes them unpredictable, and unpredictability keeps you alive one more night in the filth.
+
+1) Twitch-Shiv Jab (Combat +DEX)
+When you spring from the dark to jam your rusty shiv into soft flesh, roll+DEX.
+ WIN: Your blade finds its mark. Deal Harm 2 and the wound bleeds freely - they take an extra Harm 1 on their next attack as blood stings their eyes.
+ HIT: You land a cut but overextend. Deal Harm 1 and choose one: your shiv sticks fast in the wound, you take Harm 1 from a retaliatory swing, or you drop whatever you held in your other hand.
+ MISS: Your twitchy thrust slips off bone or leather. They grab your wrist and deal you Harm 2 as they wrench your arm back.
+
+2) Slink in the Gutter (Stealth +WIS)
+When you duck into raw sewage, shadows, or piles of refuse to break sightlines, roll+WIS.
+ WIN: You melt into the grime completely. Enemies lose track of you and your next attack from hiding deals an extra Harm 1 as they never see it coming.
+ HIT: You hide but the environment bites back. Choose one: your gear gets soaked in foul filth making you stink for hours, you lose a small pouch of copper to the muck, or you scratch at an itchy rash that makes you fidget visibly.
+ MISS: You dive headfirst into trash only to hit a loud metal lid. Everyone looks directly at you and the nearest enemy moves to close in on your position.
+
+3) Feed the Itch (Recovery +CON)
+When you indulge in your vice mid-crawl to numb the pain, roll+CON.
+ WIN: Heal Harm 2 and your tremors subside for a scene. You feel steady and clear-headed despite the filth around you.
+ HIT: Heal Harm 1 but the substance takes its toll. Choose one: suffer hallucinations of crawling insects, pass out briefly after the fight ends, or spend an extra dose to get any effect at all.
+ MISS: The dose is corrupted or hits wrong. You vomit violently, take Harm 1, and are stunned for a moment as your vision swims with black spots.
+
+4) Beggar's Pity-Whine (Social +CHA)
+When you put on a pathetic, wheezing act to make an authority figure or threat look away, roll+CHA.
+ WIN: They dismiss you as worthless trash, letting you pass or leaving you unmolested. You slip by unnoticed.
+ HIT: They leave you alone but throw an insult or kick your way. Choose one: take a swift boot to the ribs for Harm 1, lose your hat or scarf to their grip, or do a degrading chore for them first like scraping mud from their boots.
+ MISS: Your snivelling disgusts them so deeply they decide to toss you into a holding cell or beat you for sport. They deal you Harm 2 and grab you by the collar.
+
+5) Filthy Kidney-Puncture (Combat, non-rolled)
+When you strike a prone or distracted foe from behind with absolute malicious intent, your shiv slides between their ribs to puncture a kidney. Deal maximum weapon damage plus an extra Harm 1 as they gasp and collapse. This move fires only when the target is already down, wounded, or looking away - never at full alert.
+
+6) Sewer-Rat Instincts (Exploration +INT)
+When you sniff the air or inspect a dark corridor for traps, ambushes, or hidden stashes, roll+INT.
+ WIN: You immediately spot the danger or hidden loot and know the exact trick to disarm it or open it safely. No harm comes to you.
+ HIT: You spot the threat but misjudge its scope. Choose one: trigger a secondary minor hazard that deals you Harm 1, break a lockpick or tool in the process, or alert a nearby vermin swarm that scuttles toward your position.
+ MISS: You walk straight into the trap you were looking for. It springs and deals you Harm 2 as debris crashes down around you.
+

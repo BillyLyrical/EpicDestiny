@@ -1,0 +1,39 @@
+[II] Baroque Punk / Forgotten Saint | Heart: 2
+Caster: Level II: Divine (Restoration, Blessing)
+Signature: Looks(Striking) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+You were touched by a miracle but the Church refuses to recognise your sainthood. Your powers grow with each use while your existence fades from memory - you heal the sick, inspire the faithful, and smite the wicked at the price of being forgotten by those you save. The more miraculous you become, the less real you are to the world.
+
+1) The Fading Miracle (Magic +WIS)
+When you channel divine power to heal, protect, or inspire, roll+WIS.
+ WIN: Your miracle shines forth in full glory. Choose one: mend a grievous wound (Harm 3-5), shield an ally from the next Harm they would take, or ignite unshakeable hope in all who witness it.
+ HIT: The miracle works but costs you your place in memory. Choose one: heal as above but one person forgets you entirely; protect an ally but they recall only a vague light, not you; inspire the faithful but by tomorrow they remember only that something holy happened.
+ MISS: The power twists or fails to manifest fully. You take Harm 1 from the strain, and those present sense your desperation rather than divine authority - one voices doubt aloud about whether miracles are real at all.
+
+2) Bear Their Burden (Recovery +CON)
+When you lay hands on someone suffering physical or spiritual affliction to draw it into yourself, roll+CON.
+ WIN: You take their ailment wholly upon yourself; they are restored to full health and clarity. The burden settles in your body but does not harm you - yet.
+ HIT: You relieve most of their suffering but retain a portion. Choose one: they recover fully but you now bear Harm 2 as the affliction takes root in you; or they improve significantly (reduce their current Harm by 2) while you take no damage.
+ MISS: The burden overwhelms you. You take Harm 3 and collapse, while the afflicted person feels only momentary relief before their condition worsens - they now fear both their ailment and your touch.
+
+3) Speak the Forgotten Word (Social +CHA)
+When you declare a truth or prophecy that cuts through lies and pretence, roll+CHA.
+ WIN: Your words strike like thunder. Choose one: all present must confront an uncomfortable truth they have been avoiding; your enemies falter as doubt seizes them; or you reveal a hidden fact known only to the divine. No one can dismiss what you have said.
+ HIT: Your words land but carry unintended weight. Choose one: the truth inspires hope but also fear in equal measure; your prophecy is heard clearly but interpreted wrongly by at least one listener; or your declaration draws the attention of a powerful entity who takes notice of you.
+ MISS: Your voice falters or your words are twisted. Those present hear only confusion or mockery, and one person openly ridicules you - your authority as a speaker of truth is shattered in this moment.
+
+4) Step Beyond Sight (Stealth +DEX)
+When you slip from the world's perception to act unseen or escape notice, roll+DEX.
+ WIN: You vanish completely. No one sees you, hears you, or remembers your presence during this time. You may move, observe, or act as if you do not exist.
+ HIT: You fade but leave traces of your absence. Choose one: people sense someone is missing but cannot identify who; objects you touch seem slightly out of place afterward; or your fading takes longer than expected, leaving you vulnerable during the transition.
+ MISS: Your attempt to disappear backfires. Instead of vanishing, you become painfully conspicuous - everyone nearby turns to stare at you, and one person calls out your name loudly, drawing even more attention.
+
+5) Smite in Holy Wrath (Combat +STR)
+When you channel divine fury against a foe who has wronged the innocent or defied sacred law, roll+STR.
+ WIN: Your wrath descends as searing light. The target takes Harm 3 and is driven back, reeling from the spiritual weight of your judgement. If they are undead or unholy, they take Harm 4 instead.
+ HIT: Your smite strikes but at a cost to yourself. Choose one: deal Harm 2 to the target and take Harm 1 as the divine fire scorches you too; or deal full Harm 3 but the target is only momentarily stunned rather than driven back.
+ MISS: The holy fire sputters and dies before reaching its mark. You waste your effort, stand exposed, and the target seizes the opening to strike at you - they gain a clear advantage in the immediate conflict.
+
+6) Saint's Intercession (Social)
+When a dispute, conflict, or decision hangs in balance, you may invoke your unrecognised sainthood to intercede. All parties must pause and hear your words before proceeding. They need not agree with you, but they cannot ignore you - even those who have forgotten your name feel the weight of divine authority when you speak formally as an intermediary. This works once per scene.
+

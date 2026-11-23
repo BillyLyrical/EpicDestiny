@@ -1,0 +1,41 @@
+[I] Basic Fantasy / Adventurer | Heart: 2
+Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A daring fortune-seeker who relies on quick instincts, theatrical bravado, and broad travel experience to survive dangerous ruins. You lead with flair rather than caution, turning every encounter into a performance where luck favours those bold enough to swing first. Your reputation precedes you - part genuine heroism, part carefully cultivated myth that keeps enemies guessing and allies inspired.
+
+1) Swashbuckle (COMBAT +DEX)
+When you fight with theatrical flair using light blades, roll+DEX.
+ WIN: You deal your damage and disarm your opponent, sending their weapon clattering across the floor. Gain 1 Clue for your growing reputation.
+ HIT: You deal your damage but overextend - choose one: expose your guard to a counter-attack (take Harm 1), lose your footing and stumble back, or offend a nearby bystander who draws attention to you.
+ MISS: Your flourish goes wrong entirely. Your blade slips from your grip and you spin helplessly as your opponent closes in for the kill.
+
+2) Daredevil Stunt (RISK +STR)
+When you attempt a dangerous physical feat like swinging across chasms or vaulting over traps, roll+STR.
+ WIN: You pull off the stunt with effortless grace and style. Gain 1 Clue as onlookers gasp in admiration.
+ HIT: You complete the stunt but choose one: suffer Harm 1 from a rough landing, lose a piece of gear to the fall, or make such a loud crash that distant creatures stir awake.
+ MISS: You miscalculate completely and plummet into catastrophe - take Harm 2 and land in an awkward, exposed position where enemies can see you clearly.
+
+3) Dungeon Explorer (EXPLORATION +WIS)
+When you venture into an uncharted dungeon room or forgotten tomb, roll+WIS.
+ WIN: You uncover a safe path through the darkness and spot something curious worth investigating. Gain 1 Clue about the location's secrets.
+ HIT: You find something useful but choose one: trigger a minor alarm that echoes down empty corridors, consume extra rations to press on, or wander into a dead end that wastes precious time.
+ MISS: You stumble directly into a hidden danger - take Harm 1 from a trap or encounter a lurking monster that was waiting in the shadows.
+
+4) Charm Offensive (SOCIAL +CHA)
+When you use your dashing smile and grand reputation to influence an NPC, roll+CHA.
+ WIN: They comply with your request and genuinely warm to you, offering additional help beyond what you asked for.
+ HIT: They agree but choose one: demand a favour in return that will become clear later, harbour quiet doubts about your true intentions, or attach strict conditions to their assistance.
+ MISS: They see straight through your charm and grow resentful - they refuse outright and warn others nearby not to trust you either.
+
+5) Treasure Hunter (RISK +INT)
+When you search a chamber or vault specifically for hidden riches or lost artefacts, roll+INT.
+ WIN: You locate what you were seeking along with extra coin or lore tucked away in the walls. Gain 1 Clue about the treasure's history.
+ HIT: You find the treasure but choose one: it is guarded by a trap that will trigger when removed, bound by an ancient curse that clings to whoever takes it, or a clever fake designed to fool greedy adventurers like you.
+ MISS: You find nothing and accidentally pull a lever that floods the room with sand or water - take Harm 1 from the sudden deluge.
+
+6) Cinematic Fortune (THEMATIC)
+When you spend a Clue earned through bold action, declare that fortune favours the flamboyant - choose one effect below.
+- Turn a recent HIT outcome into a WIN instead
+- Escape from a dangerous situation with style and grace
+- Give an ally a daring distraction that opens up their opportunity
+

@@ -1,0 +1,38 @@
+[I] Metaphysical / Sanguine | Heart: 2
+Signature: Looks(Striking) Background(Rural,Trade) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence,Survival)
+
+The Sanguine character radiates boundless energy, creative flair, and infectious enthusiasm that draws people in and turns setbacks into opportunities. They thrive on novelty, social connection, and the thrill of adventure, often masking deeper insecurities with a veneer of unshakeable optimism. Their greatest strength is their ability to adapt and inspire others, but their tendency toward overconfidence, distraction, and superficiality can lead to costly mistakes when reality intrudes upon their carefully constructed world of possibility.
+
+1) Sunny Optimism (Thematic +WIS)
+When you face a setback or challenge with unshakeable confidence, roll+WIS.
+ WIN: You overcome it completely and spot an opening others miss; gain a Clue about the situation's true nature.
+ HIT: You overcome it, but your optimism blinds you to one detail; the GM tells you what you overlooked.
+ MISS: Your confidence shatters; take Harm 1 from the shock or make the situation worse by acting rashly.
+
+2) Adriot Creativity (Crafting +INT)
+When you use imagination or artistry to create something new under pressure, roll+INT.
+ WIN: You produce a masterpiece that impresses everyone and grants you leverage over them; they must tell you what they value most.
+ HIT: You create something good, but choose one: it costs you dearly, attracts unwanted attention, or has a glaring flaw.
+ MISS: Your creation is a disaster; you face ridicule and lose whatever resources you invested in the attempt.
+
+3) Vibrant Sociability (Social +CHA)
+When you charm, entertain, or network with someone important, roll+CHA.
+ WIN: You win them over completely; they offer you something valuable without asking for anything back.
+ HIT: You charm them, but they demand a favour in return or impose a condition on their help that binds you later.
+ MISS: You bore or offend them; they turn against you and spread word of your failure to others nearby.
+
+4) Audacious Adventure (Risk +WIS)
+When you seek out danger, novelty, or thrill to break the monotony, roll+WIS.
+ WIN: You find exactly what you crave and emerge with a story worth telling plus a tangible prize or advantage.
+ HIT: You get your thrill, but choose one: it is dangerous, illegal, or addictive; describe how it manifests now.
+ MISS: You find nothing but trouble; take Harm 2 from an unexpected mishap that catches you off-guard.
+
+5) Sanguine Adaptability (Exploration +DEX)
+When plans change abruptly or you are caught off-guard by new circumstances, roll+DEX.
+ WIN: You adapt with ease and grace, impressing someone present; they now view you as reliable and capable.
+ HIT: You adapt with difficulty and compromise; attract attention from those who notice your struggle to cope.
+ MISS: You fail to adapt or adapt poorly; take Harm 1 from the chaos and lose your current position or advantage.
+
+6) Sanguine Enthusiasm (Performance)
+You can always find something to love and champion. When you need to inspire someone to act decisively, trade a personal memento, memory, or secret for their immediate loyalty; they will do what you ask without hesitation, but you lose that thing forever.
+

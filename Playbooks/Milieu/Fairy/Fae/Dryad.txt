@@ -1,0 +1,39 @@
+[II] Fairy / Dryad | Heart: 3
+Caster: II: Primal (Flora)
+Signature: Looks(Striking) Background(Rural) Drive(Protection) Weapon(Exotic) Armour(Light) Mobility(Augmented) Kit(Esoteric)
+
+A spirit bound to an ancient host tree, protecting its grove through enchanting lures and nature's wrath. She views all outsiders as either guests to be charmed or pests to be pruned, her bark-patterned skin and vine-hair concealing a terrifying alien form that mortals glimpse only when her glamour fails.
+
+1) Barkskin Embrace (Combat +CON)
+When you brace for an attack, roll+CON.
+ WIN: You take no Harm. Your skin hardens into living bark until your next turn.
+ HIT: Reduce the Harm by one step. A piece of your bark-skin shatters; you are Vulnerable to the next attack against you.
+ MISS: The blow cracks through your defences. Take the full Harm and a splinter of wood lodges in your flesh, causing ongoing pain.
+
+2) Tree-Stride (Exploration +DEX)
+When you travel through natural terrain or vegetation, roll+DEX.
+ WIN: You move silently, leaving no trail. You may emerge from any tree within sight at the end of your movement.
+ HIT: You move quickly but leave a faint trail of falling leaves and snapped twigs.
+ MISS: You trip over a root; the noise alerts nearby creatures and you are slowed until your next turn.
+
+3) Enchanting Seduction (Social +CHA)
+When you attempt to charm or mislead a mortal, roll+CHA.
+ WIN: They are captivated by your unnatural beauty. Choose two: they obey a simple command, reveal a secret, or forget why they entered the grove. This lasts until they leave the forest or take Harm.
+ HIT: They are intrigued but suspicious. Choose one of the above effects. It lasts until they leave the forest or you act aggressively toward them.
+ MISS: Your glamour flickers; they glimpse your true bark-and-thorn form and flee in terror, shouting a warning to others nearby.
+
+4) Leaf-Shedding Escape (Risk +DEX)
+When you are cornered or need to vanish, roll+DEX.
+ WIN: You dissolve into a flurry of autumn leaves and reappear up to thirty feet away in any spot of natural cover. The movement is silent.
+ HIT: You leave behind a decoy of swirling leaves that lasts one round; the real you slips away but must run, making noise.
+ MISS: Your form fails to dissolve fully; you are left partially merged with a nearby tree or shrub, unable to move and easily spotted.
+
+5) Heart of Oak (Recovery)
+When you spend a scene resting against your host tree, you recover all your Heart and regain your strength. If the tree is wounded or diseased, you recover only half your Heart and must spend the next scene tending it to avoid further weakness.
+
+6) Nature's Sanction (Narrative +WIS)
+When someone commits a crime against nature in your grove, roll+WIS.
+ WIN: The forest turns permanently hostile toward them. Animals attack on sight, paths shift to lead them in circles, and plants trip or blind them until they leave the region or you forgive them.
+ HIT: Local wildlife attacks once with surprising ferocity. The intruder is wounded or frightened away, but your anger draws attention from deeper in the woods.
+ MISS: Your wrath summons a greater predator that views both you and the intruder as prey.
+

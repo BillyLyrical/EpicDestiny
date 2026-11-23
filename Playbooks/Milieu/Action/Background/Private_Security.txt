@@ -1,0 +1,41 @@
+[I] Action / Private Security | Heart: 3
+Signature: Looks(Polished) Background(Elite) Drive(Protection) Weapon(Heavy) Armour(Superior) Kit(Technical)
+
+An ex-corporate bodyguard who reads every room for threats before anyone else enters it. You stand between your principal and the world's malice, turning panic into protocol and chaos into controlled evacuation. Your earpiece never stops crackling; your posture never relaxes.
+
+1) Bodyguard Intercept (COMBAT +STR)
+When you throw yourself between an incoming attack and your principal:
+ WIN: The strike hits you instead. You take Harm 2 but the target is untouched, and you identify the attacker's position clearly.
+ HIT: You block the blow but choose one: you take Harm 3, your weapon flies from your grip, or you are knocked prone while still shielding them.
+ MISS: You misjudge the angle. Both you and your principal take Harm 2, and the attacker presses their advantage immediately.
+
+2) Threat Assessment (EXPLORATION +WIS)
+When you sweep a venue for hidden dangers before your principal enters:
+ WIN: You spot every immediate threat. Name two specific hazards present and one clean escape route available to your party.
+ HIT: You identify one clear hazard but miss something subtler. The GM reveals what you overlooked when it matters most.
+ MISS: You declare the area safe, but a concealed threat is already in position targeting your principal specifically.
+
+3) VIP Escort (RISK +DEX)
+When you guide your principal through active danger to safety:
+ WIN: You reach cover with them unharmed. Describe how you used positioning and misdirection to keep fire off them entirely.
+ HIT: You both survive but choose one: they take Harm 1 from stray fire, you lose a piece of kit in the scramble, or they panic and must be physically dragged forward.
+ MISS: Crossfire separates you from your principal. They are exposed while you fight to close the distance under pressure.
+
+4) Perimeter Lockdown (CRAFTING +INT)
+When you seal off a doorway or corridor against advancing hostiles:
+ WIN: The bottleneck holds completely. Hostiles must find another way in or spend considerable time breaching your position.
+ HIT: You secure the point but choose one: it will fail after a short time, you consume valuable gear to make it work, or the lockdown triggers an alarm elsewhere.
+ MISS: Your barricade collapses under pressure or seals your own team inside with the threat.
+
+5) Corporate Protocol (SOCIAL +CHA)
+When you use formal authority and credentials to bypass security or officials:
+ WIN: They accept your clearance without question and grant immediate access or stand down entirely.
+ HIT: They yield but choose one: they demand extended verification, they follow at a distance to observe, or they report the encounter up the chain of command.
+ MISS: Your credentials fail authentication. Security is alerted, weapons are drawn, and you must improvise your way past them.
+
+6) Close-Quarters Shield (RECOVERY +CON)
+When you brace yourself to absorb blast shockwaves or concentrated fire for others nearby:
+ WIN: You stand firm against the impact. Everyone within reach of you takes no harm from it at all.
+ HIT: You survive but choose one: your armour plate shatters and is ruined, you take Harm 2 from the strain, or your ears ring and you miss the next exchange.
+ MISS: The force overpowers you. You are knocked unconscious and everyone around you takes Harm 1 from the blast.
+

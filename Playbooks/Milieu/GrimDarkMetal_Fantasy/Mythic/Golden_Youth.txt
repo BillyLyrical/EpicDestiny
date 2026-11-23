@@ -1,0 +1,41 @@
+[I] GrimDarkMetal Fantasy / Golden Youth | Heart: 2
+Signature: Looks(Striking) Background(Outsider) Drive(Devotion) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Influence)
+
+An impossibly radiant, gilded youth stepping into a nightmare world of sewage, corpse-rot, and mud. Their naive joy and pristine grace shield them temporarily, inspiring allies and blinding foes before the inevitable grim realities catch up. Each act of hope burns their finite spark brighter but shorter - they must choose when to shine and when to preserve what little light remains against the encroaching dark.
+
+1) Blinding Optimism (Social +CHA)
+When you flash a dazzling smile and speak of hope to a hostile or broken crowd, roll+CHA.
+ WIN: They are spellbound by your pure grace. Choose two: they lower their weapons, they offer help, or you gain a Clue about their true intentions.
+ HIT: They hesitate, but choose one: they view you as a naive fool to be exploited, an allied cynic scoffs and distracts them from listening, or your optimism draws unwanted attention from nearby predators.
+ MISS: Your cheerful innocence deeply offends their grim reality. They turn on you with renewed fury, dealing Harm 1 to you or one ally of your choice.
+
+2) Pristine Agility (Risk +DEX)
+When you spring, leap, or dance through a filthy battlefield or hazard without getting dirty, roll+DEX.
+ WIN: You land gracefully without a speck of mud or blood on you, avoiding all harm and repositioning safely where you want to be.
+ HIT: You clear the hazard, but choose one: your cloak gets snagged on debris, you lose your footing and stumble forward, or you land in a puddle of dirty water that stains your clothes.
+ MISS: You trip spectacularly and crash face-first into the filth. Take Harm 2 and the GM places you in an inconvenient position.
+
+3) Untouched Soul (Recovery +CON)
+When you pause to appreciate a moment of simple beauty or music mid-crisis, roll+CON.
+ WIN: Your pure heart restores your vigor. Recover from all your current Harm and gain a Clue about what truly matters here.
+ HIT: Recover from Harm 1, but choose one: your distraction leaves you exposed to attack, an ally thinks you are delusional and argues with you, or you drop a carried tool into the filth.
+ MISS: Reality crushes your cheerful daydream with sudden violence. Take Harm 2 and lose any current advantage from surprise.
+
+4) Dazzling Strike (Combat +DEX)
+When you fence or strike with elegant, effortless youth and vigor, roll+DEX.
+ WIN: Your strike is a work of art. Deal your weapon damage plus Harm 1 to the target and gain a Clue about their weakness.
+ HIT: You strike true and deal your weapon damage, but choose one: your flourish overextends you leaving you open, your weapon sparks loudly attracting archers, or you scuff your boots on the ground.
+ MISS: Your elegant lunge is parried with brutal, ugly force. The attacker deals Harm 2 to you and gains a Clue about your fighting style.
+
+5) Beacon of Inspiration (Narrative +CHA)
+When you give an impassioned speech or song of joy to rally demoralised companions, roll+CHA.
+ WIN: Your companions are filled with renewed hope. All allies recover from Harm 1 and gain a Clue about how to win this encounter.
+ HIT: Allies gain a Clue about how to win, but choose one: the emotional burden drains you (take Harm 1), your loud voice alerts nearby beasts, or a cynical ally rejects the inspiration and argues with you.
+ MISS: Your speech rings hollow against the doom of the world, deepening everyone's despair. All allies take Harm 1 from renewed hopelessness.
+
+6) Laughing Defiance (Thematic +WIS)
+When a horrific monster or nightmare attempts to break your spirit or strike fear into your heart, roll+WIS.
+ WIN: Your innocent laughter shatters the terror. You remain completely immune to fear effects and gain a Clue about the creature's nature.
+ HIT: You stand firm against the fear, but choose one: the monster focuses its violent wrath entirely on you, an ally suffers the terror in your place (they must roll+WIS or take Harm 1), or your laughter sounds slightly forced and any current advantage from surprise is lost.
+ MISS: The gruesome reality finally dawns on you, breaking your heart. Take Harm 2 and the monster gains a Clue about your deepest fear.
+

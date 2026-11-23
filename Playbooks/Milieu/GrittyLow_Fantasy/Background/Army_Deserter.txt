@@ -1,0 +1,41 @@
+[I] GrittyLow Fantasy / Army Deserter | Heart: 2
+Signature: Looks(Ragged) Background(Military) Drive(Rebellion) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A soldier who fled military discipline, trained in battle but constantly looking over your shoulder. You carry the guilt of desertion and the skill of survival, fighting with precision when cornered but preferring to read terrain, endure hardship, and slip away before obligation catches you again. Your stolen uniform marks you as both skilled and suspect; every patrol sighting tightens your grip on the blade and quickens your retreat.
+
+1) Drill Instinct (Combat +STR)
+When you fight with military precision—shield wall, formation tactics, or disciplined blade work—roll+STR.
+ WIN: You strike effectively and choose one: deal Harm 2, create space for an ally to act, or shield a companion from the next attack.
+ HIT: You strike but choose one: your stolen sword chips (Harm 1 to you), you're exposed to another foe's attention, or you draw a nearby patrol's gaze.
+ MISS: Your formation breaks. A foe strikes you for Harm 2 and gains position over you.
+
+2) Ambush Tactic (Stealth +DEX)
+When you strike from hiding using terrain and surprise—roll+DEX.
+ WIN: You hit decisively and choose one: deal Harm 3, pin them in place, or force them to flee the scene.
+ HIT: You hit but choose one: your position is exposed, your weapon is spent (Harm 1 to you), or you draw attention from elsewhere.
+ MISS: Your ambush fails. A foe spots you and strikes for Harm 2 before you can react.
+
+3) Patrol Sense (Exploration +WIS)
+When you study a position, camp, or group for threats and patterns—roll+WIS.
+ WIN: You spot two things—a danger and an advantage. Gain a Clue about exploiting one of them.
+ HIT: You spot one thing, but acting on it draws attention or costs something tangible.
+ MISS: You miss something critical. The GM reveals a hidden threat that strikes you for Harm 1.
+
+4) Forage & Endure (Recovery +CON)
+When you forage, heal wounds, or push through exhaustion—roll+CON.
+ WIN: You recover from your current wound and gain the stamina to continue without penalty.
+ HIT: You stabilise but choose one: the wound scars permanently, you're exposed while resting, or you remain weakened (Harm 1 lingers).
+ MISS: Your body gives out. You collapse and take Harm 2 from exposure or infection.
+
+5) Deserted Tongue (Social +CHA)
+When you speak the soldier's pidgin, negotiate with mercenaries, or appeal to shared hardship—roll+CHA.
+ WIN: They respond with honesty and choose one: share a secret, offer aid, or lower their guard around you.
+ HIT: They listen but choose one: demand proof of your word, set conditions for cooperation, or watch you closely for betrayal.
+ MISS: They don't trust you—or worse, they report you to the nearest authority figure.
+
+6) Desperate Breakout (Risk +STR)
+When you fight your way out of a trap, prison, or encirclement—roll+STR.
+ WIN: You break free and choose one: take a prisoner with you, seize supplies from your captors, or cover your retreat effectively.
+ HIT: You break out but choose one: take Harm 2 in the struggle, lose essential gear, or leave someone behind.
+ MISS: You're caught again. Your captors tighten their grip and you take Harm 2 in the renewed struggle.
+

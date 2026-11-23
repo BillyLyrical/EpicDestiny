@@ -1,0 +1,41 @@
+[I] Page of Swords | Heart: 2
+Signature: Looks(Striking) Background(Academic) Drive(Curiosity) Weapon(Light) Armour(None) Kit(Subterfuge)
+
+The Page of Swords is a relentless seeker of forbidden knowledge who pokes into places they do not belong, collecting intel and asking uncomfortable questions with a sharp tongue. Driven by a hunger that borders on obsession, you often kick over nests of hornets before fully understanding the danger. Your ink-stained fingers and cloak of many pockets carry the weight of secrets half-told, while your hidden blade waits for the moment when words fail.
+
+1) Peer Through Keyhole (Stealth +DEX)
+When you attempt to observe through a barrier or hidden gap without being seen, roll+DEX.
+ WIN: You see clearly; choose one: gain a detail you did not expect, learn who is there, find a way in.
+ HIT: You see enough to understand the gist but leave a trace of your presence.
+ MISS: Your observation is discovered and you must deal with whoever you were watching.
+
+2) Sharp Observation (Exploration +INT)
+When you study a scene, object, or person for clues others would miss, roll+INT.
+ WIN: You notice something hidden; choose one: gain a Clue about what happened, know who was here, understand the situation fully.
+ HIT: You spot a clue but it is ambiguous - it could mean two different things.
+ MISS: You fixate on a red herring and overlook the real significance of the scene.
+
+3) Direct Question (Social +CHA)
+When you ask someone a blunt, uncomfortable question they would rather avoid, roll+CHA.
+ WIN: They answer truthfully; choose one: they reveal their motive, they give you leverage over them, they become your reluctant ally.
+ HIT: They give a guarded answer but you sense what they are hiding.
+ MISS: Your bluntness alienates them and they shut down or turn hostile.
+
+4) Eavesdrop (Risk +DEX)
+When you listen from the shadows to overheard conversations without being detected, roll+DEX.
+ WIN: You hear the full conversation; choose one: gain a secret about the speaker, learn their plan, hear something about yourself.
+ HIT: You hear snippets that give you enough to act on but miss key parts.
+ MISS: Your presence is detected and you must flee or face those you were listening to.
+
+5) Sniff Out Lies (Thematic +INT)
+When you listen to someone's story with intent to detect deceit, roll+INT.
+ WIN: You detect the lie and its purpose; choose one: you know what they are hiding, you have leverage over them, you can expose them publicly.
+ HIT: Something is off but you cannot pin it down - the speaker becomes suspicious of your scrutiny.
+ MISS: You accuse them of lying when they are telling the truth, damaging your credibility.
+
+6) Razor Inquisition (Narrative +CHA)
+When you confront a powerful figure with a secret they have hidden, forcing them to act, roll+CHA.
+ WIN: They are forced to confess or act desperately; choose one: the truth becomes public knowledge, their social standing is destroyed, you gain absolute leverage over them.
+ HIT: They are shaken but maintain control - however, they now see you as a primary threat.
+ MISS: Your confrontation backfires and they turn your evidence against you.
+

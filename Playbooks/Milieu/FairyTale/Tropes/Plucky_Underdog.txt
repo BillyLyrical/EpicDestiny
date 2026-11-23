@@ -1,0 +1,41 @@
+[I] FairyTale / Plucky Underdog | Heart: 2
+Signature: Looks(Ragged) Background(Rural) Drive(Rebellion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The smallest hero in the room, lacking giant muscles or ancient spellbooks, but possessing an indomitable spirit that refuses to stay down no matter how towering the foe. You fight with stones, sticks, and sheer stubbornness, proving that courage comes in all sizes. Where others see impossible odds, you see a challenge worth taking on.
+
+1) David's Sling (COMBAT +DEX)
+When you load your sling or throw a stone at a target vastly larger than yourself, roll+DEX.
+ WIN: You strike a vulnerable spot, dealing Harm 2 and blinding the target for a moment.
+ HIT: You deal Harm 1, but choose one: the monster's attention fixes on you alone, or your sling cord snaps.
+ MISS: The stone bounces off their armour and hits a nearby companion (Harm 1).
+
+2) Underfoot Scramble (EXPLORATION +CON)
+When you duck and weave through a chaotic battleground or under a massive foe's guard, roll+CON.
+ WIN: You slip past all guards unharmed, reaching your objective or finding a prime flank.
+ HIT: You make it through but choose one: you get clipped (Harm 1), or you drop a piece of gear.
+ MISS: A heavy foot stops your advance; the giant deals Harm 2 to you.
+
+3) Scrappy Rebound (RECOVERY +WIS)
+When you take a heavy blow that sends you flying, roll+WIS.
+ WIN: You shake off the impact, taking only Harm 1 and springing back up immediately.
+ HIT: You take the full harm but choose one: your example gives an ally courage to act boldly, or you lose your footing for a round.
+ MISS: The hit leaves you stunned on the ground; the enemy gains a free attack against you.
+
+4) Indomitable Speech (SOCIAL +CHA)
+When you wipe blood from your lip and refuse to surrender before a terrifying foe, roll+CHA.
+ WIN: Your resolve shakes the villain's confidence and fires up your allies; everyone acts with renewed boldness.
+ HIT: Your words land but choose one: the tyrant directs all wrath at you, or your allies take a chaotic risk to help.
+ MISS: The tyrant laughs off your defiance and makes a show of force against you (Harm 1).
+
+5) Spot the Overconfidence (RISK +INT)
+When you study a towering foe to find the flaw in their guard, roll+INT.
+ WIN: You identify their hidden weakness; the next strike against them bypasses their defence entirely.
+ HIT: You spot the flaw but choose one: exploiting it puts you in immediate harm's way, or it only works once.
+ MISS: You misread their stance and walk into a telegraphed counter-attack (Harm 1).
+
+6) The Bigger They Are (COMBAT +STR)
+When you throw your whole body weight into a desperate strike against a colossal threat, roll+STR.
+ WIN: You deal Harm 3, sending the giant foe crashing to the ground and pinning them.
+ HIT: You bring the monster down but choose one: you get caught underneath (Harm 1), or your weapon smashes.
+ MISS: The giant swats you aside like a fly, dealing Harm 2.
+

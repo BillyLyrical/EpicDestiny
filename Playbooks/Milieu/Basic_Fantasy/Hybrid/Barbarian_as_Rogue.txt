@@ -1,0 +1,41 @@
+[II] Alternatives / Barbarian as Rogue | Heart: 3
+Signature: Looks(Ragged, Striking) Background(Outsider) Drive(Survival) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A primal predator who navigates the underbelly of civilisation with wilderness-honed instincts. You use brute-force subtlety and outsider cunning to outmaneuver city rats at their own game, striking from silence and betraying without remorse. Your savage appearance masks a strategic mind that reads people like tracks in mud.
+
+1) Feral Ambush (Stealth +DEX)
+When you leap from hiding to attack with savage precision, roll+DEX.
+ WIN: Deal Harm 2 and remain unseen; the GM gives you a Clue about your target's position or weakness.
+ HIT: Deal Harm 1 but choose one: your position is revealed, or they stagger and can act next turn.
+ MISS: The environment betrays you - snapped rope, creaking floor. You are exposed and take Harm 1 from their reaction.
+
+2) Foreigner's Eye (Exploration +INT)
+When you exploit a cultural blind spot or legal technicality you notice as an outsider, roll+INT.
+ WIN: Manipulate the system flawlessly; gain a Clue about local power structures or hidden routes.
+ HIT: It works but authorities mark you as trouble for future dealings in this district.
+ MISS: You gravely misjudge local customs and offend someone powerful who now knows your face.
+
+3) Scoundrel's Endurance (Recovery +CON)
+When you push through pain, poison, or hardship that would cripple others, roll+CON.
+ WIN: Shrug it off entirely; the GM gives you a Clue about what caused this affliction.
+ HIT: You endure but suffer visible toll - shaking hands, bleeding nose, laboured breathing for the scene.
+ MISS: Your body rebels at the worst moment - retching, spasms, or collapse. Take Harm 1 and lose your next action.
+
+4) Honor Among Thieves (Social +CHA)
+When you betray your criminal allies for greater profit, roll+CHA.
+ WIN: Escape cleanly with the spoils; gain a Clue about their operations to exploit later.
+ HIT: You succeed but choose one: they swear vengeance and mean it, or you're left with damning evidence against them.
+ MISS: They were planning to betray you first. The tables turn - take Harm 2 and lose half your gains.
+
+5) Savage Authority (Narrative +WIS)
+When you intimidate, interrogate, or stare down someone to force compliance, roll+WIS.
+ WIN: They break and do what you need; the GM gives you a Clue about their fears or secrets.
+ HIT: They comply but choose one: visible resentment, stalling for time, or demanding proof of your power first.
+ MISS: They call your bluff - or worse, they are not afraid at all. Take Harm 1 from their retaliation.
+
+6) Civilized Brutality (Combat +STR)
+When you use overwhelming force to execute a precise criminal act silently, roll+STR.
+ WIN: Shockingly effective and clean; gain a Clue about what else can be broken or forced open here.
+ HIT: Works but choose one: obvious trail of destruction remains, or the noise draws immediate attention.
+ MISS: Your subtlety triggers catastrophic collateral - shelves collapse, horses scream, the whole building groans. Take Harm 1.
+

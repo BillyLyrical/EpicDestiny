@@ -1,0 +1,38 @@
+[II] Baroque Punk / Escaped Galley Slave | Heart: 4
+Signature: Looks(Imposing) Background(Underworld) Drive(Rebellion) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A hulking survivor who broke free from the oars during a catastrophic coastal shipwreck, bearing thick whip scars and shattered iron manacles clamped permanently to their wrists. Years of rowing have forged immense muscle and an intimate knowledge of sea currents, naval warfare, and the brutal economics of bondage in a ruthless Renaissance world. They wear their broken chains as ornaments - a constant reminder that freedom is never truly won, only maintained through vigilance and strength.
+
+1) Chain-Whip & Oar Strike (COMBAT +STR)
+When you strike with your iron manacle chains or heavy rowing weapon, roll+STR.
+ WIN: Deal Harm 3. Your blow shatters armour or sends the foe crashing into nearby objects.
+ HIT: Deal Harm 2. Choose one: your weapon jams in wood or stone; you stumble off balance; or recoil injures you for Harm 1.
+ MISS: You overextend and miss entirely. The foe strikes back with Harm 2 before recovering their footing.
+
+2) Sea-Current Navigation (EXPLORATION +WIS)
+When you read coastal tides, weather patterns, or ship wreckage to guide your party, roll+WIS.
+ WIN: Ask the GM two questions from this list and act on both answers safely: Where is the safest landing? What danger lies ahead? How can we use the current against enemies?
+ HIT: Ask one question. The answer reveals a complication you must navigate around.
+ MISS: You misread the waters. Your party drifts within striking distance of an enemy patrol or onto a shallow reef that scrapes your hull for Harm 1 to everyone aboard.
+
+3) Break the Bonds (THEMATIC +CON)
+When you use sustained strength to force open heavy doors, iron gates, or captive chains, roll+CON.
+ WIN: You tear through the restraint instantly and quietly. Gain a Clue about what lies beyond.
+ HIT: You break through but choose one: take Harm 1 from strain; loud noise alerts nearby guards; or your hands bleed for Harm 1 from metal edges.
+ MISS: The iron holds firm while your muscles tear. Take Harm 2 and the lock jams permanently shut.
+
+4) Unchained Fury (SOCIAL +CHA)
+When you display your shattered manacles and whip scars to rally slaves or downtrodden workers, roll+CHA.
+ WIN: They rise up immediately, seizing weapons and following your lead against their overseers.
+ HIT: They respond but fear lingers. Choose one: you must stand at the front, absorbing the first strike from any overseer; they panic and scatter in all directions; or the revolt turns into a bloody riot with no clear target.
+ MISS: The captives are too broken by fear to fight. An overseer notices your agitation and orders guards toward you.
+
+5) Rigging & Salvage (CRAFTING +DEX)
+When you fashion climbing tackle, sea-anchors, or makeshift rafts from ship wreckage and tarred rope, roll+DEX.
+ WIN: You construct sturdy, seaworthy gear in record time that will hold under stress.
+ HIT: The equipment works but choose one: it holds together for only one scene; it requires constant maintenance to function; or it is noticeably crude and attracts attention.
+ MISS: Your construction fails catastrophically at the worst moment. The rope snaps, the raft splinters, or the tackle gives way - everyone relying on it takes Harm 1 from the sudden collapse.
+
+6) Titan of the Oars (RISK)
+When you have recently endured severe hardship, broken iron restraints, or performed heavy manual labor, you may channel that accumulated strain into one legendary physical feat. Declare what impossible strength you attempt - holding back a falling portcullis, capsizing a small war-galley, ripping an iron gate from its hinges. You succeed, but take Harm 3 and describe one lasting injury - a torn tendon, cracked rib, or ruptured blood vessel that will ache until properly treated. This move may be used once per session.
+

@@ -1,0 +1,41 @@
+[I] Action / Hitman | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Duty) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A cold, precise contract killer who treats murder as a craft requiring preparation, discipline and clean execution. They move through the world in tailored suits and deadpan composure, leaving only silence where their targets once stood. Professionalism matters more than glory; the perfect job is one no one ever discovers happened at all.
+
+1) Silent Approach (Stealth +DEX)
+When you slip into a secured area or close on your target unseen, roll+DEX.
+ WIN: You reach optimal striking position completely undetected.
+ HIT: You arrive but choose one: leave a trace such as a fingerprint, alert a guard to investigate nearby, or abandon gear to stay hidden.
+ MISS: You trigger sensors or cameras; guards converge on your location immediately.
+
+2) Clean Shot (Combat +DEX)
+When you attack an unsuspecting target with lethal precision, roll+DEX.
+ WIN: The target dies instantly and silently. No sound, no struggle.
+ HIT: You kill them but choose one: a brief radio squeal or dying gasp escapes, the body falls into view of others, or your weapon jams.
+ MISS: Your shot glances off armour or misses; the target is alerted and takes cover or returns fire.
+
+3) Casing the Joint (Exploration +INT)
+When you study a facility, blueprint or security detail before an operation, roll+INT.
+ WIN: You identify two exploitable weaknesses such as blind spots, shift changes or exit routes.
+ HIT: You find one weakness but also discover an unexpected countermeasure like encrypted keycards or extra patrols.
+ MISS: Your intelligence is outdated or false; a major security system you did not know about activates.
+
+4) Tradecraft Prep (Crafting +INT)
+When you spend time staging gear, forged documents or hidden weapons before insertion, roll+INT.
+ WIN: Your setup is flawless with stashed weapons and credentials ready exactly when needed.
+ HIT: Preparation succeeds but choose one: it costs double the usual funds, or local police notice unusual activity in the area.
+ MISS: Someone intercepts your preparations; your hidden cache or forged papers are discovered before you use them.
+
+5) Blank Stare (Social +CHA)
+When you use deadpan authority or an innocuous disguise to pass security or deflect suspicion, roll+CHA.
+ WIN: The guard or bystander dismisses you entirely as harmless or authorised personnel.
+ HIT: You pass inspection but choose one: surrender a non-concealed weapon, present credentials that will be logged, or pay a hefty bribe.
+ MISS: Your cover blows; they search you thoroughly and find your concealed items.
+
+6) Ghost Exfiltration (Recovery +CON)
+When the alarm sounds and you execute a planned escape through hostile territory, roll+CON.
+ WIN: You vanish into the urban fabric with no one following or identifying you.
+ HIT: You escape but choose one: take Harm 2 during the breach, your extraction transport is compromised, or you leave behind evidence linking you to the job.
+ MISS: The lockdown seals you inside; heavy reinforcements arrive and begin systematic searches.
+

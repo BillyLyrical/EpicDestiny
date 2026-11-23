@@ -1,0 +1,41 @@
+[I] Baroque Punk / Love-Sick Duelist | Heart: 2
+Signature: Looks(Striking) Background(Elite) Drive(Devotion) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Influence)
+
+You fight for love, your heart as much a weapon as your blade. Every duel is a performance staged before the world, every wound a badge of honour earned in service to passion. Your devotion fuels reckless bravery that inspires allies and unnerves foes alike, but it also blinds you to danger and draws unwanted attention from rivals who would exploit your emotional exposure.
+
+1) The Lover's Gambit (COMBAT +CHA)
+When you fight a duel or engage in combat for the sake of love, roll+CHA.
+ WIN: Your passion fuels your blade. Deal Harm 2 and choose one: inspire admiration in onlookers, humiliate your opponent publicly, or gain a tactical opening against them.
+ HIT: Your strike lands but choose one: you suffer Harm 1 from overextension, the fight draws unwanted attention from a rival faction, or your passion clouds your judgement about their true intentions.
+ MISS: Your blade falters. You are disarmed and suffer Harm 2, forced to confront the consequences of your recklessness before witnesses.
+
+2) Heart's Resolve (RECOVERY +CON)
+When you draw strength from your love or devotion to another in a moment of crisis, roll+CON.
+ WIN: Your heart burns with resolve. Choose one: heal Harm 1, resist an enemy's influence entirely, or gain clarity that reveals a Clue about their weakness.
+ HIT: Your resolve holds but choose one: the effort leaves you emotionally vulnerable to manipulation, your devotion becomes obvious to observers, or a rival takes note of what you value most.
+ MISS: Your heart betrays you. You are overwhelmed by emotion and suffer Harm 1, your love exposed as a source of weakness for enemies to exploit.
+
+3) Duelist's Flourish (PERFORMANCE +DEX)
+When you turn a fight into a performance to impress or intimidate, roll+DEX.
+ WIN: Your performance is flawless. Choose one: gain the admiration of the crowd who now favour your cause, intimidate enemies into hesitation, or create a distraction that opens a clear path for an ally.
+ HIT: Your flourish works but choose one: you leave yourself open and suffer Harm 1, the spectacle draws attention from an unexpected quarter, or the performance escalates the situation beyond your control.
+ MISS: Your performance backfires. The crowd turns against you or your enemies see through your act entirely, gaining a Clue about your true position.
+
+4) Scar of Honor (THEMATIC +STR)
+When you deliberately take a wound in the name of love or honour to prove yourself, choose one consequence and gain its corresponding leverage:
+ - Suffer Harm 1 and earn the respect of your enemies, who now treat you as a worthy opponent rather than a target.
+ - Suffer Harm 2 and rally your allies, who fight with renewed determination seeing your sacrifice.
+ - Suffer Harm 3 and turn the tide of battle entirely, but your wound becomes a lasting burden that reminds everyone of the cost.
+
+5) Lover's Quarrel (SOCIAL +CHA)
+When you confront a rival or enemy over matters of the heart, roll+CHA.
+ WIN: Your words strike true. Choose one: sow doubt among their ranks causing them to turn on each other, weaken their resolve so they yield without fighting, or gain insight into their plans that provides a Clue.
+ HIT: Your words have an effect but choose one: the confrontation leaves you emotionally drained and vulnerable, your actions draw unwanted attention from powerful observers, or the situation escalates into a formal challenge.
+ MISS: Your words falter. The rival turns against you with renewed hostility, or your actions spark a larger conflict that draws in parties you cannot control.
+
+6) The Dangerous Game (RISK +WIS)
+When passion has already been proven and you push beyond reasonable limits to achieve something extraordinary, roll+WIS.
+ WIN: Your passion shines through. You achieve your goal and the experience forges a lasting bond or reputation that others will recognise and honour in future encounters.
+ HIT: You succeed but choose one: the effort leaves you physically or mentally drained requiring rest, your actions attract dangerous attention from those who resent such displays, or your feat has a flaw that may be exploited later.
+ MISS: Your passion consumes you. You suffer Harm 2 and your feat becomes a source of chaos, creating complications that will haunt you long after the moment passes.
+

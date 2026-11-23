@@ -1,0 +1,41 @@
+[I] Baroque Punk / Bravo | Heart: 2
+Signature: Looks(Striking) Background(Underworld) Drive(Revenge) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A flamboyant street duelist who sells steel and defends blood honour with a swept-hilt rapier. You dance through narrow alleys in slash-patterned velvet, taunting foes into fatal mistakes while performing for any crowd that will watch. Your pride demands spectacle but survival requires shadows; every flourish risks the final curtain. You mock allies playfully yet would cut down anyone who harmed them, and your vendettas are settled with public bloodshed rather than whispered poison.
+
+1) Lethal Thrust (COMBAT +DEX)
+When you lunge or strike with a rapier in single combat, roll+DEX.
+ WIN: Your blade finds its mark (Harm 2). Choose one: disarm your foe, step inside their guard to press the attack, or force them back onto treacherous ground.
+ HIT: You wound them (Harm 1) but expose your flank. They counter-strike (you take Harm 1), you lose footing in the narrow alley, or your cloak tangles around your legs.
+ MISS: Your thrust glances off stone or mail. Caught off-balance, your opponent drives their blade into you (Harm 2).
+
+2) Insolent Taunt (SOCIAL +CHA)
+When you mock or provoke a foe to goad them into an unwise attack, roll+CHA.
+ WIN: They lose composure completely and charge at you wildly, leaving their guard open for your next strike.
+ HIT: They take the bait and focus solely on you, but choose one: they fight with reckless ferocity (their next hit deals Harm 2), or their retainers join the attack.
+ MISS: Your insult falls flat or offends a powerful bystander who now regards you as an outlaw in their city.
+
+3) Shadow-Stalker (STEALTH +DEX)
+When you slip through narrow canals, dark alleyways, or moonlit rooftops undetected, roll+DEX.
+ WIN: You reach your destination completely unseen and choose where to strike from.
+ HIT: You pass undetected but choose one: you leave behind a trace (dropped glove or token), abandon a piece of gear, or nearby guards are put on high alert.
+ MISS: You step into torchlight or trigger a bell line. Your pursuers spot you and close in fast.
+
+4) Read the Blade (EXPLORATION +WIS)
+When you study an opponent's duelling stance or fencing style before or during a fight, roll+WIS.
+ WIN: You discern their weakness. Ask two questions: What is their favoured parry? Are they fighting for blood, money, or fear? What hidden trick are they concealing? Exploit the answers in your next strike.
+ HIT: Ask one question from the list above.
+ MISS: You misjudge their skill and fall into a trap stance; they land a telling blow (you take Harm 1).
+
+5) Street Sense & Secret Paths (NARRATIVE)
+When you navigate the labyrinthine alleyways, canal vaults, or catacombs of a Renaissance city under pursuit or seeking refuge, choose one:
+- Shake off all pursuers by leading them through a maze of dead ends and false doors.
+- Guide your allies to a hidden safehouse known only to bravo guilds.
+- Uncover a secret meeting spot where underworld figures trade in blood debts and alchemical poisons.
+
+6) Flamboyant Flourish (PERFORMANCE +CHA)
+When you perform a spectacular acrobatic maneuver or dramatic fencing display in front of an audience, roll+CHA.
+ WIN: You captivate the room. Enemies hesitate and nearby onlookers cheer; your next strike against any distracted foe deals Harm 2 instead of Harm 1.
+ HIT: You impress the crowd but choose one: you draw the immediate wrath of the squad captain or Inquisitor, or you damage an expensive piece of clothing or scenery that someone powerful owns.
+ MISS: You slip or your cloak catches on a lamppost, turning your display into an embarrassing spectacle. The crowd jeers and enemies press their advantage (you take Harm 1).
+

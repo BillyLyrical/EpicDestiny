@@ -1,0 +1,41 @@
+[II] GrimDarkMetal Fantasy / Rotting Knight | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Exotic) Mobility(Foot) Kit(Combat)
+
+A maggot-riddled corpse locked inside towering tarnished plate armour, desperately performing the gestures of a knightly oath to deny its own horrifying decay. You enforce archaic codes of chivalry upon a world that has forgotten them, demanding honour from creatures who would sooner eat your rotting flesh than bow. Your stench betrays you at every turn, yet you persist - because to stop pretending is to admit the truth: there is nothing left inside but worms and dust.
+
+1) Blade of Noble Rot (COMBAT +STR)
+When you swing your heavy corroded sword with archaic, formal grace, roll+STR.
+ WIN: You deal Harm 3 and leave a festering wound that spreads black rot over the next hour.
+ HIT: You deal Harm 2 but choose one: your blade lodges in their armour, your arm joint grinds and locks, or a chunk of your own dead flesh detaches.
+ MISS: Your elaborate form exposes a fatal gap; you take Harm 2 from a riposte that tears through rusted plate.
+
+2) Foul Challenge (SOCIAL +CHA)
+When you throw down your iron gauntlet and demand a formal duel by dead chivalric laws, roll+CHA.
+ WIN: The target must accept or flee in shame; any who attack you while the challenge stands take Harm 1 from dishonour.
+ HIT: They accept but choose one unfair condition, a second enemy steps in to intervene, or their refusal riles up a surrounding mob against you.
+ MISS: They laugh at your rotting stench and launch a sudden dishonorable strike; you take Harm 2 before you can react.
+
+3) Corpse-Rigidity (RISK +CON)
+When you plant your heavy boots to withstand a crushing blow or charging war-beast, roll+CON.
+ WIN: You stand like an iron statue, completely ignoring the force; the attacker takes Harm 1 from the impact.
+ HIT: You hold your ground but choose one: your rusted leg joints snap and slow your movement, your breastplate splits open, or you take Harm 1 from internal collapse.
+ MISS: Your rotting knees buckle completely; you drop to the mud like scrap iron and take Harm 2.
+
+4) Deathly Perfume (STEALTH +WIS)
+When you try to conceal your stench and rotten form under heavy oils, silks, or shadows, roll+WIS.
+ WIN: You pass as a living knight in dark corners or heavy armour, avoiding all suspicion.
+ HIT: You fool the target for a moment but choose one: flies begin buzzing loudly around you, the oil catches fire, or your disguise slips if you move quickly.
+ MISS: A wave of nauseating decay breaks through; everyone nearby recoils and you take Harm 1 from their panicked strikes.
+
+5) Read the Heraldry (EXPLORATION +INT)
+When you inspect dead banners, ruined shields, or noble lineages inside fallen cathedrals, roll+INT.
+ WIN: You identify a secret weakness, forgotten debt, or hidden vulnerability; gain a Clue to exploit it.
+ HIT: You learn a true historical fact but choose one: the knowledge triggers a painful hallucination of your past, you miss a lurking danger, or the information is partially corroded and unreliable.
+ MISS: You misread the defaced crest, filling your mind with false chivalric delusions that lead you astray for the rest of the day.
+
+6) Unliving Persistence (RECOVERY +WIS)
+When your body should drop dead from wounds that would kill any living thing, roll+WIS.
+ WIN: Your dark conviction forces your empty armour to keep moving; ignore all current Harm for the scene.
+ HIT: You remain standing but choose one: permanent damage to your frame; lose 1 maximum Heart, you cannot speak for the rest of the day, or you collapse the instant combat ends.
+ MISS: Your rotting corpse finally gives out; your soul is cast out of the shell and you die.
+

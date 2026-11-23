@@ -1,0 +1,35 @@
+[III] Corrupt Mogul | Heart: 3
+Signature: Looks(Polished) Background(Underworld, Trade) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Vehicle) Kit(Influence, Subterfuge)
+
+A titan of industry who masks a sprawling criminal empire behind legitimate corporate structures. You treat the city's economy and law as tools for personal dominion, accumulating wealth through bribery, legal manoeuvring, and ruthless acquisition while maintaining an impeccable public image of philanthropy and civic duty. Your power grows with every deal, but each gain creates new vulnerabilities that demand greater risk to protect.
+
+1) Bribe And Oblige (Social +CHA)
+When you offer money, assets, or favours to sway someone's decision, roll+CHA.
+ WIN: They agree immediately and owe you a favour you can call in later.
+ HIT: They agree but demand an additional condition or payment down the line.
+ MISS: They take your offering but report you to authorities or a rival.
+
+2) Corporate Shield (Risk +INT)
+When accused of a crime or faced with legal scrutiny, roll+INT.
+ WIN: Your lawyers find a loophole; charges drop and reputation stays intact.
+ HIT: You pay a heavy fine or settlement; case closes but assets freeze for days.
+ MISS: The shield fails; you are indicted and the scandal leaks to the press.
+
+3) Hostile Takeover (Narrative +WIS)
+When targeting a business or organisation for acquisition through coercion or financial warfare, roll+WIS.
+ WIN: They fold completely; you absorb their assets, staff, and secrets.
+ HIT: They resist but weaken; you gain leverage over them for later use.
+ MISS: The takeover fails; the target becomes a symbol of resistance against you.
+
+4) Urban Renewal (Thematic +STR)
+When using city planning, zoning, or development to displace people or businesses, roll+STR.
+ WIN: The area clears and rebuilds to your design; permanent territorial control.
+ HIT: Displacement happens but causes public outcry; you must deal with fallout.
+ MISS: Project halts by protestors or government; site becomes contested ruins.
+
+5) Shell And Ledger (Permission)
+You maintain a network of shell companies, fake identities, and secret accounts. Once per session, when questioned about ownership, origin, or liability, claim any asset belongs to one of these entities, shifting blame or hiding value from scrutiny. The fiction must support the deception; determined expert investigation may unravel it over time.
+
+6) The Audit (Choice)
+When you suspect hidden wealth, corruption, or secrets in an organisation or person, order a thorough audit or investigation. Choose one: gain a Clue about their financial vulnerabilities and weak points; force them to reveal one secret they have kept from you; or freeze one of their assets until they negotiate with you directly.
+

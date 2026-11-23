@@ -1,0 +1,37 @@
+[II] Baroque Punk / Alchimista Vapori | Heart: 3
+Caster: II: Arcane (Transmutation)
+Signature: Looks(Ragged) Background(Trade) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A scarred alchemist who brews corrosive vapours and seeks the Philosopher's Stone through transformations that corrode both matter and soul. Each transmutation restores something in the world but takes something from you - the fire demands payment, and your ruined face bears witness to every sacrifice made along the path of the Great Work.
+
+1) Acqua Fortis (Crafting +INT)
+When you force a transmutation at your furnace, name what changes and what you feed the fire. roll+INT.
+ WIN: The change succeeds perfectly. You may also restore one small damaged item to its former state.
+ HIT: The change works but bears a flaw - the GM names it. Something about the result is wrong or unstable.
+ MISS: The fire rebels. Your creation twists into something unwanted, and you take Harm 1 from vapour or flame.
+
+2) Il Malocchio (Social)
+When you bare your ruined face to someone who fears God, they must choose one: give you what you ask and cross themselves; flee in terror, dropping what they carry; or kiss your scars and declare you a saint, loudly. No roll needed.
+
+3) Sublimate (Exploration +WIS)
+When you Spout Lore about a substance or material, roll+WIS.
+ WIN: You learn what it was before ruin, what ruined it, and one way to restore or exploit that ruin. Ask the GM three questions.
+ HIT: Learn two of those things. Ask two questions.
+ MISS: Learn one thing, but handling the substance marks you with its corruption - take Harm 1.
+
+4) Fumigation (Combat +DEX)
+When you flood a room with alchemical vapour from your phials, roll+DEX to control the release. On a WIN choose 3, on a HIT choose 1: drive someone out choking; choke a target for Harm 2 that ignores armour; blind all watchers in the area; corrode an object or barrier to dust.
+ MISS: The vapour turns on you - take Harm 1 and the GM names what it corrodes nearby.
+
+5) The Poison Pays (Thematic +CON)
+When your transmutations have taken too much from you, roll+CON to endure what the quicksilver demands.
+ WIN: Name something you love - a taste, a face, a mercy - and strike it from your character sheet as lost forever. Your phials refill and your work advances one measure toward completion.
+ HIT: Same as WIN, but take an additional debility (Shaky, Confused, Sick, or Scarred) that persists until you rest for a full day.
+ MISS: The quicksilver takes more than expected. Your work advances, but the GM names what is lost from you - something you had not yet identified as precious.
+
+6) Rubedo (Risk +INT)
+When you seal the vessel and attempt to create the Philosopher's Stone, roll+INT plus your current Work measures (nigredo=0, albedo=1, rubedo=2).
+ WIN: The Stone forms. It returns everything the quicksilver took from you - every loss named in The Poison Pays is restored. You may also restore one thing for another person.
+ HIT: Same as WIN, but the Stone claims a future price: name something precious to you that it will take when next you use its power.
+ MISS: The attempt fails catastrophically. Your work regresses one measure and you take Harm 2 from the blast.
+

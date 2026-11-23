@@ -1,0 +1,41 @@
+[I] Baroque Punk / Mercenary Deserter | Heart: 3
+Signature: Looks(Ragged) Background(Military) Drive(Revenge) Weapon(Heavy) Armour(Standard) Kit(Survival)
+
+A battle-hardened veteran who fled a ruined siege after their company was betrayed and slaughtered, wearing a slain officer's coat and relying on cold military discipline to survive. They maintain parade-ground authority while scavenging corpses for gear, haunted by the mud and black powder of trench warfare. Their stolen rank grants them command but marks them as a traitor; every order they give risks exposure to provost marshals hunting deserters across the war-torn Renaissance.
+
+1) Trench-Fighter's Volley (Combat +DEX)
+When you fire your arquebus or crossbow from cover into enemy ranks, roll+DEX.
+ WIN: Your shot tears through armour and strikes true. Deal Harm 3 to the target; nearby enemies falter and break formation, giving your allies a clear opening to press forward.
+ HIT: You hit your mark but powder smoke fills the air. Deal Harm 2 to the target; choose one - the blast deafens you for the rest of the fight, or the noise draws distant patrols toward your position.
+ MISS: The mechanism fouls and misfires with a sputter of sparks. Your weapon is ruined until repaired; enemies close in on your exposed position.
+
+2) Officer's Demeanor (Social +CHA)
+When you use your stolen officer's coat and parade-ground voice to command soldiers or guards, roll+CHA.
+ WIN: They snap to attention and obey without question. You gain passage through their lines, access to military supplies, or their cooperation in whatever scheme you propose.
+ HIT: They comply but suspicion lingers. A sharp-eyed sergeant demands to see your commission papers; you must produce convincing forgeries or spend the scene maintaining the ruse under scrutiny.
+ MISS: Someone recognises the coat as belonging to a dead officer. You are arrested on the spot for desertion and murder, dragged before a provost marshal.
+
+3) Battlefield Assessment (Exploration +WIS)
+When you survey terrain to identify tactical advantages or enemy weaknesses, roll+WIS.
+ WIN: You read the field like a veteran commander. Ask the GM two questions from this list: Where is the ideal choke point for an ambush? What hidden flaw exists in their defences? Which enemy unit poses the greatest threat and how can they be isolated?
+ HIT: Ask one question from the list above.
+ MISS: You misread the terrain entirely. Your party walks directly into a hidden sniper's line of sight or triggers a concealed trap; deal Harm 1 to each ally caught in the open.
+
+4) Field Fortification (Crafting +INT)
+When you use trenching spades, timber, and scrap iron to fortify a position, roll+INT.
+ WIN: You establish a formidable defensive line. Allies fighting behind your fortifications take one less Harm from ranged attacks; the position holds firm against assault.
+ HIT: The barricade is built but materials are sparse. Choose one - it has a blind spot requiring constant guarding, or constructing it made enough noise to alert nearby scouts to your location.
+ MISS: The hasty barricade collapses under enemy pressure at the worst moment. Allies behind it take Harm 2 from falling debris and are exposed to direct fire.
+
+5) Wall of Steel (Combat +STR)
+When you plant your halberd or heavy sword to hold a narrow passage against charging foes, roll+STR.
+ WIN: You hold the line against all odds. Deal Harm 3 to the lead attacker; the charge breaks completely and enemies retreat from the choke point.
+ HIT: You stop the charge but the impact tests your endurance. Deal Harm 2 to the attackers; choose one - you take Harm 1 from the force of their blow, or your weapon becomes wedged in an enemy's shield.
+ MISS: The enemy charge breaks through your guard. You are trampled and take Harm 3; allies behind you are exposed to the full assault.
+
+6) Execution of the Betrayer (Risk +CON)
+When you target a commander or noble who betrayed your company in past battles, roll+CON.
+ WIN: Your cold vengeance guides your strike perfectly. Deal Harm 4 to the target; their elite guards panic and scatter, leaving the body unguarded for all to see.
+ HIT: You inflict a grievous wound but their personal guard closes in. Deal Harm 3 to the target; choose one - you take Harm 2 from the guards' counterattack, or your main weapon shatters on impact.
+ MISS: Your drive for revenge blinds you to an obvious trap. The target's forces surround and capture you alive; they will execute you publicly as a traitor.
+

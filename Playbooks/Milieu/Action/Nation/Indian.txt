@@ -1,0 +1,41 @@
+[II] Action / Indian | Heart: 2
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+You are a master of systems - technological, linguistic, and bureaucratic. You can hack a mainframe with a tin can and a prayer, talk your way past any border guard, and make a mobile network from string and hope. Nothing is impossible; it is just a question of finding the right bribe or workaround. Your solutions work perfectly until they do not, and you know this better than anyone else in the room.
+
+1) Jugaad Engineering (Crafting +INT)
+When you repair, hack, or build something from scavenged parts - a jammer, keypad override, or listening device - roll+INT.
+ WIN: Your creation works perfectly. Choose 2: it is undetectable, reusable, lasts the scene, or gives you an advantage.
+ HIT: It works but is fragile. Choose 1: it is temporary, requires your proximity, or makes noise.
+ MISS: It fails catastrophically. Harm 1 to yourself and one ally from sparks, smoke, or shrapnel.
+
+2) Polyglot (Social +CHA)
+When you switch between languages, dialects, and accents to charm, confuse, or command - roll+CHA.
+ WIN: You connect with them. Choose 2: they trust you, reveal information, provide access, or are too confused to act.
+ HIT: They respond but notice a slip. Choose 1: wrong word betrays origin, or they suspect your story.
+ MISS: You offend them deeply. They call for guards or cut off all communication with you and your team.
+
+3) Tech Support (Performance +WIS)
+When you offer to help with a technical problem to gain access, reset passwords, or install backdoors - roll+WIS.
+ WIN: They let you in completely. Choose 2: install backdoor, copy data, disable security, leave no trace.
+ HIT: They let you in but watch closely. Choose 1: only one task allowed, or you leave a digital trail.
+ MISS: They do not trust your expertise. Security is doubled and all your access attempts are logged for review.
+
+4) Data Mining (Exploration +INT)
+When you scrape, search, and correlate data from public or private sources to find a hidden pattern - roll+INT.
+ WIN: You find the connection. Gain 2 Clues about their operations and one advantage in dealing with them.
+ HIT: You find something useful but incomplete. Gain 1 Clue, but they notice your research activity.
+ MISS: The data is deliberately corrupted or false. You waste time and gain a wrong impression of their plans.
+
+5) Network Weaving (Narrative +CHA)
+When you call in favours from your diaspora - cousins, colleagues, contacts across borders - roll+CHA.
+ WIN: They deliver exactly what you need. Choose 2: provide intel, shelter, transport, or ask nothing back.
+ HIT: They help but require payment later. Choose 1: future favour owed, old ties reminded, or small fee demanded.
+ MISS: Your network is compromised. The contact has been burned and your identity is exposed to their enemies.
+
+6) The Great Escape (Risk +WIS)
+When you organise a mass exit of hostages, allies, or yourself through routes, bribes, and diversions - roll+WIS.
+ WIN: Everyone gets out safely. Choose 2: no casualties, no pursuers, no trace left, gain a safehouse location.
+ HIT: Everyone escapes but at a cost. Choose 1: lose a resource, leave a trail behind, or one person is hurt (Harm 2).
+ MISS: The escape route is a trap. Pursuers catch up and Harm 2 to the slowest member of your group.
+

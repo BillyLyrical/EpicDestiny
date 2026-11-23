@@ -1,0 +1,41 @@
+[II] Action / Russian | Heart: 4
+Signature: Looks(Ragged) Background(Military) Drive(Survival) Weapon(Light) Armour(Standard) Kit(Survival)
+
+You have survived Siberia, the gulags, and your own government. Cynical to the bone yet fiercely loyal, you measure all suffering against what you endured in the camps - and find most of it trivial. You carry a flask of vodka that is never quite strong enough, speak with brutal honesty that offends everyone, and possess the unshakeable conviction that you will outlast everything, including your own body. Your grand claims about having seen it all regularly collide with petty disappointments: watered drink, broken cigarettes, fools who do not understand fatalism when explained to them.
+
+1) Siberian Endurance (Recovery +CON)
+When you shrug off cold, hunger, or injury because you have survived worse in the camps, roll+CON.
+ WIN: Clear one wound or negative consequence entirely. The GM must acknowledge your resilience as established fact for the rest of the scene.
+ HIT: Push through but choose: take Harm 1, or become slowed and vulnerable to the next attack against you.
+ MISS: Your body gives out. Take Harm 2 and fall down until someone helps you up.
+
+2) "Na Zdorovie" (Social +CHA)
+When you offer a drink to bond with someone, loosen their tongue, or show goodwill, roll+CHA.
+ WIN: They trust you completely. Choose two: they reveal information, provide access, become your ally for the scene, or pass out peacefully.
+ HIT: They drink but stay wary. Choose one option above.
+ MISS: They refuse or insult your vodka. They become hostile and alert others to watch you carefully.
+
+3) The Russian Method (Social +WIS)
+When you interrogate someone using direct physical persuasion and unflinching threats of worse, roll+WIS.
+ WIN: They break completely, tell everything, and beg for mercy. You gain a Clue about their superiors or plans.
+ HIT: They give you something but hold back. Choose one: partial truth, name of contact, or location.
+ MISS: They defy you or are already dead. Take Harm 1 from their resistance.
+
+4) Gulag Grit (Combat +STR)
+When you fight with the rage of someone beaten, starved, and imprisoned who has nothing left to lose, roll+STR.
+ WIN: Devastating assault. Choose two: deal Harm 3, terrify enemies into hesitation, break their weapons, or ignore incoming Harm this turn.
+ HIT: Your rage overwhelms you. Choose one option above but also take Harm 1 from overexertion.
+ MISS: Rage blinds you. The enemy strikes first for Harm 2 and you are off-balance.
+
+5) The Long Winter (Exploration +WIS)
+When you lead your team through extreme conditions - arctic cold, desert heat, or urban ruin - roll+WIS.
+ WIN: You bring them through intact. Choose two: arrive rested, find resources, avoid enemy contact, gain a local ally's gratitude.
+ HIT: They survive but at cost. Choose one option above plus take Harm 1 from exposure.
+ MISS: The elements defeat you. Your team takes Harm 2 and you lose your way or supplies.
+
+6) "Until the End" (Combat +CON)
+When you plant your feet, raise your glass or gun, and declare this is where you stand and fall, roll+CON.
+ WIN: You stand unbroken. Choose two: neutralize all immediate enemies, achieve your objective, take no casualties among allies, inspire them to fight past exhaustion.
+ HIT: You stand but at terrible cost. Choose one option above plus take Harm 3 or lose a key ally.
+ MISS: Your line breaks. If you die here, the GM describes how you are remembered - as legend who never broke, or ghost haunting the steppe forever.
+

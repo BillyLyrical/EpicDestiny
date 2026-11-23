@@ -1,0 +1,38 @@
+[I] The Hermit | Heart: 2
+Signature: Looks(Ragged) Background(Outsider) Drive(Curiosity) Weapon(Light) Armour(None) Kit(Scholarly)
+
+The solitary wanderer who has retreated from the noise of the world to find a truth that only silence can teach. You carry a lantern into the darkest places, not to illuminate the world but to find what hides in your own shadow. Others follow you uninvited; you guide them reluctantly, envying those who have never seen the darkness you have seen. Your wisdom comes at a price - every truth revealed costs something, and your light attracts attention from deep places that prefer to remain unseen.
+
+1) Holding the Lamp (Exploration +WIS)
+When you illuminate a dark or hidden place with your lantern, roll+WIS.
+ WIN: The darkness yields; choose 2: see everything clearly, sense what was hidden nearby, light repels lesser threats.
+ HIT: You see partially; choose 1: something sees you too, the light reveals something unwanted, illumination is temporary.
+ MISS: The light attracts something from deep places that now moves toward you.
+
+2) Step into Shadows (Stealth)
+When you need to move unseen, you can step into shadows and become invisible for up to one minute. You cannot attack while invisible, and bright light ends the effect early. You may use this once per scene without rolling.
+
+3) Solitary Study (Narrative +INT)
+When you examine a problem or artifact in focused isolation, roll+INT.
+ WIN: You understand it; choose 2: know its origin, know its function, know its weakness.
+ HIT: Partial understanding; choose 1: takes time you do not have, incomplete knowledge, object reacts to your attention.
+ MISS: What you study studies you back and now knows about you too.
+
+4) Pathfinding (Exploration +WIS)
+When you guide others through dangerous or unknown terrain, roll+WIS.
+ WIN: You find the way; choose 2: route is safe, discover shortcut, identify landmarks others miss.
+ HIT: Way but imperfect; choose 1: longer route, passes near danger, must leave markers behind.
+ MISS: You lead them astray to exactly the danger you were trying to avoid.
+
+5) Beacon in the Dark (Social +CHA)
+When you offer guidance to someone who has lost their way, roll+CHA.
+ WIN: They find their path; choose 2: changed for better, become your student, share their own wisdom with you.
+ HIT: Partial clarity; choose 1: follow but resent it, guidance incomplete, depend on you now.
+ MISS: Your guidance leads them deeper into darkness and they blame you for it.
+
+6) The Hollow Light (Risk +CON)
+When you burn your own life force to illuminate a truth that should remain hidden, roll+CON.
+ WIN: Truth revealed; choose 2: understand deepest secret, truth empowers you, can share it with others safely.
+ HIT: Partial truth; choose 1: take Harm 2, changes how others see you, creates more questions than answers.
+ MISS: The light burns you instead and the truth remains hidden forever.
+

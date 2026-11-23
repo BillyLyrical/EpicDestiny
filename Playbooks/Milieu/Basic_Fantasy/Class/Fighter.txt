@@ -1,0 +1,41 @@
+[I] Basic Fantasy / Fighter | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Dominance) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+A raw, athletic powerhouse who solves dungeon problems with sheer physical force. Where others pick locks or cast spells, the Fighter bends iron bars, smashes through stone doors, and stands between their companions and whatever lurks in the dark. Their strength is both gift and curse - it opens every path but also draws every enemy's attention, and their habit of meeting obstacles head-on often creates new complications even as it solves old ones.
+
+1) Cleaving Strike (COMBAT +STR)
+When you swing a heavy weapon with full force into a crowd of foes, roll+STR.
+ WIN: You deal Harm 3 to your main target and knock back all adjacent enemies one space.
+ HIT: You deal Harm 2 but choose one: your weapon wedges in stone, you overextend and expose yourself to a counter-attack, or you collide with an ally dealing them Harm 1.
+ MISS: Your swing misses entirely; the nearest enemy strikes first, dealing you Harm 2.
+
+2) Bend Bars & Lift Gates (EXPLORATION +STR)
+When you force open jammed portcullises, heavy stone doors, or iron bars through sheer muscle, roll+STR.
+ WIN: You force the passage open effortlessly and hold it steady for your companions to pass.
+ HIT: You force it open but choose one: it makes a loud crashing noise alerting nearby monsters, you strain a muscle and take Harm 1, or you smash key gear doing so.
+ MISS: The obstacle resists and crushes your equipment; abandon your attempt or risk being pinned.
+
+3) Dungeon Vault (RISK +DEX)
+When you leap across chasms, vault over pit traps, or scramble up crumbling rubble under pressure, roll+DEX.
+ WIN: You cross cleanly and land in a ready stance, weapon drawn.
+ HIT: You make it across but choose one: you lose your grip on a held item, take Harm 1 from the rough landing, or land exposed to enemies.
+ MISS: You miss your footing and fall; take Harm 2 and drop whatever you were carrying.
+
+4) Flex & Menace (SOCIAL +CHA)
+When you use pure physical presence and brute size to intimidate someone, roll+CHA.
+ WIN: They back down immediately, yielding to your demand or fleeing the area.
+ HIT: They submit but choose one: they harbour bitter resentment that will surface later, they comply with a sneaky delay, or they secretly signal for backup while nodding agreement.
+ MISS: They laugh at your display and strike you; take Harm 1 from their blow.
+
+5) Shrug It Off (RECOVERY)
+When you have taken Harm this scene and grit your teeth to push through the pain, choose one trade-off:
+ - Rest briefly; enemies focus on you.
+ - Ignore injuries for one action; then take Harm 1.
+ - Shove a threat aside with your body; deal them Harm 2, take Harm 1.
+
+6) Threat Assessment (EXPLORATION +WIS)
+When you size up a dungeon room or monster for physical danger before engaging, roll+WIS.
+ WIN: Ask the GM two questions and gain a clear tactical advantage when acting on the answers: Which enemy is physically strongest? What structural weak point can be collapsed? Where is the safest retreat route? What weapon would counter this threat? How many enemies are hiding out of sight?
+ HIT: Ask one question, but taking time to observe leaves you spotted; an enemy gains the initiative.
+ MISS: You miscalculate the danger and charge into a trap or ambush; take Harm 2.
+

@@ -1,0 +1,41 @@
+[I] GrittyLow Fantasy / Pit Fighter | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Combat)
+
+Born in the pit and shaped by violence, you fight with fists, fury, and whatever's at hand. You read crowds like weather, soak up punishment that would fell others, and break chains - both literal and figurative. Every fight is spectacle and survival intertwined; you thrive on attention but know it vanishes when you fall.
+
+1) Dirty Blow (COMBAT +STR)
+When you strike with fists, elbows, knees, or any body part in close quarters, roll+STR.
+ WIN: Deal Harm 2 and choose one: stun them briefly so they lose their next action, break their weapon or guard, stagger them back into something solid.
+ HIT: Deal Harm 1 and choose one: your knuckles split open (Harm 1 to yourself), they grab you mid-strike, the blow draws unwanted attention from others nearby.
+ MISS: Your strike goes wide or they catch your fist; you're exposed and take Harm 2 from their counter-attack.
+
+2) Improvise Weapon (COMBAT +DEX)
+When you grab whatever's at hand - chair, bottle, chain, rock - and use it as a weapon, roll+DEX.
+ WIN: Deal Harm 2 with the improvised weapon; choose one: it stuns them momentarily, reaches further than expected, or you keep it for later use.
+ HIT: Deal Harm 1 but choose one: the weapon breaks after this swing, it's unwieldy and slows your next attack, the crowd reacts loudly (cheers or boos).
+ MISS: The weapon fails - breaks, slips from your grip, or backfires; you take Harm 1 and are exposed to their response.
+
+3) Read the Crowd (EXPLORATION +WIS)
+When you gauge a crowd's mood, bloodlust, or loyalties before or during a fight, roll+WIS.
+ WIN: You know exactly what they want; choose two: predict their next reaction, identify who controls them, spot a sympathetic face among them, know what would make them turn against your enemy.
+ HIT: You get a partial read - choose one: you're wrong about one thing, the mood is shifting fast and may change again, someone in the crowd recognizes you from before.
+ MISS: The crowd is not what you expected; they turn on you or are under someone else's control entirely.
+
+4) Soak It Up (RISK +CON)
+When you take a hit and keep fighting, absorbing punishment that would fell others, roll+CON.
+ WIN: You shrug it off completely; the crowd notices your resilience and this gives you leverage with them later in the scene.
+ HIT: You stay standing but choose one: you're staggering (your next DEX move is harder), you're bleeding badly (Harm 1 ongoing), or the wound draws gasps from onlookers.
+ MISS: The hit is too much; you stagger, fall, or lose consciousness momentarily and take Harm 2.
+
+5) Chain Breaker (THEMATIC +STR)
+When you attempt to break physical restraints - chains, ropes, handcuffs, or a grapple - roll+STR.
+ WIN: You snap free and choose one: do it silently, break explosively stunning anyone holding you, or free an adjacent ally too.
+ HIT: You break free but choose one: the effort exhausts you (you're winded for the rest of the scene), you're exposed in your position, or the restraint damaged you (Harm 1).
+ MISS: The restraint holds; you've exhausted yourself and take Harm 1 from the strain.
+
+6) Pit Taunt (SOCIAL +CHA)
+When you taunt, mock, or provoke an opponent to draw their anger and make them fight sloppy, roll+CHA.
+ WIN: They take the bait; choose two: they attack recklessly and leave themselves open, the crowd cheers your boldness giving you momentum, they reveal their fighting style, you learn their weakness through their reaction.
+ HIT: They take the bait but choose one: their recklessness is dangerous (they deal extra damage too), you've made a real enemy who remembers this, or an ally is disturbed by your methods.
+ MISS: They don't bite, or they're better at this than you are; they taunt you back and gain confidence against you.
+

@@ -1,0 +1,38 @@
+[I] The Sentinel | Heart: 3
+Signature: Looks(Ragged) Background(Military) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+Wounded, weary, but entirely unyielding, you carry the physical and psychological scars of past campaigns. You stand guard at the final threshold where paranoia and steadfast protection blur into a single survival instinct, drawing strength from the very trauma that should have broken you. Your vigilance is both gift and curse - it saves lives but costs you sleep, trust, and peace.
+
+1) Checking the Locks (Exploration +INT)
+When you carefully inspect a space for hidden dangers or vulnerabilities, roll+INT.
+ WIN: You find everything; choose 2: detect traps, find escape routes, identify threats.
+ HIT: You find some things; choose 1: miss something subtle, attract unwanted attention, be delayed by thoroughness.
+ MISS: The danger finds you first; take Harm 1 and the GM reveals one immediate threat.
+
+2) Scars Remember (Recovery +CON)
+When you draw on past trauma to push through current pain or exhaustion, roll+CON.
+ WIN: You overcome; choose 2: ignore present pain, gain renewed endurance, inspire nearby allies to press on.
+ HIT: You partially overcome; choose 1: the old trauma resurfaces vividly, you are weakened after this effort, a specific memory haunts your focus.
+ MISS: The trauma overwhelms you; take Harm 1 and freeze as memories grip you completely.
+
+3) Constant Vigilance (Risk +WIS)
+When you maintain an unbroken watch despite exhaustion or mounting pressure, roll+WIS.
+ WIN: You spot the threat early; choose 2: gain warning time for others, prepare defences in advance, learn something about enemy plans.
+ HIT: You spot part of the threat; choose 1: you are exhausted after this effort, you misjudge its scale or nature, you are too late to stop it entirely.
+ MISS: The threat strikes unawares; take Harm 2 and everyone nearby is caught completely off guard.
+
+4) Second Wind (Combat +STR)
+When you find unexpected reserves of strength in a moment of crisis, roll+STR.
+ WIN: You rally powerfully; choose 2: regain your footing firmly, inspire allies to press their attack, turn the immediate tactical tide.
+ HIT: You partially rally; choose 1: you are exhausted afterward, the rally lasts only briefly, you take Harm 1 from overexertion.
+ MISS: Your strength fails at the worst moment; take Harm 2 and drop whatever you hold or grip.
+
+5) Gritted Teeth (Thematic +DEX) [SHADOW]
+When you push through injury with pure stubbornness, ignoring your body's warning signs, roll+DEX.
+ WIN: You endure and achieve your goal; choose 2: complete the task despite wounds, demoralise enemies watching you struggle on, prove your mettle to doubting allies.
+ HIT: You endure but at cost; choose 1: the injury worsens (Harm 1), you are weakened for what comes next, a specific old wound aches and distracts you.
+ MISS: Your body gives out; take Harm 2 and collapse or freeze as pain overwhelms your resolve.
+
+6) Iron Paranoia (Narrative)
+When you assume the worst and prepare for a specific disaster, declare what you fear will happen and how you are guarding against it. If that disaster strikes, your preparations neutralise its worst effects and you gain a Clue about who or what caused it. If something else happens instead, your paranoia alienates one ally who calls out your unfounded fears, and everyone is caught off guard by the actual event.
+

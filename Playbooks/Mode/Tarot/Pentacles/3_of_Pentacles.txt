@@ -1,0 +1,41 @@
+[II] The Artisan | Heart: 3
+Signature: Looks(Polished) Background(Trade) Drive(Ambition) Weapon(Improvised) Armour(Light) Kit(Technical)
+
+The sacred geometry of skilled hands working in concert. You transform raw material into enduring monuments through disciplined collaboration, though the Shadow reveals the Perfectionist who paralyses progress and the Plagiarist who steals others' craft as their own. Your tool-belt crosses your chest; blueprint tattoos mark your forearms.
+
+1) Draft The Blueprint (Crafting +INT)
+When you design a plan or structure before construction begins, roll+INT.
+ WIN: The plan is flawless; choose 2: it reveals hidden efficiencies, it foresees a problem, it inspires the team to excel beyond expectation.
+ HIT: The plan holds with caveats; choose 1: it requires more resources than available, it misses one critical detail, it assumes ideal conditions that may not hold.
+ MISS: The plan contains a fatal flaw exposed during construction; the structure buckles and everyone nearby takes Harm 2 as debris falls.
+
+2) Check The Masonry (Exploration +WIS)
+When you inspect existing work to assess its quality or integrity, roll+WIS.
+ WIN: You see everything; choose 2: you know its true structural condition, you find hidden work or modifications, you identify who built it and their skill level.
+ HIT: You see the surface truth; choose 1: you perceive its strength, you detect its weakness, you estimate its age and wear.
+ MISS: What you discover is far worse than expected; a critical support has already failed and the structure groans ominously as everyone nearby takes Harm 1.
+
+3) Skillful Hand (Combat +DEX)
+When you use a crafted tool or weapon with expert precision in conflict, roll+DEX.
+ WIN: Your skill is devastating; choose 2: you disable the target's weapon or equipment, you create an opening for allies to exploit, you preserve your own tool intact for further use.
+ HIT: Your skill shows but costs you; choose 1: your tool is damaged and less effective now, you are exposed to a counter-attack, the target adapts and learns from your technique.
+ MISS: Your tool fails at the worst moment; it shatters or jams and you take Harm 2 from the backlash or enemy strike.
+
+4) Collaborative Effort (Social +CHA)
+When you rally a group to contribute their skills to a shared project, roll+CHA.
+ WIN: Everyone commits fully; choose 2: the work accelerates dramatically, bonds between participants strengthen permanently, a hidden talent emerges from an unlikely contributor.
+ HIT: Some are hesitant; choose 1: one person holds back their best effort, disputes arise over methods or credit, you must compromise on quality to maintain unity.
+ MISS: The collaboration fractures; someone sabotages the work out of envy and the group turns on each other, all taking Harm 1 from the resulting scuffle.
+
+5) Price Of Perfection (Risk +CON) [SHADOW]
+When you push yourself beyond your limits to achieve mastery in a critical moment, roll+CON.
+ WIN: You succeed brilliantly but the effort leaves a lasting mark; take -1 ongoing until you rest and recover fully from the strain.
+ HIT: You achieve your goal at great cost; choose 1: you suffer Harm 3 from overexertion, you alienate an ally or patron who sees your obsession, you sacrifice something precious to fuel the effort.
+ MISS: Your ambition consumes you; you are left broken and cursed by your own standards, taking Harm 4 and unable to attempt this again until the curse is lifted.
+
+6) Living Craft (Thematic +CHA)
+When you breathe life into something you have created through focused will and ritual, roll+CHA.
+ WIN: The creation serves you faithfully, embodying the purpose you intended with its own quiet intelligence and loyalty.
+ HIT: The creation is alive but flawed; choose 1: it has a will of its own that may conflict with yours, it is incomplete or unstable in one aspect, it requires constant attention to maintain.
+ MISS: The creation turns against you or draws the attention of something malevolent nearby; it takes Harm 2 as the entity strikes at your failed work and you alike.
+

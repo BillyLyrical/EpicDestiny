@@ -1,0 +1,38 @@
+[III] Pulp / Criminal Mastermind | Heart: 3
+Signature: Looks(Eccentric, Polished) Background(Underworld) Drive(Ambition) Weapon(Exotic) Armour(Light) Mobility(Vehicle) Kit(Subterfuge)
+
+A theatrical schemer who pulls off outrageous crimes through intricate heist plans, loyal-ish minions, and rehearsed monologues rather than brute force. Grandiose in ambition yet perpetually undone by petty failures - dead batteries, misunderstood hand signals, ziplines that jam at the worst moment. Their ego refuses to acknowledge defeat even as elaborate schemes collapse into farce.
+
+1) Caper Logistics (Narrative +WIS)
+When you call on your criminal network to procure specialised gear, custom vehicles, or forged permits for an upcoming scheme, roll+WIS.
+ WIN: The gear arrives precisely when needed. Choose 2: it functions with flawless precision; it is completely untraceable; it comes accompanied by trained specialists loyal to you.
+ HIT: You obtain the gear but choose 1: it costs double your budget; it has a volatile quirk that may fail at a critical moment; the supplier tips off a rival criminal organisation.
+ MISS: The supplier sells you out. Law enforcement intercepts the delivery and now know your location. Take Harm 1 from the ensuing firefight or flee, leaving the gear behind.
+
+2) Elaborate Trap (Risk +INT)
+When you lure an enemy into a pre-built death trap or holding cell of your own design, roll+INT.
+ WIN: The mechanism snaps shut perfectly, rendering the target helpless. You gain a Clue about their organisation from their equipment and communications devices.
+ HIT: The trap catches them but choose 1: they find a temporary blind spot inside; the mechanism begins to strain and will fail soon; you must stay nearby to operate the controls manually.
+ MISS: They bypass the mechanism entirely and turn it against you. Take Harm 2 from your own trap or spend a Clue to escape unharmed but exposed.
+
+3) Grand Larceny (Social +CHA)
+When you execute the final stage of a multi-part heist to seize a priceless relic, vault contents, or high-value target, roll+CHA.
+ WIN: You pull off the crime flawlessly. Choose 2: you secure the entire haul; no alarms are raised for an hour; the blame is pinned on a rival criminal organisation.
+ HIT: You get the prize but choose 1: you must leave half the loot behind; an alarm trips during your exit, drawing pursuit; a high-speed chase ensues immediately with armed interceptors.
+ MISS: The vault door locks you inside with the loot as authorities arrive outside. Take Harm 1 from their initial barrage or surrender the haul to escape.
+
+4) Syndicate Orchestration (Narrative)
+When you direct multiple crime syndicates, sleeper cells, or heist teams across a region simultaneously, accept one consequence: a key squad goes rogue and pursues their own agenda; foreign agencies become involved and escalate the situation; you must abandon one secondary objective entirely. In exchange, gain a Clue about enemy movements from your multiple sources and call on any one syndicate for immediate assistance this scene.
+
+5) Captive Stage Monologue (Performance +CHA)
+When you gloat to trapped heroes or rivals while explaining your grand master plan, roll+CHA.
+ WIN: They are completely demoralised and transfixed by your performance. You gain a Clue from their reactions and they reveal one hidden secret under the psychological pressure.
+ HIT: You hold them spellbound but choose 1: a sharp captive secretly works at their bonds; a backup alarm is tripped during your speech; you let slip a critical vulnerability in your plan that they now know.
+ MISS: They turn your monologue against you, mocking your scheme and breaking free through the distraction. Take Harm 1 from their counterattack or flee to regroup.
+
+6) Phantom Exit (Stealth +DEX)
+When you vanish from an enclosed, fully surrounded facility using pre-planted escape apparatus, roll+DEX.
+ WIN: You disappear into thin air, leaving zero trace behind. Your pursuers find only empty corridors and your mocking calling card.
+ HIT: You escape but choose 1: a minion misunderstands your signal and triggers the wrong mechanism; you drop an irreplaceable piece of plunder in your haste; your getaway vehicle stalls at the rooftop edge.
+ MISS: The escape hatch fails or explodes prematurely, pinning you in place. Take Harm 2 from debris and smoke inhalation while pursuers close in.
+

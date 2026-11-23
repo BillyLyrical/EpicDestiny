@@ -1,0 +1,41 @@
+[II] Pulp / Academic | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Scholarly)
+
+A brilliant university scholar and field researcher who translates forgotten languages, unearths mythical antiquities, and uses academic intellect to outsmart 1930s cults and warlords. Tweed-clad and ink-stained, they carry the weight of ancient knowledge in a cluttered leather satchel while swinging heavy tomes at armed mercenaries. Their mind is their greatest weapon and most fragile point - brilliant insights come at physical cost, and intellectual arrogance invites disaster from traps, taboos, and collapsing temples.
+
+1) Decipher Inscriptions (Exploration +INT)
+When you examine ancient runes, obscure manuscripts, or coded architectural glyphs, roll+INT.
+ WIN: You translate the text completely and gain a Clue about its deeper significance.
+ HIT: You grasp the core message but choose one: it omits a crucial warning, takes hours of tedious work, or triggers a minor ward that alerts nearby watchers.
+ MISS: You misread a critical glyph and draw a disastrously wrong conclusion; you take Harm 1 from the resulting mistake.
+
+2) Applied Theory (Risk +WIS)
+When you use scientific principles or historical precedents to bypass a physical obstacle or mechanical mechanism, roll+WIS.
+ WIN: You disable the mechanism cleanly and gain a Clue about its design origin.
+ HIT: You bypass the obstacle but choose one: it jams permanently shut, your tools break, or a loud alarm echoes through the structure.
+ MISS: Your calculation is flawed; the trap triggers or structure collapses and you take Harm 2.
+
+3) Academic Prestige (Social +CHA)
+When you cite scholarly credentials to negotiate with university boards, collectors, or foreign dignitaries, roll+CHA.
+ WIN: They grant your request completely and provide a Clue about their own interests.
+ HIT: They comply but demand a concession; choose one: share credit for discoveries, pay a steep bribe, or accept an unwanted supervisor on your expedition.
+ MISS: They dismiss you as an ivory-tower fraud, revoke your permits, and report you to local authorities.
+
+4) Field Archaeology (Crafting +INT)
+When you excavate a site or restore a broken relic under field conditions, roll+INT.
+ WIN: You extract the object perfectly and gain a Clue about its hidden value or mechanism.
+ HIT: You recover the object but choose one: it is fragile and risks shattering, the process damages surrounding structure, or local scavengers notice your work.
+ MISS: The relic crumbles to dust or triggers an ancient collapse; you take Harm 1 from falling debris.
+
+5) Enduring Lecture (Recovery +CON)
+When you push through exhaustion, poison, or injury by focusing on academic obsession, roll+CON.
+ WIN: You ignore the affliction's effects for the scene and recover 1 Heart.
+ HIT: You keep going but choose one: take Harm 1 when the scene ends, suffer a lingering tremor in your hands, or drop a piece of equipment.
+ MISS: Your body gives out; you collapse unconscious and take Harm 2 from the strain.
+
+6) Improvisational Defense (Combat +DEX)
+When you fight off attackers using heavy books, surveying equipment, or museum props, roll+DEX.
+ WIN: You deal Harm 2 to your foe and knock them back into an obstacle.
+ HIT: You deal Harm 1 but choose one: your improvised weapon shatters, you stumble backward, or dust blinds you momentarily.
+ MISS: Your swing misses completely; the attacker strikes you for Harm 2.
+

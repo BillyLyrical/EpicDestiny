@@ -1,0 +1,39 @@
+[II] Pulp / Folk Singer | Heart: 2
+Caster: Level I: Illusion (Sonic), Eldritch (Necromancy)
+Signature: Looks(Ragged) Background(Outsider) Drive(Rebellion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Influence, Esoteric)
+
+A rambling, dust-caked balladeer carrying a beaten acoustic guitar. Half political agitator channeling the working class's rage, half haunted drifter who traded something at a midnight crossroads for eerie foresight. You sing truth to power through rousing union hymns and expose tyrants' cowardice before their own guards. Your mournful laments heal broken spirits while your brass slide creates deafening sonic attacks that shatter weapons and bones alike. But every song carries a price. You are both comfort and curse wrapped in threadbare flannel.
+
+1) Union Hymn (Social +CHA)
+When you strike up a rousing song of solidarity to stir workers, locals, or oppressed masses, roll+CHA.
+ WIN: You ignite their spirits. They refuse unjust orders, grant your party shelter and supplies, and form a protective barrier around you.
+ HIT: The song moves them but authority notices. Choose one: local law arrives to break up the gathering, an informant marks your face for later trouble, or the crowd demands immediate action before you are ready.
+ MISS: Your song strikes a nerve and incites a hostile riot against innocent bystanders. Take Harm 1 from the chaos as you try to restore order.
+
+2) Crossroads Vision (Exploration +WIS)
+When you pluck a haunting chord or stare into a campfire to divine coming danger, roll+WIS.
+ WIN: The veil parts completely. Ask one question: What danger approaches? Who here harbours betrayal? What hidden price must be paid? You receive a clear answer and gain a Clue.
+ HIT: You catch a glimpse but it haunts your mind. Choose one: your next attempt to notice something fails unless you spend a Clue first, suffer a brief blind trance lasting until the scene ends, or the vision reveals your own impending harm.
+ MISS: Dark spirits feed you a terrifying falsehood that seems utterly real. Act on it and face Harm 2 from the resulting mistake.
+
+3) Dust Bowl Lament (Recovery +CON)
+When you sit by a fire and play a mournful tune to soothe your party's physical and mental weariness, roll+CON.
+ WIN: The music heals broken spirits. All allies clear one fear or debuff and choose one: recover from one level of Harm or gain renewed energy for tomorrow's first task.
+ HIT: The song comforts them but draws the night's gloom to you. Choose one: absorb a nightmare meant for an ally, taking Harm 1 yourself, or the sound attracts roaming threats within earshot.
+ MISS: The bleak melody drags everyone into heavy despair. All allies take Harm 1 from exhaustion and hopelessness as they lose heart.
+
+4) Devil's Slide (Combat +DEX)
+When you drag a brass slide across your steel strings, emitting a deafening unnatural sonic screech at enemies, roll+DEX.
+ WIN: The otherworldly pitch disorients targets. Deal Harm 2 to all within earshot and choose one: shatter nearby glass and light sources, force foes to drop their weapons, or drive targets stumbling backward.
+ HIT: Deal Harm 1 to all within earshot but the unholy pitch strains your instrument. Choose one: take Harm 1 from a snapping string whipping you, lose your balance and fall prone, or deafen yourself until the scene ends.
+ MISS: The string snaps violently and the tune fails. You take Harm 1 from the recoil and enemies close in for swift strikes.
+
+5) Ballad of the Dead (Narrative +INT)
+When you play a melody at a gravesite, murder scene, or ruins to speak with lingering spirits, roll+INT.
+ WIN: The dead sing back clearly. Ask one question about their death or what they witnessed and receive an accurate answer plus a Clue about where evidence or treasure lies hidden.
+ HIT: The spirit speaks but demands a toll. Choose one: reveal a personal secret to the party, make a promise of vengeance you may not keep, or let the spirit linger in your dreams tonight.
+ MISS: You disturb a vengeful entity that attacks. Take Harm 2 and it follows you until banished or satisfied.
+
+6) This Machine Kills Despots (Thematic)
+When you perform your signature verse directly at a tyrant, mob boss, or corrupt baron who stands exposed before others, no roll is needed. Choose one effect: their guards hesitate and lower weapons, the surrounding crowd murmurs dissent and steps closer, or the tyrant visibly flinches and stammers in shame. If they retaliate immediately with violence rather than words, you take Harm 1 from their response.
+

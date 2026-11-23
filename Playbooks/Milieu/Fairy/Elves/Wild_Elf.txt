@@ -1,0 +1,42 @@
+[II] Fairy / Wild Elf | Heart: 3
+Caster: Primal I (Fauna)
+Signature: Looks(Ragged) Background(Rural) Drive(Rebellion) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A feral elf who has abandoned civilized grace to embrace the raw savagery of nature, hunting in packs and tapping into elemental rage. Bone-pierced ears, moss-matted hair, scarred skin, animal pelt cloak, clawed fingernails, vacant eyes. They hunt the unnatural, reclaim territory from civilization's encroachment, and prove worthiness through combat with larger predators.
+
+1) Primal Howl (Social +CHA)
+When you let out a blood-curdling scream to intimidate foes or rally allies, roll+CHA.
+ WIN: Enemies within earshot must retreat or suffer Harm 1 from shock. Allies gain an opening to strike first.
+ HIT: Choose one: enemies are shaken and hesitate, OR allies are rallied and press forward together.
+ MISS: Your howl attracts a larger predator that takes interest in all of you.
+
+2) Bone-Breaker's Rush (Combat +STR)
+When you charge a target with raw, unbridled strength, roll+STR.
+ WIN: Deal Harm 3 and knock the target prone. They cannot stand until their next turn.
+ HIT: Deal Harm 2. You are now engaged in melee with them.
+ MISS: You overextend; an enemy strikes you for Harm 1 as you stumble past your target.
+
+3) Feast on the Kill (Recovery +CON)
+When you consume raw meat from a fresh kill of Challenge Rank 1 or higher, roll+CON.
+ WIN: Recover 2 Heart. Your next melee attack deals Harm 3 instead of its normal amount.
+ HIT: Recover 1 Heart. Your stomach churns; take Harm 1 from indigestion later today.
+ MISS: The meat is tainted. Take Harm 2 and you cannot eat again until tomorrow.
+
+4) Blood-Scenting (Exploration +WIS)
+When you track a creature by scent through wild terrain, roll+WIS.
+ WIN: You pinpoint the target's exact location and current activity. You may follow without being detected for one hour.
+ HIT: You find the general area of the target but lose half a day following false trails.
+ MISS: The scent leads you into an ambush or trap set by something hungry.
+
+5) Untamed Fury (Combat +STR)
+When you enter a rage state in combat after charging an enemy, roll+STR.
+ WIN: For the next three exchanges, your melee attacks deal Harm 3 and ignore light armour. You cannot use DEX or INT moves during this time.
+ HIT: Same as WIN, but at the end you must make a CON roll or fall exhausted (cannot act for one turn).
+ MISS: Your rage consumes you; you attack the nearest creature regardless of alignment and take Harm 1 from your own exertion.
+
+6) Alpha's Dominance (Social +CHA)
+When you challenge a leader of another pack or group for authority, roll+CHA.
+ WIN: The opponent yields. Their followers now treat you as temporary leader for one scene. You may issue one command they must obey.
+ HIT: The opponent is intimidated but not defeated; they will negotiate terms to avoid further conflict.
+ MISS: Your challenge is seen as a threat; the entire group attacks you with coordinated tactics.
+

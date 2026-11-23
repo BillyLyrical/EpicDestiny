@@ -1,0 +1,40 @@
+[I] Metaphysical / Cynical Evil | Heart: 2
+Signature: Looks(Unassuming) Background(Outsider,Trade) Drive(Ambition) Weapon(Improvised,Light) Armour(None) Kit(Survival)
+
+A nihilist who destroys not from madness but from clarity - you see the world as a machine of suffering and consider yourself its only honest inhabitant. You do not destroy because you hate; you destroy because the world deserves it, because truth wounds more than any blade. Your words cut through pretense to expose worst selves, your philosophy strips hope from those who cling to it, and when you fight, nothing matters - not your life, not theirs, not the outcome. You are a prophet of ruin who believes mercy lies in annihilation, and your greatest fear is not death but being proven wrong: that somewhere beneath the suffering, meaning actually exists.
+
+1) Pointed Cruelty (Social +INT)
+When you say something true that will wound, cutting through pretense to expose someone's worst self, roll+INT.
+ WIN: They crumble. The GM describes how they break - fleeing, striking out in rage, or admitting what you said was true. You gain a Clue about their deepest fear.
+ HIT: They are wounded but not broken. Choose 1: they attack you in rage, they retreat with shattered pride, or they reveal something about themselves you did not know.
+ MISS: Your cruelty is turned back on you. They speak a truth about you that you did not want to hear. The GM describes it and you take Harm 1 from the shock.
+
+2) Cynic's Blade (Combat +STR)
+When you fight with the conviction that nothing matters - not your life, not theirs, not the outcome - roll+STR.
+ WIN: You fight with terrifying clarity. Deal Harm 3 and choose 2: they are stunned, you take no harm, you reposition to a better spot, or you break their weapon.
+ HIT: Deal Harm 2, but your conviction does not protect your body. Take Harm 1 from their counterattack.
+ MISS: Your clarity fails you in the moment. You hesitate - just for a second - and they exploit it. They deal Harm 2 to you.
+
+3) The Mirror (Narrative +WIS)
+When you force someone to see themselves as they truly are, not as they pretend to be, roll+WIS.
+ WIN: They see. The GM describes how the revelation changes them - they may break, transform, or deny it, but they can never un-see it. You gain a Clue about what they will do next.
+ HIT: They glimpse the truth but look away. Choose 1: they are shaken but recover, they blame you for the revelation, or they double down on their lies with renewed fervour.
+ MISS: The mirror reflects you instead. For a moment you see yourself clearly. The GM describes what you see and you take Harm 1 from the insight.
+
+4) Clarity of Ruin (Risk +CON)
+When you destroy something that matters - a sacred object, a symbol of hope, a bond between people - choose your approach:
+- Swift destruction: The thing is unmade immediately. The GM describes what fills the void, and it is never what anyone expected. You take Harm 1 from the backlash.
+- Thorough destruction: You dismantle it piece by piece, ensuring nothing remains. This takes time; someone may witness you or interrupt. But when done, the thing is truly gone - no residue, no memory of it.
+
+5) Philosophy of Ash (Thematic +CHA)
+When you articulate your worldview - that hope is a lie, compassion is weakness, and the world is a machine of suffering - to those around you, roll+CHA.
+ WIN: Your words are a weapon. Everyone who hears you must choose: agree with you (and lose their current source of hope), disagree and confront you, or flee from your presence. You gain a Clue about which faction will grow strongest among them.
+ HIT: Your words affect some but not all. Choose 1: an ally is shaken in their conviction, an enemy is strengthened by opposition to you, or a bystander becomes converted to your view.
+ MISS: Your philosophy fails. Someone speaks a truth that undermines your certainty - perhaps about the world, perhaps about you. The GM describes it and you take Harm 1 from the doubt.
+
+6) Poison Words (Social +WIS)
+When you speak truth to someone who desperately wants to believe a lie - that the prophecy is real, that the hero will save them, that their suffering means something - roll+WIS.
+ WIN: The lie dies. They can never believe it again. The GM determines what they do with the truth - despair, rage, or transformation. You gain a Clue about how this revelation will ripple through others who believed the same lie.
+ HIT: The lie weakens but does not die. Choose 1: they cling to it harder than before, they turn on you for destroying it, or the lie partially survives and becomes something stranger.
+ MISS: The lie is stronger than your truth. They reject your clarity entirely and their faith hardens into dogma. You take Harm 1 from the backlash of unshakable belief.
+

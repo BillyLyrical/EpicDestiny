@@ -1,0 +1,41 @@
+[II] Alternatives / The Paladin Dragooned | Heart: 3
+Signature: Looks(Ragged, Imposing) Background(Clerical, Rural) Drive(Freedom, Duty) Weapon(Martial) Armour(Heavy) Mobility(Foot) Kit(Survival, Subterfuge)
+
+Heaven's most disgruntled employee treats divine will like an unpaid internship, channeling genuine holy power through a permanent scowl of cosmic irritation. This paladin dragooned into service dreams of plowing fields while half-heartedly smiting enemies and weaseling out of sacred obligations through clever loopholes in divine law. Their god keeps them around precisely because they're so effective at the job despite - or perhaps because of - their sincere wish to be anywhere else doing anything more mundane.
+
+1) Reluctant Smite (Combat +STR)
+When you half-heartedly channel divine power in battle, roll+STR.
+ WIN: The enemy takes Harm 3 and stumbles back, giving you a clear opening to press the attack or withdraw.
+ HIT: The enemy takes Harm 2 but your weapon glows brightly, revealing your position to all nearby enemies.
+ MISS: Your weapon sputters uselessly while your god sighs audibly; the enemy seizes the moment and deals you Harm 1.
+
+2) Holy Loophole (Exploration +INT)
+When you study divine law or sacred texts to weasel out of an obligation, roll+INT.
+ WIN: You find a genuine loophole that frees you from the duty entirely; your god grumbles but accepts it.
+ HIT: You find a partial loophole that delays the obligation by one day but creates a new minor task in its place.
+ MISS: You misread divine intent and your god imposes a stricter version of the original obligation, witnessed by everyone present.
+
+3) Unholy Practicality (Stealth +DEX)
+When you sneak, lie, or steal with cynical efficiency, roll+DEX.
+ WIN: You succeed completely and escape notice; however, any stolen gold vanishes and is replaced by an exact-amount temple donation receipt.
+ HIT: You pull it off but leave behind obvious evidence of your passage that anyone examining the scene will find.
+ MISS: Your holy symbol glows at the worst moment, revealing you to everyone nearby who immediately recognise you as a man of faith.
+
+4) Begrudging Blessing (Social +CHA)
+When you help someone against your better judgment while complaining loudly, roll+CHA.
+ WIN: They gain confidence and resolve; they commit to a bold course of action that will succeed despite their fears.
+ HIT: They feel encouraged but misinterpret your blessing as permission to act recklessly rather than courageously.
+ MISS: Your god redirects the blessing to someone else entirely; the person you tried to help now owes a temple a favour instead.
+
+5) Farmhand Fantasies (Narrative +WIS)
+When you describe in vivid detail what you'd rather be doing - plowing fields, pruning grapes, mending fences - roll+WIS.
+ WIN: Anyone moved by your tragic dreams grants you concrete assistance or information that helps you escape holy duties.
+ HIT: They sympathise but offer terrible advice rooted in their own misunderstandings of rural life and labour.
+ MISS: Your fantasy is shattered when your god interrupts with a new task delivered through a booming voice audible to all nearby.
+
+6) Sacred Shield of Resentment (Recovery +CON)
+When you throw yourself in front of an ally to take a hit meant for them, channeling divine protection against your will, roll+CON.
+ WIN: You absorb the full blow; your divine shield holds and you take only Harm 1 while your ally remains unharmed.
+ HIT: You take the hit but your shield flickers; you suffer Harm 2 and your ally is free to act immediately.
+ MISS: The shield fails entirely; you take Harm 3 and your god mutters something about 'ungrateful mortals' that everyone hears.
+

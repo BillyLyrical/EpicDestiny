@@ -1,0 +1,38 @@
+[I] Greek / The Trickster | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+Clever and cunning, you rely on wit and deception rather than brute force. Like Odysseus, you outsmart foes and navigate dangers with guile, always three steps ahead - or so you claim. Your tricks can save the day or cause chaos; your morality bends like a reed in the wind. You leave clues behind not by accident but because every clever solution breeds a new complication, and you thrive on that endless chain of problems and fixes.
+
+1) Outwit The Enemy (Social +CHA)
+When you use cunning or deception to overcome an obstacle or foe in confrontation, roll+CHA.
+ WIN: You outmanoeuvre them completely - choose two: escape unharmed, gain a tactical advantage, humiliate your rival publicly.
+ HIT: You succeed but choose one: leave behind a clue to your identity, make a new enemy who vows revenge, abandon your original plan for an improvised one.
+ MISS: Your trick backfires - take Harm 1; your foe seizes control of the situation and dictates terms.
+
+2) Master Of Disguise (Stealth +DEX)
+When you assume a false identity or disguise yourself to deceive others, roll+DEX.
+ WIN: Your disguise is flawless - choose two: gain access to restricted areas, gather private information, avoid all suspicion for the duration.
+ HIT: You fool most but choose one: someone notices something odd about you, you must make a quick exit before scrutiny deepens, attract unwanted attention from a powerful figure.
+ MISS: Your deception is exposed - take Harm 1 and everyone present now knows your true identity and purpose.
+
+3) Silver Tongue (Social)
+You can always lie to someone face-to-face and they will believe you in the moment. However, you must either promise them something specific or reveal a genuine piece of information about yourself as the cost of their belief. They may call on your promise later.
+
+4) Improvised Escape (Risk +WIS)
+When you find a way out of a tight spot using quick thinking and reading the situation, roll+WIS.
+ WIN: You escape cleanly and leave your pursuers confused and behind.
+ HIT: You get away but choose one: lose something valuable on your person, attract a new threat that notices your flight, abandon an ally to cover your retreat.
+ MISS: Your plan fails - take Harm 2; you are captured or cornered with no immediate way out that you can see.
+
+5) Set The Trap (Crafting +INT)
+When you prepare a clever ruse or trap to ensnare your foes ahead of time, roll+INT.
+ WIN: Your trap works perfectly - choose two: capture your target alive, embarrass them publicly, outwit multiple opponents at once.
+ HIT: Your trap works but choose one: it causes unintended harm to an innocent bystander, draws unwanted attention from authorities, requires a risky quick follow-up action from you.
+ MISS: The trap backfires - take Harm 1 and your target escapes while gaining suspicion about future schemes.
+
+6) Legendary Scheme (Narrative +CHA)
+When you devise and execute a grand long-term deception affecting multiple parties, roll+CHA.
+ WIN: Your scheme unfolds as intended - choose two: achieve your primary goal, gain a powerful new ally through the success, become known as a legend in relevant circles.
+ HIT: Your plan works but choose one: it takes longer than expected and tensions rise, requires a risky personal sacrifice from you or an ally, attracts a dangerous rival who sees opportunity in your work.
+ MISS: Your scheme unravels publicly - take Harm 1 and multiple parties now know your hand, turning potential allies into wary opponents.
+

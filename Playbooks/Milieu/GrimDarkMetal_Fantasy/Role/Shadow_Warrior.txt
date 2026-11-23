@@ -1,0 +1,42 @@
+[I] GrimDarkMetal Fantasy / Shadow Warrior | Heart: 3
+Caster: I: Eldritch (Void)
+Signature: Looks(Ragged) Background(Outsider) Drive(Devotion) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Esoteric)
+
+A lone, brooding combatant who channels tragic loss and dark inner turmoil into devastating shadow magic and violent strikes with an enormous notch-bladed sword. Trapped between grim destiny and bitter despair, this figure moves through the world like a wound that will not close, drawing power from anguish while remaining enslaved to it. Their melancholy is both weapon and cage.
+
+1) Big Sword (Combat +STR)
+When you swing your enormous notch-bladed sword at a foe, roll+STR.
+ WIN: You deal Harm 2 and choose two: avoid harm yourself, cleave through multiple foes, knock your target down, or leave them shaken with fear.
+ HIT: You deal Harm 1 and choose one option from above.
+ MISS: Your blade catches on something solid; you are off-balance and exposed to a counterattack.
+
+2) Shadow Magic (Magic +INT)
+When you shape darkness into tangible form, roll+INT.
+ WIN: The shadows obey completely - walls of gloom, grasping tendrils, or blinding fog as you direct.
+ HIT: The shadows form but choose one: they are unstable and flicker, they harm you slightly (Harm 1), or they attract unwanted attention.
+ MISS: The darkness surges beyond your control; it strikes at the nearest living thing, friend or foe alike.
+
+3) Shadow Step (Stealth +DEX)
+When you slip between shadows to appear elsewhere, roll+DEX.
+ WIN: You emerge exactly where intended, unseen and poised for action.
+ HIT: You arrive but choose one: you leave a trail of dark residue, something small follows you through, or you land in an awkward position.
+ MISS: The shadow path twists; you emerge somewhere unexpected and vulnerable to immediate attack.
+
+4) Depressing Philosophy (Social +WIS)
+When you lay bare the bleak truth of existence to others, roll+WIS.
+ WIN: They are struck silent by your words, their confidence shattered as despair takes root.
+ HIT: They are unsettled and distracted; they hesitate before acting or reveal a personal worry.
+ MISS: They sneer at your brooding and mock you openly, turning nearby listeners against you.
+
+5) Trauma Switch (Risk +CHA)
+When someone or something triggers a painful memory of yours in the heat of conflict, roll+CHA.
+ WIN: Your anguish ignites into focused fury; you press an unrelenting attack that cannot be ignored until one of you falls.
+ HIT: You lunge forward with desperate violence (deal Harm 1) but leave yourself emotionally raw and exposed afterward.
+ MISS: The memory overwhelms you; you freeze in self-pity, taking Harm 1 from your own despair as the moment passes.
+
+6) Shadow Form (Thematic +CON)
+When you surrender to the darkness within and transform into a creature of living shadow, roll+CON.
+ WIN: You become a towering shape of void with claws and fangs; your mind remains clear and in command.
+ HIT: The transformation takes hold but choose one: it causes you pain (Harm 1), it is temporary and will fade soon, or controlling the form requires constant effort.
+ MISS: The shadow consumes your sense of self; you act on instinct alone, attacking the nearest moving thing without recognition.
+

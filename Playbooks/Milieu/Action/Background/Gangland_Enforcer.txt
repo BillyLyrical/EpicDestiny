@@ -1,0 +1,35 @@
+[I] Action / Gangland Enforcer | Heart: 3
+Signature: Looks(Imposing) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Combat)
+
+A gritty survivor from urban turf wars, accustomed to raw violence, street-level intimidation, and brutal close-quarters brawling. Heavily scarred knuckles, leather jacket with cut-off sleeves, cold dead-eyed stare, gold neck chain, shaved head or faded buzzcut, heavy steel-toed boots. They claim territory through force, back up allies in bloody corner brawls, and shake down local operators to keep their district under control.
+
+1) Street Brawling (Combat +STR)
+When you engage in violent close-quarters melee using fists, blunt weapons, or improvised items, roll+STR.
+ WIN: You batter your target into submission, dealing Harm 2 and knocking them prone. They are done fighting.
+ HIT: You land a solid hit for Harm 1, but choose one: they grab you in a clinch, your weapon slips from your grip, or you overextend past cover.
+ MISS: Your swing misses and you stumble forward into their guard; they deal Harm 2 to you as they counter.
+
+2) Brutal Intimidation (Social +CHA)
+When you use raw physical threats, property destruction, or looming menace to force compliance, roll+CHA.
+ WIN: The target cowers and gives up what you demand immediately, without putting up a fight.
+ HIT: They back down and comply, but choose one: they call for backup the moment your back is turned, they give only temporary compliance, or bystanders record the violence.
+ MISS: The target calls your bluff and reacts with sudden desperate violence; they deal Harm 1 to you as they strike first.
+
+3) Turf Knowledge (Exploration)
+When you navigate urban back alleys, gang borders, or hidden city choke-points, you know the way. Ask one question: Where are the local lookouts posted? Where is the fastest escape route? Which gang claims this block? You can also identify ambush points and safe houses in any district you have operated in before.
+
+4) Improvised Weaponry (Crafting)
+When you need a weapon but only have scrap, chains, or broken bottles, you can make do. Choose one: fashion a crude club dealing Harm 2 that breaks after two strikes, rig a chain whip that can disarm opponents but deals only Harm 1, or create a throwing weapon for one ranged attack at Harm 1.
+
+5) Pain Tolerance (Recovery +CON)
+When you are bleeding, bruised, or battered but still standing in a fight, roll+CON.
+ WIN: You shake off the pain instantly, continuing to fight without taking penalties for your injuries.
+ HIT: You endure the pain but choose one: you move sluggishly for the rest of the scene, your injury worsens after the fight (Harm 1 later), or you lose your balance momentarily.
+ MISS: The physical trauma overpowers you; you collapse or drop your guard, taking Harm 2 from your injuries.
+
+6) Shake Down (Risk +DEX)
+When you demand tribute, protection money, or vital gear from local street operators or corner hustlers, roll+DEX.
+ WIN: They hand over the cash, ammo, or supplies without trouble to keep the peace.
+ HIT: They pay up but choose one: they give less than expected, they flag your presence to a rival boss, or they demand protection in return.
+ MISS: They refuse to pay and pull a weapon; they deal Harm 1 to you as they open fire.
+

@@ -1,0 +1,41 @@
+[III] Pulp / Shylock | Heart: 2
+Signature: Looks(Polished) Background(Trade) Drive(Ambition) Weapon(Improvised) Armour(Light) Kit(Influence)
+
+A ruthless Venetian-style creditor who escalates from local extortion to corrupting politicians and engineering the economic degeneration of entire cities. Velvet-lined cloak, spectacles perched on nose, ink-stained fingers perpetually turning ledger pages. Wry calculating smile never wavers as contracts are enforced to the letter and lives ruined through paperwork.
+
+1) Pound of Flesh (Social +CHA)
+When you demand immediate payment or enforce a strict contractual clause upon a debtor, roll+CHA.
+ WIN: They comply fully, handing over money, property, or vital service. You gain leverage they cannot shake off.
+ HIT: They yield but choose one: hand over partial payment while harbouring deep vengeance; cause a public spectacle that draws attention to your methods; offer a risky trade instead of the agreed sum.
+ MISS: The debtor repudiates the contract entirely, snatches up whatever weapon is at hand, and strikes you for Harm 2. Their allies now know your name.
+
+2) Audit Weakness (Exploration +INT)
+When you inspect a business, vault, or noble estate to assess its financial solvency or hidden debts, roll+INT.
+ WIN: You spot every hidden flaw and line of credit. Ask the GM two questions: Who actually holds this target's debts? Where is their liquid wealth or ledger hidden? How can this target be forced into financial collapse? You gain a Clue about their most vulnerable obligation.
+ HIT: Ask one question, but your auditing alerts the target's accountants or security to your scrutiny.
+ MISS: You miscalculate their solvency and walk straight into a trap funded by your rivals. Take Harm 1 from their hired thugs and lose whatever documents you brought.
+
+3) Ironclad Ledger (Recovery +CON)
+When you weather legal persecution, civic harassment, or violent threats by citing strict contract law or city statutes, roll+CON.
+ WIN: You stand your ground, protected by the law. Clear one debuff or physical condition affecting you. Your opponents must back down or face formal charges they cannot dismiss.
+ HIT: You weather the pressure but choose one: pay a steep legal fee that drains your resources; let a corrupt magistrate seize a minor asset of yours; draw hostile attention from those who dislike your legal victories.
+ MISS: The court or local mob disregards the law entirely. They tear up your contract in open view and you take Harm 2 from their contemptuous violence.
+
+4) Blackmail Deposit (Stealth +DEX)
+When you slip a compromising document, forged ledger, or unpaid note into an official's chambers or safe-house, roll+DEX.
+ WIN: The target is caught in a legal vise they cannot escape. You gain a Clue about their reaction and how to exploit it further. They will do whatever you require to keep the document hidden.
+ HIT: The document is delivered but choose one: an informant witnesses your messenger; the target suspects who planted it and begins investigating; it costs you a valuable secondary lead you had been cultivating.
+ MISS: Your agent is captured and the compromising document reaches the wrong hands. A rival creditor now holds leverage over the target, and they will use it against your interests.
+
+5) Political Corruption (Social +WIS)
+When you leverage debts, bribery, or scandalous dossiers to turn a politician, judge, or city council member into your puppet, roll+WIS.
+ WIN: The official bows to your authority. Choose two: pass a predatory civic ordinance favouring your operations; dismiss legal charges against you or your associates; divert city tax revenue into your private coffers. You gain lasting influence over municipal decisions.
+ HIT: The official obeys but choose one: an incorruptible investigator picks up the trail of your dealings; the politician demands an exorbitant secondary payout before acting; public unrest grows as citizens sense something is wrong.
+ MISS: The politician panics and launches a high-profile public crusade to destroy you before you can ruin them. They rally popular support against your counting-house operations.
+
+6) Civic Degeneration (Risk +INT)
+When you intentionally trigger economic panic, foreclose on essential municipal services, or manipulate trade markets to rot a city district from within, roll+INT.
+ WIN: The district falls into chaotic economic decay exactly as planned. Choose two: municipal guards abandon their posts; rival syndicates starve for funds while you remain solvent; you buy up ruined property at pennies on the pound. Your financial empire expands through others' ruin.
+ HIT: Systemic rot sets in but choose one: the collapse spreads to your own investments, costing you dearly; a violent citizens' revolt breaks out targeting wealthy creditors like yourself; foreign powers step in to stabilise the district, limiting your gains.
+ MISS: Your market manipulation triggers a total crash that ruins your financial empire overnight. You lose your counting-house and all accumulated leverage. Take Harm 1 from the stress of bankruptcy.
+

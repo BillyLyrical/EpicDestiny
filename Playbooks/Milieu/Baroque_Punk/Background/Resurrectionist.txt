@@ -1,0 +1,43 @@
+[I] Baroque Punk / Resurrectionist | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Curiosity) Weapon(Improvised) Armour(Light) Kit(Medical, Subterfuge)
+
+A dark-alley bodysnatcher and cellar anatomist who plies their shovel in city graveyards to sell fresh cadavers to underground doctors. They possess unmatched knowledge of secret catacombs, burial soils, and human anatomy amidst a paranoid Renaissance that brands them ghoulish desecrators while secretly depending on their trade.
+
+1) Grave-Shovel Strike (COMBAT +STR)
+When you swing a heavy spade, iron crowbar, or bone-chisel at a foe:
+ WIN: Deal Harm 2. Your blow shatters armour or knocks them prone into the dirt.
+ HIT: Deal Harm 1, but choose one: your weapon wedges in their armour or the earth; they land a counter-strike for Harm 1; the clatter alerts nearby patrols.
+ MISS: You swing at empty air or strike solid stone. Your foe takes advantage, dealing you Harm 2.
+
+2) Catacomb Navigation (EXPLORATION +WIS)
+When you lead your companions through underground sewers, burial crypts, or collapsed vaults:
+ WIN: You find the way without incident. Ask the GM two questions from this list and gain a Clue for each answer.
+ HIT: Ask one question and gain one Clue.
+ MISS: You lead them into danger. The GM chooses: a cave-in traps you; sewer horrors emerge; or you surface in the wrong place, exposed to enemies.
+Questions: Where does this passage emerge above ground? What hidden vault or trap lies ahead? How can we bypass local guards using these tunnels? What ancient burial rests here? Who else uses these passages?
+
+3) Read the Dead (EXPLORATION +INT)
+When you examine a corpse, skeletal remains, or freshly dug grave:
+ WIN: You read the remains like a ledger. Ask two questions and gain a Clue for each answer.
+ HIT: Ask one question and gain one Clue.
+ MISS: You misread the pathology or disturb something toxic. You take Harm 1 from decay-gas or trigger a trap set by rival bodysnatchers.
+Questions: What was the exact cause of death? What anatomical anomaly did this person possess in life? Has this grave been tampered with by occult forces? What weapon or poison was used? Who else has examined this body recently?
+
+4) Midnight Exhumation (STEALTH +DEX)
+When you dig up a grave, break into a mausoleum, or slip past cemetery watchmen under cover of night:
+ WIN: You complete the job quietly, securing your specimen without raising alarm.
+ HIT: You secure your prize but choose one: you leave obvious tracks behind; the work takes twice as long; you drop a personal item at the scene.
+ MISS: A night watchman's bell rings out or a grave trap springs. Enemies arrive to confront you with your shovel in hand.
+
+5) Black-Market Buyer (SOCIAL +CHA)
+When you leverage your underground contacts to sell specimens, trade organ jars, or buy illicit surgical goods:
+ WIN: Cellar chirurgeons pay top coin or trade rare goods for your wares.
+ HIT: The transaction succeeds but choose one: they demand a dangerous future favour; the buyer tries to shortchange you; Church informants observe the exchange.
+ MISS: Your buyer turns out to be an Inquisitorial agent who arrests you, or sets up an ambush to steal your specimens.
+
+6) Cellar Graft & Flesh-Stitch (CRAFTING)
+When you apply harvested tissue, bone, or fluids to repair a wounded ally's mangled limb or body, choose one:
+- The graft takes hold cleanly. Your ally recovers from all Harm and regains full use of the injured part. You must have described harvesting compatible tissue earlier in play.
+- The surgery is crude but effective. Your ally recovers from Harm 1 worth of injury, but suffers grotesque scarring or a permanent minor deformity. No prior harvesting required - you improvise with whatever is at hand.
+- You attempt an experimental graft on a healthy limb to enhance it. Choose one improvement (greater strength, speed, or resistance to poison) that lasts until the end of the session. The subject takes Harm 1 from the procedure and risks rejection later.
+

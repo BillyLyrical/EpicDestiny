@@ -1,0 +1,39 @@
+[II] GrimDarkMetal Fantasy / Flesh Merchant | Heart: 3
+Caster: Level II: Eldritch (Necromancy, Curse)
+Signature: Looks(Eccentric) Background(Trade) Drive(Ambition) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Medical, Influence)
+
+A hunchbacked miser operating from greasy alleys and pristine bank vaults alike, the Flesh Merchant views every living thing as either an asset to exploit or a liability to repossess. Through blood contracts, predatory lending, and surgical harvesting of organs as collateral, they accumulate wealth in gold, limbs, and stolen children while corrupting local institutions with poison, blackmail, and wicked whispers. Their velvet robes smell of formaldehyde and silver coins; their pockets chime with surgeon's tools and encrypted ledgers tracking every debt owed to them.
+
+1) Surgical Extraction (Combat +DEX)
+When you strike a distracted or incapacitated foe with your bone-saw, scalpel, or harvesting hook, roll+DEX.
+ WIN: Deal Harm 2 and harvest a viable organ or fluid from them.
+ HIT: Deal Harm 1, but choose one: the harvest is ruined by spattered blood, your tool lodges deep in their bone, or you get covered in their fluids.
+ MISS: Your scalpel skitters off heavy armour or bone, leaving you exposed to a vicious counter-attack that deals you Harm 2.
+
+2) Poison the Wellspring (Social +CHA)
+When you spread wicked lies, rumors, or forged documents to ruin an institution's or official's reputation, roll+CHA.
+ WIN: The rumor takes hold instantly. The target's authority is shattered and the public turns hostile toward them.
+ HIT: The rumor spreads, but choose one: your connection to it is traced back to you, you must pay a heavy gold bribe to solidify it, or an innocent bystander takes the blame instead.
+ MISS: Your lies are exposed on the spot as fraudulent slander and the target places a bounty on your head.
+
+3) Audit the Body (Exploration +WIS)
+When you closely inspect a creature, victim, or companion to assess their physical or financial value, roll+WIS.
+ WIN: You identify their physical weakness, hidden illness, or most valuable organ and gain a Clue about exploiting it.
+ HIT: You spot a key detail, but choose one: the target catches you staring and becomes hostile, you miscalculate the true market value, or you reveal a vulnerability of your own.
+ MISS: You misjudge their physiology completely and step directly into an ambush that deals you Harm 1.
+
+4) Compound Interest (Narrative +INT)
+When you extend predatory credit to someone in desperation, they sign your blood contract. Later, when enforcing the terms, choose one: force them to surrender an organ without resistance, compel absolute compliance for one scene, or seize any item of value they carry as collateral.
+
+5) Flesh-Crafted Interest (Magic +INT)
+When you stitch a harvested organ into your own body or a companion's frame during dark surgery, roll+INT.
+ WIN: The recipient gains a permanent minor physical buff until the organ decays - night vision, toxic resistance, or one additional point of Heart.
+ HIT: The graft takes, but choose one: the recipient takes Harm 1 from rejection, suffers severe nausea for a scene, or the organ mutates grotesquely.
+ MISS: The grafted flesh rots instantly upon contact, inflicting a debilitating disease that deals the recipient Harm 2.
+
+6) Collateral Repossession (Risk +STR)
+When an enemy or debtor tries to strike you down and you snap your fingers to trigger the curse on their blood-collateral, roll+STR.
+ WIN: The target's heart, kidney, or eyes violently burst from within, dealing them Harm 4 and paralyzing them with agony.
+ HIT: The curse triggers, but choose one: you take Harm 1 mental feedback damage, the target explodes into a wave of blood-bile hitting nearby allies for Harm 1, or their debt is erased entirely.
+ MISS: The collateral contract breaks, freeing the target from their debt and turning the curse's feedback straight into your own internal organs - you take Harm 3.
+

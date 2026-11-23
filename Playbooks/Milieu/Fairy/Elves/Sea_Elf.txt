@@ -1,0 +1,42 @@
+[II] Fairy / Sea Elf | Heart: 3
+Caster: Caster II: Primal (Flora, Fauna), Arcane (Spatial)
+Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Augmented) Kit(Survival)
+
+Amphibious wanderers of glowing coral reefs and treacherous oceanic deeps who command tidal currents, speak with leviathans, and view land-dwellers with a mix of curious pity and stormy disdain. Their bioluminescent markings pulse with ancient knowledge, but their attempts to help surface folk often end in drowning, predation, or worse - they genuinely believe pulling someone underwater constitutes rescue.
+
+1) Tide-Rider (Exploration +DEX)
+When you navigate through water or along coastlines, roll+DEX.
+ WIN: You arrive swiftly and spot a hidden path or forgotten cache that others would miss.
+ HIT: You reach your destination but the current has dragged you off course; you find yourself somewhere unexpected.
+ MISS: A sudden undertow sweeps you away from your intended route toward something dangerous in the deep.
+
+2) Drowning Embrace (Combat +STR)
+When you grapple someone in water and drag them deeper, roll+STR.
+ WIN: You pin them beneath the surface; they take Harm 2 as their lungs burn for air.
+ HIT: You hold them under but they claw at your face; you both struggle to breathe and neither can act freely.
+ MISS: Your grip slips and the current pulls you both toward a jagged reef or sunken wreckage below.
+
+3) Bioluminescent Flare (Magic +INT)
+When you ignite bioluminescent organisms to flood an area with light, roll+INT.
+ WIN: Blinding radiance erupts; all nearby foes take Harm 1 and must blink away tears for their next action.
+ HIT: The light dazzles everyone including your allies; you reveal your position clearly to friend and foe alike.
+ MISS: Your flare attracts a hungry predator from the deep that now fixes its attention on you specifically.
+
+4) Leviathan's Whispers (Social +CHA)
+When you call out to a sea beast or aquatic entity for aid or information, roll+CHA.
+ WIN: The creature understands your need and grants your request, offering a cryptic warning as well.
+ HIT: It agrees but demands payment - a shiny trinket, a secret, or a promise you must honour later.
+ MISS: The creature misinterprets your call as a challenge or sees you as prey; it moves to attack or ensnare you.
+
+5) Shipwreck's Gift (Crafting +INT)
+When you scavenge a sunken wreck for useful items or materials, roll+INT.
+ WIN: You unearth a valuable artefact from the debris that others would have overlooked entirely.
+ HIT: You find mundane supplies but disturb something in the wreckage; it shifts and traps your arm briefly.
+ MISS: The wreck groans and collapses around you; you take Harm 1 and must scramble to escape being buried.
+
+6) Currents of Fate (Narrative +WIS)
+When you read the currents of causality to nudge a situation toward your desired outcome, roll+WIS.
+ WIN: You sense the right moment and speak; an NPC's disposition shifts in your favour as if naturally so.
+ HIT: Your words cause hesitation rather than conviction; the NPC delays their action while pondering your suggestion.
+ MISS: You misread the flow entirely; your intervention makes the situation worse and draws suspicion toward you.
+

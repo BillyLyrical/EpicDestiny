@@ -1,0 +1,41 @@
+[III] The Voyager | Heart: 3
+Signature: Looks(Exotic, Ragged) Background(Trade, Outsider) Drive(Ambition, Curiosity) Weapon(Light) Armour(None) Mobility(Vehicle) Kit(Influence, Scholarly)
+
+You stand at the edge of realization, dispatching your will into the wide world while enduring the agonizing space between action and outcome. You coordinate broad networks from afar, watching the horizon for the return of your investments as distant peoples sail under your banner or betray you in shadows you cannot reach. Your vision connects far-flung enterprises, but every message sent risks interception, every long-term plan faces sudden crisis, and those who wait for your return may grow impatient enough to deal with your rivals instead.
+
+1) Watching the Tide (Exploration +WIS)
+When you observe the currents of power, trade, or influence from a distance, roll+WIS.
+ WIN: You read the signs clearly; choose 2: predict the next major shift in fortunes, identify an opportunity for gain, spot a hidden threat gathering strength.
+ HIT: You see partial signs; choose 1 but accept one cost: you misjudge the timing by days or weeks, you overlook a detail that will matter later, your scrutiny attracts unwanted attention from rivals.
+ MISS: You misread the currents entirely; a rival moves first to claim what you sought and now holds leverage over your next venture.
+
+2) Dispatching the Courier (Social +CHA)
+When you send an agent or message to influence events at a distance, roll+CHA.
+ WIN: Your message lands perfectly; choose 2: your agent succeeds in their task, your words change minds among key figures, you gain reliable intelligence from the region.
+ HIT: Your message arrives but with complications; choose 1 and accept one cost: your agent is intercepted and must improvise, the message is altered in transit, it arrives too late to prevent trouble.
+ MISS: Your message is lost or turned against you; a rival intercepts it and uses its contents to undermine your position while gaining advantage of their own.
+
+3) Trust the Process (Risk +CON)
+When you commit to a long-term strategy despite immediate pressure to change course, roll+CON.
+ WIN: Your patience pays off; choose 2: the strategy succeeds beyond expectations, you gain loyal allies who respect your vision, you prove your wisdom to sceptics.
+ HIT: The strategy partially succeeds; choose 1 and accept one cost: you sacrifice short-term gains for future promise, you alienate impatient allies who doubt your judgement, the outcome is delayed by months.
+ MISS: The strategy fails under pressure; a sudden crisis forces you to abandon it and you lose both time and resources invested.
+
+4) Far-Reaching Signals (Narrative +INT)
+When you analyze intelligence from multiple distant sources to form a coherent picture, roll+INT.
+ WIN: You see the full picture; choose 2: identify the true threat among apparent dangers, find an unexpected ally in an unlikely place, uncover a secret that changes everything.
+ HIT: You see pieces but not all; choose 1 and accept one cost: the intelligence sources conflict with each other, you miss a critical detail about timing or location, one source deliberately deceives you.
+ MISS: The intelligence is a trap; you act on false information and expose your plans to whoever fed you the misleading reports.
+
+5) Harbours of Opportunity (Thematic +DEX) [SHADOW]
+When you exploit a vulnerable port or market for personal gain at others' expense, roll+DEX.
+ WIN: You seize the advantage; choose 2: gain substantial resources from the venture, establish dominance over local trade, weaken a rival's economic position significantly.
+ HIT: You gain partial advantage; choose 1 and accept one cost: you make powerful enemies who will remember this slight, your actions attract scrutiny from authorities, you compromise your stated values for profit.
+ MISS: The exploitation backfires; the vulnerable market proves more resilient than expected and turns on you, costing you both resources and reputation.
+
+6) Return on Investment (Narrative +INT) [CONDITIONAL]
+When you collect on a long-standing debt or claim the fruits of a past venture, spend 2 Clues to roll+INT.
+ WIN: The returns exceed expectations; choose 2: gain a powerful ally who owes you gratitude, acquire a valuable asset of lasting worth, settle an old score completely and publicly.
+ HIT: The returns are modest; choose 1 and accept one cost: the debtor resents you openly for pressing them, the asset acquired is flawed or encumbered, the collection process costs more than expected.
+ MISS: The venture has failed entirely; your investment is lost and the party responsible vanishes beyond your reach, leaving only empty promises behind.
+

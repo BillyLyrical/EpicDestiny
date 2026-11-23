@@ -1,0 +1,42 @@
+[II] High Fantasy / Wilderness Ranger | Heart: 3
+Caster: II: Primal (Flora, Fauna)
+Signature: Looks(Ragged) Background(Rural) Drive(Protection) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A vigilant scout and master huntsman who reads the signs of the wild like scripture. You move through forests and fells with patient, predatory grace, striking from concealment and vanishing before your quarry knows what struck them. Primal magic flows through you not as grand sorcery but as an extension of nature itself - vines that bind, beasts that answer your call, the land itself turned to ally or weapon.
+
+1) Trueflight Strike (COMBAT +DEX)
+When you loose an arrow or throw a weapon at a target from range, roll+DEX.
+ WIN: You hit your mark cleanly. Deal Harm 2 to the target. The GM tells you one detail about how your shot struck.
+ HIT: You deal Harm 1 to the target, but choose one: you draw immediate return fire; you expend several arrows or projectiles; you lose sight of your target behind cover.
+ MISS: Your shot strays off target or hits an obstacle. The target takes no harm and gains a clear opening against you - they move into position for a decisive strike.
+
+2) Read the Spoor (EXPLORATION +WIS)
+When you examine animal tracks, broken foliage, or disturbed ground in the wild, roll+WIS.
+ WIN: Ask the GM two questions from this list and gain one Clue about what you find: What creature passed through here, and how long ago? How many were they, and are any wounded or carrying heavy burdens? Where are they heading, and what immediate danger do they present?
+ HIT: Ask one question from the list above. Tracking them takes significant time or exposes you to harsh weather - choose which.
+ MISS: You misinterpret the signs, leading your party into a false path or hazard. The GM tells you what you have stumbled upon.
+
+3) Primal Entanglement (MAGIC +WIS)
+When you channel primal magic to command surrounding flora to grasp and bind your foes, roll+WIS.
+ WIN: Vines, roots, or tall grass surge up to entangle your target, holding them in place. Allies gain a clear opening against the bound foe.
+ HIT: The vegetation entangles the target, but choose one: the growth spreads to catch an ally or terrain hazard as well; the effect decays after a single moment; the magical exertion drains your stamina and you suffer Harm 1.
+ MISS: The plant growth responds wild and uncontrolled, blocking your own path and leaving you exposed.
+
+4) Stalker's Guise (STEALTH +DEX)
+When you use natural cover, mud, or foliage to stalk prey unseen, roll+DEX.
+ WIN: You slip into ideal ambush position completely undetected. The GM tells you what vantage point you have found and what you can see from it.
+ HIT: You remain undetected, but choose one: your position offers poor retreat options; you must leave heavy gear behind; you must remain completely motionless until you strike.
+ MISS: A snapped twig or shifted shadow gives away your presence. Your target spots you and takes immediate action against you.
+
+5) Call of the Wild (SOCIAL +CHA)
+When you raise a wild whistle or call to summon local beasts to assist your cause, roll+CHA.
+ WIN: Local wildlife respond to your call - birds, wolves, or hounds arrive to distract enemies or scout ahead. The GM tells you what arrives and how it helps.
+ HIT: Beasts arrive to help, but choose one: they react unpredictably to your companions; they demand food or prey in return; their noise alerts enemy sentries.
+ MISS: Your call attracts a dangerous predator that views you and your party as prey. The GM tells you what has come.
+
+6) Master Trapmaker (CRAFTING +INT)
+When you spend quiet time constructing deadfalls, snare wires, or spiked traps in natural terrain, roll+INT.
+ WIN: You set a lethal, hidden trap. When triggered, it deals Harm 2 to the entrant and cripples their movement completely.
+ HIT: You set the trap, but preparing it takes extra time or leaves subtle signs of work visible to sharp eyes - choose which.
+ MISS: The trap springs prematurely while setting it, injuring you for Harm 1 and alerting anyone nearby.
+

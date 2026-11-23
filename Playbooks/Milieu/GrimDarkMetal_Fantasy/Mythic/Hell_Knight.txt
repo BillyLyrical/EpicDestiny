@@ -1,0 +1,42 @@
+[III] GrimDarkMetal Fantasy / Hell-Knight | Heart: 4
+Caster: III: Eldritch (Curse, Necromancy, Void)
+Signature: Looks(Imposing) Background(Military) Drive(Revenge) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Esoteric)
+
+A towering beast of undead malice encased in blackened plate that weeps foul slime, crowned with rusted iron spikes and wielding a frost-rimed greatsword. You traded your mortal soul to an abyssal entity and emerged as this avatar of slaughter - but fragments of human warmth still linger, a shadow you must either extinguish or protect. Your voice grinds like gravestones; your eye sockets smoulder with hollow fire. Wherever you march, settlements break and flee, sacred shrines crumble into dust, and the rivers run thicker with dark runoff from ancient decay. You are both the reaper and the harvested, forever feeding souls to a master who will eventually consume what remains of you.
+
+1) Abyssal Cleave (COMBAT +STR)
+When you swing your greatsword at a foe in melee, roll+STR.
+ WIN: You cleave through them and the one behind; both take Harm 2. The GM gives you a Clue about their formation.
+ HIT: Your target takes Harm 2 but your blade lodges deep; choose to wrench it free (Harm 1 to yourself) or leave it stuck in them as they stagger back.
+ MISS: You over-swing and bite into the earth; your footing breaks and an enemy strikes you for Harm 1 before recovering.
+
+2) Dread-Gaze of the Abyss (SOCIAL +CHA)
+When you fix a foe with your hollow, burning stare to break their nerve, roll+CHA.
+ WIN: They freeze in terror; choose one - they drop their weapon and cower, flee from you entirely, or answer one question truthfully.
+ HIT: Their resolve cracks but desperation takes over; choose one - they strike wildly at the nearest target, scream a warning to allies, or bargain with a valuable secret.
+ MISS: Your gaze ignites holy fury in them; they gain momentum against you and an ally joins their defence.
+
+3) Harvest the Dead (RECOVERY +CON)
+When you crush a freshly slain corpse underfoot to draw its remaining life into your cursed armour, roll+CON.
+ WIN: You recover from one Harm as blood and soul-mist seep into your veins; the GM gives you a Clue about the dead's last moments.
+ HIT: You recover from one Harm but the soul resists; choose one - suffer a terrible hallucination, your armour leaks foul black sludge, or the dying scream alerts distant foes.
+ MISS: The corpse explodes with violent feedback, dealing you Harm 1 and leaving you reeking of grave-rot.
+
+4) Read the Path of Slaughter (EXPLORATION +WIS)
+When you examine a battlefield, ruin, or ritual site to trace the flow of violence, roll+WIS.
+ WIN: You discern the strength, composition, and direction of forces that passed through; gain two Clues about them.
+ HIT: You trace their path but the lingering agony touches your mind; choose one - take Harm 1 from psychic strain or reveal your location to nearby spirits.
+ MISS: Dark energies cloud your vision and draw you into a trap set by what remains of the dead.
+
+5) Frost-Rime Pestilence (MAGIC +INT)
+When you slam your weapon into the ground, unleashing freezing necrotic ice across the field, roll+INT.
+ WIN: The ground freezes over; all foes in the area take Harm 1 and are knocked prone, moving at half speed until they break free.
+ HIT: The frost spreads but is unstable; choose one - your allies slip on the slick ice too, your weapon turns brittle for a scene, or you take Harm 1 from cold backlash.
+ MISS: The freezing wave rebounds, locking your own feet in thick jagged ice; an enemy strikes you for Harm 1 before you break free.
+
+6) Abyssal Ruin (NARRATIVE +CHA)
+When you call upon your abyssal patron to desecrate a sacred location or noble hall, roll+CHA.
+ WIN: Unholy fire and black lightning rain down; the place becomes a permanent wasteland of dread that no living thing will enter again.
+ HIT: The destruction is immense but your patron demands immediate sacrifice; choose one - take Harm 2, sacrifice a valuable magical relic, or allow your patron to possess you for a scene.
+ MISS: Your patron rejects your demand and claims a piece of your remaining spirit; you lose the ability to use Harvest the Dead until you make amends.
+

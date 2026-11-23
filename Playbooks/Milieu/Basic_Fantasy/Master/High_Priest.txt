@@ -1,0 +1,42 @@
+[III] Basic Fantasy / High Priest | Heart: 4
+Caster: IV: Divine (Holy, Banishing)
+Signature: Looks(Imposing) Background(Clerical) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Esoteric)
+
+A sanctified spiritual leader commanding a fortified grand cathedral, performing divine miracles to purge undead plagues, and leading crusader knights across the province. Blessed golden vestments gleam beneath heavy silver hammer swings; their radiant halo gaze inspires faith or terror in equal measure. Yet for all their sweeping authority over tithes, relics, and holy war, they remain vulnerable to heresy, schism among flagellants, and the petty complaints of merchants about temple taxes - grand divine power perpetually undermined by institutional reality.
+
+1) Radiant Smite (Combat +STR)
+When you strike a creature of dark magic or undead rot with your sanctified weapon, roll+STR.
+ WIN: Deal Harm 3 to the target; it staggers back blinded by holy light and your allies gain an opening against it.
+ HIT: You deal Harm 2 but choose one: your weapon's blessing dims until you rest at your cathedral, you leave yourself exposed to a counter-attack, or the divine power drains your strength (take Harm 1).
+ MISS: The divine force recoils; the target deals Harm 2 to you and your holy symbol cracks.
+
+2) Holy Tithes & Faith (Social +CHA)
+When you preach across the province to collect holy tithes and spread faith, roll+CHA.
+ WIN: The populace embraces the divine; you gain a Clue about local threats and secure supplies for your order.
+ HIT: You gather tithes but choose one: radical flagellants spark civil unrest in the streets, merchants complain to rival nobles about temple taxes, or a heretical cult gains traction in secret.
+ MISS: An undead scare turns the populace against your temple; they withhold support and spread rumours of your corruption.
+
+3) Cathedral Purge & Rest (Recovery +CON)
+When you retreat to your grand cathedral compound for cleansing rituals and tending the sick, roll+CON.
+ WIN: Your cathedral purges all afflictions; allies within recover from Harm, plagues are cleansed, and you gain a Clue about approaching threats.
+ HIT: You cleanse the sanctum but choose one: an acolyte contracts an ancient curse that will manifest later, holy water reserves run dry until you find a new source, or wandering undead assemble outside the blessed gates.
+ MISS: An undead blight corrupts the inner sanctum; your allies must fight to reclaim it and you lose your safe haven for now.
+
+4) Relic Consecration (Crafting +INT)
+When you spend holy gold and materials to forge consecrated relics or bless armour, roll+INT.
+ WIN: The sacred item is created with flawless divine power, granting a lasting advantage against undead forces.
+ HIT: The item is created but choose one: it requires a rare saint's bone you must still find, its blessing lasts for only one battle, or crafting consumes double the materials and time.
+ MISS: The consecration ritual shatters the relic and attracts malevolent spirits to your workshop.
+
+5) Divine Miracle of Sunfire (Magic +WIS)
+When you call down a high divine miracle to scorch undead legions or cleanse an entire province hex, roll+WIS.
+ WIN: A blinding column of holy light obliterates undead hordes and cleanses the land; all allies within are protected from Harm.
+ HIT: The miracle manifests but choose one: the divine light blinds your allies temporarily (they hesitate in combat), your holy symbol shatters, or you are struck with holy exhaustion (take Harm 2).
+ MISS: The divine power is blocked and corrupts into an unholy backlash; undead within range surge forward empowered.
+
+6) Crusader Host Mobilization (Combat +WIS)
+When you order your fanatical crusader knights to cleanse a stronghold or battle line, roll+WIS.
+ WIN: Your crusaders break the enemy formation, routing undead forces completely; you gain a Clue about their leader's weakness.
+ HIT: Your host achieves victory but choose one: your crusader commander falls in battle, flagellants cause collateral damage to civilians, or your lines are overextended and vulnerable to counter-attack.
+ MISS: Your crusader vanguard is encircled and cut off; they need rescue or will be slaughtered.
+

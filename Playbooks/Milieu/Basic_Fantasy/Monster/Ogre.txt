@@ -1,0 +1,41 @@
+[II] Basic Fantasy / Ogre | Heart: 5
+Signature: Looks(Imposing) Background(Underworld) Drive(Protection) Weapon(Heavy) Armour(None) Mobility(Foot)
+
+A towering subterranean powerhouse who solves problems through overwhelming physical force and giant stature. You smash obstacles, protect smaller companions with your massive body, and intimidate foes into submission - but your size makes the world feel cramped and fragile around you.
+
+1) Wallop (COMBAT +STR)
+When you swing your giant weapon with full weight behind it, roll+STR.
+ WIN: Deal Harm 3 and knock the target prone or back several feet.
+ HIT: Deal Harm 2, but choose one: take Harm 1 from a counter-strike, or drop your weapon in your wild swing.
+ MISS: Your weapon lodges deep in stone or timber; you stumble forward and take Harm 2 from your own momentum.
+
+2) Lift and Shatter (EXPLORATION +STR)
+When you try to bend iron bars, lift a portcullis, or smash through a reinforced door, roll+STR.
+ WIN: You force the obstacle open completely, creating a clear passage for everyone.
+ HIT: The obstacle gives way, but choose one: your muscles strain and you take Harm 1, or the crash alerts nearby dungeon inhabitants.
+ MISS: Your effort causes a collapse; rubble blocks the passage and someone takes Harm 2 from falling debris.
+
+3) Shrug It Off (COMBAT +CON)
+When a blow that would wound a smaller creature strikes your thick hide, roll+CON.
+ WIN: You ignore the damage entirely and step closer to your attacker.
+ HIT: You absorb most of it but choose one: your hide cracks open for Harm 1 later, or you are pushed back several feet.
+ MISS: The blow pierces deep; take Harm 3 and stumble backward.
+
+4) Giant Appetite (RECOVERY +CON)
+When you devour double rations or raw dungeon meat after a grueling battle, roll+CON.
+ WIN: Recover from all your wounds and feel renewed strength.
+ HIT: Your wounds close somewhat but choose one: you are bloated and sluggish for the rest of the scene, or you eat something tainted and will vomit later.
+ MISS: You gorge on foul meat; take Harm 2 from food poisoning and lose consciousness briefly.
+
+5) Bellowing Presence (SOCIAL +CHA)
+When you loom over smaller foes and roar to force them back, roll+CHA.
+ WIN: The smaller foes flee in terror or drop their weapons.
+ HIT: They hesitate and step back but choose one: their commander quickly restores order, or they attack from a distance with missile weapons.
+ MISS: Your roar invites mockery; an enemy champion steps forward to challenge you single-handedly.
+
+6) Earth-Shaking Stomp (RISK +WIS)
+When you slam your massive foot onto stone floors to unbalance nearby enemies, roll+WIS.
+ WIN: All human-sized or smaller targets within reach fall prone and drop what they hold.
+ HIT: Enemies stumble and lose their footing but choose one: the floor cracks under your own feet too, or a loose stone skitters toward an ally.
+ MISS: The ground gives way beneath you; you tumble into a lower level or pit and take Harm 3.
+

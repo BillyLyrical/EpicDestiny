@@ -1,0 +1,41 @@
+[III] Baroque Punk / Shadow Sovereign | Heart: 3
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A subterranean spymaster who controls a continent-spanning network of poisoners and informants, wielding lethal blackmail to pull the strings of cardinals, dukes, and monarchs from absolute darkness. You move through velvet cloaks and bitter almond scents, your ringed fingers dripping with venom while your cold calculating gaze sees every secret as leverage. Your empire thrives on whispers in darkened rooms, sovereign poisons that leave no trace, and the constant dance of exposure versus control - for the moment anyone learns the true extent of your web, it begins to unravel.
+
+1) Sovereign Blackmail (Social +CHA)
+When you confront a noble prince, high cardinal, or military commander with ruinous evidence of their sins, roll+CHA.
+ WIN: They bend completely to your demands. You gain lasting leverage over their domain - they must sign over assets, alter policy, or grant immunity to your allies as you choose.
+ HIT: They yield but scramble to protect themselves. Choose one: they demand immediate destruction of the evidence, they plot a silent assassination against your agents, or you must pay off key witnesses to keep them quiet.
+ MISS: The target panics and calls your bluff, launching an immediate ruthless purge of your local spy ring. Your network in their territory is destroyed.
+
+2) Sovereign Poison (Crafting +INT)
+When you prepare or administer a slow, undetectable sovereign toxin to a specific target, roll+INT.
+ WIN: The poison takes hold without a trace. The victim succumbs at the exact hour or condition you specify, leaving no mark for doctors or inquisitors to find.
+ HIT: The poison works but causes unexpected complications. Choose one: symptoms manifest early causing suspicion, an innocent servant tastes the dish first and falls ill, or you must consume extra rare reagents from your supplies.
+ MISS: The poison is detected before ingestion or backfires onto your operative who administered it. Your target survives and becomes wary of all food and drink.
+
+3) Web of Eyes (Exploration +WIS)
+When you tap into your network to gather intelligence on a secure fortress, court intrigue, or occult conventicle, roll+WIS.
+ WIN: You gain full blueprints, guard shift schedules, and the location of all hidden vaults or escape routes. Gain two Clues about the target's vulnerabilities.
+ HIT: You get the essential intelligence but your network pays a price. Choose one: an informant is captured and tortured, the information is slightly dated, or you must pay off a double agent with valuable secrets.
+ MISS: Your spies are turned or fed false intelligence, leading your team into a lethal trap. The target now knows someone is probing their defences.
+
+4) Whispers in the Dark (Narrative +INT)
+When you plant fabricated rumors, forged dispatches, or false treason charges into high society, roll+INT.
+ WIN: The lie is accepted as absolute truth across the province. Choose two: turn two allied noble houses against each other, cause a rival general to be recalled in disgrace, or trigger an inquisitorial raid on an enemy lodge.
+ HIT: The rumor takes root but sparks wild chaos. Choose one: the paranoia catches an allied asset in the crossfire, local guards impose a strict city lockdown, or a rival spymaster traces the rumor back toward your network.
+ MISS: The forgery is exposed as a crude deception, ruining your network's credibility and identifying several of your agents to hostile powers.
+
+5) Shadow Slip (Stealth +DEX)
+When you or your companions need to vanish from a surrounded building, high-security palace, or alleyway trap, roll+DEX.
+ WIN: You slip away into the shadows without leaving a single trace, reappearing in a pre-arranged safehouse beyond pursuit.
+ HIT: You escape the immediate danger but the retreat is costly. Choose one: leave behind valuable equipment or secret ledgers, an ally takes Harm 1 during the escape, or you must abandon your current safehouse location forever.
+ MISS: The escape route is sealed. You are cornered by elite guards or rival assassins with no way out.
+
+6) Iron Resolve (Risk +CON)
+When you withstand lethal torture, sovereign poisons, or extreme psychological manipulation to protect your secrets, roll+CON.
+ WIN: Your mind and body remain an impenetrable vault. You gain leverage over your interrogator - they must release you, provide information in return, or cease their efforts entirely.
+ HIT: You keep your secrets but your mortal frame suffers. Choose one: take Harm 2, suffer a lasting physical impairment until proper medical attention, or lose the loyalty of your local network who panic at your capture.
+ MISS: Your resolve shatters under the agony, forcing you to reveal a critical secret that dooms someone close to you.
+

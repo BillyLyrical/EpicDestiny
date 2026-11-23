@@ -1,0 +1,41 @@
+[II] Action / Intelligence Operative | Heart: 2
+Signature: Looks(Unassuming) Background(Elite) Drive(Duty) Weapon(Light) Armour(Light) Kit(Subterfuge)
+
+A highly trained agent backed by state tradecraft, expert at covert infiltration, dead drops, and deep cover operations. You maintain false identities, run counter-surveillance routines, and extract information through patient manipulation rather than force. Your greatest weapon is being forgotten; your greatest fear is leaving a trace that leads back to you or the network you protect.
+
+1) Covert Infiltration (Stealth +DEX)
+When you slip into a restricted building or installation using false credentials or tradecraft, roll+DEX.
+ WIN: You bypass all security perimeters cleanly, leaving no trace or digital footprint behind.
+ HIT: You gain entry but choose one: security logs record your cover identity; you must drop a piece of specialised gear at the door; your access window closes in minutes.
+ MISS: Your credentials trigger an immediate lockdown and silent counter-intelligence alert throughout the facility.
+
+2) Counter-Surveillance (Exploration +WIS)
+When you actively check for tails, electronic bugs, or surveillance teams monitoring you, roll+WIS.
+ WIN: You spot all active surveillance without alerting them that you know. They remain in place, unaware.
+ HIT: You detect the surveillance but choose one: losing them requires burning a cover identity; you must lead them away from your squad; their primary handler slips out of sight.
+ MISS: Your route-check walks straight into an active counter-intelligence trap set for exactly this purpose.
+
+3) Elicitation (Social +CHA)
+When you extract sensitive details from a target through casual conversation without revealing your intent, roll+CHA.
+ WIN: The target casually reveals the information you need while remaining completely oblivious to your questioning.
+ HIT: They drop useful information but choose one: they grow suspicious of your questions later; they demand a minor favour in return; you extract only partial details.
+ MISS: The target realises you are prying, breaks off conversation immediately, and alerts their security detail.
+
+4) Dead Drop Logistics (Crafting +INT)
+When you arrange or retrieve hidden operational assets from a pre-set covert location, roll+INT.
+ WIN: You retrieve or deposit the package safely without exposing the location or asset network to anyone.
+ HIT: You get the asset but choose one: the dead drop was watched and left a light tail on you; the gear is slightly outdated; you must burn this location for future use.
+ MISS: The drop site has been compromised and swapped with a tracking device that now marks your position.
+
+5) Burn Notice Protocol (Risk +INT)
+When your cover is blown and you must rapidly erase digital footprints and disappear under pressure, roll+INT.
+ WIN: You vanish completely, severing all links to your former cover story and leaving counter-intelligence with a dead end.
+ HIT: You escape the net but choose one: you lose access to agency funding for this operation; an innocent contact gets flagged by authorities; you abandon non-vital personal gear behind.
+ MISS: Counter-intelligence seals your exfiltration routes, burning your entire network and leaving you exposed in plain sight.
+
+6) Cold Calculation (Recovery +CON)
+When you suppress panic, shock, or chemical truth agents using intense psychological conditioning, roll+CON.
+ WIN: You maintain total emotional and physical control, ignoring pain, distress, or chemical effects for the scene.
+ HIT: You hold your focus but choose one: you suffer a delayed psychological crash that clouds your next social interaction; your body takes visible physical strain; your cold demeanour alienates an ally who needs reassurance.
+ MISS: Your conditioning cracks under the pressure, leaving you vulnerable to panic or chemical influence for the rest of the scene.
+

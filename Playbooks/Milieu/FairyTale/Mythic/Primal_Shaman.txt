@@ -1,0 +1,42 @@
+[II] FairyTale / Primal Shaman | Heart: 3
+Caster: III: Primal, Pact
+Signature: Looks(Ragged) Background(Outsider) Drive(Protection) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A mortal bridge between the raw forces of nature and the spirit world, wielding primal magic to protect, heal, and reshape reality through ritual and sacrifice. Bone-carved staff in hand, ash-smudged face turned toward ancient woods, they walk where children dare not follow - into the deep places where shoes dance and forests breathe. Their connection brings both power and peril: every communion with spirits risks transformation, every healing carries the seed of mutation, and the wild that answers their calls may one day claim them in return.
+
+1) Spirit Communion (Magic +WIS)
+When you meditate and ask the spirits for guidance on a pressing matter, roll+WIS.
+ WIN: They answer clearly with three truths or warnings. Take a Clue about what lies ahead.
+ HIT: They answer cryptically; choose one partial truth, but a spirit marks your debt - the GM may call it in once this session for a concrete cost to you or an ally.
+ MISS: The spirits twist your question and reveal something you were not ready to see. You take Harm 1 as the vision fractures your composure.
+
+2) Primal Mending (Recovery +CON)
+When you channel primal energy to heal a grievous wound on yourself or an ally within arm's reach, roll+CON.
+ WIN: They are fully restored and stand ready against the next threat that caused harm.
+ HIT: Choose one - they're stabilised but bear a lingering scar or mutation; or they recover fully but you take Harm 1 as the energy drains you.
+ MISS: The primal force rejects them; they suffer Harm 2 as nature corrects the imbalance, and a local spirit demands payment before further healing is possible.
+
+3) Spirit Ward (Thematic +INT)
+When you inscribe wards or chant protections against malevolent spirits for yourself and nearby allies, choose one:
+- A strong ward that absorbs any single supernatural attack but shatters after; no roll needed.
+- An enduring ward that lasts the scene but requires a rare natural component to maintain.
+- A quick ward that takes only moments but protects against minor spirits only; major entities pass through unimpeded.
+
+4) Call of the Wild (Magic +CHA)
+When you drum or chant to summon aid from animals, elementals, or local spirits, roll+CHA.
+ WIN: An appropriate primal ally arrives and acts on your turn, vanishing after one major action.
+ HIT: The entity arrives but demands a favour or has a conflicting agenda the GM will enforce before helping.
+ MISS: You summon something unwanted; a hostile primal entity appears and targets you or an ally of the GM's choice.
+
+5) Elemental Fury (Combat +STR)
+When you channel raw elemental power through your weapon to strike an enemy, roll+STR.
+ WIN: Your attack deals Harm 3 and ignores one defensive trait such as armour, resistance, or ward.
+ HIT: Your attack deals Harm 2, but the elemental backlash strikes another creature nearby of the GM's choice for Harm 1.
+ MISS: You lose control; take Harm 2 as the power erupts in your hands, and the enemy gains a clear opening against you.
+
+6) Shape of the Beast (Risk +DEX)
+When you shed your human form to become a primal creature for immediate survival or combat, choose one:
+- Transform fully, gaining its physical traits and senses; maintain control but revert when the scene ends.
+- Merge partially, gaining only specific abilities such as claws, flight, or enhanced sight while keeping your mind clear.
+- Surrender to the beast entirely - gain overwhelming power for one decisive action, but act on primal urges until you complete a trial or ritual to return.
+

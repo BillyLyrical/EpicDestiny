@@ -1,0 +1,35 @@
+[II] Tarot / 2 of Swords | Heart: 3
+Signature: Looks(Striking) Background(Military) Drive(Protection) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Subterfuge)
+
+The Stalemater stands at thresholds where choices must be made but refuses to choose. You maintain peace through deliberate blindness, holding two irreconcilable truths in perfect balance while everyone around you demands you pick a side. Your rigid self-control keeps conflict at bay until the moment it can no longer be delayed - and then you force a stalemate that benefits no one and everyone equally. Allies resent your neutrality; enemies fear your unblinking gaze. You preserve the fragile equilibrium not from wisdom but from terror of what happens when the balance breaks.
+
+1) Crossed Guard (COMBAT +DEX)
+When you defend against an attack with a crossed-weapon stance, roll+DEX.
+ WIN: Negate all damage and choose 1: attacker is disarmed, pushed back, or you gain position.
+ HIT: Negate damage but your guard strains; take Harm 1 or the attacker regroups for another strike.
+ MISS: The attack breaks through; take Harm 2 and drop one weapon.
+
+2) Turn a Blind Eye (SOCIAL +WIS)
+When you deliberately refuse to acknowledge a provocation or threat, roll+WIS.
+ WIN: The aggressor loses momentum; choose 1: they leave the area, reveal their true purpose, or owe you a debt for your mercy.
+ HIT: You ignore the threat but it lingers; a debt is created against you or the NPC becomes suspicious of your motives.
+ MISS: Your blindness is exploited; the aggressor strikes while you look away and take Harm 1.
+
+3) Impasse (NARRATIVE +INT)
+When you force a stalemate in a complex social or tactical situation, roll+INT.
+ WIN: The conflict freezes entirely; choose 1: you control the terms of negotiation, both sides must parley, or you gain a crucial window to act unseen.
+ HIT: A fragile deadlock forms; someone will break it violently soon and you cannot predict who.
+ MISS: One side seizes the advantage and strikes first, dealing Harm 2 to whoever they target.
+
+4) Cold Truce (SOCIAL)
+When you intervene in a clash between parties, you can force them to stop fighting for as long as you remain present and unchallenged. They may resume hostilities when you leave or if one side breaks faith first by striking without warning. Your presence alone is enough; no roll needed.
+
+5) Guarded Heart (RECOVERY +CON)
+When targeted by emotional manipulation, psychic attack, or a forced choice, roll+CON.
+ WIN: You are immune and gain insight into the attacker's true nature or method.
+ HIT: You resist but suffer; take Harm 1 or lose a memory of your choosing to the effort.
+ MISS: The influence takes hold; you must act against your better judgement for the scene.
+
+6) Frozen Balance (THEMATIC)
+When you maintain neutrality at a critical moment where someone needs you to choose, pick one: gain perfect information about both sides' intentions and plans, or become untouchable by either side for the scene while someone who needed your help suffers Harm 1.
+

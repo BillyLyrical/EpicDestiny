@@ -1,0 +1,42 @@
+[II] Alternatives / Elf as Barbarian | Heart: 3
+Caster: III: Primal (Flora), Illusion (Glamour)
+Signature: Looks(Exotic) Background(Outsider) Drive(Survival) Weapon(Light) Armour(None) Mobility(Augmented) Kit(Survival)
+
+An ancient-blooded fey warrior who fights not with rage but with cold, predatory focus. A creature of the deep woods who trades crude thuggery for hyper-focused battle-trances, sylvan glamour, and the terrifying relentless hunting spirit of the old forest. Glacial eyes track prey across miles; bark-scarred skin bears the memory of a thousand trances where elf and beast blurred into one thing that never stops until the kill is made.
+
+1) The Battle-Trance (Thematic +DEX)
+When you surrender your conscious mind to the ancient predatory spirit of the wild forest before or during combat, roll+DEX.
+ WIN: You enter cold lethal focus. Choose two: step past enemies without counter-attack; your next strike deals Harm 3; ignore one blow that would otherwise wound you.
+ HIT: Enter the trance but choose only one option above. If an ally crosses your path suddenly, you may mistake them for prey.
+ MISS: The spirit overwhelms you. Your next attack strikes the nearest creature - friend or foe - for Harm 3.
+
+2) Glamour of Wood and Leaf (Combat +WIS)
+So long as you wear no heavy metal armour, ancient sylvan magic weaves around your movements. You have Armour 1. When a heavy physical blow would strike you, roll+WIS.
+ WIN: The strike glimmers off hardening bark or phantom leaves - reduce the Harm by 2.
+ HIT: You absorb the blow but the magical veil shatters - lose your Armour until you spend a moment in quiet nature to weave it anew.
+ MISS: The glamour fails entirely. The blow lands true and you take an additional Harm 1 as the forest flinches with you.
+
+3) Wind-Runner's Stride (Risk +STR)
+When you vault across chasms, bound off trees, or sprint through canopy to close distance on a distant foe, roll+STR.
+ WIN: You land precisely behind or above your target, dealing Harm 2 immediately and knocking them off-balance.
+ HIT: You reach your target but the kinetic impact disarms your off-hand weapon or leaves you pinned under their weight.
+ MISS: You overshoot, undershoot, or collide with something unseen. Take Harm 1 and mark a Clue about the terrain's hidden dangers.
+
+4) Silence of the Ancient Grove (Social +CHA)
+When you fix a target with a cold unblinking fey gaze and let them feel the weight of wild eternity, roll+CHA.
+ WIN: The target is paralysed by ancestral dread. Choose two: they drop what they hold; they freeze until you move away; they focus entirely on you, ignoring your companions.
+ HIT: Choose one option above. The target resists the full weight of it and glares back with defiance.
+ MISS: The gaze boomerangs. They see what's behind your eyes - not fear of you, but dread of what they might become in your presence.
+
+5) Whisper of the Canopy (Exploration +WIS)
+When you quiet your breath to listen to leaves and smell the wind for fresh blood, roll+WIS.
+ WIN: The forest reveals your prey's exact trail, their current physical state, and how many paces lie between you.
+ HIT: You find the trail but the wild spirits demand a small blood offering or ancient chant before revealing which direction the prey fled.
+ MISS: The forest lies to you. You follow a phantom trail while something else follows you back.
+
+6) Aspect of the Winter Storm (Magic +DEX)
+When you channel elemental fey malice - bitter frost, sharp thorns, or howling gale - into a single melee strike, roll+DEX.
+ WIN: Your strike rends armour and flesh - deal Harm 3 and tear away 1 point of the target's Armour.
+ HIT: The strike hits with devastating force but wild magic spills outward, scorching or entangling a nearby ally or part of the environment.
+ MISS: The elementals answer but not to you. The frost, thorns, or gale turns on the nearest living thing - and that might be you. Take Harm 1.
+

@@ -1,0 +1,41 @@
+[III] Baroque Punk / Condottiere| Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Influence)
+
+A ruthless, battle-hardened war-captain who commands hired steel and sells victory to the highest bidder in a fractured land of ducal contracts and mercenary companies. You lead from the front with heavy polearms that shatter enemy formations, calculating every engagement as both martial necessity and commercial transaction. Your flamboyant appearance masks cold pragmatism; you swear oaths while planning betrayals, honouring contracts only when profitable. Your company follows not for glory but for gold, and you maintain their loyalty through a mixture of tactical brilliance, iron discipline, and the ever-present threat of replacement by cheaper steel.
+
+1) Breach The Line (COMBAT +STR)
+When you charge into an enemy formation with a heavy two-handed weapon, roll+STR.
+ WIN: You shatter their ranks for Harm 3 to the front line and choose two: knock multiple enemies prone, force the battle-line back ten paces, or clear a path for your allies to advance unharmed.
+ HIT: You break through for Harm 2 but find yourself isolated; choose one: take Harm 1 from a counter-blow, have your weapon stick fast in enemy shields, or draw an enemy officer's personal attention.
+ MISS: Your momentum dies against a wall of steel. An enemy archer looses at you for Harm 2 and two pikemen move to pin you where you stand.
+
+2) Word Of Command (SOCIAL +CHA)
+When you bellow orders to your company amid the din of battle, roll+CHA.
+ WIN: Choose one ally; they immediately reposition without risk and gain a clear shot at an enemy weak point, dealing Harm 2 on their next attack this scene.
+ HIT: Your order reaches them but your shouting reveals your position; choose one: an enemy archer takes aim at you for Harm 1, or the enemy commander now knows where your reserves are held.
+ MISS: Your command is lost in the din and two of your mercenaries hesitate, leaving a gap in the line that enemies exploit for Harm 2 to whoever stands there.
+
+3) Eye For Terrain (EXPLORATION +WIS)
+When you survey a battlefield or fortified position before committing your company, roll+WIS.
+ WIN: You identify the terrain's decisive advantage and gain two Clues about enemy dispositions, weak points, or hidden approaches that you can exploit this scene.
+ HIT: You spot one major tactical feature worth exploiting, but acting on it requires leaving your heavy baggage train exposed to raiders or abandoning a valuable piece of artillery.
+ MISS: You misjudge the ground; an unseen ditch or concealed earthwork catches your advance guard, costing them Harm 2 and delaying your deployment by a full turn.
+
+4) Iron Discipline (RISK +CON)
+When you brace yourself and your line against a devastating charge or siege bombardment that would break ordinary men, roll+CON.
+ WIN: You stand like a fortress wall; no enemy passes this turn and all allies directly behind you suffer no Harm from the onslaught.
+ HIT: Your line holds but at a cost; choose one: lose Superior Armour as your breastplate splinters, take Harm 1 next turn before acting as your breath is knocked out, or suffer Harm 1 now from a glancing shot.
+ MISS: Your footing gives way under the onslaught and the formation breaks; enemies pour through for Harm 3 to whoever stands nearest the breach.
+
+5) Machiavellian Appraisal (NARRATIVE +INT)
+When you assess an employer, rival condottiere, or noble patron to discern their true motives and leverage, roll+INT.
+ WIN: You pierce through their posturing and gain two Clues about what they truly fear, who among them can be bought, or how to force a renegotiation in your favour this scene.
+ HIT: You learn one genuine weakness worth exploiting, but they realise you are calculating against them and withdraw their initial offer until you demonstrate greater deference.
+ MISS: You misread their intentions entirely; they reveal a hidden contingency that nullifies your contract terms and seize control of the negotiation, leaving you owing them a favour worth three times the original sum.
+
+6) Sapper And Siege Master (CRAFTING +INT)
+When you inspect a fortification or war-machine to find its structural weakness or assemble a breaching engine from available materials, roll+INT.
+ WIN: You identify the fatal flaw and breach the position cleanly within hours, dealing Harm 4 to whatever stands behind it when the wall gives way.
+ HIT: You construct a workable siege piece, but it requires volatile alchemical powder that risks exploding for Harm 3 to your own sappers if mishandled during deployment.
+ MISS: Your sabotage or construction triggers an alert; enemy engineers reinforce the weak point and your half-finished engine collapses under its own weight, wasting all gathered materials.
+

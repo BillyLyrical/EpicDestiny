@@ -1,0 +1,38 @@
+[I] FairyTale / FairyTale Fool | Heart: 1
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A bumbling, carefree wanderer who trips over their own laces and stumbles face-first into hidden treasure, completely oblivious to the deadly traps, dragons, and dark curses that somehow shatter around them. Protected by cosmic favour they never asked for and cannot explain.
+
+1) Trip Into Victory (COMBAT +DEX)
+When you stumble, duck, or drop something in the middle of a frantic melee, roll+DEX.
+ WIN: Your clumsiness inadvertently trips, blinds, or disarms a foe; deal Harm 2 to them.
+ HIT: You deal Harm 1 by complete accident, but choose one: you lose hold of your weapon, or you end up prone in an awkward spot.
+ MISS: Your clumsiness finally catches up with you; you fall square into harm's way and take Harm 2.
+
+2) Fall Into Treasure (EXPLORATION +INT)
+When you wander off-path, lean on a suspicious wall, or drop a coin down a dark hole, roll+INT.
+ WIN: You trigger a secret door, discover a forgotten chest, or bypass a maze; gain one Clue about the location's purpose.
+ HIT: You find something valuable or useful, but choose one: you set off a noisy alarm, or you get stuck in the opening and must be helped out.
+ MISS: You stumble right into the main lair or central trap; take Harm 1 and an enemy spots you.
+
+3) Smiling At Monsters (SOCIAL +CHA)
+When you approach a terrifying beast or villain with complete, innocent friendliness, roll+CHA.
+ WIN: The target is so bewildered by your lack of fear that they hesitate, talk to you, or spare your life.
+ HIT: The target pauses in confusion but demands an immediate gift, bribe, or answer to a riddle before moving.
+ MISS: The monster takes your lack of fear as a direct insult and attacks; take Harm 2.
+
+4) Pockets Full Of Clutter (PERMISSION)
+When you need an item and have nothing, reach into your oversized coat and pull out exactly what the situation demands - a rusty key, a half-eaten apple, a bent nail. The GM names it. You may use this once per scene without rolling.
+
+5) Too Dumb To Die (RECOVERY +CON)
+When you suffer Harm 3 or more in a single blow, roll+CON.
+ WIN: Your body twists in an impossible way; take only Harm 1 instead.
+ HIT: Take Harm 2, but choose one: you lose a treasured item, or you are left in a humiliating position the GM describes.
+ MISS: Pure luck runs out; take the full Harm and fall unconscious.
+
+6) The Drawn Card (NARRATIVE +WIS)
+When you have been wandering aimlessly for some time and pull a card from your smudged deck to decide what to do next, roll+WIS.
+ WIN: The card reveals an astonishingly accurate solution; gain one Clue that directly solves your current predicament.
+ HIT: The card gives helpful direction, but following it requires doing something absurd or highly inconvenient the GM describes.
+ MISS: You draw a dark card that spookily predicts immediate misfortune; take Harm 1 and lose one item from your pack.
+

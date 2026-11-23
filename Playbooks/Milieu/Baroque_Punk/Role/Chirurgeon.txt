@@ -1,0 +1,38 @@
+[II] Baroque Punk / Chirurgeon | Heart: 3
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Medical)
+
+A masked plague doctor and street anatomist who roams disease-ridden alleyways and battlefields, using bone-saws, leeching, and experimental salves to mend broken flesh and dissect living horrors. Others treat the bird-beaked mask as a grim omen until their limb turns black - then they pray for the chirurgeon's arrival. You view every patient as both sacred vessel and fascinating specimen, stitching wounds while mentally cataloguing side-effects. The Church calls your dissections heresy; you call them science. Your waxed canvas coat smells of vinegar and dried lavender, and your leather apron is perpetually caked in someone else's blood - usually fresh.
+
+1) Field Amputation & Trauma Care (Recovery +WIS)
+When you perform crude emergency surgery on a heavily wounded ally during or immediately after combat, roll+WIS.
+ WIN: You patch up their flesh and bone with practiced efficiency. They recover from Harm 2-3 and can act normally again.
+ HIT: The surgery succeeds but the process is excruciating - choose one: they are dazed by pain (cannot take an action this turn), the wound leaves a permanent physical scar, or you must use your last clean suture thread now.
+ MISS: Your blade slips or gangrene sets in rapidly. They suffer Harm 1 and you lose your sharpest scalpel to the wound.
+
+2) Precision Scalpel Strike (Combat +DEX)
+When you strike at an opponent's vital arteries, tendons, or nerve clusters with a scalpel or surgical lancet, roll+DEX.
+ WIN: Your blade finds its mark. They suffer Harm 3 and choose one: their weapon arm is disabled, blood blinds them from your face, or a sliced tendon drops them to one knee.
+ HIT: You wound them but are locked in tight quarters - they suffer Harm 2 and choose one: you take a counter-strike (Harm 1), your scalpel snaps, or blood splatters your mask obscuring your sight.
+ MISS: You miss the vital node completely, exposing yourself. They strike first and deal Harm 2 before you can react.
+
+3) Anatomical Inspection (Exploration +INT)
+When you examine a corpse, monster specimen, or strange biological mutation, roll+INT.
+ WIN: You read the tissue like a book. Gain two Clues from this list: what disease/poison/weapon caused death; the precise anatomical weak point on similar living specimens; how long ago death occurred and whether the victim was modified before dying.
+ HIT: Gain one Clue from the list above.
+ MISS: You misread the pathology or expose yourself to lingering contagion. Suffer Harm 1 and gain a false Clue that seems plausible but is wrong.
+
+4) Leeching & Blood-Purge (Recovery +CON)
+When you apply medicinal leeches and chemical poultices to draw out toxins, plagues, or dark curses from a patient's bloodstream, roll+CON.
+ WIN: You completely drain the affliction. The target is cleansed of poisons, paralytics, or minor occult blights and gains temporary immunity to disease for one day.
+ HIT: The affliction is drawn out but the procedure weakens the host - choose one: they are left physically exhausted (cannot take more than one action per turn until rested), the leeches burst with corrupted blood tainting the room, or you must discard your finest jar of leeches as ruined.
+ MISS: The plague or toxin reacts violently to the treatment, spreading to you or escalating rapidly in the patient. Both suffer Harm 2 and the affliction becomes harder to treat.
+
+5) Experimental Mutagenic Salve (Risk +INT)
+When you brew and apply a volatile, untested compound to grant temporary physical enhancements to yourself or an ally, roll+INT.
+ WIN: The subject's body surges with unnatural vigor. They ignore all pain and movement penalties for one scene and their strikes deal Harm 4 instead of normal damage.
+ HIT: The mutagen takes effect but the body rejects the unnatural compounds - choose one: they take Harm 1 when the salve wears off, suffer violent tremors (they fumble tools or weapons on their next action), or you must use up your rarest ingredient now.
+ MISS: The salve causes catastrophic organ rejection or violent muscle spasms. They suffer Harm 3 and collapse unconscious for the rest of the scene.
+
+6) Quarantine & Contagion Control (Narrative)
+When you declare a plague quarantine or establish a lazaretto to lock down a building, street, or city quarter, the fiction must honour your medical authority. Local guards and terrified citizens obey, sealing off the area and preventing entry or exit. However, choose one consequence: desperate citizens attempt to riot against your barriers within the hour; Church inquisitors demand access to inspect for heresy before dawn; or maintaining the seal requires you to personally oversee it, tying up your time until the threat is contained.
+

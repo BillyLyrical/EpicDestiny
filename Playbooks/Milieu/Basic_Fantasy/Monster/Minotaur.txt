@@ -1,0 +1,39 @@
+[II] Basic Fantasy / Minotaur | Heart: 5
+Signature: Looks(Imposing) Background(Outsider) Drive(Survival) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+A massive horned bovine warrior who navigates twisting labyrinths with instinctive ease and charges into battle with crushing force. Your curved black horns, brass nose ring, and iron-shod hooves mark you as a creature of the deep maze - part beast, part guardian, entirely territorial. You bellow to claim space, map dungeons by smell and hoof-prints rather than sight, and prove that brute momentum trumps cleverness in the dark corridors where monsters dwell.
+
+1) Horn Charge (COMBAT +STR)
+When you build up speed and lower your horns to gore a target, roll+STR.
+ WIN: Deal Harm 2 and choose one: knock the target prone or smash them through a wooden obstacle.
+ HIT: Deal Harm 1 but overextend - your horns lodge in their shield or you crash into a stone wall taking Harm 1.
+ MISS: You miss entirely and crash heavily, leaving yourself dazed and exposed to attack.
+
+2) Maze-Walker (EXPLORATION +WIS)
+When you study a complex dungeon level or twisting network of passages, roll+WIS.
+ WIN: Ask the GM two questions from this list and take one Clue about the layout.
+ HIT: Ask one question but tracing the paths reveals a dangerous predator roaming nearby.
+ MISS: An unexpected cave-in distorts the floor plan; you lose your bearings momentarily.
+Questions: Where is the central chamber? Which path avoids major traps? Where is the nearest hidden exit or dead end?
+
+3) Bovine Bellow (SOCIAL +CHA)
+When you bellow a deafening roar to claim territory or intimidate foes, roll+CHA.
+ WIN: Nearby foes lose their nerve and step back; one enemy flees or yields ground.
+ HIT: One foe hesitates but your roar alerts distant roaming monsters to your position.
+ MISS: Your roar challenges an apex predator who accepts immediately and charges toward you.
+
+4) Thick Skull (RECOVERY +CON)
+When you take a heavy blow to the head or suffer a knock-down effect, you can choose to stay on your feet. If you do, pick one: your vision blurs and you fumble your next attack roll or your helmet snaps and you take Harm 1. Either way, you remain standing and ready to strike back.
+
+5) Hoof Trample (COMBAT +DEX)
+When you crush a prone or smaller enemy under your heavy iron-shod hooves, roll+DEX.
+ WIN: Deal Harm 2 and pin the enemy to the floor; they cannot rise until you step away.
+ HIT: Deal Harm 1 but lose your footing on slick flagstones or the target catches your ankle.
+ MISS: The target rolls out of the way, leaving you off-balance and exposed.
+
+6) Territorial Anchor (NARRATIVE +CON)
+When you plant your hooves in a doorway or chokepoint and refuse to let any enemy pass, roll+CON.
+ WIN: No enemy can pass your position; you absorb one incoming hit entirely without taking Harm.
+ HIT: You hold the line but take Harm 1 from concentrated attacks or your shield splinters.
+ MISS: Overwhelming force breaks your stance, driving you back and leaving your allies exposed.
+

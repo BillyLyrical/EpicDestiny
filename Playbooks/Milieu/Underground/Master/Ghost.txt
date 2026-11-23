@@ -1,0 +1,41 @@
+[II] Underground / Ghost | Heart: 3
+Signature: Looks(Unassuming) Background(Underworld) Drive(Revenge) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A retired master criminal whose legendary impossible heist earned them ghost-like status in the underworld. Now they return to resolve debts or settle scores using deep tradecraft and an identity that is both shield and prison. Their unremarkable face conceals eyes that map exits; their tailored suit hides years of calloused skill with wire, lock, and silenced steel.
+
+1) Phantom Identity (Social +INT)
+When you assume a fake persona to infiltrate a secure area or deceive an NPC, roll+INT.
+ WIN: You are perfectly believable; gain a Clue about the target's inner circle or plans through this identity.
+ HIT: You pass as plausible, but keen observers watch you more closely and suspect something is wrong.
+ MISS: Your cover is blown immediately; you are recognised as an impostor and must flee or fight.
+
+2) Clean Escape (Risk +DEX)
+When fleeing from pursuers through a confined space such as a building, alley, or room, roll+DEX.
+ WIN: You vanish into the architecture; leave no trace and gain a Clue about pursuer tactics from observing them retreat.
+ HIT: You escape but leave behind evidence such as a glove or shell casing that can be traced back to you.
+ MISS: You are cornered; take Harm 2 as you fight your way out or surrender to your pursuers.
+
+3) Tradecraft Master (Exploration +WIS)
+When analysing a secure location, lock, or guard pattern before an operation, roll+WIS.
+ WIN: You identify the impossible flaw in security; gain 2 Clues about vulnerabilities and the exact path to success.
+ HIT: You find a viable route but it requires sacrifice - choose one: leave a teammate behind, destroy a valuable item, or take Harm 1 yourself.
+ MISS: Your analysis is flawed; you walk into a trap or an alarm triggers early, alerting all guards in the area.
+
+4) Unseen Touch (Combat +DEX)
+When attacking from stealth or disabling a target without noise or mess, roll+DEX.
+ WIN: The target is neutralised silently; no alarm is raised and the body is hidden automatically. Gain a Clue from their person.
+ HIT: You neutralise the target but it makes a sound or leaves a bloodstain found in moments - nearby guards become alert.
+ MISS: Your attack fails or alerts others; you are now in open combat with the target's armed and ready allies.
+
+5) Legendary Whisper (Social +CHA)
+When using your reputation to influence a high-level NPC or criminal organisation, roll+CHA.
+ WIN: They believe you are the Ghost; they grant your request out of fear or respect and owe you a future favour.
+ HIT: They suspect but are not sure; they agree to your terms but demand a heavy price or dangerous task in return - choose what they want.
+ MISS: They call your bluff or realise you are an impostor; they react with violence or betrayal, turning all their resources against you.
+
+6) Retirement Protocol (Narrative +WIS)
+When revealing your true identity to an ally or enemy to change their behaviour, roll+WIS.
+ WIN: The revelation shocks them into compliance or betrayal of their own side; they act according to your will for one scene.
+ HIT: They are conflicted; they agree to help but demand a price later, or flee in terror leaving you exposed to others nearby.
+ MISS: Your identity is now known to the wrong people; the underworld hunts you with renewed vigour and you gain a new persistent enemy.
+

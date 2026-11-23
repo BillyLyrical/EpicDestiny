@@ -1,0 +1,39 @@
+[II] Alternatives / Cleric as Barbarian | Heart: 4
+Caster: Level II: Divine (Holy, Blessing, Banishing)
+Signature: Looks(Imposing, Ragged) Background(Clerical, Military) Drive(Devotion, Justice) Weapon(Heavy, Martial) Armour(Standard) Mobility(Foot) Kit(Combat, Esoteric)
+
+You are the wrath of a demanding god made flesh: a walking sermon of blood, bruises and righteous destruction. You do not offer quiet prayers at the bedside or gently counsel the troubled. You preach with a battleaxe, bless with a bloodied fist and deliver divine judgements at the top of your lungs. When battle begins, you become a terrifying instrument of divine purpose, charging into danger with prophetic ravings and a disregard for personal safety. 
+
+1) Sermon Of The Iron Fist (COMBAT +STR)
+When you charge an enemy while proclaiming your deity's judgement, turning your attack into a terrifying act of religious conviction, roll+STR.
+ WIN: Inflict Harm 3. Your target is overwhelmed by your fury and must flee, surrender or abandon their immediate objective.
+ HIT: Inflict Harm 2, but your reckless charge exposes you to a counterattack, suffering Harm 1.
+ MISS: Inflict Harm 1, but your attack leaves you dangerously exposed and an enemy strikes you for Harm 2.
+
+2) Blessed Be The Blood (RECOVERY +CON)
+When you perform a brutal battlefield blessing, pressing your bloodied hands against a wounded believer and demanding that they rise, roll+CON.
+ WIN: Heal 2 Harm. The recipient rises immediately, able to act despite their injuries.
+ HIT: Heal 1 Harm, but you suffer Harm 1 as the blessing draws upon your own vitality.
+ MISS: Your blessing becomes a terrifying spectacle. The recipient suffers Harm 1, and their faith in you is shaken.
+
+3) The Unquestioning Faith (THEMATIC)
+Your faith cannot be easily shaken by threats, supernatural intimidation, blasphemy or displays of terrifying power. You can recognise when an entity or person is genuinely hostile to your deity, its sacred places or its faithful. However, you are not necessarily good at distinguishing divine truth from your own certainty, and your convictions can lead you into spectacularly inappropriate confrontations.
+
+4) No Retreat, No Absolution (RISK +DEX)
+When you refuse to retreat from an immediate threat because abandoning your position would leave the faithful exposed, roll+DEX.
+ WIN: Hold your ground against the threat, protecting those behind you. Enemies cannot force their way past you without first overcoming your position.
+ HIT: You hold the line, but suffer Harm 2 and lose your weapon, shield or a piece of armour.
+ MISS: Your defiance becomes disastrous. You suffer Harm 3, and the enemy breaks through towards those you swore to protect.
+
+5) The Lord's Terrible Judgement (MAGIC +WIS)
+When you invoke your deity's wrath against an undead creature, demon, blasphemer or desecrator, demanding divine judgement rather than merely attacking, roll+WIS.
+ WIN: Your target is struck by divine terror. It suffers Harm 3 and cannot approach you or your declared companions while your condemnation continues.
+ HIT: Your target suffers Harm 2, but the judgement also reveals your presence to every supernatural entity within the immediate area.
+ MISS: Your deity's response is unmistakable but unwelcome. The target is spared, and a different nearby creature becomes the focus of divine wrath.
+
+6) A Martyr's Glory (NARRATIVE +CHA)
+When you deliberately accept a terrible wound in front of witnesses, proclaiming it a sacred sacrifice for your deity, roll+CHA.
+ WIN: Your suffering becomes a powerful demonstration of faith. Those who witness it rally to your cause, and one hostile believer or wavering ally openly changes sides.
+ HIT: Your sacrifice inspires the faithful, but someone interprets your actions as a demand for further sacrifice and puts an innocent person in danger.
+ MISS: Your display is seen as madness, arrogance or divine punishment. Your intended audience turns against you, and someone publicly questions whether your deity still favours you.
+

@@ -1,0 +1,38 @@
+[I] Pulp / Star Athlete | Heart: 3
+Signature: Looks(Imposing) Background(Ellite) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A star varsity athlete and hometown hero who uses explosive physical power, team leadership, and relentless momentum to steamroll obstacles and protect their crew. You charge where others hesitate, rally those around you with booming confidence, and read opponents' strategies like a well-worn playbook. Your letterman jacket bears the scars of countless games, and your championship ring catches the light as you step onto any field.
+
+1) Power Sweep (COMBAT +STR)
+When you lower your shoulder and charge straight through a line of opponents or physical barrier, roll+STR.
+ WIN: You smash through cleanly. Deal Harm 2 to all in your path and knock them prone.
+ HIT: You breach the line but take Harm 1 from glancing blows or snagged equipment.
+ MISS: You charge into an unyielding obstacle. Take Harm 2 and land prone, exposed to attack.
+
+2) Hail Mary (RISK +DEX)
+When you make an all-or-nothing desperate throw, catch, or athletic leap across a dangerous gap, roll+DEX.
+ WIN: You complete the play flawlessly. Land safely with your item secured in hand.
+ HIT: You pull off the play but take Harm 1 from the rough landing or drop a held item.
+ MISS: The play fails. Your item drops into enemy hands and you land prone, exposed.
+
+3) Team Captain (SOCIAL +CHA)
+When you deliver a booming pep talk or bark tactical commands to rally your team, roll+CHA.
+ WIN: Your enthusiasm is infectious. All allies clear one fear or mental debuff and may act first in the next exchange.
+ HIT: They rally but you draw attention. Enemies focus their attacks on you.
+ MISS: Your speech comes off as obnoxious bluster. Allies become demoralised and hesitate to act.
+
+4) Read the Defense (EXPLORATION +INT)
+When you study an opposing group, formation, or trap to spot tactical weak points, roll+INT.
+ WIN: You decode their playbook. Ask the GM one question: Where is the weak gap? Who calls their plays? What trap are they setting?
+ HIT: You spot a vulnerability but miss a trick. The enemy notices you scouting them.
+ MISS: You misread the defensive alignment and walk straight into an ambush. Take Harm 1.
+
+5) Iron Conditioning (RECOVERY +CON)
+When you push past extreme physical exhaustion, blunt trauma, or cramping through sheer varsity conditioning, roll+CON.
+ WIN: You shake off the pain entirely. Heal one instance of Harm and clear one physical debuff.
+ HIT: You push through but fatigue catches up. Your movements become sluggish and uncoordinated for the rest of the scene.
+ MISS: Your body gives out. Collapse from muscle cramps or exhaustion, prone until helped.
+
+6) Lead Blocker (COMBAT)
+When an ally near you is targeted by a physical attack or hazard, you may hurl yourself into the path. You take the harm intended for them instead. If the harm would be 3 or more, you also land prone from the impact.
+

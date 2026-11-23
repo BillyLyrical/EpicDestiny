@@ -1,0 +1,41 @@
+[I] Basic Fantasy / Orc | Heart: 4
+Signature: Looks(Imposing) Background(Underworld) Drive(Survival) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+A relentless subterranean warrior who relies on brutal strength, cunning pragmatism, and raw instinct to survive where others perish. Your infravision lets you see clearly in pitch darkness up to sixty feet, but direct sunlight blinds and disorients you - you avoid it whenever possible. When you have absorbed enough Harm to fall, your savage blood refuses to yield; you can make one final desperate attack before collapsing. You fight best in the dark, holding narrow chokepoints where your thick hide and heavy weapon turn corridors into killing grounds.
+
+1) Brutal Smash (COMBAT +STR)
+When you swing a heavy melee weapon with full force to shatter an enemy's guard or armour, roll+STR.
+ WIN: Deal Harm 2 and break their defence - their shield splinters or weapon drops from their grip.
+ HIT: Deal Harm 1, but your wild swing leaves you open - the enemy lands a counter-strike for Harm 1, or you lose your footing and stumble back.
+ MISS: Your axe bites into stone instead of flesh, lodging fast. The enemy seizes the moment to strike you for Harm 2 while you wrench it free.
+
+2) Warren Sense (EXPLORATION +WIS)
+When you read the signs, smells, and drafts of underground tunnels or claustrophobic dungeons, roll+WIS.
+ WIN: You discern two truths - what dangerous creature passed through recently, where the nearest exit lies, or what structural hazard waits ahead. Your party moves with confidence.
+ HIT: You learn one truth, but your careful sniffing and listening alerts something nearby to your presence. It stirs in the dark.
+ MISS: You misread the darkness entirely. Your party follows you into a dead end where a lurking predator has been waiting.
+
+3) Tusk-Baring Menace (SOCIAL +CHA)
+When you use your brutal physical presence to intimidate, bully, or browbeat an NPC, roll+CHA.
+ WIN: They break and submit - yielding information, standing aside, or fleeing in terror. Your word is law here.
+ HIT: They back down, but choose one: they hold a bitter grudge and plot revenge, demand a bribe before cooperating, or loudly alert nearby guards to your presence.
+ MISS: Your threat provokes outright violence. The NPC draws steel or blows a horn, summoning armed reinforcements who view you as the aggressor.
+
+4) Cunning Scavenger (EXPLORATION +INT)
+When you examine a slain monster, enemy camp, or pile of dungeon rubble for usable scrap and gear, roll+INT.
+ WIN: You piece together something immediately useful - salvage polished gold coins and trinkets, craft a sturdy makeshift weapon, and find rations of dried meat.
+ HIT: You find something useful, but choose one: it is fragile and will break after one use, or your searching takes long enough to trigger a wandering encounter.
+ MISS: Your rummaging disturbs something foul - a hidden trap springs, or you unearth a nest of venomous creatures that swarm toward you.
+
+5) Blood Fret (RISK +STR)
+When you throw caution to the wind and dive into a hopeless melee against overwhelming odds, roll+STR.
+ WIN: Your bloodlust fuels impossible strength. You smash through an enemy line, shrug off a blow that would fell others, and cleave through a minion in one stroke.
+ HIT: You surge forward with terrifying force, but choose one: your wild swings leave you open to a counter-strike for Harm 1, or you give away your position to other nearby foes who now turn their attention to you.
+ MISS: Your bloodlust blinds you entirely. You charge past your allies into the enemy's rear guard, cut off and surrounded by foes who now focus on you alone.
+
+6) Ambush Pounce (STEALTH +DEX)
+When you strike at an unsuspecting target from pitch darkness or a hidden high ledge, roll+DEX.
+ WIN: You catch them completely unawares - deal Harm 3 and knock the target prone, their balance shattered by your sudden weight.
+ HIT: You hit hard with your surprise attack for Harm 2, but choose one: the violent collision leaves you off-balance and vulnerable to the next blow, or you give away your position to other nearby foes who now see where you lurk.
+ MISS: You leap into empty air or misjudge the distance entirely. You crash to the ground for Harm 2 while your intended target draws their weapon and prepares to strike back.
+

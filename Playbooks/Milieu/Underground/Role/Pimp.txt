@@ -1,0 +1,38 @@
+[II] Underground Pimp | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Vehicle) Kit(Influence)
+
+You manage human desperation as currency, building an empire of obligations that can elevate you to luxury or crush you under its own weight. You read what people want before they know it themselves, offer them gilded cages disguised as opportunity, and collect when the time comes. Your power lies not in force but in knowing exactly how much pressure each person can bear before breaking - and ensuring you are there to catch the pieces.
+
+1) Read Their Want (Thematic +WIS)
+When you study someone to find what they secretly desire or fear losing, roll+WIS.
+ WIN: You learn their true want and how to exploit it. Gain a Clue about their weakness.
+ HIT: You sense their desperation but not the specifics. The GM tells you one thing they want and one thing that would crush them.
+ MISS: They notice you sizing them up and become guarded. They gain a Clue about your intentions.
+
+2) Offer the Gilded Leash (Social +CHA)
+When you present someone with an opportunity tailored to their desire, binding them through obligation rather than force, roll+CHA.
+ WIN: They accept and are bound to you. You may command one thing of them per scene without resistance.
+ HIT: They accept but attach a condition or expectation that will cost you later. The GM names it.
+ MISS: They see the strings attached and reject you publicly. They become hostile and warn others in their circle.
+
+3) Collect What is Owed (Risk +INT)
+When you call in a debt, skim profits from an operation, or extract payment through clever accounting, roll+INT.
+ WIN: You get what is owed plus interest. Gain a Clue about another opportunity for profit.
+ HIT: You collect but create a discrepancy that will be noticed. The GM marks this as a future complication.
+ MISS: Your collection is challenged openly. Lose the claim and take Harm 1 from the confrontation or social fallout.
+
+4) The Look (Performance)
+When you fix your gaze on a low-level thug, mark, or minor authority figure to assert dominance without words, they freeze for one turn, uncertain whether to act. If they are armed and hostile, they must choose: back down or open fire - the GM decides based on their character. You may use this once per scene.
+
+5) Heavy Hand (Combat +STR)
+When you use physical violence to enforce your will on a subordinate or rival who has defied you, roll+STR.
+ WIN: You break them physically and psychologically. They obey your next command without resistance. Witnesses gain respect for you.
+ HIT: You injure them but the act is messy and draws attention. Take Harm 1 from the struggle; they obey but harbour deep resentment that may lead to betrayal.
+ MISS: Your attack fails or is countered. The target laughs at your softness, gaining confidence to defy you further. Take Harm 2.
+
+6) Leveraged Loyalty (Narrative +CHA)
+Once per session, when you force a high-stakes choice upon an ally, rival, or authority figure using all the leverage you have accumulated against them, roll+CHA.
+ WIN: They concede completely to your terms. This may shift the balance of power in your favour permanently. Gain 2 Clues about their remaining weaknesses.
+ HIT: They concede but embed a poison pill - a condition that will hurt you later or cause larger conflict. You may trade one Clue you hold about them to mitigate this, or accept it fully.
+ MISS: Your leverage is called as bluff or countered by equal force. Everyone present learns your methods and becomes wary of you. The GM gains a Clue about how to undermine your operation.
+

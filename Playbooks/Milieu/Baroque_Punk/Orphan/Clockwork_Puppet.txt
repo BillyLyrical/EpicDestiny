@@ -1,0 +1,41 @@
+[II] Clockwork Puppet | Heart: 4
+Signature: Looks(Imposing) Background(Trade) Drive(Protection) Weapon(Heavy) Armour(Heavy) Mobility(Foot) Kit(Technical)
+
+Rebuilt with brass gears and pneumatic valves after a lethal workshop accident, this traumatised orphan struggles with their lost humanity while acting as an immovable clockwork protector for their chosen family. Their ticking chest cavity and cold porcelain mask belie the desperate need to feel human - they calculate death chances then throw themselves into the fray anyway, forging small brass charms to remind others they are safe.
+
+1) Ballistic Trajectory (Exploration +INT)
+When you study an incoming projectile, war-machine, or field of fire, roll+INT.
+ WIN: Your clockwork mind calculates exact trajectories. You point out safe paths and weak points to your allies.
+ HIT: You calculate the path but processing overloads your gears - gain a Clue about the attack pattern, but your joints lock up momentarily.
+ MISS: A gear jams during calculation. You are blind to the incoming attack and take Harm 2 from the first strike.
+
+2) Lock Brass Joints (Combat +CON)
+When you brace yourself to act as an immovable bulwark against a charge, explosion, or collapse, roll+CON.
+ WIN: You lock your joints into solid position. You stand completely unmoved, absorbing the force entirely and shielding those behind you.
+ HIT: You hold the line but the force strains your frame - choose one: vent scalding steam at nearby foes (they take Harm 1), crack a brass valve (you take Harm 1), or freeze in place until an ally assists.
+ MISS: Your brass joints buckle under pressure, causing internal damage. You take Harm 2 and fall to one knee.
+
+3) Ticking Heart (Risk +WIS)
+When emotional distress threatens to overwhelm you during a crisis, roll+WIS.
+ WIN: You synthesise your feelings into cold, quiet focus. Your brass heart steadies and you gain clarity on the situation.
+ HIT: You stay functional but must choose - lock down your human feelings (you become harder to reach socially) or vent scalding heat to protect an ally (they are safe but you take Harm 1).
+ MISS: Your brass heart overheats, causing panic and mechanical malfunction. Steam erupts from your joints and you stumble backward.
+
+4) Pneumatic Vent (Stealth +DEX)
+When you release controlled bursts of steam and acoustic dampening to move silently or obscure sight, roll+DEX.
+ WIN: You vanish into a cloud of silent steam. You gain cover and can reposition unseen.
+ HIT: You slip away but the thermal discharge leaves a trace - choose one: leave a lingering trail of hot condensate, make a loud hiss that attracts attention after you pass, or consume your remaining mobility for this scene.
+ MISS: A relief valve blows loudly, exposing your exact location in a burst of noise and steam.
+
+5) Piston Strike (Combat +STR)
+When you unleash a spring-loaded, pneumatic strike into a foe or barrier, roll+STR.
+ WIN: Your blow delivers devastating impact. Deal Harm 3 and choose one: shatter an enemy weapon or shield, breach a fortified door, or throw a target across the room.
+ HIT: You deliver a heavy hit but the mechanical recoil shakes your chassis - deal Harm 2 and choose one: your strike arm locks up until reset, you lose your footing, or you draw primary aggression from all nearby foes.
+ MISS: The strike misfires, damaging your internal gears. You take Harm 1 and leave yourself exposed.
+
+6) Soul in the Machine (Narrative +CON)
+When you push your clockwork body beyond design limits to construct or defend a communal sanctuary, roll+CON.
+ WIN: You forge an unyielding refuge for your chosen family. Choose two: defensive walls withstand siege, mechanical traps automatically defend the perimeter, or your party can repair gear and clear trauma in half the usual time.
+ HIT: The sanctuary is fortified but the continuous physical strain leaves your frame severely damaged - you take Harm 2 until extensive repairs can be made.
+ MISS: Your internal core overloads during construction, damaging the haven's foundation and alerting pursuers to its location.
+

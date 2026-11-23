@@ -1,0 +1,38 @@
+[III] Cartel Boss | Heart: 3
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Transport) Kit(Influence)
+
+You control the flow of everything valuable that moves through the city's shadows. Not just the goods themselves but the channels they travel by - docks, rail yards, warehouses, and the officials who look away when paid. Your power lies in monopoly and infrastructure; you do not merely sell contraband, you decide what reaches the streets at all and at what price. Rivals fear your logistics more than your guns because you can starve them into submission without firing a shot.
+
+1) Choke The Flow (Narrative +INT)
+When you exert control over the flow of goods in a region, roll+INT.
+ WIN: You dictate price and availability of one contraband type for a week; dealers must buy from you or face accidents.
+ HIT: You control supply for 48 hours, but a new player emerges to challenge your grip on the market.
+ MISS: Your shipments are seized or diverted; law enforcement or rivals now watch your routes closely.
+
+2) Run The Line (Risk +DEX)
+When you move contraband through contested territory, roll+DEX.
+ WIN: The shipment arrives intact and on time; you gain a Clue about a rival's weakness exposed during transit.
+ HIT: The shipment arrives but is delayed or damaged; take Harm 1 from the fallout as you deal with angry buyers.
+ MISS: The shipment is seized or lost; your route is now compromised and known to enemies.
+
+3) Crush The Rival (Social +CHA)
+When you use your network to isolate and destroy a specific rival's operation, roll+CHA.
+ WIN: Their supply lines are severed; they must sell their assets to you or vanish from the city entirely.
+ HIT: Their business is crippled but not destroyed; they gain a Clue about your methods that could be used against you later.
+ MISS: Your attempt backfires, drawing heat to your own operations and alerting law enforcement to your involvement.
+
+4) Find What's Hidden (Exploration +WIS)
+When you use your knowledge of the underground economy to locate a rare item or person, roll+WIS.
+ WIN: You find exactly what you seek within 24 hours; it arrives at your designated location.
+ HIT: You find a solid lead but must spend a favour from your network to follow it through to completion.
+ MISS: The search alerts others to your interest; the target becomes harder to find or disappears entirely.
+
+5) Stand At The Hub (Combat +STR)
+When you personally intervene in a conflict at one of your transport hubs, roll+STR.
+ WIN: You overpower the opposition with brute force and intimidation; they flee or surrender, your authority reinforced.
+ HIT: You drive them off but take Harm 2; your reputation for strength is maintained through visible pain.
+ MISS: You are outmatched or outmaneuvered; retreat leaving the hub vulnerable for 24 hours while you recover.
+
+6) The Warehouse Stands (Thematic)
+When you operate from or near one of your established strongholds, declare that your infrastructure provides concrete advantage: an escape route opens for you and your crew, a safe room appears to shelter wounded allies, or a trusted contact emerges with supplies or information. Accept whatever cost the situation demands in time, exposure, or favours owed.
+

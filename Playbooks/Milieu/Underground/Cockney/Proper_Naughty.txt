@@ -1,0 +1,41 @@
+[I] Underground / Proper Naughty | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A nimble street criminal who treats the city's underbelly as a playground of risk and reward. You turn every crisis into a game, trading audacity for advantage and leaving chaos in your wake. Your luck is not random - it is earned through cheek, spent on impossible escapes, and always balanced by the price you leave behind for someone else to find.
+
+1) Cheeky Smile (Social +CHA)
+When you use humor or faux-innocence to deflect suspicion from yourself or an ally, roll+CHA.
+ WIN: They believe your innocence; they turn their attention elsewhere entirely.
+ HIT: They are suspicious but cannot prove it; they keep watching you closely.
+ MISS: Your joke lands poorly; they become hostile and alert others nearby.
+
+2) Blag and Run (Risk +DEX)
+When you snatch an item in broad daylight or from a guarded spot, roll+DEX.
+ WIN: You get the item and disappear into the crowd unnoticed.
+ HIT: You get the item but are spotted; the chase begins immediately.
+ MISS: You are caught red-handed; lose your tool of choice as evidence.
+
+3) Street Whisper (Exploration)
+When you spend time listening to street gossip or eavesdropping on criminals, choose one:
+- Learn your target's routine; they will be at a predictable location tomorrow.
+- Discover their valuables' location; but the source demands a cut of what you steal.
+- Identify an insider contact; but using them alerts your target to increased security.
+
+4) Slippery Scamp (Combat +CON)
+When fighting in a crowded or cluttered area, roll+CON.
+ WIN: You use the environment to trip and trap an opponent; they fall prone and cannot act next turn.
+ HIT: You avoid damage but lose your footing; you cannot move next turn.
+ MISS: You stumble into a hazard; take Harm 1 and are prone.
+
+5) Light-Hearted Chaos (Narrative +STR)
+When you create a diversion using your environment to distract a large group, roll+STR.
+ WIN: The chaos lasts long enough for your primary goal; everyone focuses on the distraction.
+ HIT: The diversion works but draws attention directly to you; you must flee immediately.
+ MISS: Your "chaos" is predictable; guards focus on you while your allies are caught.
+
+6) Too Fast for the Law (Risk +WIS)
+When pursued by multiple authorities through the city, roll+WIS. Before rolling, you may choose to abandon a valuable item as a decoy - if you do, treat a HIT as a WIN but the pursuers find what you left and learn your identity or destination from it.
+ WIN: You vanish completely into the urban maze; the pursuit ends in confusion.
+ HIT: You escape but leave a distinct clue behind; the law knows where you're heading next.
+ MISS: You are cornered; must surrender or fight at -1 to all combat moves.
+

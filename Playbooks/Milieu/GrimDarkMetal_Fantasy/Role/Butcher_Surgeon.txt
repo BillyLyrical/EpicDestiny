@@ -1,0 +1,41 @@
+[I] GrimDarkMetal Fantasy / Butcher Surgeon | Heart: 3
+Signature: Looks(Ragged) Background(Outsider) Drive(Curiosity) Weapon(Heavy) Armour(Light) Kit(Medical)
+
+A blood-spattered field surgeon who repairs broken flesh with rusty tools and sinister pragmatic urgency in a decaying fantasy wasteland. You see every body as both patient and potential donor, every wound as an opportunity to demonstrate your grim art. Your healing is brutal and effective; your threats are equally so. Companions flinch when you draw your bone-saw but know they would die without your stitches. You carry the stink of vinegar and rot like a badge of honour, and you never run from a fresh corpse - it is too valuable to waste.
+
+1) Hack and Harvest (Combat +STR)
+When you swing your cleaver or saw into a living target to harvest usable parts mid-fight, roll+STR.
+ WIN: You deal Harm 3 and gain a fresh piece of viable flesh from the wound.
+ HIT: You deal Harm 2, but choose one: your blade sticks in bone and you must wrench it free; the harvested flesh is torn and ruined; or you expose yourself to an immediate counter-attack.
+ MISS: Your blade bites into empty space or heavy armour. The target deals Harm 1 to you as they twist away.
+
+2) Battlefield Stitching (Recovery +INT)
+When you aggressively stitch, cauterize, or staple a comrade's open wounds in the heat of battle, roll+INT.
+ WIN: The target heals Harm 3 and can move freely again.
+ HIT: The target heals Harm 2, but choose one: their screams alert nearby foes; they stagger back from shock and must brace themselves; or you consume your last suture thread and cautery fuel.
+ MISS: Your hasty stitching catches a nerve or vein. The target takes Harm 1 and bleeds freely until properly treated.
+
+3) Anatomical Insight (Exploration +WIS)
+When you examine a carcass, monster corpse, or bizarre anatomical mutation, roll+WIS.
+ WIN: You identify its structural weakness and gain a Clue about how to exploit it in combat.
+ HIT: You discover the weakness, but revealing it requires close-quarters risk or exposes a gruesome secret about the creature's origins that unsettles your companions.
+ MISS: You misread the creature's strange physiology. Your companions now distrust your medical judgement until you prove yourself again.
+
+4) Butcher's Threat (Social +CHA)
+When you visually demonstrate your terrifying medical tools or detail how you plan to carve up an NPC, roll+CHA.
+ WIN: The NPC is intimidated and gives in to your demand, or flees in horror.
+ HIT: The NPC hesitates or backs off, but choose one: they harbour deep hatred and will seek revenge; they scream for help from others nearby; or they demand a price before complying.
+ MISS: Your threats sound unhinged or comical. The NPC laughs at you and their companions draw their weapons.
+
+5) Precision Vivisection (Combat +DEX)
+When you strike at a foe with surgical precision, aiming for a vital joint, tendon, or organ, roll+DEX.
+ WIN: You deal Harm 2 and choose one targeted effect: sever a tendon so they cannot move; blind an eye so they miss their next attack; or nick a major artery so they take Harm 1 at the end of the scene.
+ HIT: You deal Harm 1 and inflict the targeted effect, but blood sprays into your eyes and you must blink it away before acting again.
+ MISS: You miscalculate the target's anatomy or hit heavy bone. Your blade jams and the target deals Harm 2 to you as they strike back.
+
+6) Unholy Resuscitation (Magic +CON)
+When you pump unstable storm-electricity, vinegar, and scrap-flesh into a freshly deceased companion who died within this scene, roll+CON.
+ WIN: You shock their heart back to life. They return at Harm 4, ready to fight.
+ HIT: They drag themselves back from death at Harm 4, but choose one: they bear a permanent gruesome scar; they carry a necrotic tremor that makes fine motor tasks difficult; or they require double rations of raw meat to heal properly in the future.
+ MISS: The shock reanimates the body as an aggressive abomination that immediately attacks your companions with Harm 3 strikes.
+

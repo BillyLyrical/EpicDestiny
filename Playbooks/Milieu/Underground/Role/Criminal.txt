@@ -1,0 +1,41 @@
+[I] Underground / Criminal | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A specialist in breaching secure spaces and navigating the city's hidden arteries for profit or survival. They move through urban shadows with precision, always planning three steps ahead while knowing that betrayal lurks at every corner. Their hands are tool-worn, their eyes nervous but calculating; they trust no one completely yet depend on a network of contacts to pull off each job.
+
+1) Casing the Joint (Exploration +INT)
+When you spend time observing a target location before a job, roll+INT.
+ WIN: You identify two security weaknesses and one escape route. Gain 2 Clues about the layout.
+ HIT: You find one weakness or escape route. Gain 1 Clue but a guard notices your loitering.
+ MISS: You are spotted by a suspicious guard or camera; the location is now "Hot" (harder to enter).
+
+2) Tools of the Trade (Crafting +DEX)
+When you use specialised tools to bypass a simple lock, vent, or grate, roll+DEX.
+ WIN: You bypass it silently and quickly; gain +1 forward on your next move in this sequence.
+ HIT: You bypass it but make a noise or leave a trace such as a scuff mark or dropped tool.
+ MISS: The tool breaks or jams; you must spend 1 Clue to fix it or find another way.
+
+3) Alarm Breaker (Risk +WIS)
+When you attempt to disable an electronic or mechanical alarm system, roll+WIS.
+ WIN: The alarm is disabled for the duration of the heist; no one knows it is offline.
+ HIT: The alarm is disabled but a silent signal reaches a security company arriving in 1d6 minutes.
+ MISS: You trigger the alarm immediately; all guards are alerted and the location becomes "Hot".
+
+4) Precision Job (Stealth +DEX)
+When you perform a delicate task under pressure such as picking a high-security lock or cutting a wire, roll+DEX.
+ WIN: You complete the task perfectly; gain 1 Clue about further vulnerabilities in the system.
+ HIT: You complete it but it takes longer than planned or leaves evidence of tampering behind.
+ MISS: You fail and create a loud noise or visual cue that alerts nearby sentries to your presence.
+
+5) Escape Route (Exploration)
+When you lead your crew through the city's underbelly to evade pursuit, having previously cased the area, choose one:
+ - Navigate sewers and alleys flawlessly; lose all pursuers and arrive at a safe house.
+ - Take a risky shortcut that could cut escape time in half but might end on enemy gang turf.
+ - Split the crew into two groups to confuse pursuit, trusting each group finds its own way out.
+
+6) Honour Among Thieves (Social +CHA)
+When you negotiate with other criminals or underworld bosses to secure a deal or avoid a fight, roll+CHA.
+ WIN: They agree to your terms and offer a bonus such as intel, gear, or protection for future jobs.
+ HIT: They agree but demand a steep price or future favour that you are not happy accepting.
+ MISS: The negotiation fails; they view you as unreliable or a threat, damaging your underworld reputation.
+

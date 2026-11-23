@@ -1,0 +1,41 @@
+[I] Basic Fantasy / Rogue | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A nimble, tactical rogue who relies on deadly footwork, dual blades, and streetwise tricks to exploit enemy openings and pull off dangerous scores. You move through torchlit corridors with a quick grin masking constant calculation, always looking for the angle that turns danger into profit. Your reputation precedes you among thieves' guilds and dungeon merchants alike - some owe you favours, others fear your blade. You keep allies alive not from sentiment but because they make better scores possible, and when things go wrong you have a network of contacts ready to bail you out... for a price.
+
+1) Rogue's Riposte (Combat +DEX)
+When an enemy misses you with a melee attack or you parry their blow, roll+DEX.
+ WIN: Your counter-strike lands true. Deal Harm 2 and choose one: disarm them of their weapon, knock them flat, or force them to retreat two spaces.
+ HIT: You land the counter dealing Harm 1, but overextend yourself. Choose one: lose your footing, expose your flank to another foe, or take Harm 1 from a glancing blow.
+ MISS: Your blade slips or lodges in their armour. Take Harm 2 from their riposte and they press the advantage against you.
+
+2) Quick Fix (Risk +WIS)
+When you improvise a temporary physical solution to a pressing dungeon problem using whatever gear or debris is at hand, roll+WIS.
+ WIN: Your fix works perfectly for the task. You gain an opening to exploit it immediately and the GM must describe how your jury-rigged solution holds firm under pressure.
+ HIT: The fix holds for now but choose one: it will break after one use, it causes loud noise that draws attention, or it requires an ally to constantly hold it together.
+ MISS: Your improvised solution collapses at the worst moment, worsening the hazard and taking Harm 1 from the failure.
+
+3) Tail & Shadow (Stealth +WIS)
+When you trail a target through dark corridors, dungeon levels, or crowded streets without being noticed, roll+WIS.
+ WIN: You follow them to their destination unseen. Ask the GM one question about their intentions, routes, or what they carry and receive a truthful answer.
+ HIT: You keep on their tail but choose one: you lose sight of them briefly and must take a risk to catch up, you drop a personal item along the trail, or they suspect they are being followed.
+ MISS: Your quarry leads you straight into an ambush or dead end. Take Harm 1 from the surprise and the GM reveals what trapped you.
+
+4) The Sweet Talk (Social +CHA)
+When you use charm, silver-tongued banter, or fast talking to strike a quick deal or manipulate an NPC, roll+CHA.
+ WIN: They are fully convinced by your pitch. Choose two: they agree without hesitation, reveal a useful secret or local danger, owe you a minor favour, or you gain an opening to act on the deal immediately.
+ HIT: They accept the pitch but choose one: demand immediate collateral or upfront payment, harbour lingering doubts and keep a close eye on you, or create an unintended complication with their superiors.
+ MISS: They see straight through your act, taking offence or growing hostile. The GM describes how they react against you.
+
+5) The Heist (Narrative +INT)
+When you take time to study a fortified room, vault, or monster lair and plan a heist, roll+INT.
+ WIN: You discover the security layout. Ask the GM two questions from this list and gain an opening when acting on the answers: who will notice when the target item goes missing, what is its most dangerous defensive trap or guardian, what is the safest route of escape once the prize is grabbed.
+ HIT: You map out the plan but ask only one question from the list above. Furthermore, the GM chooses one hidden security measure you failed to foresee and reveals it to you.
+ MISS: Your blueprint or reconnaissance is dangerously wrong. The GM reveals two flaws in your plan when you execute it.
+
+6) I Know a Guy (Social +INT)
+When you arrive in a settlement, outpost, or dungeon guild camp and search for an underworld contact, roll+INT.
+ WIN: You find a reliable contact who offers exactly what you need at fair market price. The GM names the contact and describes how they help you without strings attached.
+ HIT: You find a contact but choose one: they demand a dangerous errand or favour before helping, insist on a heavy cut of your total loot, or their involvement draws the eye of local authorities or rivals.
+ MISS: Your old contact turned informant or your inquiry alerts an enemy faction. The GM reveals who now knows about you and what they intend to do.
+

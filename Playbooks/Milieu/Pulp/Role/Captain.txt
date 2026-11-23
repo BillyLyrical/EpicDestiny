@@ -1,0 +1,41 @@
+[II] Pulp / Captain | Heart: 3
+Signature: Looks(Imposing) Background(Trade) Drive(Duty) Weapon(Heavy) Armour(Standard) Mobility(Vehicle) Kit(Technical)
+
+A gruff, seasoned skipper who commands a battered vessel through deadpan grit and iron willpower while carrying a mountain of unpaid mortgage debt. Salt-and-pepper beard, heavily patched trench coat, weathered officer cap, unblinking tired gaze, cigar clenched between teeth. Keeps her sailing no matter the cost to self or ledger.
+
+1) Bark Of Command (Social +CHA)
+When you bellow an undisputed order at crew, allies, or unruly tavern crowds roll+CHA.
+ WIN: They fall in line instantly; target ally clears a mental debuff and takes position to execute your order.
+ HIT: They obey but choose 1: ally complies recklessly exposing themselves, stern tone earns quiet grudge from one NPC, commotion alerts nearby enemies.
+ MISS: Your authority is openly challenged; one NPC refuses outright and rallies others to hesitate.
+
+2) Read The Rigging (Exploration +WIS)
+When you inspect a battered vessel or mechanical system for flaws or hidden modifications roll+WIS.
+ WIN: You spot exact structural condition; ask GM 2 questions about limits, compartments, or sabotage and gain Clue on weak point.
+ HIT: You find problem but choose 1: critical component near failure revealed to enemies, inspection takes time alerting pursuers, you discover sabotage but not saboteur identity.
+ MISS: You miss fatal structural crack; hidden damage manifests as Harm 2 to nearest character.
+
+3) Heavy Deck Punch (Combat +STR)
+When you throw a hard pragmatic fist or brass knuckles into a foe's jaw roll+STR.
+ WIN: Deal Harm 2 and choose 1: disarm them, knock them over rail or obstacle, gain position behind cover.
+ HIT: Deal Harm 1 but choose 1: take glancing Harm 1 back, hand numbs losing grip on weapon, get tangled in close quarters with second foe.
+ MISS: Swing wide leaving guard open; foe deals Harm 2 and gains advantageous position over you.
+
+4) Evasive Maneuvers (Risk +DEX)
+When you take the helm to steer your vessel through flak field, storm front, or collapsing terrain roll+DEX.
+ WIN: Guide ship through unscathed; gain position for counter-attack or clean escape route.
+ HIT: Make it through but choose 1: lose auxiliary system for scene such as lights or comms, knock crew off-balance causing Harm 1 to one NPC, burn extra fuel limiting range.
+ MISS: Steer into obstacle or crossfire; ship takes Harm 3 and you're forced onto worst available escape route.
+
+5) Loan Shark Leverage (Thematic +INT)
+When you leverage your mountain of debt, trade contacts, or shady reputation to negotiate supplies, repairs, or safe harbor roll+INT.
+ WIN: Secure what you need on credit; gain requested item without paying cash upfront.
+ HIT: They grant request but choose 1: attach dangerous sub-clause requiring future favour, require immediate collateral from crew possessions, send repo agent along to watch you.
+ MISS: Creditor calls in entire debt immediately; ship is impounded or your reputation suffers Harm 2 worth of damage.
+
+6) She'll Hold Together! (Narrative +CON)
+When your ship or base takes catastrophic damage and you physically hold a valve, lever, or wheel to prevent total destruction roll+CON.
+ WIN: Keep vessel operational through sheer willpower; dictate how ship survives the exchange.
+ HIT: Ship stays intact but choose 1: suffer lasting Harm 2 wound, major section permanently ruined, vital crew NPC lost in blast.
+ MISS: System blows out despite efforts; you're engulfed taking Harm 4 and ship loses critical system entirely.
+

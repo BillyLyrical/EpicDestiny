@@ -1,0 +1,38 @@
+[I] Baroque Punk / Arlecchino | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+An acrobatic, ravenous Zanni servant who dances through the blood and corruption of Renaissance Italy on threadbare soles, turning tragic violence into slapstick farce and chaos into opportunity. You appear simple and hungry - a fool in patchwork diamonds - but your blunders are deliberate, your tumbling calculated, your appetite bottomless. Masters condescend to you while you pick their pockets; authorities arrest you for disturbing the peace while you slip past them entirely. Your wooden batocchio cracks skulls with comic timing, and when tragedy strikes, you make it funny until even death becomes a performance.
+
+1) Wall Vault & Tumbling (Stealth +DEX)
+When you scale walls, leap between rooftops, or slip through unguarded openings using acrobatic agility, roll+DEX.
+ WIN: You reach your destination silently and gracefully, gaining a clear vantage point over those below.
+ HIT: You make the leap but choose one: you lose footing and clatter loudly; drop a small item from your belt; land squarely in front of a startled guard who sees you clearly.
+ MISS: You miscalculate the vault and plummet into something filthy or dangerous, taking Harm 1 and losing whatever you carried in your hands.
+
+2) Batocchio Strike (Combat +STR)
+When you strike an adversary with your wooden slapstick, heavy ladle, or improvised prop, roll+STR.
+ WIN: Deal Harm 1 and choose one: knock their helmet over their eyes; trip them up so they fall prone; force them to drop what they are carrying.
+ HIT: Deal Harm 1 but you overextend - choose one: your wooden weapon splinters into useless pieces; you slip on the wet cobblestones and stumble back; the foe grabs your arm firmly.
+ MISS: Your strike misses entirely, leaving you off-balance and exposed to a counterattack that deals you Harm 1.
+
+3) Iron Gizzard (Recovery +CON)
+When you devour spoiled food, strange alchemical ingredients, or questionable tavern scraps to stave off starvation or recover strength, roll+CON.
+ WIN: You recover from one instance of Harm and suffer no ill effects from the rot or poison within.
+ HIT: You digest the meal and recover from one instance of Harm, but choose one: violent stomach cramps grip you for the rest of the scene; a hideous stench emanates from you that spoils any attempt at stealth.
+ MISS: The foul meal is horribly toxic or cursed. You fall violently ill, taking Harm 1 and becoming unable to eat again until tomorrow.
+
+4) Eavesdropper's Tray (Exploration +WIS)
+When you serve drinks, clean up grease, or loiter nearby while noble masters, bankers, or Inquisitors talk, roll+WIS.
+ WIN: You overhear critical secrets without drawing suspicion and gain a Clue about their plans or vulnerabilities.
+ HIT: You hear valuable news but choose one: a suspicious servant spots you slacking off; you spill a tray of wine on an angry noble's robes; you are immediately tasked with a dangerous errand by the person you overheard.
+ MISS: You are caught red-handed listening to forbidden plotters, who order their guards to seize and question you at once.
+
+5) Slapstick & Farce (Performance)
+When you tumble out of harm's way, cause a pompous authority figure to slip, or improvise a loud distraction in public view, choose one immediate effect without rolling: an NPC loses their balance and stumbles; drops what they are holding; attacks the wrong target entirely. You may use this once per scene when the moment calls for slapstick chaos.
+
+6) Servant's Blunder (Narrative +INT)
+When you intentionally "accidentally" deliver a message to the wrong noble, mix up key trade contracts, or switch identical-looking items, roll+INT.
+ WIN: You successfully alter an NPC's immediate plan or role, creating administrative chaos that works to your group's advantage and granting you a Clue about their confusion.
+ HIT: You cause the mix-up but choose one: you are blamed for the error and face immediate punishment; the target figures out the trick was deliberate; the resulting chaos spills into a violent brawl between factions.
+ MISS: Your mix-up backfires horribly, handing your enemies exact possession of what they needed most at precisely the wrong moment.
+

@@ -1,0 +1,42 @@
+[I] High Fantasy / Mischievous Trickster | Heart: 2
+Caster: I: Illusion (Glamour, Sonic)
+Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A quick-witted mischief-maker who turns tyrants and monsters into the punchline of a grand joke. Armed with clever words, sleight of hand, and subtle glamour, this nimble rogue proves that wit outlasts steel - though sometimes the joke falls flat or backfires spectacularly. They crave attention yet must stay hidden, presenting as a clown while plotting like a mastermind.
+
+1) Mocking Strike (Combat +DEX)
+When you strike a foe while cracking a joke or distracting them with a sudden flourish, roll+DEX.
+ WIN: Deal Harm 2 and the foe is left laughing or fuming, unable to act until after everyone else.
+ HIT: Deal Harm 1, but choose one: your guard opens to a counter-attack (Harm 1), you trip into poor footing, or you draw the exclusive anger of your target.
+ MISS: Your joke falls flat and your strike misses; the foe seizes the opening and deals you Harm 2.
+
+2) Spot the Sucker (Social +WIS)
+When you read a room to identify who is most gullible, greedy, or easily distracted, roll+WIS.
+ WIN: You identify the ideal mark and their main weakness; gain a Clue about how to exploit them.
+ HIT: You spot a potential mark, but choose one: they are sharper than they look, setting up your trick takes extra time, or their companions notice you watching.
+ MISS: You misjudge and pick someone who sees straight through your routine; they announce your presence to everyone nearby.
+
+3) Mirror Glamour (Magic +INT)
+When you conjure quick visual or auditory illusions to confuse pursuers or sentries, roll+INT.
+ WIN: Your illusion holds perfectly; choose one: slip past a sentry unnoticed or cause an enemy attack to strike empty air.
+ HIT: The illusion takes hold briefly, but choose one: it lasts only moments, requires your total concentration, or a keen observer notices a slight imperfection.
+ MISS: The illusion glitters out instantly and backfires, pinpointing your exact location to everyone watching.
+
+4) Slippery Escape (Stealth +DEX)
+When you use acrobatic tumbles, hidden pockets, or tight gaps to slip out of a grapple, trap, or tight spot, roll+DEX.
+ WIN: You wriggle free cleanly and land in a position of advantage over your pursuers.
+ HIT: You escape, but choose one: you leave behind a piece of gear, make a loud noise that draws attention, or land in a disorienting position (Harm 1).
+ MISS: You get thoroughly tangled or pinned; the trap or grapple tightens and deals you Harm 2.
+
+5) Sharp Tongue & Feigned Insolence (Social +CHA)
+When you mock, taunt, or fast-talk an authority figure to draw their focus away from your allies, roll+CHA.
+ WIN: The target loses their cool and focuses entirely on you; your allies gain a clear opening to act.
+ HIT: They bite the bait, but choose one: they fly into violent rage (their next attack deals Harm 2), or you must stand your ground while they approach.
+ MISS: Your insult crosses a line; the target orders their subordinates to seize and bind you immediately.
+
+6) Masterpiece Heist (Narrative +CHA)
+When you pull off a grand, pre-planned ruse to turn the tide of a major conflict, roll+CHA.
+ WIN: Your scheme unfolds flawlessly; choose two: swap a critical artefact for a fake, trick an enemy force into attacking their own allies, or create an instant escape route for your entire party.
+ HIT: The scheme works, but choose one: a key piece breaks and leaves a trail back to you, it costs you your most valuable trinket, or you must personally distract the main threat while others flee.
+ MISS: The ruse collapses midway; enemy forces converge on your position and deal Harm 1 to everyone in the group.
+

@@ -1,0 +1,41 @@
+[I] Action / Face | Heart: 2
+Signature: Looks(Polished) Background(Ellite) Drive(Ambition) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A smooth, highly adaptable operative who uses charisma, psychological leverage, and quick disguises to bypass security, extract secrets, and control the room. Always projecting confidence while maintaining multiple identities and exit strategies.
+
+1) Fast Talk (Social +CHA)
+When you spin a plausible lie, bluff on the fly, or drop authority names to bypass a guard or receptionist, roll+CHA.
+ WIN: They accept your story completely and grant you access or cooperation.
+ HIT: They let you pass, but choose 1: they insist on escorting you, they ask for secondary credentials, or they log your details in the security ledger.
+ MISS: Your story crumbles immediately. The guard seizes your arm and calls for backup; you take Harm 1 from their grip.
+
+2) Quick Disguise (Crafting +DEX)
+When you slip away for a minute to assume a new identity using available gear or local uniforms, roll+DEX.
+ WIN: You blend into the environment seamlessly as a believable local staff member or official.
+ HIT: Your disguise works at a glance, but choose 1: a key accessory is missing (forcing extra caution), an NPC recognises the person you are impersonating, or the costume is uncomfortable and slows your movement.
+ MISS: You are caught mid-change or your disguise is glaringly fake; security detains you for questioning.
+
+3) Read the Room (Exploration +WIS)
+When you observe an individual or group in a social environment to gauge their motives, roll+WIS.
+ WIN: You read them like an open book. Ask 2 questions from the list: Who is running things here? What do they really want? How can I get them to trust me? The GM answers truthfully.
+ HIT: You get a clear read, but ask only 1 question from the list.
+ MISS: You misread their intentions entirely, missing a clear sign of hostility or betrayal; you gain no information and they notice your scrutiny.
+
+4) Cold Bluff (Risk +INT)
+When you pull a high-stakes con, present forged documents, or fake a technical emergency under scrutiny, roll+INT.
+ WIN: The mark falls for the deception completely, acting on your false information as intended.
+ HIT: The mark is swayed, but choose 1: they demand immediate verification from a superior, they ask a pointed technical question you must answer, or the deception only holds for a few brief minutes.
+ MISS: The mark spots the forgery or inconsistency instantly and confronts you; you take Harm 1 as they shove you back.
+
+5) Slippery Escape (Stealth +DEX)
+When security locks down or a room breaks into gunfire and you vanish into the crowd or background, roll+DEX.
+ WIN: You slip away cleanly, reappearing outside the perimeter or in a secure vantage point unseen.
+ HIT: You break contact, but choose 1: you drop a piece of specialised gear behind you, you leave your team to handle the heat alone, or you are forced into an unfamiliar restricted area.
+ MISS: You get pinned in the open as the primary target of enemy attention; take Harm 2 from incoming fire.
+
+6) Turn the Table (Social +CHA)
+When an interrogation or tense negotiation turns hostile against you or your team, roll+CHA.
+ WIN: You flip the psychological dynamic. Choose 1: force them to make a premature trade, turn an underling against their boss, or make them doubt their own leverage and back down.
+ HIT: You defuse the immediate aggression, but choose 1: it costs a significant financial promise you must honour later, you reveal a small piece of true intel, or you take the brunt of their suspicion onto yourself.
+ MISS: Your gambit fails and the situation instantly escalates to physical violence; everyone present takes Harm 1 as weapons are drawn.
+

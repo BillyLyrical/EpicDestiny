@@ -1,0 +1,41 @@
+[I] Basic Fantasy / Gnoll | Heart: 3
+Signature: Looks(Striking) Background(Military) Drive(Survival) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+A fierce hyaenid hunter and veteran tracker who thrives on the thrill of the chase. You enforce pack discipline through martial authority, never let quarry escape, and laugh a muffled cackle that makes enemies' blood run cold. Your keen scent detects blood and fear alike; your infravision pierces pitch darkness up to sixty feet.
+
+1) Blood Track (Exploration +WIS)
+When you sniff the air or read blood trails to track prey or sense an approaching threat, roll+WIS.
+ WIN: You locate the target's exact direction and distance, and spot any ambush or hazard along their path. You gain a clear opening to strike first.
+ HIT: You pick up the trail, but choose 1: the quarry catches your scent too, or the trail leads through hazardous ground that slows you down.
+ MISS: You follow a false scent into a trap or apex predator territory. Take Harm 1 and describe what confronts you.
+
+2) Pack Flank (Combat +STR)
+When you strike an enemy already engaged in melee with an ally, roll+STR.
+ WIN: Deal your damage and create a tactical opening. Your engaged ally gains a clear shot or swing at the target before anyone else acts.
+ HIT: Deal your damage, but choose 1: the target turns its weapon on you instead of your ally, or you tangle weapons with your ally and both lose your next attack.
+ MISS: You trip over your ally or strike prematurely. The enemy takes advantage and deals Harm 2 to one of you.
+
+3) Snarl of Command (Social +CHA)
+When you bark a harsh order at an ally or follower to steady their nerves or direct their focus in battle, roll+CHA.
+ WIN: The target clears a minor debuff or gains confidence to act decisively on their next turn without hesitation.
+ HIT: The target steadies themselves, but choose 1: they resent your aggression and will argue with you later, or they act recklessly to prove themselves worth your trust.
+ MISS: Your aggressive shout breeds panic or defiance. The target freezes or charges blindly into danger, taking Harm 1 from their own mistake.
+
+4) Savage Bite (Risk +CON)
+When you sink your teeth into a target while locked in a close grapple, brawl, or pin, roll+CON.
+ WIN: Deal Harm 2, break their grip, and gain the upper hand to overpower them.
+ HIT: Deal Harm 1, but choose 1: the target strikes back with a short blade or fist for Harm 1, or you bite into spiky or toxic hide that irritates your mouth.
+ MISS: Your teeth jar against iron armour or bone, shattering a tooth and stunning you momentarily. Take Harm 1 and lose your next action recovering.
+
+5) Relentless Stalker (Stealth +DEX)
+When you shadow quarry through dark corridors or wilderness without making a sound, roll+DEX.
+ WIN: You keep pace unnoticed and gain complete surprise. Deal double damage on your opening attack.
+ HIT: You follow them, but choose 1: you must drop a bulky piece of gear to stay quiet, or you lose sight of them for a brief moment while they pause.
+ MISS: You step on a dry branch or noisy bone grate, alerting the quarry. They turn and face you at full readiness.
+
+6) Iron Endurance (Recovery +CON)
+When you push your body through exhaustion, poison, or grievous injury to keep running or fighting, roll+CON.
+ WIN: Ignore penalties from one active debuff or wound until the end of the scene, and act with renewed energy on your next turn.
+ HIT: You push through, but choose 1: take Harm 2 after the fight when you finally stop, or your weapon arm numbs and you lose your next attack roll.
+ MISS: Your body buckles under the strain at a critical moment. Take Harm 3 and fall to one knee, unable to act until someone helps you up.
+

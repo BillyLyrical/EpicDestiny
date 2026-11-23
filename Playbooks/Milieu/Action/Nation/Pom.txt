@@ -1,0 +1,41 @@
+[II] Action / Pom | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Duty) Weapon(Light) Armour(Light) Kit(Influence)
+
+You are impeccably dressed, impeccably spoken, and impeccably dangerous. You apologize before you shoot, offer tea after the explosion, and never show emotion because it is simply not done. The Empire may have fallen but propriety endures in your tailored suit and dry wit. You maintain composure at all costs, using understatement as a weapon and colonial connections as leverage. Your tragedy is that you preserve rituals of a dead world; your power lies precisely in this anachronism - while others panic, you adjust your tie.
+
+1) Apology Accepted (Social +CHA)
+When you deliver a devastatingly cutting remark in the politest possible way, roll+CHA.
+ WIN: Your words land perfectly. Choose two: they are humiliated and withdraw, they reveal what they know, they back down from their position, or they turn on someone else present.
+ HIT: Your words sting but are not quite perfect. They are offended and remember it - choose one of the above.
+ MISS: You have overstepped or they are too thick to understand. They take it as a personal insult and escalate against you directly.
+
+2) "There's Been a Slight..." (Risk +DEX)
+When you explain a catastrophic failure with utter understatement while everyone watches, roll+DEX.
+ WIN: Your calmness disarms the situation. Choose two: allies regain composure and act decisively, enemies hesitate confused by your tone, you buy time to reposition or prepare, or someone nearby notices a detail they would otherwise have missed.
+ HIT: Your understatement works but does not solve anything - choose one of the above.
+ MISS: Your understatement is so ridiculous that no one believes you, and panic spreads anyway. An ally charges forward recklessly or an enemy seizes the moment to strike.
+
+3) I Say, That's Rather Warm (Recovery +CON)
+When you walk through fire, gunfire, or a collapsing building while adjusting your tie, roll+CON.
+ WIN: You emerge unscathed and composed. Clear one wound or consequence affecting you.
+ HIT: You emerge but are singed - take Harm 1 or lose a piece of your tailored suit (your choice).
+ MISS: The fire catches you properly. Take Harm 2 and your suit is ruined beyond repair.
+
+4) American, I Presume? (Exploration +WIS)
+When you identify someone by their mannerisms, accent, or lack of manners, roll+WIS.
+ WIN: You know exactly who they are and what they want. Gain two Clues about them - spend one to predict their next move, one to find a way to manipulate them.
+ HIT: You have got a good read but miss something crucial. Gain one Clue, but they are not quite who you assumed.
+ MISS: Your assumption is wrong. They are not American - they are an agent of something older and less civilised, and now they know you are watching.
+
+5) Sartorial Advantage (Combat +DEX)
+When you use your clothing, accessories, or sheer style to distract, disarm, or impress in combat, roll+DEX.
+ WIN: Your style is lethal. Choose two: you disarm them completely, you confuse them into a mistake, you gain a tactical position of advantage, or you escape cleanly without pursuit.
+ HIT: Your style works but costs you something - choose one of the above, and your tie is grabbed, umbrella lost, or suit ripped (GM's choice).
+ MISS: Your style backfires. They mock you openly and use your distraction against you - take Harm 1.
+
+6) The Old Empire (Narrative +INT)
+When you call in a contact from the old days and remind them of debts owed, roll+INT.
+ WIN: They deliver on their obligation. Choose two: they provide crucial intelligence, they supply resources or equipment, they arrange safe passage for your group, or they ask nothing in return this time.
+ HIT: They help but want something - choose one of the above, and they demand a future favour or remind you why the Empire fell.
+ MISS: Your contact is dead or has switched sides. You have walked into a trap set by someone who knows your past connections.
+

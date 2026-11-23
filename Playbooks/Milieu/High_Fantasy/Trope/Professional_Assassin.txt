@@ -1,0 +1,42 @@
+[II] High Fantasy / Professional Assassin | Heart: 2
+Caster: I: Shadow, Venom
+Signature: Looks(Unassuming) Background(Underworld) Drive(Duty) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+You view assassination not as violence but as a precise craft requiring patience, observation, and artistry. You strike when targets are most vulnerable, using poison, stealth, and knowledge of human weakness to make death appear accidental or natural. Your pride lies in flawless execution - the perfect moment, the clean cut, vanishing before anyone realises what happened.
+
+1) Silent Strike (Combat +DEX)
+When you strike from stealth at an unsuspecting target's vulnerable spot, roll+DEX.
+ WIN: Your blade finds its mark. Deal Harm 3; they fall without sound. You know exactly where their body will land and can vanish before anyone notices.
+ HIT: You hit but choose one: your strike draws nearby attention, your weapon sticks requiring a moment to free it (they get one desperate attack), or you take Harm 1 from their reflexive counter-strike.
+ MISS: Your blade glances off - perhaps hidden mail beneath their tunic. The target now knows someone is trying to kill them and will be armed and alert.
+
+2) Stalk from the Shadows (Exploration +WIS)
+When you patiently observe a location or target, waiting for the perfect moment, roll+WIS.
+ WIN: You learn guard rotations, blind spots, habits and vulnerabilities. You identify one specific opening allowing a flawless strike. The GM tells you what it is.
+ HIT: You gain useful information but choose one: observation takes longer than expected (the situation changes), you must hide in an uncomfortable position, or a guard becomes suspicious of movement near their post.
+ MISS: In your eagerness you step into light or trigger some mundane alarm - squeaky floorboard, rustling curtain. Someone sees you and calls out.
+
+3) Poisoner's Craft (Crafting +INT)
+When you prepare a toxin for use on a target or weapon, roll+INT.
+ WIN: Your poison is perfect. It will act exactly as intended - paralytic, deadly, or debilitating - leaving no trace detectable by ordinary means. You know precisely how much to apply and when it takes effect.
+ HIT: The poison works but choose one: it requires a rare ingredient from your kit (limiting future uses), preparation creates a faint odour that might attract attention, or you must test it on yourself first (take Harm 1).
+ MISS: You spill the toxin or miscalculate the mixture. It splashes onto your own skin - take Harm 2 and now must treat yourself while potentially under observation.
+
+4) Slip Away (Risk +DEX)
+When you attempt to vanish after striking or when discovered, roll+DEX.
+ WIN: You melt into shadows completely. No one can follow; your trail ends at the edge of sight. You emerge elsewhere, unseen and untraced.
+ HIT: You escape immediate danger but choose one: you drop something valuable or identifying behind you, you must take a longer route costing precious time, or you land awkwardly (take Harm 1).
+ MISS: Your escape is cut off - perhaps by sudden torchlight flare or a guard at the wrong place. You're cornered and must fight your way out or surrender.
+
+5) Executioner's Mark (Combat +INT)
+When you study a specific target to identify their mortal flaw, roll+INT.
+ WIN: You see it clearly - where armour fails, the moment in their guard when they're open. Your next attack against this target deals Harm 4 and ignores any physical protection they wear.
+ HIT: You identify a weakness but choose one: the target moves unpredictably (you must spend your next turn tracking them), a wandering sentry almost spots you studying them, or your mark expires if you don't strike within moments.
+ MISS: The target catches your gaze or senses your intent. They now watch for you specifically and will be on high alert whenever you approach.
+
+6) Cold Interrogation (Social +CHA)
+When you isolate a captive and press a blade to their throat, demanding truth, roll+CHA.
+ WIN: They speak honestly and completely. Fear of the knife overrides any loyalty or code. You get exactly what you came for without them crying out or triggering alarms.
+ HIT: They talk but choose one: they give only half the truth (you must press further), they demand written assurance their life will be spared, or their delayed response alerts someone nearby to investigate.
+ MISS: They call your bluff - laughing, shouting for help, or pressing a hidden signal button. You now have an enemy who knows you're trying to extract information from them.
+

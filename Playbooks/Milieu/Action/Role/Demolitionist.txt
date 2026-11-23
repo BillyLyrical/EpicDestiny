@@ -1,0 +1,38 @@
+[II] Action / Demolitionist | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Heavy) Mobility(Foot) Kit(Technical)
+
+A battle-hardened explosive ordnance specialist who treats destruction as a precise craft. You examine structures for their breaking points, rig charges with methodical care, and maintain calm demeanour while threatening mutual annihilation. Your expertise makes you invaluable to any operation requiring entry, exit, or the permanent removal of obstacles - but your presence guarantees that things will break, sometimes including escape routes.
+
+1) Tactical Breach (COMBAT +STR)
+When you blow down a fortified door, wall, or barrier to breach an enemy position, roll+STR.
+ WIN: The barrier is obliterated instantly. You enter with complete surprise; enemies inside are caught off guard and must react before acting.
+ HIT: The barrier yields but choose 1: blast debris chokes the breach point, slowing your entry; overpressure disorients an ally nearby (they take Harm 1); or enemies inside brace for the assault and are ready to fire.
+ MISS: The charge fails to breach cleanly. Everyone inside is alerted while the barrier remains intact, and a fragment of the blast strikes you for Harm 2.
+
+2) Improvised Explosive (CRAFTING +INT)
+When you fashion a temporary explosive charge or trap from available household or industrial materials, roll+INT.
+ WIN: You craft a functional, reliable charge tailored to your immediate need. It detonates exactly as intended when triggered.
+ HIT: You craft the device but choose 1: it is volatile (detonates if jostled); it leaves heavy chemical fumes that obscure vision; or it takes twice as long to construct as expected.
+ MISS: The materials ignite or destabilise during assembly, burning your hands for Harm 2 and ruining the charge.
+
+3) EOD Defusal (RISK +DEX)
+When you attempt to disarm, bypass, or neutralise an active bomb, booby trap, or explosive device, roll+DEX.
+ WIN: You defuse or isolate the device cleanly and quickly, retrieving its detonator safely for later use.
+ HIT: You disable the threat but choose 1: you must cut the timer dangerously close (forcing a panicking rush); you trigger an auxiliary alarm that draws attention; or you render the explosive volatile for future handling by others.
+ MISS: You cut the wrong lead or trip an anti-tamper trigger. The device detonates, dealing Harm 3 to everyone within blast range including yourself.
+
+4) Structural Blast Analysis (EXPLORATION)
+When you take time to examine a building, vehicle, or fortified structure before placing charges, you pinpoint its exact load-bearing node. The GM must tell you where minimal charge will bring the structure down and what secondary effects this will cause (collapsed escape routes, exposed utilities, etc.). You may place your next explosive move's charge at this point for maximum effect.
+
+5) Danger Close Suppression (COMBAT)
+When you lay down heavy explosive ordnance or grenade fire to pin down an enemy squad, choose one tactical effect and its corresponding cost:
+- Enemies are completely pinned behind cover; shrapnel strikes close to your squad (they take Harm 1).
+- Enemy formation is scattered in panic; you burn through half your heavy ammo supply.
+- Smoke and debris block all lines of sight; your own vision is equally obscured for the duration.
+
+6) Deadpan Demeanour (SOCIAL +CHA)
+When you use a calm, intimidating threat of mutual explosive destruction to force a standoff or negotiation, roll+CHA.
+ WIN: Hostiles back off or comply with your demands, terrified of your willingness to trigger a blast at everyone's expense.
+ HIT: They halt their attack but choose 1: they demand physical proof of the explosives; they call for armoured backup before deciding; or they refuse to drop their weapons while complying verbally.
+ MISS: They call your bluff or panic entirely, opening fire immediately on you and anyone nearby.
+

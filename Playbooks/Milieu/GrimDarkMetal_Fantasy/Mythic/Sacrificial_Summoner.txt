@@ -1,0 +1,42 @@
+[II] GrimDarkMetal Fantasy / Sacrificial Summoner | Heart: 3
+Caster: IV: Eldritch (Pact, Necromancy, Void, Curse)
+Signature: Looks(Ragged) Background(Outsider) Drive(Devotion) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A filthy, rot-marked sorcerer who slaughters livestock and cuts their own flesh to force low-demons, void-leeches, and swarms of abyssal vermin into grueling obedience. They carry the stench of slaughterhouse runoff and copper blood, with hollow eyes that have stared too long into the Midden-Void. Every binding demands a price in blood; every summoning leaves a debt that the void remembers and collects.
+
+1) Sacrificial Carve (COMBAT +STR)
+When you hack into a foe with a sacrificial blade to draw their blood for immediate binding, roll+STR.
+ WIN: Deal Harm 2. Their blood spatters your runes - you may immediately summon or command one void-creature as if you had just completed a sacrifice.
+ HIT: Deal Harm 1, but choose: the splatter catches you (take Harm 1), your blade sticks fast in bone, or wild vermin are attracted to the fresh blood.
+ MISS: Your blade skitters off armour; the foe strikes back and deals Harm 2 to you.
+
+2) Summon Void-Shedding Vermin (MAGIC +INT)
+When you open an iron cage or cut your palm to summon a writhing swarm of abyssal rats, maggots, or void-leeches, roll+INT.
+ WIN: The swarm obeys perfectly - choose two: chew through locks and ropes, deal Harm 1 ongoing to one foe, create hazardous ground, or distract enemies with its skittering mass.
+ HIT: Choose one effect above, but the swarm is wild - it bites you or an ally (Harm 1), disperses after one turn, or makes horrifying noise that alerts nearby foes.
+ MISS: The vermin emerge hungry and turn on you; take Harm 2 from their gnawing jaws.
+
+3) Utter the Midden-Name (SOCIAL +CHA)
+When you whisper the true, vile name of an entity from the Midden-Void to compel an NPC or lesser demon through terror, roll+CHA.
+ WIN: The target is paralyzed by abyssal dread - they obey one direct command or answer one secret truthfully. You gain a Clue about their deepest fear.
+ HIT: They obey, but choose: they harbor murderous hatred for you, the void whispers back into your head (take Harm 1), or nearby animals panic and flee in terror.
+ MISS: You mispronounce the name; the entity behind it takes notice of you and marks you with a visible scar that throbs when danger approaches.
+
+4) Read the Offal & Entrails (EXPLORATION +WIS)
+When you cut open a carcass or fresh kill to read dark signs within its intestines, roll+WIS.
+ WIN: The GM answers two questions truthfully about dangers ahead or hidden secrets in this place. You gain one Clue from the patterns in the entrails.
+ HIT: The GM answers one question, but choose: take Harm 1 from foul bile splashing you, or your hands become stained and you must wash them before handling anything clean.
+ MISS: The entrails burst in corrosive sludge; take Harm 2 and the omens are garbled - the GM gives you a misleading sign that seems true at first.
+
+5) Bind Abyssal Horror (RISK +CON)
+When you paint a bloody circle and chant to manifest a towering, flesh-warped demon from the Midden-Void, roll+CON.
+ WIN: The demon manifests under your command - it deals Harm 3 to one target or breaks down a massive obstacle. You may give it one further order before it fades back.
+ HIT: The demon manifests but demands blood - choose: take Harm 2 to keep it tethered, it attacks a random bystander after its task, or it consumes your next sacrifice entirely.
+ MISS: The demon tears through the circle unbound; it deals Harm 3 to whoever is nearest and vanishes into the Midden-Void laughing.
+
+6) Blood-Syphon Tether (RECOVERY +DEX)
+When you drive an iron hook into a summoned minion or fresh corpse to drain its vital energy into yourself, roll+DEX.
+ WIN: Recover Harm 3 and clear one physical debuff as stolen lifeforce flows through your veins in a rush of copper warmth.
+ HIT: Recover Harm 2, but choose: suffer violent nausea (take Harm 1), the tether ruptures splashing acid on nearby allies (they take Harm 1), or the corpse reanimates briefly and claws at you.
+ MISS: The tether backfires; you drain your own vitality into the corpse - take Harm 3 and it rises as a shambling undead thing that wanders off into the dark.
+

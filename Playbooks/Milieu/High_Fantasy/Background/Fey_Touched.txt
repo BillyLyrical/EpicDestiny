@@ -1,0 +1,42 @@
+[I] High Fantasy / Fey Touched | Heart: 2
+Caster I: Glamour, Fauna
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A wild-eyed wanderer who stole power from a faerie circle, permanently unravelling their mortal perception. They speak with beasts, see through illusions, and navigate the world through paradoxical logic and binding bargains - always one miscommunication away from catastrophe.
+
+1) Beast Tongue (Social +WIS)
+When you speak directly to beasts, critters, or monstrosities of the wild, roll+WIS.
+ WIN: You communicate clearly and gain their goodwill. Learn a local secret or request a small safe favour - gain a Clue from their perspective.
+ HIT: They understand you but demand food or a shiny trinket before sharing anything useful.
+ MISS: The beast misinterprets your words as a territorial challenge and attacks you (Harm 2).
+
+2) Second Sight (Exploration +WIS)
+When you open your eyes to perceive invisible entities, illusions, or magical ley lines, roll+WIS.
+ WIN: You see through all illusions and reveal hidden entities in the area - gain a Clue about what is truly there.
+ HIT: You glimpse the truth but it disorients you (take Harm 1) or an unseen entity notices you looking.
+ MISS: The otherworldly sight overwhelms your mind - take Harm 2 and stumble blindly for a moment.
+
+3) Bramble Step (Stealth +DEX)
+When you leap into shadow, dense foliage, or a faerie ring to vanish from sight, roll+DEX.
+ WIN: You slip away unnoticed, reappearing in nearby cover of your choice within line of sight.
+ HIT: You escape but leave behind a trail of flower petals or end up somewhere slightly unexpected - the GM decides where.
+ MISS: Your step drops you straight into an enemy's waiting arms or directly onto a trap trigger.
+
+4) Silver-Tongued Trickery (Risk +CHA)
+When you use faerie double-speak and paradoxical logic to confuse a target, roll+CHA.
+ WIN: The target is thoroughly baffled - they reveal a secret or make a mistake you can exploit (gain a Clue).
+ HIT: They fall for it briefly but realise after a moment; they demand immediate clarification from you.
+ MISS: Your paradoxical logic collapses, revealing your deceit - the target laughs at you and gains the upper hand.
+
+5) Glamoured Feint (Combat +DEX)
+When you weave a fleeting optical glamour while swinging a weapon at an enemy, roll+DEX.
+ WIN: Deal Harm 2 to your target and slip behind them safely before they can react.
+ HIT: Deal Harm 1 to your target, but the illusion shatters early - they counter-attack (Harm 1).
+ MISS: Your illusion flickers out completely; your attack misses and you are exposed (take Harm 2).
+
+6) Faerie Pact (Narrative +CHA)
+When you offer a target a binding faerie bargain or verbal contract, roll+CHA.
+ WIN: They accept the terms and are magically bound to fulfil their side - gain a Clue about what they will do.
+ HIT: They accept but insert a sneaky loophole or demand an immediate token of trust from you first.
+ MISS: The pact backfires, binding you to an embarrassing or dangerous oath while they walk away free.
+

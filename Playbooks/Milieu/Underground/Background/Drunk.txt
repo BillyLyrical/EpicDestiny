@@ -1,0 +1,41 @@
+[I] Underground Drunk | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Curiosity) Weapon(Improvised) Mobility(Foot)
+
+A broken soul who sees the world's raw edges and speaks truths others hide, fuelled by a bottle that both saves and destroys them. Bloodshot eyes and trembling hands betray their constant state of controlled intoxication, yet beneath the slurred speech lies sharp perception honed by years in grimy pubs and back-alley brawls. They drink not to forget but to see more clearly - the alcohol strips away social pretence and physical pain alike, leaving only the unvarnished reality they've learned to navigate.
+
+1) Liquid Courage (Social +WIS)
+When you down a drink to steel yourself before confronting someone or facing a situation that frightens you, roll+WIS.
+ WIN: You speak and act with unshakeable confidence; the person you face must respond directly rather than deflecting or stalling.
+ HIT: You gain your nerve but your words come out rougher than intended; they take offence even as they listen.
+ MISS: The drink makes you bold beyond measure; you say something irretrievable that forces them to react with anger or contempt.
+
+2) Blunted Senses (Combat +CON)
+When a blow lands on you and the alcohol in your system dulls the pain, roll+CON.
+ WIN: The impact registers as nothing more than pressure; you barely notice and continue what you were doing.
+ HIT: You feel it but keep moving; take Harm 1 and press on without breaking stride.
+ MISS: The strike staggers you despite the drink; take Harm 2 and stumble back, giving your attacker a clear opening.
+
+3) Brutal Honesty (Social +CHA)
+When you blurt out a harsh truth that everyone present would rather keep buried, roll+CHA.
+ WIN: The person struck by your words either reveals what they've been hiding or freezes, unable to respond.
+ HIT: They bristle and glare at you but cannot argue; the room grows tense as everyone absorbs what you said.
+ MISS: Your bluntness crosses into cruelty; the target turns on you with genuine hostility while others look away in discomfort.
+
+4) Staggering Dodge (Combat +DEX)
+When someone aims carefully at you and your drunken swaying throws off their aim, roll+DEX.
+ WIN: You lurch sideways at the last instant; their attack passes through empty air and they overbalance in pursuit.
+ HIT: The blow grazes you as you stumble aside; take Harm 1 but remain on your feet, still moving erratically.
+ MISS: Your erratic motion works against you; you trip over nothing and fall hard, taking Harm 2 from the impact with the ground.
+
+5) Bottomless Pit (Risk +STR)
+When you swing a bottle, pipe, or other heavy object with all your weight behind it, roll+STR.
+ WIN: The impact shatters whatever you struck; if it was a person they go down hard and stay there for now.
+ HIT: You break through but the recoil jars your arm; take Harm 1 from the strain and your grip loosens on the weapon.
+ MISS: Your weapon splinters or flies from your hand; you're left swinging at empty air while your target recovers their footing.
+
+6) Barstool Prophet (Exploration +INT)
+When you sit in a grimy pub for an hour, nursing your drink and listening to the regulars talk, roll+INT.
+ WIN: You pick up on three separate threads of gossip or information; choose one to pursue further with clear direction.
+ HIT: You catch one useful detail but miss the context; you know something is going on but not what it means yet.
+ MISS: The stories blend together into a convincing fiction; you walk away believing something that isn't true, misled by the atmosphere of the place.
+

@@ -1,0 +1,38 @@
+[I] Ace of Swords | Heart: 2
+Signature: Looks(Striking) Background(Academic) Drive(Curiosity, Justice) Weapon(Light) Armour(None) Kit(Scholarly)
+
+The primordial blade of uncompromising intellect, slicing through every illusion to lay bare the raw architecture of reality. You wield clarity like a surgical instrument, though each cut risks severing the human connections that give truth its meaning. Your pursuit of absolute knowledge blinds you to simple emotional traps; your coldness alienates those who might otherwise cooperate. Yet when all else fails, your razor mind finds the one flaw, the single word, the precise strike that ends everything.
+
+1) Sharp Retort (Social +CHA)
+When you respond to a lie or manipulation with cutting logic, roll+CHA.
+ WIN: They are stunned into revealing what they were hiding.
+ HIT: They grow hostile but reveal a smaller secret under pressure.
+ MISS: Your retort exposes your own assumption as false; they seize the advantage.
+
+2) Spot the Flaw (Exploration +WIS)
+When you study a structure, argument, or plan for its weakness, roll+WIS.
+ WIN: You identify three critical flaws and may exploit one immediately.
+ HIT: You find one flaw but your concentration draws unwanted attention to yourself.
+ MISS: The flaw you spot is real but irrelevant; the actual threat remains hidden.
+
+3) Cut the Knot (Combat +DEX)
+When you strike a targeted weak point in an enemy's stance or armor, roll+DEX.
+ WIN: You disable their weapon or limb; they cannot act next turn.
+ HIT: You deal Harm 2 but leave yourself exposed to counterattack.
+ MISS: Your strike goes wide and you take Harm 1 from the recoil of effort.
+
+4) Cold Logic (Risk +INT)
+When you analyze a complex situation, state one specific question about optimal action. The GM answers truthfully but also reveals one complication your narrow focus creates. You gain a Clue about the critical resource or obstacle involved.
+
+5) Surgical Precision (Combat +INT)
+When you strike with calculated intent at a vital point, roll+INT.
+ WIN: The target is neutralized; they surrender or fall unconscious.
+ HIT: You wound them critically but the effort leaves you drained and vulnerable next scene.
+ MISS: Your precision fails; the target retaliates specifically against your exposed position.
+
+6) Piercing Truth (Thematic +WIS)
+When you force a hidden truth into the open through sheer intellectual pressure, roll+WIS.
+ WIN: The truth is revealed to all present; an alliance shatters or secret weapon exposed.
+ HIT: The truth emerges but only you understand the full picture; others misinterpret it.
+ MISS: You uncover a truth that makes your allies turn on you immediately.
+

@@ -1,0 +1,41 @@
+[I] Seven of Swords | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Seven of Swords is a solitary opportunist who thrives in the cracks between rules and enforcement. You slip through guarded doors, pocket what others cannot reach, and vanish before the alarm sounds. Your cunning is genuine but your independence is pathological - you trust no one because everyone eventually collects their due. Every theft leaves a trace; every escape costs something. You are always one step ahead of those who would catch you, but never far behind those you have wronged.
+
+1) Tip-Toe (Stealth +DEX)
+When you move silently through a guarded area, roll+DEX.
+ WIN: You pass completely undetected; choose 1: gain position of advantage in the area, learn something about the guards' routine, find a hidden route or compartment.
+ HIT: You pass but leave a trace; choose 1: the trace may be found later by someone searching, you are partially noticed and must act quickly, you disturb something that will attract attention soon.
+ MISS: A guard spots your shadow and calls out; you must run, fight, or talk your way past them now.
+
+2) Pocket the Key (Risk +CHA)
+When you attempt to steal a small vital object during a moment of distraction, roll+CHA.
+ WIN: You steal it cleanly; choose 1: the owner never notices, you find something extra in their pocket, you leave no trace behind at all.
+ HIT: You steal it but the owner notices; choose 1: they raise an alarm immediately, they pursue you personally, they suspect someone else and begin investigating them.
+ MISS: Your hand is caught mid-reach; the object's owner now knows your face and has a story to tell.
+
+3) Misdirection (Social +INT)
+When you create a diversion to draw attention away from yourself or an ally, roll+INT.
+ WIN: The target is distracted exactly as planned; choose 1: you act unseen while their focus shifts, an ally gains the opening they needed, you learn something while they're focused elsewhere.
+ HIT: The target is confused but remains vigilant; choose 1: they will check back soon and find what's missing, they suspect you specifically despite the distraction, you must act now or lose the window entirely.
+ MISS: Your diversion backfires spectacularly; everyone turns to stare at you instead of where you wanted them looking.
+
+4) Slip Away (Combat +DEX)
+When you are cornered or held and must break free violently, roll+DEX.
+ WIN: You escape cleanly; choose 1: vanish completely into the shadows, create an opening for your allies to exploit, leave a false trail that leads pursuers astray.
+ HIT: You escape but imperfectly; choose 1: you leave behind evidence of your presence, you lose a piece of gear in the struggle, you draw pursuit from someone who will not give up easily.
+ MISS: You break free but injure yourself doing so; take Harm 2 and your pursuers now have a clear path to follow.
+
+5) Stolen Secrets (Exploration +WIS)
+When you search a secure location for hidden information while avoiding detection, roll+WIS.
+ WIN: You find what you seek; choose 1: you leave no evidence of your search, you discover more than expected including related documents, you learn who hid it and why.
+ HIT: You find partial information; choose 1: you leave a trace that the keeper will notice, the information is dangerous to possess, the keeper knows someone was there even if not who.
+ MISS: You trigger a trap or alarm designed for exactly this purpose; take Harm 1 and whatever you found is now compromised or false.
+
+6) Unseen Heist (Narrative +CHA)
+When you plan and execute the theft of a major asset from a high-security location, roll+CHA.
+ WIN: You steal it without detection; choose 1: blame falls convincingly on another party, you gain a powerful asset or tool in addition to your target, you learn the owner's deepest secrets along the way.
+ HIT: You steal it but leave evidence; choose 1: you are identified by someone who saw part of what happened, the item is tracked and will be traced back eventually, you must flee immediately with no time to enjoy your prize.
+ MISS: The heist goes wrong in a humiliating way; you get nothing, everyone knows it was you, and you've made a powerful enemy who now hunts you personally.
+

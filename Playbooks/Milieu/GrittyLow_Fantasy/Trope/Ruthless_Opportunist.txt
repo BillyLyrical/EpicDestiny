@@ -1,0 +1,41 @@
+[I] GrittyLow Fantasy / Ruthless Opportunist | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+You see weakness where others see people. Every interaction is a transaction, every relationship a temporary arrangement that can be leveraged for gain. You study your targets not to understand them but to find the pressure point - the fear, desire, or secret that makes them predictable. Your victories come not from strength or honour but from knowing exactly when and how to strike where it matters most.
+
+1) Find the Lever (Exploration +INT)
+When you study a person or organization to discover what motivates, fears, or controls them, roll+INT.
+ WIN: You learn their deepest vulnerability and how to exploit it. Gain a Clue about their weakness; additionally, you now know exactly what they would do if offered the right price.
+ HIT: You find a weakness but they are guarded against it. Choose 1: exploiting it requires careful preparation, forcing it could backfire badly, or they will suspect you are probing.
+ MISS: They notice you studying them and confront you directly, demanding to know your intentions before you can withdraw.
+
+2) Calculated Cruelty (Combat +DEX)
+When you attack an enemy where they are most vulnerable - physically or emotionally - roll+DEX.
+ WIN: Your strike lands perfectly. Deal Harm 3 and choose 1: they drop their weapon, they stagger back giving you superior position, or they freeze in shock for a moment.
+ HIT: You wound them but they fight back desperately. Deal Harm 2; choose 1: they swing wildly at you (take Harm 1), they cry out for help, or they try to flee.
+ MISS: They dodge your strike and counter-attack immediately. Take Harm 2 from their response.
+
+3) Cold Bargain (Social +CHA)
+When you propose a deal that favours you but the other party needs badly enough to accept, roll+CHA.
+ WIN: They agree to your terms without protest. Gain a Clue about how this changes their behaviour or plans now that they have accepted.
+ HIT: They accept but attach a condition. Choose 1: they demand a personal favour in return, they want written proof of the agreement, or they will hold this over your head later.
+ MISS: They refuse and take offence, insulting you publicly and walking away, making further negotiation significantly harder.
+
+4) Quiet Knife (Stealth +DEX)
+When you strike from concealment or at a moment of distraction, roll+DEX.
+ WIN: Your attack is sudden and devastating. Deal Harm 3; your target does not know who struck them or where the attacker went.
+ HIT: You wound them but they glimpse you. Deal Harm 2; choose 1: they are wounded but now alert, they shout a warning to others nearby, or you must immediately move away from them.
+ MISS: They were expecting an ambush and are prepared. Take Harm 2 from their defensive counter-measure.
+
+5) Web of Lies (Social +INT)
+When you orchestrate a deception involving multiple people who do not know each other's roles, roll+INT.
+ WIN: Everyone believes your version of events. Gain a Clue about how the parties will now interact based on your manipulation.
+ HIT: One person grows suspicious. Choose 1: they confront you privately, they begin investigating behind your back, or they confide their doubts to someone else involved.
+ MISS: Two parties compare notes and discover the deception. They immediately turn on each other in anger, creating a scene that draws attention to everyone present.
+
+6) Betrayal at the Right Moment (Thematic +CHA)
+When you turn on an ally or partner at the most advantageous instant, roll+CHA.
+ WIN: Your betrayal catches them completely off guard. Gain a Clue about what they were planning that you now know; take something of value from them - their weapon, information, or position.
+ HIT: You betray them effectively but messily. Choose 1: they are wounded but escape to regroup, they curse you with a vow of vengeance everyone hears, or mutual acquaintances witness the act.
+ MISS: They saw your betrayal coming and prepared for it. Take Harm 2 from their counter-measure against you.
+

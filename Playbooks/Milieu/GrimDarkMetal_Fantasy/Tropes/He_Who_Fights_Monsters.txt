@@ -1,0 +1,41 @@
+[II] GrimDarkMetal Fantasy / He Who Fights Monsters | Heart: 3
+Signature: Looks(Ragged) Background(Clerical) Drive(Devotion) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+You began this grim pilgrimage with a sacred oath and a clean blade: to purge the filth, slaughter the beasts, and protect the innocent. But the horrors of this world do not wash off; they sink into the pores, sour the blood, and infect the mind. To track a demon, you learned its scent; to slay a beast, you adopted its ferocity; to unmask a heretic, you became a cruel inquisitor. Now, as the line between hunter and quarry dissolves into ash and blood, you continue your crusade - blind to the terrible truth that the monster you seek is staring back at you in the mirror.
+
+1) Relentless Pursuit (Exploration +WIS)
+When you track a foe or creature you have sworn to destroy, roll+WIS.
+ WIN: You locate them swiftly and catch them off-guard; they must react to your arrival before acting themselves. Gain 1 Mark.
+ HIT: You find them, but choose one: they have laid an ambush, you enter their hazardous lair, or you lose a vital tracking tool. Gain 1 Mark.
+ MISS: Your obsession blinds you; you walk directly into a deadly trap set for you and take Harm 2.
+
+2) Merciless Strike (Combat +STR)
+When you attack a foe you deem evil or tainted with your executioner's weapon, roll+STR.
+ WIN: Deal Harm 3. The strike is devastating; the target must drop what they hold or stagger back one space. Gain 1 Mark.
+ HIT: Deal Harm 2, but choose one: your allies recoil in horror and refuse to stand near you, your weapon wedges fast in bone, or you expose yourself to a counter-attack. Gain 1 Mark.
+ MISS: Your blind fury causes you to swing wildly; the target strikes you for Harm 2 and you drop your weapon.
+
+3) Eyes of Judgement (Social +CHA)
+When you accuse someone of harboring taint, heresy, or monstrous infection, roll+CHA.
+ WIN: The target is terrified by your fanatical conviction; they must prove their innocence publicly or break under questioning and confess. Gain 1 Mark.
+ HIT: They resist, but choose one: the target flees into the night, the crowd turns on them with pitchforks, or an ally steps in to defend them from you. Gain 1 Mark.
+ MISS: Your wild accusation backfires; everyone present sees your unhinged paranoia and the accused gains their trust instead of yours.
+
+4) Dark Resolve (Risk +CON)
+When you push past mortal limits to survive lethal harm or achieve a bitter victory, roll+CON.
+ WIN: You shrug off the effect or damage completely, but gain a visible dark scar upon your body that cannot be hidden. Gain 1 Mark.
+ HIT: You endure the blow, but choose one: sacrifice an item of sentimental value, become cold and apathetic (you must ignore pleas for help), or strike out at the nearest bystander for Harm 1. Gain 1 Mark.
+ MISS: Your body rejects the dark strength; you collapse and take Harm 3 from internal strain.
+
+5) Face the Abyss (Thematic +CON)
+When you have accumulated three Marks of your descent and choose to confront what grows within you, spend all three Marks and roll+CON.
+ WIN: You harness the monstrous rot; for the rest of the scene, your attacks deal Harm 4 and you feel no pain from wounds.
+ HIT: The monster inside breaks through - choose one: take Harm 2 as your flesh mutates, strike a nearby ally out of paranoid fury for Harm 1, or break a holy symbol or relic you carry.
+ MISS: The darkness overwhelms your mind; you enter a frenzied beast-like state for the rest of the scene, attacking the nearest living creature and incapable of speech or mercy.
+
+6) The Final Hunt (Narrative +WIS)
+When you face the ultimate climax of your crusade against evil - the final confrontation with your greatest quarry - roll+WIS.
+ WIN: You destroy your ultimate quarry and purge the land, but your soul is permanently hollowed out; you wander off into the dark wastes as a dread legend, lost to humanity forever.
+ HIT: You slay your enemy, but choose one: you die in the gore alongside your foe, or you realize too late that you have become the new monster of this region, forcing your allies to draw their blades against you.
+ MISS: The darkness consumes you mid-fight; you fall, and your corrupted corpse rises as a dread abomination for your allies to slay.
+

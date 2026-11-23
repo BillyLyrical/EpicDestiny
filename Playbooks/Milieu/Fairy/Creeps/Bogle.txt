@@ -1,0 +1,42 @@
+[I] Fairy / Bogle | Heart: 2
+Caster: I: Illusion
+Signature: Looks(Exotic) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A shape-shifting entity that feeds on fear and guilt, manifesting in dark spaces to torment those haunted by their own secrets. The bogle mimics loved ones, whispers doubts into groups, and grows stronger as its victims break down under psychological pressure. It must remain unseen to function, lurking in shadows while exploiting the mundane weaknesses of mortals - their petty secrets, unspoken shames, and irrational terrors.
+
+1) Shape of Your Fear (Magic +INT)
+When you manifest in a dark space as something the target fears most, roll+INT.
+ WIN: The target freezes in terror for one scene; they can only flee or fight you. You learn what truly frightens them.
+ HIT: They are shaken and must spend their next turn trying to flee the area.
+ MISS: Your form flickers and reveals your true nature; the target now knows you are a trick and gains an opening against you.
+
+2) Feed on Guilt (Social +WIS)
+When you corner someone plagued by secret guilt or shame, roll+WIS.
+ WIN: They confess their secret aloud to you. You gain a Clue about their weakness and the secret becomes known in the narrative.
+ HIT: They mutter a fragmented confession; you learn part of their guilt but not all.
+ MISS: They lash out in denial and anger, becoming hostile toward you and anyone nearby.
+
+3) Shadow-Lurk (Stealth +DEX)
+When you merge with shadows to hide or move unseen, roll+DEX.
+ WIN: You are invisible and silent until you choose to reveal yourself; you may move through the scene undetected.
+ HIT: You are hidden but leave a trail of unnatural cold or shifting shadows that an observant creature might notice.
+ MISS: Your form manifests partially in the light; everyone nearby spots you and your location is revealed.
+
+4) Jump-Scare (Combat +DEX)
+When you have hidden in shadow and suddenly manifest to attack a surprised target, roll+DEX.
+ WIN: Deal Harm 2 and the target is stunned for one round; they cannot act or react.
+ HIT: Deal Harm 1; the target is rattled and cannot take a defensive action this round.
+ MISS: Your attack misses or is blocked; you are now fully visible and lose your stealth advantage.
+
+5) Creeping Paranoia (Social +CHA)
+When you whisper doubts into a group's mind through shadows, roll+CHA.
+ WIN: The group turns on itself in suspicion; they will not cooperate for the scene unless someone takes a turn to calm them.
+ HIT: One person becomes intensely suspicious of another specific individual and refuses to trust them.
+ MISS: Your whispers are heard as coming from a nearby ally; the group focuses their suspicion on that person instead.
+
+6) Terror-Grip (Combat +STR)
+When you have fed on someone's guilt and now manifest shadows to restrain them, roll+STR.
+ WIN: The target is grappled and restrained by shadowy tendrils; they take Harm 1 each turn until they break free or you release them.
+ HIT: They are grappled but can still act; they cannot move from the spot.
+ MISS: Your tendrils dissipate; the target is free and gains an opening against you.
+

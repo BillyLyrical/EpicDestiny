@@ -1,0 +1,38 @@
+[I] Baroque Punk / Pedantic Scholar | Heart: 1
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Scholarly)
+
+An arrogant university academic consumed by forbidden heretical truths, hiring cutthroats to plunder guarded Church archives while blithely ignoring the Inquisitorial fires surrounding him. Ink-stained fingers, dusty velvet doublet, spectacles on a silver chain - he pontificates condescendingly at those beneath his intellect yet depends entirely on their physical prowess to survive the dangers his obsession attracts.
+
+1) Decipher Codex (Exploration +INT)
+When you inspect ancient ruins, stolen church scrolls, or alchemical ciphers to understand their meaning, roll+INT.
+ WIN: You translate the text completely and discern its true purpose. Gain a Clue about what it reveals.
+ HIT: You decipher the core meaning but choose 1: it takes double the expected time; your eyes strain (take Harm 1); or the text is partially obscured, leaving one detail unclear.
+ MISS: You misinterpret a crucial warning and trigger a lingering curse inscribed upon the page. Take Harm 2 and the GM reveals what you missed.
+
+2) Lecture the Ignorant (Social +CHA)
+When you launch into a pedantic, condescending speech to distract, confuse, or demoralise an opponent or authority figure, roll+CHA.
+ WIN: The target is completely baffled by your academic jargon. Your allies gain a clear opening to act while the target fumes and stammers.
+ HIT: The target hesitates but choose 1: they grow hostile towards you specifically; they demand official credentials before responding; or you accidentally reveal a secret you meant to keep.
+ MISS: Your arrogance infuriates the target, who draws steel or orders your immediate arrest. Take Harm 1 from their reaction.
+
+3) Oblivious Wandering (Stealth +DEX)
+When you wander through an active ambush, guard patrol, or dangerous vault entirely absorbed in a book or your own thoughts, roll+DEX.
+ WIN: You stroll through the hazard completely unharmed and unnoticed, protected by pure foolish luck.
+ HIT: You pass through unseen but choose 1: you drop a valuable folio behind you; you step into something loud that draws distant attention; or an ally must risk themselves to keep you from tripping a wire.
+ MISS: Your utter lack of awareness leads you directly into an enemy's waiting arms. Take Harm 2 and the GM describes how they catch you.
+
+4) Hire Mercenary Muscle (Risk)
+When you offer promised university funds, Vatican loot, or academic patronage to compel sellswords or rogues to do your dangerous bidding, they execute your hazardous commands without complaint, absorbing the danger while you focus on intellect. However, they are not loyal - only paid. If you fail to deliver promised compensation, or if the danger exceeds what was described, they may turn on you, steal from you, or abandon you at the worst moment. The GM will tell you when their patience runs out.
+
+5) Intellectual Fortitude (Recovery +CON)
+When you push your frail body past its limits through sheer stubborn obsession, staying awake for days to study or recover from injury, roll+CON.
+ WIN: You clear one physical condition and feel renewed clarity. Gain a Clue about what you have been missing in your research.
+ HIT: You keep going but choose 1: your vision blurs (take Harm 1); you become insufferably irritable to your companions; or you collapse the moment the study is finished, vulnerable for a time.
+ MISS: Physical exhaustion takes its toll, causing a violent fever. Take Harm 2 and you must rest immediately or face worse.
+
+6) Unearth Vatican Heresy (Narrative +WIS)
+When you present undeniable proof of a suppressed heresy, papal crime, or ancient truth before a public assembly or holy tribunal, roll+WIS.
+ WIN: The revelation shatters the Church's local authority. Zealots falter, trials are abandoned, and public panic ensues in your favour. Gain two Clues about what this means for the wider world.
+ HIT: The truth strikes deep but choose 1: the Church immediately declares you an arch-heretic with a massive bounty; a riot breaks out that endangers your party (take Harm 1); or a dark occult force tied to the heresy awakes and takes notice of you.
+ MISS: The tribunal suppresses your evidence instantly and orders your immediate disappearance into their dungeons. Take Harm 2 as they seize you.
+

@@ -1,0 +1,41 @@
+[I] Pulp / Detective | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Justice) Weapon(Light) Armour(Light) Mobility(Vehicle) Kit(Subterfuge)
+
+A cynical, trench-coat-wearing investigator who combines razor-sharp deduction with rain-slicked grit and hard-boiled stamina. You read crime scenes like open books and take punches that would fell lesser men, all to find the truth hiding in the dark. Your personal code prevents easy bribes or compromises, making you both effective and perpetually dangerous to those who prefer shadows over answers.
+
+1) Deductive Sweep (Exploration +INT)
+When you scan a rain-slicked crime scene or suspect's belongings for subtle details, roll+INT.
+ WIN: You reconstruct the sequence of events. Ask the GM two questions about what happened, who was here, or what was taken.
+ HIT: You spot the main clue but your investigation alerts a hostile party or reveals a ticking clock. Ask one question.
+ MISS: You misread a critical piece of evidence or contaminate the scene. The wrong party now suspects you're onto them.
+
+2) Hard-Boiled Interrogation (Social +CHA)
+When you lean over a trembling suspect, lighting a smoke and pressing for answers, roll+CHA.
+ WIN: They break under your gaze. Choose two: they reveal who hired them; hand over a physical key or item; stay quiet about your visit.
+ HIT: They talk but it costs friction. Choose one: they give a half-truth requiring verification; signal their muscle right after talking.
+ MISS: They laugh in your face, call for heavy backup, or pull a hidden weapon. You're now the target of their attention.
+
+3) Sucker-Punch & Roll (Combat +STR)
+When you trade blows in a tight alleyway, dark bar, or back room, roll+STR.
+ WIN: You land a brutal, pragmatic blow. Deal Harm 2 and choose one: knock them cold; disarm their weapon; gain a Clue about their employer.
+ HIT: You land the hit but take a nasty counter-strike. Choose one: take Harm 1; lose your fedora or glasses; get pinned against a wall.
+ MISS: Your punch misses wide, leaving your chin open. They deal you Harm 2 and press their advantage.
+
+4) Liquid Medication (Recovery +CON)
+When you take a long swig of cheap rye, patch your wounds with adhesive tape, and push through the pain, roll+CON.
+ WIN: You shake off shock and fatigue. Recover one Heart or clear a physical debuff, and gain a Clue about what's really bothering you.
+ HIT: You keep upright but the wear shows. Choose one: suffer sluggishness until next scene; empty your flask completely.
+ MISS: The exhaustion and damage catch up with you at once. You black out for a tense minute while enemies close in.
+
+5) Shadow the Suspect (Stealth +DEX)
+When you tail a mark through fog-choked streets, crowded markets, or rainy alleyways, roll+DEX.
+ WIN: You follow them completely unnoticed to their secret meeting or hideout. Gain two Clues about their operation.
+ HIT: You keep on their tail but it's a close shave. Choose one: lose sight of them for a tense minute; get spotted by a secondary lookout.
+ MISS: Your tail is blown. The target sets an ambush or slips into the shadows completely, and you're left exposed in unfamiliar territory.
+
+6) Expose the Mastermind (Narrative +WIS)
+When you gather all suspects in a room and lay out damning evidence against the true perpetrator, roll+WIS.
+ WIN: The villain's composure breaks completely. They confess, try to flee into a trap, or their allies turn on them. Gain two Clues about their remaining assets.
+ HIT: You expose them but they have a backup plan. Choose one: they trigger a remote trap; corrupt cops step in to arrest you instead.
+ MISS: The villain turns your evidence back on you, framing you for the entire crime. Everyone present now considers you the enemy.
+

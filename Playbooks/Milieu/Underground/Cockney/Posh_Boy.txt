@@ -1,0 +1,41 @@
+[II] Underground / Posh Boy | Heart: 2
+Signature: Looks(Polished) Background(Elite, Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Kit(Influence, Subterfuge)
+
+A pillar of respectable society whose immaculate public virtue conceals a sprawling web of criminal dealings. You move between drawing rooms and back alleys with equal grace, trading in secrets as currency and reputation as armour. Every handshake is a transaction; every compliment carries an edge. You maintain the facade while quietly expanding your empire of leverage, always one step ahead of those who might expose the filth beneath the polish.
+
+1) Pillar Of Salt (Social +CHA)
+When you speak at a public gathering or council meeting to sway opinion, roll+CHA.
+ WIN: The crowd is swayed; they will act on your suggestion for the next scene. One influential figure approaches you privately to discuss terms.
+ HIT: They are intrigued but skeptical; you must provide proof or further leverage later, and one person begins taking notes.
+ MISS: Your words ring hollow; someone asks a pointed question that threatens your facade, and the crowd turns restless.
+
+2) Immaculate Facade (Narrative +WIS)
+When you use your reputation to gain access to a restricted area or avoid scrutiny, roll+WIS.
+ WIN: You are welcomed with respect and granted entry without further check. Staff discreetly clear your path.
+ HIT: You gain access, but guards or staff will remember your face and ask questions next time. One person eyes you suspiciously.
+ MISS: Your facade slips; someone notices a detail is off and denies you entry. They begin searching for an explanation.
+
+3) Hidden Filth (Social +INT)
+When you leverage a secret against someone to force their hand in a specific action, roll+INT.
+ WIN: They comply fully and are now indebted to you; they will not act against you for the rest of the scene. They lower their voice and nod.
+ HIT: They comply reluctantly, but will seek revenge or leak your secret later. Their jaw tightens as they agree.
+ MISS: They call your bluff or expose the source of your information; your leverage is gone. They smile coldly and step back.
+
+4) Blackmail Vault (Risk +DEX)
+When you attempt to extract a deep secret from someone through social pressure, roll+DEX.
+ WIN: You gain a specific, actionable secret. The person's eyes dart away as they whisper it to you.
+ HIT: You get a partial secret or a vague lead; they are now wary of you. They offer a hint but watch your reaction carefully.
+ MISS: They flip the script; they reveal a secret about you to the group or authority present. Their tone turns accusatory.
+
+5) Community Shield (Narrative +CON)
+When you use your public standing to protect someone from legal or social consequence, roll+CON.
+ WIN: The community rallies to protect them; the threat is diverted for the rest of the scene. Officials exchange glances and back down.
+ HIT: Protection is temporary; suspicion lingers and will return after a short time. They accept your word but file it away.
+ MISS: Your protection draws more attention to the target; they are now a marked person. The authorities take formal note.
+
+6) Secret Society Tie (Thematic)
+When you call upon your underworld connections for a major favour, choose one:
+- Clean work, no connection to you revealed, but you owe a favour.
+- Quick but sloppy; traces will surface and draw attention soon.
+- You pay with a secret or asset for clean, professional results.
+

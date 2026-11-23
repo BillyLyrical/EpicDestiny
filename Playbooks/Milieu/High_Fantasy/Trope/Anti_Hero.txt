@@ -1,0 +1,36 @@
+[II] High Fantasy / Anti Hero | Heart: 2
+Caster: I: Pact, Curse
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Kit(Subterfuge)
+
+You are the self-serving realist in a world of high-minded dreamers. You complain, cut corners, and your questionable past drags trouble straight to the campfire. Yet for all your cynicism, your moral shortcuts give true heroes a chance to shine - and when the party's back is against the wall, your sharp instinct for survival makes you a stubborn ally who saves lives while flatly denying you care.
+
+1) Low Blow (COMBAT +DEX)
+When you strike an enemy using dirt, distraction, or a cheap shot, roll+DEX.
+ WIN: Deal Harm 3 and gain a Clue about their weakness.
+ HIT: Deal Harm 2 but choose one: they focus entirely on you, your footing falters (-1 forward next DEX), or your weapon lodges in their armour.
+ MISS: Your trick fails; the enemy strikes back with Harm 2 before you can recover.
+
+2) Magnet for Trouble (EXPLORATION +WIS)
+When you scout ahead and your shady past catches up, roll+WIS.
+ WIN: You uncover a critical plot secret or valuable treasure but trigger one manageable complication of the GM's choice. Gain a Clue about how to exploit it.
+ HIT: You discover what you need but choose one: an old enemy spots you, you trip a hazard that alerts guards, or you pocket loot that will be missed later.
+ MISS: Your blunder drags an overwhelming mishap onto the unprepared party; the GM names two complications that arrive together.
+
+3) Cynical Truth (SOCIAL +CHA)
+When you bluntly state a harsh reality or undercut someone's pretense, roll+CHA.
+ WIN: You shatter their composure and gain a Clue about their true motives. An ally gains +1 forward when they offer a noble alternative.
+ HIT: You rattle them but choose one: you alienate an authority figure, your companions look down on your rudeness, or the target directs their anger solely at you.
+ MISS: Your cynicism strikes a sensitive chord; negotiations break down and the GM names what they now refuse to discuss.
+
+4) Duck and Cover (RISK)
+When you dive out of harm's way to let an ally take centre stage, they gain +1 forward on their defensive response and you avoid Harm 1 from that attack. If you do this while loudly claiming you only care about your own survival, the ally also gains a Clue about how best to protect themselves next time.
+
+5) Shady Contact (SOCIAL +INT)
+When you reach out to a criminal contact for aid or intel, roll+INT.
+ WIN: You obtain exactly what the party needs at a bargain price and gain a Clue about who else in the underworld might be useful.
+ HIT: They provide the service but choose one: they demand an immediate dangerous favour, their info comes with a catch, or they tip off local authorities.
+ MISS: Your contact sells you out; the GM names which enemy now knows your location and what they're doing about it.
+
+6) The Judas Feint (NARRATIVE)
+When you have spent at least one scene pretending to betray the party or side with a villain, reveal the ruse during combat or negotiation. Choose two: expose the villain's ultimate weakness to your allies, steal their primary artefact before fighting begins, or grant all allies +1 forward on rolls during the opening turn. If an ally genuinely believed your betrayal, they must spend a Clue to trust you again immediately.
+

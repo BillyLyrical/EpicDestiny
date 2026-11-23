@@ -1,0 +1,41 @@
+[I] Basic Fantasy / Nomad | Heart: 3
+Signature: Looks(Exotic) Background(Outsider) Drive(Protection) Weapon(Light) Armour(Light) Mobility(Ridden) Kit(Survival)
+
+A resilient wanderer of open horizons and harsh wastes, the Nomad combines high-speed mounted archery with sharp environmental tracking to lead companions through brutal wilderness. Weathered by wind and sun, they read signs in dust and track that others miss, riding with a grace born of years on horseback. They distrust stone walls and ceilings, finding true strength under open sky, and extend hospitality to any lost traveler as sacred duty.
+
+1) Steppe Shot (COMBAT +DEX)
+When you loose an arrow from horseback or at full run, roll+DEX.
+ WIN: You strike true, dealing Harm 2. The target stumbles back and cannot close on you this turn.
+ HIT: You deal Harm 1, but choose one: your bowstring snaps taut with a loud twang, your mount swerves to avoid the recoil, or you must nock another arrow before they can react.
+ MISS: Your arrow flies wide into empty sky. The target sees your position clearly and moves to exploit it.
+
+2) Desert Tracker (EXPLORATION +WIS)
+When you study tracks, wind-blown sand, or disturbed earth for signs of passage, roll+WIS.
+ WIN: You read the trail perfectly. Gain two Clues about who passed here, when, and where they headed. The GM must honour your reading as accurate.
+ HIT: You gain one Clue, but following it means crossing exposed ground or waiting until nightfall.
+ MISS: You misread the signs entirely. Your party follows a false trail that leads to an empty dead end or worse.
+
+3) Born in the Saddle (RISK +STR)
+When you drive your mount through dangerous terrain, tight gaps, or enemy fire, roll+STR.
+ WIN: Horse and rider surge forward with effortless power, clearing every obstacle without harm. You emerge on the far side in a position of advantage.
+ HIT: You make it across, but choose one: your mount takes Harm 1, you drop loose gear into the dust, or you land stumbling and unsteady.
+ MISS: Your mount balks at the worst moment, throwing you to the ground where enemies can reach you.
+
+4) Nomad's Endurance (RECOVERY +CON)
+When you push through scorching heat, bitter cold, or days without water, roll+CON.
+ WIN: The harsh climate bends around you. You and your companions press on with strength renewed; any prior exhaustion fades.
+ HIT: You keep moving, but choose one: you drink your last water now, your lips crack and bleed (Harm 1), or you must rest before nightfall.
+ MISS: Your body gives out. You collapse from heatstroke or frostbite, helpless until someone carries you to shade or fire.
+
+5) Falcon's Eye (EXPLORATION +INT)
+When you scan the distant horizon for threats, landmarks, or opportunities, roll+INT.
+ WIN: You spot what matters long before anyone else - an ambush forming, a water source, or a hidden path. Gain two Clues and act on them first.
+ HIT: You see it, but choose one: the glare blinds you temporarily (-1 to your next perception check), your position is visible against the sky, or others cannot see what you see.
+ MISS: Something close by escapes your notice entirely - a predator, a trap, or an enemy already watching you.
+
+6) Oasis Hospitality (SOCIAL +CHA)
+When you share food, water, fire, or stories with strangers in the wastes, roll+CHA.
+ WIN: They accept you as kin of the trail. Gain two Clues from them - safe routes, warnings, or trade offers they would not give outsiders.
+ HIT: They welcome you but demand something in return: a favour owed, a token gift, or your word on an oath.
+ MISS: You offend a local custom or taboo. What began as hospitality turns sour; they regard you with suspicion or hostility.
+

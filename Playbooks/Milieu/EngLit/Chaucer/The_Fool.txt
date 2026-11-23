@@ -1,0 +1,35 @@
+[II] Medievalist / The Fool | Heart: 2
+Signature: Looks(Eccentric) Background(Elite) Drive(Justice) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+You are the Fool - a motley-clad jester whose apparent madness is your shield and whose sharp tongue is your sword. You dance on the edge between court and commons, using wit, riddles, and satire to expose hypocrisy, folly, and injustice that others dare not name. Protected by your role, you speak truths that unnerve the powerful while delighting the crowd. Your loyalty lies not with any throne but with truth itself, delivered through laughter, performance, and the sacred privilege of the fool who may say what no one else can.
+
+1) Motley Truths (Social +INT)
+When you use clever words, riddles, or pointed humour to expose someone's hypocrisy or hidden motive in conversation, roll+INT.
+ WIN: Your target is caught out; they must yield their point, apologise publicly, or reveal what they were hiding.
+ HIT: You land your exposure but draw the wary attention of someone else present who takes note of you.
+ MISS: Your words are twisted into a personal insult; your target orders Harm 1 dealt to you or has guards seize you.
+
+2) Mask of Madness (Stealth +CHA)
+When you feign simple-mindedness, distraction, or harmless folly to slip past suspicion or avoid blame for something done, roll+CHA.
+ WIN: You are dismissed as a harmless fool; the search or blame moves on without touching you.
+ HIT: You escape immediate notice but someone marks you down with wary attention for later scrutiny.
+ MISS: Your act fails - they see through it and now suspect you more than before, gaining a Clue about your involvement.
+
+3) Riddle and Jest (Thematic +WIS)
+When you challenge someone to a contest of wit - riddles, wordplay, or repartee - with something declared at stake beforehand, roll+WIS.
+ WIN: You win the contest; ask your opponent one question about their true motives or secrets and they must answer truthfully.
+ HIT: The contest ends in a draw that amuses everyone; you learn a fragment of what you sought but nothing more.
+ MISS: You lose badly and reveal too much about yourself - your opponent gains a Clue about your plans or vulnerabilities.
+
+4) Satirical Sting (Performance +CHA)
+When you mock or lampoon a person or institution in public before an audience, roll+CHA.
+ WIN: The crowd roars with laughter; your target is shamed into backing down, changing their stance, or fleeing the scene.
+ HIT: You land your blow and the crowd laughs, but your target makes a private note of you as an enemy to deal with later.
+ MISS: Your satire backfires - the audience finds it dull or offensive, and your target turns it against you, gaining their support instead.
+
+5) Juggler of Moods (Narrative)
+When a room's tension threatens to boil over into violence or deadlock, perform - sing, juggle, dance, or tell a tale - and choose one effect: dispel fear or gloom for all present; distract everyone from a brewing conflict long enough for someone to act unseen; or draw all attention to yourself, sparing another from scrutiny.
+
+6) Fool's Privilege (Social)
+Once per session, when delivering bad news, harsh truths, or criticism to anyone regardless of rank, invoke your privilege as the court fool. They cannot punish you immediately for what you say - they must hear you out fully before responding. However, after hearing it, they may choose to exile you from their court or territory at once if they wish.
+

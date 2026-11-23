@@ -1,0 +1,39 @@
+[I] Basic Fantasy / Thief | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A nimble, cunning rogue who scales walls, picks locks, lifts purses, and vanishes into torchlit shadows. Always scouting ahead, always planning the exit before entering. Trusts no one completely but needs allies for distraction and muscle. Craves security yet lives by constant risk - the tension between staying invisible and taking bold action when it counts.
+
+1) Shadow Step (Stealth +DEX)
+When you move silently through dark corridors, slip between shadows, or hide from patrolling guards: roll+DEX.
+ WIN: You move completely unseen and unheard; the GM must give you a specific position of advantage they will honour later in the scene.
+ HIT: You stay hidden but choose one: move at a crawl taking double time, leave a faint trace such as footprint or scent, or squeeze into an awkward cramped hiding spot.
+ MISS: A squeaky floorboard, dislodged stone, or stray shadow gives you away; the nearest guard or enemy spots you and moves to intercept.
+
+2) Pickpocket & Filch (Stealth +DEX)
+When you reach into a target's pouch, slip a key from a guard's belt, or palm a small item off a table: roll+DEX.
+ WIN: You take the item cleanly without anyone noticing; the GM must tell you one detail about the item or its owner that could be useful later.
+ HIT: You secure the item but choose one: the target suspects something feels wrong, drop a minor piece of your own gear, or make an unexpected noise that draws attention.
+ MISS: Your fingers slip or the target catches your wrist red-handed; they grab you and call for help immediately.
+
+3) Break & Enter (Crafting +INT)
+When you use your tools to pick a mechanical lock, disarm a needle trap, or bypass a dungeon security system: roll+INT.
+ WIN: You disable or open it cleanly and quickly, leaving no trace; the GM must tell you one thing about what lies beyond that interests you.
+ HIT: You bypass the obstacle but choose one: it takes longer than expected, makes a loud click or scrape noise, or dulls a lockpick making your next attempt harder.
+ MISS: The mechanism jams permanently or triggers the trap directly on you; take Harm 1 and the mechanism is now stuck or sprung.
+
+4) Danger Sense (Exploration +WIS)
+When you pause to survey a room, doorway, or chest for hidden hazards, traps, or ambushes: roll+WIS.
+ WIN: Ask the GM two questions from the list below; they must answer truthfully based on their notes.
+ HIT: Ask one question but searching takes precious time or leaves you momentarily exposed to something nearby.
+ MISS: You misread the mechanism or step onto a hidden pressure plate; take Harm 1 and a trap or hazard triggers around you.
+Questions: What will trigger the trap or hazard here? How can this mechanism be safely disarmed or bypassed? Where is the safest path across the room? Is anyone watching or waiting to ambush me? What's the most valuable thing hidden in this area?
+
+5) Vital Strike (Combat +INT)
+When you attack an enemy who is unaware of you, distracted by an ally, or helpless: roll+INT.
+ WIN: Your strike finds a gap in their defence; deal Harm 2 and the GM must describe how you exploited their specific weakness.
+ HIT: You land your blow dealing Harm 1 but choose one: expose your position to other enemies, your blade lodges requiring effort to free it, or they shove you back into an awkward spot.
+ MISS: Your strike skitters off heavy plate or hits stone loudly; the enemy is now fully alert and focused on you, and you take Harm 1 from their reaction.
+
+6) Always Two Ways Out (PERMISSION)
+When danger closes in and you need to flee or slip away, you can do so - but choose what you leave behind: your loot gathered this scene, a piece of gear, or the chance to help allies nearby. You escape cleanly into the dark.
+

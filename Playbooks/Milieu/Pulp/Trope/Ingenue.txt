@@ -1,0 +1,38 @@
+[II] Pulp / Ingenue | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Kit(Scholarly)
+
+The sharp-witted daughter of an eccentric professor or archaeologist. You carry a keen mind for puzzle-solving, unwavering moral clarity, and lungs loud enough to alert the whole continent when sinister cultists snatch you from the dark. Your bookish appearance belies your strategic value - you are the expedition's brain, perpetually proving yourself more than mere bait while still serving that narrative function at precisely the wrong moments.
+
+1) Ear-Splitting Scream (Social +CHA)
+When startled, cornered, or snatched by enemies, roll+CHA.
+ WIN: Your scream echoes across the district. Allies know your exact location and rush to aid you; your captor drops their weapon in shock.
+ HIT: Your scream alerts everyone nearby but creates chaos - choose 1: wild beasts stir from slumber, secondary guards abandon their posts, or your captor muffles you before revealing your position.
+ MISS: You gasp and freeze, swallowed by silence. Your captor drags you deeper into shadow while the party searches empty streets.
+
+2) Practical Common Sense (Exploration +INT)
+When pointing out an obvious structural flaw, logic gap, or simple solution that action heroes missed, roll+INT.
+ WIN: Your deduction is spot on. Ask the GM 2 questions about the obstacle and gain a Clue to bypass it entirely.
+ HIT: Your logic is sound but applying it requires something inconvenient - ask 1 question, but fixing it demands a tool currently held by an enemy.
+ MISS: Your lecture distracts everyone at the worst moment, springing a hidden mechanism that deals Harm 2 to the nearest person.
+
+3) Academic Translation (Permission)
+When studying ancient inscriptions, complex blueprints, or your father's research notes in relative safety, you decipher their meaning without rolling. You gain one Clue about the text's true purpose or secret passphrase. If interrupted or under direct threat while reading, roll+INT instead: on 10+ you finish before danger strikes; on 7-9 you learn half the truth but trigger a timed mechanism; on 6- you misread a critical glyph and activate a trap dealing Harm 2 to yourself.
+
+4) Moral Compass (Social +WIS)
+When appealing to a hardened mercenary, villain's minion, or cynical ally's sense of decency, roll+WIS.
+ WIN: Your sincere conviction touches them. Choose 1: an enemy hesitates and reveals their orders, switches sides temporarily, or a wounded ally recovers focus and stands ready again.
+ HIT: They listen but demand compromise - choose 1: you trade a valuable personal item, agree to a risky promise, or they help only halfway before withdrawing.
+ MISS: Your optimism is mocked aloud, hardening their resolve. They become more suspicious of everyone nearby, including your allies.
+
+5) Inevitable Abduction (Risk +DEX)
+When enemy forces surround the area and target you for capture, roll+DEX.
+ WIN: You allow yourself to be taken safely while noting their path. Gain 2 Clues about the villain's secret lair location or primary objective.
+ HIT: You are captured but manage to leave a trail - choose 1: drop your journal for allies to track, slip a key item into an ally's pocket before being dragged off, or scratch directions onto a wall as you pass.
+ MISS: You are taken violently and separated from all gear. Your captors move you immediately to an unknown location while the party finds only empty ground.
+
+6) Slap & Scold (Combat +STR)
+When delivering a sharp slap to a panicking ally, unruly henchman, or overzealous hero, roll+STR.
+ WIN: Your sudden firmness snaps them back to reality. They clear all mental confusion and act decisively on their next turn without hesitation.
+ HIT: You snap them out of it but draw unwanted attention - choose 1: you sting your hand badly (Harm 1), nearby enemies turn to focus on you, or the slapped person becomes resentful toward you.
+ MISS: Your swing misses or gets caught, leaving you off-balance and exposed. The target laughs at your feeble attempt while closing in for a real strike.
+

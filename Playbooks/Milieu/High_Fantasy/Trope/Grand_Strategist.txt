@@ -1,0 +1,41 @@
+[II] High Fantasy / Grand Strategist | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+You see the world as a board waiting to be solved. Where others perceive chaos, you discern patterns of leverage and pressure points that can be exploited. Your mind works in contingencies: for every move your enemies might make, you have already prepared three responses. You treat companions as valuable pieces to be positioned carefully, never wasted recklessly. Your ambition is grand but patient; you prefer to win the war through a dozen small manipulations rather than one heroic gesture.
+
+1) Calculated Strike (COMBAT +DEX)
+When you study an enemy's fighting style and strike at their exposed weakness:
+ WIN: Deal Harm 3 to the target. They stagger, off-balance and vulnerable to follow-up attacks.
+ HIT: Deal Harm 2, but choose one: your weapon jams or breaks; you overextend and leave yourself open to a counter-attack; or two nearby guards spot you and move to intercept.
+ MISS: Your strike misses its mark entirely. The enemy seizes the opening and deals Harm 2 to you before recovering their stance.
+
+2) Five Steps Ahead (EXPLORATION +INT)
+When you enter a dungeon, stronghold, or court using a contingency plan prepared beforehand:
+ WIN: You know the layout, guard rotations, and trap mechanisms. One ally can bypass any single security measure without rolling, and you reveal one hidden route or supply cache to the group.
+ HIT: Your plan works mostly. Choose one: your bribe cost twice as much as budgeted; a key contact demands an immediate favour before sharing information; or one trap mechanism has been recently altered.
+ MISS: Your intelligence was deliberately fed to you by someone who wanted you here. The GM reveals how the location differs from your maps in a way that endangers the party.
+
+3) Machiavellian Leverage (SOCIAL +CHA)
+When you manipulate someone by appealing to their ambition, fear, or hidden vice:
+ WIN: They do what you ask and believe it was their own idea. You learn one secret about them that could be useful later.
+ HIT: They comply, but choose one: they harbour resentment and will look for revenge; they demand a costly concession in return; or your companions witness the manipulation and are chilled by your methods.
+ MISS: Your leverage fails to move them. Worse, they realise you were trying to manipulate them and become openly hostile.
+
+4) Tactical Repositioning (RISK +DEX)
+When you bark clear orders to shift party positions during chaotic battle or ambush:
+ WIN: You get an ally out of danger or into a superior position without harm to either of you. The enemy's attack misses its mark entirely.
+ HIT: The reposition succeeds, but choose one: you draw incoming fire toward yourself; an ally drops or loses a piece of gear in the scramble; or you must shout your orders so loudly that nearby enemies hear and adjust their tactics.
+ MISS: Your orders cause confusion. Two companions collide or step into each other's line of fire, and both take Harm 1 before recovering.
+
+5) The Lion & The Fox (SOCIAL +INT)
+When you scheme to turn two opposing factions against each other to clear your path:
+ WIN: Both factions focus their attention on one another. Your objective becomes accessible without interference from either side for the duration of the scene.
+ HIT: The distraction holds, but choose one: you must burn a valuable contact or resource to maintain the ruse; one faction grows suspicious and begins investigating your involvement; or both factions agree to a temporary truce that excludes you entirely.
+ MISS: Both factions realise they are being played simultaneously. They form an immediate alliance against you and move to eliminate you first.
+
+6) Checkmate (COMBAT +WIS)
+When you orchestrate a combined assault where every ally strikes in coordinated sequence:
+ WIN: Your party's coordinated attack deals Harm 4 to the primary target, ignoring their armour. Secondary enemies are caught off-guard and must react rather than act.
+ HIT: The trap snaps shut on the main target for Harm 3, but choose one: your own position is exposed; a key piece of equipment breaks in the assault; or one ally misses their cue, leaving them vulnerable to retaliation.
+ MISS: The enemy commander anticipates the maneuver and counters it. Your strike team takes Harm 2 from the counter-attack before recovering.
+

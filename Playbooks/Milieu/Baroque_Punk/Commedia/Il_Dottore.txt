@@ -1,0 +1,41 @@
+[I] Baroque Punk / Il Dottore | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Exotic) Armour(Light) Kit(Medical, Scholarly)
+
+A bloated, pedantic academic from Bologna who uses pseudo-Latin babble, terrifying surgical implements, and convoluted legalities to cloak his utter incompetence while stumbling into dark truths. His fraudulent expertise occasionally produces genuine results through sheer accident, making him both a liability and an unlikely source of insight. Despite his pompous self-image as a learned doctor, he is essentially a charlatan with leeches, river mud, and a bone-saw who somehow keeps surviving his own mistakes.
+
+1) Pseudo-Latin Obfuscation (Social +INT)
+When you launch into a pompous, unintelligible lecture in fake Latin to confuse or intimidate an authority figure: roll+INT.
+ WIN: They are completely baffled and grant your request without question.
+ HIT: They pause in confusion, but choose 1: an alert bystander smells fraud; you waste precious time over-explaining; the authority demands written proof of your claims.
+ MISS: Your gibberish insults a genuine scholar or Inquisitor present. They order you seized for blasphemy or academic fraud.
+
+2) Galenic Alchemy (Crafting +INT)
+When you concoct a poultice, antidote, or tonic from local herbs, mercury, and dubious ingredients: roll+INT.
+ WIN: You produce a potent draught that purges poison, cures disease, or numbs all pain in the patient.
+ HIT: The concoction works, but choose 1: it causes violent hallucinations; leaves a ghastly rash that draws attention; requires filthy rare ingredients you must scavenge later.
+ MISS: The mixture explodes or toxifies, dealing Harm 2 to everyone nearby and ruining your materials entirely.
+
+3) Inquisitorial Technicality (Narrative +CHA)
+When you exploit obscure legal codes, Church precedent, or fake papal dispensations to change an NPC's immediate goal: roll+CHA.
+ WIN: You find a loophole that halts their actions. The NPC must re-evaluate and delay judgment indefinitely.
+ HIT: You delay them, but choose 1: you must pay a steep court fee; the judge demands a heavy bribe; the ruling applies only to you, leaving your allies exposed.
+ MISS: You accidentally cite a heresy code, turning a mild inquiry into an immediate execution order for yourself or your party.
+
+4) Autopsy of the Occult (Exploration +WIS)
+When you examine a corpse, demonic affliction, or alchemical crime scene using your medical expertise: roll+WIS.
+ WIN: You uncover the true cause and gain 2 Clues about the perpetrator or physical vulnerability.
+ HIT: You identify the primary cause and gain 1 Clue, but disturb something sinister - you or an ally are exposed to rot, contagion, or a lingering curse.
+ MISS: Your clumsy dissection destroys vital evidence and releases a plague spore or vengeful spirit that immediately attacks your party.
+
+5) Leeches & Humours (Recovery +CON)
+When you subject a wounded or diseased ally to aggressive bloodletting, cupping, or purges: roll+CON.
+ WIN: The patient recovers from their condition and feels invigorated despite the excruciating agony of treatment.
+ HIT: The treatment heals them, but choose 1: the patient takes Harm 1; becomes delirious for a scene; develops severe weakness that noticeably slows their movements.
+ MISS: Your radical bloodletting drains the patient's vitality, dealing Harm 3 and causing a severe infection that worsens over time.
+
+6) Surgical Butcher (Combat +DEX)
+When you wield your bone-saw, lancet, or heavy astrolabe in close combat with frantic surgical desperation: roll+DEX.
+ WIN: You strike a vital nerve or artery, dealing Harm 3 and disabling the foe's limb or movement entirely.
+ HIT: You deal Harm 2, but choose 1: your weapon gets stuck in bone; you spray blood into your own eyes, blinding you momentarily; you expose yourself to an immediate counter-strike.
+ MISS: You slip on slick blood and fall directly onto your foe's weapon, taking Harm 3 from their retaliatory strike.
+

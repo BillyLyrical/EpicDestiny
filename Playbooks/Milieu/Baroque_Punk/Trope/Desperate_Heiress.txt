@@ -1,0 +1,38 @@
+[I] Baroque Punk / Desperate Heiress | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Freedom) Weapon(Light) Armour(None) Kit(Influence)
+
+A high-born daughter of a grand merchant house, bound in betrothal to a ruthless tyrant. You use your lavish dowry, sharp courtly wit, and concealed poisons to orchestrate your escape from the golden cage. Your silk gowns hide stilettos; your promissory notes carry more weight than armies.
+
+1) Gilded Whispers (Social +CHA)
+When you attempt to charm, bribe, or manipulate someone using your family's status or wealth, roll+CHA.
+ WIN: They swallow your promise completely and grant your request without hesitation. You gain a Clue about their private ambitions.
+ HIT: They comply but choose one: demand immediate silver down-payment, report your request to higher authority later, or ask for a dangerous personal favour.
+ MISS: They see through your desperation and attempt to blackmail you with what they've learned.
+
+2) Poison-Ring Venom (Stealth +DEX)
+When you slip poison into a target's drink or strike unnoticed with a hidden blade, roll+DEX.
+ WIN: The target suffers the full effect silently without raising alarms or identifying you as the culprit.
+ HIT: The act succeeds but choose one: a witness spots something amiss, the poison takes effect much slower than expected, or you leave behind a telltale clue.
+ MISS: You are caught in the act and take Harm 1 from their reaction.
+
+3) Courtly Intrigues (Exploration +WIS)
+When you observe a gathering of nobles, ambassadors, or officials to read the room, roll+WIS.
+ WIN: You spot two hidden motives, secret alliances, or scandals. Gain a Clue about each.
+ HIT: You spot one hidden motive but choose one: draw attention of a rival gossip, or the information involves an unexpected threat to you.
+ MISS: You misread the court dynamics and fall prey to false rumours or deliberate misdirection.
+
+4) The Golden Dowry (Thematic)
+When you need leverage through wealth or status, spend a moment writing promissory notes or flashing family seals. Choose one: gain passage through any checkpoint, secure an emergency audience with a lord, or grant an ally immediate access to your network. The debt will be called in later - the GM decides when and how.
+
+5) Fake One's Death (Narrative +INT)
+When you orchestrate an elaborate scheme to stage your own demise or disappearance, roll+INT.
+ WIN: The trick is seamless - everyone believes you dead. Gain two Clues about where your pursuers will look next.
+ HIT: The lie holds for now but choose one: an investigator suspects foul play, an innocent person is blamed for your death, or you must abandon all your physical gear.
+ MISS: The staged tragedy fails and exposes your plan to your betrothed.
+
+6) Price of Loyalty (Risk +CHA)
+When you offer a portion of your dowry to convince mercenaries or rivals to betray their master, roll+CHA.
+ WIN: They turn on their master immediately, executing your command for the scene.
+ HIT: They agree but choose one: require half the gold paid upfront, will only stand aside rather than fight, or double their price once done.
+ MISS: They take your offer as weakness, taking your gold and delivering you to your betrothed.
+

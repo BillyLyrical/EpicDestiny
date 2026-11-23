@@ -1,0 +1,39 @@
+[II] Basic Fantasy / Elf | Heart: 2
+Caster: II: Primal, Illusion
+Signature: Looks(Striking) Background(Rural) Drive(Protection) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+An ancient woodland warrior who pairs swift, elegant swordplay with gleaming sylvan magic to defend sacred groves and scour dark dungeons. Bright-eyed and courtly, they move through torchlit corridors with silent grace while weaving spells that turn their blade into a conduit of arcane light. They remember forgotten lore, read hidden paths in stone, and speak with melodies that calm even the most hostile foes - though their otherworldly bearing sometimes comes across as arrogant to shorter-lived races.
+
+1) Moon-Gleam Strike (COMBAT +DEX)
+When you weave a glowing spell around your blade and strike in swift succession, roll+DEX.
+ WIN: You deal Harm 2 infused with arcane light that blinds them; they hesitate before striking back.
+ HIT: You deal Harm 1, but choose one: your magic flickers out exposing your guard, or you overextend leaving yourself open to a counter-attack.
+ MISS: Your blade misses and spell fizzles; take Harm 1 from their riposte.
+
+2) Star-Sight (EXPLORATION +WIS)
+When you open your senses to read the surrounding area for hidden passages, illusions, or lingering magic, roll+WIS.
+ WIN: You see through mundane illusions and spot hidden doorways, traps, or magical dross instantly; the GM tells you what you find.
+ HIT: You sense the presence of magic or hidden paths, but choose one: the glare dazzles your eyes making your next perception harder, or you attract the notice of a lurking entity.
+ MISS: A sudden surge of chaotic arcana overpowers your senses; take Harm 1 and an enemy seizes the moment to strike.
+
+3) Ancient Lore (NARRATIVE +INT)
+When you consult your long memory or study elven ruins, ancient runes, or forgotten history, roll+INT.
+ WIN: The GM tells you something useful and accurate about its origin, purpose, or weakness.
+ HIT: You learn a piece of lore, but choose one: it reveals a troubling complication, or the knowledge is partially obscured by age.
+ MISS: You misremember an ancient tale, triggering a ward that deals you Harm 1.
+
+4) Silver Tongue (SOCIAL +CHA)
+When you speak with unnatural courtly grace or singing melodies to calm hostile foes or negotiate passage, roll+CHA.
+ WIN: Foes lower their weapons or grant immediate audience; they are inclined to listen further.
+ HIT: They listen to your words, but choose one: they demand a steep tribute or favour, or they grow suspicious of your otherworldly origin.
+ MISS: Your speech sounds arrogant and alien to them; they draw weapons and close in on you.
+
+5) Fey Step (RISK +DEX)
+When you step through the veil of twilight to vanish from one spot and reappear a short distance away, roll+DEX.
+ WIN: You reappear instantly in a position of complete tactical advantage - behind enemies, out of line of sight, or on higher ground.
+ HIT: You make the jump, but choose one: you arrive off-balance making your next action harder, leave behind a trailing cloud of glowing mist revealing your location, or drop a piece of loose gear.
+ MISS: You get caught between the veils; take Harm 2 and land directly in front of your worst enemy.
+
+6) Sylvan Ward (RECOVERY)
+When you raise a shimmering barrier of force to absorb an incoming spell, hazard, or heavy blow, choose one: it absorbs all harm but shatters noisily drawing attention from nearby foes; it deflects most of the impact leaving only Harm 1 and remains intact for another strike; or it protects you and one adjacent ally but requires you to drop whatever you are holding.
+

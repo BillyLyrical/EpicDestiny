@@ -1,0 +1,38 @@
+[I] Action / Wrong Place Civilian | Heart: 2
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+An ordinary citizen with no formal training who was simply in the wrong place at the wrong time. You survive through raw luck, adrenaline, and pure grit rather than skill or experience. Professionals see you as a liability, yet somehow your panicked stumbles and desperate improvisations keep everyone alive - including them. Your greatest weapon is that nobody expects anything from you; your greatest fear is being left behind when the real experts move out.
+
+1) Blind Panic Run (Risk +DEX)
+When you sprint blindly through crossfire, collapsing rubble, or a hostile sweep, roll+DEX.
+ WIN: You scramble to safe cover completely unscathed, dodging every bullet and hazard in your path.
+ HIT: You reach cover but choose one: drop vital gear, trip and take Harm 1, or draw attention to your new position.
+ MISS: You run straight into a dead end or directly into an advancing enemy patrol who spot you immediately.
+
+2) Flail & Pray (Combat +STR)
+When you wildly swing an improvised weapon or fire an unfamiliar firearm in pure self-defence, roll+STR.
+ WIN: You land a crucial clumsy blow right on a weak spot, knocking the target back or disabling them.
+ HIT: You hit but choose one: your weapon breaks immediately, you lose your footing and take Harm 1, or you drop the weapon in shock.
+ MISS: You miss completely or fumble the weapon before hitting, leaving yourself entirely defenceless to their counter-attack.
+
+3) Civilian Perspective (Exploration +WIS)
+When you examine a facility or scene through everyday eyes rather than technical training, roll+WIS. Ask up to two questions: Where would an ordinary worker rest? What looks out of place? Where is maintenance access?
+ WIN: You spot something obvious professionals overlooked. Gain a Clue on each answer and the GM must honour both as accurate.
+ HIT: You notice something useful but ask only one question from the list.
+ MISS: Your lack of technical knowledge causes you to misinterpret a dangerous hazard as a safe path, taking Harm 1.
+
+4) Jury-Rigged Comfort (Crafting +INT)
+When you use household items, duct tape, or scavenged trash to patch gear or wounds, roll+INT.
+ WIN: Your crude fix works shockingly well - stop bleeding and pain penalties for the scene, plus repair one jammed device.
+ HIT: The patch holds but choose one: it is ugly and noisy, consumes all your supplies, or falls apart when the scene ends.
+ MISS: Your attempt worsens the injury (Harm 1) or permanently ruins the device you were trying to fix.
+
+5) Play Dead (Stealth +CON)
+When you drop to the ground and feign death or unconsciousness among corpses or debris, roll+CON.
+ WIN: Enemy search teams walk right past you, completely convinced you are no longer a threat.
+ HIT: They bypass you but choose one: an enemy kicks you for Harm 1, they linger in the room, or they take your weapon as salvage.
+ MISS: A guard notices you breathing and points a weapon at you instantly, calling others over to inspect.
+
+6) Beginner's Luck (Thematic)
+When you are caught completely off-guard, panicking, or acting on pure instinct rather than skill, declare that luck intervenes. The GM must honour one improbable save: a lethal shot misses by inches, your foot catches on a loose cable and you stumble out of the blast radius, or an enemy's weapon jams at the critical moment. However, this luck exhausts you - take Harm 1 from the strain, drop whatever you are holding, or make enough noise to attract nearby attention.
+

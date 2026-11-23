@@ -1,0 +1,41 @@
+[II] GrimDarkMetal Fantasy / Munchkin Mini Maxer | Heart: 4
+Signature: Looks(Imposing) Background(Underworld) Drive(Ambition) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Survival)
+
+A bronze-muscled, iron-jawed reaver of ancient ruins who combines raw barbarian vigour with cold, calculating optimisation. He cares nothing for kingdom, honour, or prophecy - only experience points, min-maxed stat bonuses, and whatever shiny trash can be prised from a dying god's ribcage. His grand pulp swagger constantly collides with petty greed: he'll leap into swarms of foes while scanning their pockets, deliver heroic speeches about glory while mentally calculating loot distribution, and claim savage supremacy over enemies he's already figured out how to exploit mechanically. To his companions he is both indispensable asset and chronic irritant - the man who will kill anything threatening them but also sell their grandmother for 500 gold if given half a chance.
+
+1) Action-Economy Cleave (COMBAT +STR)
+When you leap into a swarm of foes with savage pulp brutality, swinging for maximum damage-per-second, roll+STR.
+ WIN: Deal Harm 3 to your main target and Harm 1 to all adjacent enemies. You land in a striking pose that leaves remaining foes hesitating.
+ HIT: Deal Harm 2 to your main target but choose one: take Harm 1 from a counter-strike; your weapon sticks in a ribcage (drop it or spend next action yanking free); or you drop your off-hand item.
+ MISS: You swing wide, shattering your momentum against a stone pillar. Take Harm 2 and an enemy gets a free attack on you.
+
+2) Strip the Dead Mid-Fight (STEALTH +DEX)
+When you tumble past an enemy or stand over a fallen foe to loot them while combat still rages around you, roll+DEX.
+ WIN: You snatch their best weapon, magic ring, or pouch of gems cleanly without taking an opportunity attack. You now hold a concrete advantage against remaining foes.
+ HIT: You grab the loot but choose one: take Harm 1 from a glance blow; drop one piece of your own gear; or get pinned under the body for a moment (lose next action).
+ MISS: You reach for the shiny coin pouch and get your hand stepped on by a war-boot. Take Harm 2 and lose the item you were reaching for.
+
+3) Meta-Game Hunch (EXPLORATION +WIS)
+When you scan a room, tomb, or dungeon corridor using pure player-cynicism to spot traps, secrets, or mimic hazards, roll+WIS.
+ WIN: The GM must truthfully answer two questions: "Where is the hidden loot?" and "What is the cheapest trick in this room?" You gain a Clue about each.
+ HIT: The GM answers one question but your overt poking and prodding triggers a minor environmental hazard or alerts nearby guards.
+ MISS: You confidently step directly onto the pressure plate you swore was just decorative texture. Take Harm 2 and trigger whatever trap lurks there.
+
+4) Murder-Hobo Diplomacy (SOCIAL +CHA)
+When you intimidate, threaten, or insult an NPC by reminding them that you have slaughtered gods and looted tombs for less, roll+CHA.
+ WIN: The target breaks completely, giving you what you want just to get you out of their sight.
+ HIT: They comply from fear but resentment lingers - choose one: they call the town guard the second you turn your back; they give you flawed or outdated info; or they double the price for your allies.
+ MISS: The NPC calls your bluff or draws a weapon, rallying the entire local tavern or guard post against you.
+
+5) Savage Barsoomian Vault (RISK +CON)
+When you perform an absurd pulp-fiction leap over a chasm, trap-grid, or enemy frontline using sheer barbarian muscle, roll+CON.
+ WIN: You clear the distance effortlessly, landing in a striking warrior pose behind enemy lines. You gain a concrete tactical advantage against them.
+ HIT: You make the jump but the landing is ugly - choose one: take Harm 1 from impact; crash into a companion or enemy (knock both prone); or lose your grip on your sack of loot.
+ MISS: You miscalculate the distance entirely, plunging into the hazard or right into the boss's waiting claws. Take Harm 3.
+
+6) Kill-Steal & Level-Up Surge (NARRATIVE +INT)
+When you swoop in for the final killing blow on a weakened boss, or when you've exploited enough mechanics to break the narrative fiction entirely, roll+INT.
+ WIN (kill-steal): Land the killing blow. Recover from all Harm this session, gain a Clue about the boss's greatest weakness, claim first pick of loot. WIN (apotheosis): Select two - instantly kill non-god enemy below half vitality; duplicate party magic item; reset all party abilities and Harm as if long rest; force GM to reveal hidden truth about location.
+ HIT: Get result but choose one: lose momentum this scene; suffer permanent cosmetic mutation (copper skin, iron-wire hair); summon enraged rival claiming you cheated reality.
+ MISS: Whiff the kill-steal while exposed, or anti-cheat detects transgression. Take Harm 3 and either steal zero credit or have all coins vanish into void.
+

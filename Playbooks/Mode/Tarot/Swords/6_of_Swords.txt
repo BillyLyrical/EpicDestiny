@@ -1,0 +1,41 @@
+[II] 6 of Swords | Heart: 3
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The ferryman who never reaches their own shore. You guide others away from ruin by carrying the heaviest burdens yourself, navigating the quiet spaces between turmoil and sanctuary with steady, silent competence. Your cloak is salt-stained, your hands scarred, and the weight of what you have left behind never truly lifts - but you keep rowing anyway, because someone has to lead the way to calmer waters even if those waters are a lie.
+
+1) Read the Current (Social +WIS)
+When you observe a social interaction to gauge hidden tensions or dangers, roll+WIS.
+ WIN: You see clearly; choose 1: who is lying, what they want, what they fear.
+ HIT: You sense something is off and learn one truth, but must act on incomplete information.
+ MISS: Someone notices you watching and turns their attention to you with hostility.
+
+2) Chart the Quiet Path (Exploration +INT)
+When you navigate a hazardous area using known routes or intuition, roll+INT.
+ WIN: You find safe passage; choose 1: bypass threat entirely, find shortcut, discover hidden resource.
+ HIT: You find a path but it requires sacrifice; choose 1: spend an item to maintain safety, you are spotted, the path is temporary.
+ MISS: The route leads into something worse than what you left behind.
+
+3) Silent Oar (Stealth +DEX)
+When you move through a dangerous area without leaving a trace, roll+DEX.
+ WIN: You pass completely undetected and gain a forward benefit of your choice.
+ HIT: You pass but leave a trace that could be followed later.
+ MISS: You are detected and must immediately flee or fight.
+
+4) Steady Hand (Combat +STR)
+When you defend others in a skirmish or dangerous crossing, roll+STR.
+ WIN: You protect an ally; they take no damage and the threat is pushed back.
+ HIT: You protect them but take Harm 2 yourself.
+ MISS: Your ally takes Harm 3 and you are left exposed.
+
+5) Heave the Load (Risk +CON)
+When you push through a physical or emotional barrier, roll+CON.
+ WIN: You break through; choose 1: gain a forward benefit, inspire an ally, discover something beyond the barrier.
+ HIT: You break through but are strained; take Harm 1 and lose momentum.
+ MISS: The barrier holds and you take Harm 2 from the effort.
+
+6) Leave It Behind (Narrative +WIS)
+When you choose to abandon something significant - a place, person, or piece of your past - roll+WIS.
+ WIN: The departure is clean; you are lighter and the thing left behind is safe.
+ HIT: It haunts you; someone follows or you lose something important along with it.
+ MISS: What you abandoned rises up to claim you before you can reach safety.
+

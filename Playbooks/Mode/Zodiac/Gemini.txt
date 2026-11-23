@@ -1,0 +1,41 @@
+[I] Metaphysical / Gemini | Heart: 2
+Signature: Looks(Striking) Background(Rural.Trade) Drive(Curiosity) Weapon(Improvised,Light) Armour(None) Mobility(Foot) Kit(Subterfuge,Survival)
+
+A quick-witted trickster who shifts between faces, languages, and loyalties, using charm and cunning to unravel every situation. They see the world through dual lenses - what is shown and what is hidden - and move between them as naturally as breathing. Their greatest strength is adaptability; their greatest weakness is never quite knowing which version of themselves is real.
+
+1) Quick Wit (Social +CHA)
+When you use cleverness, humor, or sarcasm to defuse a tense situation, roll+CHA.
+ WIN: Everyone relaxes; the immediate threat passes and someone reveals what they truly want.
+ HIT: You defuse it but choose one: you owe someone a favour, you offend someone present, or you reveal something private about yourself.
+ MISS: Your wit cuts too deep; someone takes genuine offence and turns hostile while others watch in silence.
+
+2) Curious Mind (Exploration +INT)
+When you investigate something new or unfamiliar, roll+INT.
+ WIN: You discover a valuable detail that opens a clear path forward. Gain one Clue about the situation's true nature.
+ HIT: You learn something interesting but obscure; it is on you to make sense of it before others notice your distraction.
+ MISS: You stumble onto something dangerous or disturbing that puts you at immediate risk from those who know better than to look.
+
+3) Social Butterfly (Social +CHA)
+When you mingle with a crowd or group, roll+CHA.
+ WIN: You make a great impression and gain useful information or contacts. Choose one: learn a secret being whispered, or make a genuine friend among them.
+ HIT: You impress but choose one: attract unwanted attention from someone important, offend someone quietly, or miss something crucial happening nearby.
+ MISS: You make a bad impression; someone in the group openly rejects you and warns others to distrust you too.
+
+4) Tricky (Stealth +DEX)
+When you use deception, disguise, or sleight of hand, roll+DEX.
+ WIN: You do it without being caught or suspected. The mark believes exactly what you intended them to see.
+ HIT: You succeed but choose one: someone notices a flaw in your performance, someone remembers you later with suspicion, or you leave behind a trace that could be followed.
+ MISS: You are caught red-handed; your cover is blown and those around you now know you cannot be trusted.
+
+5) Double Mind (Thematic +INT)
+When you switch between two active identities or personas to suit the moment, roll+INT.
+ WIN: The transition is seamless; both faces coexist without contradiction and you gain insight from each perspective simultaneously.
+ HIT: You shift but choose one: someone close notices the change and grows wary, you expose yourself to a danger your new persona would avoid, or you attract attention from those who study such tricks.
+ MISS: You lose yourself in the act; for a moment neither identity is real and you must speak or act as whatever comes naturally - which may not be either of them.
+
+6) Mercurial (Risk +DEX)
+When you act on a whim or sudden impulse that defies logic, roll+DEX.
+ WIN: You do it fast and brilliantly. Choose two: impress bystanders, surprise your opponents, gain a unique advantage no one expected, or escape cleanly before consequences arrive.
+ HIT: You succeed quickly but in doing so create a new problem; choose whether you damage something valuable, alert someone who should not know, or put an ally in harm's way.
+ MISS: Your impulse backfires spectacularly; you suffer Harm 1 and find yourself in a worse position than before you acted.
+

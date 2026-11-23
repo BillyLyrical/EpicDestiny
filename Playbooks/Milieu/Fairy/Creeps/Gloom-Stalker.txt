@@ -1,0 +1,40 @@
+[II] Fairy / Gloom Stalker | Heart: 3
+Caster: Caster II: Illusion, Eldritch
+Signature: Looks(Exotic) Background(Outsider) Drive(Ambition) Weapon(Exotic) Armour(None) Mobility(Augmented) Kit(Subterfuge)
+
+A predatory shadow-entity that hunts by stealing identities and dragging prey into a void of its own making. Spindly limbs, void-black skin, bone protrusions, an echoing voice from multiple joints - the Gloom-Stalker wears stolen faces like masks, always hungry for more voices to collect. It moves through darkness not as absence of light but as presence of something else: a hunger that mimics, snatches, and consumes.
+
+1) Voice-Mimicry (Social +CHA)
+When you mimic a voice you have heard to deceive someone important, roll+CHA.
+ WIN: You perfectly replicate their tone and mannerisms; they believe it is them unless immune to illusion.
+ HIT: Your imitation is close but those who know the target well notice something wrong - they press for proof or hesitate suspiciously.
+ MISS: Your voice cracks into an eldritch rasp that everyone hears; you are exposed as a monster wearing borrowed skin.
+
+2) Silent Snatch (Stealth +DEX)
+When you grab someone from the shadows without being seen, roll+DEX. On a WIN, pick two; on a HIT, pick one:
+- You snatch them silently and drag them ten feet into darkness.
+- They are restrained and terrified, unable to call for help.
+- No one else notices your action at all.
+- You choose exactly where in the darkness to deposit them.
+
+3) Razor-Claw (Combat +STR)
+When you strike from darkness with your claws, roll+STR.
+ WIN: Deal Harm 2 and bleed the target - they take Harm 1 at the start of each turn until healed.
+ HIT: Deal Harm 1; the target is wounded but not bleeding.
+ MISS: Your claw catches on their armour or bone; you are momentarily exposed in the light, taking Harm 1 from a retaliatory strike.
+
+4) Shadow-Blend (Stealth)
+You can merge with shadows to hide or move unseen in dim light or darkness. You become invisible for one scene and your movement is silent. In bright light, you are obscured but not invisible; those who search actively may spot your silhouette. Your shadow must be present - in total light with no surfaces casting shade, this fails entirely.
+
+5) Extinguish the Light (Magic)
+When you target a light source to snuff it out, choose one:
+- Snuff it instantly; the area becomes pitch black but those nearby immediately notice your effort.
+- Dim it gradually over several rounds; no one notices until it is too late, but you must remain focused and vulnerable.
+- Extinguish every light in the room at once; total darkness falls but you reveal yourself as the source of the void.
+
+6) Drag into Void (Combat +STR)
+When you open a rift to your void realm and pull a target inside, roll+STR.
+ WIN: The target is banished to the Void for the scene; they return exhausted with Harm 2 and lasting terror of darkness.
+ HIT: The target is pulled halfway in; they are restrained and take Harm 1 each turn until freed or you release them - but you must stay near the rift, vulnerable.
+ MISS: The rift closes prematurely; you are sucked in instead, reappearing later with Harm 2 while your prey escapes unharmed.
+

@@ -1,0 +1,41 @@
+[II] Baroque Punk / Pantalone | Heart: 2
+Signature: Looks(Polished) Background(Trade) Drive(Ambition) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Influence)
+
+A miserly, status-obsessed Venetian merchant whose overflowing purse commands mercenaries and corrupts holy vows, masking lecherous desires behind the gilded veneer of high commerce. You wield wealth as a weapon, buying silence, bending rivals, and seducing your way into forbidden places - but your greed is both your power and your undoing.
+
+1) Golden Tongue, Iron Contract (Social +CHA)
+When you negotiate a transaction, bribe an official, or demand repayment from a debtor, roll+CHA.
+ WIN: You secure the deal on exact terms. Choose one: they reveal a valuable secret, they owe you a future service, or you pay half price.
+ HIT: The deal goes through, but choose one: it costs extra leverage, you gain a dangerous debt-collector rival, or the deal is tied to a filthy Papal string.
+ MISS: You are exposed as an avaricious fraud. Your purse is searched and your finest coin confiscated as proof of your greed before everyone present.
+
+2) Price of Everything (Exploration +INT)
+When you inspect an antiquity, alchemical device, relic, or person to evaluate their worth or flaw, roll+INT.
+ WIN: You discern its true value, secret history, and who would kill to possess it. Gain a Clue about its origin.
+ HIT: You identify its value and function, but notice a hidden curse, Inquisitorial marker, or structural flaw that puts you in immediate peril if handled.
+ MISS: You misjudge the item entirely, mistaking a dangerous occult trap or counterfeit for priceless wealth. You suffer Harm 1 from your error.
+
+3) Miser's Gossip (Narrative +WIS)
+When you listen at keyholes, pump servants for dirt, or study local accounts, roll+WIS.
+ WIN: You uncover a scandalous truth about a prominent local figure. Choose one: gain leverage against them, or turn their loved one into your informant.
+ HIT: You learn the gossip, but your spying is noticed; an enemy gains leverage against your reputation.
+ MISS: You fall for fabricated scandal designed to lure you into a trap. A bravo waits for you at the appointed place with a drawn rapier.
+
+4) Grease the Palm (Stealth +DEX)
+When you slip coin, a forged pass, or poison into someone's hands or pockets undetected, roll+DEX.
+ WIN: The object is planted or delivered seamlessly without raising suspicions.
+ HIT: You manage the trick, but it costs double the intended bribe, or a sharp-eyed guard catches a glimpse of your mask.
+ MISS: Your clumsy fingers fumble, dropping the item and drawing immediate accusations of theft or corruption. You suffer Harm 1 from the ensuing scuffle.
+
+5) Squeeze the Turnip (Risk +CON)
+When you endure threats, physical torture, or social humiliation to protect your hoard or secrets, roll+CON.
+ WIN: You hold firm without yielding a single coin or truth. Your tormentor grows frustrated and careless.
+ HIT: You withstand the pressure, but choose one: you suffer Harm 1 from the ordeal, or you are forced to part with a minor trinket to buy time.
+ MISS: The pressure breaks you; you surrender your prized ledger or coin-purse, exposing your darkest dealings to everyone present.
+
+6) Bravo's Shield (Combat +STR)
+When you grab a servant, hide behind a hired sellsword, or shove a body between yourself and an incoming blow, roll+STR.
+ WIN: The strike lands on your human shield instead of you, dealing no damage to you.
+ HIT: You avoid the worst of the hit, but your shield is incapacitated and you are knocked prone or disarmed.
+ MISS: Your shield twists out of your grasp, leaving you fully exposed to the attack. You suffer Harm 2 from the blow that was meant for them.
+

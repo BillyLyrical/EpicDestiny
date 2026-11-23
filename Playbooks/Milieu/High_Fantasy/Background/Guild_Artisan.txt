@@ -1,0 +1,42 @@
+[II] High Fantasy / Guild Artisan | Heart: 3
+Caster: I: Runic
+Signature: Looks(Polished) Background(Trade) Drive(Ambition) Weapon(Improvised) Armour(Light) Kit(Technical)
+
+You are a master of your craft and a shrewd operator in the cutthroat world of guild politics. Your heavy framing hammer can crush bone as easily as shape steel, and your trade charters open doors that armies cannot breach. You believe art and commerce rule the world - not swords or spells - and you will prove it by cornering markets, forging masterworks, and leveraging every favour owed to your guild.
+
+1) Apprentice Strike (COMBAT +STR)
+When you wield heavy artisan tools as improvised weapons in combat, roll+STR.
+ WIN: Deal Harm 2. The target stumbles back or drops what they carry at your feet.
+ HIT: Deal Harm 1, but choose one: your tool's edge notches and dulls, your guard opens up to the next strike, or you draw unwanted focus from nearby foes.
+ MISS: Your heavy swing whiffs, leaving you off-balance. You take Harm 1 and the target presses their advantage against you.
+
+2) Masterwork Maintenance (CRAFTING +INT)
+When you inspect, repair, or fine-tune an ally's gear during a pause or rest, roll+INT.
+ WIN: The gear is flawlessly tuned. Choose two: it strikes harder on the next blow, it turns aside one hit for its user, or you gain a Clue about its hidden history.
+ HIT: The gear is tuned, but choose one: it requires consuming rare trade components, takes extra time to complete, or lasts only until the next rest.
+ MISS: Your adjustment inadvertently weakens the gear. It breaks under stress at the worst moment, and you take Harm 1 from flying debris or recoil.
+
+3) Trade Network & Credit (SOCIAL +CHA)
+When you leverage guild credentials, trade charters, or line of credit in a city, roll+CHA.
+ WIN: You secure goods, lodging, or transport without paying up front. Local merchants and officials treat you as an honoured guest.
+ HIT: You get what you need, but choose one: you must pay extra interest later, a local guild rival takes notice and begins watching your movements, or you owe a favour to a corrupt official who will call it in at an inconvenient time.
+ MISS: Local guilds refuse your credentials or accuse you of infringing on their monopolies. You are turned away empty-handed and marked as unwelcome.
+
+4) Material Appraisal (EXPLORATION +WIS)
+When you inspect raw materials, worked stone, metal, or precious relics, roll+WIS.
+ WIN: You determine exact market value, structural integrity, and hidden properties. Gain two Clues about the item's nature, origin, or potential use.
+ HIT: You learn its primary value or flaw, but choose one: you misjudge a subtle detail that will matter later, or taking time to evaluate it draws attention from nearby observers.
+ MISS: You completely misvalue the item. You either overpay badly for worthless junk or rely on flawed material that fails catastrophically when needed most.
+
+5) Guild Inscription (MAGIC +INT)
+When you etch a masterwork guild rune into armour, steel, or stone, roll+INT.
+ WIN: The rune glows with structural power. Choose two: it negates the next hit's damage to its bearer, it sunderes an enemy's armour on impact, or it reveals hidden weaknesses in nearby constructs.
+ HIT: The rune takes hold, but choose one: it burns out after a single activation, drains your focus leaving you weary and slow, or flares with bright light that alerts all nearby foes to your position.
+ MISS: The inscription cracks, ruining the material surface. You waste rare components and take Harm 1 from magical backlash or flying shards.
+
+6) Corner the Market (RISK +CHA)
+When you squeeze a target or merchant by manipulating supply lines, trade bans, or local prices, roll+CHA.
+ WIN: You force the market or target to yield. Choose two: gain maximum coin value from the deal, force an NPC to agree to your terms, or starve an enemy faction of vital supplies for weeks.
+ HIT: You corner them, but choose one: it costs significant capital up front that you must scramble to raise, creates long-term hostility with local merchants who will remember this, or requires spending a valuable guild favour you have been saving.
+ MISS: Your market scheme collapses. You suffer severe financial loss and your guild status is blacklisted locally - no merchant will deal with you again without heavy caution.
+

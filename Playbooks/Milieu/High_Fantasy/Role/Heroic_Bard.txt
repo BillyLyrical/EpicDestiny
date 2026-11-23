@@ -1,0 +1,42 @@
+[II] High Fantasy / Heroic Bard | Heart: 2
+Caster: II: Illusion (Sonic)
+Signature: Looks(Polished) Background(Trade) Drive(Ambition) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Influence)
+
+A charismatic performer and keeper of legends who weaves magic into song, uplifting allies and bedevilling foes with equal flair. The bard craves renown above all - to be heard, remembered, celebrated in verse long after the final curtain falls. Yet this grand ambition collides constantly with petty reality: snapped strings, misremembered lyrics, insults that backfire spectacularly. They depend on others for physical safety while pretending otherwise through wit and performance.
+
+1) Rousing Anthem (Performance +CHA)
+When you play a stirring song to hearten your companions before or during danger, roll+CHA.
+ WIN: Your music stirs them to bold action; one ally finds a clear opening against their foe and another stands firm despite fear or doubt. Bystanders cheer or fall silent in awe, drawing enemy attention away from your party.
+ HIT: One ally is inspired as above, but choose: your performance draws enemy archers' aim toward you, a string snaps and lashes your face (Harm 1), or you exhaust your voice and cannot speak clearly for the rest of the scene.
+ MISS: Your song falters into discord; enemies press closer with renewed confidence and one ally wavers, dropping their guard at a bad moment.
+
+2) Biting Mockery (Social +WIS)
+When you hurl a cutting insult or satirical verse at an enemy to unsettle them, roll+WIS.
+ WIN: You strike their true vulnerability; the target hesitates in shame or rage, giving your allies a clear opening, and you learn something useful about their character or plans from their reaction.
+ HIT: The target is flustered and distracted, but choose: they fixate on you with renewed fury, ignoring other threats, they call for backup who arrive shortly, or your barb offends a neutral bystander who now watches you warily.
+ MISS: Your insult misses its mark entirely; the target laughs at you openly and one ally groans in embarrassment while an enemy seizes the moment to advance.
+
+3) Tale of Old Legends (Exploration +INT)
+When you consult ballads, folklore, or historical songs about a place, creature, or artifact, roll+INT.
+ WIN: Ask the GM two questions from this list: What ancient deed or tragedy occurred here? What weakness is recorded in song about this foe? Who originally owned or crafted this item? What does the legend say will happen next? Your party acts with confidence born of knowledge.
+ HIT: Ask one question, but the tale is incomplete or mixed with exaggeration - you must discern truth from embellishment before acting.
+ MISS: You recall a false myth that leads your party astray; the GM reveals how this misdirection complicates matters immediately.
+
+4) Tumbler's Grace (Risk +DEX)
+When you leap, vault, or tumble away from danger using performance flair rather than mere athleticism, roll+DEX.
+ WIN: You escape cleanly to a safe position with style that impresses onlookers; from your new vantage you spot something useful about the environment or enemy positions.
+ HIT: You evade the immediate threat but choose: you drop a small held item into obscurity, land off-balance and take Harm 1, or tear your fine clothes revealing less dignified undergarments.
+ MISS: You miscalculate and tumble into worse trouble - Harm 2 and an enemy or hazard now has the advantage over you.
+
+5) Spellbinding Melody (Magic +CHA)
+When you weave illusion magic into your song to captivate listeners, roll+CHA.
+ WIN: Those who hear are entranced; they cannot act against you until the music stops or violence breaks out among them. You may move freely while playing.
+ HIT: The crowd is captivated but choose: you must stand perfectly still and play continuously without speaking, any sudden noise breaks the spell instantly, or one sharp-minded target resists and watches you warily from the edge of the group.
+ MISS: The magic twists; listeners become agitated and hostile toward each other, creating chaos that may not favor your party as tempers flare into violence.
+
+6) Swan Song (Thematic +CON)
+When all seems lost and you push your voice and instrument past mortal limits for one final legendary performance, roll+CON.
+ WIN: Your song shakes the very air; all nearby allies recover from minor wounds, clear mental afflictions like fear or charm, and find renewed purpose to press on. The GM describes how this moment will be remembered in song long after you're gone.
+ HIT: Your allies are healed and inspired as above, but your vocal cords tear (Harm 2 to yourself) and you cannot speak or sing again until after a proper rest.
+ MISS: Your body gives out; Harm 3 to yourself, your instrument breaks beyond repair, and the silence that follows is worse than any noise - enemies sense your defeat.
+

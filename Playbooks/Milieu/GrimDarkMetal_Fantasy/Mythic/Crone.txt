@@ -1,0 +1,42 @@
+[II] GrimDarkMetal Fantasy / Crone | Heart: 3
+Caster: III: Folk, Fate
+Signature: Looks(Ragged) Background(Rural) Drive(Revenge) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A bent, gnarled hag of the salt-bogs and gallows-trees who harvests the virility and potency of arrogant lords to brew foul potions, weave fate, and curse the foolish. She appears harmless and decrepit but wields devastating ancient power through petty, grotesque means - always at risk of backfiring on herself or her companions with embarrassing, warty consequences.
+
+1) Veil Of The Hag (Risk +DEX)
+When you cloak yourself in an illusion of harmless decrepitude to pass unnoticed, roll+DEX.
+ WIN: Your disguise is flawless. You are completely overlooked and leave no physical trace behind you.
+ HIT: You are hidden but choose 1: your presence disturbs the environment with a faint cackle, you leave a trail of toad skin, or you trip awkwardly over nothing.
+ MISS: Your guise falters at the worst moment, revealing your true, horrifying nature. Everyone nearby flees in terror and raises the alarm immediately.
+
+2) Severing Shears (Combat +INT)
+When you strike at an enemy's manhood, groin, or vital potency in close melee, roll+INT.
+ WIN: You snip away their virility. Deal Harm 3, cripple them with agony, and gain a Clue about their deepest weakness.
+ HIT: You deal Harm 2 but choose 1: your shears get wedged in their belt (you must spend your next action freeing them), the target lashes out wildly (they deal Harm 1 to you), or blood splashes into your eyes (you cannot see clearly until you wipe it away).
+ MISS: Your shears snap shut on iron or miss, leaving you open. The enemy deals Harm 3 to you and everyone nearby sees your ridiculous attempt at castration.
+
+3) Curse Of The Withered Hand (Magic +CHA)
+When you lay a horrific hex upon a foe who has wronged you or the innocent, roll+CHA.
+ WIN: The curse takes hold instantly. The target suffers Harm 2 and their flesh visibly withers; they are now vulnerable to your next attack.
+ HIT: The curse works but choose 1: its effects manifest slowly over time (they suffer Harm 1 now and Harm 1 later), it binds your fate to the target (you take Harm 1 whenever they suffer harm), or it draws dark spirits to the scene.
+ MISS: The curse rebounds violently, afflicting you with withered flesh. You take Harm 2 and the target gains confidence against you, mocking your failed magic.
+
+4) Bone-Reading Whispers (Exploration +INT)
+When you read omens in dried bones to reveal hidden secrets or future threats, roll+INT.
+ WIN: The future is laid bare. Ask the GM 2 questions about upcoming danger; they answer truthfully and you gain a Clue.
+ HIT: The omens speak but choose 1: the vision is deeply unsettling (you take Harm 1 from shock), the message is fragmented (ask only 1 question), or the bones shatter under dark force.
+ MISS: The reading reveals only overwhelming darkness and horror. You take Harm 2 and everyone nearby becomes shaken and fearful, some fleeing in panic.
+
+5) Brew Of Bitter Truths (Recovery +WIS)
+When you concoct a foul elixir to heal a companion or purge a disease, roll+WIS.
+ WIN: The brew works as intended. Target recovers from up to Harm 3 and is cured of poison or disease; you gain a Clue about their constitution.
+ HIT: The brew functions but choose 1: the drinker suffers violent stomach cramps (they cannot act for one round), they grow hideous warts (their appearance changes permanently), or the brew smells so foul it alerts enemies nearby.
+ MISS: The potion turns into pure poison. The drinker takes Harm 3 and you lose all your reagents in a cloud of acrid, useless smoke.
+
+6) Rite Of The Hollow Crown (Social +CHA)
+When you conduct an unholy ritual to steal a noble's authority, magical power, or youth, roll+CHA.
+ WIN: The target's power is stripped away and sealed in your vessel. You or an ally gain their strength for the scene; the target becomes weak and confused.
+ HIT: The transfer succeeds but choose 1: the process leaves you physically drained (you take Harm 2), the power is unstable (it may surge unpredictably), or the target's allies immediately hunt you down.
+ MISS: The ritual backfires, corrupting your own vitality. You take Harm 3 and destroy all your magical reagents; the target laughs at your failure, their power untouched.
+

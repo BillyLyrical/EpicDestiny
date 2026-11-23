@@ -1,0 +1,41 @@
+[II] Pulp / Gadgeteer | Heart: 2
+Signature: Looks(Eccentric) Background(Trade) Drive(Ambition) Weapon(Exotic) Armour(Light) Mobility(Augmented) Kit(Technical)
+
+A brilliant, grease-stained visionary who turns vacuum tubes, scrap iron, and wild theories into impossible ray-guns and rocket-belts. Their inventions work - usually - but at what cost? Every prototype is a gamble between triumph and explosion, and they are forever one misfired circuit away from proving their own mad science wrong.
+
+1) Ray-Gun Calibrations (COMBAT +INT)
+When you fire your modified energy weapon at a target, roll+INT.
+ WIN: You land a searing hit. Deal Harm 2 and choose one: short-circuit their electrical gear, burn through light cover, or push them back with kinetic force.
+ HIT: The vacuum tubes overheat as you hit the mark. Deal Harm 1 and choose one: your weapon needs a scene to cool down, you take Harm 1 from burns, or you leave yourself exposed to return fire.
+ MISS: The tube blows violently. Your weapon is disabled for the scene and you take Harm 1 from shrapnel.
+
+2) Deathtrap Reverse-Engineered (EXPLORATION +WIS)
+When you analyse a trap, lock, or countdown mechanism under pressure, roll+WIS.
+ WIN: You figure out the mechanism instantly. Disarm it cleanly and gain one Clue about its design that could be used against similar devices.
+ HIT: You spot the flaw but disarming takes time. Choose one: it triggers a secondary alarm, you sacrifice a tool to jam it, or you must stay locked in place while working.
+ MISS: You cut the wrong wire. The trap activates and you take Harm 2.
+
+3) Wrist-Radio Broadcast (SOCIAL +CHA)
+When you tune into open airwaves to jam enemy comms, spoof a signal, or rally allies, roll+CHA.
+ WIN: Your broadcast cuts cleanly through the static. Allies gain a clear opening to act on your signal, or enemy communications in the zone are shut down for the scene.
+ HIT: The signal gets through but it is messy. Choose one: enemies pinpoint your transmission source, the static deafens your own allies, or the message comes through garbled.
+ MISS: You accidentally broadcast your exact position and tactical plan on all open channels.
+
+4) Field Repairs (RECOVERY +CON)
+When you slap together spare parts, tape, and copper wire to patch broken gear under fire, roll+CON.
+ WIN: The gear functions at peak capacity for the rest of the scene. You gain a Clue about its weak points that could be exploited later.
+ HIT: It works but it is held together by a thread. Choose one: it works for just one action before breaking completely, it costs a charge from another tool, or it sparks dangerously and you take Harm 1.
+ MISS: Your tinkering renders the item permanently scrap.
+
+5) Rocket-Belt Leap (RISK +DEX)
+When you ignite your experimental rocket-pack to vault over hazards, scale buildings, or dodge out of a kill-zone, roll+DEX.
+ WIN: You rocket across the gap cleanly and land on your feet with cinematic style. You gain a superior position to take advantage of.
+ HIT: You get where you are going but control is sloppy. Choose one: crash-land heavily and lose your footing, scorch nearby allies or gear with exhaust backfire, or drain your fuel tank for the rest of the mission.
+ MISS: The thrusters sputter out mid-air. You fall and take Harm 2.
+
+6) Mad Genius Eureka (CRAFTING +INT)
+When you hit a dead end and build a completely new prototype from whatever scrap is lying around, roll+INT.
+ WIN: You construct a functional solution that solves the immediate problem. Gain one Clue about how this invention could be scaled up or improved.
+ HIT: The contraption works but it is wildly dangerous. Choose one: it requires a living power source (someone must hold two live wires), it detonates immediately after one use, or it creates a massive structural hazard.
+ MISS: The invention explodes during assembly. Everyone nearby takes Harm 1 and the scrap is gone.
+

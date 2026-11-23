@@ -1,0 +1,41 @@
+[I] FairyTale / Restless Seeker | Heart: 2
+Signature: Looks(Ragged) Background(Outsider) Drive(Curiosity) Weapon(Light) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+A wanderer who left the quiet safety of home behind, driven by a burning need to find what lies beyond the next hill. They chase impossible truths and ancient cures, utterly unable to resist turning an unknown key or stepping through a forbidden door - even when common sense screams at them to turn back. Their curiosity saves lives and triggers traps in equal measure.
+
+1) Cannot Resist (Risk +WIS)
+When you open a sealed door, pull an ancient lever, or touch a glowing relic despite obvious danger, roll+WIS.
+ WIN: You uncover a hidden path, treasure, or vital secret; gain 2 Clues about what lies ahead.
+ HIT: You open the way but choose one: trigger a minor alarm that draws attention, or jam the mechanism behind you cutting off retreat.
+ MISS: The ward snaps shut on you; take Harm 2 and discover something worse than expected waits inside.
+
+2) Eye for the Unseen (Exploration +INT)
+When you scan a new chamber, archway, or valley with your spyglass, roll+INT.
+ WIN: The GM reveals two hidden features truthfully; gain 1 Clue about their purpose.
+ HIT: The GM reveals one hidden feature, but looking closely draws the attention of a lurking sentry or predator.
+ MISS: You miss the immediate threat while staring into the distance; take Harm 1 from what you overlooked.
+
+3) The Horizon Unfolds (Narrative +WIS)
+When you lead your party through a lost passage or uncharted wilderness toward a long-sought goal, roll+WIS.
+ WIN: You guide everyone straight to the objective, bypassing major hazards; all allies gain 1 Clue about what they will find.
+ HIT: You reach the destination but choose one: the journey exhausts supplies, or you arrive just as rivals do too.
+ MISS: You lead the group into a dead end or monster's lair; everyone takes Harm 1 and loses their bearings.
+
+4) Instinctive Leap (Exploration +DEX)
+When a hidden trap springs or hazard collapses beneath you, roll+DEX.
+ WIN: You spring clear to safety; take no harm and gain 1 Clue about the trap's mechanism.
+ HIT: You tumble to safety but choose one: drop a tool from your pack, or land awkwardly (take Harm 1).
+ MISS: You fall into the pit or trap; take Harm 3 and discover it was meant for something much smaller than you.
+
+5) Tales of the Road (Social +CHA)
+When you spin stories of distant lands and legendary sights to charm locals, scholars, or guards, roll+CHA.
+ WIN: Listeners are captivated, offering supplies, maps, or shelter; gain 1 Clue about local secrets.
+ HIT: They enjoy your tales but choose one: mistake you for a wealthy noble demanding high prices, or warn that authorities dislike strangers.
+ MISS: Your stories expose you as an outsider; take Harm 1 from suspicious hostility and everyone now knows you are lying about at least one detail.
+
+6) Unsealed Mystery (Combat +INT)
+When you turn an ancient dungeon mechanism or ruin trap against surrounding enemies, roll+INT.
+ WIN: The mechanism strikes foes with collapsing stone or swinging blades; all enemies take Harm 3 while allies remain safe.
+ HIT: The trap strikes enemies but choose one: the chamber grows unstable (everyone takes Harm 1 later), or a spark catches your duster (take Harm 1).
+ MISS: The mechanism triggers backward, flooding your party's position; everyone except you takes Harm 2.
+

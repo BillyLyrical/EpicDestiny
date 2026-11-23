@@ -1,0 +1,41 @@
+[I] GrittyLow Fantasy / Armsman | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Survival) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+A practical, hard-hitting martial fighter who survives on grit and skill. Equally comfortable holding a shield wall or selling your sword to the highest bidder, you endure wounds that would break others and draw danger toward yourself so allies can live another day. Your honour is real but your coin purse matters more - until the moment it doesn't.
+
+1) Tested Strike (COMBAT +STR)
+When you swing your weapon with purpose, aiming to wound or kill, roll+STR.
+ WIN: You deal Harm 2 and choose one: knock them back, disarm them, or create space for an ally.
+ HIT: You deal Harm 1 but overextend - the GM chooses: exposed to a counter, lose footing, or draw another foe's attention.
+ MISS: Your strike fails; the attacker closes in and deals you Harm 2.
+
+2) Shield Stand (COMBAT +DEX)
+When you raise your shield to protect yourself or an adjacent ally from an incoming attack, roll+DEX.
+ WIN: You absorb the blow completely. The attacker's weapon bounces off harmlessly.
+ HIT: You block most of it but take Harm 1. GM chooses: pushed back, shield arm aches (lose next action), or driven to one knee.
+ MISS: Your guard crumbles; you take Harm 2 and your shield is damaged or broken.
+
+3) Read the Line (EXPLORATION +WIS)
+When you study an enemy formation, defensive position, or group of fighters, roll+WIS.
+ WIN: You spot two tactical weaknesses. Gain a Clue about each.
+ HIT: You see one weakness but acting on it requires exposing yourself or an ally to danger.
+ MISS: Your assessment is flawed; an enemy exploits what you thought was weak, dealing your side Harm 2.
+
+4) Rally Cry (SOCIAL +CHA)
+When you shout encouragement to an ally in immediate danger, roll+CHA.
+ WIN: They recover from their wound and press on fighting. You gain a Clue about what they're willing to risk now.
+ HIT: They steady themselves but choose one: act recklessly next, draw enemy attention, or owe you a debt.
+ MISS: Your words fall flat; the ally falters and takes Harm 1 from renewed pressure.
+
+5) Hold the Line (RISK +CON)
+When you brace to absorb a massive blow or protect a position against overwhelming force, roll+CON.
+ WIN: You weather it. Choose two: gain a Clue about the attacker's limits, protect an adjacent ally completely, or hold ground without retreating.
+ HIT: You hold but pay a price - choose one: take Harm 2, weapon arm numbs (lose next action), or retreat one step.
+ MISS: The line breaks; you're scattered and take Harm 3.
+
+6) Veteran's Instinct (EXPLORATION +WIS)
+When you've fought enough to smell an ambush or predict an enemy's next move, roll+WIS.
+ WIN: You sense the trap before it springs. Gain two Clues about the ambush.
+ HIT: You sense danger but can't pinpoint it - choose one: warn the group and lose surprise, or keep quiet and hope you're wrong.
+ MISS: Your instincts fail; the ambush is perfect and everyone takes Harm 1 from the initial strike.
+

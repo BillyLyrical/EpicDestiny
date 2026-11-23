@@ -1,0 +1,41 @@
+[I] GrittyLow Fantasy / Wayward Nomad | Heart: 2
+Signature: Looks(Ragged) Background(Outsider) Drive(Freedom) Weapon(Martial) Armour(Light) Mobility(Ridden) Kit(Survival)
+
+A felt-tent wanderer raised on the open steppe, breeding horses and shooting from birth. The horizon is home, the wind is kin, and walls are for those who cannot ride. You read danger in bird flight and weather signs, speak the road-pidgin to traders and strangers alike, and know that freedom costs everything - including the bonds you swear to keep.
+
+1) Horse Sense (Exploration +WIS)
+When you read terrain, weather, or animal behavior for signs of danger or opportunity, roll+WIS.
+ WIN: You spot a hidden danger and an advantage. The GM tells you both clearly.
+ HIT: You spot one thing - either the danger or the advantage, your choice. Acting on it draws attention or costs something tangible.
+ MISS: You miss something critical. A threat you overlooked strikes immediately, dealing Harm 1 to you or your horse.
+
+2) Bow from Birth (Combat +DEX)
+When you loose an arrow at a target, near or far, roll+DEX.
+ WIN: Your arrow finds its mark. Deal Harm 2 and choose one: pin them in place, force them to take cover, or signal your position to allies.
+ HIT: You hit but choose one: your position is exposed, you are out of arrows, or you draw unwanted attention from nearby observers.
+ MISS: You miss. Your target takes the shot first - deal Harm 1 to you as an arrow grazes or strikes.
+
+3) Ride the Steppe (Risk +CON)
+When you ride hard, endure long travel, or push your horse through dangerous terrain, roll+CON.
+ WIN: You arrive intact and ahead of schedule. Gain a Clue about what lies ahead on the road.
+ HIT: You arrive but choose one: your horse is winded for the rest of the day, you are exposed to view, or you have lost track of time.
+ MISS: The ride betrays you. Take Harm 1 as injury, ambush, or loss of gear strikes at the worst moment.
+
+4) Nomad's Tongue (Social +CHA)
+When you speak the road-pidgin, negotiate with traders, or charm strangers, roll+CHA.
+ WIN: They respond with honesty and goodwill. Gain a Clue about their true intentions or situation.
+ HIT: They listen but choose one: demand proof of your word, set conditions for dealing with you, or watch you closely for deception.
+ MISS: They distrust you openly and refuse to deal. If in a settlement, local authorities take notice of your presence.
+
+5) Mounted Charge (Combat +STR)
+When you ride into battle, using speed and momentum as a weapon, roll+STR.
+ WIN: You scatter the enemy. Deal Harm 2 to one target and choose one more: protect an ally from harm, seize ground or position, or rally your companions to press the attack.
+ HIT: You push through but choose one: take Harm 1, your horse stumbles and needs a moment to recover, or you overextend beyond your allies' reach.
+ MISS: Your charge fails. Take Harm 2 as your horse is struck or you are unseated at the worst moment.
+
+6) Steppe Wisdom (Narrative +INT)
+When you invoke nomad customs, the law of the road, or the rights of travelers, roll+INT.
+ WIN: Others defer to tradition or negotiate in good faith. Gain a Clue about what they will accept and what will break the accord.
+ HIT: They listen but choose one: demand proof of your standing, set conditions for honoring the custom, or mock you while pretending to comply.
+ MISS: You invoke a custom unknown or despised here. Your audience turns hostile and one takes immediate action against you or your companions.
+

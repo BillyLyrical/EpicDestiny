@@ -1,0 +1,38 @@
+[II] Action / Renegade Rebel | Heart: 3
+Signature: Looks(Ragged) Background(Military) Drive(Rebellion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A former insurgent who learned to fight empires with pipe bombs, tripwires, and the patience of a spider waiting in its web. You understand that superior firepower means nothing when your enemy never sees you coming - and that the harshest terrain is your greatest ally against polished occupation forces. Your war is fought in shadows, ambushes, and the space between heartbeats where fear takes root.
+
+1) Hit-and-Run (Stealth +DEX)
+When you execute a sudden strike from concealment and immediately fall back to cover, roll+DEX.
+ WIN: You strike cleanly, inflicting Harm 2 on your target, then vanish into the terrain before return fire can be organised.
+ HIT: You land the strike but choose one: forced onto a secondary retreat route, leave a clear trail for pursuers, or your weapon jams during disengagement.
+ MISS: Your attack fails to disable the target; you are pinned in the open under concentrated return fire and take Harm 1.
+
+2) Improvised IED (Crafting +INT)
+When you build or deploy an explosive device from scavenged materials, roll+INT.
+ WIN: The device detonates perfectly on target, inflicting Harm 3 within blast radius.
+ HIT: The explosive detonates but choose one: heavy dust and debris obscure vision for everyone nearby, the trigger mechanism delays by several seconds, or assembly consumes all spare chemical supplies you carry.
+ MISS: The device explodes prematurely in your hands; take Harm 2 and the blast alerts everyone within earshot to your position.
+
+3) Choke-Point Ambush (Combat +STR)
+When you spring a trap on an advancing enemy column in narrow terrain, roll+STR.
+ WIN: You catch the lead elements by surprise, disable their advance vehicle or element, and trap the rest in a killzone where they cannot advance or retreat effectively.
+ HIT: The ambush springs but choose one: secondary targets break through your perimeter, you burn through heavy ammunition rapidly, or the trap triggers slightly off-centre missing its primary target.
+ MISS: The enemy spots the trap before entering the choke point; they encircle your ambush position and open fire from multiple angles.
+
+4) Scorched Earth (Risk +CON)
+When you destroy bridges, supply caches, or infrastructure to deny them to advancing forces, roll+CON.
+ WIN: You destroy the asset completely, creating an impassable barrier or cutting off enemy logistics entirely.
+ HIT: The demolition succeeds but choose one: the blast exposes your position to distant watchers, you take Harm 1 from concussion strain, or collateral damage affects nearby civilian structures.
+ MISS: The demolition fails or triggers an immediate collapse that traps you on the wrong side of the destruction; take Harm 2.
+
+5) Insurgent Rally (Social +CHA)
+When you inspire oppressed locals, militia, or demoralised fighters to resist an occupying force, roll+CHA.
+ WIN: The locals rise up or stand firm, creating a fierce distraction or providing active combat support against the occupiers.
+ HIT: They agree to help but choose one: they demand weapons and supplies in return, their effort is poorly organised and easily broken, or they back down as soon as heavy fire starts.
+ MISS: Your speech frightens the locals into turning you over to authorities to avoid retaliation; you gain a new enemy faction hunting you.
+
+6) Know the Land (Exploration)
+When navigating harsh terrain or evading pursuit in familiar territory, you may choose one benefit without rolling: guide your team safely past enemy patrols and natural hazards, predict patrol routes and timing for the next hour, or locate hidden shelter providing cover from observation. This knowledge is earned through experience; if you are in completely unfamiliar territory, this move does not apply.
+

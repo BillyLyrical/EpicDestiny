@@ -1,0 +1,42 @@
+[I] Fairy / Ghost Elf | Heart: 1
+Caster: III: Necromancy, Void
+Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Weapon(Exotic) Armour(None) Mobility(Augmented) Kit(Esoteric)
+
+A semi-corporeal survivor of a shattered realm who drifts between life and death, haunting the living with memories of what was lost. Ethereal and translucent, you weep silently with hollow eyes touched by frost. You seek to recover the history of your fallen world while avoiding being bound or trapped in the physical realm. Your ghostly presence unsettles some but soothes others; you protect those who remind you of someone you failed in life. Bound by promises made before your realm fell, you are tethered to specific people and places even as you fade.
+
+1) Phasing Step (Risk +DEX)
+When you attempt to pass through a solid object or avoid a physical attack, roll+DEX.
+ WIN: You glide through cleanly; no one sees you and you emerge on the other side unharmed.
+ HIT: You pass but leave a frost-trail or cold spot that those nearby notice.
+ MISS: Your form catches on the material; take Harm 1 and are stuck until someone helps pull you free.
+
+2) Echoes of the Lost (Exploration +INT)
+When you search for knowledge in a place where tragedy occurred, roll+INT.
+ WIN: You perceive a clear vision of the past event and gain a Clue about what happened.
+ HIT: You get fragmented images and sounds; choose to spend time piecing them together or accept an incomplete picture.
+ MISS: The memories overwhelm you; you are stunned for one turn as you relive the tragedy yourself.
+
+3) Chill of the Grave (Social +CHA)
+When you confront someone with your ghostly presence to intimidate or unsettle, roll+CHA.
+ WIN: They are paralyzed by dread and cannot act against you for a moment.
+ HIT: They are unnerved; they hesitate before acting against you.
+ MISS: They realise you are a ghost and call for help or holy water; the nearest ally targets you.
+
+4) Incorporeal Form (Combat +CON)
+When you sustain damage that would drop you to 0 HP, roll+CON.
+ WIN: You phase through the attack entirely; take no Harm and drift away from danger.
+ HIT: Take half the Harm; you are Flickering and struggle with physical actions until end of next turn.
+ MISS: Your form shatters slightly; take full Harm and cannot use Phasing Step this scene.
+
+5) Memory Leak (Narrative +INT)
+When you touch an object or person connected to your lost realm, roll+INT.
+ WIN: You force a vivid memory into their mind; they act on it as if true for the rest of the scene.
+ HIT: They feel the emotion of the memory but not the detail; they are confused and distracted.
+ MISS: The memory leaks into you instead; you are haunted by a vision and cannot use INT moves until cleared.
+
+6) Mournful Wail (Performance +CHA)
+When you release a scream of lost sorrow in a large area, roll+CHA.
+ WIN: All enemies within earshot are frightened; they flee or freeze for a moment.
+ HIT: Enemies nearby are shaken; they hesitate before attacking or acting aggressively.
+ MISS: The wail draws every ghost and spirit in the area toward you; they become hostile to all living things present.
+

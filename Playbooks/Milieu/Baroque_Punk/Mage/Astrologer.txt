@@ -1,0 +1,36 @@
+[I] Baroque Punk / Astrologer | Heart: 3
+Caster: III Arcane: Divination
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Light) Armour(Light) Kit(Scholarly, Esoteric)
+
+A cold scholar of the celestial spheres who charts the turning wheels of heaven to read secret truths, collapse noble dynasties, and bend human vanity to the relentless logic of the stars. Ink-stained fingers trace brass astrolabes while velvet cloaks hide star-patterned silk cowls; pale skin bears the mark of endless night vigils spent calculating fate's cruel arithmetic.
+
+1) Cast the Nativity (Social +INT)
+When you construct and read someone's birth chart from their birth time and location, roll+INT.
+ WIN: Learn three truths - greatest hidden flaw, true loyalty, driving fear, or manner of downfall. Gain a Clue to exploit one against them.
+ HIT: Learn two truths, but the reading reveals an unsettling connection between their fate and your own.
+ MISS: The charts reflect your own biases; you learn nothing true and waste valuable time in calculation.
+
+2) Read the Nocturnal Vault (Exploration +WIS)
+When you spend an hour observing the night sky to navigate or seek omens, roll+WIS.
+ WIN: The stars guide clearly. Choose two: bypass a hazard, gain warning of ambush, or learn one true omen about immediate danger.
+ HIT: Gain one benefit from above, but the omen is ominous and leaves you exposed to watchful eyes in the dark.
+ MISS: Clouds or shadow obscure the sky; disorientation fills you and you lose your bearings entirely for the night.
+
+3) Omen of the Crimson Star (Narrative +CHA)
+When you publicly proclaim a dire omen to a crowd or noble court, roll+CHA.
+ WIN: Superstitious dread strikes their hearts. Key figures panic and alter plans, or an authority offers patronage to ward off the curse. Gain a Clue about their deepest fears.
+ HIT: They listen with uneasy fear but demand immediate proof or ritual protection - fail and they mark you as fraudulent.
+ MISS: Your prophecy is branded seditious heresy; inquisitors or guards take immediate notice of you and move to detain you.
+
+4) Horoscopic Guile (Performance)
+When you use subtle astrological hand signs, star-reading tricks, or swift alignment calculations during a tense social interaction, you catch your opponent off guard with theatrical display. Force them to make a crucial slip of the tongue revealing their true intent, or gain an opening for your next move against them as they fumble to respond.
+
+5) Sidereal Alignment (Magic +INT)
+When you perform an arcane ritual to align an ongoing event with a major planetary conjunction, spend a Clue to turn a HIT into a WIN on any ally's action within the scene, or impose a catastrophic complication on an enemy's success. The celestial power is volatile - choose one cost: the effect is delayed by several minutes, or you absorb astral backwash taking Harm 1.
+
+6) Dynastic Collapse (Social +CHA)
+When you whisper calculated astrological predictions of ruin to a powerful ruler, banker, or cardinal, roll+CHA.
+ WIN: You break their composure and twist their political decisions. Choose two: they abandon a planned strike, purge a trusted advisor out of paranoia, or grant you sanctuary and funding.
+ HIT: They are shaken but act rashly - choose one: they strike prematurely against an ally, or demand you remain under house arrest as their private seer.
+ MISS: They take your prophecy as direct threat to their bloodline; guards are ordered to seize you immediately.
+

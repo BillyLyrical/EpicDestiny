@@ -1,0 +1,41 @@
+[II] GrittyLow Fantasy / Master Alchemist | Heart: 3
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+A master of explosive compounds, deadly toxins, and mutagenic brews whose laboratory is a weapon and whose creations can level cities or cure plagues. Burn-scarred hands and goggles that never leave their face mark this practitioner of volatile mastery, forever pushing the boundary between creation and destruction through forbidden knowledge.
+
+1) Reagent Eye (Exploration +INT)
+When you examine a substance, creature, or environment to identify alchemical properties or hidden reagents, roll+INT.
+ WIN: You identify everything useful. Gain a Clue about the substance's composition and choose one: spot a rare ingredient, detect poison or toxins, or know the substance's potency.
+ HIT: You identify one thing but miss another - choose one: you miss a secondary compound, the substance is unstable, or your examination is noticed by someone nearby.
+ MISS: Your assessment is wrong - the substance is something else entirely. Take Harm 1 from fumes or reaction and reveal what it actually is to the GM.
+
+2) Volatile Mixture (Crafting +WIS)
+When you combine reagents to create an explosive, corrosive, or otherwise dangerous compound, roll+WIS.
+ WIN: You create a potent formula. Choose two: deal Harm 3 to a target, create a barrier of flame or smoke that blocks movement, contaminate an area so enemies must act carefully, or gain a Clue about the mixture's properties for later use.
+ HIT: You create something functional but choose one: it is unstable and must be used this scene or it degrades, it deals Harm 2 instead of Harm 3, or the preparation draws unwanted attention.
+ MISS: The mixture detonates prematurely. Take Harm 2 and the GM decides what else nearby is affected by the blast.
+
+3) ToxinCraft (Crafting +DEX)
+When you prepare a poison, paralytic, or nerve agent for application to weapons, food, or air, roll+DEX.
+ WIN: The toxin is perfect. Choose one: coat a weapon so it deals Harm 2 and the target must save or be poisoned, contaminate a water source affecting all who drink from it, or create a gas that incapacitates everyone in a room for a moment.
+ HIT: The toxin works but choose one: it is detectable by someone with alchemical knowledge, it is weaker than intended (Harm 1 instead), or you must handle it carefully risking self-contamination.
+ MISS: You contaminate yourself. Take Harm 2 and the GM describes how your body reacts to the toxin.
+
+4) Mutagenic Brew (Risk +CON)
+When you consume or apply a mutagenic compound to alter your body temporarily, roll+CON.
+ WIN: You gain a powerful mutation - choose one: claws that deal Harm 2 in melee, thick skin giving you Armour 1, senses that negate ambush attempts against you, or enhanced speed letting you act first this scene.
+ HIT: The mutation manifests but choose one: it is unstable and must end this scene, it is painful (take Harm 1), or it is visible so enemies target you preferentially.
+ MISS: The mutation backfires - gain a permanent Quirk describing an unwanted physical change and take Harm 2.
+
+5) Reagent Scavenger (Exploration +WIS)
+When you forage for alchemical ingredients in dangerous or unusual environments, roll+WIS.
+ WIN: You find rare reagents. Gain two Clues about the location's secrets - what grows here, what died here, and what was hidden here - plus enough material for one significant creation.
+ HIT: You find something but choose one: it is guarded by a local predator or creature, it is contaminated requiring purification before use, or gathering it requires dangerous preparation exposing you to risk.
+ MISS: You find nothing useful - or worse, the environment itself becomes toxic to you. Take Harm 1 and lose any materials you brought with you.
+
+6) Chain Reaction (Combat +INT)
+When you trigger a sequence of alchemical reactions - a chain of explosions, cascade of toxins, or mutagenic plague - roll+INT.
+ WIN: The chain reaction devastates the area. Deal Harm 3 to all enemies in range and choose one: leave the area contaminated so future entrants suffer, create a diversion drawing attention elsewhere, or trap survivors in place.
+ HIT: The reaction is powerful but choose one: you are caught in the blast (take Harm 2), the reaction spreads further than intended affecting allies too, or one target escapes the effects entirely.
+ MISS: The chain reaction fails to ignite - your reagents are wasted and the GM decides what opportunity this gives your enemies.
+

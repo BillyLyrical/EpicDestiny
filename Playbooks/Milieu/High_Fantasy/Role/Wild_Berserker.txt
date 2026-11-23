@@ -1,0 +1,38 @@
+[II] High Fantasy / Wild Berserker | Heart: 4
+Signature: Looks(Imposing) Background(Outsider) Drive(Dominance) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Combat)
+
+A formidable warrior who channels uncontrollable inner fury into raw physical might. You fight with reckless abandon, shrugging off wounds that would fell lesser men and roaring challenges that make seasoned veterans tremble. Your rage is both weapon and curse - it makes you unstoppable in battle but threatens to consume your mind entirely.
+
+1) Furious Charge (COMBAT +STR)
+When you throw yourself recklessly at an enemy line or heavy target, roll+STR.
+ WIN: Deal Harm 3 to your target and smash through their defences. You end up in a position of advantage over them.
+ HIT: Deal Harm 2, but choose one: you overextend into reach of another foe, your weapon gets embedded in shield or armour, or you take Harm 1 from the collision.
+ MISS: You charge past your target or stumble. A nearby enemy strikes you for Harm 2 while you're off-balance.
+
+2) Shrug Off Harm (RECOVERY +CON)
+When you harness sheer physical durability to ignore pain and fight through injuries, roll+CON.
+ WIN: You recover from one injury completely or ignore all current Harm until the end of the scene.
+ HIT: You recover or ignore your injuries, but choose one: the strain leaves you winded and slow, your armour or gear snaps under the stress, or every nearby foe now focuses on you.
+ MISS: Your body gives out under accumulated trauma. Take Harm 2 and drop to one knee.
+
+3) Intimidating Roar (SOCIAL +CHA)
+When you bellow a blood-curdling roar to terrify foes or force a crowd to yield, roll+CHA.
+ WIN: Foes within earshot hesitate, back away, or drop their weapons in fear. You gain the initiative.
+ HIT: Foes are shaken and hesitate, but choose one: they focus ranged attacks on you, a nearby ally is unnerved by your display, or an enemy leader steps forward to challenge you directly.
+ MISS: Your roar sounds desperate or weak. The nearest foe laughs and strikes you for Harm 1.
+
+4) Sundering Blow (RISK +STR)
+When you swing with absolute force to shatter a weapon, breach a door, or smash stone, roll+STR.
+ WIN: The target object or weapon is destroyed completely. If it's a living foe's gear, they're left defenceless.
+ HIT: You break the obstacle or weapon, but choose one: the impact jars your arms and you fumble your next swing, your own weapon chips or cracks, or the noise alerts distant enemies to your position.
+ MISS: Your strike ricochets off harmlessly. You're off-balance and a nearby foe takes advantage for Harm 1.
+
+5) Blood Frenzy (COMBAT +CON)
+When you've already charged into battle this scene and enter an unrestrained killing frenzy, ignoring your own safety to inflict maximum carnage, roll+CON.
+ WIN: Deal Harm 4 to your primary target and cleave into one adjacent foe for Harm 2. You're unstoppable until all foes within reach are down or you choose to stop.
+ HIT: Deal Harm 3 to your target, but choose one: you take unmitigated Harm 2 from an incoming attack, you lose your footing and fall prone, or you drop your primary weapon in exhaustion.
+ MISS: Your frenzy leaves you wide open. A foe lands a brutal counter-strike for Harm 3 and you're dazed until the next round.
+
+6) Deathless Rage (THEMATIC)
+When you've been reduced to zero Heart but refuse to fall, you can choose to fight on through pure fury alone. This can be done once per session. You remain conscious and your attacks deal Harm 3 regardless of weapon until the scene ends or you're struck for Harm 2 or more. If that happens, you die instantly with no further chance to recover.
+

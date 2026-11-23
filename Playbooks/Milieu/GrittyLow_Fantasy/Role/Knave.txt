@@ -1,0 +1,41 @@
+[I] GrittyLow Fantasy / Knave | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A nimble urban thief who strikes from shadows and vanishes into crowds. Part cutpurse, part backstabber, all predator - the Knave thrives on distractions, debts owed, and secrets sold. They posture as untouchable ghosts of the city while picking pockets and owing favours to everyone from fence operators to off-duty watch captains.
+
+1) Backstab (Combat +DEX)
+When you strike from hiding or exploit a foe's unawareness, roll+DEX.
+ WIN: Deal Harm 2. They do not raise an alarm and you disengage cleanly.
+ HIT: Deal Harm 1. Choose one: another foe spots you, the victim makes a dying sound, or you are coated in blood.
+ MISS: Your strike goes wide. The target turns on you with Harm 1 of their own.
+
+2) Pick Lock (Exploration +INT)
+When you work a lock, latch, or mechanism with your tools, roll+INT.
+ WIN: You open it silently and leave no sign of tampering. Gain a Clue about what lies inside.
+ HIT: You open it but choose one: someone might hear, the mechanism is damaged, or you take Harm 1 from a spring-loaded trap.
+ MISS: The lock resists. A guard arrives to investigate the noise.
+
+3) Cutpurse (Social +CHA)
+When you work a crowd during distraction, chaos, or misdirection, roll+CHA.
+ WIN: You lift your target clean and spot who is watching. Gain a Clue about the crowd's secrets.
+ HIT: You get what you came for but choose one: the target notices after a delay, a nearby pickpocket marks you as competition, or you brush against something uncomfortable.
+ MISS: The target catches your hand. They call for guards and you must flee or fight.
+
+4) Urban Fox (Exploration +WIS)
+When you navigate a city's back alleys, rooftops, or hidden paths under pressure, roll+WIS.
+ WIN: You know a route no one else does. Lose a pursuer and find a safe haven.
+ HIT: You find a way through but choose one: you owe a local for the passage, the route passes through dangerous territory, or you are seen by someone who will talk.
+ MISS: The city turns against you - a dead end, collapse, or ambush dealing Harm 1.
+
+5) Shadow Step (Stealth +DEX)
+When you disengage from melee or reposition during a fight using misdirection, roll+DEX.
+ WIN: You vanish from the fight entirely and set up an ambush position for your next move.
+ HIT: You reposition but choose one: you are seen moving, you leave something behind, or an ally is exposed by your withdrawal.
+ MISS: They are ready for you. Your attempt to slip away fails and they close in with Harm 1.
+
+6) Ghost Network (Narrative +CHA)
+When you call upon your network of informants, fences, and fellow rogues, roll+CHA.
+ WIN: They provide exactly what you need - safe passage, a target's location, or a way out. Gain two Clues.
+ HIT: They deliver but choose one: they want a favour in return, they bring unwanted attention, or the information is delayed until tomorrow.
+ MISS: The network is compromised. Someone you trusted sells you out to your enemies.
+

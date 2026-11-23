@@ -1,0 +1,41 @@
+[III] Basic Fantasy / Dwarf King | Heart: 4
+Signature: Looks(Imposing) Background(Ellite) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Influence)
+
+An unyielding dwarven sovereign who commands a subterranean citadel, manages vast gem and ore mines, and seals the underdark behind impenetrable iron gates with heavy shield-walls. You rule from deep halls where ancestral runes glow on every stone, balancing clan politics against the constant pressure of monsters pressing at your borders.
+
+1) Shattering Hammer Blow (COMBAT +STR)
+When you strike a subterranean monster or foe with raw dwarven force, roll+STR.
+ WIN: Your blow shatters their guard and deals Harm 3 to them. Your warriors take heart and press forward.
+ HIT: You deal Harm 2 but choose one: your weapon takes a harsh impact and jams slightly, you overextend in the tight corridor leaving yourself open, or nearby threats fixate on you.
+ MISS: Your blow bounces harmlessly off rock or hide. The foe deals Harm 1 to you and gains ground.
+
+2) Deep Mine Treasury (SOCIAL +INT)
+When you oversee mineral extraction or trade deep vault riches with surface merchants, roll+INT.
+ WIN: Your mines yield rich veins. You gain a Clue about valuable deposits and secure favourable terms from all parties.
+ HIT: You extract wealth but choose one: miners unearth a dangerous underdark pocket, surface merchants demand exclusive transport rights, or blacksmith clans withhold their finest work until paid more.
+ MISS: A mine collapse traps workers or dark creatures invade the lower shafts. The GM describes what emerges and you must respond immediately.
+
+3) Master Mason's Gate (CRAFTING +WIS)
+When you spend gold to construct iron gates or reinforce stone fortifications, roll+WIS.
+ WIN: The fortifications are built flawlessly. Any enemy assault on this sector faces a significantly harder time breaking through.
+ HIT: Construction finishes but choose one: it requires rare deep-iron ore you must now source, structural flaws demand constant upkeep by skilled masons, or work noise attracts underdark scouts to the area.
+ MISS: The gate structure collapses mid-build or is overrun before completion. Workers suffer Harm 1 and materials are lost.
+
+4) Citadel Feast & Muster (RECOVERY +CHA)
+When you retreat to your underground hall to hold a great feast and tend wounded kin, roll+CHA.
+ WIN: Your clan's spirits soar. All wounds are treated and all PCs in the stronghold recover fully. You gain a Clue about morale-boosting opportunities ahead.
+ HIT: You rest and recover but choose one: food and ale stores run dangerously low, an ancestral grudge causes a brawl injuring someone, or underdark drums echo near the outer walls during the feast.
+ MISS: An underdark incursion breaches the lower cellars during the feast. Someone suffers Harm 2 and the celebration ends in panic.
+
+5) Shield-Wall Wall of Iron (COMBAT +CON)
+When you lock your heavy shield-wall infantry together to hold a narrow passage or gateway, roll+CON.
+ WIN: Your wall stands completely unbroken. The enemy assault grinds to a halt and their vanguard suffers Harm 3 from counter-attacks.
+ HIT: You hold the line but choose one: your infantry suffers painful casualties requiring medical attention, the shield-wall is driven back three paces losing ground, or your armour is battered reducing its protective value.
+ MISS: The enemy momentum breaches the shield-wall. Someone in the formation suffers Harm 3 and the line breaks apart.
+
+6) Ancestral Holdfast Reclamation (EXPLORATION +DEX)
+When you lead dwarven arbalesters and stonemasons into ancient subterranean ruins or underdark hexes, roll+DEX.
+ WIN: You secure the ancestral holdfast. You map two critical secret vaults or strategic bottlenecks and gain a Clue about their historical significance.
+ HIT: You claim the site but choose one: ancient dwarven traps remain active and dangerous, a lurking monster nest is disturbed and now hunts you, or key structural pillars are dangerously weak requiring immediate shoring up.
+ MISS: You trigger an ancient collapse or walk into an underdark ambush. Someone suffers Harm 2 and your team must fight to escape.
+

@@ -1,0 +1,41 @@
+[II] GrimDarkMetal Fantasy / Witchsmeller Pursuivant | Heart: 3
+Signature: Looks(Ragged) Background(Clerical) Drive(Justice) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A wild-eyed, plague-ridden inquisitor draped in sulfur-stained rags, clutching a book of dubious theology and picking through blood-soaked crime scenes to drag suspects to the pyre. The Witchsmeller Pursuivant sees witchcraft everywhere - in crooked loaves of bread, black cats, and the faint smell of brimstone on an innocent neighbour's breath. Their authority is questionable, their warrants are written in chicken blood, but their conviction is absolute: the world is rotting from within, and only fire can cleanse it.
+
+1) By Royal Decree (I Think) (Social +CHA)
+When you invoke your dubious authority to brand someone a heretic or witch in public: roll+CHA.
+ WIN: They must choose 1: flee immediately, submit to your inspection, or bribe you with something valuable.
+ HIT: They comply or flee, but you attract the attention of someone powerful - a noble, high priest, or real witch who now watches you.
+ MISS: Your warrant is exposed as chicken-blood scribbles on grocery paper. A guard captain orders you arrested for impersonating an officer of the Crown.
+
+2) The Evidence is Everywhere (Exploration +WIS)
+When you examine a crime scene, corpse, or suspicious room for damning proof of witchcraft: roll+WIS.
+ WIN: You discover a genuine hidden threat and name your suspect. Gain 1 Clue about their scheme.
+ HIT: You spot a real clue, but choose 1: the evidence implicates an innocent ally, you contaminate the scene with your own filth, or you contract a foul ailment (Harm 1).
+ MISS: Your fixation on a black cat or crooked loaf of bread blinds you to an immediate ambush. You take Harm 2 from the surprise attack.
+
+3) Confess, or I'll Make Up Worse (Risk +INT)
+When you interrogate someone under intense ecclesiastical pressure or torture threats: roll+INT.
+ WIN: They confess to something useful and reveal a critical secret about their scheme. Gain 1 Clue.
+ HIT: They confess, but choose 1: the confession implicates someone you cannot touch, they feed you false information leading into a trap, or they die before finishing their story.
+ MISS: They turn the tables and expose one of your own past failures to everyone present. You lose face and authority in this location.
+
+4) The Holy Relic (It Might Be Cursed) (Combat +CON)
+When you brandish a sacred relic - gallows nail, saint's toenail, ditchwater angel tears - to repel the unnatural: roll+CON.
+ WIN: The unnatural target is driven back or blinded, taking Harm 2 from holy fire and brimstone.
+ HIT: The relic works, but choose 1: it shatters into useless shards, it angers something larger nearby that now notices you, or the recoil deals Harm 1 to you.
+ MISS: The relic was cursed or corrupted. You suffer its ill effects - Harm 2 - until you purify yourself through public flagellation.
+
+5) Trial by Ordeal (Narrative +STR)
+When you subject a suspect to a brutal divine test before witnesses - walking on coals, leech ponds, forced backwards recitation: roll+STR.
+ WIN: The ordeal vindicates your claim; the accused breaks completely or is proven guilty in the eyes of all present. Gain 1 Clue about deeper corruption.
+ HIT: The test forces a result, but choose 1: the ordeal backfires and injures an ally (Harm 1), you take -1 to appear sane until you atone publicly, or the crowd revolts at the cruelty.
+ MISS: The ordeal proves your own guilt in the eyes of onlookers. You are now the accused, dragged before their judgement.
+
+6) My Madness is My Armor (RECOVERY +WIS)
+When you are about to take lethal damage or suffer a crushing mental break: roll+WIS.
+ WIN: You embrace total delusion; the blow bounces off your sanctified filth or turns out to be an illusion conjured by witchcraft. No Harm taken.
+ HIT: You take half the Harm, but choose 1: you adopt a new horrifying delusion that colours all your perceptions, your weapon snaps from wild twitching, or you collapse in convulsions for a moment.
+ MISS: Your mind breaks completely. The GM takes control of your actions for the remainder of the scene as you babble about cabbage spirits and bread demons.
+

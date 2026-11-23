@@ -1,0 +1,41 @@
+[I] Baroque Punk / Il Capitano | Heart: 2
+Signature: Looks(Exotic) Background(Military) Drive(Ambition) Weapon(Light) Armour(Standard) Mobility(Foot) Kit(Influence)
+
+An extravagant foreign mercenary captain whose tales of terrifying bloodshed and divine martial prowess are matched only by the supernatural speed with which he flees actual danger. He blusters, boasts, and steals credit while his darting panic-stricken eyes betray his true nature. His grandiose self-image constantly collides with petty reality - tripping over his own gear while fleeing, accidentally accepting impossible contracts through excessive bragging, and depending on allies to actually fight while he takes the glory.
+
+1) Tall Tales of Valour (Performance +CHA)
+When you regale a tavern, noble court, or military guard with an outrageous story of your martial conquests, roll+CHA.
+ WIN: They are thoroughly enthralled. Choose one: free lodgings and passage for the party, an NPC offers their service, or you learn a Clue about local power dynamics from their reactions.
+ HIT: They believe you but choose one: a local veteran demands a demonstration of your skill, your bluster draws a real monster or assassin to test you, or you accidentally accept an impossible contract.
+ MISS: Your lies collapse under scrutiny. You are exposed as a fraud and mocked openly; the tavern keeper throws you out into the street with Harm 1 from thrown tankards.
+
+2) Strategic Withdrawal (Stealth +DEX)
+When violence erupts and you slip away, dive behind cover, or abandon the frontline in chaotic confusion, roll+DEX.
+ WIN: You vanish from danger entirely without taking damage or drawing enemy ire, positioning yourself safely in the shadows or behind an ally.
+ HIT: You escape but choose one: you leave an ally exposed to take your place in the fray, you drop a valuable piece of gear, or you trip and land prone in a filthy alley with Harm 1.
+ MISS: You attempt to flee but trip over your own heavy rapier scabbard, falling directly into the enemy's path; they strike you for Harm 2 before you can scramble away.
+
+3) Scowl of the Conqueror (Social +CHA)
+When you attempt to intimidate a guard, thug, or minor official using sheer posture, military title, and terrifying glares, roll+CHA.
+ WIN: They yield to your authority completely. Choose one: they hand over keys or information, they step aside without a fight, or they offer tribute to spare their lives.
+ HIT: They hesitate but choose one: they demand to see your official ducal seal before obeying, they summon backup before complying, or they only comply if an ally stands intimidatingly beside you.
+ MISS: They see straight through your puffed chest and mock your cowardice; the guard captain draws his sword and orders his men to arrest you for impersonating a military officer.
+
+4) Terrifying Reputation (Narrative +WIS)
+When you enter a new settlement, military camp, or tavern and assess what rumours have preceded your arrival, roll+WIS.
+ WIN: You determine how locals view you and gain a Clue about what terrifying rumour they believe that grants you an opening when interacting with them.
+ HIT: You find you are known but choose one: a bounty hunter or rival bravo is looking for you, or the locals expect you to solve a deadly local threat immediately.
+ MISS: You are mistaken for a notorious war criminal wanted by the Inquisition; armed men begin closing in on you as they shout your false name.
+
+5) Parrying Rapier (Combat +DEX)
+When you engage in a duel or melee exchange, wielding your rapier to frantically deflect blows, roll+DEX.
+ WIN: You parry the attack completely and deal glancing damage as you thrust back in sheer panic; the foe takes Harm 1.
+ HIT: You deflect the blow but choose one: your sword is locked with theirs forcing a stalemate, you lose your footing and stumble backward, or you give up ground and retreat three paces while they press forward.
+ MISS: Your frantic swordplay misses completely, leaving your guard wide open; the foe strikes you for Harm 2 as their blade finds its mark.
+
+6) Fleeting Inspiration (Risk +CON)
+When you sprint away from overwhelming danger or a terrifying supernatural entity, roll+CON.
+ WIN: Your frantic pace inspires your allies to match your speed; the entire party escapes cleanly from the scene without leaving anyone behind.
+ HIT: You break away but choose one: you push your lungs to the limit and cough blood (Harm 1), or an ally falls behind and gets cut off from the group.
+ MISS: Terror grips your heart and legs; you freeze on the spot, staring at the approaching danger as it closes in for Harm 3.
+

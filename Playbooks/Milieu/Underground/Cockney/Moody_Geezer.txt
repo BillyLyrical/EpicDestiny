@@ -1,0 +1,38 @@
+[I] Moody Geezer | Heart: 3
+Signature: Looks(Imposing, Ragged) Background(Underworld) Drive(Survival, Duty) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Influence)
+
+A retired East End villain who survives in postwar London by knowing every trick in the book and stubbornly refusing to play by anyone else's rules. Heavy flat cap, scars across knuckles, thick wool donkey jacket, sunken watchful eyes. You enforce the old street code not out of nostalgia but because it is the only system that ever worked. Young upstarts think they can replace grit with gadgets; you wait for reality to hit them.
+
+1) The Cold Stare (Social +CHA)
+When you lean on your terrifying reputation to make an intruder, upstart, or crooked copper back off, roll+CHA.
+ WIN: They drop their pressure immediately; choose 1: they give up valuable ground, answer one direct question truthfully, or leave the area entirely.
+ HIT: They hesitate and comply, but demand a token concession to save face before backing down completely.
+ MISS: They call your bluff openly. The situation escalates - they draw a weapon, call for backup, or publicly challenge your authority.
+
+2) Read the Cobbles (Exploration +WIS)
+When you scan a familiar London alleyway, pub, or courtyard for trouble or hidden exits, roll+WIS.
+ WIN: You spot every danger immediately; gain 2 Clues about the area's layout and incoming threats.
+ HIT: You spot the main threat, but acting on your knowledge means leaving yourself exposed or abandoning gear behind.
+ MISS: You misread the layout completely or rely on outdated information. An ambush springs or you walk into a trap.
+
+3) Scrapper's Instinct (Combat +DEX)
+When you engage in dirty, close-quarters street fighting using whatever comes to hand, roll+DEX.
+ WIN: You land a brutal blow; deal Harm 2 and pick 1: break their guard, trip them up, or slip out of arms reach.
+ HIT: You land your strike for Harm 1, but take a glancing hit in return (Harm 1) or lose your footing on the wet cobbles.
+ MISS: You overstep or your aging joints give out at a bad moment. Your opponent lands a solid blow (Harm 2).
+
+4) Iron Constitution (Risk +CON)
+When you brace yourself to endure a severe physical hardship, heavy poison, tear gas, or a punishing beating, roll+CON.
+ WIN: You weather the impact without flinching. No Harm taken; you are ready for your next action immediately.
+ HIT: You endure the worst of it (Harm 1), but it takes a clear toll - your vision blurs or you drop a weapon.
+ MISS: Your body betrays you. You collapse or absorb full damage (Harm 3).
+
+5) Mind Your Own Business (Thematic)
+When you deliberately step back from a chaotic situation to let rival factions tear each other apart, you and your companions slip away completely unnoticed while the chaos consumes everyone else. But someone involved spots you leaving and holds a bitter grudge - they will remember this when things calm down.
+
+6) The Old Ways (Social +CHA)
+When you invoke the strict, unwritten code of the old East End underworld to demand a truce or fair meeting, roll+CHA.
+ WIN: Both sides must respect the code for the duration; no weapons drawn without massive social penalty.
+ HIT: They accept the truce, but demand a heavy security guarantee or insist on holding a hostage.
+ MISS: The new generation does not respect the old ways at all. Someone draws first and the meeting turns violent (Harm 1 to you).
+

@@ -1,0 +1,38 @@
+[II] Baroque Punk / Punchinella | Heart: 3
+Signature: Looks(Eccentric, Ragged) Background(Underworld) Drive(Revenge, Survival) Weapon(Heavy, Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A hunchbacked Neapolitan servant whose brutal cudgel and vicious cunning turn the tragic miseries of Renaissance Italy into a bloody, spiteful puppet show. He waits for the exact right moment to strike back at those who condescend to him, using his deformed appearance as both shield and weapon in a world that has already written him off.
+
+1) Cudgel Crack (COMBAT +STR)
+When you swing your oak cudgel or heavy tool with malicious intent, roll+STR.
+ WIN: Deal Harm 3 and choose one: shatter their guard, break a bone (they struggle with all physical tasks until healed), or force them to fall prone.
+ HIT: Deal Harm 2, but choose one: your weapon gets caught in their clothing, you overextend into a counter-strike, or you draw the immediate wrath of surrounding guards.
+ MISS: Your wild swing misses completely, leaving your hunched back exposed. They strike you for Harm 2.
+
+2) Deformed Endurance (RISK +CON)
+When you brace your twisted frame to absorb a blow, poison, or crushing weight that would break a normal man, roll+CON.
+ WIN: You shrug off the impact completely, taking no damage or negative effects.
+ HIT: You withstand the force, but choose one: your armour splinters (lose 1 Armour), you take Harm 1, or you are driven back three paces.
+ MISS: Your body gives out under the strain. Take Harm 3 and fall prone.
+
+3) Rasping Threat (SOCIAL +CHA)
+When you corner an opponent or official and whisper a brutal threat in your gruff Neapolitan rasp, roll+CHA.
+ WIN: They believe your willingness to do terrible things. Choose one: they hand over keys or gold, they flee the scene, or they answer three direct questions truthfully.
+ HIT: They hesitate, but choose one: they comply while silently plotting revenge, they demand an immediate bribe, or they scream for help as they give in.
+ MISS: They laugh at your deformed posture or call your bluff. They draw steel on you.
+
+4) Punch's Spectacle (PERFORMANCE +CHA)
+When you put on a terrifying, grotesque street puppet show or mocking performance to incite a crowd against an authority figure, roll+CHA.
+ WIN: The crowd explodes into an angry riot, targeting the noble or Church office you mocked.
+ HIT: The crowd turns wild, but choose one: Inquisitorial guards arrive to disperse the mob with steel, or the riot spills out of control, threatening your own allies.
+ MISS: The performance offends the mob or Church inspectors, turning their fury onto you. They close in on you for Harm 1.
+
+5) Vicious Frame-Job (NARRATIVE +INT)
+When you deliberately engineer evidence to implicate a hypocritical priest, noble, or rival in a heinous crime, roll+INT.
+ WIN: The authorities or mob accept the evidence entirely, seizing the target immediately.
+ HIT: The target is blamed, but choose one: an investigator notices inconsistencies that could lead back to you, or the target's allies launch a violent retaliation against the street folk.
+ MISS: Your fabricated evidence is exposed as Neapolitan street malice. They turn their attention to finding you.
+
+6) Neapolitan Spite (THEMATIC)
+Once per scene, after you have struck from behind, intimidated a noble, or ruined a delicate negotiation, force a non-player character to drop their weapon, flee in terror, or scream in agony without rolling.
+

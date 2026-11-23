@@ -1,0 +1,42 @@
+[II] Fairy / Sun Elf | Heart: 3
+Caster: III: Holy, Restoration, Banishing
+Signature: Looks(Striking) Background(Clerical) Drive(Devotion) Weapon(Martial) Armour(Superior) Mobility(Foot) Kit(Esoteric)
+
+A golden-skinned warrior-priest of the sun who burns away corruption with blinding radiance and unwavering faith. Their light purifies but also blinds, their zeal saves but often scorches what it means to protect. They smell of ozone and burnt incense, carry crystalline jewellery that catches every ray, and see the seed of darkness in everyone - including themselves.
+
+1) Blinding Radiance (Social +CHA)
+When you flare your light to dazzle or intimidate someone: roll+CHA.
+ WIN: They are blinded for the scene and must speak a truth they have been hiding.
+ HIT: They are dazzled, look away from you, and hesitate before acting against you.
+ MISS: Your light flares wildly, blinding yourself and allies in the room as well.
+
+2) Dawn's Cleansing (Recovery +WIS)
+When you purge corruption or disease from a person or small object: roll+WIS.
+ WIN: The corruption is completely removed; they feel invigorated and renewed.
+ HIT: It is suppressed but not gone - it will return unless treated further.
+ MISS: You sear the corruption deeper into them, leaving a scar of pure light that marks them as your target for future attacks.
+
+3) Solar Wrath (Combat +STR)
+When you unleash concentrated solar fire on a group or large object: roll+STR.
+ WIN: You incinerate the target; any remaining corruption in the area is vapourised.
+ HIT: You deal significant damage, but the fire spreads to nearby flammable objects or innocents.
+ MISS: The blast backfires, scorching your own armour and leaving you exhausted with Harm 2.
+
+4) Aura of Undeniable Light (Narrative +CON)
+When you stand your ground in a place of darkness or corruption: roll+CON.
+ WIN: For the scene, shadows cannot form within thirty feet of you; undead and demons are weakened.
+ HIT: The aura flickers - it provides light but draws every eye in the area toward you.
+ MISS: Your radiance becomes an erratic beacon, attracting more enemies and blinding allies with uncontrolled output.
+
+5) Pure Luminescence (Narrative +CHA)
+When you use your light to reveal a hidden truth, invisible entity, or lie: roll+CHA.
+ WIN: The truth is laid bare for all to see; the target cannot lie about it for the rest of the session.
+ HIT: You reveal the truth, but it overwhelms those who witness it - they are stunned by its weight.
+ MISS: Your light reveals something unintended - a deeper secret or horror that was hidden for good reason. Everyone present is now burdened with this knowledge.
+
+6) Heatwave Guard (Combat +CON)
+When you protect someone from cold-based attacks or shadow-stealth: roll+CON.
+ WIN: You create a shimmering heat haze that deflects the attack; your ally gains armour against it for the scene.
+ HIT: The attack is deflected, but you are left breathless and sweating with Harm 1.
+ MISS: Your guard fails; the attack hits you instead, and the resulting steam obscures everything in the room.
+

@@ -1,0 +1,39 @@
+[II] High Fantasy / The Chosen One | Heart: 3
+Caster: II: Divine (Holy, Banishing)
+Signature: Looks(Striking) Background(Rural) Drive(Duty) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Chosen One bears a radiant or ominous mark upon their skin, witnessed by those who know the true weight they carry. Simple clothes and a weathered travel cloak conceal an ancient heirloom token pulsing with awakening divine power. They move through the world with unfaltering stance yet far-off, burdened gaze - marked out by prophecy but still flesh and blood, subject to petty fears and inconvenient truths.
+
+1) Prophesied Strike (COMBAT +STR)
+When you strike a foe with the force of impending fate, roll+STR.
+ WIN: Deal Harm 3; your blow leaves them reeling and they must act last this round.
+ HIT: Deal Harm 2 but choose one: lower your guard to their counter-attack, take backlash strain on your next DEX roll, or draw the exclusive focus of the primary threat.
+ MISS: Fate falters; you stumble into their reach and take Harm 2 from a punishing riposte.
+
+2) Sign & Omen (EXPLORATION +WIS)
+When you read the environment, stars, or subtle signs to discern destiny's movement, roll+WIS.
+ WIN: You discern the exact path forward and reveal a hidden threat; gain 1 Clue about what lies ahead.
+ HIT: You read the sign but choose one: the vision terrifies you (-1 on your next morale check) or it draws the gaze of cosmic dark forces toward your location.
+ MISS: You misread the omen, leading your party straight into a dangerous trial; take Harm 1 from the shock and lose your bearings.
+
+3) Weight of Destiny (SOCIAL +CHA)
+When you reveal your mark or invoke prophecy to command respect, awe, or cooperation, roll+CHA.
+ WIN: Bystanders and leaders yield to your mandate; they grant you what you seek without further argument.
+ HIT: They yield but choose one: demand you prove your mark with a perilous task, fear the danger you bring, or spread word of your location to enemies.
+ MISS: They deem you a false prophet; hostile locals seal their gates against you and call for guards.
+
+4) Awaken the Ember (MAGIC +INT)
+When you call upon the radiant ember within your blood to banish darkness, roll+INT.
+ WIN: You burst with radiant light; choose two - blind close enemies, illuminate a massive area, dissolve magical shadows, or sear dark entities for Harm 1.
+ HIT: The light blazes but choose one: it drains your stamina (-1 on your next CON roll), burns out after one action, or alerts every hostile entity in the region.
+ MISS: The ember flares out of control, searing you with raw magical strain for Harm 2 and revealing your position to all nearby.
+
+5) Shield of Fate (RISK +CON)
+When an attack that would inflict lethal harm targets you or an adjacent ally, roll+CON.
+ WIN: Cosmic protection intervenes, completely negating the damage; gain a Clue about the attacker's weakness.
+ HIT: You negate the harm but choose one: your heirloom token cracks (-1 on defense until repaired), take status fatigue (-1 on your next physical action), or the shield shatters and you're left exposed.
+ MISS: The protection breaks under the strain, letting the full force of the blow hit home for Harm 3.
+
+6) Fulfill the Prophecy (NARRATIVE)
+When you unleash the full weight of your fate to alter a world-shaping confrontation, choose two consequences: instantly break an ancient evil's invulnerability, turn a losing army's morale to absolute victory, banish a legendary entity back to its home plane, or permanently alter your body and mark. The effort demands a tragic sacrifice from the world - name what is lost as destiny turns in your favour.
+

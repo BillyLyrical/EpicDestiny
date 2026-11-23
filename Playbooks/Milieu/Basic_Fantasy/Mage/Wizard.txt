@@ -1,0 +1,42 @@
+[I] Basic Fantasy / Wizard | Heart: 2
+Caster: III Arcane (Evocation, Abjuration)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Light) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A classic scholar of the magic arts who studies heavy spellbooks by torchlight, channels raw power through a carved wooden staff, and unravels ancient dungeon mysteries with dramatic flair. Ink-stained fingers turn pages furiously while inkhorn spills onto star-patterned robes; this wizard combines academic precision with theatrical incantations, relying on sturdier companions for physical protection while weaving spells that illuminate hidden secrets and blast foes into oblivion - or occasionally singe their own eyebrows off.
+
+1) Arcane Bolt (COMBAT +INT)
+When you channel raw mystic energy through your staff at a target within sight, roll+INT.
+ WIN: You strike true, dealing Harm 2 and choosing one: knock the target back, blind them with bright light, or force them to yield ground.
+ HIT: You hit but choose one: nearby foes focus on you, your staff cracks loudly ruining stealth, or you must spend a moment recovering before acting again.
+ MISS: The magic backfires; you take Harm 1 and the target acts first this round.
+
+2) Identify Artifact (EXPLORATION +WIS)
+When you examine a strange magical item, ancient glyph, or mysterious altar, roll+WIS.
+ WIN: You learn its true origin, precise function, and how to safely use or neutralize it.
+ HIT: You learn its general function but choose one: activating it requires a steep cost, it carries a lingering hex, or it flares with volatile energy.
+ MISS: You misread the runes; a hidden trap triggers or a dormant guardian stirs awake.
+
+3) Scholar's Authority (SOCIAL +CHA)
+When you invoke your academic standing before learned scholars, local mayors, or superstitious guards, roll+CHA.
+ WIN: They treat you with respect, answering two questions truthfully or granting access to restricted archives.
+ HIT: They recognise your standing but choose one: they demand a favour or fee, require a formal magic demonstration, or reveal news complicating your plans.
+ MISS: You come across as arrogant or unhinged; they bar your path and send for reinforcements.
+
+4) Fast Cast (RISK +DEX)
+When you dive for cover while attempting to weave a spell amid chaotic melee, roll+DEX.
+ WIN: You evade danger while completing your spell; the next time you act this scene, you choose your position first.
+ HIT: You avoid the worst but choose one: you drop your staff or spellbook, your spell target shifts to a secondary threat, or you lose your footing and stumble back.
+ MISS: You tumble into harm's way before completing the incantation; take Harm 1 and an enemy strikes at you first.
+
+5) Counterspell (MAGIC +INT)
+When you attempt to unravel an opponent's incoming spell or magical attack, roll+INT.
+ WIN: You dispel the magic completely and absorb its residual power; your next spell this scene deals Harm 3 instead of Harm 2.
+ HIT: You disrupt the spell but choose one: the discharge deals Harm 1 to you, your staff is drained (your next Magic move uses -1), or the spell explodes outward into the room affecting all nearby creatures.
+ MISS: The enemy spell breaks through; take Harm 2 and the caster strikes at you before anyone else can react.
+
+6) Consult the Astral (NARRATIVE +WIS)
+When you gaze into a crystal ball, mirror, or flame to glimpse far-off places or future outcomes, roll+WIS.
+ WIN: You gain two Clues. Spend one Clue to ask the GM a question about a distant place, an NPC's hidden motive, or a danger ahead; they answer truthfully.
+ HIT: You gain one Clue for a question, but the vision brings mental strain; choose one: you must rest before acting again this scene, or an astral entity notices your gaze and marks you.
+ MISS: The void gazes back at you; you learn nothing useful and take Harm 1 from psychic shock.
+

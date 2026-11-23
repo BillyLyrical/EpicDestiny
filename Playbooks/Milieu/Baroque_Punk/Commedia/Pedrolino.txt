@@ -1,0 +1,38 @@
+[I] Baroque Punk / Pedrolino | Heart: 2
+Signature: Looks(Unassuming) Drive(Devotion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A gentle servant in flour-dusted white who endures humiliation and speaks plain truths that cut through courtly pretence. You take blame meant for others, vanish in clouds of kitchen powder, and wield ceramic plates with desperate anguish when words fail. Your innocence is both your shield and your wound - it disarms the cruel but leaves you vulnerable to their contempt. In a city of masks, you are the only one who cannot lie, and that makes you dangerous to those who profit from shadows.
+
+1) Silent Devotion (Recovery +WIS)
+When you quietly tend to a companion's wounds or offer heartfelt comfort in their darkest hour, roll+WIS.
+ WIN: They recover from one wound and gain renewed hope - they act with clarity on their next turn.
+ HIT: They recover from one wound, but choose one: your quiet care draws the notice of a lurking threat, or you absorb their grief and must speak plainly to them before acting again.
+ MISS: Your attempt opens old wounds; they lash out at you in bitterness and take Harm 1 from their own despair.
+
+2) Disarming Innocence (Social +CHA)
+When you speak with plain, unvarnished honesty to a cruel official or killer who expects flattery or fear, roll+CHA.
+ WIN: Your sheer lack of malice disarms them; they hesitate and allow you and your companions to pass without violence.
+ HIT: They hold their blade but choose one: demand you submit to a humiliating task, require a bribe of personal sentimental value, or direct their anger at an innocent bystander instead.
+ MISS: Your innocence strikes them as mocking; they strike first and take Harm 2 from your party before anyone can react.
+
+3) The Scapegoat's Burden (Risk +CON)
+When an ally would suffer a consequence, attack, or punishment and you step forward to take it in their place, roll+CON.
+ WIN: You absorb the blow entirely; your ally suffers nothing and you gain a momentary opening to act before anyone else.
+ HIT: You take the blow but choose one: your tunic is ruined (lose your Light Armour benefit), you take Harm 2 instead of your ally's expected harm, or you lose a vital item in the struggle.
+ MISS: You try to intercept but fail; both you and your ally are exposed and each takes Harm 1 from the confusion.
+
+4) Flour-Dusted Vanishing (Stealth +DEX)
+When you throw a cloud of kitchen flour, drop a heavy curtain, or slip away while everyone is distracted, roll+DEX.
+ WIN: You vanish completely undetected, leaving no trace behind and reaching any nearby cover.
+ HIT: You slip away but choose one: you leave a white powdery trail that marks your path, you drop something from your belt, or you land in an uncomfortable hiding spot where you must remain still for the rest of the scene.
+ MISS: The cloud clears instantly and you stand exposed; whoever was watching takes Harm 1 worth of advantage against you (they get a free attack or seize an item).
+
+5) White Against the Dark (Thematic)
+When you appear in your flour-dusted white attire before others, choose one effect that lasts until they have reason to reconsider: servants and low-born see kinship and lower their guard; nobles are momentarily distracted by your odd appearance; guards assume you're harmless and look past you.
+
+6) Desperate Slap (Combat +STR)
+When you lash out with a ceramic plate, heavy candlestick, or bare palm in a moment of pure desperate anguish, roll+STR.
+ WIN: Deal Harm 2 to your target and choose one: knock them back several paces, force them to drop their weapon, or blind them momentarily with spilled ash or wine.
+ HIT: Deal Harm 1 but choose one: your improvised weapon shatters, you trip over your long tunic and fall prone, or you expose yourself to a counter-strike from another enemy.
+ MISS: Your desperate blow falls short; your target takes no harm and seizes the opening to deal Harm 2 to you.
+

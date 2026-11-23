@@ -1,0 +1,42 @@
+[II] GrimDarkMetal Fantasy / Necrotic Evil | Heart: 3
+Caster: Level II: Necromancy
+Signature: Looks(Imposing) Background(Outsider) Drive(Duty) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+Necrotic Evil is an alignment of decay and despair, where the only constant is the inevitability of death. Those who embody it are driven by a desire to spread rot and ruin, their very presence tainting the world around them. They are masters of death and decay, their powers fuelled by the suffering of others. To encounter a Necrotic Evil character is to face the darkness of the grave - a reminder that all things must end, and that some seek to hasten that end. Beware their touch, for it brings only death, and their laughter echoes with the hollow cruelty of the damned.
+
+1) Soulrending Touch (COMBAT +CON)
+When you drain the life force from a living creature by touch, roll+CON.
+ WIN: They take Harm 2; you feel their vitality flow into you, steadying your limbs and clearing your mind.
+ HIT: They take Harm 1 and stagger back, gasping; their vitality weakens them but does not fully drain.
+ MISS: Their life force resists; the backlash of unspent death strikes you for Harm 1.
+
+2) Whispers of the Grave (MAGIC +WIS)
+When you speak to the dead to gain knowledge or power, roll+WIS.
+ WIN: The dead reveal their secrets clearly and completely.
+ HIT: They answer cryptically - gain a Clue wrapped in riddle or half-truth that requires interpretation.
+ MISS: One of the dead speaks your own name and predicts the manner of your death aloud.
+
+3) Curse of Decay (THEMATIC +INT)
+When you inflict a curse of rot and ruin on a person, place, or object, roll+INT.
+ WIN: The curse takes hold fully - flesh withers, metal rusts, hope fades at once.
+ HIT: The curse works but slowly; it will manifest over time unless hastened by further action from you.
+ MISS: The curse rebounds, afflicting you or the nearest ally instead of your intended target.
+
+4) Necrotic Aura (SOCIAL +CHA)
+When you unleash an aura of death and despair around you, roll+CHA.
+ WIN: Those nearby are overwhelmed; they must flee or yield to your will immediately.
+ HIT: The aura is potent but some resist - choose one who stands firm against it despite the dread.
+ MISS: The aura clings to you visibly, drawing predators or hunters from the surrounding darkness toward you.
+
+5) Rise, My Minion (RISK +DEX)
+When you animate a corpse to serve you through precise bone and sinew manipulation, roll+DEX.
+ WIN: The corpse rises as a loyal thrall, bound perfectly to your will without hesitation.
+ HIT: It rises but its will struggles - it may hesitate or misinterpret one of your commands this scene.
+ MISS: The corpse rises and turns against you, seeking vengeance for its forced animation at once.
+
+6) Feast of Despair (RECOVERY +CON)
+When you feed on the fear and suffering of others to restore yourself, roll+CON.
+ WIN: You feel renewed; your wounds close and your strength returns as their despair fuels you visibly.
+ HIT: You recover somewhat - your wounds close partially - but their despair lingers in your mind as a haunting echo.
+ MISS: Their suffering overwhelms you; you collapse, paralyzed by visions of your own grave for the rest of the scene.
+

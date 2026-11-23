@@ -1,0 +1,35 @@
+[I] FairyTale / Foundling | Heart: 2
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+An abandoned child raised in the mossy depths by beasts, wood-spirits, or a solitary hermit. You navigate the world through raw instinct and ancient forest speech, an unshakable kin to the green realm that makes human villages feel like cages of iron and stone. Your eyes are wide and animal-sharp; you smell danger before it arrives and know which berries heal and which kill.
+
+1) Speech of Fur & Leaf (Social +CHA)
+When you speak in clicks, chirps, and rustles to a beast or wood-spirit, roll+CHA.
+ WIN: The creature understands completely, shares what it knows - paths, dangers, intentions - and stands down from aggression.
+ HIT: The creature understands but demands something first: food, a shiny token, or you must answer its simple question truthfully before it speaks back.
+ MISS: Your wild dialect offends the creature. It attacks with Harm 1 or flees in alarm, and nearby beasts grow hostile toward your group.
+
+2) Game Trail Prowl (Stealth +DEX)
+When you stalk through thickets, tall grass, or dense undergrowth without leaving a trace, roll+DEX.
+ WIN: You move completely silently and unseen, slipping past guards or predators effortlessly.
+ HIT: You cross safely but snag your cloak on a briar, tearing it, or leave behind a single drop of sap that a keen tracker might follow.
+ MISS: You step on a dry branch or startle nesting birds. Your location is revealed to anyone watching, and they know exactly where you are.
+
+3) Flint & Elm (Combat +STR)
+When you strike with your flint spear or loose an arrow at a target within sight, roll+STR.
+ WIN: You deal Harm 2 to the target and pin their clothing or flesh to a nearby tree or wall.
+ HIT: You deal Harm 1 but your arrow snaps or your knife edge chips, leaving you without that weapon for now.
+ MISS: Your shot misses wide, embedding itself deep into a trunk. The target strikes back with Harm 2 before you can recover.
+
+4) Mud & Moss Medicine (Recovery +WIS)
+When you smear river clay, crushed moss, and sap over an ally's bleeding wound or burn, roll+WIS.
+ WIN: The target recovers from all current Harm and is cleared of natural toxins, stings, or fever.
+ HIT: The remedy works but the poultice stings severely - the target takes Harm 1 from treatment itself - or you use up your entire supply of river clay.
+ MISS: The raw poultice introduces a rot to the wound. The target gains Harm 2 and must find proper medical care soon.
+
+5) Scent the Wind (Exploration)
+When danger approaches, you test the air for scent, humidity, and shifts in animal behaviour. You always detect ambushes, traps, or hazards before they strike, but only as a vague sense of wrongness - you know something is there, not what it is or exactly where. This gives your allies time to prepare or set counter-traps.
+
+6) Forager's Harvest (Crafting)
+When you scour forest, swamp, or rocky hill for food and herbs, choose one: gather enough clean food and fresh water to sustain the party for a day, but it takes several hours of careful searching; find a rare healing herb that cures poison or fever instantly, but you must wander off alone for an hour away from your path; or harvest quickly in under ten minutes, but you get scratched by thorn-bushes (Harm 1) and find only basic sustenance.
+

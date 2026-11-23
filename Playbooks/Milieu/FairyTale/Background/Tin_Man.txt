@@ -1,0 +1,35 @@
+[II] FairyTale / Tin Man | Heart: 3
+Signature: Looks(Polished) Background(Rural) Drive(Curiosity) Weapon(Heavy) Armour(Heavy) Kit(Technical)
+
+A woodsman whose flesh was replaced piece by piece with polished tin, now wandering the wilds with a heavy axe and tinker's tools, seeking a heart to feel the warmth of human love once more. His hollow chest plate bears a small door; his jawline carries a permanent dent from years of impact. He performs selfless acts he cannot emotionally savour, protecting companions while studying their feelings like a scholar examining rare specimens.
+
+1) Timber-Cleaving Strike (COMBAT +STR)
+When you bring your heavy woodsman's axe down in a powerful mechanical arc, roll+STR.
+ WIN: You deal Harm 3, chop through shields or heavy armour, and gain leverage for the next strike.
+ HIT: You deal Harm 2, but choose one: your axe head lodges deep in the target or wood, or your shoulder joint binds up requiring oil before your next physical move.
+ MISS: Your swing overextends, leaving your metallic frame exposed; you take Harm 1 and lose your footing.
+
+2) Tinker's Ingenuity (EXPLORATION +INT)
+When you inspect a broken mechanism, clockwork door, or complex trap to repair or dismantle it, roll+INT.
+ WIN: You instantly fix the device, modify it to serve your party, or disarm it completely; gain a Clue about its design.
+ HIT: You succeed, but choose one: the process requires using up valuable spare gears from your kit, or you trigger a loud clanging noise that alerts nearby threats.
+ MISS: Your tinkering snaps an essential gear or triggers the trap directly into your face; take Harm 2 and lose a tool.
+
+3) Hollow Reflection (SOCIAL +CHA)
+When you speak openly about your search for a heart or your hollow chest to earn trust or sympathy, roll+CHA.
+ WIN: The target is deeply moved by your tragic plight, offering shelter, crucial information, or loyal aid.
+ HIT: They feel sympathy, but choose one: they treat you as a fragile curiosity rather than an equal, or they fear your tin frame will attract trouble.
+ MISS: They view you as a cold, soulless construct, rejecting your plea in disgust and turning away.
+
+4) Iron-Cased Shell (RISK +CON)
+When you take a heavy blow, crushing impact, or slicing blade across your metallic chest, you may choose to absorb it with your tin plating. You take no Harm, but the impact leaves a severe dent that reduces your mobility until hammered out, and your oil line begins to drip visibly.
+
+5) Heart of the Furnace (NARRATIVE +WIS)
+When you place a small flame, warm coal, or magical ember inside your hollow chest to spark a temporary soul, roll+WIS.
+ WIN: A surge of fiery warmth fills your frame; gain immunity to fear or charm for the scene and deal Harm 1 to all nearby foes with radiant heat.
+ HIT: The furnace burns bright, but choose one: the intense heat scorches your inner plating (take Harm 1), or the fire burns out rapidly after three rounds.
+ MISS: The ember sparks wild inner smoke, blinding you and choking nearby companions; take Harm 2 from inhaling metal fumes.
+
+6) The Heart Found (THEMATIC)
+When you take fatal damage, your clockwork stops and your hollow chest glows with a radiant golden light - a true heart forged in your final act. A wave of pure warmth sweeps the battlefield, healing all allies from their Harm, restoring broken gear, and granting them courage against their foes for the rest of the battle.
+

@@ -1,0 +1,47 @@
+[II] Alternatives / Rogue as Mage | Heart: 2
+Caster: Level II: Arcane (Runic, Abjuration), Eldritch (Pact)
+Signature: Looks(Polished, Unassuming) Background(Underworld, Trade) Drive(Ambition, Curiosity) Weapon(Light, Improvised) Armour(None, Light) Mobility(Foot) Kit(Subterfuge, Esoteric)
+
+You never served the twenty years, and you resent those who did: they were right about the work and wrong about the door. You cast with filed charms, chalk stubs, half-remembered words and other people's signatures, so the ward, the spirit and the witch-hunter go knocking at a house you do not live in. You are genuinely gifted and entirely unqualified, and you cannot decide which fact frightens you more.
+
+1) Tumblers In The Sigil (MAGIC +DEX)
+When you work a ward's sigils by hand like a lock's tumblers, using a filed charm or chalk stub, roll+DEX.
+ WIN: You are through, the ward still stands, and its record names another traveller. Take 1 Clue about who set it.
+ HIT: You are through, but your charm stays pinned in the sigil; the owner can read your face from it.
+ MISS: The tumblers turn on you. Take Harm 1, the ward shrieks, and every door it governs seals for the scene.
+
+2) Lift The Loaded Charm (STEALTH +DEX)
+When you palm a charged charm, wand or prepared working from a caster, shrine or ward-post, roll+DEX.
+ WIN: It is yours, unfired. Discharge it once as its maker intended; they reach for an empty hand.
+ HIT: It comes free and fires as you take it: the effect goes off wildly aimed, and you take Harm 1.
+ MISS: It discharges in your grip. Take Harm 1, and the maker's sigil brands your palm; their guild knows you on sight.
+
+3) Ritual From Rubbish (CRAFTING +INT)
+When you improvise a ritual you have only watched, using junk, stolen components and borrowed words, roll+INT.
+ WIN: It works, once, at full strength. You now know the cheap substitute for that rite's costly materials.
+ HIT: It works, but one substitution bites. Choose 1.
+ - Your tools and components are slag.
+ - Name a memory you fed it; gone.
+ - Something else answered, and it is owed.
+ MISS: It fires backwards. Take Harm 1, your workspace is wrecked, and the mage you copied feels the theft.
+
+4) The Borrowed Name (THEMATIC)
+Every working you cast must bear a signature. Wards, spirits and witch-hunters chase the name on it, never the hand that made it. Choose 1 signer.
+ - A living rival: their standing cracks, and they hunt you.
+ - A friend beside you: they take the fallout, and know why.
+ - A dead archmage: their heirs inherit the claim, and collect.
+ - Your own true name: no shield, but it obeys you alone.
+
+5) Terms With Something Older (SOCIAL +CHA)
+When you present a forged seal and treat with a spirit, sentinel or summoned thing as its rightful signatory, roll+CHA.
+ WIN: It accepts you and performs one service within its nature; the price goes to the name you signed.
+ HIT: It serves, then takes your voice as surety. Until the debt is settled you can only whisper.
+ MISS: It reads the forgery aloud in your own voice. The true signer is dragged here, and arrives knowing your face.
+
+6) Pass The Backlash (RISK +WIS)
+Once per scene, when a working turns on you and you shove the fallout onto another creature within arm's reach, roll+WIS.
+ WIN: They take the whole effect. Magic, ward and spirit alike now treat them as the caster.
+ HIT: They take it, but your hand was seen; they know, and so does everyone watching.
+ MISS: It splits. You both take Harm 2, and the working slips every name: it is loose, and answers to no one.
+ 
+ 

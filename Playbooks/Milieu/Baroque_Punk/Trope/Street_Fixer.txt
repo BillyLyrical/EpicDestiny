@@ -1,0 +1,38 @@
+[I] Baroque Punk / Street Fixer | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A silver-tongued urban guide who knows every subterranean canal, palace servant door, and shadowy alleyway in the city. You peddle your loyalty day-by-day to whoever holds coin, spinning lies that become truth through sheer repetition. Your network of urchins, beggars, and gondoliers feeds you secrets; your ring of skeleton keys opens doors that shouldn't exist. But every favour called in creates a debt, every betrayal sows an enemy - and the city's underbelly has long memory. You're indispensable until you're not, at which point everyone you've ever played will be hunting you with equal enthusiasm.
+
+1) Silver Tongue (Social +CHA)
+When you spin a fast lie or dubious deal to get past guards, gatekeepers, or suspicious parties: roll+CHA.
+ WIN: They swallow your story whole, granting passage or temporary access without suspicion.
+ HIT: They buy it for now but choose 1: demand immediate coin sweetener, send armed escort with you, or your lie creates a complication you must resolve before sunset.
+ MISS: Your story collapses; they draw steel and raise the alarm. Harm 1 from their initial strike as they close in.
+
+2) Map the Underbelly (Exploration +INT)
+When you search for secret passages, forgotten sewer grates, or hidden roof routes through the city: roll+INT.
+ WIN: You locate a safe hidden path bypassing guards and toll-points. Gain 1 Clue about the district's layout.
+ HIT: You find a route but choose 1: passage is treacherous (Harm 1 if you hesitate), it crosses rival gang turf, or it takes twice as long with pursuers gaining ground.
+ MISS: The passage leads into an active Inquisitorial trap. Harm 2 and the GM reveals what's waiting.
+
+3) Sell Out (Risk +WIS)
+When you offer secret information about your current employer, route, or companions to a rival faction for cash or safety: roll+WIS.
+ WIN: You secure massive payout or ironclad safety guarantee, undetected by your companions. Gain 2 Clues about the rival's plans.
+ HIT: You get paid but choose 1: an ally spots you making the exchange, the rival demands active sabotage of your group, or payment is in worthless promissory notes.
+ MISS: The rival decides you're too untrustworthy to live and turns you in. Harm 2 from their betrayal as they hand you over.
+
+4) Street Urchin Network (Narrative)
+You maintain a network of street urchins, beggars, and gondoliers across the city's districts. When you need local intelligence on guard routines, target locations, or upcoming ambushes, whistle for them and they report back within the hour with clear details. Each contact used now owes you a favour - but so do you to them, and debts compound in the underbelly.
+
+5) Scuttle Away (Stealth +DEX)
+When combat breaks out or a deal turns violent and you sprint for the nearest alley, window, or crowd: roll+DEX.
+ WIN: You slip out of the fray completely unharmed, taking cover while enemies focus elsewhere.
+ HIT: You escape the main threat but choose 1: drop a pouch or tool in your haste, get cornered by a stray guard (Harm 1), or leave an ally exposed to take a blow meant for you.
+ MISS: You trip over street debris and fall at an attacker's feet. Harm 2 as they strike down on you.
+
+6) Improvised Street Brawl (Combat +STR)
+When you strike dirty using brass knuckles, dirt in the eyes, or heavy canal oars in close quarters: roll+STR.
+ WIN: Deal Harm 3 and choose 1: blind your opponent for a turn, knock them into a canal, or slip away without provoking an opportunity strike.
+ HIT: Deal Harm 2 but choose 1: your dirty trick angers them into a ruthless counter-strike (they deal Harm 1), your weapon snaps, or you take glancing damage (Harm 1).
+ MISS: Your dirty trick fails completely, leaving you off-balance. They deal Harm 3 as they exploit your opening.
+

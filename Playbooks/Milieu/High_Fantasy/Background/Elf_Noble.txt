@@ -1,0 +1,42 @@
+[III] High Fantasy / Elf Noble | Heart: 3
+Caster: II (Illusion, Primal)
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(Superior) Mobility(Foot) Kit(Influence)
+
+An aristocrat of an ancient realm wielding centuries of refined magic, political authority, and graceful poise. You command both court and battlefield through lineage, illusion, and primal elegance - but your grand airs risk exposure as pretence when the mask slips. Your prestige opens doors yet invites envy; your magic enchants yet demands payment from living spirits.
+
+1) Elegance of the Blade (Combat +DEX)
+When you engage a foe in melee using refined footwork and speed, roll+DEX.
+ WIN: You strike true and step back out of reach. Deal Harm 2 to your target.
+ HIT: Your blade finds its mark but you overextend. Deal Harm 1 and choose one: leave your flank open to another foe; drop your guard momentarily; or draw every combatant's attention to yourself.
+ MISS: Your strike is parried and you stumble past your target, exposed. Take Harm 1 from their counter-attack.
+
+2) Glamour of the High Court (Social +CHA)
+When you weave subtle illusory enchantment into conversation to sway an NPC, roll+CHA.
+ WIN: They accept your premise or grant your favour without suspicion.
+ HIT: They comply but choose one: demand a royal favour in return; suspect magic was used and watch you more closely; or their loyalty proves fleeting when tested.
+ MISS: The glamour shatters visibly. They realise your manipulation and turn hostile, alerting anyone nearby to your deceit.
+
+3) Primal Communion (Magic +WIS)
+When you commune with primal spirits of land, flora, or fauna for aid, roll+WIS.
+ WIN: The spirits answer. Choose two: sense hidden dangers; reduce an ally's next Harm by 1; purge one toxin or curse; reveal a secret path.
+ HIT: Gain one benefit, but pay the spirits: take Harm 1; leave a valuable gift behind; or delay your party while they deliberate.
+ MISS: The spirits flare agitated. Take Harm 1 from their backlash and nearby beasts stir awake, drawn toward you.
+
+4) Ancestral Lore (Exploration +INT)
+When you examine an ancient artifact, forgotten ruin, or noble emblem for hidden meaning, roll+INT.
+ WIN: Ask two questions: What created this? What secret does it hide? How can it be unlocked or bypassed? Gain a Clue to act on the answer.
+ HIT: Ask one question from that list, but learn what rare cost or component is needed to act upon it - something your party likely lacks.
+ MISS: Your ancient memories confuse past with present. You gain a false Clue that leads your party astray or into danger.
+
+5) Aristocratic Command (Narrative +CHA)
+When you invoke your ancient house lineage to demand passage, audience, or assistance from authorities, roll+CHA.
+ WIN: They yield to your status. Choose two: grant immediate safe passage; supply provisions for the road; reveal local political secrets relevant to your quest; dispatch guards to escort you.
+ HIT: They yield but choose one: word of your arrival reaches your rivals; you must present an expensive gift from your stores; or their assistance comes with a watchdog guard who reports back home.
+ MISS: They treat your noble claims as insult or forgery. You are detained, and they send word to neighbouring authorities to watch for you.
+
+6) Mirage of the Silver Spire (Stealth +INT)
+When you weave a grand illusion to mask your party's presence or trick a group of foes, roll+INT.
+ WIN: The illusion holds flawlessly. Choose two: redirect enemy attention elsewhere; allow one ally to pass completely unnoticed; make your party appear as harmless travellers; conceal your true destination from pursuers.
+ HIT: The illusion holds but choose one: it flickers when touched by a keen observer; it consumes your focus, leaving you unable to act next round; or a single flaw gives away its artificial nature to close inspection.
+ MISS: The illusion twists out of control or dissolves instantly. Your party is exposed in their most vulnerable position, and enemies close in immediately.
+

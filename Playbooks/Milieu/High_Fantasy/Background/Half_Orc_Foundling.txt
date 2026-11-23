@@ -1,0 +1,41 @@
+[I] High Fantasy / Half Orc Foundling | Heart: 3
+Signature: Looks(Imposing) Background(Outsider) Drive(Survival) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+An outcast raised on the edges of human settlement, balancing brute physical strength with intense vigilance to survive a world that views them with distrust. Their prominent tusks and scarred forearms mark them as other, yet they move among humans daily, always watching for the moment acceptance turns to violence. They want belonging but rely on intimidation; they crave trust but see betrayal everywhere.
+
+1) Sudden Strike (COMBAT +STR)
+When you explode into violence against a foe before they can react, roll+STR.
+ WIN: Deal Harm 3 to the target. They stagger back, off-balance.
+ HIT: Deal Harm 2, but choose one: your weapon lodges in them; you overreach and expose your flank; another foe seizes the opening.
+ MISS: Your attack misses entirely. The target strikes first, dealing Harm 1 to you.
+
+2) Watchful Eye (EXPLORATION +WIS)
+When you scan a crowd, room, or meeting for deceit or hidden weapons, roll+WIS.
+ WIN: You spot every concealed threat and hostile intent present.
+ HIT: Choose one: you identify the main danger but reveal your own suspicion to those around you; you sense trouble but cannot pinpoint its source; you notice a hidden weapon but it belongs to an ally.
+ MISS: Your paranoia misfires. You accuse an innocent person or miss the real threat entirely, which moves against you.
+
+3) Wall of Muscle (RISK +CON)
+When you use your body to block a door, absorb a heavy impact, or shield someone smaller, roll+CON.
+ WIN: You hold firm without moving. The force passes through you harmlessly.
+ HIT: Choose one: you take Harm 1 but stop the force; your armour buckles and you gain no protection against the next blow; you are pushed back two steps but remain standing.
+ MISS: The impact throws you off-balance. You take Harm 2 and fall prone, leaving whoever you were shielding exposed.
+
+4) Bristling Threat (SOCIAL +CHA)
+When you lean on your intimidating presence to force compliance or extract truth, roll+CHA.
+ WIN: They back down or tell the truth. You gain a Clue about their fears or plans.
+ HIT: Choose one: they comply but send word for guards; they answer honestly but insult you openly as they do so; they yield now but will remember this slight.
+ MISS: They see through your threat and mock you. Tension escalates, and someone nearby draws attention to the situation.
+
+5) Shadow Stride (STEALTH +DEX)
+When you slip through urban alleys, peripheral shadows, or crowd margins, you move unnoticed unless someone is actively searching for you. If they are, roll+DEX.
+ WIN: You reach your destination unseen and gain a Clue about what you came to observe.
+ HIT: Choose one: you arrive but drop something small that might be found; you make a soft noise drawing brief investigation; you end up in the wrong location entirely.
+ MISS: Someone spots you and calls out, alerting everyone nearby.
+
+6) Outcast Lore (NARRATIVE +INT)
+When you analyse an outcast faction, criminal underground, or frontier settlement, you know their customs, hidden routes, and key power brokers. You gain a Clue about how to navigate or negotiate with them. If the situation is urgent or dangerous, roll+INT.
+ WIN: Your knowledge proves accurate and useful.
+ HIT: Choose one: your information is slightly outdated; the faction's leadership holds a grudge against your line; gaining access requires a bribe you must pay from your own resources.
+ MISS: Your knowledge is dangerously wrong, leading you into hostile territory or to the wrong person entirely.
+

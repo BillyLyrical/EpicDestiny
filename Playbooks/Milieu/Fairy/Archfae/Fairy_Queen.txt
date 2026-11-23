@@ -1,0 +1,37 @@
+[III] Fairy / Fairy Queen | Heart: 3
+Caster: III: Illusion, Primal, Divine
+Signature: Looks(Striking) Background(Elite) Drive(Ambition) Weapon(Exotic) Armour(Exotic) Mobility(Augmented) Kit(Influence)
+
+An immortal monarch of the Feywild who rules through glamour and absolute law. Your sovereignty is real but perpetually tested - by loopholes in your own decrees, by the emotional weather you unconsciously generate, by mortals who honour the letter while violating the spirit of your commands. You maintain court prestige above all else, enforcing natural cycles with iron will while secretly longing for the world before your coronation. One broken tradition, one forgotten debt, one moment of exposed vulnerability can unravel centuries of authority.
+
+1) Absolute Royal Decree (Social +CHA)
+When you issue a command as sovereign of your domain, roll+CHA.
+ WIN: The target obeys immediately; they cannot refuse without paying a price you set.
+ HIT: They obey but engineer a loophole that will undermine you later; note it for the GM to exploit.
+ MISS: Your decree is mocked openly; the target declares defiance and at least one bystander joins them.
+
+2) Monarch's Gaze (Risk +WIS)
+When you fix your attention on someone or something to discern its true nature, roll+WIS.
+ WIN: You see through all illusions and learn one deepest truth about them - their greatest desire or fear.
+ HIT: You learn a vital truth but they glimpse your own hidden flaw in return; they now hold leverage over you.
+ MISS: Your gaze rebounds; overwhelmed by their essence, you take Harm 1 and see only yourself reflected back.
+
+3) Seasonal Overhaul (Magic +INT)
+When you force a location to shift its season, roll+INT and pick one on 10+, two on 7-9:
+- Temperature plummets or soars; creatures must adapt or take Harm 1.
+- Plants wither instantly or burst into violent bloom that chokes all movement.
+- Daylight shifts to perpetual night or blinding, unending noon.
+- All water within sight freezes solid or boils away completely.
+
+4) Unbreakable Geas (Social +WIS)
+When you bind someone to an oath, state the terms and choose a consequence for breaking it - turning to stone, forgetting their name, or losing all magic. They are bound unless they find a loophole in your wording; if they break it, the consequence strikes immediately. But every geas creates a debt you must collect or forgive within reasonable time, or the obligation lapses and you lose face before your court.
+
+5) Court of Irony (Narrative)
+You may convene a court assembly at any time within your domain. All present are bound by its rules: no violence until verdict is delivered, no lying under oath. You dictate the charges and penalty. However, if you slight tradition or ignore a powerful vassal's legitimate claim, they may challenge your ruling after the fact - note who feels slighted and what they want.
+
+6) Sovereign Protection (Recovery +CON)
+When you shield a loyal subject from harm meant for them, roll+CON.
+ WIN: You absorb the damage entirely; they are unharmed while you take it all upon yourself.
+ HIT: They are protected but your effort drains you; you must rest or take Harm 1 before acting again.
+ MISS: Your shield shatters; both you and the subject take Harm 2, and the attacker presses their advantage.
+

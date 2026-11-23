@@ -1,0 +1,38 @@
+[I] Action / Bushmaster | Heart: 3
+Signature: Looks(Ragged) Background(Military) Drive(Survival) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Survival)
+
+You do not fight cities; you fight jungles, mountains, and deserts. Where others see empty wilderness, you see a living weapon waiting to be wielded. You move with patient, predatory grace, reading the land like scripture and turning every blade of grass into cover. Your enemies never hear you coming until it is too late - by then the terrain itself has already begun killing them.
+
+1) Read The Land (Exploration +WIS)
+When you track a target through wilderness or study an enemy encampment for patterns, roll+WIS.
+ WIN: You find your mark and learn their numbers, equipment, and destination.
+ HIT: You locate them but they are close - you risk being spotted if you pause to observe.
+ MISS: The trail goes cold or leads into a trap; the enemy knows you are hunting them.
+
+2) One Shot, One Kill (Combat +DEX)
+When you take a single patient shot from concealment at the perfect moment, roll+DEX.
+ WIN: Choose 2: silent shot, key target eliminated, confusion among survivors, position unseen.
+ HIT: The shot lands but you are compromised - spotted, only wounded them, or must abandon position.
+ MISS: You miss or your target moves; they return fire and now know exactly where you hide.
+
+3) Survival Instinct (Recovery +CON)
+When you use wilderness knowledge to treat wounds, cure exposure, or find food and water, roll+CON.
+ WIN: Remove one wound or negative effect, or provide sustenance for the whole team.
+ HIT: You stabilise but exhaust your last resource - you must move on to find more.
+ MISS: The environment defeats you; take Harm 1 from sickness, exhaustion, or poison.
+
+4) The Ambush (Combat +STR)
+When you set a trap and lure enemies into it, roll+STR.
+ WIN: Choose 2: takes out a group, disorients survivors, creates chokepoint, leaves them too terrified to pursue.
+ HIT: The trap works but not as planned - you lose a resource or they avoid the worst of it.
+ MISS: They see it coming and turn your own trap against you; take Harm 1.
+
+5) Ghost In The Trees (Stealth +DEX)
+When you move through dense terrain without leaving a trace, roll+DEX.
+ WIN: You are invisible to all but those who already know your name; leave no sign of passage.
+ HIT: Nearly invisible - a broken twig or disturbed leaf leaves a trace someone might notice later.
+ MISS: Spotted, or you blunder into something worse lurking in the undergrowth.
+
+6) Terrain Advantage (Thematic)
+Once per scene, when fighting in wilderness terrain you know, declare how the landscape aids you without rolling. The GM must honour your declaration as fact - a fallen log blocks pursuit, dense brush conceals your retreat, or uneven ground stumbles an attacker. You cannot use this to directly harm enemies; it shapes the battlefield for others to exploit.
+

@@ -1,0 +1,35 @@
+[I] Baroque Punk / Padre Muscoloso | Heart: 3
+Signature: Looks(Striking) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A handsome, broad-shouldered parish priest who solves theological and political crises by punching them squarely in the jaw. He runs the church gymnasium, swims in freezing rivers at dawn, and believes virtue lives in honest sweat as much as prayer. His rolled-up cassock sleeves reveal thick forearms, his broken nose sits on a handsome face with bright innocent eyes, and he carries a heavy brass rosary wrapped around his knuckles like boxing tape.
+
+1) Two-Fisted Absolution (COMBAT +STR)
+When you pitch into a brawl using bare knuckles, heavy rosaries, or improvised gym equipment, roll+STR.
+ WIN: You lay out your foe with a clean right hook. Clear one physical debuff through sheer exertion.
+ HIT: You knock your opponent back but choose one: your cassock tears, you leave yourself open to a counter-strike, or you accidentally smash something fragile and expensive.
+ MISS: You swing wildly and miss, leaving you off-balance. Your foe lands a solid blow for Harm 2.
+
+2) Cold-Water Vigour (RECOVERY)
+When you lead companions in a grueling physical regimen, cold-water plunge, or heavy calisthenics during rest, everyone recovers vitality and clears fatigue. Choose one consequence: a companion catches a chill, the noise draws unwanted attention, or your supplies of liniment are depleted.
+
+3) Honest Blockhead (SOCIAL +WIS)
+When someone attempts to manipulate, bribe, charm, or gaslight you with subtle wordplay or dark magic, roll+WIS.
+ WIN: Your complete lack of subtlety causes the trick to bounce harmlessly off your mind. You see through it entirely and can call it out plainly for everyone to hear.
+ HIT: You resist the manipulation but choose one: you completely misinterpret their intention as friendly, you blurt out a sensitive truth in response, or you offend a noble host.
+ MISS: The subtle magic or lie takes root precisely because you failed to notice it. Your foe gains leverage over you.
+
+4) Church Gym Hurdle (EXPLORATION)
+You can always vault over pews, scale cathedral walls, or smash through wooden doors using raw athletic power. Choose one consequence: you drop a piece of gear, you make an appalling amount of noise that draws attention, or you strain a muscle and move slowly until rested.
+
+5) Sermon of the Bare Knuckle (SOCIAL +CHA)
+When you address a crowd of street bravos, rowdy dockworkers, or young gang members using plain talk and physical demonstrations of strength, roll+CHA.
+ WIN: They respect your raw vigor and step in line, agreeing to clear out or help your party.
+ HIT: They listen but choose one: their leader challenges you to a friendly bout, they demand you join their drinking session, or guards mistake the gathering for a riot.
+ MISS: The rowdy crowd laughs at your earnest preachings and attacks with clubs. You take Harm 2 from the first blow.
+
+6) Righteous Hook (RISK +CON)
+When you absorb a heavy blow or charge straight through an enemy's attack to land a decisive counter-punch, roll+CON.
+ WIN: You take zero damage from the attack and drop the foe instantly with a devastating jaw-strike.
+ HIT: You land the strike and disable the foe but choose one: you take Harm 1 from their incoming attack, your knuckles swell painfully, or your wooden cross shatters.
+ MISS: You walk right into their weapon, leaving yourself severely wounded for Harm 3 and helpless.
+

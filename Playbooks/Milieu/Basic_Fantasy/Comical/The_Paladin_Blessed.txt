@@ -1,0 +1,44 @@
+[II] Alternatives / The Paladin Blessed | Heart: 3
+Caster: Level I: Divine (Blessing, Restoration)
+Signature: Looks(Imposing) Background(Clerical) Drive(Redemption) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Influence)
+
+A walking stained-glass window of unchecked enthusiasm, this hulking hurricane of holiness greets necromancers with firm handshakes and demon lords with earnest invitations to brunch. Their righteousness is unstoppable but often misdirected, overwhelming the fragile and confusing the wicked into either tears or fury. They believe in everyone's better nature, especially those who've proven otherwise.
+
+1) A Firm Handshake and a Stern Talking-To (Social +STR)
+When you grapple an enemy to deliver an impassioned lecture instead of striking them down, roll+STR.
+ WIN: They're immobilised and shaken; they must choose between retreating or listening as you speak your piece.
+ HIT: They're grappled but your words grate on them; they'll listen only if you offer something concrete in return.
+ MISS: They break free, insulted by your presumption; they attack with renewed fury and gain the upper hand.
+
+2) The Unshakable Hand of Friendship (Thematic +CHA)
+When an enemy strikes you and you grin through the pain to declare "I still believe in you!", roll+CHA.
+ WIN: They hesitate, baffled by your faith; their next attack misses or deals only Harm 1.
+ HIT: They pause to ask why you're like this; answer truthfully or they strike again without mercy.
+ MISS: Your optimism enrages them; they deal Harm 2 and describe how your faith seems hollow to them.
+
+3) Drunk and Disorderly (Risk +CON)
+When you get blackout drunk in pursuit of a virtuous deed, roll+CON.
+ WIN: You wake having accomplished something genuinely good; gain a Clue about someone's hidden virtue or need.
+ HIT: You wake with a divine hangover and vague memories of an inconvenient oath; the GM names one thing you're now bound not to do.
+ MISS: You wake in a different alignment; the GM tells you what you did and it's worse than you think - take Harm 1 from the fallout.
+
+4) Muddy Pawprints of Justice (Thematic +WIS)
+When your sheer enthusiasm causes unintended collateral damage, roll+WIS.
+ WIN: You fix it immediately with earnest competence; everyone is impressed and an ally gains a Clue about the situation.
+ HIT: You try to fix it badly or apologise excessively; something breaks worse or someone exploits your guilt for their own ends.
+ MISS: The damage is worse than you thought; someone blames you and they're not wrong - take Harm 1 from their strike of words or fists.
+
+5) I Forgive You! (Combat +STR)
+When an enemy lands a critical hit on you and you bellow "I FORGIVE YOU!", roll+STR.
+ WIN: Your forgiveness baffles them; the blow deals only Harm 1 instead of its full damage as they pull their punch.
+ HIT: The blow still hurts for Harm 2 but your words unsettle everyone present; an ally gains a Clue about the enemy's weakness.
+ MISS: Your forgiveness enrages them; they strike again for Harm 3 and you're left exposed and bleeding.
+
+6) Divine Intervention (Magic)
+When you call upon your god in a moment of genuine need, choose one intervention - your god notes your request and may call on you for a favour in return at any time:
+- A celestial choir manifests to underscore your next speech; everyone must stop and listen.
+- You spontaneously heal someone (even an enemy) of all wounds, loudly insisting it was their inner goodness that did it.
+- Your god possesses the nearest small animal to deliver a message, then forgets to leave, resulting in a divinely eloquent but confused creature.
+- Every weapon in the room becomes non-lethal for one minute, dealing only subdual damage "in the name of mercy."
+- A shaft of golden light illuminates you mid-sentence; even villains must grudgingly admit you might have a point.
+

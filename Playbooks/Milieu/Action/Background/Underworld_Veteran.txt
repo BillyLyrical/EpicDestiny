@@ -1,0 +1,38 @@
+[I] Action / Underworld Veteran | Heart: 3
+Signature: Looks(Polished) Background(Underworld) Drive(Duty) Weapon(Light) Armour(Standard) Mobility(Foot) Kit(Subterfuge)
+
+A hardened syndicate veteran who navigates criminal networks through old-world codes, black market logistics, and the weight of favors owed. You know every dealer, fixer, and enforcer in the district, and you understand that honor among thieves is real - until someone betrays it. Your value lies not in firepower but in connections, street knowledge, and the ability to endure pressure without breaking.
+
+1) Black Market Connections (Social +CHA)
+When you attempt to procure illegal gear, military-grade weapons, or rare contraband through underworld channels, roll+CHA.
+ WIN: You source exactly what is needed at standard price without raising law enforcement flags.
+ HIT: Choose 1: double the usual price, goods are stolen and hot, or you owe the broker a major favor.
+ MISS: The transaction is a setup - undercover police or rival syndicate members close in on you.
+
+2) Code of Silence (Stealth +CON)
+When you endure heavy interrogation, street torture, or police pressure to protect your crew secrets, roll+CON.
+ WIN: You give up nothing and reveal no weak points to your interrogators.
+ HIT: Choose 1: take Harm 1 from the ordeal, drop a subtle clue that can be tracked later, or anger them into harsher treatment.
+ MISS: You break under pressure and reveal vital operational details to your captors.
+
+3) Street Sense (Exploration +WIS)
+When you read a neighborhood, illegal gambling den, or criminal turf for hidden threats, roll+WIS.
+ WIN: Ask 2 questions: Who holds real power here? Where is the hidden escape route? Is an ambush being prepared? Gain a Clue about their plans.
+ HIT: Ask only 1 question from the list above.
+ MISS: You misread the local hierarchy and walk directly into a turf war between rival gangs.
+
+4) Street Standing (Thematic)
+Permission: You can always find a black market dealer, fixer, or enforcer willing to deal with you in any major city. When you need something illegal procured, someone silenced, or passage through hostile turf, state what underworld service you require and the GM tells you who can provide it and what they want in return - cash, information, or a future favor.
+
+5) Call in a Favor (Social +CHA)
+When you reach out to an old syndicate boss, fixer, or associate to demand help with your current situation, roll+CHA.
+ WIN: They provide the requested support without delay or strings attached.
+ HIT: Choose 1: they demand immediate payment in cash or goods, you must complete a dirty job for them first, or the help arrives with conditions you did not expect.
+ MISS: Your old contact burns you to settle an old grudge - they feed false information to your enemies instead.
+
+6) Gut Feeling (Risk +WIS)
+When an operation or meeting feels wrong and you rely on years of underworld instinct, roll+WIS.
+ WIN: You spot the trap right before it springs, allowing your team to react first and gain a Clue about the ambushers identity.
+ HIT: Choose 1: you can only warn one teammate in time, you reveal your suspicion to the enemy, or you are forced to abandon your position.
+ MISS: Your paranoia misleads you - you initiate a firefight with neutral or friendly contacts who were no threat.
+

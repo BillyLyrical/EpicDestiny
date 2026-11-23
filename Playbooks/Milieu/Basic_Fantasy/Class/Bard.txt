@@ -1,0 +1,39 @@
+[I] Basic Fantasy / Bard | Heart: 2
+Caster: Level I: Illusion (Charm, Sonic)
+Signature: Looks(Polished) Background(Academic) Drive(Ambition) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Influence)
+
+A charismatic minstrel and dungeon scholar who uses ancient ballads, witty satire, and subtle magic to inspire allies and charm enemies. They carry a silver lute, wear a silken cloak and flourishing cap, and wield a polished rapier with quick, theatrical flourishes. Their bright eyes miss nothing, and their ready smile conceals sharp wit and deeper knowledge of forgotten lore.
+
+1) Inspiring Anthem (Performance +CHA)
+When you perform an uplifting ballad or war song during a tense moment or combat, roll+CHA.
+ WIN: Your allies are rallied. Choose two: an ally shrugs off one Harm, an ally strikes with renewed fury on their next attack, or the enemy wavers and hesitates before acting.
+ HIT: Your music steadies your allies, but choose one: you draw immediate enemy attention to yourself, your song exposes an ally's position, or you exhaust your voice and cannot perform again this scene.
+ MISS: Your song falls flat or strikes a jarring note, unnerving your party. An enemy seizes the moment to strike at your most vulnerable ally for Harm 2.
+
+2) Charming Melody (Social +CHA)
+When you use charm, song, or flattering words to pacify or manipulate a target, roll+CHA.
+ WIN: They are captivated by your grace. Choose two: they treat you as a friend, they reveal a useful secret or piece of local news, or they grant you access to something otherwise closed off.
+ HIT: They are charmed, but choose one: they demand a private performance or costly gift, they become uncomfortably possessive of your time, or their companions suspect your magic and stay on guard.
+ MISS: They see through your flattery and take deep offence. They turn hostile and alert others to your presence.
+
+3) Dissonant Blast (Combat +DEX)
+When you strum a shattering sonic chord at a nearby enemy group or obstacle, roll+DEX.
+ WIN: Sound crashes into your foes. Deal Harm 2 to the target and choose one: knock them off balance, shatter a fragile door or lock, or force them back several paces.
+ HIT: The sonic pulse strikes true for Harm 1, but choose one: the ringing noise deafens you and adjacent allies temporarily, it draws nearby wandering monsters, or your instrument takes damage.
+ MISS: The chord backfires into a painful feedback echo. You take Harm 1 and your enemies press their advantage.
+
+4) Tales of Old (Exploration +INT)
+When you inspect an ancient ruin, heraldic crest, or legendary monster and recall forgotten lore, roll+INT.
+ WIN: You recall vital history. Ask the GM two questions about the subject and gain a Clue that helps your party act wisely.
+ HIT: You recall useful details, but ask only one question. Furthermore, the legend leaves out a crucial, dangerous detail.
+ MISS: You misremember the tale, leading your party into false confidence. The GM reveals a surprising twist about the subject.
+
+5) Song of Healing (Recovery +WIS)
+When you play a soothing, rhythmic lullaby to bind wounds and rest your party during camp, roll+WIS.
+ WIN: The soothing music restores body and spirit. Each party member recovers one Harm, and one ally gains renewed vigour for their next task.
+ HIT: The music heals your companions, but choose one: the tune carries down dark corridors and alerts wandering monsters, you consume extra rations while performing, or you wake up exhausted tomorrow morning.
+ MISS: Your song triggers tragic memories or nightmares, leaving the group restless. One ally takes Harm 1 from stress and cannot rest properly.
+
+6) Vamp & Distract (Risk)
+When you create a theatrical spectacle, loud tune, or flashy distraction to draw eyes away from an ally, your ally gains a clear opening to act unseen while all attention focuses on you. You must be willing to hold the spotlight and cannot easily retreat until the distraction ends.
+

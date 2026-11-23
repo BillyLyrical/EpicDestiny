@@ -1,0 +1,39 @@
+[II] High Fantasy / Eldritch Warlock | Heart: 2
+Caster: III: Eldritch (Pact)
+Signature: Looks(Exotic) Background(Academic) Drive(Ambition) Weapon(Light) Armour(None) Kit(Esoteric)
+
+A daring seeker of forbidden secrets who bound their soul to a shadowy patron to command eldritch power. They trade fragments of themselves for glimpses of cosmic truth, forever balancing the patron's growing appetite against their own ambition. Their hollow eyes and unsettling whispers mark them as touched by something beyond mortal comprehension.
+
+1) Eldritch Blast (Magic +CHA)
+When you channel void energy from your patron to strike a distant target, roll+CHA.
+ WIN: You deal Harm 2 and learn one weakness the target has.
+ HIT: You deal Harm 1 but choose one: take Harm 1 as the blast scorches your own flesh, your focus emits an unsettling screech that alerts nearby foes, or you draw your patron's sudden scrutiny.
+ MISS: The void energy snaps back into your focus. Take Harm 2 and your patron demands attention from you before the scene ends.
+
+2) Dark Bargain (Social +INT)
+When you offer a trade, secret, or pact obligation to coerce an intelligent creature, roll+INT.
+ WIN: They accept your terms without delay and reveal one hidden motive.
+ HIT: They agree but choose one: they demand an immediate down payment of value, they attach a troubling catch to the deal, or your patron demands a cut of whatever you gain.
+ MISS: They recoil in horror at your patron's aura or trick you into a terrible deal that binds you to their will for the scene.
+
+3) Read the Forbidden (Exploration +WIS)
+When you study occult symbols, cursed relics, or ancient blasphemous texts, roll+WIS.
+ WIN: Ask the GM two questions from this list and gain a Clue about how to exploit what you learn: What entity claims authority here? What taboo must be observed? What dark price forged this power?
+ HIT: Ask one question, but reading inflicts severe mental strain - take Harm 1 and you cannot read further until rest.
+ MISS: The forbidden knowledge infects your mind with visions of the void. Take Harm 2 and describe a disturbing insight that proves partially true but misleading.
+
+4) Void Step (Risk +DEX)
+When you step through shadow to bypass an obstacle or escape danger, roll+DEX.
+ WIN: You emerge safely from a nearby shadow, slipping past all danger cleanly.
+ HIT: You reach your destination but choose one: frost coats your gear making them unreliable until cleaned, you leave behind a visible cloud of dark mist marking your path, or you drop a small held item into the void.
+ MISS: You get trapped momentarily in the void and re-emerge right into an enemy's grasp. Take Harm 1 and they gain the advantage against you.
+
+5) Syphon Life (Combat +CON)
+When you drain the vital essence of a nearby enemy to sustain yourself, roll+CON.
+ WIN: Deal Harm 2 to them and recover from one wound on your Harm track.
+ HIT: Deal Harm 1 and recover from one wound, but choose one: dark corruption blackens your skin making you unsettling to look at, the target's agony echoes in your mind distracting you, or your patron takes half the drained energy leaving you weaker than expected.
+ MISS: The syphon backfires, pulling your own vitality out into the target. Take Harm 2 and they recover from one wound.
+
+6) Patron's Gaze (Thematic)
+When a situation seems hopeless and you invoke your patron's direct intervention, describe what cosmic horror or authority you call upon and accept that your patron now watches this scene closely. You gain an advantage on your next move in the scene, but when it ends, your patron claims something of value from you - choose one: a cherished possession, a memory important to someone else, or a promise you must keep before the session ends.
+

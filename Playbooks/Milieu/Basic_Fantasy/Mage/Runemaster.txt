@@ -1,0 +1,39 @@
+[II] Basic Fantasy / Runemaster | Heart: 3
+Caster: III: Arcane (Runic)
+Signature: Looks(Eccentric) Background(Trade) Drive(Preservation) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Technical)
+
+The Runemaster binds ancient magic into physical form through careful carving and inscription. With glowing elemental ink and steel chisels, they etch empowering sigils onto weapons, warding glyphs onto doors, and explosive runes that reshape the battlefield. A craftsman's patience meets dungeon urgency as they balance precision against peril, their iron-rimmed spectacles catching the torchlight while monsters close in.
+
+1) Etch Power (Crafting +INT)
+When you etch an empowering sigil onto a weapon or piece of armour in the heat of battle, roll+INT.
+ WIN: The item glows with runic power. Its wielder strikes true and deals Harm 2 instead of their normal damage on their next attack.
+ HIT: The rune takes hold but choose one: it burns your fingers for Harm 1, the bright flash draws enemy attention, or you must spend a moment steadying your hand before they can use it.
+ MISS: The rune cracks and fails. The item's wielder drops it in surprise as sparks fly from the broken carving.
+
+2) Ward Gate (Risk +DEX)
+When you hurriedly carve a warding glyph onto a door, gateway, or chest while under pressure, roll+DEX.
+ WIN: The barrier seals tight. Nothing can cross without breaking through by force, and you gain a Clue about what lies beyond.
+ HIT: The seal holds but choose one: you drop your chisel in the process, the ward is brittle and will snap after one heavy hit, or the carving makes loud ringing noises that echo down the corridor.
+ MISS: The ward backfires, locking you on the wrong side of the door while your party remains outside.
+
+3) Read Sigils (Exploration +WIS)
+When you inspect ancient inscriptions, runes, or carved dungeon symbols, roll+WIS.
+ WIN: You decipher the text completely and gain two Clues about its creator, purpose, or any hidden mechanisms tied to it.
+ HIT: You read the general meaning but choose one: the runes are partially eroded so you miss a detail, reading them causes eye strain that clouds your vision momentarily, or a magical flare triggers a warning chime that echoes through the dungeon.
+ MISS: You misinterpret the rune and accidentally activate its latent magic, triggering whatever trap or mechanism it controls.
+
+4) Rune Strike (Combat +STR)
+When you strike a foe with a weapon carved with heavy impact runes, roll+STR.
+ WIN: Deal your weapon damage plus Harm 1. Choose one: knock the foe back ten feet, shatter their wooden shield or light armour, or force them to yield space to an ally.
+ HIT: Deal your weapon damage but choose one: the recoil numbs your arm so you cannot attack again this exchange, the rune sparks brightly drawing all enemy focus to you, or you overextend and leave yourself open.
+ MISS: The blow glances off and the rune's force discharges into you for Harm 2 as your own magic rebounds.
+
+5) Explosive Glyph (Magic)
+When you detonate a pre-carved explosive sigil on a surface or thrown object near a group of foes, all adjacent targets take Harm 3 from the blast and are knocked flat. If allies stand within range they also take Harm 1 from the shockwave. The loud boom echoes through the dungeon, alerting any nearby creatures to your position.
+
+6) Aegis Inscription (Thematic +CON)
+When you channel all your runic mastery to etch a massive protective circle around your party in the middle of battle, roll+CON.
+ WIN: A glowing barrier encapsulates your party. Allies inside absorb all incoming ranged or magical attacks this exchange and gain confidence to press their advantage.
+ HIT: The barrier forms but choose one: maintaining it requires your complete focus so you cannot move or attack, a powerful monster begins cracking the barrier with each strike, or the circle is too small and excludes one ally.
+ MISS: The barrier collapses violently, showering everyone inside with magical shrapnel for Harm 2 as the failed inscription rebounds on all of you.
+

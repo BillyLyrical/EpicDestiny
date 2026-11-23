@@ -1,0 +1,38 @@
+[III] Pulp / Shadow Mastermind | Heart: 3
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Influence)
+
+An ancient, brilliant criminal mastermind who commands a subterranean empire from behind closed doors. You direct a world-spanning syndicate of spies, exotic toxins, and hidden sleeper agents, shaping global events through cold calculation and ruthless cunning. Your flowing silk robes conceal sleeve-blades and vials of rare venom; your unfathomable smile masks schemes that would topple governments.
+
+1) Sleeper Agent Reveal (Social +WIS)
+When you reveal that someone present has been your agent all along, roll+WIS.
+ WIN: They follow your exact command and provide a Clue about the situation.
+ HIT: They act but their cover is blown - they are captured immediately after or demand heavy compensation before cooperating further.
+ MISS: The agent double-crosses you, revealing your position to enemies who now know where to strike next.
+
+2) Esoteric Alchemy (Risk +INT)
+When you deploy exotic poisons or chemical compounds against foes, roll+INT.
+ WIN: Deal Harm 2 and choose one: paralyse a target, cause intense hallucinations, or leave no trace of cause of death.
+ HIT: The compound works but unpredictably - the gas drifts toward your position, the effect is delayed by several minutes, or it requires double the dosage to hold.
+ MISS: The vial shatters prematurely or the target proves immune; you take Harm 1 from toxic exposure while scrambling for a counter-agent.
+
+3) Cold Calculation (Exploration +WIS)
+When you study an enemy's tactics or network to predict their next move, roll+WIS.
+ WIN: You anticipate their entire plan and gain a Clue about their structural vulnerability or weak link.
+ HIT: You uncover the plan but executing your counter-measure costs valuable resources, or the enemy senses they are being watched and grows cautious.
+ MISS: You miscalculate their intentions, falling into a trap of your own making; take Harm 1 as your carefully laid scheme backfires.
+
+4) Minion Interposition (Combat +DEX)
+When you command a loyal agent to intercept an attack aimed at you, roll+DEX.
+ WIN: The minion takes the strike entirely; you remain unharmed and in position to retaliate or slip away unnoticed.
+ HIT: The minion intercepts but the impact reaches you - take Harm 1 or are knocked flat, your impeccable posture momentarily ruined.
+ MISS: The attack cuts through your minion and strikes you for full damage, Harm 2; your agent falls dead at your feet.
+
+5) The Shadow Network (Social +CHA)
+When you send word through secret channels to manipulate events, choose one effect and accept the exposure it creates: frame a rival syndicate for a crime they did not commit, shut down local law enforcement response for six hours, or silence three witnesses permanently. Investigators will eventually trace the paper trail back toward your organisation unless you burn a Clue to obscure it now.
+
+6) "I Am Immortal!" (Risk +CON)
+When you face death by fatal blow, fiery chasm, or collapsing lair, roll+CON.
+ WIN: You vanish completely, leaving only a shadow or discarded robe behind; escape unscathed and resume your schemes elsewhere.
+ HIT: You survive but at steep cost - suffer a permanent scar, lose a prized artefact to the flames, or watch your primary base of operations crumble into ruin.
+ MISS: Your elaborate escape mechanism fails utterly; trapped in your own doom, take Harm 3 as debris buries you alive beneath tonnes of rubble.
+

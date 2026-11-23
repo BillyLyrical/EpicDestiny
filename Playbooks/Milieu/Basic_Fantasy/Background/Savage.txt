@@ -1,0 +1,42 @@
+[I] Basic Fantasy / Savage | Heart: 3
+Caster: Level I: Primal (Fauna, Flora)
+Signature: Looks(Exotic) Background(Rural) Drive(Devotion) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A wild hunter from forgotten jungle lands who blends untamed survival instincts with ancestral spiritual rites. Clad in animal furs and bone ornaments, they practise the sacred tradition of trophy-collecting from worthy foes; each unique trophy bound to their gear reduces incoming Harm by one step (maximum three). They view dungeon delves as extensions of the hunt, treating monsters as prey to be tracked, slain, and honoured through ritual harvest. Their connection to ancestral spirits provides guidance but demands constant sacrifice.
+
+1) Ancestral Spear-Strike (Combat +STR)
+When you strike or hurl your ancestral spear at a foe, roll+STR.
+ WIN: You deal Harm 2 and choose one: pin the target to ground or wall, or learn their weakness (gain a Clue).
+ HIT: You deal Harm 2 but choose one: your spear wedges deep in the target, or you expose yourself (take Harm 1 from their counter-strike).
+ MISS: Your strike misses; the foe seizes the opening and deals Harm 2 to you.
+
+2) Venom Blowgun (Combat +DEX)
+When you shoot a toxic blowgun dart at an aware target from hiding or range, roll+DEX.
+ WIN: You deal Harm 1 that ignores armour and choose one: paralyze the target for a few moments, or blind them with venom in their eyes.
+ HIT: You deal Harm 1 ignoring armour but choose one: consume an extra dart supply, or your position is revealed by the dart's trail.
+ MISS: The dart misses; the target spots you and deals Harm 1 as they react.
+
+3) Jungle Survival (Exploration +CON)
+When you use primitive instincts to forage, track prey, or navigate hazardous terrain, roll+CON.
+ WIN: You find safe passage, fresh water, or hidden trails cleanly; gain a Clue about the area's dangers.
+ HIT: You find what you need but choose one: the path leads through a minor hazard (take Harm 1), or you leave clear tracks for predators to follow.
+ MISS: You walk into a territorial predator's lair or ingest toxic vegetation; take Harm 2 and lose your bearings.
+
+4) Spiritual Guidance (Narrative +WIS)
+When you commune with ancestral spirits through ritual sacrifice, meditation, or offering a trophy, roll+WIS.
+ WIN: The spirits grant a clear vision, secret truth, or blessing regarding your current path; gain a Clue.
+ HIT: The spirits answer but demand something in return - a trophy, sacrifice, or oath - before revealing the truth.
+ MISS: You anger the spirits; a malevolent entity manifests nearby and deals Harm 1 to you as it snatches your offering.
+
+5) Headhunter's Harvest (Crafting +INT)
+When you harvest fresh monster corpses for venom, trophies, or primitive tools, roll+INT.
+ WIN: You harvest a clean trophy that reduces incoming Harm by one step when bound to your gear, or distill 3 fresh poison darts without risk.
+ HIT: You harvest the materials but choose one: the process consumes significant time (enemies close in), or foul scents attract hungry scavengers.
+ MISS: You ruin the materials or accidentally expose yourself to monster venom; take Harm 1 and gain nothing.
+
+6) War Dance (Performance +CHA)
+When you perform a fierce, rhythmic war dance before or during battle, roll+CHA.
+ WIN: You act first in the coming clash and an ally who witnesses your display gains the same benefit.
+ HIT: You inspire yourself to act first but choose one: the noise alerts surrounding enemy patrols, or an enemy singles you out for attack.
+ MISS: Your dance falters; enemies press their advantage and deal Harm 1 to you as they close in.
+

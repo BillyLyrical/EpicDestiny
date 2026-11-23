@@ -1,0 +1,42 @@
+[II] Baroque Punk / La Suora Notturna | Heart: 2
+Caster: I: Divine, Necromancy, Flora
+Signature: Looks(Unassuming) Background(Clerical) Drive(Justice) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Medical)
+
+A monastic mortician and midwife who prepares plague corpses, conducts quiet autopsies, and brews both miraculous ointments and silent nightshade drops. She moves between the living and dead with measured steps, her stained fingers holding the power to heal or poison as circumstances demand. The Church tolerates her work but watches closely; she keeps secrets in exchange for truth about the departed.
+
+1) Post-Mortem Witness (Exploration +WIS)
+When you perform a forensic inspection and silent mortuary rite over a fresh corpse, roll+WIS.
+ WIN: You glean vital secrets. Ask the GM two questions from this list: Who or what caused this death? What was the victim's final hidden thought? What key object did the killer leave behind? Gain one Clue about the killer's identity or method.
+ HIT: Ask one question. The body bears a dangerous plague taint, or a clue implicates a powerful Church official who will not be pleased.
+ MISS: The corpse remains silent and you inhale toxic fumes from decay. Take Harm 1.
+
+2) Apothecary Distillation (Crafting +INT)
+When you use your garden herbs to brew a medical draught, healing balm, or silent poison, roll+INT.
+ WIN: You produce one dose of a specific draught with clear effect. Administer it for full benefit without side-effects.
+ HIT: The draught works but has a lingering side-effect such as fever, rash, or numbness, or it must be used within the hour before spoiling.
+ MISS: The brew turns volatile and toxic, ruining the batch. You inhale its fumes and take Harm 1.
+
+3) Midwife's Touch (Recovery +CON)
+When you tend to a wounded companion, deliver a child, or draw poison from a body, roll+CON.
+ WIN: The patient is stabilised, cleared of one disease or poison condition, and recovers vitality completely.
+ HIT: The patient stabilises but the process requires painful cauterisation that leaves them weak, or you absorb part of the strain yourself (take Harm 1).
+ MISS: The affliction spreads rapidly. The patient takes Harm 2 and will need a rare herb to recover fully.
+
+4) Shroud Walk (Stealth +DEX)
+When you move through plague trenches, morgues, or dark alleyways under cover of your mortician's gear, roll+DEX.
+ WIN: You slip past guards, plague-watchmen, and suspicious onlookers completely unseen.
+ HIT: You pass through but leave behind an identifiable tool or shroud, or a guard demands to inspect your wagon before letting you proceed.
+ MISS: You are caught red-handed in a restricted area with a corpse or illegal vials. You must flee or surrender to authorities.
+
+5) Dignified Burial (Narrative +WIS)
+When you defy Church orders or city decrees to give an executed heretic or outcast a proper, blessed burial, roll+WIS.
+ WIN: The soul finds peace and their surviving family or faction grants you unshakeable loyalty and protection against future trouble.
+ HIT: The burial is completed but an Inquisitorial informant notes your defiance, or the grave is marked for desecration by militia later that night.
+ MISS: Inquisitors catch you performing forbidden rites over a heretic's body. You are branded an accomplice and must flee the city immediately.
+
+6) Forensic Interrogation (Social +CHA)
+When you confront a suspect with physical evidence, poison traces, or secret wounds found on a victim, roll+CHA.
+ WIN: The suspect breaks down under the weight of facts. They confess their involvement, drop their weapon, or reveal key information about their co-conspirators.
+ HIT: They are rattled but demand their lawyer or prelate before answering, or they attempt to destroy the evidence you presented.
+ MISS: They brazenly deny the evidence and use their standing to accuse you of grave-robbing or slander, turning witnesses against you.
+

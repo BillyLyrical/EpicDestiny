@@ -1,0 +1,42 @@
+[I] High Fantasy / Gypsy Nomad | Heart: 3
+Caster: I: Illusion (Charm, Glamour)
+Signature: Looks(Exotic) Background(Outsider) Drive(Survival) Weapon(Light) Armour(Light) Mobility(Ridden) Kit(Subterfuge)
+
+A well-traveled nomad from wandering caravans, possessing deep folk wisdom, quick adaptability, and subtle illusion magic, though constantly navigating the sharp mistrust of settled folk. They read fortunes by cards and bones, know secret roads across continents, and can blend into any culture - yet remain forever an outsider, proving their loyalty when the roads turn foul.
+
+1) Blade & Shadow Strike (Combat +DEX)
+When you strike swiftly with blade or thrown knife from the margins of a skirmish, roll+DEX.
+ WIN: Deal Harm 2 and slip back into cover unseen.
+ HIT: Deal Harm 1 but choose one: your guard opens to a counter-strike, you drop into poor footing, or another foe turns its attention to you.
+ MISS: Your strike misses wide; the target seizes the moment and deals you Harm 2.
+
+2) Caravan Lore & Routes (Exploration +WIS)
+When you consult old caravan stories or secret trail markers to navigate or identify hazards, roll+WIS.
+ WIN: You identify the safest path, water source, or hidden shelter. Grant one ally a Clue about the terrain ahead.
+ HIT: You find the route but choose one: the path is treacherous and slow, taking extra time, or you spot fresh tracks of hostile patrols.
+ MISS: You follow a false trail or outdated marker, leading straight into a trap. The party takes Harm 1 from exposure or ambush.
+
+3) Cultural Adaptability (Social +CHA)
+When you blend into a foreign culture, adopt local mannerisms, or trade in a host town despite local suspicion, roll+CHA.
+ WIN: You gain their trust or pass unnoticed. The GM gives you an opening to act freely among them.
+ HIT: You manage to adapt but choose one: suspicious town guards watch you closely, it costs extra coin or gifts, or you must endure public insult without retaliating.
+ MISS: Your status as an outsider stirs hostility; the locals accuse you of trickery and bar your way forward.
+
+4) Campfire Fortune (Magic +INT)
+When you read cards, tea leaves, or bones to glimpse the immediate future for an ally, roll+INT.
+ WIN: The signs are clear. Grant that ally a Clue about what lies ahead in their next major test.
+ HIT: The reading gives insight but choose one: the vision foretells a grim omen that causes fear among your companions, or the magic draws the attention of an unsettling entity nearby.
+ MISS: The fortune reveals a harrowing disaster that shakes your focus; you gain no Clue and the party's morale falters.
+
+5) Mirage & Glamour (Magic +CHA)
+When you weave subtle illusions or charm to trick the senses of guards or pursuers, roll+CHA.
+ WIN: You create a convincing distraction or charm a target into looking away. Slip past unnoticed or cause an enemy to misdirect their attack.
+ HIT: The illusion takes hold but choose one: it lasts only briefly before fading, it requires your constant concentration, or a keen observer notices the ruse and grows suspicious.
+ MISS: The spell fails obviously; everyone nearby sees through your deceit and turns hostile.
+
+6) Call of the Open Road (Risk +WIS)
+When you rally your companions to make a desperate escape or push through extreme environmental conditions, roll+WIS.
+ WIN: Your group overcomes the hardship unharmed. Choose two: outpace pursuers completely, clear all exhaustion from travel, or discover a hidden safe sanctuary.
+ HIT: You make it through but choose one: the effort exhausts the team and they move sluggishly until rest, you lose pack supplies to the elements, or one companion is left behind temporarily.
+ MISS: The elements or pursuers crush your retreat; the group takes Harm 2 from exposure and is stranded in dire peril.
+

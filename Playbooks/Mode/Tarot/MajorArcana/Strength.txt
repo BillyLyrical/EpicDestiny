@@ -1,0 +1,41 @@
+[I] Strength | Heart: 3
+Signature: Looks(Calm eyes, bare hands) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The gentle hand that closes around the lion's jaw. You face the savage and monstrous with radical patience, discovering true power lies not in destroying the beast but understanding it. Your strength is restraint - the refusal to be afraid when everything else would flee or fight back. But inside you carries a savagery of its own, waiting for the moment compassion fails.
+
+1) Soft Voice (Social +CHA)
+When you speak to a frightened, angry, or confused creature in a tone of absolute calm, roll+CHA.
+ WIN: It listens completely; choose two - it calms, it trusts you, it reveals what troubles it.
+ HIT: It half-listens; choose one - it is suspicious, it calms temporarily, it demands something in return.
+ MISS: It lashes out at you with Harm 1 and now follows you everywhere, convinced you are its protector.
+
+2) Taming the Beast (Combat +STR)
+When you physically restrain a creature without killing it, roll+STR.
+ WIN: You bring it down; choose two - it is restrained but unharmed, you understand its fighting style, you earn its grudging respect.
+ HIT: You restrain it but it struggles; choose one - you take Harm 1, it escapes temporarily, it will remember this.
+ MISS: It overpowers you, dealing Harm 2 and turning on your nearest ally instead.
+
+3) Enduring Pain (Recovery +CON)
+When you absorb punishment that would destroy a lesser person, roll+CON.
+ WIN: You withstand it; choose two - you protect someone else from the harm, you identify the attacker's pattern, you find the will to continue fighting.
+ HIT: You endure but are weakened; choose one - you cannot retaliate immediately, the pain lingers as Harm 1, you are limited in your next action.
+ MISS: The pain overwhelms you; you collapse and take Harm 2 while your enemies close in to finish you.
+
+4) Soothing the Savage (Social +CHA)
+When you attempt to calm a creature or person driven to mindless violence, roll+CHA.
+ WIN: The violence subsides; choose two - they remember who they were, they become your ally, the violence was a symptom of something deeper that you now understand.
+ HIT: The violence lessens; choose one - they calm but are broken, the calm is temporary, the cause of the violence persists unseen.
+ MISS: They are beyond calming and their rage spreads to others nearby, who now join the attack.
+
+5) Beast Within (Risk +CON)
+When you unleash your own inner savagery to fight fire with fire, roll+CON.
+ WIN: You are the greater beast; choose two - you terrify your enemy into retreat, you overpower them completely, you absorb their rage and leave them hollow.
+ HIT: The beast is controlled but costs you; choose one - allies fear you and back away, you lose yourself momentarily and cannot remember what happened, the beast leaves a physical mark on you.
+ MISS: The beast consumes you; you attack indiscriminately, dealing Harm 2 to friend or foe as the GM chooses.
+
+6) Unbroken Patience (Thematic +WIS)
+When you wait out an opponent who expects you to break first, roll+WIS.
+ WIN: They break; choose two - they surrender, they reveal their weakness, they respect your endurance and offer terms.
+ HIT: They waver but do not break; choose one - you miss an opportunity while waiting, the stalemate draws in a third party who exploits both of you, you are weakened by the wait with Harm 1.
+ MISS: You break first; your composure cracks and your opponent strikes at your exposed vulnerability for Harm 2.
+

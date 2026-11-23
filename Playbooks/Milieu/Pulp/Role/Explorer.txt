@@ -1,0 +1,41 @@
+[I] Pulp / Explorer | Heart: 3
+Signature: Looks(Ragged) Background(Academic, Trade) Drive(Curiosity, Survival) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Scholarly, Survival)
+
+A daring tomb-delver who deciphers dead scripts, survives lethal traps, and punches out anyone trying to steal history. Battered leather jacket, tilted fedora, mud-stained trousers, weathered satchel, sharp observant eyes, stubbled jawline - this explorer leads teams through uncharted ruins while banking on grit, ancient knowledge, and a well-aimed right hook when scholarship fails.
+
+1) Bullwhip Entangle (COMBAT +DEX)
+When you crack your leather whip to trip, disarm, or snag a foe or object in close quarters, roll+DEX.
+ WIN: You snag cleanly - pull weapon from enemy's hand, knock them off balance onto unstable ground, or drag item to your grip.
+ HIT: You catch the target but it gets complicated - choose 1: whip tangles in nearby debris, you're pulled into their reach, or you drop your own grip on something important.
+ MISS: The lash snaps harmlessly and wraps around a fragile pillar or hazardous object, pulling it toward you or your allies for Harm 2.
+
+2) Ancient Lore & Languages (EXPLORATION +INT)
+When you examine ancient inscriptions, dead glyphs, or historic architecture under pressure to understand what lies ahead, roll+INT.
+ WIN: You decipher the meaning perfectly - ask the GM 2 questions about the location's history, builders, or hidden hazards and gain a Clue about how to exploit one of them.
+ HIT: You get the general meaning but the text is damaged or warns of danger - ask 1 question, but the GM reveals an immediate complication tied to what you learned.
+ MISS: You misread a critical symbol, triggering a hidden mechanism that deals Harm 2 to you and exposes your position to whatever lurks nearby.
+
+3) Snake Puncher (SOCIAL +STR)
+When you use deadpan bravado, physical grit, or a sudden right hook to silence an arrogant rival or wild beast blocking your path, roll+STR.
+ WIN: You floor them or shut them up cold - they fall silent and back down, onlookers are impressed by your raw nerve, and you gain a Clue about their weaknesses or plans.
+ HIT: You land the strike but they push back - choose 1: you hurt your hand (take Harm 1), they take a swing back at you, or it starts a full brawl drawing unwanted attention.
+ MISS: You swing wild or your bravado falls completely flat - your opponent laughs in your face and gains the upper hand, dealing Harm 2 to you while rallying others against you.
+
+4) Shake the Dust (RECOVERY)
+When you pause to patch a scrape, gulp water, and consult your battered journal after a collapse or fight to steady yourself, choose 1:
+- Recover from one Harm level but leave a clear trail of dust and debris for trackers following you.
+- Gain a Clue about what went wrong that could prevent it happening again, but lose a charge of torches or supplies in the process.
+- Drop whatever you're carrying to free your hands, taking Harm 1 as exhaustion hits you, but gain steady grip for your next action.
+
+5) Tomb-Runner Sprint (RISK +DEX)
+When you sprint through a collapsing temple, dodge rolling boulders, or jump over pit traps with everything on the line, roll+DEX.
+ WIN: You clear the danger with cinematic perfection, arriving on stable ground ahead of the hazard and gaining a Clue about what lies beyond that your allies missed.
+ HIT: You make it across but barely - choose 1: you lose your hat or a piece of non-essential gear, you suffer a hard sprain (take Harm 1), or you leave an ally trapped behind you.
+ MISS: You trip a secondary pressure plate or fall straight into the pit - take Harm 3 and land in a worse position than where you started, surrounded by new threats.
+
+6) Journal of the Ancients (NARRATIVE +WIS)
+When you consult your father's or mentor's weathered notebook to find a secret passage or forgotten bypass in unfamiliar ruins, roll+WIS.
+ WIN: The entry describes this exact layout - reveal a hidden secret exit and locate a hidden cache of ancient supplies that could save your party later.
+ HIT: The notebook has a map but it is incomplete - choose 1: the bypass leads through a nest of creatures, or the entry omits a crucial structural flaw that will cause Harm 2 when triggered.
+ MISS: The journal leads you straight into an active deathtrap or dead end - take Harm 2 and waste precious time with nothing to show for it but dust on your pages.
+

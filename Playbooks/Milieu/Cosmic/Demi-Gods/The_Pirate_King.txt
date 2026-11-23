@@ -1,0 +1,38 @@
+[III] The Pirate King | Heart: 4
+Signature: Looks(Imposing) Background(Underworld) Drive(Ambition) Weapon(Martial) Armour(Standard) Mobility(Vehicle) Kit(Influence)
+
+A pirate king commands not a ship but an armada, holding coastal trade routes to ransom and answering to no crown. Salt-crusted and scarred from rope and blade, they wear jewels sewn into weathered leather and a monstrous hat that tells its own story. Their eye glints like cut steel; their reputation makes captains hesitate before drawing steel. They pursue plunder on a grand scale, notoriety that spreads fear across nations, and absolute freedom from any leash. Where the Pirate King sails, maritime law bends to their will - or breaks entirely.
+
+1) Call The Armada (COMBAT +CHA)
+When you signal your fleet to assemble for battle or appear at a critical moment, roll+CHA.
+ WIN: Your armada arrives in perfect formation, overwhelming the opposition. You dictate the terms of engagement and position your ships advantageously.
+ HIT: Your fleet arrives but choose one: they reach the scene after the fighting has begun, several ships are scattered and delayed, or your captains argue over tactics while you wait.
+ MISS: Your signal is intercepted or ignored. A rival pirate lord or imperial navy answers instead, arriving to claim what was meant for you.
+
+2) Master Of The Tides (EXPLORATION +DEX)
+When you navigate treacherous waters, outrun pursuers, or exploit the sea itself in a desperate situation, roll+DEX.
+ WIN: You read currents, winds, and shoals perfectly. Your ship reaches its destination ahead of schedule with no damage, and you gain a Clue about hidden routes or dangers.
+ HIT: You navigate successfully but choose one: your ship suffers Harm 1 from the strain, you must abandon cargo to lighten the load, or you commit to a single course with no turning back.
+ MISS: The sea betrays you. Your ship runs aground or is caught in a sudden storm; take Harm 2 and the GM places an immediate threat at your location.
+
+3) Iron Price (SOCIAL +INT)
+When you extort tribute, demand surrender, or threaten a port's trade with calculated precision, roll+INT.
+ WIN: They understand the price and pay willingly in coin, supplies, or information. You gain a Clue about their vulnerabilities for future leverage.
+ HIT: They pay but choose one: they offer less than you demanded, they attach conditions to the payment, or they will remember this slight and seek revenge later.
+ MISS: They call your bluff or summon aid. Your reputation is damaged in that region and violence becomes inevitable; take Harm 1 from the confrontation.
+
+4) Flagship Aegis (RISK +CON)
+When your flagship takes a direct catastrophic hit from coastal batteries or enemy broadsides, roll+CON.
+ WIN: You execute a brilliant manoeuvre or brace for impact; your ship suffers minimal damage and stays fully battle-ready with crew morale high.
+ HIT: You absorb the blow but choose one: a key system (sails, cannons, or rudder) is damaged, you lose tactical positioning as the ship lists, or several crew members are killed.
+ MISS: The hit strikes home hard. Your flagship suffers severe breaches; take Harm 3 and your ship must retreat for repairs or risk sinking.
+
+5) Rebel's Port (THEMATIC)
+When you have secured tribute from three ports or defeated a rival fleet in battle, you may declare one port under your protection as a free harbour for pirates and outlaws. This port provides safe docking, supplies at fair prices, and loyal dockworkers who report enemy movements to you. However, the local authorities resent this arrangement and will seek to undermine it whenever possible.
+
+6) Edict Of The Deep (NARRATIVE +CHA)
+When you declare a new law of the sea - who may sail where, who must pay tribute, what is forbidden - roll+CHA.
+ WIN: Your edict is recognised and feared across all ports. Ships follow it or face your fleet's wrath; you gain lasting authority over that stretch of water.
+ HIT: Your edict is issued but contested. Choose one: it applies only in a limited area, some ships ignore it with impunity, or a major power immediately sends envoys to challenge it.
+ MISS: Your edict is mocked and rejected. Your authority is diminished; take Harm 1 from the humiliation and your enemies are emboldened to defy you openly.
+

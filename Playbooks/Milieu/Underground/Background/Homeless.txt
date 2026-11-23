@@ -1,0 +1,38 @@
+[I] Underground | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A ghost in the machinery of the city who survives by navigating the gaps between society's gaze and its architecture. You know every tunnel, vent, and abandoned building because you have lived among them. People look through you rather than at you - a gift that makes you invisible to danger but also to opportunity. Your body is weathered by exposure; your mind maps routes no respectable person would ever find or dare use.
+
+1) Scrap Collector (Exploration +INT)
+When you rummage through trash heaps, abandoned buildings, or industrial waste for supplies, roll+INT.
+ WIN: You find a useful tool, weapon component, or material worth trading. Gain a Clue about what else might be hidden nearby.
+ HIT: You find something damaged but potentially useful with effort. The GM tells you what it is and what it needs.
+ MISS: You attract the attention of someone who claims the spot as theirs. They demand payment or threaten violence.
+
+2) Invisible Footsteps (Stealth +DEX)
+When you move through a crowded public space where people naturally ignore "the homeless," roll+DEX.
+ WIN: You pass completely unnoticed. You may eavesdrop on one conversation or take a small item without being seen.
+ HIT: You pass, but someone notices and feels uneasy. They remember your face and may report seeing you later.
+ MISS: You are spotted and questioned publicly. Your destination becomes known to those around you.
+
+3) City Map Mind (Exploration)
+You know the city's hidden arteries: tunnels, vents, abandoned buildings, and shortcuts that respectable people never see. When navigating or seeking a location within the city, you always find a route, even if it is longer or more dangerous than expected. The GM must tell you what obstacles lie ahead on any path you choose.
+
+4) Unnoticed Observer (Narrative +WIS)
+When you linger in a busy public place where people ignore "the homeless," roll+WIS.
+ WIN: You overhear or witness something critical that others missed - a secret conversation, a hidden transaction, or a plot detail. Gain a Clue about it.
+ HIT: You learn something useful but incomplete. The GM tells you what fragment of truth you caught and who else might know the rest.
+ MISS: Someone notices you watching and confronts you. They demand to know why you are staring, putting you on the spot publicly.
+
+5) Shadow Dweller (Social +CHA)
+When you use your perceived insignificance to influence a situation without direct confrontation, roll+CHA.
+ WIN: Your target subconsciously ignores or underestimates you so completely that they reveal a secret or leave an opening you can exploit later. Gain a Clue about their plans or weaknesses.
+ HIT: They notice you but dismiss you as harmless. They may give you food or a small tip, but they remain cautious around you from now on.
+ MISS: Your attempt backfires. The target becomes paranoid and takes precautions against "the homeless," making future stealth harder for everyone in the area.
+
+6) Underground Passage (Risk +CON)
+When you use a hidden tunnel or sewer to bypass a guarded area, roll+CON.
+ WIN: You emerge behind the obstacle entirely unseen. The guards never know you passed through their territory.
+ HIT: You get through, but your exit is noisy or obvious. Guards will be alerted to your presence within moments.
+ MISS: The passage is blocked by collapsed concrete or flooded beyond wading depth. You take Harm 1 from the fall and must retreat the way you came.
+

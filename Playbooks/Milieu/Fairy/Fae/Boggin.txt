@@ -1,0 +1,42 @@
+[I] Fairy / Bog Fae | Heart: 2
+Caster: I: Primal (Flora)
+Signature: Looks(Ragged, Exotic) Background(Outsider) Drive(Protection, Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival, Esoteric)
+
+A swamp-dwelling fae creature that commands the rot and growth of its mire. You manipulate decay to trap intruders, confuse them with noxious gases and fog, and lure them into danger with dancing lights. Small and muddy but ancient in cunning, you protect your territory while collecting curiosities from dry-landers who dare trespass.
+
+1) Muck-Stride (Exploration +DEX)
+When you navigate treacherous swamp terrain or search for a path through the mire, roll+DEX.
+ WIN: You find a hidden route and reach your destination unseen; the bog conceals your passage completely.
+ HIT: You make it across but leave traces - footprints, disturbed reeds, or a trail of mud marking your way.
+ MISS: The swamp claims you briefly; you sink to your waist and must call for help or abandon what you carry.
+
+2) Stench of the Mire (Social +CON)
+When you release a cloud of noxious bog gas to overwhelm those around you, roll+CON.
+ WIN: Everyone nearby is overcome with nausea; they stumble back gagging, unable to focus on anything but their throats.
+ HIT: One target is truly sickened and drops what they hold; the rest are merely irritated and sniff warily.
+ MISS: The gas swirls back toward you; you cough violently and your eyes water, drawing attention to yourself.
+
+3) Sinking Trap (Risk +STR)
+When you lure someone into a patch of deceptive mud that looks solid but isn't, roll+STR.
+ WIN: They sink instantly, trapped up to their chest, struggling against the mire's grip while you watch safely.
+ HIT: They slow and struggle, sinking ankle-deep; they can still move but must fight the bog with every step.
+ MISS: You misjudge the spot; your own foot plunges in as you gesture them forward, revealing the trap first.
+
+4) Rot-Charm (Magic +INT)
+When you weave a charm from decaying organic matter to influence someone's mind, roll+INT.
+ WIN: The target is entranced by the rotting beauty of your creation; they obey simple commands for the scene.
+ HIT: They're distracted and hesitant, their attention fixed on the charm rather than what you actually want.
+ MISS: The decay overwhelms them; instead of being charmed, they recoil in horror at what you've made.
+
+5) Fog of the Fen (Magic +WIS)
+When you conjure a thick mist from the swamp to obscure sight and confuse direction, roll+WIS.
+ WIN: Dense fog rolls out, hiding you and your allies completely; enemies lose their bearings entirely.
+ HIT: The fog conceals you but only partially disorients others; they're cautious but still functional.
+ MISS: The mist thins too quickly or blows the wrong way, revealing your position while leaving everyone else clear-eyed.
+
+6) Will-o'-Wisp Lure (Narrative +CHA)
+When you create a dancing light to lead someone where you want them to go, roll+CHA.
+ WIN: They follow the light blindly, entranced by its promise, walking exactly where you intend without question.
+ HIT: They're curious and move toward it, but remain wary; they'll stop if something else catches their attention.
+ MISS: The light flickers and dies before they reach it; they realise the trick and grow suspicious of your motives.
+

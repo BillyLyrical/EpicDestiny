@@ -1,0 +1,39 @@
+[II] Baroque Punk / False Prophet | Heart: 2
+Caster: III: Illusion (Charm)
+Signature: Looks(Polished) Background(Clerical) Drive(Ambition) Weapon(Light) Armour(Light) Kit(Esoteric)
+
+A silver-tongued charlatan who weaves stage magic, chemical tricks, and hypnotic rhetoric into convincing displays of divine favour. You build a fanatical flock while lining your pockets and bending courts to your will, all behind immaculate gilded vestments hiding alchemy vials and flash-powder. Your holy symbol is filled with sparks; your miracles are manufactured. But the devotion you inspire is real enough to move armies - or destroy them.
+
+1) False Revelation (Social +CHA)
+When you claim to receive a divine vision or message to sway an audience, roll+CHA.
+ WIN: Your audience is completely convinced and acts on your words. Choose 2: they offer gold or resources, they attack a target you designate, or you gain Clue about their deepest fears.
+ HIT: Your audience is swayed, but choose 1: they remain secretly suspicious, the effect lasts only until sunset, or a skeptic demands immediate proof.
+ MISS: Your revelation is exposed as transparent fraud; the audience turns on you in rage and one attacks for Harm 2.
+
+2) Miraculous Feat (Performance +INT)
+When you perform a faux-miracle using flash-powder, alchemy, or hidden mechanisms to awe onlookers, roll+INT.
+ WIN: The miracle is completely convincing. Choose 2: enemies are blinded for one round, witnesses fall to their knees in worship, or you gain Clue about what truly frightens them.
+ HIT: The miracle works, but choose 1: it requires a costly component from your kit, or smoke chokes the room and obscures everyone.
+ MISS: Your alchemy explodes prematurely; everyone nearby takes Harm 1 and your apparatus is destroyed.
+
+3) Charm the Flock (Social)
+When you address your gathered followers with hypnotic speech, they obey your directives without question. You may command them to form a shield wall, chant in unison to distract enemies, or offer up their possessions as tribute. They will not turn on you unless directly attacked by someone else first.
+
+4) Sacred Rite & False Healing (Recovery +WIS)
+When you perform a ritual or faux-healing to cure an ally and convince witnesses of divine power, roll+WIS.
+ WIN: The target heals 1d8 Heart and the crowd is awed. You gain Clue about their spiritual vulnerabilities for future manipulation.
+ HIT: The target heals 1d4 Heart, but choose 1: the ritual requires expensive rare herbs, or it causes a grotesque physical side effect like fever or temporary numbness.
+ MISS: Your false ritual severely worsens the target's affliction; they take Harm 2 and the crowd gasps in horror at your failure.
+
+5) False Prophecy & Retribution (Combat +INT)
+When you foretell doom or call down staged divine retribution upon an enemy, roll+INT.
+ WIN: The strike takes root. Choose 2: deal Harm 3 ignoring Armour, force the target to flee in terror, or gain Clue about their weakness.
+ HIT: The prophecy causes harm, but choose 1: a loyal follower steps into danger to fulfill it, or the prediction backfires and complicates your situation later.
+ MISS: Your clumsy execution strikes an ally instead for Harm 2; the enemy laughs at your failure.
+
+6) Grand Illusion of False Divinity (Magic +CHA)
+When you perform a staged resurrection or claim absolute divinity to reshape a scene, roll+CHA.
+ WIN: Reality and perception warp around your claim. Choose 2: foes surrender or panic, an ally brought to the brink stands up with full Heart restored, or all followers gain advantage against your enemies.
+ HIT: The illusion takes hold, but it demands immense expenditure of gold and relics, or the facade cracks if you suffer direct physical damage.
+ MISS: Your blasphemous deception shatters entirely; your true corrupt nature is laid bare before all present and they attack for Harm 3.
+

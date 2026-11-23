@@ -1,0 +1,42 @@
+[II] Baroque Punk / Courtesan | Heart: 2
+Caster: Level I: Illusion (Charm)
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A master manipulator operating within high-society salons, using dangerous allure, concealed stilettos, subtle poisons, and state secrets to dismantle rivals. She appears as a decorative salon lady but functions as a spy, assassin, and political architect who destroys careers with whispered words and poisoned wine. Her smile conceals calculation; her fan hides blades.
+
+1) Stiletto in Silk (Combat +DEX)
+When you strike from surprise or close embrace with a concealed blade or poison needle, roll+DEX.
+ WIN: Deal Harm 2, ignore their armour, and learn one thing they were hiding.
+ HIT: Deal Harm 1, but choose one: blood stains your dress, you drop your weapon, or they counter-grab dealing you Harm 1.
+ MISS: Your hidden strike is caught by concealed mail. Trapped in an embrace with an enraged foe who deals you Harm 2 and draws everyone's attention.
+
+2) Pillow Talk & Whispered Secrets (Social +CHA)
+When you charm, seduce, or flatter an influential target in private to extract secrets, roll+CHA.
+ WIN: They spill their deepest secrets without realising it. Ask the GM two questions from this list and gain a Clue about their network: What hidden crime are they desperate to keep buried? Who do they truly fear among their rivals? What temptation would force them to betray their allegiance?
+ HIT: Ask one question, but they become suspicious or demand a personal favour in exchange.
+ MISS: They realise you're spying and lock the doors, calling for guards while dealing you Harm 1 with whatever's at hand.
+
+3) Poisoner's Touch (Crafting +INT)
+When you prepare or slip subtle poison into food, wine, or onto an object, roll+INT.
+ WIN: The poison is administered undetected. Choose the effect: immediate agonising sickness, delayed death within days, or total paralysis.
+ HIT: The poison is delivered, but choose one: it takes longer than expected to act, a vigilant taster detects the taint first and raises alarm, or you consume a trace amount yourself (take Harm 1).
+ MISS: You are caught in the act of tainting the target's goblet. Guards seize you while the target deals you Harm 2 in panic.
+
+4) Cold Reading (Exploration +WIS)
+When you observe a noble, cardinal, or diplomat's body language and speech during a public gathering, roll+WIS.
+ WIN: You read them like an open ledger. Ask two questions from this list and gain a Clue about their alliances: Is this person telling the truth or performing for the court? What hidden society emblem are they wearing or concealing? How can I best manipulate them into making a rash decision?
+ HIT: Ask one question, but your scrutiny is noticed and you must explain yourself socially.
+ MISS: You misread their signals completely and make a glaring faux pas that offends them publicly; they announce your error to everyone nearby and cut off any further approach.
+
+5) Public Ruin (Social +CHA)
+When you deploy gathered secrets or forged letters in a public salon or court to ruin a rival's reputation, roll+CHA. Requires having used Pillow Talk & Whispered Secrets on this target previously.
+ WIN: The target's reputation is utterly destroyed. Their allies abandon them and guards strip them of office or arrest them for heresy or treason. Gain a Clue about who else they were protecting.
+ HIT: The scandal takes root, but the target strikes back in desperation - choose one: they name you publicly, they implicate your ally, or thugs hunt you tonight.
+ MISS: The court sees through the accusation or forged letters, branding you a slanderer and spy; guards seize you while the target deals you Harm 2 in triumph.
+
+6) Veil of Innocence (Risk +CON)
+When you are accused of treason, murder, or espionage and play the innocent victim to deflect blame, roll+CON.
+ WIN: You completely convince the accusers, Inquisitor, or city guard of your purity. The suspicion shifts entirely to an NPC of your choice, who is arrested in your place.
+ HIT: You avoid immediate arrest, but doubt lingers - choose one: house arrest for a week, surrender all gear for searching, or sacrifice a servant as scapegoat.
+ MISS: Your performance falters. The Inquisitor sees right through the tears and orders the iron irons; guards bind you while your accuser deals you Harm 2 with a ceremonial dagger.
+

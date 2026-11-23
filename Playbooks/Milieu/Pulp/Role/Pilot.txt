@@ -1,0 +1,41 @@
+[II] Pulp / Pilot | Heart: 2
+Signature: Looks(Striking) Background(Military) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Vehicle) Kit(Technical)
+
+A fearless flyboy or flygirl who treats the stratosphere as their personal stunt course, proving their worth through increasingly reckless aerial showmanship. They crave recognition as the greatest pilot alive, constantly pushing limits and turning every flight into a performance for an imagined audience. Their cocky swagger masks genuine skill, but also a tendency to create unnecessary danger in pursuit of glory.
+
+1) Barnstorming Stunt (Risk +DEX)
+When you pilot through impossibly tight spaces or pull off a death-defying maneuver for an audience, roll+DEX.
+ WIN: You execute it flawlessly and gain a Clue about your surroundings from the elevated vantage point.
+ HIT: Choose one: clip something and take Harm 1; frighten passengers into silence; or leave debris marking your path.
+ MISS: You miscalculate clearance and crash into terrain, taking Harm 2 and wrecking the aircraft's controls.
+
+2) Barrel-Roll Dogfight (Combat +DEX)
+When you engage enemy fighters in high-speed aerial combat, roll+DEX.
+ WIN: You outmaneuver them and deal Harm 3 to their aircraft while forcing them to break off.
+ HIT: Choose one: deal Harm 2 but take return fire for Harm 1; disable their engine but drop into a vulnerable position behind you; or force them to bail but lose your ammunition belt.
+ MISS: The enemy ace locks onto your tail and opens fire, dealing Harm 3 to your aircraft.
+
+3) Cockpit Smirk (Social +CHA)
+When you flash nerve over open comms or tip your goggles to impress allies and demoralize enemies, roll+CHA.
+ WIN: Your bravado is infectious; allies shake off fear and an enemy pilot hesitates long enough for you to gain the advantage.
+ HIT: Choose one: allies feel inspired but one rolls their eyes at your arrogance; or enemies focus all firepower on you personally.
+ MISS: Your swagger rings hollow as your plane stutters, and enemies mock you over comms while closing in.
+
+4) Spit & Baling Wire (Recovery +INT)
+When you lean out of the cockpit to patch a sputtering engine or leaking oil line mid-flight, roll+INT.
+ WIN: You restore full function and gain a Clue about the aircraft's remaining durability from your inspection.
+ HIT: Choose one: it holds but will fail under stress later; you burn your hands for Harm 1; or you drop a key tool into the wind.
+ MISS: Your tinkering makes the breakdown catastrophic, and the aircraft begins to break apart around you.
+
+5) Touch-and-Go Landing (Risk +CON)
+When you land on a moving train, zeppelin deck, or crumbling strip under fire, roll+CON.
+ WIN: You set down smooth as silk exactly where needed and disembark ready for action.
+ HIT: Choose one: ruin the landing gear so you cannot fly away; send cargo spilling across the deck creating obstacles; or take Harm 1 from the impact.
+ MISS: You crash-land hard, wrecking the craft and pinning yourself in the debris with Harm 2.
+
+6) Dead-Stick Glide (Narrative +WIS)
+When your engine dies high in the air and you must guide the dead craft toward safety, roll+WIS.
+ WIN: You use thermal currents to glide the wreckage home and dictate exactly where it lands safely.
+ HIT: Choose one: the crash destroys nearby friendly cover; the wreck catches fire immediately trapping you inside; or you land but are too shaken to act for a moment.
+ MISS: The craft drops like a stone into enemy lines, dealing Harm 3 to everyone aboard.
+

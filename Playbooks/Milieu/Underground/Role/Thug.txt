@@ -1,0 +1,38 @@
+[I] Thug | Heart: 4
+Signature: Looks(Imposing) Background(Underworld) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Combat)
+
+A professional practitioner of urban brutality who speaks through force when words are too expensive or insufficient. Heavy overcoat, scarred knuckles, broken nose - they mark territory with violence and collect debts the old way: by making people afraid to say no.
+
+1) Blunt Force (COMBAT +STR)
+When you strike someone with a heavy object or your fists in a direct confrontation, roll+STR.
+ WIN: You deal Harm 3 and knock them off their feet; they're down until they crawl up.
+ HIT: You deal Harm 2 but they stagger back, still standing and able to fight.
+ MISS: You swing wide and leave yourself open; they get a free strike at you for Harm 1.
+
+2) Iron Hide (RISK)
+When you're about to be struck or hit by something physical, you can choose to absorb the impact with your body. Take Harm 1 and the attack stops there; nothing behind you is affected. Once per scene, do this without rolling - your body knows how to break the fall.
+
+3) Threat of Violence (SOCIAL +CHA)
+When you lean in and tell someone exactly what you'll do to them if they don't comply, roll+CHA.
+ WIN: They agree to your terms right then; their fear is obvious to everyone nearby.
+ HIT: They agree, but you notice who they signal with their eyes - that person will remember this.
+ MISS: They laugh in your face and reach for a weapon or phone; the situation escalates now.
+
+4) Break the Wall (EXPLORATION +STR)
+When you smash your way through a door, wall, or other barrier to get in or out, roll+STR.
+ WIN: The barrier gives way; you're through before anyone can react.
+ HIT: You break through but the noise echoes down every corridor; whoever's nearby hears it coming.
+ MISS: The barrier holds and your knuckles bleed; take Harm 1 and you're stuck where you are.
+
+5) Intimidation Stance (SOCIAL +CHA)
+When you stride into a room and make it clear who's in charge here, roll+CHA.
+ WIN: Everyone falls quiet and watches you; they'll do whatever you say for now.
+ HIT: Most back down, but one person meets your gaze and doesn't blink - they're the real problem.
+ MISS: Your presence makes them angry instead of afraid; someone shouts for backup or starts a fight.
+
+6) Bodyguard (COMBAT +WIS)
+When you step in front of someone to take a blow meant for them, roll+WIS.
+ WIN: You catch the attack; the person behind you is untouched and sees exactly what you did.
+ HIT: You take the hit yourself - Harm 2 - but they're safe and owe you their life now.
+ MISS: You misjudge the timing; the blow reaches them for Harm 1 and your failure is obvious to all.
+

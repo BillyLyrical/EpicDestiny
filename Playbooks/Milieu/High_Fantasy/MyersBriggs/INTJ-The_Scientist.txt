@@ -1,0 +1,42 @@
+[II] High Fantasy / The Scientist | Heart: 2
+Caster: Level II: Arcane (Transmutation, Runic)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+The Scientist (INTJ) sees reality not as it is but as an equation waiting to be solved, a system of variables that can be measured, predicted, and ultimately controlled through sufficient analysis and preparation. Their silence is calculation; their words are precision strikes aimed at exposing flaws in argument or design. They believe chaos is merely order waiting to be deciphered, and they will reshape the world around them into something more elegant, efficient, and perfect - even if that means treating people as variables to be managed rather than individuals to be understood.
+
+1) Analytical Supremacy (Exploration +INT)
+When you spend time analyzing a complex system, enemy, or situation to find its weak points, roll+INT.
+ WIN: You identify three exploitable vulnerabilities; name them and gain Clues about how to exploit each.
+ HIT: You identify one vulnerability clearly, but while analysing you trigger a warning or alert that draws attention to your position.
+ MISS: Your analysis is correct but arrives too late - the system has already moved, and you have exposed yourself while studying it (take Harm 1).
+
+2) Architect of Inevitability (Narrative +WIS)
+When you lay out a long-term plan with contingencies before acting, name your desired outcome and roll+WIS.
+ WIN: The GM reveals the key steps to achieve it; you gain Clues about resources or allies that will assist.
+ HIT: You foresee a major obstacle - the GM tells you what it is but not how to overcome it. Your plan requires an additional sacrifice (name something you must give up).
+ MISS: Your plan has a fatal flaw you failed to see. The GM reveals it, and if you pursue this path you will lose an ally or resource of their choice.
+
+3) Precision Strike (Combat +DEX)
+When you attack with calculated efficiency rather than brute force, targeting a specific weakness or joint, roll+DEX.
+ WIN: You inflict Harm 2 and impose one condition of your choice (disarmed, blinded, off-balance).
+ HIT: You inflict Harm 1 and may impose one condition, but the target resists partially - they still act this round despite it.
+ MISS: Your strike misses its mark; you overextend and take Harm 1 from a counter-attack or environmental hazard.
+
+4) Eldritch Algorithm (Magic +INT)
+Once per session, when you have time and resources to work on an arcane formula or technological protocol that bends reality, roll+INT.
+ WIN: Your invention works perfectly; describe its effect and the GM must honour it as a concrete change to the fiction lasting until the end of the scene.
+ HIT: It works but with an unintended side-effect: you take Harm 1 or lose a piece of equipment in the process.
+ MISS: The formula backfires; instead of affecting your target, it affects you with an effect of the GM's choice that is the inverse of what you intended.
+
+5) Cold Logic (Social +CHA)
+When you suppress emotion to make or defend a ruthless decision that others find hard to accept, roll+CHA.
+ WIN: Your rationale is unassailable; anyone challenging it must yield or reveal their true motive. You gain Clues about what they are hiding.
+ HIT: They accept your logic but are shaken - one person present becomes hostile toward you personally while agreeing with the decision intellectually.
+ MISS: Your coldness reads as cruelty; two people present turn against you openly, and one of them leaves the situation entirely to pursue their own agenda.
+
+6) Inevitable Contingency (Thematic +CON)
+Once per session, when a plan fails catastrophically in front of others, you may declare this was Phase Two all along and roll+CON.
+ WIN: You convincingly narrate how the failure leads to greater advantage; the GM reveals a new opportunity that genuinely arises from the situation.
+ HIT: Some believe your explanation while others remain suspicious - one ally is convinced but one rival sees through it entirely.
+ MISS: Your improvisation rings hollow; everyone present recognises you are bluffing, and you lose any authority or leadership position you held.
+

@@ -1,0 +1,42 @@
+[III] Baroque Punk / Patrician | Heart: 2
+Caster: I: Charm
+Signature: Looks(Polished) Background(Elite, Trade) Drive(Ambition) Weapon(Light) Armour(Light) Kit(Influence)
+
+A wealthy noble and banking dynast who wages war with pure economic leverage. You carry heavy bribe purses, employ elite hired bodyguards, and wield lethal blackmail to dominate the Renaissance stage. Your tailored velvet coat conceals a padded silk doublet; your carved ivory cane hides a stiletto blade. Money solves everything except loyalty - and even that is for sale, eventually.
+
+1) Retainer's Shield (COMBAT +CHA)
+When you order your hired retainers to interpose themselves or strike on your behalf, roll+CHA.
+ WIN: Your retainers execute flawlessly. They deal Harm 2 or absorb an incoming strike completely.
+ HIT: They protect you but at a cost - choose one: one retainer takes Harm 2, they demand immediate payment that strains your purse, or they hesitate and you take Harm 1.
+ MISS: A rival's gold proves more persuasive. Your retainers lower their weapons and step aside, leaving you exposed to Harm 2 from your enemies.
+
+2) Money Talks (SOCIAL +INT)
+When you offer a substantial bribe or trade concession to bend an influential target to your will, roll+INT.
+ WIN: They accept without hesitation. They comply with your request, yield an asset, or grant private access - and keep it quiet.
+ HIT: They accept but increase their price - choose one: they demand an additional political favour, word of the bribe leaks to a rival house, or you must hand over a personal artefact as collateral.
+ MISS: They treat your offer as an insult. They publicly denounce you for attempted corruption and alert local authorities.
+
+3) Ledger of Blackmail (EXPLORATION +WIS)
+When you inspect financial ledgers, trade manifests, or court records to find political leverage, roll+WIS.
+ WIN: You discover a devastating secret. Ask the GM two questions from this list; gain a Clue when acting on the answers: What hidden debt binds this target? Who is secretly funding them? How can I best leverage this information?
+ HIT: Ask one question.
+ MISS: You trigger a hidden alert set by a rival spymaster. They now know you're investigating and take steps to cover their tracks - or worse, frame you.
+
+4) Financial Ruin (RISK +CHA)
+When you've uncovered financial leverage through your ledgers and now call in loans, freeze credit lines, or buy up mortgages to destroy a rival's standing, roll+CHA.
+ WIN: The target's economic foundation collapses overnight. Their guards desert them and their suppliers cut ties. You gain a Clue about their next desperate move.
+ HIT: They're financially crippled but desperation makes them dangerous - choose one: they hire street thugs for an assassination attempt, they seize your physical assets in retaliation, or you must publicly scapegoat a minor associate to finalize the buyout.
+ MISS: The banking guild or local Duke bails out your target and penalizes your house instead. You lose face and gain a powerful new enemy.
+
+5) Buyout the Battlefield (THEMATIC +DEX)
+When you attempt to bribe hostile mercenaries, guards, or bandits to switch sides mid-combat, roll+DEX.
+ WIN: The hostiles turn their weapons on their former employer or lay down arms immediately. You gain a Clue about who hired them and why.
+ HIT: A portion defect but the rest fight harder - choose one: the defector commander demands a leadership position, the battle turns into a chaotic three-way brawl, or you must hand over your signet ring as proof of good faith.
+ MISS: The enemy commander takes your gold bag as target practice and attacks anyway. You take Harm 1 from the ricochet and lose your purse.
+
+6) Monopoly of Power (NARRATIVE +INT)
+When you orchestrate a complete economic takeover of a city's trade guild, port, or resource supply, roll+INT.
+ WIN: You secure total control over the district or industry. You dictate local prices and laws; gain three Clues about regional power dynamics.
+ HIT: You secure the monopoly but rival noble families form a coalition against you - choose one: you must hire double guards for your assets, trade routes are plagued by corporate sabotage, or it costs you all remaining merchant credit.
+ MISS: A trade war erupts, bankrupting several of your merchant houses and destroying your reputation across the region.
+

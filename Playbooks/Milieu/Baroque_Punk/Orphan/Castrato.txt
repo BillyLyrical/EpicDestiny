@@ -1,0 +1,41 @@
+[II] Baroque Punk / Castrato | Heart: 3
+Signature: Looks(Striking) Background(Clerical) Drive(Protection) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+Surgically mutilated as a child for Papal choirs and cast out as heretical, you wield a shattering supernatural voice to carve out safety for your chosen family. Your throat bears scars from both the operation and years of pushing beyond mortal limits, yet from it flows music that can break iron or mend broken spirits. You move through the world seeking those who see your soul rather than your pitch, building acoustic sanctuaries where trauma cannot reach. Every note you sing carries the weight of stolen childhood, and every silence terrifies you more than any enemy's blade.
+
+1) Shattering Pitch (Combat +CHA)
+When you release a terrifying high-frequency pitch aimed at physical barriers or weapons, roll+CHA.
+ WIN: Iron buckles, glass shatters, weapons splinter. Choose two: create an escape path, disarm a targeted enemy, deafen everyone nearby.
+ HIT: The obstacle breaks but backlash strikes you. Choose one: your throat bleeds (Harm 1), guards turn toward you, or an ally staggers from the ringing pitch.
+ MISS: Your voice cracks under strain, leaving you mute and exposed. An enemy seizes the opening to strike you for Harm 2.
+
+2) Echoes of the Stone (Exploration +WIS)
+When you hum softly to read the acoustic geometry of a room or subterranean complex, roll+WIS.
+ WIN: Bouncing sound waves reveal hidden alcoves, secret passages, and hollow walls. You learn two truths about the spatial layout.
+ HIT: You map the layout but the echo alerts something lurking in the dark to your exact position. It moves closer.
+ MISS: The acoustics distort horribly, disorienting your senses. You stumble into a concealed trap or hazard for Harm 1.
+
+3) Soothing Cadence (Recovery +CON)
+When you spend a quiet moment singing a soft lullaby to soothe an injured or traumatised companion, roll+CON.
+ WIN: The companion recovers from one wound or clears a mental debuff. They stand steadier and more focused.
+ HIT: The companion is calmed but channeling the melody draws out your own buried grief. You take Harm 1 while they recover.
+ MISS: The song brings up terrible memories of the choir house, causing you both to succumb to panic. Your companion flees or freezes in terror.
+
+4) Architectural Strain (Crafting +INT)
+When you analyse a structure, machine, or lock mechanism to find its acoustic resonant frequency, roll+INT.
+ WIN: You locate the exact structural flaw. Gain two Clues about how to bypass traps or damage machinery without a roll.
+ HIT: You find the flaw but exploiting it requires putting yourself in direct physical danger from moving parts or collapsing stone.
+ MISS: You miscalculate the frequency, prematurely triggering the trap or mechanism. It activates against you for Harm 2.
+
+5) Silent Stride (Stealth +DEX)
+When you match your movements to the natural acoustic cadence of your surroundings to slip past guards, roll+DEX.
+ WIN: You move in absolute silence, completely undetected. You reach your destination unseen and unheard.
+ HIT: You pass by but leave a clue. Choose one: a lingering hum, a cracked floor tile, or a dropped personal token.
+ MISS: A stray pitch echoes off the stone walls, pinpointing your location to pursuers who immediately give chase.
+
+6) Choir of Conscience (Social +CHA)
+When you sing an unholy aria in a closed room to force listeners to confront their own guilt, roll+CHA.
+ WIN: NPC aggression ceases as memories of loss flood the chamber. They must choose: drop weapons and weep, confess a secret, or flee in horror.
+ HIT: Aggression pauses but a powerful or fanatical foe resists the song and singles you out as a demon to be silenced immediately.
+ MISS: The listeners are enraged by your song, viewing it as unpardonable heresy. They attack you with renewed fury for Harm 2.
+

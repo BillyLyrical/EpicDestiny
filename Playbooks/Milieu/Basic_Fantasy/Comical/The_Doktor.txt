@@ -1,0 +1,41 @@
+[I] Alternatives / The Doktor | Heart: 3
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Kit(Medical)
+
+A whiskey-soaked surgeon who heals with the same hands they maim, wielding rusty bone saws and experimental drugs that blur the line between medicine and mutilation. Every cure carries a cost; every patient becomes an experiment. They collect spare parts from the dead, prescribe potions with horrifying side effects, and believe the body can be improved through enough cutting, stitching, and chemical persuasion - even if it means turning allies into twitching, mutated specimens who owe them their lives.
+
+1) This Might Sting a Little (Recovery +INT)
+When you perform emergency surgery on an injured person, roll+INT.
+ WIN: They recover from their injuries and you harvest a spare part for later use.
+ HIT: They recover but wake up screaming; choose one - they're missing something non-essential, they now fear scalpels, or you hold their spleen unsure where it goes.
+ MISS: The surgery fails; the patient takes Harm 2 and you've accidentally removed an organ you can't replace.
+
+2) Experimental Therapy (Crafting +WIS)
+When you test an experimental procedure or drug on a subject, roll+WIS.
+ WIN: They gain a bizarre but useful mutation - acid spit, night vision, or a prehensile tail.
+ HIT: They get the benefit plus a horrifying side effect - translucent skin, sneezing spiders, or smelling like raw meat to predators.
+ MISS: The experiment fails; the subject takes Harm 2 and blames you publicly.
+
+3) Do No Harm (Social +CHA)
+When you intimidate someone with medical threats while brandishing a tool, roll+CHA.
+ WIN: They confess or cooperate immediately and give you what you want.
+ HIT: They comply but you must describe a graphic hypothetical procedure to seal the deal.
+ MISS: They call your bluff or faint; now you must revive them or explain yourself.
+
+4) Borrowed Substances (Risk +CON)
+When you consume a dangerous substance to study its effects on yourself, roll+CON.
+ WIN: You gain a temporary advantage for one scene - sharper senses, faster reflexes, or iron nerves.
+ HIT: You gain the advantage but suffer a side effect - teeth fall out and grow back sharper, hallucinate sentient tumours, or your blood becomes flammable.
+ MISS: The substance hits harder than expected; you take Harm 2 and lose control of your body for a moment.
+
+5) House Call (Exploration +DEX)
+When you loot a corpse for spare parts or medical supplies, roll+DEX.
+ WIN: You find something useful - a still-functioning organ, a vial of glowing fluid, or surgical tools.
+ HIT: You find something questionable - a still-twitching hand, a jar of unidentified fluid, or a bone that hums.
+ MISS: The corpse wasn't quite dead; it grabs you and takes Harm 1 from your struggle to escape.
+
+6) The Cadaver Can't Complain (Crafting +STR)
+When you animate a corpse into something useful through surgery and wiring, roll+STR.
+ WIN: It works flawlessly - a zombie horse, sentient cloak, or bile grenade that obeys your commands.
+ HIT: It works but has quirks - it only obeys when screamed at, weeps constantly, or smells unbearable.
+ MISS: The creation animates but immediately turns on you as an enemy.
+

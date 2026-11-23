@@ -1,0 +1,38 @@
+[II] GrittyLow Fantasy / Mercenary | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Survival) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+A pragmatic soldier-for-hire and disciplined formation fighter - part man-at-arms, part professional killer, all business. You fight for coin, survive by competence, and know that war is work: show up, do the job, collect your pay. Your scars are from a dozen campaigns; your coin purse is always accessible.
+
+1) Assess Contract (Social +INT)
+When you evaluate a job, client, or battlefield before committing, roll+INT.
+ WIN: You see the full picture. Choose 2: identify the real threat, gauge the client's honesty, spot a tactical advantage, know your fair price.
+ HIT: You get a partial read but miss something critical - choose 1: the client hides their true aim, the job is more dangerous than advertised, or you underprice yourself.
+ MISS: You misread the situation entirely. An enemy exploits your blind spot for Harm 2, or the client reneges on payment when the job is done.
+
+2) Shield Wall (Combat +CON)
+When you raise your shield alongside allies to form a defensive line, roll+CON.
+ WIN: The formation holds firm. Choose 1: hold ground against any charge, advance slowly while protected, create an opening for an ally to strike through.
+ HIT: The wall holds but at cost - choose 1: your shield arm aches (take Harm 1), you're driven back one step, the shield takes damage and may break.
+ MISS: The wall collapses under pressure. You and adjacent allies are exposed; an enemy strikes through for Harm 2 to whoever is nearest.
+
+3) Formation Strike (Combat +STR)
+When you attack in coordination with allies as part of a formation, roll+STR.
+ WIN: Your coordinated assault breaks through. Choose 1: deal Harm 3 to the target, flank an enemy so allies strike freely, break their defensive line entirely.
+ HIT: You land your blow but overextend - choose 1: you step outside the formation's protection, an ally is exposed by your advance, the formation shifts and leaves a gap.
+ MISS: Your strike fails and you've left the formation behind. An enemy seizes the opening for Harm 2 to you or a nearby ally.
+
+4) Professional's Dispatch (Risk +DEX)
+When you finish a wounded or downed enemy with practiced efficiency, roll+DEX.
+ WIN: It's clean and quick. Choose 1: take something of value from the body, send a message to their allies through the kill, maintain your position without alerting others.
+ HIT: You finish them but it costs - choose 1: it's messy and draws attention, someone witnesses the act, you feel the weight of it (take Harm 1).
+ MISS: The enemy isn't finished. They grab you or trigger something - take Harm 2 as they make one last desperate move against you.
+
+5) Rally the Line (Social +CHA)
+When you call out to allies in a formation to steady their nerves or renew their fight, choose 1:
+- Allies recover from fatigue and may act again this turn.
+- One ally charges recklessly, risking Harm 2 if they miss.
+- Everyone gains a Clue about the enemy's weakness.
+
+6) In Formation (Thematic)
+When you fight alongside at least one ally in coordinated action, you may spend a moment to position yourself between an enemy and that ally. The enemy must strike through you first; any Harm they deal goes to you before reaching your ally. You take no more than Harm 2 this way unless the attack is specifically aimed at killing you outright.
+

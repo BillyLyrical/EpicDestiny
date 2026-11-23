@@ -1,0 +1,41 @@
+[II] Action / Maverick Cop | Heart: 3
+Signature: Looks(Ragged) Drive(Justice) Weapon(Heavy) Armour(Light) Mobility(Vehicle) Kit(Subterfuge)
+
+You play by your own rules, which usually means bending them until they snap. You've handed in your badge seventeen times but they always give it back because you get results, even if half the city is on fire when you're done. Your partner hates your methods but has your back; Internal Affairs keeps a file on you thicker than your case records.
+
+1) Reckless Charge (Combat +STR)
+When you barge into a room alone without backup, ready to throw fists and take names, roll+STR.
+ WIN: You dominate the space. Choose 2: take out the biggest threat, scatter them all, gain high ground, or make them drop their weapons.
+ HIT: You cause chaos but pay for it - you're wounded (Harm 1), disarmed, or your gun jams at the worst moment.
+ MISS: They were ready. Someone shoots first and you take Harm 2, or they swarm you while reinforcements arrive.
+
+2) "I'm With the Law" (Social +CHA)
+When you flash your badge - real or fake - and bark orders at civilians, witnesses, or minor thugs, roll+CHA.
+ WIN: They comply without question. You get what you need immediately and they're too intimidated to argue later.
+ HIT: They comply but are suspicious - one will call someone else about this or demand proof before fully cooperating.
+ MISS: Your authority is challenged. Someone calls your bluff and radios for a real cop, or the group turns hostile.
+
+3) Creative Interrogation (Social +WIS)
+When you apply pressure to a suspect - leaning on them, threatening, using your reputation - to get a confession, roll+WIS.
+ WIN: They break completely. You get everything and they're too scared to lie or recant later.
+ HIT: They give you something useful but demand a deal in return, or you leave visible bruises that Internal Affairs will notice.
+ MISS: They clam up entirely, or worse, they've planted a convincing false confession for you to accept as truth.
+
+4) Plant the Evidence (Crafting +INT)
+When you need to make a conviction stick by "finding" a weapon, stash, or document just plausible enough, roll+INT.
+ WIN: It's perfect. The case holds up in court and no one questions it - not even the defence lawyers.
+ HIT: It holds for now but there's a loose end - a witness saw you working, or a lab test might expose it later.
+ MISS: You're caught planting it. Your career is over, you face arrest yourself, or someone blackmails you with proof.
+
+5) Car Chase (Risk +DEX)
+When you pursue a suspect through city streets - driving through markets, jumping sidewalks, crashing fences - while shooting out the window, roll+DEX.
+ WIN: You stop them exactly where and how you want. Choose 2: corner them completely, disable their vehicle cleanly, avoid civilian casualties, or keep your own car drivable.
+ HIT: You stop them but there's damage - a wreck blocks traffic, you lose your vehicle, or someone gets hurt in the chaos.
+ MISS: You crash or lose them entirely. Your car is totaled against a lamppost and the suspect walks away laughing.
+
+6) One Last Case (Narrative +CHA)
+When you're about to be fired, killed, or forced into retirement - and you declare you'll solve the one case that's haunted you no matter the cost, roll+CHA.
+ WIN: You solve it completely. The villain is exposed, arrested, or dead. You get your redemption on your own terms and everyone remembers this.
+ HIT: You solve it but are burned in the process - fired, seriously wounded (Harm 3), or publicly disgraced. The case closes but you're done.
+ MISS: The case beats you. The villain escapes or wins outright, and you're left with nothing but regret and an empty desk.
+

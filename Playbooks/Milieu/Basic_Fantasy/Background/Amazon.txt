@@ -1,0 +1,41 @@
+[I] Basic Fantasy / Amazon | Heart: 3
+Signature: Looks(Striking) Background(Rural) Drive(Duty) Weapon(Martial) Armour(Light) Mobility(Ridden) Kit(Survival)
+
+A proud huntress-warrior from legendary tribal lands who lives by a strict Code of Honour. She pairs lethal precision archery with unyielding courage, riding mastery, and martial dignity. Her braided golden hair, bronzed skin, and silver tiara mark her as noble; her quiver of swan-feather arrows speaks to her deadly skill. She teaches dignity to the undisciplined, protects those who show true courage, and distrusts subterfuge in favour of direct action. Her pride both empowers her impossible feats and leaves her vulnerable to dishonourable traps - bowstrings snap, crossbow bolts fly from hiding, and beasts she tries to tame throw her into stone walls. Yet when she upholds her Code against overwhelming odds, she becomes a legend worthy of song.
+
+1) Amazon Archery (COMBAT +DEX)
+When you attack an aware target with bow or thrown spear, roll+DEX.
+ WIN: Deal Harm 2 and choose one: strike a weak spot ignoring armour, or hobble their movement.
+ HIT: Deal Harm 1 and choose one: your shot draws immediate counter-fire, you must use precious ammunition, or if you have upheld your Code this scene, force their next attack against you to miss.
+ MISS: Your arrow strays; the target gains a clear opening against you.
+
+2) Straight Arrow (EXPLORATION +WIS)
+When you analyze an obstacle to find the most direct path forward, roll+WIS.
+ WIN: The GM tells you the honourable route and you gain a Clue about their weakness or plan.
+ HIT: You learn the direct route but it requires heavy physical sacrifice or directly provokes a dangerous rival.
+ MISS: You misread the situation; your chosen path compromises your honour and exposes you to ambush.
+
+3) Amazons Courage (RISK +CON)
+When you face terror, dark magic, or overwhelming danger with unwavering resolve, roll+CON.
+ WIN: You stand completely immune to fear or charm this scene.
+ HIT: You hold your ground but an ally behind you hesitates and falters.
+ MISS: Your resolve falters; take Harm 1 and the enemy presses their advantage.
+
+4) Sisterly Bond (SOCIAL +CHA)
+When you offer aid or a pledge of loyalty to a companion in need, roll+CHA.
+ WIN: Your companion clears one debuff and you both gain an opening against their nearest foe this scene.
+ HIT: They are steadied but must make a promise in return, or enemy forces spot your rallying moment.
+ MISS: Your gesture is rejected; trust between you strains and the companion acts alone.
+
+5) Equestrian Grace (EXPLORATION +STR)
+When you ride, train, or tame a mount including exotic beasts, roll+STR.
+ WIN: You form an instant bond and guide it safely through any hazard this scene.
+ HIT: You control the mount but it requires food or sacrifice, or becomes skittish under combat conditions.
+ MISS: The beast rejects your control; take Harm 1 from being thrown or kicked.
+
+6) Called Shot (NARRATIVE +DEX)
+When you have upheld your Code of Honour this scene and notch an arrow for a legendary trick shot, roll+DEX.
+ WIN: Your shot achieves the impossible feat within double range; describe it.
+ HIT: The shot lands but your bowstring snaps under strain or exposes your position to all enemies nearby.
+ MISS: A sudden gust or warding spell deflects the arrow; you are left exposed and ammunition-poor.
+

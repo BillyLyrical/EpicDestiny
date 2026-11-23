@@ -1,0 +1,41 @@
+[II] Pulp / Jerk with a Heart of Gold | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Protection) Weapon(Heavy) Armour(Light) Kit(Survival)
+
+A cynical, abrasive operator who consistently sacrifices comfort and safety for others while vehemently denying they care. They deflect praise with insults, take charge grudgingly, and maintain a tough exterior to keep people at arm's length - even as their actions betray genuine loyalty and courage beneath the scowl.
+
+1) Grudging Intervention (Social +CHA)
+When you reluctantly agree to help someone while complaining about it, roll+CHA.
+ WIN: You get them what they need; they trust you despite your harsh words.
+ HIT: They receive aid but your cruel tone offends them; they remember the insult more than the help.
+ MISS: Your reluctance costs time or creates a new problem for them; they see genuine selfishness beneath the act.
+
+2) Reluctant Command (Risk +CON)
+When you take charge in danger, ordering others back while stepping forward yourself, roll+CON.
+ WIN: You secure the situation and everyone follows your lead without question.
+ HIT: You succeed but push yourself too far; take Harm 1 from overexertion.
+ MISS: Your position is exposed to the threat; you draw its attention onto yourself away from others.
+
+3) Calculated Self-Interest (Thematic +INT)
+When you pursue a selfish goal that will incidentally benefit your allies, roll+INT.
+ WIN: You get what you want and your allies gain access to something valuable or critical information.
+ HIT: You succeed but make it obvious you don't care about them; they call out your indifference publicly.
+ MISS: Your plan backfires due to an overlooked detail; the enemy gains leverage over you specifically.
+
+4) Deflect the Applause (Narrative +WIS)
+When you perform a heroic act and immediately minimize or insult it to avoid praise, roll+WIS.
+ WIN: You brush off thanks successfully; witnesses respect your humility without knowing why.
+ HIT: They see through your deflection and admire you more than intended, but an enemy notices your capability.
+ MISS: You accidentally insult them instead of the act; they take genuine offense and withdraw their support.
+
+5) Stand Against Dread (Combat +STR)
+When you physically stand your ground against something terrifying to steady others, roll+STR.
+ WIN: Your resolve steadies everyone nearby; the GM reveals two specific vulnerabilities in the threat.
+ HIT: Allies gain courage but your hands shake visibly; take Harm 1 from strain as your body betrays your will.
+ MISS: Your resolve wavers physically; panic spreads among allies and the enemy exploits your hesitation.
+
+6) Isolate the Threat (Risk +DEX)
+When you insist on handling a dangerous task alone to keep others safe, roll+DEX.
+ WIN: You succeed cleanly and secure a position of advantage that your allies can exploit when they join you.
+ HIT: You succeed but suffer a lasting inconvenience; lose an item or take Harm 1 from exposure.
+ MISS: You are overwhelmed; allies must intervene immediately or watch you fail catastrophically.
+

@@ -1,0 +1,41 @@
+[II] Pulp / Mentalist | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A sharp-witted stage illusionist and master of observation who reads human nature like an open book. You expose lies, manipulate marks through theatrical misdirection, and outsmart the 1930s criminal underworld with nothing but your wits, a marked deck of cards, and an unshakeable belief in your own psychic gifts - even though you know perfectly well they are just clever tricks.
+
+1) Cold Read (Exploration +WIS)
+When you study a target's body language, clothing, or nervous tics during conversation, roll+WIS.
+ WIN: You discern their immediate fear and one hidden detail about them. Gain a Clue about their intentions.
+ HIT: You learn their fear but state it so bluntly they become hostile or suspicious of you.
+ MISS: You misread a key gesture entirely. The target notices your error and gains the upper hand in conversation.
+
+2) Sleight & Misdirection (Stealth +DEX)
+When you use theatrical distraction to pocket an item, plant evidence, or palm an object under someone's nose, roll+DEX.
+ WIN: You do it silently and completely unnoticed. The target remains distracted for a moment longer.
+ HIT: You pull it off but drop a minor personal item or draw unwanted eyes from someone nearby.
+ MISS: Your hand slips or your mark catches you. They seize the object and confront you openly.
+
+3) Suggestive Hypnosis (Social +CHA)
+When you speak in rhythmic, soothing tones to plant a subtle mental nudge in an unalert subject, roll+CHA.
+ WIN: They accept the suggestion seamlessly and will follow your simple command when the cue occurs.
+ HIT: The suggestion takes root but they experience momentary confusion or it wears off after one minute.
+ MISS: They realise you are manipulating their mind and react with anger or fear toward you.
+
+4) The Grand Setup (Narrative +INT)
+When you take time before entering a hostile venue to rig the environment with psychological traps or staged props, roll+INT.
+ WIN: You arrange two pre-arranged tricks that will trigger at specific moments during the scene.
+ HIT: You set up one trick but it cost you precious time or drew the attention of a local guard.
+ MISS: Your trap backfires or is discovered beforehand by someone who was not supposed to see it.
+
+5) Unshakeable Demeanor (Risk +CON)
+When you face imminent violence, severe coercion, or terrifying intimidation without flinching, roll+CON.
+ WIN: You remain unnaturally calm. Your attacker hesitates in confusion and an ally watching gains confidence.
+ HIT: You hold your composure but take Harm 1 from the physical stress of not reacting.
+ MISS: Your deadpan facade cracks completely. The intimidator presses their advantage ruthlessly.
+
+6) Psychological Duel (Combat +WIS)
+When you engage an armed or aggressive foe in verbal combat, picking apart their insecurities mid-fight, roll+WIS.
+ WIN: Your words shatter their focus. They miss their next attack and drop their guard against your allies.
+ HIT: You throw them off but they lash out wildly, dealing Harm 1 to you or an ally caught nearby.
+ MISS: Your insult drives them into a ruthless frenzy. They target you specifically with renewed aggression.
+

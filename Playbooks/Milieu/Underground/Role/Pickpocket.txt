@@ -1,0 +1,38 @@
+[I] Underground Pickpocket | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+You move through the city like smoke - present but never quite there. Your hands find what others carry without permission; your eyes spot opportunity before it becomes visible to anyone else. You thrive in crowds, where faces blur and attention scatters. When you need to disappear, you do. When you need to strike, you're already close enough to touch. The world sees a grey coat passing by, nothing more - but you've taken what mattered.
+
+1) Light Fingers (Stealth +DEX)
+When you attempt to pick a pocket or lift an item from someone in a crowded area, roll+DEX.
+ WIN: You take the item without them noticing.
+ HIT: You take it, but they feel a tug and look around suspiciously.
+ MISS: Your hand is caught; you take Harm 1 from being grabbed and must drop the item or fight your way free.
+
+2) Bump and Lift (Risk +CHA)
+When you intentionally collide with someone to steal something, roll+CHA.
+ WIN: You get the item and slip away unnoticed.
+ HIT: You get it, but knock them over; they shout for help and point at you.
+ MISS: You stumble into them, lose your balance, and drop whatever you were holding in plain sight of everyone nearby.
+
+3) Crowd Surfer (Exploration)
+When moving through a dense crowd, you can slip past anyone not actively watching you as if they weren't there. You arrive at your destination without being slowed or spotted by those who aren't looking for you specifically.
+
+4) Eyes on the Hands (Social +WIS)
+When you scan a room or street for potential marks or threats, roll+WIS.
+ WIN: You identify three targets, noting who carries valuables and who's distracted or on guard.
+ HIT: You identify one target clearly.
+ MISS: Someone you overlooked notices you watching; they now keep an eye on you.
+
+5) Vanishing Act (Narrative +CHA)
+When you use a social distraction or sudden burst of activity to disappear from sight, roll+CHA.
+ WIN: You vanish into the crowd or shadows; your next move involving location is decided by you.
+ HIT: You slip away but leave a trace - a dropped coin, scent, or lingering gaze that could lead back to you.
+ MISS: Your attempt is clumsy; you're seen fleeing and marked as a suspect.
+
+6) Slip the Blade (Combat +DEX)
+When you use a concealed weapon in a sudden scramble, roll+DEX.
+ WIN: You deal Harm 2 and your target stumbles back, off-balance and reeling.
+ HIT: You deal Harm 1, but your weapon is now visible to everyone nearby.
+ MISS: Your weapon jams or breaks; it's useless until you can repair it.
+

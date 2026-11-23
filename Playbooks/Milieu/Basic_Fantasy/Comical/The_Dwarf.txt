@@ -1,0 +1,41 @@
+[I] Alternatives / The Dwarf | Heart: 3
+Signature: Looks(Imposing) Background(Trade) Drive(Ambition) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Technical)
+
+A belligerent, perpetually drunk engineer who can calculate structural integrity while too drunk to stand. Your idea of diplomacy is shouting louder until the other side remembers they're mortal. You carry grudges like treasure and measure worth in gold and craftsmanship alike. Dwarven pride demands you never back down, even when your shortcut leads straight into a dragon's lair without enough ale to negotiate with.
+
+1) That's Not How Ye Do It! (Social +CHA)
+When you loudly criticise someone's craftsmanship, weaponsmithing, or dungeon engineering, roll+CHA.
+ WIN: They realise you're right and fumble their next action in shame.
+ HIT: They ignore you, but your shouting draws enemy attention to the group.
+ MISS: You break it yourself to prove a point, and now everyone needs fixing it.
+
+2) Aye, I Know a Shortcut (Exploration +WIS)
+When you lead the party through tunnels, caves, or ruins claiming familiarity, roll+WIS.
+ WIN: You find the fastest, safest route with no surprises.
+ HIT: You get there faster but wake something up along the way.
+ MISS: You're lost, drunk, or in a very compromising position like an elven bathhouse.
+
+3) Gold's Heavy Let Me Carry That (Risk +DEX)
+When you claim your "fair share" of treasure while others watch, roll+DEX.
+ WIN: No one questions your math this time; the gold is yours.
+ HIT: Someone notices you're hoarding and demands a cut before leaving.
+ MISS: You get caught outright, and it turns out the loot was cursed anyway.
+
+4) Just One More Drink... For Courage (Combat +CON)
+When you drink to gain an edge in battle, roll+CON.
+ WIN: Courage floods you; your next strike deals Harm 2 and reveals a weakness.
+ HIT: Pick one: start a bar fight mid-battle, or forget who's the enemy for a moment.
+ MISS: You pass out standing up, axe still raised.
+
+5) A Dwarf Never Retreats! (Combat +STR)
+When you refuse to back down from a fight despite overwhelming odds, roll+STR.
+ WIN: Your stubbornness inspires allies; you hold the line and deal Harm 1 to any who charge past.
+ HIT: You hold the line but take Harm 2 instead of 1 until the fight ends.
+ MISS: You're knocked out cold; the party drags you while you mutter about honour.
+
+6) Ungodly Machines (Crafting +INT)
+When you assess, repair, or modify a mechanical device or weapon, roll+INT.
+ WIN: It works perfectly and you discover a hidden function or flaw to exploit. Gain a Clue.
+ HIT: It works but pick one: unstable and may fail later, minor injury for Harm 1, or draws unwanted attention.
+ MISS: It explodes, jams spectacularly, or summons something you really didn't want to meet.
+

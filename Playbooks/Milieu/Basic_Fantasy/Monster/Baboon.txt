@@ -1,0 +1,41 @@
+[I] Basic Fantasy / Baboon | Heart: 2
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A sapient, tool-using primate who trades civilized grace for visceral pack dynamics, filthy improvisation, and terrifying territorial aggression. The baboon lives by troop hierarchy: prove your worth through strength, cleverness, and loyalty or be cast out to die in the dark.
+
+1) Scrambling Climb (Exploration +DEX)
+When you drop to all fours and scramble up a sheer wall, tree trunk, or rocky shaft using your clawed hands and feet, roll+DEX.
+ WIN: You reach the high ground swiftly without ropes or gear.
+ HIT: You make it up, but choose one: you drop an item from your belt, or loose stone tumbles down to alert foes below.
+ MISS: A rock hold crumbles under your claws; you fall and take Harm 2.
+
+2) Troop Tactics (Combat +WIS)
+When you fight alongside an ally in a coordinated pack assault, barking orders and striking together, roll+WIS.
+ WIN: Your troop works in harmony; deal Harm 3 to the enemy and drive them into disarray.
+ HIT: The assault succeeds, but choose one: the chaos leaves you exposed to a counter-strike, or an ally gets tangled in your path.
+ MISS: Coordination collapses into snapping confusion; the enemy strikes first and deals Harm 2 to you.
+
+3) Scavenger's Cunning (Exploration +INT)
+When you rummage through filthy refuse, bone piles, or ancient ruins searching for something useful, roll+INT.
+ WIN: You uncover a valuable item, pristine tool material, or forgotten secret.
+ HIT: You find something useful, but choose one: it is broken and works only once, or it is coated in filth that offends civilized folk.
+ MISS: You disturb something foul nesting in the trash; it attacks you for Harm 1.
+
+4) Alpha's Roar (Social +CHA)
+When you bare your red gums, flash your canines, and roar to assert dominance over a group, roll+CHA.
+ WIN: Targets submit to your authority, obeying a simple command or backing off completely.
+ HIT: They submit, but choose one: they obey purely from temporary fear and will look for a chance to strike back, or a rival steps up to challenge your title.
+ MISS: Your display is seen as madness; the group attacks you together for Harm 2.
+
+5) Primal Reflexes (Risk +DEX)
+When you rely on instinct and quadrupedal agility to dodge sudden environmental danger or traps, roll+DEX.
+ WIN: You evade harm entirely, leaping clear onto safe ground.
+ HIT: You avoid the worst of it, but choose one: you tumble into a precarious position, or you drop a carried item.
+ MISS: Your instincts misread the danger; you sprawl directly into harm's way and take Harm 2.
+
+6) Grooming Bond (Social +WIS)
+When you spend a quiet moment picking parasites and dirt from an ally's hair or armour, roll+WIS.
+ WIN: You deepen your bond; the ally heals Harm 1 and gains a Clue about their own condition.
+ HIT: The bond strengthens and the ally heals Harm 1, but choose one: you uncover a hidden wound on them, or the intimate act causes awkward social tension with nearby observers.
+ MISS: You accidentally pull a scab or pinch raw skin; the ally snaps at you for Harm 1.
+

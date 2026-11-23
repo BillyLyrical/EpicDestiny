@@ -1,0 +1,41 @@
+[II] Pulp / Reporter | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A dogged, fast-talking hound of the press who risks life and limb to print the story the powerful want buried. You carry a concealed .25 pistol, a heavy flash-camera, and an unshakeable belief that truth matters more than safety. Your ink-stained fingers and slouched trenchcoat mark you as someone who has seen too much and slept too little. You promise sources their secrets are safe while already drafting the headline. Every scoop brings you closer to glory and further from your own life - a trade you make willingly, again and again, until the final story that kills you or makes you immortal in print.
+
+1) Nose for News (Exploration +WIS)
+When you search a crime scene, corrupt office, or syndicate hideout for hidden leads, roll+WIS.
+ WIN: You uncover two concrete details that point toward the truth. Gain 2 Clues about who is involved and what they are hiding.
+ HIT: You find one solid lead, but your presence disturbs something delicate - you leave a clear sign of intrusion or trigger a minor alarm. Gain 1 Clue.
+ MISS: You stumble into a planted trap or alert the guards. Take Harm 1 and your search has now drawn attention to everyone connected to this case, including innocent bystanders.
+
+2) Press Privilege (Social +CHA)
+When you flash your press pass or use fast-talking newsroom banter to bluff past a guard, doorman, or bureaucrat, roll+CHA.
+ WIN: They let you through without question and answer one basic query honestly. You gain access to the area they control.
+ HIT: They let you through, but choose 1: they assign an escort to watch you, demand a small bribe, or limit your time to three minutes.
+ MISS: They call your editor, confiscate your badge, and throw you out on the street. You lose access to this location for now.
+
+3) Sneak Preview (Stealth +DEX)
+When you slip into a restricted area, crawl through air vents, or peer through a keyhole to snap a photograph or overhear a conversation, roll+DEX.
+ WIN: You get the photo or intel without making a sound. Gain 1 Clue from what you learned or captured.
+ HIT: You get the intel, but choose 1: your camera shutter gives away your general position, you drop an item from your kit, or your exit route is cut off.
+ MISS: You are caught red-handed in the light. Take Harm 1 and whoever found you decides what to do with you.
+
+4) Deadline Rush (Risk +CON)
+When you run, leap, drive, or scramble at breakneck speed to escape a burning newsroom, speeding sedan, or hit-squad, roll+CON.
+ WIN: You clear the danger with cinematic style. Choose 2: bring an ally along safely, keep your film and notes intact, or reach your destination ahead of schedule.
+ HIT: You escape, but the rush takes a toll - choose 1: take Harm 1, lose your camera, or get separated from the party.
+ MISS: You take a bad tumble or crash headfirst into severe danger. Take Harm 2 and you are now in a worse position than before.
+
+5) Connect the Dots (Narrative +INT)
+When you lay out photos, headlines, and notes on a board to piece together a conspiracy, roll+INT.
+ WIN: You reveal the secret link connecting two seemingly unrelated threats or events. Gain 2 Clues about the mastermind's identity and their weakness.
+ HIT: You piece together the connection, but realise a friend or ally is unexpectedly compromised or in danger. Gain 1 Clue.
+ MISS: You draw a wildly inaccurate conclusion that plays directly into the villain's hands. Your "breakthrough" leads your allies to confront the wrong person while the real mastermind slips away.
+
+6) Front-Page Exposure (Performance +CHA)
+When you publish a full syndicate exposé or broadcast a bombshell report across national news networks, roll+CHA.
+ WIN: Your scoop rocks the city to its foundations. Choose 2: freeze a villain's assets through public outrage, force a corrupt official's immediate arrest, or give all allies an opening against the targeted faction.
+ HIT: The exposé hits hard, but the syndicate retaliates - choose 1: your press building is targeted, your chief editor is taken hostage, or you are framed for a major crime.
+ MISS: The villain buys out the newspaper, censors the airwaves, and puts a price on your head. Your exposé runs as a puff piece praising the very people you meant to expose.
+

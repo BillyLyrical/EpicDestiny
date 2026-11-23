@@ -1,0 +1,41 @@
+[I] Nine of Swords | Heart: 2
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Light) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Nine of Swords is a psychic anchor for terror who manifests inner turmoil into external threats. You carry the burden of horrific forebodings and sleepless vigilance, capable of seeing the absolute worst outcome in every situation and projecting your internal horrors onto the world around you. Your dread is both gift and curse - it warns you of dangers others cannot perceive, but it also makes you a living conduit for fear that can overwhelm anyone nearby.
+
+1) Cold Sweat (Thematic +WIS)
+When you wake from a nightmare or witness something that fills you with dread, roll+WIS.
+ WIN: Gain a vision of an upcoming threat and 1 Clue; choose one: its timing, its nature, or how to avoid it.
+ HIT: The vision is vague but real; choose one: it frightens you (take Harm 1), reveals something about yourself, or is hard to distinguish from your own fears.
+ MISS: You see a horror that isn't coming - but someone else sees it too and believes it's real.
+
+2) Wring the Hands (Social +CHA)
+When you try to influence someone while gripped by visible anxiety, roll+CHA.
+ WIN: Your vulnerability persuades them; choose one: they agree to help, reveal their concern, or lower their guard.
+ HIT: They're unnerved but not convinced; choose one: they avoid you, become cautious, or reveal something about themselves instead.
+ MISS: Your anxiety becomes contagious - they now share your dread and act on it without consulting you.
+
+3) Dark Vision (Exploration +WIS)
+When you enter darkness and let dread guide your sight, roll+WIS.
+ WIN: You see through all darkness; choose one: hidden things revealed, traps spotted, or presences sensed.
+ HIT: Your eyes glow faintly; choose one: you reveal your position, see only one hidden thing, or become disoriented by what you glimpse.
+ MISS: The darkness shows you something that isn't there - a presence that watches back at you for the rest of the scene.
+
+4) Catastrophise (Narrative +INT)
+When you spend time analysing a situation to predict its worst outcome, roll+INT.
+ WIN: You accurately predict a specific failure and gain 1 Clue; choose one: when it happens, who causes it, or how to prevent it.
+ HIT: You predict a general negative outcome; choose one: the prediction is vague, frightens allies (they must act on it), or wastes time everyone could use.
+ MISS: The worst outcome you predicted happens to you personally instead of the group.
+
+5) Insomnia's Toll (Risk +CON)
+When you push through exhaustion and sleeplessness to maintain vigilance, roll+CON.
+ WIN: You ignore all fatigue; choose one: see a hidden threat, stay alert for allies' benefit, or endure the pain without complaint.
+ HIT: You endure but pay a cost; choose one: your vision blurs (cannot see beyond 10 feet), you become irritable (-1 to Social until rest), or you lose focus on one task.
+ MISS: Your body forces itself to sleep - you collapse for a moment, vulnerable and unaware of everything around you.
+
+6) Projection of Dread (Combat +CHA)
+When you focus your internal horror onto another person in combat, roll+CHA.
+ WIN: The target is overwhelmed by their worst fear; choose one: they cannot act this turn, they flee, or they reveal their deepest secret to everyone present.
+ HIT: The target is shaken but holds on; choose one: they must choose to flee or fight (their choice), they're vulnerable (next attack against them deals Harm 2 instead of Harm 1), or they call for help.
+ MISS: Your dread rebounds - you are now gripped by your own projected fear and cannot act until the end of the next round.
+

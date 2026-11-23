@@ -1,0 +1,41 @@
+[II] Queen of Wands | Heart: 3
+Signature: Looks(Imposing) Background(Elite) Drive(Protection) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Influence)
+
+Warm, authoritative, and fiercely independent, you command allegiance through personal magnetism and deep intuitive confidence. You radiate a central warmth that draws allies like moths to flame, protecting your court with terrifying passion while demanding absolute authenticity from everyone in your orbit. Your regal bearing conceals a loneliness you would burn the world rather than admit.
+
+1) Gracious Welcome (Social +CHA)
+When you receive someone into your court or presence with warmth and authority, roll+CHA.
+ WIN: They are charmed; choose 2: they reveal their purpose, they owe you a favour, they become your ally.
+ HIT: They are partially charmed but suspicious; choose 1: they test your generosity, they demand proof of your word, they watch for your weakness.
+ MISS: They see through your warmth to the authority beneath; they leave and tell others not to trust you.
+
+2) Sharp Observation (Exploration +WIS)
+When you assess a person or situation with the practiced eye of a ruler, roll+WIS.
+ WIN: You see everything; choose 2: you know their secret, you know their weakness, you gain a Clue about what is really happening.
+ HIT: You see something important but are challenged; choose 1: they notice you studying them, your judgement is questioned publicly, you misread one detail.
+ MISS: Your observation reveals a truth that shakes your confidence and the GM learns your blind spot.
+
+3) Fierce Protection (Combat +STR)
+When you personally defend someone under your care with all your strength, roll+STR.
+ WIN: You repel the threat; choose 2: you are unharmed, your ally is saved, you earn lasting loyalty.
+ HIT: You repel the threat but at cost; choose 1: you take Harm 2, your ally takes Harm 1, you are exhausted and vulnerable.
+ MISS: You fail to protect them; they take Harm 3 and blame your overconfidence.
+
+4) Captivating Presence (Performance +DEX)
+When you command a room through sheer force of personality and graceful movement, roll+DEX.
+ WIN: You dominate the scene; choose 2: you gain allies among the crowd, you intimidate your foes into silence, you learn what they are hiding.
+ HIT: You draw attention but provoke reaction; choose 1: someone openly challenges your authority, you attract unwanted scrutiny from above, you seem overconfident and brittle.
+ MISS: Your presence falters at a crucial moment; the room's mood turns against you and an enemy seizes the opening.
+
+5) Command the Court (Thematic +INT)
+When you use your authority to bend others to your will regardless of their consent, roll+INT.
+ WIN: They obey; choose 2: they serve your immediate purpose, they reveal secrets under pressure, they are silenced from opposing you.
+ HIT: They obey but resentfully; choose 1: they plot against you in secret, they demand payment or favour later, they are weakened and less useful.
+ MISS: Your command is rejected openly; your authority is diminished and the GM gains leverage over your court.
+
+6) Empress of the Hearth (Thematic +CON)
+When you commit to protecting your domain with the full fury of maternal wrath, roll+CON.
+ WIN: Your domain is safe; choose 2: enemies are repelled in disgrace, your allies are fortified and inspired, you are revered as their protector.
+ HIT: Your domain holds but is strained; choose 1: you take Harm 2 from the effort, the defence is partial and one breach remains, the threat adapts and will return stronger.
+ MISS: Your domain is breached despite everything; a key ally falls and your people question your ability to rule.
+

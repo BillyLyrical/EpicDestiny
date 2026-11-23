@@ -1,0 +1,38 @@
+[II] Baroque Punk / Inquisitor | Heart: 3
+Caster: II: Divine (Holy, Banishing)
+Signature: Looks(Imposing) Background(Clerical) Drive(Duty) Weapon(Heavy) Armour(Superior) Kit(Esoteric)
+
+An unyielding enforcer of Papal doctrine who uses iron, fire, and ruthless interrogation to purge heresy and bind unholy spirits in a fractured Renaissance Italy. Crimson habit, iron collar, unblinking stern gaze - they carry the absolute authority of the Holy See and the weight of every soul condemned.
+
+1) Purging Flame & Iron (COMBAT +STR)
+When you strike a heretic or demon with your fire-imbued weapon, roll+STR.
+ WIN: Deal Harm 3. The target is ignited or stunned by holy force. Choose one: shatter their armour, drive them back two spaces, or protect an adjacent ally from harm.
+ HIT: Deal Harm 2. Your righteous fury overextends - choose one: take Harm 1 from a counter-blow, your weapon wedges in their armour, or holy embers scorch your hands (Harm 1).
+ MISS: The unholy resistance turns your blow aside. The target deals you Harm 2 and gains the initiative.
+
+2) Expose the Sin (SOCIAL +WIS)
+When you interrogate a suspect with unblinking stare and iron tools, roll+WIS.
+ WIN: They crumble under your gaze. Ask two questions from this list; the GM answers truthfully: What heresy or forbidden secret do they hide? Who is their master in this city? What fear will make them confess publicly? You gain a Clue about their network.
+ HIT: Ask one question. However, they name an innocent person as accomplice or demand formal trial before answering fully.
+ MISS: They lie convincingly or turn your questions back on you. The GM reveals what they actually know that you do not.
+
+3) Sense the Unholy (EXPLORATION +INT)
+When you sweep a room, relic, or person for occult corruption, roll+INT.
+ WIN: You pinpoint the exact location and nature of the unholy presence. Gain two Clues about its weakness and origin. An ally may strike first when attacking it next.
+ HIT: You feel the presence but choose one: the entity senses you back, the taint causes severe nausea (Harm 1), or you misjudge its precise boundary.
+ MISS: The occult corruption overpowers your senses. A surprise threat emerges that you failed to detect.
+
+4) Rite of Binding & Anathema (MAGIC +CHA)
+When you chant Papal exorcisms and draw holy circles to bind a demon or spirit, roll+CHA.
+ WIN: The entity is paralyzed or banished back to the dark. Gain two Clues about its nature. Spend one to force it to answer truthfully; spend another to seal it inside an iron vessel.
+ HIT: The entity is bound but lashes out - choose one: surrounding stone cracks, you take Harm 1 from mental strain, or the binding holds for only a few minutes.
+ MISS: The exorcism shatters, feeding the spirit's strength. It deals you Harm 2 and gains freedom of movement.
+
+5) Iron Will & Martyr's Zeal (RISK)
+When you withstand physical torture, dark mind-magic, or terrifying demonic apparitions without flinching:
+You stand resolute as a pillar of faith. Grant adjacent allies immunity to fear for the scene. You may act normally despite pain or terror that would break others. However, your body suffers - take Harm 1 from strain, and after the ordeal you must rest or face cumulative fatigue (Harm 2 if pushed further).
+
+6) Writs of Seizure (NARRATIVE)
+When you produce Papal seals to impound property, arrest nobles, or commandeer local garrisons:
+Local authorities obey without question. Choose two: seize forbidden goods or wealth, take suspects into custody without interference, or commandeer a building as an Inquisitorial tribunal. However, they send word to a rival Duke or Cardinal about your actions, creating political friction that will surface later in the campaign.
+

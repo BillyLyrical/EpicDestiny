@@ -1,0 +1,35 @@
+[I] Alchemist | Heart: 3
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Kit(Technical)
+
+A keen-eyed scholar-adventurer who mixes bubbling reagents in glass vials to throw explosive bombs, heal wounded companions, and melt dungeon obstacles. You carry a bandolier of volatile chemicals and a cluttered satchel of tools, always experimenting with new formulas from monster components and rare minerals found deep underground.
+
+1) Explosive Flask (Combat +DEX)
+When you throw a weaponised chemical flask at a target or group of foes, roll+DEX.
+ WIN: You deal Harm 2 to your target and choose one: knock them off-balance, coat the area in choking smoke that blinds nearby enemies, or ignite flammable materials within reach.
+ HIT: You deal Harm 1 to your target but choose one: spend an extra reagent vial, splash minor harm onto an adjacent ally (Harm 1), or alert nearby dungeon patrols with the blast.
+ MISS: The flask shatters prematurely. Take Harm 1 from flying glass and chemicals, and the GM describes what catches fire or dissolves first.
+
+2) Strange Medicine (Recovery)
+When you spend a reagent vial to treat an ally's wound or affliction with curious salves and tonics, they recover one step of Harm or are cured of one poison, disease, or mental malady. Choose one cost: the harsh drugs cause them to babble an unexpected secret aloud, they suffer a dizzying haze that closes off their next action, or you must use two vials instead of one.
+
+3) Analyze Catalyst (Exploration +WIS)
+When you inspect an unknown liquid, magical slime, or alchemical compound, roll+WIS.
+ WIN: The GM tells you what it's made of and what effect it produces. You gain a Clue about how to safely gather or use it.
+ HIT: The GM answers one question - either its composition or its effect - but testing it requires spending a reagent vial or risking direct contact (take Harm 1).
+ MISS: You misidentify the compound and inhale toxic vapours. Take Harm 1 and the substance reacts in an unexpected way that creates a new problem for your party.
+
+4) Mutagenic Strain (Risk +CON)
+When you quaff an unstable mutagen to temporarily alter your body, roll+CON.
+ WIN: You gain one temporary advantage: +1 armour until the end of the scene, deal Harm 2 instead of Harm 1 on your next melee attack, or move through tight spaces as if they were normal corridors.
+ HIT: You gain the advantage but choose one drawback: your vision warps (you cannot see more than a few feet ahead), your body hardens painfully (you cannot cast spells or use fine tools), or you suffer severe nausea (your next action is spent retching).
+ MISS: Your body violently rejects the mutagen. Take Harm 2 and your skin turns an alarming colour that marks you as strange to everyone who sees you for the rest of the day.
+
+5) Volatile Transmutation (Crafting +INT)
+When you use your chemicals to rapidly alter the physical properties of a non-magical substance, roll+INT.
+ WIN: You alter the material cleanly - dissolve iron bars with acid, turn stone brittle enough to crush by hand, or solidify liquid oil into a stable platform.
+ HIT: You alter the substance but choose one: the reaction takes extra time (your next action is spent waiting), it emits blinding smoke that obscures everyone's vision including yours, or it consumes two reagent vials instead of one.
+ MISS: The reaction spirals out of control. Take Harm 1 from a dangerous spill and the substance transforms into something worse than what you started with.
+
+6) Confounding Vapours (Stealth)
+When you shatter a smoke or gas vial to cover your party's retreat or conceal movement, everyone within sight gains cover that blocks line of fire and observation for one round. Choose one cost: the smoke also obscures your party's vision (everyone must describe their next action before acting), an ally becomes separated in the haze and must find their way back, or the gas irritates everyone's eyes (each person takes Harm 1).
+

@@ -1,0 +1,41 @@
+[II] GrimDarkMetal Fantasy / Frenzied Viking | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Devotion) Weapon(Heavy) Armour(Heavy) Mobility(Foot) Kit(Combat)
+
+A thunder-crazed warlord coated in freeze-dried demon blood who channels storm-power and feral rage to butcher through cathedral walls and titan bones. Furred horned helm, braided beard dripping runoff, leather-wrapped iron gauntlets tattooed with lightning runes. Driven by devotion to fallen comrades and the promise of Valhalla glory, this warrior charges where others flee, screaming war cries that rattle iron framing and drawing storm-demons down from the crooked Jenga towers above.
+
+1) Cleave The Ranks (Combat +STR)
+When you swing a massive weapon in a wide arc through tightly packed foes, roll+STR.
+ WIN: Deal Harm 3 to up to three adjacent enemies. You are now in the red fog - your next melee attack this scene deals Harm 4 instead.
+ HIT: Deal Harm 2 to one enemy, but take Harm 1 from a counter-attack or your weapon gets stuck in stone for a moment.
+ MISS: You overextend and fall prone at the feet of your enemies. Take Harm 2.
+
+2) Red Fog Charge (Risk +CON)
+When you sprint blindly through arrows, spell-fire, or hazard sludge to slam into enemy lines, roll+CON.
+ WIN: You crash into the front line like a falling titan, knocking targets prone and dealing Harm 3. Your allies gain an opening - they can act before enemies react.
+ HIT: You reach the enemy line but take Harm 2 from incoming hazards or lose a piece of gear on the way in.
+ MISS: You get caught in the hazard grid before reaching the enemy. Take Harm 3 and you are pinned down.
+
+3) Thunder Howl (Social +CHA)
+When you scream a bass-heavy war cry that rattles iron framing, roll+CHA.
+ WIN: Enemies freeze or retreat - force an enemy group to back away or they attack at a disadvantage this scene. Your allies recover from Harm 1.
+ HIT: The enemy hesitates, but the biggest foe singles you out for direct combat.
+ MISS: Your voice cracks or is swallowed by storm-electricity. Enemies laugh and gain confidence - they act first next round.
+
+4) Tooth And Nail (Recovery +CON)
+When you bite off a piece of your own flesh to force your body to keep fighting, roll+CON.
+ WIN: Recover from Harm 3 and ignore all movement penalties for the rest of the scene. You are now in the red fog - your next melee attack deals Harm 4 instead.
+ HIT: Recover from Harm 2, but take a penalty on your next WIS or INT roll from dazed self-mutilation.
+ MISS: Your body rejects the shock and you collapse into violent vomiting. Take Harm 1 and you are prone.
+
+5) Rune-Scent (Exploration +WIS)
+When you sniff the cold air to track frozen blood, storm demons, or electrical magic, roll+WIS.
+ WIN: You locate the source and spot its primary tactical weakness. Gain a Clue about how to exploit it.
+ HIT: You find the trail, but lose your sense of direction for an hour or drop a piece of gear from ozone disorientation.
+ MISS: You follow the scent directly into a deadly pit of boiling wizard-runoff. Take Harm 2.
+
+6) Cyclone Of Steel (Narrative +DEX)
+When you become a whirlwind of blades and screaming iron carving through an entire unit, roll+DEX.
+ WIN: You completely destroy the barricade or decimate the unit, clearing a massive path for your group. Deal Harm 4 to all enemies in the area.
+ HIT: You tear through the target but take Harm 2 from violent friction or your main weapon snaps from stress.
+ MISS: You spin out of control directly into a fatal hazard or enemy trap. Take Harm 3 and you are at an enemy's mercy.
+

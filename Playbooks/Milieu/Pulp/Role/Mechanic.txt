@@ -1,0 +1,41 @@
+[I] Pulp / Mechanic | Heart: 3
+Signature: Looks(Ragged) Background(Trade) Drive(Survival) Weapon(Heavy) Armour(Light) Mobility(Vehicle) Kit(Technical)
+
+A grease-stained mechanic and demolition expert who fixes roaring engines with a sledgehammer, drives anything with wheels or treads, and can repair anything - or blow it up trying. They believe in percussive maintenance: if something won't work, hit it harder until it does. Their solutions are crude but effective, leaving wreckage in their wake and enemies wondering whether they'll fix the problem or make it worse.
+
+1) Sledgehammer Tune-Up (Combat +STR)
+When you swing a heavy sledgehammer or iron wrench at a foe, armoured turret, or mechanism, roll+STR.
+ WIN: Deal Harm 2 and choose one: disable an enemy weapon or armour piece, knock the target flat, or wedge your tool into them for leverage.
+ HIT: Deal Harm 1 but choose one: your tool gets wedged tight, you expose yourself to a counter-strike, or your hand goes numb (take Harm 1).
+ MISS: Your swing misses or bounces off hardened steel; the target strikes back and deals Harm 2 to you.
+
+2) Percussive Repair (Recovery +INT)
+When you slam a sledgehammer, tighten pipes, or splash oil onto a failing vehicle or broken device under pressure, roll+INT.
+ WIN: You force the machine back to life; it functions normally for the rest of the scene and you gain a Clue about its weak points.
+ HIT: The engine turns over but choose one: it works for only one exchange before stalling, it spews scalding steam (take Harm 1), or it burns double fuel.
+ MISS: Your rough treatment causes a total breakdown; the machine is destroyed and you take Harm 1 from flying debris.
+
+3) Demolition Charge (Exploration +INT)
+When you rig up dynamite, blasting caps, or improvised charges to clear rubble, drop a bridge, or breach a vault door, roll+INT.
+ WIN: The charge detonates cleanly; the barrier is breached without collateral damage and you gain a Clue about what lies beyond.
+ HIT: It blows but choose one: the blast brings down extra ceiling rubble, the noise alerts everyone in the zone, or you must trigger it manually from too close (take Harm 1).
+ MISS: The fuse burns too fast; the blast sends shrapnel toward your cover and deals Harm 2 to you.
+
+4) Hotwire & Haul (Risk +DEX)
+When you hotwire, hijack, or take the controls of an unfamiliar ground vehicle, tank, or engine rig, roll+DEX.
+ WIN: You bring the machine to roaring life instantly; it is ready to move and you know its basic controls.
+ HIT: The engine kicks but choose one: cause an electrical spark (take Harm 1), trip an immediate siren, or start driving with faulty brakes.
+ MISS: You short out the ignition or trigger an anti-tamper trap; the vehicle is disabled and alarms blare across the area.
+
+5) Ramming Speed (Risk +CON)
+When you steer a heavy vehicle straight into an enemy barricade, tank, or gate, roll+CON.
+ WIN: You smash through the obstacle effortlessly, crushing enemy positions under your treads or tyres.
+ HIT: You breach the target but choose one: the steering locks up permanently, a tyre blows out, or you take a jarring jolt (take Harm 1).
+ MISS: The target holds firm while your front axle collapses; you are trapped inside and take Harm 2 from the impact.
+
+6) Loud & Proud Threat (Social +STR)
+When you slam your sledgehammer into a table or light a dynamite fuse while grinning to intimidate thugs or guards, roll+STR.
+ WIN: They realise you are completely crazy; choose two: they step aside, drop their weapons, or reveal what they know.
+ HIT: They back up but choose one: they comply while quietly signalling for backup, or they demand you drop your explosive before they talk.
+ MISS: They call your bluff and open fire before you can react; take Harm 1 from the first volley.
+

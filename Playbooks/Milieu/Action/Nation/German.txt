@@ -1,0 +1,38 @@
+[II] Action / German | Heart: 2
+Signature: Looks(Polished) Background(Military) Drive(Duty) Weapon(Light) Armour(Standard) Kit(Technical)
+
+You are a master of systems—mechanical, tactical, and bureaucratic. Your engineering is flawless; your conscience is negotiable. You do not make mistakes; you make adjustments. Immaculate in appearance, deadpan in delivery, you view every problem as an equation to be solved with minimal waste and maximum efficiency. People are assets or liabilities, emotions are variables to be controlled, and the mission always comes first—no matter what it costs. Your precision is legendary, but your moral flexibility unsettles even those who depend on you.
+
+1) Systems Analysis (Exploration +INT)
+When you study a location, security system, or enemy formation to identify its weaknesses, roll+INT.
+ WIN: You understand the system completely. Gain 2 Clues about how it operates and where it fails.
+ HIT: You grasp most of it but miss one variable—a guard rotation, backup power, structural flaw. Gain 1 Clue; the GM names what you overlooked.
+ MISS: Your analysis is wrong or outdated. The system has changed since your last assessment. Take Harm 1 from exposure while re-evaluating.
+
+2) Surgical Precision (Combat +DEX)
+When you take a single, perfectly calculated shot—minimal collateral, maximum effect—roll+DEX.
+ WIN: Flawless execution. Choose 2: it is silent, clean, eliminates the target, leaves no evidence, or wounds rather than kills.
+ HIT: The shot lands but with a variable—you are spotted, only wound them, or leave a trace. Choose 1 from above.
+ MISS: Your calculation was off by millimetres. You miss entirely or hit something you should not have. Take Harm 2 as your position collapses.
+
+3) "Ja, Das Ist Gut" (Social +CHA)
+When you deliver a perfectly deadpan assessment—a compliment, criticism, or observation—that lands with devastating precision, roll+CHA.
+ WIN: Your words are surgical. Choose 2: they are intimidated, impressed, reveal information, or too confused to act.
+ HIT: Your words land but are not quite right—they are offended or will remember it later. Choose 1 from above.
+ MISS: Your directness backfires; they take it as a threat. They draw their weapon or call for backup immediately.
+
+4) Process of Elimination (Combat +STR)
+When you systematically clear a space—room by room, target by target—with mechanical efficiency, roll+STR.
+ WIN: You clear the area completely. Choose 2: no casualties except hostiles, no collateral damage, no time wasted, or you secure a resource.
+ HIT: You clear most of it but there is a variable—a survivor, witness, or missed threat. Choose 1 from above.
+ MISS: Your process has a flaw—a trap triggers, ambush forms, or structure fails. Take Harm 3 and the GM describes how your system broke down.
+
+5) Engineering Solution (Crafting +INT)
+When you solve a problem with technical ingenuity—building a device, rewiring a system, or creating an improvised tool—roll+INT.
+ WIN: Your solution is elegant and permanent. Gain 2 Clues about how to use it effectively.
+ HIT: It works but is temporary or requires maintenance. Gain 1 Clue; the GM names its limitation.
+ MISS: Your solution fails catastrophically—it explodes, short-circuits, or creates a worse problem. Take Harm 2 and describe the wreckage.
+
+6) Moral Compromise (Narrative)
+When you make a difficult ethical calculation—sacrificing one to save many, ignoring a cost because it is efficient—you may choose to accept a permanent mark on your conscience in exchange for immediate advantage. Name what you sacrifice and what you gain; the GM cannot dispute the trade if it is logically consistent with your character's values. This choice echoes forward: someone will remember what you did, or you will.
+

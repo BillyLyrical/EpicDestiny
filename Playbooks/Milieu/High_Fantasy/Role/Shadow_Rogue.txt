@@ -1,0 +1,39 @@
+[I] High Fantasy / Shadow Rogue | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Thrill) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+An agile trickster who slips through shadows and strikes precisely where it hurts most. You move quietly, study security layouts before acting, and always watch the exits. Your ambition to be an untouchable phantom is perpetually undermined by mundane reality - a coat catching on an iron sconce, a lockpick snapping inside a tumbler, a guard dog catching your scent while you hide in the shadows.
+
+1) Precision Strike (Combat +DEX)
+When you strike an unaware or distracted foe at a vulnerable spot, roll+DEX.
+ WIN: Deal Harm 2 and slip back into cover unseen.
+ HIT: Deal Harm 1 but your blade sticks briefly or you step into their direct line of sight.
+ MISS: Your strike glances off concealed plate mail; the foe grabs for their weapon.
+
+2) Shadow Meld (Stealth +DEX)
+When you blend into darkness, crowds, or environmental cover to avoid detection, roll+DEX.
+ WIN: You vanish completely from sight and earshot.
+ HIT: You remain hidden but are pinned in place until the threat moves on.
+ MISS: Your coat catches on an iron sconce; nearby guards turn toward the noise.
+
+3) Infiltrator's Eye (Exploration +WIS)
+When you study a lock, trap, or security layout before acting, roll+WIS.
+ WIN: Ask the GM two questions from this list and gain a Clue about the target's routine.
+ HIT: Ask one question but your inspection leaves a faint trace of dust or takes extra time.
+ MISS: You misread the layout; the GM reveals a hidden alarm trigger you overlooked.
+Where is the weakest mechanism? What trap is concealed here? Where is the safest entry point?
+
+4) Dismantle Mechanism (Crafting +INT)
+When you pick a complex lock or disarm a deadly trap under pressure, roll+INT.
+ WIN: You open or disable it cleanly without noise.
+ HIT: It opens but makes an audible metallic click or your tools wear down noticeably.
+ MISS: Your pick snaps inside the tumbler; the mechanism locks permanently and sounds its alarm.
+
+5) Cunning Deception (Social +CHA)
+When you spin a rapid lie, project a false identity, or distract with quick talk, roll+CHA.
+ WIN: They believe you completely or look away long enough for you to act.
+ HIT: They buy it briefly but demand a bribe, papers, or escort you personally.
+ MISS: They see through your lie and sound the alarm immediately.
+
+6) Calculated Escape (Narrative)
+When everything goes wrong in an ambush or locked area, chart an immediate route out for yourself and companions. You must leave heavy gear behind or one ally gets separated during the dash. The GM reveals an unexpected exit that exists in the fiction.
+

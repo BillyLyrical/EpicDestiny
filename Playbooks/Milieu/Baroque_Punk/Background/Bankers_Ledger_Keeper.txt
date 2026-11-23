@@ -1,0 +1,41 @@
+[II] Baroque Punk / Bankers Ledger Keeper | Heart: 2
+Signature: Looks(Polished) Background(Trade) Drive(Ambition) Weapon(Improvised) Armour(Light) Kit(Scholarly)
+
+A sharp-eyed auditor who managed high-interest loans and hidden balances for merchant dynasts. You carry a mental index of exact debts, secret vaults, and lethal financial blackmail amidst a predatory Renaissance world where every transaction is a weapon and every ledger entry can make or break empires. Your ink-stained fingers calculate ruin while your velvet coat conceals the tools of economic warfare.
+
+1) Ledger-Weight Blow (Combat +DEX)
+When you strike a foe using your heavy brass-bound ledger, iron quill, or weighted coin-purse, roll+DEX.
+ WIN: You deal Harm 2 and knock them off-balance; they must step back or fall prone.
+ HIT: You deal Harm 1, but choose one: your ledger suffers wear, you drop a loose promissory note for anyone to read, or you take Harm 1 from their counter-strike.
+ MISS: Your strike misses and your financial notes spill across the floor; the foe seizes one document of their choice.
+
+2) Audit of Secrets (Exploration +INT)
+When you inspect a target's financial records, trade manifests, or vault logs, roll+INT.
+ WIN: You decipher their hidden debts and shady transactions. Ask the GM two questions from this list and gain a Clue for each answer: Where is this target's most valuable asset? Who holds blackmail over them? What secret transaction are they concealing?
+ HIT: Ask one question and gain one Clue.
+ MISS: You misread the ledgers or trigger a hidden alert; the GM reveals a dangerous complication involving a vault-keeper or rival auditor.
+
+3) Foreclosure & Seizure (Social +CHA)
+When you call in an overdue loan or threaten financial ruin to bend a debtor to your will, roll+CHA.
+ WIN: The debtor complies immediately, granting access, surrendering property, or fulfilling a dangerous favour to avoid bankruptcy. You gain leverage over them for future use.
+ HIT: They comply, but choose one: they demand a temporary extension that weakens your position, word of your cutthroat tactics reaches the Guild, or you must spend a Clue to seal the agreement.
+ MISS: The debtor refuses and hires street thugs or assassins to erase the debt permanently; they gain leverage over you instead.
+
+4) Master of Vaults (Crafting +DEX)
+When you attempt to pick, bypass, or crack a mechanical vault lock, secret safe, or iron coin-chest, roll+DEX.
+ WIN: You open the vault quietly without damaging contents or triggering alarms.
+ HIT: You open the lock, but choose one: it takes double time, you snap a pick inside the lock, or you trigger a minor alarm that alerts nearby guards.
+ MISS: A vault trap springs or the lock jams completely; you take Harm 1 and the GM reveals what lies beyond.
+
+5) Blackmail Leverage (Social +INT)
+When you use recorded financial crimes or secret ledgers to coerce an official or noble target, roll+INT.
+ WIN: The target submits completely, acting as your insider, leaking intelligence, or granting passes without question. You gain lasting leverage over them.
+ HIT: They submit but seek counter-play; choose one: you must spend a Clue to maintain pressure, they demand proof you hold the only copy, or an Inquisitor takes notice of your dealings.
+ MISS: The target decides it is cheaper to have you killed than pay your price; they gain leverage over you and move against you immediately.
+
+6) Frozen Assets (Thematic +WIS)
+When you leverage banking connections to freeze a rival's credit lines or impound their trade ships, roll+WIS.
+ WIN: The target's financial capabilities are paralyzed; their guards desert due to lack of pay and their operations halt. You gain significant leverage over the local economy.
+ HIT: The freeze takes effect but choose one: you must spend two Clues in processing bribes, a rival bank intervenes on their behalf, or your own credit line is scrutinised by auditors.
+ MISS: The banking guild rejects your freeze and penalises your former house; they gain leverage over you and revoke your auditor credentials.
+

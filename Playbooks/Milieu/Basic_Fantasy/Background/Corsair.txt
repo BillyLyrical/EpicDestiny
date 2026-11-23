@@ -1,0 +1,38 @@
+[I] Basic Fantasy / Corsair | Heart: 3
+Signature: Looks(Striking) Background(Trade) Drive(Ambition) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A daring young sailor who thrives on acrobatic stunts, dual-blade finesse, and clever quips while dreaming of commanding their own vessel. Their reckless bravado creates both spectacular successes and embarrassing failures - tapestries rip, hats get insulted, portcullises shut behind them - yet they never lose faith that the next leap will be the one that makes legend.
+
+1) Swashbuckler's Blade (Combat +DEX)
+When you fight with acrobatic flair and rapid swordplay, roll+DEX.
+ WIN: You deal Harm 2 to your target and choose one: disarm them, snatch something small from their belt, or leave yourself unharmed while they stumble back.
+ HIT: You deal Harm 1 but overextend; the GM chooses whether you drop your weapon, expose an ally, or end up in a worse position.
+ MISS: Your flashy swing misses entirely and leaves you open; take Harm 2 from their counterattack.
+
+2) Escape with Style (Risk +DEX)
+When you make a daring leap, swing from rigging, or slip out of a tight spot, roll+DEX.
+ WIN: You escape cleanly and leave behind something memorable - a witty remark that echoes, a dropped token for them to find, or an enemy left grasping at empty air.
+ HIT: You get away but choose one: you drop valuable gear, make such a scene everyone now knows what happened, or end up somewhere unexpected.
+ MISS: Your footing slips or the rope snaps; take Harm 2 and the GM places you in a worse spot than before.
+
+3) Sea Dog Navigation (Exploration +WIS)
+When you read charts, navigate coastal waters, or find your way through underground rivers and ruins, roll+WIS.
+ WIN: You plot the perfect course and reach your destination swiftly; describe one useful detail about what lies ahead that no one else would know.
+ HIT: You get there but choose one: rough conditions damage supplies, you lose track of time, or something along the way now knows you're coming.
+ MISS: You misread the waters entirely; run aground, steer into a trap, or lead your party in circles until nightfall.
+
+4) Charm with Wit (Social +CHA)
+When you use quick humor, a flashy smile, or smooth talk to persuade or distract someone, roll+CHA.
+ WIN: They do what you ask and seem genuinely pleased; they may even offer something unprompted - information, hospitality, or their loyalty.
+ HIT: They agree but choose one: they demand a favour in return, ask for proof before acting, or harbour a hidden agenda you don't yet know.
+ MISS: They see right through your charming act and take deep offense; the GM describes how they humiliate or dismiss you publicly.
+
+5) Plunder & Treasure (Exploration +INT)
+When you search a room, chest, fallen foe, or ruin for valuable loot or hidden secrets, roll+INT.
+ WIN: You find something worthwhile - treasure, a useful tool, or a secret clue - without triggering any alarm; describe what it is and its value.
+ HIT: You find something great but choose one: it's bulky to carry, protected by a hidden trap you've now sprung, or someone else is hunting for it too.
+ MISS: You find nothing at all or spring a nasty trap instead; take Harm 1 from the surprise.
+
+6) Take the Helm (Narrative)
+When crisis strikes your crew or party - storm, battle, collapse - you may step forward and take command. Describe how you rally them; for the rest of this scene, everyone acts with renewed purpose and coordination as if they've been training together for years. But all eyes are now on you; if anything goes wrong before the scene ends, it's your fault alone.
+

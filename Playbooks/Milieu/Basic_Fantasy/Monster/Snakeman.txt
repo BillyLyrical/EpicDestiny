@@ -1,0 +1,42 @@
+[II] Basic Fantasy / Snakeman | Heart: 3
+Caster: II (Eldritch: Curse; Illusion: Glamour)
+Signature: Looks(Exotic) Background(Academic) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+An ancient, cold-blooded serpent-kin who bends forgotten magic, deadly toxins, and hypnotic influence to conquer the dungeon. Forked tongue flickers as you read the air for danger; iridescent scales glint beneath a hooded silk cloak. You move with deliberate patience, striking only when prey is certain - or when your venom has already begun its work.
+
+1) Venom Strike (COMBAT +DEX)
+When you strike an opponent with a poison-coated blade or needle-dart, roll+DEX.
+ WIN: Deal Harm 2 and inject debilitating venom - target suffers -1 to all physical actions until the end of the scene.
+ HIT: Deal Harm 1; choose one: your venom vial breaks (no further strikes this scene), or the target lands a glancing counter-attack for Harm 1.
+ MISS: Your strike skitters off heavy armour, wasting the venom. The target seizes the opening and deals you Harm 2.
+
+2) Thermal Sight (EXPLORATION +WIS)
+When you focus your pit-organs to scan a pitch-black room or obscured corridor for warm-blooded prey, roll+WIS.
+ WIN: You pinpoint every living, warm-blooded creature within thirty feet, noting their exact location and health state. Gain one Clue about the strongest threat present.
+ HIT: You detect warm bodies, but choose one: cold-blooded threats or constructs remain invisible to you, or your pit-organs reveal your position to sharp-eyed foes.
+ MISS: A surge of environmental heat - torchfire, steam, a lava vein - blinds your thermal sense momentarily and leads your party directly into the scorching hazard for Harm 1 each.
+
+3) Mesmerising Sway (SOCIAL +CHA)
+When you hold eye contact with a creature and sway in rhythmic cadence to fascinate their mind, roll+CHA.
+ WIN: The target is mesmerised and immobilised until they take damage or the scene ends. Gain one Clue about what drives them.
+ HIT: The target is dazed and hesitates for a moment; choose one: an ally of the target snaps them out of it, or you must hold still and can take no other action this turn.
+ MISS: The target turns their gaze away, feeling the intrusion - they become instantly hostile and deal you Harm 1 with a swift strike.
+
+4) Eldritch Whispers (MAGIC +INT)
+When you consult forgotten serpent-god lore or decipher ancient eldritch runes, roll+INT.
+ WIN: The GM reveals a hidden truth, secret weakness, or forgotten purpose behind the object or location. Gain one Clue to exploit it.
+ HIT: You glean useful lore; choose one: the knowledge disturbs your mind (-1 forward on your next WIS roll), or reading it triggers a minor ward or alarm that draws attention.
+ MISS: The eldritch secret twists in your mind, causing a mental backlash - you take Harm 1 and forget what you were trying to learn.
+
+5) Coiling Grip (RISK +STR)
+When you wrap your lithe body or tail around a target to bind and suffocate them in close combat, roll+STR.
+ WIN: You pin the target completely. They cannot move or cast spells until they break free with a successful STR roll against you.
+ HIT: You lock them in a grip; choose one: you are both prone on the floor, vulnerable to others, or you take Harm 1 from their concealed side-arm.
+ MISS: The target slips out of your coils and throws you off-balance - if massive, they crash backward against a stone wall, crushing you beneath their weight for Harm 2.
+
+6) Shed Skin (RECOVERY +CON)
+When you slither into the shadows after a grueling encounter to slough off damaged scales and dead tissue, roll+CON.
+ WIN: Remove one physical debuff or poison condition and recover up to Harm 3 worth of damage. Your new skin gleams fresh.
+ HIT: Recover up to Harm 2 worth of damage, but the process leaves your new skin soft and tender - suffer -1 Armour until your next rest.
+ MISS: The shedding process goes wrong, exposing raw skin to infection or damage - you take Harm 1 and remain vulnerable.
+

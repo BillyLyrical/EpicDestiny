@@ -1,0 +1,35 @@
+[I] GrittyLow Fantasy / Broken Idealist | Heart: 2
+Signature: Looks(Ragged) Background(Outsider) Drive(Revenge) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Survival)
+
+You once believed in something - justice, honour, a cause, a person. That belief died, and part of you died with it. Now you drift through a world that proved you wrong, nursing the wound of what you thought was possible. Your hollow eyes have seen too much; your stained clothes mark you as someone who stopped caring about appearances when they stopped mattering. But beneath the bitterness, something still flickers - not hope exactly, but the memory of it. And sometimes, in the right moment, that dying spark can ignite something in others.
+
+1) Disillusioned Strike (COMBAT +STR)
+When you fight with the bitter fury of someone who has nothing left to lose, roll+STR.
+ WIN: Deal Harm 2 and choose one: break their weapon, knock them back three paces, or leave them open for an ally's attack.
+ HIT: Deal Harm 1 but choose one: you're reckless and exposed, your own weapon takes damage, or you hurt yourself (Harm 1).
+ MISS: Your rage blinds you; the enemy strikes first and deals Harm 2 to you.
+
+2) Bitter Truth (SOCIAL +CHA)
+When you tell someone the ugly truth about their hero, cause, or illusions, roll+CHA.
+ WIN: You shatter their illusion. They lose confidence (-1 on next action) and you gain leverage over them.
+ HIT: They're shaken but resist; choose one: they attack verbally, try to prove you wrong publicly, or fall silent and brood.
+ MISS: They reject your truth and rally others against you; you gain an enemy who takes immediate action.
+
+3) Ghost of the Past (EXPLORATION)
+When you encounter a symbol, situation, or person that echoes your former life, you automatically recognise what it means. Gain one Clue about hidden connections, past betrayals, or what's coming next. If the echo overwhelms you, you're frozen by memory for a moment - the enemy gets the first move.
+
+4) Numb to Pain (RISK +CON)
+When you push through an injury that should slow you down, roll+CON.
+ WIN: You barely feel it; ignore your current Harm for this scene and continue acting normally.
+ HIT: You push through but pay a price; choose one: you're winded and slow, your armour fails (take +1 Harm next time), or you stagger and lose balance.
+ MISS: The pain breaks through; take Harm 2 and you must stop to tend yourself or fall unconscious.
+
+5) Cynical Assessment (SOCIAL +INT)
+When you judge someone's motives with cold clarity, roll+INT.
+ WIN: You see the truth; gain a Clue about what they really want and how to exploit it.
+ HIT: You see one truth but miss another; choose one: they're hiding something deeper, they're more dangerous than they look, or they're more sincere than you expected (and your cynicism offends them).
+ MISS: You misread them entirely; they reveal something unexpected that puts you at a disadvantage.
+
+6) One Last Ideal (THEMATIC)
+When you express the faintest spark of your former belief to change someone's mind, choose one cost: admit you were wrong about everything, give up something precious you've kept from the past, or expose yourself to ridicule by sounding hopeful. Then they must respond honestly - they either join your cause, spare someone, or give you what you need. If they refuse, they reveal why in a way that gives you a Clue about them.
+

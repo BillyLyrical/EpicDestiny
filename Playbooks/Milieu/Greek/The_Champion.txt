@@ -1,0 +1,38 @@
+[II] Greek / The Champion | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+You are the chosen of a god or city, bound by oaths and duty. Your strength is your resolve, and your path is marked by trials and divine favour. You swear sacred vows that shape reality around you, face challenges head-on in public spectacle, call upon patron deities when mortal means fail, shield those under your protection from harm, choose honour over pragmatism at critical moments, and proclaim deeds to earn lasting renown - each success breeding new obligations, rivals, or divine demands.
+
+1) Oath of the Champion (Social +CHA)
+When you swear a sacred oath before gods or people, roll+CHA.
+ WIN: Your patron blesses your vow; pick two - divine favour in one aspect, loyal ally pledges support, reputation for steadfastness spreads.
+ HIT: You gain one boon above, but your oath carries a strict condition or powerful enemy takes note of your commitment.
+ MISS: The gods test you immediately - face a trial or temptation that could break your word before you have proven yourself worthy.
+
+2) Trial by Might (Risk +STR)
+When you face a challenge of strength, skill, or endurance in public view, roll+STR.
+ WIN: You triumph; pick two - earn respect of all present, overcome the challenge completely, gain a Clue about your opponent's weakness.
+ HIT: You succeed but choose one cost - suffer Harm 2, lose a resource, attract a rival who covets your victory.
+ MISS: You are bested publicly and your patron takes note of your weakness; face consequences that test your worthiness.
+
+3) Divine Intervention (Magic +WIS)
+When you call upon your patron god or city for aid in dire need, roll+WIS.
+ WIN: Your patron answers; pick two - supernatural aid manifests, protection from one threat, sign of favour visible to all observers.
+ HIT: Aid comes but your patron demands a service or sacrifice in return that will complicate future choices.
+ MISS: Your plea is ignored or twisted - suffer a setback and your patron's displeasure lingers like a curse upon your efforts.
+
+4) Shield of the People (Combat)
+When defending allies from imminent harm, you may step between them and danger to absorb the blow yourself. You suffer Harm 2 but they are unharmed. If multiple threats strike at once, pick which one to absorb - the others hit their intended targets unless you can reach them first.
+
+5) Path of Honor (Thematic +INT)
+When you choose honour over personal gain or safety in a moment of decision, roll+INT.
+ WIN: Your choice is recognised; pick two - gain respect from witnesses, receive a boon or favour, new ally approaches you with purpose.
+ HIT: Honour is acknowledged but you must pay a price - lose something valuable or make a difficult choice that costs you dearly.
+ MISS: Your honourable choice brings unexpected trouble - face a trial that tests whether your decision was truly wise or merely proud.
+
+6) Herald of Glory (Performance +CHA)
+When you proclaim your deeds or those of companions to gain renown, roll+CHA.
+ WIN: Fame spreads; pick two - gain loyal follower, win favour from powerful figure, inspire crowd to decisive action in your name.
+ HIT: You gain renown but also attract envy or a dangerous rival who resents your acclaim and plots against you.
+ MISS: Your boasting offends someone important - face their displeasure directly and lose credibility with some listeners present.
+

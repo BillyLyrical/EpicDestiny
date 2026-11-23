@@ -1,0 +1,41 @@
+[II] Basic Fantasy / Fiendling | Heart: 3
+Caster: Level I: Eldritch (Pact)
+Signature: Looks(Striking) Background(Outsider) Drive(Protection) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A misunderstood, sharp-witted outcast burdened with fiendish lineage. They channel hellfire and dark vision to shield their few trusted friends while keeping a hostile world at arm's length. Their infernal heritage grants power but marks them as monstrous; they crave belonging yet push others away through fear and manipulation. Every use of their gift carries the risk of losing control or revealing too much of what lies beneath.
+
+1) Hellish Rebuke (COMBAT +INT)
+When you take damage from an enemy in close combat and lash back with a burst of hellfire, roll+INT.
+ WIN: The attacker takes Harm 2 and is frightened of you; they hesitate before striking again.
+ HIT: The attacker takes Harm 1 but choose one: the flames flare out of control singeing nearby allies (Harm 1 to them), or your position is exposed to archers and ranged attackers.
+ MISS: Your hellfire fizzles, leaving you enraged and open; the attacker strikes you for Harm 2.
+
+2) Eyes of the Abyss (EXPLORATION +WIS)
+When you invoke your fiendish heritage to see through pitch-black darkness or magical shadow, roll+WIS.
+ WIN: You see perfectly in total darkness and spot all hidden threats clearly; gain a Clue about what lurks nearby.
+ HIT: You see through the darkness but choose one: sinister whispers distract you (lose your next action), your allies remain completely blinded, or the shadow magic draws an unwanted entity's attention to you.
+ MISS: The abyssal darkness overwhelms your mind; take Harm 1 and become Confused until someone snaps you out of it.
+
+3) Devil's Advocate (SOCIAL +CHA)
+When you manipulate someone by appealing directly to their hidden vices, fears, or secret desires, roll+CHA.
+ WIN: They fall for your proposition completely, doing what you want without seeing the trap; gain a Clue about their deepest weakness.
+ HIT: They agree but choose one: they demand something steep in return, they figure out your trick later and hold it against you, or your fiendish nature becomes painfully obvious to onlookers.
+ MISS: They take offense at your manipulation and turn openly hostile, drawing their weapon or calling for backup immediately.
+
+4) Outcast Guile (RISK +DEX)
+When you defy danger using clever tricks, stealth, or pure outcast cunning rather than brute force, roll+DEX.
+ WIN: You bypass the threat cleanly and look effortlessly cool doing it; gain a Clue about how to exploit similar threats later.
+ HIT: You avoid the worst of the danger but choose one: you leave behind an important tool, you make a loud mess that draws attention, or you end up in an awkward spot with no easy exit.
+ MISS: Your cunning plan falls apart completely; take Harm 1 and the threat closes in on you.
+
+5) Infernal Spark (THEMATIC)
+When you need to unleash your full infernal power in a moment of crisis, you can burn yourself out. Choose one benefit and one cost.
+Benefits: Deal Harm 3 to all enemies within arm's reach; see through any illusion or glamour for the rest of the scene; compel one person to tell the absolute truth regardless of magic or fear.
+Costs: Take Harm 2 from your own hellfire; your horns grow larger and more twisted, making you look more monstrous (allies must roll+WIS to not be frightened); you forget a precious memory about someone you care about.
+
+6) Dark Bargain (NARRATIVE +WIS)
+When you forge a quick, high-stakes pact or trade with a monster, cultist, or mysterious entity, roll+WIS.
+ WIN: You get exactly what you need and control the terms of the bargain cleanly; gain a Clue about the entity's true nature.
+ HIT: You get what you want but choose one: the entity demands a steep price later, the deal comes with a hidden curse that manifests soon, or an ally pays part of the cost without knowing it.
+ MISS: The bargain fails completely; the entity takes what you offered and gives nothing in return, then vanishes leaving you worse off than before.
+

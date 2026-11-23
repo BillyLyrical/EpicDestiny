@@ -1,0 +1,38 @@
+[I] Metaphysical / Virgo | Heart: 2
+Signature: Looks(Polished) Background(Outsider,Trade,Rural) Drive(Curiosity) Weapon(Improvised,Light) Armour(None) Mobility(Foot) Kit(Survival)
+
+A meticulous analyst who sees every flaw and fixes what others overlook. You wield precision as both gift and burden, examining the world with a sharp gaze that misses nothing but sometimes delays action until it is too late. Your criticism wounds even those you help, yet your healing hands and exacting standards earn deep trust from those who survive your judgement.
+
+1) Analyst (Exploration +INT)
+When you use logic and reason to solve a problem or mystery, roll+INT.
+ WIN: You find the correct solution. The GM tells you what works and why.
+ HIT: You find a workable solution but it reveals an uncomfortable truth about the situation.
+ MISS: Your analysis is flawed in a way that matters. The GM tells you how your reasoning went wrong and what threat you missed.
+
+2) Healer (Recovery +WIS)
+When you tend to someone's wounds or ailments, roll+WIS.
+ WIN: You heal them completely. They recover all their Heart and lose any lingering debilities.
+ HIT: You stabilise them but the treatment has a cost. Choose one: they take Harm 1 from the procedure, you exhaust yourself (take Harm 1), or something about their condition troubles you.
+ MISS: Your treatment makes things worse. The patient takes Harm 2 and gains a new complication the GM describes.
+
+3) Critical Eye (Social +CHA)
+When you point out someone's flaws, mistakes, or hidden weaknesses, roll+CHA.
+ WIN: You expose their flaw clearly. Choose two: they become demoralised, you gain leverage over them, no one else is offended, you learn something new about them.
+ HIT: You expose the flaw but choose one: they become hostile toward you, someone else takes offence, or you reveal your own vulnerability in doing so.
+ MISS: Your criticism backfires. They turn it against you, exposing a real weakness in your character or methods that others now notice.
+
+4) Eye for Detail (Thematic)
+When you examine something or someone before acting, ask the GM one question about it for free. You can only use this once per target or object. The answer must be true and relevant to what you are doing.
+
+5) Perfectionist's Work (Risk +CON)
+When you dedicate yourself to a task requiring time, effort, and precision, roll+CON.
+ WIN: You complete it flawlessly. Choose one: it exceeds expectations in a way that impresses everyone, or you finish with enough surplus skill to help someone else immediately.
+ HIT: You complete it but your perfectionism exacts a price. Choose one: you take longer than expected and miss something important happening nearby, you exhaust yourself (take Harm 1), or you attract unwanted attention from someone who notices your work.
+ MISS: Your pursuit of perfection paralyses you. The task remains unfinished and the GM tells you what opportunity was lost because of your delay.
+
+6) Prepared Mind (Exploration +WIS)
+When you plan ahead or prepare for something important, roll+WIS.
+ WIN: You anticipate what will happen. The GM tells you two things that will go wrong and how to counter them.
+ HIT: You anticipate one thing that will go wrong and know how to handle it, but the GM tells you about a second surprise you did not foresee.
+ MISS: Your preparation misses a critical detail. The GM tells you what you overlooked and how it will complicate matters when things begin.
+

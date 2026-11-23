@@ -1,0 +1,42 @@
+[II] GrittyLow Fantasy / Hedge Witch | Heart: 2
+Caster: Level I (Primal)
+Signature: Looks(Ragged, Eccentric) Background(Rural, Outsider) Drive(Survival, Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric, Medical)
+
+A practitioner of subtle folk magic who walks the threshold between healer and hexer. You work through herbs, whispers, bones, and a personal talisman that grows heavier with every working you channel through it - until it must be cleansed or destroyed before it cracks and spills its accumulated power uncontrolled. Villagers come to you when priests fail; you cure what should be cured and curse what should be punished, always hiding your true nature from those who would call you witch and burn you for it.
+
+1) Mending (Recovery +WIS)
+When you lay hands on a wound and channel folk craft to heal it, roll+WIS.
+ WIN: The wound closes cleanly. Choose 1: no scar remains, the patient feels renewed strength, or you learn what caused the injury.
+ HIT: The wound heals but choose 1: a strange mark appears where the injury was, the patient falls into deep sleep for hours, or your talisman grows heavy with absorbed pain.
+ MISS: The healing twists. The wound closes over something still inside - Harm 2 to the patient from infection or foreign matter.
+
+2) Hex (Magic +CHA)
+When you whisper a curse onto someone through words, touch, or an object they carry, roll+CHA.
+ WIN: The curse takes hold. Choose 1: their hands shake uncontrollably, they cannot sleep for three nights, fear of fire grips them, or they know exactly who cursed them.
+ HIT: The curse latches but choose 1: it is weaker than intended, it fades by dawn, or it strikes something close to the target instead - a horse, a pet, a companion.
+ MISS: The curse rebounds onto you. Choose 1: your own hands shake, sleep eludes you for three nights, or fear of fire grips you.
+
+3) Herbwise (Crafting +INT)
+When you prepare a draught, poultice, or powder from gathered herbs and roots, roll+INT.
+ WIN: The preparation works perfectly. Choose 1: it heals Harm 2, it induces deep sleep for hours, it reveals truth to the drinker, or it repels creatures within sight.
+ HIT: It works but choose 1: rare ingredients were needed (mark a Clue about their source), it takes an hour to prepare, or the effect is half as strong as intended.
+ MISS: The preparation is wrong. Whoever consumes it suffers Harm 1 and sees visions of something watching them from the hedge.
+
+4) Read the Bones (Exploration +WIS)
+When you cast bones, read entrails, or study natural signs to divine what comes next, roll+WIS.
+ WIN: The future reveals itself clearly. Choose 1: see a specific threat approaching, know a hidden truth about someone present, identify a traitor among allies, or glimpse one possible outcome of current events.
+ HIT: You see a fragment - choose 1: it is unclear and symbolic (the GM interprets), seeing it costs you Harm 1 from spiritual strain, or your talisman grows heavy with the knowledge.
+ MISS: The bones lie. What you see is real but a trap laid by something that knows you are looking - mark a Clue about this entity.
+
+5) Ward (Magic +INT)
+When you inscribe protective symbols, tie binding knots, or lay circles of salt and bone to guard a place, roll+INT.
+ WIN: The ward holds strong. Choose 1: it repels a specific creature type, it alerts you to any intrusion, it lasts until dawn, or it protects one specific person within its bounds.
+ HIT: The ward holds but choose 1: your talisman grows heavy maintaining it, it only works partially against stronger foes, or it draws attention from whatever it is keeping out.
+ MISS: The ward fails and something notices your attempt. A creature beyond the hedge now knows where you are - mark a Clue about its approach.
+
+6) Bloodroot Working (Risk +CHA)
+When you perform a powerful curse that costs you blood, self-inflicted wound, or sacrifice of something precious, roll+CHA.
+ WIN: The curse devastates your target. Choose 1: they suffer Harm 3, a lasting affliction clings to them until cleansed, they cannot rest until the curse is broken, or you learn their deepest fear.
+ HIT: The curse works but costs you - choose 1: you take Harm 2 from the working, your talisman cracks and must be replaced, or the curse is less potent than intended.
+ MISS: The magic turns on you. You take the curse effect instead of your target - Harm 3 to yourself plus one lasting affliction until cleansed by another.
+

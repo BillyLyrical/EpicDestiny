@@ -1,0 +1,42 @@
+[II] Coven-Born | Heart: 2
+Caster: Level I: Primal (Flora)
+Signature: Looks(Ragged) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The child of a burned herbalist who hid in oak roots during an Inquisitorial purge, you wield wild pagan nature-craft and herbalism to veil your chosen family from Church scouts. Your hands are stained with root juice and ash; your forehead bears the smudge of sacred smoke. You carry your mother's seed-pouch like a second heart. Fire terrifies you - it always will - but you face it anyway because someone must stand between the torches and those you love.
+
+1) Veiled Grove (Exploration +WIS)
+When your party takes shelter in nature, rural groves, or overgrown ruins, roll+WIS.
+ WIN: Your camp vanishes into roots, fog, and foliage. Church scouts pass within arm's reach without noticing. You gain a Clue about the nearest pursuer's route.
+ HIT: The camp hides from sight, but damp earth and wild rosemary scent linger. A tracker could follow this trail by morning - you must move before dawn or burn the herbs to mask it.
+ MISS: An open flame betrays your position. Church scouts spot the smoke and close in; they reach your camp's edge within minutes, torches raised.
+
+2) Crow-Swarm Distraction (Combat +DEX)
+When you call upon local crows or ravens to blind, harass, or disorient a group of guards, roll+DEX.
+ WIN: A flurry of black wings descends on the target. They're blinded by feathers and caws, stumbling back as your allies press past them unimpeded.
+ HIT: The crows harass the enemy effectively, but their chaotic flight spooks nearby horses or draws additional sentries from the barracks toward the commotion.
+ MISS: Open flame makes the flock panic; they scatter in every direction except at the target, leaving you standing exposed as the guards recover and advance on you.
+
+3) Folk Herbalism (Crafting +INT)
+When you forage for weeds, roots, and bark to brew a remedy or poultice, roll+INT.
+ WIN: You brew a potent remedy. Choose one: cure a target's poison or disease, bind their wounds to reduce Harm by 2, or brew a draught granting immunity to environmental cold or heat until dusk.
+ HIT: The remedy works, but preparing it requires burning rare herbs you've carried for weeks, or forces your party to stay stationary for an hour while the poultice sets.
+ MISS: You misidentify a toxic root. The draught causes nausea and hallucinations in whoever drinks it; they take Harm 1 and see shapes moving at the edges of their vision until they rest.
+
+4) Pyre Shock (Risk +CON)
+When confronted by open fire, burning torches, or Inquisitorial pyres, roll+CON.
+ WIN: You master your lingering childhood terror of burning torches. The grief hardens into unyielding resolve; you clear one mental debuff and stand firm as Church foes advance, buying your allies time to act.
+ HIT: You stand your ground against the flames, but the sight forces a choice: take Harm 1 from smoke inhalation while holding position, or retreat ten paces to steady yourself, leaving your allies exposed.
+ MISS: Flashback trauma locks your limbs. You freeze in place as if time has stopped, staring at the fire while danger closes around you; an ally must grab and drag you clear.
+
+5) Rites of Mourning (Recovery +CHA)
+When you guide your chosen family through an ancient pagan mourning ritual in a quiet grove, roll+CHA.
+ WIN: The collective grief transforms into deep communal resilience. All participating companions clear one debuff and feel steadied for the road ahead; they move with renewed purpose.
+ HIT: The ritual brings genuine solace, but re-opening old wounds leaves you physically exhausted until your next full rest; you move slowly and speak little afterward.
+ MISS: Dark memories swamp the ceremony instead of healing it. The party fills with despair rather than resilience; everyone takes Harm 1 from the weight of unprocessed grief pressing down on them.
+
+6) Coven Heart Sanctuary (Narrative +WIS)
+When you plant a hollow oak sapling or cultivate a permanent overgrown grove for your chosen family, roll+WIS.
+ WIN: You establish an untouchable pagan sanctuary. Choose two: Church scrying and miracles cannot penetrate the perimeter; natural medicinal herbs grow in abundance inside; companions heal all physical Harm after one night's sleep within its bounds.
+ HIT: The sanctuary takes root, but maintaining its magic requires regular offerings of rare seeds or clean soil brought from distant places; neglect it for a month and its protections begin to fade.
+ MISS: Awakening the ancient grove draws the attention of a local Inquisitor-General. Within weeks, Church investigators arrive at the sanctuary's edge with warrants, holy water, and burning torches.
+

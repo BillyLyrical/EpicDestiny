@@ -1,0 +1,42 @@
+[III] Baroque Punk / Il Principe | Heart: 3
+Caster: III: Eldritch (Pact), Illusion (Charm)
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Influence)
+
+You are the heir to a crumbling dynasty who believes in nothing less than absolute power. Perfumed silk conceals your stiletto; your gilded court mask hides the calculating mind that turns allies into pawns and rivals into corpses. You command through authority, strike from shadows, and when mortal means fail you summon infernal patrons bound to your bloodline. Each victory costs something precious - a favour owed, a secret exposed, a soul bartered away.
+
+1) The Prince's Mandate (Social +CHA)
+When you issue a direct command or ultimatum to a noble, courtier, or military officer based on your social authority, roll+CHA.
+ WIN: They obey immediately. You gain leverage over them for future use.
+ HIT: They comply but choose one: demand a political favour in return, harbour resentment that will breed treason, or fulfill the order in a way that creates scandal.
+ MISS: They openly defy you and turn your mandate against you in court.
+
+2) Machiavellian Calculus (Exploration +INT)
+When you study a political court, faction, or intrigue to locate leverage, roll+INT.
+ WIN: You uncover two critical pieces of information such as a hidden debt, illicit romance, or heretical secret. Choose one to exploit immediately with advantage.
+ HIT: You uncover one piece of leverage, but learning it requires exposing your own agents or paying a steep bribe.
+ MISS: You read the room completely wrong and fall into a trap set by a rival prince.
+
+3) Blood on Velvet (Stealth +DEX)
+When you strike from behind or send a trusted assassin to quietly eliminate a target, roll+DEX.
+ WIN: The target is slain without alarm. Choose one: leave no trace, or frame a political rival for the deed.
+ HIT: The strike succeeds but choose one: the assassin leaves evidence tying back to your house, the target utters a dying curse, or a bystander witnesses the deed.
+ MISS: The assassination fails, exposing your hand to the Inquisition or ducal authorities.
+
+4) Pact of the Shadow Sovereign (Magic +WIS)
+When you call upon an infernal entity bound to your ancestral lineage for unnatural advantage, roll+WIS.
+ WIN: The entity yields what you seek. Choose two: gain unnatural foresight on a choice, compel an NPC's dark desires, or shield yourself from one curse.
+ HIT: The entity grants your request but choose one: it demands a sacrifice of fresh blood or heirloom coin, your body bears a subtle dark mark for the day, or an ally suffers an eerie misfortune.
+ MISS: The dark entity claims its due immediately and alters the bargain to your detriment.
+
+5) Divide and Conquer (Narrative +INT)
+When you sow discord or spread tailored rumours to pit two factions against each other, roll+INT.
+ WIN: The two groups turn their aggression entirely on each other, leaving you free to exploit the chaos. Choose one faction to gain advantage against in your next move.
+ HIT: They fall into conflict but choose one: the violence spills over and harms your interests, one faction discovers your manipulation, or a third party profits more than you do.
+ MISS: The factions realise you played them both and unite against you.
+
+6) Gilded Hubris (Risk +CON)
+When you endure a public humiliation, physical duel, or poison attempt without showing weakness, roll+CON.
+ WIN: You turn the ordeal into a triumph of charisma. Observers gain confidence in your rule; allies act with renewed boldness from your unflinching presence.
+ HIT: You weather the blow but choose one: physical damage lingers and slows you on your next action, your pride takes a hidden wound that a rival notices, or a follower loses faith in your invincibility.
+ MISS: Your composure snaps publicly. You lose all accumulated leverage and face immediate disgrace.
+

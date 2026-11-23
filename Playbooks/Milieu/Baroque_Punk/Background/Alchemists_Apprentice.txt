@@ -1,0 +1,42 @@
+[I] Baroque Punk / Alchemist's Apprentice | Heart: 2
+Caster: Level I: Arcane (Transmutation)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Kit(Technical)
+
+A twitchy lab assistant scarred by acid burns and quicksilver fumes, carrying a satchel of volatile brews through a superstitious world. They see chemistry where others see sorcery, mixing reagents with restless hands while calculating proportions in their head. Their ambition is the Great Work - true transmutation - but for now they survive on small experiments, dangerous shortcuts, and the constant risk that something will ignite, corrode, or explode at the worst possible moment.
+
+1) Vitriol And Vapor Throw (COMBAT +DEX)
+When you sling a volatile flask of acid, Greek fire, or choking fumes at a target, roll+DEX.
+ WIN: The flask bursts on impact for Harm 2. The blast melts light armour or blinds the target; your allies gain clear line of sight to strike them next.
+ HIT: Deal Harm 1 and choose one: splashback singes you for Harm 1, lingering vapor obscures your own vision until you move away, or the flask shatters harmlessly against heavy plate.
+ MISS: The flask drops at your feet and detonates prematurely. You take Harm 2 and nearby allies must dodge or suffer Harm 1 from flying glass and acid.
+
+2) Laboratory Analysis (KNOWLEDGE +INT)
+When you inspect unknown liquids, mineral deposits, poisons, or alchemical residue, roll+INT.
+ WIN: You identify the exact compound, its properties, and its counter-agent. Ask the GM two questions: What reactive hazard does this present? What common ingredient will neutralise it? How can I harvest or repurpose this material?
+ HIT: Ask one question from the list above.
+ MISS: You misidentify the substance or trigger a violent reaction. The GM reveals a dangerous complication and you gain a Clue about what went wrong.
+
+3) Quick Transmutation (CRAFTING +WIS)
+When you combine raw reagents using your lab scales to craft a specialised alchemical brew, roll+WIS.
+ WIN: You create one flask of potent brew - lock-melting acid, blinding flash-powder, fire-extinguishing foam, or stimulant draught - ready for immediate use.
+ HIT: The brew works but the reaction is unstable; choose one: toxic fumes fill the room (-1 to physical rolls next scene), it takes double time, or you must discard another reagent as sacrifice.
+ MISS: The mixture ignites or corrodes through your tools, destroying all reagents used. You take Harm 1 from burns or inhalation.
+
+4) Quicksilver Reflexes (RISK +CON)
+When you endure toxic fumes, chemical burns, or sudden explosive blasts through years of lab exposure, roll+CON.
+ WIN: Your body's tolerance absorbs the blast completely. You emerge unharmed and gain a Clue about the substance's composition from tasting it on your lips.
+ HIT: You survive but choose one: take Harm 1 from acid burns, your goggles shatter requiring replacement, or you suffer violent coughing that gives away your position.
+ MISS: The chemical exposure overpowers your system. You take Harm 2 and are incapacitated until an ally administers aid or you purge the toxin through vomiting.
+
+5) Solvent Of Disintegration (UTILITY +INT)
+When you apply concentrated universal solvent to dissolve iron bars, heavy locks, or stone hinges, roll+INT.
+ WIN: The solvent eats through the target within seconds, creating silent entry or breaking the barrier completely without alerting anyone nearby.
+ HIT: The solvent works but choose one: it produces a loud chemical hiss that alerts guards within earshot, corrosive fumes fill the corridor forcing everyone to hold their breath, or you must spend an extra flask to finish the job.
+ MISS: The acid eats through your container first or fails to affect reinforced material. You waste the solvent and take Harm 1 from splashes.
+
+6) Flash-Powder Panic (SOCIAL +CHA)
+When you trigger a sudden deafening chemical explosion or dazzling spark-shower to intimidate or distract a crowd, roll+CHA.
+ WIN: Onlookers and hostile guards panic, scattering in terror or falling back in confusion. You gain clear passage or your allies can strike the disoriented targets.
+ HIT: The crowd scatters but choose one: city guards call for immediate reinforcements, an unintended structure catches fire drawing attention elsewhere, or you must spend another flask to maintain control of the situation.
+ MISS: The flash powder duds or explodes prematurely in your face. You take Harm 1 and are dazed while others recover their composure first.
+

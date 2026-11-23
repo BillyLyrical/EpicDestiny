@@ -1,0 +1,41 @@
+[III] Basic Fantasy / Warlord | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Superior) Mobility(Ridden) Kit(Influence)
+
+A veteran mercenary commander who leads a disciplined free company from a fortified encampment, contracting troops to crown and baron alike while managing siege engines, baggage trains, and the brutal arithmetic of war. Battle-scarred and stern-eyed, you trade in iron discipline and campaign gold rather than heroic honour - though your pike walls have saved more kingdoms than any knight's charge.
+
+1) Iron Discipline (COMBAT +CON)
+When you lock your mercenary pikemen into an unyielding defensive formation against an incoming attack, roll+CON.
+ WIN: Your pike wall absorbs the impact; attackers suffer Harm 3 and your lines hold firm.
+ HIT: You hold the line but choose one: pike shafts splinter under pressure, your flank is exposed to ranged fire, or your men take Harm 1.
+ MISS: The enemy breaks through the pike line, scattering your infantry; they advance on your position with momentum.
+
+2) Contract & Retainer (SOCIAL +CHA)
+When you negotiate campaign retainers and military contracts with warring barons, kings, or city states, roll+CHA.
+ WIN: You secure top coin and full supply rights; the employer provides a Clue about their true strategic aims.
+ HIT: You seal the contract but choose one: the employer insists on a dangerous secondary clause, local lords resent your presence, or payment is tied to an immediate siege victory.
+ MISS: The employer reneges on payment and hires a rival mercenary unit to target you; they gain leverage over your company.
+
+3) Siege Engineering (CRAFTING +INT)
+When you spend gold and labour at your encampment to construct siege engines, sap trenches, or field fortifications, roll+INT.
+ WIN: The works are built flawlessly; enemy fortifications are now vulnerable to your assault.
+ HIT: Construction completes but choose one: it requires rare timber from monster-infested woods, a siege engine develops a structural flaw, or costs run over budget.
+ MISS: A siege engine collapses during testing or an enemy sortie destroys the works; you lose materials and time.
+
+4) Supply & Triage (RECOVERY +WIS)
+When you order your baggage trains and camp followers to supply the company and tend to wounded troops, roll+WIS.
+ WIN: Supplies arrive in full; all PCs resting in the encampment recover to full Heart.
+ HIT: Supplies reach camp but choose one: food rations are stale, supply wagons are harassed by wilderness beasts, or camp fever spreads among followers.
+ MISS: Enemy scouts raid and burn your baggage train; your company suffers Harm 1 from exposure and hunger.
+
+5) Swift Sortie (RISK +DEX)
+When you lead a fast-moving detachment out of your encampment to strike enemy siege lines or ambush supply columns, roll+DEX.
+ WIN: You hit the enemy unawares, destroy their objectives, and slip back into your fortress cleanly.
+ HIT: The raid succeeds but choose one: your retreat is cut off and you must fight through, your detachment leaves valuable gear behind, or your crossbow batteries draw heavy retaliation.
+ MISS: Your detachment falls into a counter-ambush; they suffer Harm 2 and lose their equipment.
+
+6) Grand Bombardment (COMBAT +STR)
+When you command your siege batteries to rain catapult stones and incendiary fire onto an enemy keep or army, roll+STR.
+ WIN: The barrage breaches enemy walls or annihilates their frontline, routing the defenders completely.
+ HIT: The bombardment causes severe damage but choose one: siege engines overheat and jam, friendly units take Harm 1 from collateral shock, or you exhaust your heavy ammunition reserves.
+ MISS: The bombardment misfires into your own lines or enemy counter-battery fire destroys your catapults; your troops suffer Harm 2.
+

@@ -1,0 +1,41 @@
+[I] Blowhard / Satanist | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Exotic) Armour(Light) Kit(Esoteric)
+
+A self-important ritualist who mistakes verbosity for power and spectacle for substance, turning every situation into a stage for their grandiose inadequacy. Their elaborate failures become art forms that draw attention, create complications, and somehow still advance their schemes through sheer theatrical persistence.
+
+1) Grandiose Proclamation (Performance +CHA)
+When you deliver an overly dramatic speech to assert dominance or rally a crowd, roll+CHA.
+ WIN: Your words command attention. Choose one: they answer one question truthfully; they hesitate while you act; you learn their true intention.
+ HIT: They listen but choose one: misinterpret your intent dangerously; you reveal a key detail of your plans; an ally openly questions your competence.
+ MISS: Everyone realises you are full of hot air. You take Harm 1 from the collective mockery and they gain confidence to act against you.
+
+2) Dramatic Flourish (Performance +DEX)
+When you add unnecessary theatrics to a simple action or combat move, roll+DEX.
+ WIN: Your performance distracts them. Choose one: an enemy misses their attack; you slip past unnoticed while they stare; you seize the object before anyone reacts.
+ HIT: You draw attention but choose one: from elsewhere in the area; you waste time that could have been used practically; an ally is visibly embarrassed by your antics.
+ MISS: Your theatrics backfire comically. You take Harm 1 and make a fool of yourself while they prepare to strike.
+
+3) Ritual of Inconvenience (Thematic +INT)
+When you perform an elaborate ritual to achieve a simple goal, roll+INT.
+ WIN: It works perfectly but takes three times as long with absurd components. You gain a Clue about the situation and your party has time to prepare.
+ HIT: It works but choose one: candles ignite spontaneously nearby; strange whispers fill the room for everyone to hear; it consumes a rare item you did not expect to need.
+ MISS: The ritual fails spectacularly, summoning something small and irritating that now follows your party. You take Harm 1 from the backlash.
+
+4) Edgy Monologue (Social +CHA)
+When you deliver a long-winded monologue to intimidate or unsettle someone during confrontation, roll+CHA.
+ WIN: They hesitate, stunned by your performance. Choose one: they reveal their weakness; they back down temporarily; you learn what truly frightens them.
+ HIT: They become annoyed and choose one: gain momentum of their own; you reveal too much about your weaknesses; an ally loses patience and acts without you.
+ MISS: They laugh or tune you out entirely. Your monologue bores everyone and they grow more hostile, preparing to end the conversation violently.
+
+5) Overcomplicated Scheme (Narrative +WIS)
+When you devise an unnecessarily complex plan involving multiple steps and dramatic contingencies, roll+WIS.
+ WIN: The plan holds together. You gain two Clues about potential failures before they happen and your party knows how to adapt.
+ HIT: Choose one: it relies too heavily on unreliable NPCs or luck; it takes far longer than necessary and changes the situation; it solves your problem while creating a new one of equal weight.
+ MISS: Your plan collapses under its own weight. You are left scrambling to fix the fallout alone while your allies are now trapped in your mess.
+
+6) Pedantic Lecture (Narrative +CON)
+When you correct someone or explain something in excruciating detail to assert intellectual dominance, roll+CON.
+ WIN: Your knowledge grants you leverage. Choose two: learn one hidden truth about the situation; force your target to reconsider their stance temporarily; gain a Clue about their plans.
+ HIT: Choose one: your explanation is technically correct but irrelevant or unhelpful; you alienate your audience and they actively oppose you going forward; you reveal too much about your own ignorance in a different area.
+ MISS: You bore everyone into silence. Your lecture achieves nothing but annoyance and wastes precious time while the situation deteriorates around you.
+

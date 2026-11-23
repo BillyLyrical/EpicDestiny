@@ -1,0 +1,39 @@
+[II] Baroque Punk / Solomonic Demonologist | Heart: 3
+Caster: III: Eldritch (Pact), Abjuration
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Exotic) Armour(Heavy) Kit(Technical, Esoteric)
+
+A brilliant, cold-calculating natural philosopher who traps, dissects, and harnesses abyssal entities using intricate brass clockwork, lead pentacles, and cold mathematical logic. You treat demons not as spiritual beings but as mechanical engines waiting to be understood, captured, and put to work. Your apparatus hums with trapped infernal energy, and your journals fill with the true names and weaknesses of creatures that predate humanity itself.
+
+1) Solomonic Geometry (Exploration +INT)
+When you draw a precise mathematical seal or inspect a binding diagram, roll+INT.
+ WIN: The geometry is flawless. Choose 2: gain leverage over the target entity's true name, identify its tier and weaknesses, or spot the structural flaw in a magical barrier.
+ HIT: Functional but imperfect - choose 1 from above, but drawing it requires extra time or expensive powdered metals that you must scavenge.
+ MISS: A geometric error breaches the seal, venting volatile abyssal fumes that harm everyone nearby (Harm 1) and attract unwanted attention.
+
+2) Brass Triangle Binding (Magic +DEX)
+When you snap a brass-and-lead trap shut to capture a lesser demon or spirit, roll+DEX.
+ WIN: You siphon the entity completely into your containment box. It joins your collection, ready for dissection or release.
+ HIT: You trap the entity, but its violent thrashing strains your apparatus - gain the entity but take Harm 1 from electrical burns or damage one of your tools.
+ MISS: The entity breaks free, shattering your apparatus and lashing out at you (Harm 2) while escaping into the shadows.
+
+3) Abyssal Dissection (Crafting +WIS)
+When you study or dissect a captured demon to extract its physical and occult properties, roll+WIS.
+ WIN: You harvest rare materials and insights. Choose 2: brew an acid that bypasses supernatural defences, forge a temporary warding talisman, or learn a secret weakness of its true lord.
+ HIT: You extract useful material, but the corpse releases corrupting rot - choose 1: take Harm 1 from toxic fumes until you rest, or destroy one of your tools.
+ MISS: The corpse dissolves into acidic miasma that clings to you (Harm 2) and triggers an infernal death-curse that follows you for days.
+
+4) Cold Logic & Iron (Social +CHA)
+When you negotiate with a trapped demon or fearful religious authority using cold scientific detachment, roll+CHA.
+ WIN: You dominate the interaction through sheer intellectual authority. Choose 1: force an entity to reveal a secret without offering a pact, or convince an Inquisitor that your work is sacred natural philosophy rather than heresy.
+ HIT: You hold the upper hand, but they see your arrogance - the entity makes a subtle vow of revenge, or the cleric demands a steep bribe for their silence.
+ MISS: Your cold demeanour fails, provoking violent rage (the demon attacks you for Harm 2) or immediate accusations of heresy that draw Inquisitorial pursuit.
+
+5) Engine of Disruption (Choice/Trade-Off)
+When you have a captured entity in your brass containment apparatus, you may release its stored energy for one of these effects: blast a group of foes with roaring pressure and heat (Harm 3 to all within range), instantly shatter a reinforced gate or wall, or power an architectural ward that protects allies from the next infernal attack. The entity is consumed in the process.
+
+6) Aegis of Cold Lead (Risk +CON)
+When you lock your lead-lined mantle and brace yourself against an incoming magical, elemental, or infernal attack, roll+CON.
+ WIN: You absorb or ground the attack completely, taking no Harm while the hostile magic dissipates into your brass framework.
+ HIT: You ground the worst of the impact (take only Harm 1 instead of the full amount), but the force strains your physical endurance - choose 1: your armour plating buckles (-1 armour until repaired), or you take minor blunt damage (Harm 1).
+ MISS: The magical surge overpowers your lead insulation, striking you with full unmitigated force (take the full Harm) and leaving you stunned.
+

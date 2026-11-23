@@ -1,0 +1,41 @@
+[I] Page of Pentacles | Heart: 2
+Signature: Looks(Ink-stained fingers, spectacles, packed satchel) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Scholarly)
+
+The eager student of material reality approaches the physical world with methodical ambition and wide-eyed wonder. You study how things work through hands-on experimentation, documenting everything in your ever-present notebook. The tension between genuine understanding and the temptation to hoard knowledge or forge expertise defines your path from apprentice to master of practical arts.
+
+1) Flip the Page (Exploration +INT)
+When you consult your notes, references, or accumulated research to find an answer, roll+INT.
+ WIN: You know the answer; choose 2: you find exactly what you need, you discover something extra, you see a connection to another problem.
+ HIT: You find partial information; choose 1: it is incomplete, it is outdated, it is misleading in a subtle way.
+ MISS: Your notes contain a dangerous error that leads you astray at the worst possible moment.
+
+2) Study the Sample (Crafting +WIS)
+When you examine a material, creature, or phenomenon with scientific precision, roll+WIS.
+ WIN: You understand it fully; choose 2: you know its properties, you know its origin, you know its practical use.
+ HIT: You understand it partially; choose 1: you know its composition, you know its age, you know what danger it poses.
+ MISS: What you study reacts to your examination in an unexpected way that injures you (Harm 1).
+
+3) Quiet Note (Stealth +DEX)
+When you observe and document something without being noticed, roll+DEX.
+ WIN: You record everything; choose 2: you remain unseen, you capture critical detail, you discover a hidden pattern in the behaviour.
+ HIT: You are noticed but not threatened; choose 1: someone watches you curiously, you must hide your notes hastily, you are followed at a distance.
+ MISS: Your observation is detected and the subject reacts hostilely to being studied so closely.
+
+4) Practical Curiosity (Social +CHA)
+When you ask questions that reveal hidden knowledge or test someone's expertise, roll+CHA.
+ WIN: They share freely; choose 2: they reveal a secret, they teach you something genuinely useful, they trust you with more information later.
+ HIT: They share reluctantly; choose 1: they demand something in return, they suspect your motives, they hold back the key detail.
+ MISS: Your questions expose your own ignorance to someone who could have been an ally.
+
+5) Forge the Notes (Risk +INT)
+When you fabricate evidence, credentials, or expertise to gain access or advantage, roll+INT.
+ WIN: The deception holds; choose 2: you gain access where you were barred, you gain trust from those who should know better, you obtain information through your false identity.
+ HIT: The deception is fragile; choose 1: someone doubts you but says nothing, the evidence is thin and must be maintained carefully, you must keep up appearances under scrutiny.
+ MISS: The forgery is exposed catastrophically and everyone present knows you lied about your qualifications.
+
+6) Field Research (Narrative +WIS)
+When you conduct systematic observation of a situation, environment, or phenomenon over time, roll+WIS.
+ WIN: Your research is thorough; choose 2: you predict what happens next, you find the underlying cause, you discover a pattern others miss entirely.
+ HIT: Your research is partial; choose 1: you know the cause but not its extent, you see the pattern but not its source, you understand the risk but not how to mitigate it.
+ MISS: Your research reveals something you cannot handle and it permanently changes how you view everything around you.
+

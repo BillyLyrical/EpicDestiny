@@ -1,0 +1,41 @@
+[II] Alternatives / Real Life Samurai | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Influence)
+
+A warrior-administrator bound to feudal service, navigating court intrigue and battlefield alike while the weight of loyalty crushes both soul and spine. You carry ritual scars and weathered hands; your ceremonial robes hide lacquered armour beneath. Every action carries social consequence - honour is maintained through ritual even as reality presses in from every side.
+
+1) The Weight of the Blade (COMBAT +STR)
+When you draw your sword with intent to kill, roll+STR.
+ WIN: Your strike is decisive. Kill swiftly or wound gravely - they are Battered and cannot act next round.
+ HIT: The fight drags on. You exchange blows; take Harm 1 as your guard slips momentarily.
+ MISS: Your sword catches or slips at the worst moment. An enemy closes in, striking you for Harm 2 before you recover.
+
+2) Yumi at Range (COMBAT +DEX)
+When you loose an arrow at a target, roll+DEX.
+ WIN: Strike true. Deal Harm 3 and choose one: pin them to a wall, wound their weapon arm, or put an arrow through an enemy's eye.
+ HIT: Hit, but not where intended. Deal Harm 2 or choose one lesser effect - your position is revealed either way.
+ MISS: The arrow goes wide or shatters against stone. They know exactly where you stand now and turn to face you.
+
+3) My Lord's Will (THEMATIC +CHA)
+When you follow an order that conflicts with your conscience, roll+CHA.
+ WIN: You swallow your doubts entirely. Your lord sees only devotion; gain their trust for a future favour.
+ HIT: You obey but show strain. A witness questions your loyalty or you bury the guilt - it will resurface later as hesitation at a critical moment.
+ MISS: You hesitate visibly. Your lord notices and marks you as unreliable; they assign someone else to oversee your work from now on.
+
+4) Read the Court (NARRATIVE +WIS)
+When you observe a social gathering or political situation to understand power dynamics, roll+WIS.
+ WIN: You identify two hidden alliances or threats among those present. Gain a Clue about each and know how to exploit one.
+ HIT: You spot one threat or opportunity, but acting on it will offend someone powerful in the room - choose carefully.
+ MISS: You misread the situation entirely. Someone you trusted as an ally is actually working against you; they reveal this by undermining your position publicly.
+
+5) The Empty Bow (RISK +INT)
+When you run out of arrows in battle, roll+INT.
+ WIN: You draw your sword immediately and assess the tactical situation clearly. Choose one enemy to focus on - they cannot retreat without facing you first.
+ HIT: Choose one: scavenge for usable arrows from fallen foes (exposing yourself to Harm 1), or retreat to reload (allies see you flee and mark it against you).
+ MISS: Your hesitation costs you. An enemy seizes the opening, striking you for Harm 2 before you can draw your sword.
+
+6) The Last Ritual (THEMATIC +CON)
+When you prepare for death by seppuku or hopeless battle, roll+CON.
+ WIN: Ask the GM one question about your legacy. They must answer truthfully. In your final act, strike with perfect form - deal Harm 4 to your chosen target.
+ HIT: Your resolve is noticed and respected. Gain a moment of clarity about what truly matters, but others control the manner of your end.
+ MISS: Your resolve wavers at the last moment. You survive when you meant to die, but in dishonourable fashion - crawling, begging, or fleeing as enemies watch.
+

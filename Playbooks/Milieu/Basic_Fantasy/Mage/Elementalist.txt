@@ -1,0 +1,39 @@
+[II] Basic Fantasy / Elementalist | Heart: 2
+Caster: III: Primal (Elemental)
+Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A wild evoker who channels raw elemental forces, unleashing devastating fireballs, sudden ice bursts, and crackling lightning bolts upon dungeon horrors. Their power is spectacular but volatile - grand displays that singe allies' eyebrows, freeze doorways shut, or attract every monster within earshot. They crave mastery over chaos while perpetually proving they cannot quite control it.
+
+1) Fireball (Combat +STR)
+When you hurl a roaring sphere of flame at a group of foes in sight, roll+STR.
+ WIN: The fireball detonates, dealing Harm 3 to all targets and choosing one: knock them flat, ignite their gear, or clear a path for allies.
+ HIT: The blast hits but choose one: it ignites nearby structures or gear, you take Harm 1 from recoil heat, or your allies must dodge the spreading flames.
+ MISS: The flame explodes in your hands or strays off course; you take Harm 2 and the GM describes what catches fire instead.
+
+2) Ice Burst (Magic +INT)
+When you unleash a freezing wave to immobilize a target, roll+INT.
+ WIN: Ice coats the target, dealing Harm 2 and encasing them solidly; they cannot move or act until freed.
+ HIT: The target is chilled but choose one: the ground becomes slick with ice for everyone nearby, maintaining the frost requires your constant attention, or your fingers go numb and clumsy from the cold.
+ MISS: The frost backfires onto you; your gear freezes together and you take Harm 1 as ice shards cut into your skin.
+
+3) Lightning Strike (Risk +DEX)
+When you leap into position and channel a sudden arc of lightning through enemies, roll+DEX.
+ WIN: The arc pierces all foes in a straight line, dealing Harm 3 to each; the thunderous clap stuns them momentarily.
+ HIT: The lightning strikes but choose one: it arcs into nearby metal objects or an ally for Harm 1, you drop your rod in the shock, or the boom echoes down corridors alerting distant threats.
+ MISS: The lightning grounds through your body; you take Harm 3 and collapse, convulsing as electricity courses through you.
+
+4) Sense the Elements (Exploration +WIS)
+When you open your senses to feel heat sources, flowing water, or electrical currents in the area, you learn their location and strength without rolling. You can detect hidden water channels, fiery beasts ahead, or unstable elemental pockets. However, powerful elemental entities may sense you back when you probe too deeply.
+
+5) Gust of Wind (Recovery +CON)
+When you summon a swirling gale to deflect incoming attacks, roll+CON.
+ WIN: The wind clears one physical debuff from you and completely deflects the next ranged or projectile attack aimed at you or an ally within sight.
+ HIT: You gain protection but choose one: the howling wind prevents verbal communication nearby, it exhausts you leaving you winded for your next action, or debris caught in the gust strikes someone close by for Harm 1.
+ MISS: The wind collapses; you are left completely exposed to the incoming threat and take whatever harm it would have dealt.
+
+6) Elemental Command (Social +CHA)
+When you project a blazing halo or crackling aura to intimidate creatures, roll+CHA.
+ WIN: Foes hesitate or back away in fear; allies can press their advantage while enemies are shaken.
+ HIT: They are startled but choose one: a fierce champion steps forward to challenge you directly, they demand proof of your dominance before yielding, or maintaining the display leaves you visibly drained and panting.
+ MISS: Your display flickers out embarrassingly; foes laugh or sneer at you, and allies lose confidence in your leadership for this encounter.
+

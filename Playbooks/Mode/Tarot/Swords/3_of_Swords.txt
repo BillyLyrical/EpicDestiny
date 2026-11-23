@@ -1,0 +1,41 @@
+[I] 3 of Swords | Heart: 2
+Signature: Looks(Ragged) Background(Outsider) Drive(Revenge) Weapon(Improvised) Armour(None) Kit(Esoteric)
+
+A soul forged in the crucible of profound loss who navigates the world through the lens of pain. You use your intimacy with suffering to perceive truths others hide and weaponize sorrow against those who inflict it, though your pierced heart colours every encounter with grief. Your trembling hands betray a fragility that your bitter irony tries desperately to mask.
+
+1) Bitter Laugh (Social +CHA)
+When you mock someone's facade or lie with sharp irony, roll+CHA.
+ WIN: They stumble over their words; choose 1: reveal what they hide, back down visibly, owe you for the humiliation.
+ HIT: They get defensive and angry; choose 1: learn one truth about them, become openly hostile toward you, plot revenge against you.
+ MISS: Your mockery misses entirely and exposes your own insecurity to everyone present.
+
+2) Heavy Sigh (Thematic +WIS)
+When you let the weight of your sorrow hang in the air during a tense moment, roll+WIS.
+ WIN: Everyone feels the grief; choose 1: enemy loses resolve and hesitates, ally is comforted and steadied, atmosphere shifts to your advantage.
+ HIT: One person is visibly shaken; choose 1: reveal a vulnerability, become hostile toward you, leave the area entirely.
+ MISS: Your sigh draws unwanted attention from someone who notices your weakness.
+
+3) Cut Deep (Combat +STR)
+When you attack someone who has caused pain to you or another, roll+STR.
+ WIN: The target is devastated; choose 1: stunned and unable to act, surrender completely, turn on their allies in panic.
+ HIT: The target is wounded and shaken; choose 1: fight with desperation, call for help, target you specifically.
+ MISS: Your attack misses and leaves you open; take Harm 2.
+
+4) Speak the Pain (Social +WIS)
+When you share a raw memory of your betrayal to influence another, roll+WIS.
+ WIN: They are moved; choose 1: trust you completely this scene, reveal their own pain, owe you a debt.
+ HIT: They are unsettled; choose 1: reveal secret vulnerability, grow uncomfortable around you, withdraw from conversation.
+ MISS: Your story falls flat and they pity you openly.
+
+5) Salt the Wound (Combat +INT)
+When you strike someone who is already wounded or emotionally compromised, roll+INT.
+ WIN: Their wound refuses to close; choose 1: weakened for the scene, cannot flee, reveal their true motive.
+ HIT: Their condition worsens; choose 1: slowed down, become reckless in attack, draw unwanted attention.
+ MISS: Your strike fails and they recover their composure entirely.
+
+6) Crucible of Sorrow (Recovery +CON)
+When you embrace the full weight of your grief to perform an impossible feat, roll+CON.
+ WIN: You transcend your limits; choose 1: break through any barrier, resist any influence, protect one ally completely.
+ HIT: You perform a difficult act; choose 1: exhausted after, take Harm 2, lose a memory of your loss.
+ MISS: The weight crushes you; take Harm 3 and fall to your knees.
+

@@ -1,0 +1,39 @@
+[III] Fairy / High Elf | Heart: 4
+Caster: III: Arcane (Evocation), Divine (Holy)
+Signature: Looks(Striking) Background(Elite) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+Immortal aristocrats who view time as a canvas and mortals as transient sparks. They preserve beauty through detached observation, upholding ancient codes of etiquette while secretly craving the fleeting passion they study like falling leaves. Their grand airs constantly collide with petty reality - missing emotional cues, offending primitives with ceremony, contemplating aesthetics while moments for action pass.
+
+1) Unbending Noblesse (Social +CHA)
+When you demand respect from someone you deem inferior through courtly performance or ancient title, roll+CHA.
+ WIN: They defer immediately and offer a concession of their choosing.
+ HIT: They comply but resentfully; they will seek to undermine you later when your back is turned.
+ MISS: Your arrogance reads as weakness or madness; they mock you openly and the room turns against you.
+
+2) Ancient Sun-Sight (Exploration +WIS)
+When you examine an object, place, or person of great age with detached scrutiny, roll+WIS.
+ WIN: You perceive its true history and hidden properties instantly; gain a Clue about its deepest secret.
+ HIT: You gain a cryptic clue about its past, but it requires further research to decode.
+ MISS: The truth is too bright; you are momentarily blinded by visions of the past (Harm 1).
+
+3) Silver Tongue of the Citadel (Social +CHA)
+When you negotiate with an equal or superior using courtly etiquette and ancient precedent, choose one:
+- They concede a point they otherwise would not have, but demand a future favour in return.
+- You learn their true intention through a slip of tongue; gain a Clue about their plan.
+- You bind them to an oath of honour that will haunt them if broken.
+
+4) Master of the High Arts (Magic +INT)
+When you use an art form as a weapon or tool, weaving spell and performance together, roll+INT.
+ WIN: The effect is potent and precise; deal Harm 2 to all who witness it or force them to yield.
+ HIT: The effect works but draws unwanted attention to your position from those beyond the scene.
+ MISS: The art fails spectacularly; the target is unimpressed or enraged, and you suffer Harm 1 from backlash.
+
+5) Inexorable Patience (Risk +DEX)
+When you choose to wait for the perfect moment rather than act impulsively in a tense situation, you may spend this patience later when acting: your subsequent action succeeds as if rolled 10+, but you must have waited at least one full exchange of dialogue or combat round. If you act before then, you gain nothing and lose the option.
+
+6) Cold Judgement (Narrative +INT)
+When you pass detached, objective judgment on a person or event with immortal perspective, roll+INT.
+ WIN: Reveal a hidden truth or weakness that shifts the scene's power dynamic; all present must acknowledge it.
+ HIT: Truth is revealed but costs you social standing among those who disagree; one ally turns against you.
+ MISS: Your judgment is fundamentally flawed; it causes an immediate rift and one NPC flees in disgust.
+

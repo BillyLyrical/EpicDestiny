@@ -1,0 +1,38 @@
+[I] Organ Grinder | Heart: 2
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+Orphaned in a locked pest-house among your family's corpses, you share a sensory soul-bond with a loyal performing beast. Feral mistrust wars with desperate need for connection; you protect your chosen family through street cunning, silent theft, and the unbreakable loyalty of your animal companion. Your ragged appearance and animal scent mark you as plague-touched outcast to nobles, but in the gutters you are king.
+
+1) Beast Intercept (COMBAT +STR)
+When an adjacent ally faces a fatal ambush or heavy blow, roll+STR.
+ WIN: Your beast leaps in, intercepting the strike entirely. Your ally takes no Harm and the attacker is knocked back one space.
+ HIT: The beast catches the blow but takes Harm 2. Choose: your beast is pinned down, or you must step into range to draw the attacker's focus.
+ MISS: Both you and your beast are caught in the strike's path. You take Harm 2 and your beast takes Harm 1.
+
+2) Shared Senses (EXPLORATION +WIS)
+When you close your eyes and tune into your beast's sight, hearing, and smell across a distance, roll+WIS.
+ WIN: You perceive through your beast effortlessly. Ask the GM two questions about guard positions, hidden items, or scents in the area; they answer truthfully.
+ HIT: Sensory overload from beastly instinct rattles your mind. You gain one Clue but take Harm 1 from the shock.
+ MISS: The bond snaps under sudden danger experienced by your beast. You are blinded and deafened for a moment while your beast flees in panic.
+
+3) Silent Heist (STEALTH +DEX)
+When you signal your beast to pickpocket a target, steal a key, or slip through a narrow grate, roll+DEX.
+ WIN: The heist executes silently and flawlessly without a word spoken. Your beast delivers the item to you unobserved.
+ HIT: The beast secures the item but draws suspicion. Choose: a guard spots the creature and gives chase, an alarm bell is rung, or the stolen item is slightly damaged.
+ MISS: The beast is cornered or trapped during the attempt. You must immediately rescue it or abandon the object entirely.
+
+4) Wall of Mistrust (RISK +CON)
+When an authority figure, noble, or inquisitor tries to intimidate, bribe, or mentally manipulate you, roll+CON.
+ WIN: Your feral mistrust forms an unyielding wall. You reject their influence entirely and they must back off visibly.
+ HIT: You resist their manipulation but your hostile reaction draws immediate suspicion from surrounding guards who now watch you closely.
+ MISS: The trauma of your past isolation breaks through. You freeze in panic, take Harm 1, and reveal a personal secret about the pest-house to whoever is nearest.
+
+5) Street Performance (PERFORMANCE +CHA)
+When you turn your hand-organ crank and direct your beast to perform in a public plaza or tavern, roll+CHA.
+ WIN: The crowd is captivated by the charming spectacle. Choose two: gather a tidy pile of coin, learn local rumours about noble secrets, or draw guards away from a key entrance.
+ HIT: The crowd enjoys the show but a guild official demands their cut and marks you as an unlicensed nuisance for future trouble.
+ MISS: A stray horse or cruel spectator spooks your beast, turning the performance into a chaotic riot that draws unwanted attention to your location.
+
+6) Opening the Den (RECOVERY)
+When you invite a traumatised companion into your beast's warm resting space and share food or comfort, they clear one stress or debuff. However, exposing your buried emotions brings back memories of the pest-house: take Harm 1 yourself, or your feral defensiveness causes you to snap at them, deepening mutual isolation until next session.
+

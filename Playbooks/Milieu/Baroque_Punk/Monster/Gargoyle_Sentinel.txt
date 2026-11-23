@@ -1,0 +1,35 @@
+[II] Baroque Punk / Gargoyle Sentinel | Heart: 4
+Signature: Looks(Imposing) Background(Clerical) Drive(Protection) Weapon(Heavy) Armour(Superior) Mobility(Augmented) Kit(Survival)
+
+A stone statue carved onto cathedral rooftops, brought to life by sacred rites or dark sorcery to watch over the city's sins. Weathered granite skin, heavy bat-like wings, glowing amber eyes - you perch in silent vigilance through night and rain, waiting for the moment when stillness must become action. You are both protector and monster: mortals fear your grotesque face even as they depend on your stone embrace to break their falls from darkness.
+
+1) Chiseled Maw & Claws (Combat +STR)
+When you strike with crushing granite fists or stone weapons, roll+STR.
+ WIN: Deal Harm 3 and choose one: shatter their armour, smash them through a wooden door, or wedge your claw into their weapon to disarm them.
+ HIT: Deal Harm 2 but choose one: your heavy momentum leaves you overextended, you crush part of the surrounding floor, or they land a glancing counter-blow for Harm 1.
+ MISS: Your blow strikes solid masonry instead, wedging your arm. They strike back for Harm 2 and gain the advantage of position.
+
+2) Rooftop Swoop (Exploration +DEX)
+When you dive from a high ledge to glide or pounce on a target below, roll+DEX.
+ WIN: You soar effortlessly. Choose two: land without sound, carry a willing ally safely through the air, gain an opening for your next attack from above, or spot something hidden in the streets below.
+ HIT: You complete the flight but choose one: a gust throws off your landing, your heavy impact causes loud structural noise, or you must spend a moment stabilising before acting.
+ MISS: Your stone wings catch a bad draft and send you crashing into the courtyard below for Harm 2, exposed to everyone present.
+
+3) Cathedral Vigil (Stealth +WIS)
+When you perch motionlessly on a rooftop or ledge to watch the streets below, roll+WIS.
+ WIN: You become indistinguishable from an ordinary decorative statue. Choose two: learn guard patrol movements and numbers, spot hidden assassins in alleyways, wait undetected for hours, or identify who among those below carries guilt.
+ HIT: You blend into the building but choose one: a passerby pauses to inspect your unusual position, rain stains compromise your view, or your stone joints creak audibly when you finally shift.
+ MISS: A portion of the fragile ledge breaks beneath your weight, exposing you to everyone on the street below.
+
+4) Grotesque Presence (Social +CHA)
+When you lean down from shadows or unpetrify suddenly to intimidate a mortal, roll+CHA.
+ WIN: The horror of a living stone monster breaks their nerve. Choose one: they drop weapons and surrender, reveal who sent them, or flee blindly into the night.
+ HIT: They are terrified but choose one: they scream and alert the entire district, attack in desperate panic, or call for help from anyone nearby.
+ MISS: They recognise you as a cursed construct and signal for Inquisitorial hunters with heavy hammers and holy wards to arrive.
+
+5) Stonemason's Mending (Recovery)
+When you take time with mason tools and sacred oil to mend your cracked granite body, choose one: mend one wound you have suffered, from light scratch to serious injury; clear a physical debuff like bleeding or broken bones; or fuse fresh stone over a weak point so the next attack against you deals only Harm 1. The repair takes visible effort and leaves noticeable fresh patches on your shell.
+
+6) Petrified Guard (Thematic)
+When you have remained completely motionless for a moment or just absorbed a heavy physical strike, you may turn your skin into solid unmoving granite until your next action. While petrified, weapons strike your granite shell with ringing sparks but fail to penetrate deeply, dealing only Harm 1. No force can shift your position. You must choose this before the attack lands; once chosen, you are fixed in place like an ordinary statue until you act again.
+

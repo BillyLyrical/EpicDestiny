@@ -1,0 +1,38 @@
+[III] High Fantasy / Grandmaster Monk | Heart: 4
+Signature: Looks(Serene Demeanour) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+An enlightened martial master who has attuned mind, body, and spirit into unstoppable physical perfection. Flowing silk robes conceal calloused hands capable of shattering stone or placing a death-kiss on any living thing. They seek absolute harmony through increasingly violent means, their serene demeanour masking the terrifying power coiled within. Their meditation is often misread as provocation; their attempts at peace frequently ignite greater conflict.
+
+1) Palm of the Void (COMBAT +DEX)
+When you strike a foe by focusing internal force through your bare hands, roll+DEX.
+ WIN: You deal Harm 4 that ignores all armour and shields. Choose one: knock them across the scene or they stagger, leaving their flank open to an ally's attack.
+ HIT: You land the blow for Harm 3 ignoring protection, but choose one: take Harm 1 from spiritual recoil, lose your balance giving a nearby foe an opening to strike first, or overextend into the guard of a secondary enemy.
+ MISS: Your strike hits an unyielding spiritual barrier and rebounds. You take Harm 2 and the target seizes the opening to press their advantage.
+
+2) Diamond Body (RECOVERY +CON)
+When you focus your ki to purge toxins, heal wounds, or resist extreme hazards, roll+CON.
+ WIN: Your body instantly heals all non-lethal injuries. You clear any Harm and conditions affecting you.
+ HIT: You purge your system but choose one: suffer fatigue making your next physical effort clumsy and slow, lock yourself in deep meditation for several moments while vulnerable, or spend a moment of intense concentration that draws everyone's attention.
+ MISS: Your internal energy fractures, aggravating your injuries. Take Harm 2 and gain the condition of being shaken.
+
+3) Still Water Mind (RISK +WIS)
+When you center yourself to see through illusions, withstand psychological attacks, or read an enemy's intent, roll+WIS.
+ WIN: You perceive absolute truth, immune to mental manipulation or surprise. Gain a Clue about the real situation and act with perfect clarity.
+ HIT: You pierce the illusion but choose one: your physical guard opens leaving you exposed to attack, you gain only partial insight into what is true, or you draw the direct mental gaze of the attacker who now knows you see through them.
+ MISS: Your inner peace shatters under the assault. Take Harm 1 and become confused about what is real for the rest of the scene.
+
+4) Quicksilver Stride (STEALTH)
+When you run across liquids, up walls, or dodge through incoming attacks, you move instantly to your target without triggering traps or opportunity attacks. However, choose one consequence: leave behind a weapon or minor item, create a collateral disturbance that alerts nearby enemies, or land in an awkward position that lets the first attacker against you strike before you can react.
+
+5) Harmony of the Sphere (SOCIAL +CHA)
+When you speak with serene clarity to end conflict, pacify an enraged monster, or calm a rioting crowd, roll+CHA.
+ WIN: Hostilities cease immediately. All present lay down weapons and listen peacefully to your counsel.
+ HIT: Violence stops but choose one: the peace is fragile and breaks if any ally makes a hostile move, a fanatic steps forward to challenge you personally, or maintaining the calm requires your constant attention for the rest of the scene.
+ MISS: Your calm is taken as arrogance, provoking immediate focused violence against you from the most aggressive party present.
+
+6) Quivering Palm of Fate (NARRATIVE +WIS)
+When you strike a target and set up a latent harmonic resonance within their body, roll+WIS.
+ WIN: You place a lethal or pacifying harmonic within them. At any later time, across any distance, you can trigger it causing instant death or total paralysis at your word.
+ HIT: The resonance takes hold but choose one: the bond links your life forces so you take Harm 1 whenever they do, you must maintain constant mental focus to anchor it, or the target becomes aware of the exact conditions under which the strike will kill them.
+ MISS: The harmonic fails and explodes outward, striking you instead. Take Harm 3 and the target laughs at your failed attempt.
+

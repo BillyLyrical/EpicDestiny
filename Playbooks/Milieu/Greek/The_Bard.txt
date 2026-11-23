@@ -1,0 +1,36 @@
+[II] Greek / The Bard | Heart: 2
+Caster: Level II: Divine (Blessing), Illusion (Sonic)
+Signature: Looks(Striking) Background(Trade) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+You shape the world through song, story, and spoken word. Where others see entertainment, you wield a force that can heal wounds, curse enemies, charm monsters, and bend fate itself. Your art draws attention - sometimes admiration, often envy, occasionally wrath from those who hear too much truth in your verses. You carry the weight of every tale you tell, knowing some become real whether you intend it or not.
+
+1) Song of Inspiration (Social +CHA)
+When you perform to inspire, console, or rally allies facing hardship, roll+CHA.
+ WIN: Choose two: heal Harm 1 in one ally, grant an ally a clear opening against their foe, reveal a Clue about the situation, bolster everyone's resolve so they act without hesitation.
+ HIT: Choose one above, but your performance draws unwanted attention from nearby observers or creates a minor complication you must address.
+ MISS: Your song backfires - mark Harm 1 to yourself and an enemy gains a clear advantage over your allies.
+
+2) Orphic Charm (Social)
+You can charm, distract, or pacify any being with your music or words as part of another action without rolling. The target must be able to hear you and not already hostile beyond reason. This works once per scene per target; repeated attempts require a roll+CHA instead.
+
+3) Words of Power (Magic +WIS)
+When you speak a prophecy, curse, or blessing into existence through deliberate verse, roll+WIS.
+ WIN: Your words shape reality - choose one: place a minor curse on an enemy that hinders their next action, bless an ally so they gain Harm 1 resistance until the scene ends, glimpse a Clue about what fate holds for someone present.
+ HIT: Your words have power but the effect is unpredictable or comes with a cost you must accept immediately.
+ MISS: The power rebounds - mark Harm 1 and your words take on a meaning opposite to your intent.
+
+4) Tale of Heroes (Narrative +INT)
+When you tell a story of past deeds or legendary exploits to influence those listening, roll+INT.
+ WIN: Your tale inspires - choose two: grant an ally momentum for their next bold action, reveal a hidden truth about the situation, rally allies to act together as one coordinated force, expose a liar's deception to all present.
+ HIT: Choose one above, but your story stirs up old rivalries or attracts dangerous listeners who take offence.
+ MISS: Your tale awakens something forgotten - an enemy gains unexpected resolve or a new threat emerges from the shadows.
+
+5) Lament of the Lost (Recovery)
+When you sing a dirge for the fallen or cursed, choose one effect and accept its cost: ease suffering in one dying ally so they stabilise but attract restless spirits to your location; summon a spirit briefly to ask one question but owe it a favour later; gain insight into a mystery surrounding death but mark Harm 1 from the emotional toll.
+
+6) Mythic Performance (Performance +DEX)
+When you perform before gods, monsters, or kings to win favour or mercy, roll+DEX.
+ WIN: You move your audience - they grant a boon, pardon, or favour of significant value that advances your immediate goal.
+ HIT: You impress them but they demand a price or service in return that will complicate your future actions.
+ MISS: Your performance offends or angers them - mark Harm 1 and they take an unfavourable action against you or your allies.
+

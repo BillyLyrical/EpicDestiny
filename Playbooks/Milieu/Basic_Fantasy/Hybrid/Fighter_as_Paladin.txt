@@ -1,0 +1,41 @@
+[II] Alternatives / Fighter as Paladin | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Justice) Weapon(Martial) Armour(Heavy) Mobility(Foot) Kit(Combat)
+
+A battle-hardened warrior who channels martial prowess into righteous fury, blending brutal efficiency with divine mandate. You carry a sanctified signature weapon and swear an unbreakable oath against a specific evil - corruption, tyranny, heresy, or whatever injustice haunts you. Your conviction demands perfection in a flawed world; every strike is both protection and judgment. When your sworn enemy type appears, your steel sings with holy wrath that ordinary foes never feel.
+
+1) Oathforged Steel (COMBAT +STR)
+When you strike a foe that embodies your sworn enemy type: roll+STR.
+ WIN: Deal Harm 3 and mark them with holy light; allies gain an opening against them this scene.
+ HIT: Deal Harm 2 but your zeal leaves you open; take Harm 1 from their counter.
+ MISS: You swing wide; they land a solid blow for Harm 2 and mock your conviction.
+
+2) Unbreakable Bastion (RECOVERY +CON)
+When you stand between danger and someone who cannot defend themselves: roll+CON.
+ WIN: You hold firm; the threat passes over or around you without reaching them.
+ HIT: You protect them but take Harm 2 as the blow meant for them strikes you instead.
+ MISS: You stagger under the impact, taking Harm 3; they are exposed and must flee alone.
+
+3) Relentless Conviction (THEMATIC +WIS)
+When you spend a moment in prayer or silent reflection before battle: roll+WIS.
+ WIN: Your faith steadies your hand; your next attack this scene deals Harm 3 regardless of weapon.
+ HIT: You gain the bonus but must loudly proclaim your vow, alerting all nearby enemies to you.
+ MISS: The silence answers with nothing; take Harm 1 as doubt saps your strength.
+
+4) Righteous Rebuke (COMBAT +DEX)
+When you are struck in combat and respond with a counterstrike fueled by fury: roll+DEX.
+ WIN: You deflect their blow and punish them for Harm 2, choosing to disarm or knock them back.
+ HIT: Your counter lands for Harm 1 but they twist free, leaving you open to their next attack.
+ MISS: Your counter is slow; they follow through with their strike for Harm 2 and press on.
+
+5) Trial by Combat (SOCIAL +CHA)
+When you challenge a worthy foe to single combat before witnesses, naming your terms: roll+CHA.
+ WIN: They accept, bound by honour or fear. If you win, they fulfill your terms publicly.
+ HIT: They agree but call for reinforcements mid-fight; defeat them and their allies together.
+ MISS: They laugh in your face and signal their guards to seize you while exposed.
+
+6) Call to Account (NARRATIVE +INT)
+When you confront a villain before those they have wronged, laying bare their crimes: roll+INT.
+ WIN: The crowd turns against them; they must surrender to your terms or face you alone now.
+ HIT: They yield publicly but privately vow revenge, demanding a concession from you first.
+ MISS: They twist the truth and turn the crowd against you; take Harm 1 as stones fly.
+

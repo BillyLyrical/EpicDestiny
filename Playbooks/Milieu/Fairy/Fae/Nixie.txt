@@ -1,0 +1,42 @@
+[II] Fairy / Nixie | Heart: 2
+Caster: II: Illusion, Primal
+Signature: Looks(Exotic) Background(Outsider) Drive(Ambition) Weapon(Exotic) Armour(None) Mobility(Augmented) Kit(Subterfuge, Esoteric)
+
+A freshwater spirit bound to a subterranean Fae court, the Nixie lures mortals with promises of beauty and escape, dragging them beneath the surface to serve as eternal attendants. She appears as shimmering skin, translucent hair, webbed fingers, and iridescent eyes that gleam like wet stones. Her damp clothing clings perpetually, carrying a scent of ozone and rain. Beneath her seductive grace lies predatory hunger - she must fill her court or face the wrath of higher powers who demand souls as tribute.
+
+1) Enticing Reflection (Social +CHA)
+When you show someone their reflection in still water while whispering a promise: roll+CHA.
+ WIN: They follow you to the water's edge on their next turn, entranced by what they see.
+ HIT: They approach but ask one piercing question about your nature or intentions before deciding.
+ MISS: The reflection shows them something monstrous; they flee and warn anyone nearby of your presence.
+
+2) Drag Below (Combat +STR)
+When you grapple someone at the water's edge to pull them under: roll+STR.
+ WIN: You drag them completely underwater; they are restrained by the depths and begin drowning.
+ HIT: You pull them waist-deep into sucking mud; they are restrained until they break free with a STR or DEX roll.
+ MISS: Your grip slips on their wet skin; they get a free action to strike you for Harm 1 or scramble away.
+
+3) Form of Kelpie (Magic +INT)
+When you shift into your horse-like water spirit form: roll+INT.
+ WIN: You gain the ability to run across water surfaces and deal Harm 2 with your hooves for one encounter.
+ HIT: The transformation holds but you feel unstable; after three turns, you revert and take Harm 1 from the strain.
+ MISS: The shift fails grotesquely mid-transformation; you are immobilised in a half-formed state until the end of the scene.
+
+4) Murky Depths (Exploration +WIS)
+When you dive into water to seek something hidden beneath the surface: roll+WIS.
+ WIN: You find exactly what you sought, or discover a secret passage or treasure worth more.
+ HIT: You locate it but the water clouds around you; spend one turn navigating blindly before reaching it.
+ MISS: The depths swallow your sense of direction; a current drags you off and you take Harm 1 from exhaustion.
+
+5) Water-Woven Snares (Risk +DEX)
+When you manipulate water to bind or trap a target in swirling currents: roll+DEX.
+ WIN: The water hardens into ice-like crystal around them, immobilising them for the scene unless they break free with STR.
+ HIT: They are entangled in thick currents; they move at half speed until escaping with DEX.
+ MISS: The snare collapses back into ordinary water; you are left exposed and your target notices your position.
+
+6) Luring Song (Performance +CHA)
+When you sing a melody that echoes through air and water alike: roll+CHA.
+ WIN: All listeners within earshot must move toward you on their next turn unless they resist with WIS.
+ HIT: One listener is compelled to approach; the others are merely distracted by the haunting tune.
+ MISS: The song comes out as an eerie, unsettling wail that alerts everyone nearby to your exact location.
+

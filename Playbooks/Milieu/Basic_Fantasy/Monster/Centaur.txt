@@ -1,0 +1,41 @@
+[I] Basic Fantasy / Centaur | Heart: 4
+Signature: Looks(Imposing) Background(Rural) Drive(Protection) Weapon(Heavy) Armour(Standard) Mobility(Augmented) Kit(Survival)
+
+A powerful half-human, half-equine wanderer who channels the fury of galloping hooves and wilderness instincts into devastating battlefield mobility. Noble in spirit yet perpetually treated as a draft beast by those too slow on two feet to keep pace. Thrives across open terrain where their massive composite bow and thunderous charge dominate, but suffers tragicomic indignities when forced into cramped corridors or asked to climb ladders like lesser bipeds.
+
+1) Trampling Charge (COMBAT +STR)
+When you build up a full gallop across open ground to crush a target underfoot, roll+STR.
+ WIN: You trample your target for Harm 3 and throw them ten feet back onto the ground.
+ HIT: You strike them for Harm 2, but choose one: your hooves slip on slick ground or you overshoot, leaving your flank exposed.
+ MISS: You misjudge the terrain and stumble heavily, taking Harm 1 as you crash to the ground.
+
+2) Galloping Archer (COMBAT +DEX)
+When you unleash arrows from your composite bow while moving at full speed across the battlefield, roll+DEX.
+ WIN: Your arrow strikes true for Harm 2 while you remain completely out of counter-attack range.
+ HIT: You hit them for Harm 1, but choose one: you expend double ammunition or lose your footing on rough ground, stumbling forward.
+ MISS: A sudden jerk in your stride sends your arrow flying wide; the target closes distance and strikes you for Harm 1.
+
+3) Wilderness Scout (EXPLORATION +WIS)
+When you range far ahead of the party across fields, forests, or wide valleys, roll+WIS.
+ WIN: You map the terrain ahead. Ask two questions from this list and gain a Clue about each answer: What hostiles track through this region? Where is the fastest safe route? Where is clean water and shelter?
+ HIT: Ask one question and gain a Clue, but ranging far ahead separates you from the party when danger appears.
+ MISS: You ride straight into a prepared ambush; your pursuers strike first for Harm 1 before you can react.
+
+4) Beast Rider (SOCIAL +CHA)
+When you offer your equine back to bear an ally into battle or carry them out of danger, roll+CHA.
+ WIN: You and your rider move as one. Your rider can make their attack from any angle they choose while mounted on your back.
+ HIT: You carry your rider safely, but choose one: the added weight slows your turns or an attack targeting your rider hits you instead for Harm 1.
+ MISS: A sudden shy throws your rider to the hard ground; they take Harm 1 from the fall.
+
+5) Territorial Cry (SOCIAL +CHA)
+When you let out a piercing equine cry and strike the ground with thunderous hooves to declare wild territory, roll+CHA.
+ WIN: Wandering beasts and intelligent foes recognise your authority, backing away or granting safe passage through the region.
+ HIT: They back off, but choose one: they demand a toll of food or supplies, or they send a runner to alert their chief.
+ MISS: Your challenge provokes the alpha beast or local warlord to attack immediately; they strike first for Harm 1.
+
+6) Unstoppable Stride (RISK +STR)
+When you leap across wide chasms, crash through thick brush, or ford raging rivers, roll+STR.
+ WIN: You clear the obstacle cleanly, forging a path for your smaller companions to follow.
+ HIT: You clear the hazard, but choose one: you sprain an ankle and move slowly until rested, or you lose a piece of stowed gear from your saddlebags.
+ MISS: The obstacle stops you cold; you tumble into the water or chasm and take Harm 2.
+

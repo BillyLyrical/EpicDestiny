@@ -1,0 +1,41 @@
+[II] Baroque Punk / Courtesan Spy | Heart: 2
+Signature: Looks(Striking) Background(Elite) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge,Influence)
+
+You move through courts and salons where beauty masks cunning. You trade in secrets, seduction, and betrayal, your loyalty as fluid as the wine you serve. The games you play are dangerous, with stakes of life and death wrapped in silk and ceremony. Every smile conceals a calculation; every whispered word carries weight beyond its sound.
+
+1) The Masquerade (PERFORMANCE +CHA)
+When you assume a new identity or persona to deceive or infiltrate, roll+CHA.
+ WIN: Your performance is flawless. You gain their trust or access to their secrets, and your true identity remains hidden.
+ HIT: You succeed, but choose one: your mask begins to feel uncomfortably real; you leave behind a clue to your true identity; you must make a costly sacrifice to maintain the ruse.
+ MISS: Your deception is uncovered, or the persona begins to consume you. The mask sticks, and you struggle to remember who you truly are.
+
+2) The Whispered Secret (SOCIAL +INT)
+When you extract or trade a secret in the courts or salons, roll+INT.
+ WIN: The secret is yours. You gain valuable information, and you may choose one: the exchange goes unnoticed; you gain leverage over the target; you plant a false lead.
+ HIT: You get the secret, but choose one: the process leaves you indebted; the target becomes suspicious; the secret comes with a dangerous complication.
+ MISS: The exchange goes awry. The secret is false, or your actions draw the attention of a powerful enemy.
+
+3) The Seductive Gambit (SOCIAL +CHA)
+When you use seduction or intimate appeal to sway someone's decision, roll+CHA.
+ WIN: They fall under your spell. They obey your command, and you may choose one: they reveal a secret; they perform a task for you; they become your temporary ally.
+ HIT: They are swayed, but choose one: their loyalty is temporary; the process leaves you drained; your manipulation awakens their suspicion.
+ MISS: Your manipulation backfires. They turn against you openly, or your actions draw the attention of a powerful enemy who takes notice.
+
+4) The Poisoned Chalice (RISK +DEX)
+When you use poison or other subtle means to eliminate a threat, roll+DEX.
+ WIN: Your method is flawless. The threat takes Harm 4 and your actions go unnoticed by all present.
+ HIT: Your plan works, but choose one: the process leaves behind evidence; the target survives with Harm 2; your actions draw suspicion from observers.
+ MISS: Your plan backfires. The poison is discovered before it takes effect, or the target turns the tables on you dealing you Harm 1.
+
+5) The Court's Shadow (NARRATIVE +WIS)
+When you read the shifting alliances and rivalries at a gathering of powerful figures, roll+WIS.
+ WIN: You see through the intrigue. You gain insight into the power dynamics, and you may choose one: identify a useful ally; spot an opportunity to sow discord among enemies; secure access to a valuable resource or person.
+ HIT: You manage to navigate the politics, but choose one: the process leaves you indebted to someone present; your observations draw unwanted attention from a rival; the situation escalates beyond your control.
+ MISS: The court turns against you. Someone betrays you to others present, or your actions spark a larger conflict that implicates you directly.
+
+6) The Double Agent (THEMATIC +INT)
+When you play both sides of a conflict to your advantage, roll+INT.
+ WIN: Your deception is flawless. Both sides trust you completely, and you gain valuable information or resources from each without detection.
+ HIT: Your plan works, but choose one: the process leaves you indebted to one side; your duplicity draws suspicion from a keen observer; the situation escalates as both sides become more aggressive.
+ MISS: Your deception is uncovered. Both sides turn against you simultaneously, and your allies suffer Harm 1 or worse for their association with your recklessness.
+

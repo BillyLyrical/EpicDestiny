@@ -1,0 +1,36 @@
+[II] Metaphysical / Demon | Heart: 4
+Caster: II: Arcane (Evocation, Transmutation)
+Signature: Looks(Striking, Exotic) Background(Outsider) Drive(Survival, Ambition) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Esoteric)
+
+A creature of pure chaos and hunger from the infinite Abyss. You exist to corrupt, destroy, and consume, driven by an insatiable appetite for suffering and disorder that can never be satisfied. Your jagged obsidian horns, flesh oozing acrid slime, and eyes glowing like dying embers mark you as something ancient and ravenous. Every act of power accelerates your hunger and draws greater attention to yourself; you are always one step from being devoured by what you have unleashed.
+
+1) Carnage Sweep (COMBAT +STR)
+When you fling yourself into melee combat with savage abandon, roll+STR.
+ WIN: You deal Harm 3 to your target and knock back or pin any lesser foes nearby.
+ HIT: You land a crushing blow for Harm 2, but choose one: leave yourself exposed to a counter-attack, or destroy a piece of cover or gear you needed.
+ MISS: Your wild momentum works against you; you overextend and get pinned or trapped by enemy defences for Harm 1.
+
+2) Terrifying Howl (SOCIAL +WIS)
+When you unleash an abyssal shriek to break the morale of surrounding foes, roll+WIS.
+ WIN: Enemies in earshot are gripped by dread; they falter and one flees or drops their weapon.
+ HIT: They are shaken and hesitate, but choose one: a disciplined commander rallies them quickly, or the sonic shockwave alerts reinforcements to your location.
+ MISS: The enemy holds their ground and sees your roar as desperation; they surge forward against you with renewed courage.
+
+3) Feast on the Fallen (RECOVERY +CON)
+When you pause mid-battle to rend the flesh of a freshly fallen creature, roll+CON.
+ WIN: You restore yourself from Harm 2 or clear one physical debuff.
+ HIT: You recover from Harm 1, but choose one: taking time to feed leaves you exposed to a ranged strike, or the grotesque act alienates your allies who recoil in disgust.
+ MISS: The fallen body turns out to be warded; it bursts with purifying energy and deals you Harm 2 instead.
+
+4) Corrode Reality (MAGIC +INT)
+When you spew burning abyssal acid at a target, surface, or barrier, roll+INT.
+ WIN: You melt through metal gates, thick stone walls, or heavy armour, rendering defences useless.
+ HIT: The acid melts the target, but choose one: caustic fumes fill the room and sicken allies and foes alike, or it spreads out of control to destroy something valuable nearby.
+ MISS: Your acid bile backfires; it splashes across your own claws and deals you Harm 1.
+
+5) Whisper Corruption (SOCIAL)
+When you whisper corrupt ideas into the ear of a desperate or doubting mortal, they embrace their dark desires and agree to commit a selfish or violent act on your behalf. However, their sudden change in behaviour draws suspicion from those around them, and they will demand immediate protection or a tangible reward before acting. You gain a loyal but unstable agent who may betray you if not satisfied.
+
+6) Blight the Land (NARRATIVE)
+When you channel your abyssal presence into a location over time, the area becomes permanently blighted. Plants wither, water turns foul, and divine powers are muted within the zone. However, local defenders or holy guardians immediately sense the corruption and close in on its source, forcing you to either flee or face them directly.
+

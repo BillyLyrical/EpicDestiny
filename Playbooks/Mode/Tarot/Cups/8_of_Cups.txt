@@ -1,0 +1,41 @@
+[II] 8 of Cups | Heart: 2
+Signature: Looks(Ragged) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+The pilgrim who walks away from everything that could have saved them, convinced the road itself is salvation. You abandon feasts, lovers, and safe harbours with solemn gravity, mistaking desertion for destiny. Your cloak is threadbare, your satchel empty by choice, and every goodbye you make echoes forward as a debt the world will eventually collect.
+
+1) Pack Light (Exploration +WIS)
+When you permanently leave a location or relationship, roll+WIS.
+ WIN: You identify one burden holding you back; discard it and gain a Clue about what lies ahead on your path.
+ HIT: You discard the burden but feel its ghost weight; choose 1: you are haunted by a memory of it, you hesitate at the threshold, or you accidentally leave something valuable behind.
+ MISS: You cannot let go; choose 1: you are delayed one day packing and unpacking, the past clings to you as physical weight (Harm 1), or someone catches you leaving and demands an explanation.
+
+2) Turn the Back (Social +CHA)
+When someone tries to persuade or coerce you to stay or return, roll+CHA.
+ WIN: You walk away without looking back; choose 1: they are stunned and cannot follow for one scene, they are moved to let you go willingly, or they vow to find you later but do not pursue now.
+ HIT: You leave but they feel a lingering bond; choose 1: they may track you using your abandoned belongings, they speak harshly as you depart, or they warn you about the road ahead with suspicion in their eyes.
+ MISS: Your hesitation betrays you; choose 1: you stay and the interaction turns dangerous (Harm 1), you are manipulated into leaving at an inconvenient moment, or you abandon your stated purpose entirely.
+
+3) Quiet Departure (Stealth +DEX)
+When leaving a social gathering or camp without being noticed, roll+DEX.
+ WIN: You vanish; choose 1: no one realises you are gone until tomorrow, you overhear something important on the way out, or you steal a small item unnoticed.
+ HIT: Someone notices but does not stop you; choose 1: they may ask questions later about your absence, they watch you go with suspicion, or they let you go with a silent warning gesture.
+ MISS: You are caught leaving; choose 1: you create a scene drawing everyone's attention, you are accused of theft and must prove otherwise, or you must talk your way out under pressure (roll+CHA or face Harm 1).
+
+4) Leaving the Feast (Thematic +CON)
+When offered comfort, luxury, or an easy path that contradicts your pilgrimage, roll+CON.
+ WIN: You reject the offer with conviction; choose 1: those offering feel a sudden void and question their own choices, you gain a Clue about what they hide behind the feast, or you inspire an ally to decline and join your path.
+ HIT: You accept just enough to survive but leave immediately; choose 1: you gain temporary relief from Harm 1 but offend the offerer, you take something that will remind you of weakness, or you speak harshly as you depart in conflict.
+ MISS: You succumb to temptation; choose 1: your pilgrimage is delayed one day while you indulge, you feel heavy and slow for an hour before continuing effectively, or you lose sight of your purpose until the GM presents a new trigger.
+
+5) Solemn Path (Risk +INT)
+When travelling through hazardous or contested terrain on a known route, roll+INT.
+ WIN: You find a path others missed; choose 1: arrive safely and gain a Clue about the terrain's secrets, discover a shortcut saving half your travel time, or find a hidden campsite where you can rest undisturbed.
+ HIT: You navigate the danger but arrive exhausted; choose 1: take Harm 1 from the journey, you are disoriented and must spend an hour finding your bearings, or you arrive vulnerable to ambush for one scene.
+ MISS: The path leads to an ambush; choose 1: take Harm 2 from attackers who know this route, you are delayed one day dealing with consequences, or the ambush reveals someone is specifically hunting pilgrims on this route.
+
+6) Shadow Wanderer (Magic +DEX)
+When moving through a place of deep sorrow or abandonment, roll+DEX.
+ WIN: You blend with the shadows of loss; choose 1: you are invisible to mundane sight for one hour, you sense hidden spirits and gain a Clue about them, or you find a safe resting place among the ruins.
+ HIT: You are hidden but leave a trail; choose 1: those sensitive to magic can track your passage, you are cold and exposed (Harm 1 if not addressed), or you feel the sorrow; roll+CON or be shaken for one scene.
+ MISS: The sorrow manifests physically; choose 1: ghosts attack you dealing Harm 2, you are revealed to all present in the place of abandonment, or you are overwhelmed by grief and must rest one day before continuing.
+

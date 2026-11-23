@@ -1,0 +1,39 @@
+[I] Basic Fantasy / Warder | Heart: 3
+Caster: III: Arcane (Abjuration)
+Signature: Looks(Polished) Background(Military) Drive(Protection) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Esoteric)
+
+A stalwart defensive specialist who constructs shimmering force barriers, seals stone gateways with glowing runes, and purges dark hexes from wounded allies. The Warder believes that preparation beats panic every time, tracing protective sigils during quiet moments so that when danger strikes, something solid stands between the threat and those they swore to shield. Their magic is not flashy or destructive; it is patient, meticulous work of binding and exclusion, turning ordinary doors into locked vaults and empty air into walls that bite back.
+
+1) Raise Force Wall (Risk +DEX)
+When you project a shimmering plane of force to block incoming attacks or projectiles, roll+DEX.
+ WIN: The wall completely absorbs the blow; your allies behind it are safe for now.
+ HIT: The wall holds but cracks visibly; choose one - you take Harm 1 from the impact, the wall shatters after this single strike, or a shard of force flies back and cuts you (Harm 1).
+ MISS: The force wall pops like soap; the attack lands fully on whoever was behind it.
+
+2) Seal the Way (Exploration +WIS)
+When you trace a glowing seal across a door, archway, or window frame to lock it shut, roll+WIS.
+ WIN: Nothing mundane or magical can cross without breaking through by extreme force; the opening is secure.
+ HIT: The door seals but choose one - maintaining it requires your constant focus, the sealing chime alerts nearby foes, or you must spend a moment gathering silver dust first.
+ MISS: The sealing magic snaps back and jams the door wide open, slamming it against the wall with a crash that echoes down the corridor.
+
+3) Unweave Magic (Magic +INT)
+When you strike a cursed object, hostile spell, or hexed ally with your warding focus to dispel it, roll+INT.
+ WIN: The curse or active spell unravels completely; the target is free of its effects.
+ HIT: The spell breaks but choose one - magical backlash shocks you for Harm 1, the magic disperses into a blinding flash that costs everyone their next action, or the hex transfers to your warding rod temporarily.
+ MISS: The hex absorbs your energy and grows stronger; it now affects two targets instead of one.
+
+4) Hold the Line (Combat +STR)
+When you plant your feet and project an imposing aura of absolute refusal against advancing foes, roll+STR.
+ WIN: They cannot force their way past you this exchange; they must find another route or attack directly.
+ HIT: They halt but choose one - a powerful champion steps forward to challenge you personally, maintaining the stance leaves you open to flank attacks, or your arms shake with strain (Harm 1).
+ MISS: They charge through your guard, knocking you aside and trampling over you for Harm 2.
+
+5) Circle of Safety (Recovery +CON)
+When you drive your rod into the ground to cast a dome of protective force over your companions, roll+CON.
+ WIN: Clear one physical debuff from all allies inside; they are shielded from the next attack targeting any of them.
+ HIT: They gain protection but choose one - maintaining the dome costs you Harm 1 per exchange, you cannot move while holding it, or the dome is smaller than intended (one ally excluded).
+ MISS: The dome collapses inward with a pop, crushing those inside with force shrapnel for Harm 2 each.
+
+6) Prepared Defences (Thematic)
+When you have spent time tracing protective sigils and purifying your gear during rest, you may invoke one of the following without rolling - but only once per scene: cause a small force cushion to break someone's fall, seal a keyhole against picks for a moment, or extinguish a small magical flame. The fiction must support that you prepared this specific ward in advance; you cannot invent new protections on the spot.
+

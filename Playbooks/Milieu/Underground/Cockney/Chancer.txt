@@ -1,0 +1,41 @@
+[I] Chancer | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A quick-thinking London hustler who pulls off audacious urban schemes through bravado, rapid improvisation, and absurdly good fortune. You thrive on calculated risks, turning chaos into opportunity with a silver tongue, sleight of hand, and an uncanny streak of luck that can save or doom you equally.
+
+1) Convoluted Scheme (Narrative +INT)
+When you spend time planning a complex caper involving multiple steps and participants, roll+INT.
+ WIN: The plan is sound; gain 2 Clues about weak points in the target's defences.
+ HIT: The plan has one critical flaw revealed by the GM. Fix it now or take Harm 1 when execution begins.
+ MISS: You have unwittingly alerted an enemy to your intentions. They move first.
+
+2) Fast-Talking Bluster (Social +CHA)
+When you try to charm, lie to, or confuse an authority figure to talk your way out of a tight spot, roll+CHA.
+ WIN: They swallow your story completely; you get what you want and leave them flustered.
+ HIT: They are suspicious but let you go for now; they will keep an eye on you later.
+ MISS: Your lie falls flat. They arrest you or immediately call in reinforcements.
+
+3) Snatch and Grab (Stealth +DEX)
+When you attempt to lift an item or slip away with a target quickly in a crowded area, roll+DEX.
+ WIN: You snag the target and vanish into the crowd unseen before anyone notices it missing.
+ HIT: You secure the target but raise suspicion; someone points you out, starting a chase.
+ MISS: You miss your mark and get caught red-handed by guards or alert bystanders.
+
+4) Kettle on the Boil (Risk +CON)
+When you push an NPC toward a breaking point through relentless psychological pressure, taunts, or deliberate annoyance, roll+CON.
+ WIN: They lose their temper and act impulsively, doing precisely what you pushed them to do.
+ HIT: They become rattled and distracted; gain 1 Clue about their weaknesses, but they hold a grudge.
+ MISS: They turn the tables and snap at you directly; take Harm 2 from their reaction.
+
+5) Absurd Stroke of Luck (Risk +WIS)
+When your plan fails catastrophically and you are cornered or trapped in a life-or-death moment, roll+WIS.
+ WIN: An improbable coincidence saves you; you escape unharmed but drop something valuable behind you.
+ HIT: You survive through sheer blind fortune, but suffer Harm 1 or destroy a vital piece of gear.
+ MISS: Your luck runs out entirely. The improbable event benefits your enemy instead.
+
+6) Twist in the Tale (Narrative +INT)
+When you reveal a hidden, pre-planned contingency layer of your scheme that alters the situation completely, roll+INT.
+ WIN: The twist is flawless; it upends the enemy's advantage and turns the situation to your crew's control.
+ HIT: The twist works but triggers an unforeseen complication or puts an innocent bystander in harm's way.
+ MISS: An opponent anticipated your play; they turn your contingency back on you, worsening your position.
+

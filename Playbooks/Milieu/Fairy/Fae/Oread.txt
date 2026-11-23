@@ -1,0 +1,42 @@
+[II] Fairy / Oread | Heart: 4
+Caster: II Primal (Elemental)
+Signature: Looks(Imposing) Background(Outsider) Drive(Protection, Devotion) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Survival)
+
+Living monuments of mountain memory who guard the high places from those who would strip them bare. Oreads move with stone-heavy gait and speak in voices like grinding boulders; their crag-skin and gem-eyes mark them as ancient things that have outlasted empires. They feel the weight of geological time pressing against fleeting mortal concerns, and they stand firm against both.
+
+1) Stone-Melt (Exploration +STR)
+When you attempt to pass through solid rock or earth as if it were water, roll+STR.
+ WIN: You slip through instantly and silently, emerging on the other side without a trace.
+ HIT: You emerge slowly, leaving a shimmering aperture in the stone that will seal within minutes - use it now or lose it.
+ MISS: The rock claims you; you become fused with it until someone chips you free, dealing Harm 2 to themselves in the effort.
+
+2) Immovable Stance (Combat +CON)
+When you brace yourself against a physical or magical force that would move you, roll+CON. You may channel your heart-stone piece for greater anchoring at the cost of leaving it exposed and vulnerable to theft.
+ WIN: You are an anchor; nothing moves you this scene. If using your heart-stone, the force shatters against you entirely.
+ HIT: You hold but strain visibly; if not using your heart-stone, you suffer Harm 1 from the pressure. The force diverts around you.
+ MISS: Your footing slips and you are knocked prone for Harm 2. If channeling your heart-stone, it cracks - you must spend a full day meditating to mend it before using this move again.
+
+3) Seismic Sense (Exploration +WIS)
+When you press your ear or palm to the earth to sense vibrations, roll+WIS.
+ WIN: You pinpoint every creature moving on stone within sight and detect all structural weaknesses; gain two Clues about what lies beneath.
+ HIT: You sense general directions of movement and whether tunnels are stable or collapsing; gain one Clue.
+ MISS: The mountain is silent except for your own heartbeat, which sounds like an intruder's footsteps - you cannot tell real threats from echoes.
+
+4) Crag-Grip (Risk +DEX)
+When you cling to a sheer cliff face or ceiling in a high-stress situation, roll+DEX.
+ WIN: You hold fast effortlessly and can move along the surface as if it were flat ground.
+ HIT: Your grip is precarious; any further movement risks your hold, and you cannot act with your hands until you secure yourself better.
+ MISS: Your fingers slip and you fall for Harm 3, landing in whatever catches you below.
+
+5) Landslide Command (Combat +STR)
+When you trigger a collapse or rockfall in mountain or cave terrain, roll+STR.
+ WIN: The landslide buries the target area; all enemies are pinned beneath rubble and cannot act until freed. You may shield one ally with a pillar of stone.
+ HIT: Rocks rain down dealing Harm 2 to all targets who fail to dodge; one enemy is pinned beneath a boulder requiring effort to free.
+ MISS: The collapse is imprecise - you are caught in the periphery for Harm 1 and the area becomes difficult terrain for everyone, including your allies.
+
+6) Unyielding Granite (Narrative +CHA)
+When you stand your ground against social or political pressure that would make you yield, roll+CHA.
+ WIN: Your resolve is absolute; the opponent concedes the point and loses face before witnesses. They cannot attempt to influence you again this scene.
+ HIT: You hold your position but the argument stalls into a stalemate that draws unwanted attention from bystanders or superiors.
+ MISS: Your stubbornness reads as stupidity or malice; an ally who was previously neutral openly sides against you for the rest of the scene.
+

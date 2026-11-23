@@ -1,0 +1,42 @@
+[I] Baroque Punk / Prete | Heart: 2
+Caster: I: Divine (Blessing, Restoration)
+Signature: Looks(Ragged) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A humble, weary parish priest who shepherds the desperate through plague and heresy in a land choked by papal tyranny. You hear confessions, administer sacraments, and stand between your flock and dark occult forces with nothing but faith, holy water, and an iron-bound bible. Your cassock is threadbare, your rosary heavy, and every soul you save adds weight to your conscience.
+
+1) Confession & Absolution (Social +WIS)
+When you hear the genuine confession of a troubled soul or companion, roll+WIS.
+ WIN: They clear their guilt and any mental debuff; you learn the true nature of their sin as a Clue.
+ HIT: They find peace, but choose 1: their sin implicates a powerful local figure who now knows you heard it; the weight of their secret burdens your mind until you confess it to someone else; they demand penance that requires you to risk your own safety.
+ MISS: The confession reveals a heresy or conspiracy targeting you directly; the confessor flees, leaving you exposed and alone with the knowledge.
+
+2) Laying on of Hands (Recovery +CON)
+When you pray over a wounded or diseased person with holy oil and scripture, roll+CON.
+ WIN: You ease their suffering completely; they recover from Harm up to 3.
+ HIT: You ease their pain, but choose 1: you absorb part of their affliction (take Harm 1); your sacred supplies are exhausted until replenished; the sudden recovery attracts suspicious eyes from nearby authorities.
+ MISS: Your prayers go unanswered and the sickness worsens; they take Harm 2 as the disease advances violently despite your efforts.
+
+3) Exorcise the Wicked (Magic +CHA)
+When you raise your crucifix and command a profane entity or occult force to depart, roll+CHA.
+ WIN: The entity is repelled for the scene; allies gain advantage against dark forces hereafter in this location.
+ HIT: The entity falters, but choose 1: it unleashes fear that tests your companions (each must roll+CON or take Harm 1); it demands a sacrifice before leaving; your holy symbol shatters in your hands.
+ MISS: The dark force turns its malice upon you; you take Harm 2 and your faith wavers visibly to all present, undermining their confidence.
+
+4) Sanctuary of the Altar (Risk +STR)
+When you stand before a sacred doorway, shrine, or altar and physically forbid entry to armed pursuers, roll+STR.
+ WIN: Pursuers hesitate and cannot cross the threshold without risking divine wrath or peasant riot; your companions are safe within.
+ HIT: They pause, but choose 1: an impatient captain strikes you down (take Harm 2); they lay siege to the shrine, trapping everyone inside; a companion panics and breaks sanctuary by fleeing.
+ MISS: The pursuers mock your vows and cut through your defence; you take Harm 3 and your companions are exposed.
+
+5) Last Rites (Narrative +WIS)
+When you administer extreme unction to a dying person in their final moments, roll+WIS.
+ WIN: They pass peacefully, imparting a crucial secret, hidden key, or sacred blessing before death; gain a Clue.
+ HIT: They speak their last words, but choose 1: their final breath utters a troubling curse that lingers on you; a spectator accuses you of witchery; the dying act drains your strength (take Harm 1).
+ MISS: Dark forces seize their spirit as they pass, leaving behind a lingering blight that spreads to nearby objects or people within arm's reach.
+
+6) Inquisitor's Shield (Social +CHA)
+When you speak on behalf of an accused heretic or companion to deflect the suspicion of Church authorities, roll+CHA.
+ WIN: Authorities accept your testimony and drop or delay the investigation; they grant you passage through their jurisdiction.
+ HIT: They step back, but choose 1: you must vouch for them with your own cassock (your identity is now known); an Inquisitor turns their gaze onto your parish; you must pay a heavy tithe from your meagre funds.
+ MISS: Your advocacy marks you as a heretic accomplice; authorities issue a warrant for your arrest and inform local militia to watch for you.
+

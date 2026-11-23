@@ -1,0 +1,42 @@
+[II] Alternatives / Paladin as Barbarian | Heart: 4
+Caster: II: Divine (Holy), Primal (Weather)
+Signature: Looks(Striking) Background(Rural) Drive(Devotion) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A holy warrior whose prayers are war-cries and whose temple is the howling wilderness. Their divine magic flows as untamed as the rage that channels it - a god who speaks in thunder and tooth, answering not through scripture but through blood and storm. They forgo civilised restraint to prove faith through raw, unadorned devotion, trusting instinct over strategy and finding sacred truth in simplicity itself.
+
+1) Righteous Fury (COMBAT +STR)
+When you enter battle with a roar that invokes your god's wrath, roll+STR.
+ WIN: Your blows strike with divine force. Deal Harm 2 to one target and the nearest enemy must flee or face you alone.
+ HIT: Choose one: deal Harm 1 to one target, or all enemies within earshot are stunned for a moment. But your rage blinds you - take Harm 1 as you strike wildly.
+ MISS: Your fury turns reckless. You attack the nearest creature, friend or foe, dealing Harm 2 without mercy or discrimination.
+
+2) Wilderness Covenant (MAGIC +WIS)
+When you call upon the spirits of the land for aid - the old god of storm and root - roll+WIS.
+ WIN: Nature answers fully. A great beast aids you, the terrain shifts to your advantage, or a storm obscures your path from all pursuers.
+ HIT: The spirits answer but demand payment. Offer a sacrifice now, or they take something you love later - the GM tells you what and when.
+ MISS: You have offended them. The land itself turns against you, closing paths and stirring hidden predators to hunt you down.
+
+3) Innocence of the Beast (THEMATIC +CHA)
+When you act on instinct instead of reason, following the simplicity of a creature that has never known doubt, roll+CHA.
+ WIN: Your purity reveals hidden truths. The GM tells you something vital about the situation and grants you 1 Clue.
+ HIT: Your naivety disarms others, but they see an opening to manipulate you. They gain leverage over your next decision.
+ MISS: Your lack of guile leads you directly into a trap or act of unintended blasphemy that offends those watching.
+
+4) Blood-Blessed (RECOVERY +CON)
+When you take damage in battle and choose to channel the pain into divine magic rather than simply endure it, roll+CON.
+ WIN: The pain fuels your faith. Cast a divine spell or invoke a holy effect without any cost, as if the wound itself powered it.
+ HIT: The magic erupts wildly. Choose one: the spell affects all nearby friend and foe alike, or you lose yourself entering a Rage if not already in one.
+ MISS: The pain overwhelms you. You collapse prone with visions of divine wrath filling your mind, vulnerable to any attack.
+
+5) Sacred Frenzy (RISK +DEX)
+When you cast a spell mid-combat and imbue it into a weapon strike or war-cry while in a Rage, roll+DEX.
+ WIN: The spell is enhanced - increase its range, targets, or potency. The divine fury doubles what you intended.
+ HIT: The spell works, but your Rage intensifies. You must attack the nearest target next turn, friend or foe, before doing anything else.
+ MISS: The magic backlashes. The spell misfires, dealing Harm 1 to you and one random nearby creature as divine power spills outward uncontrollably.
+
+6) Oath of the Untamed (SOCIAL +CHA)
+When you forgo armour, strategy, and civilised restraint to prove your faith through raw, unadorned devotion, roll+CHA.
+ WIN: Your raw devotion inspires allies. They commit to following your lead without hesitation, and at least one enemy yields or flees from your presence.
+ HIT: Your fervour is unsettling. Some allies question your sanity but they follow - for now. You have bought time, not loyalty.
+ MISS: Your wildness frightens them. They question whether you are truly holy or merely broken, and distance themselves from you.
+

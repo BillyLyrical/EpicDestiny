@@ -1,0 +1,41 @@
+[II] The Anchorite | Heart: 2
+Signature: Looks(Eccentric) Background(Clerical) Drive(Protection) Weapon(Light) Armour(None) Mobility(Foot) Kit(Medical)
+
+The Anchorite seeks inner peace as a fortress against chaos. You know when to withdraw from the field to heal mind and body, building an inner citadel of stillness that gathers strength while the world rages on outside your walls. Your power lies not in striking but in enduring - in finding the silent place where wounds close and clarity returns. But stillness has its costs: you risk overstaying your welcome in sanctuary, mistaking a predator's patience for peace, or exhausting yourself healing others while neglecting your own recovery. The world demands action; you offer rest. Sometimes that is exactly what saves everyone.
+
+1) Deep Breath (Recovery +CON)
+When you consciously slow your breathing to center yourself before a challenge, roll+CON.
+ WIN: You gain perfect clarity and choose 1: clear one negative status affecting you, sense the emotional state of everyone nearby, or notice a hidden detail about your situation.
+ HIT: You center yourself but pay a cost; choose 1: clear one negative effect, draw attention from your unusual stillness, or lose awareness of something happening around you.
+ MISS: Your attempt to find calm backfires - you become fixated on an irrelevant worry and the GM tells you what it is.
+
+2) Lower the Visor (Combat +DEX)
+When attacked while in a state of meditation or sanctuary, roll+DEX.
+ WIN: You dodge and counter; choose 1: disarm the attacker, gain superior position over them, or create distance between yourself and all threats.
+ HIT: You block but are strained; choose 1: take Harm 1 instead of more, lose your balance for your next action, or disturb your sanctuary so it no longer protects you.
+ MISS: The attack breaks your concentration - you take the full harm and your meditation ends abruptly.
+
+3) Step Aside (Risk +STR)
+When forced into a conflict you wish to avoid, roll+STR.
+ WIN: You slip away cleanly; choose 1: leave the scene entirely unnoticed, gain a hidden position from which to observe, or ensure one ally escapes with you.
+ HIT: You escape but imperfectly; choose 1: leave a trace that can be tracked back to your sanctuary, lose a piece of gear in your haste, or abandon an ally who must fend for themselves.
+ MISS: Your attempt to withdraw fails - you're caught mid-step and take Harm 2 from the surprise.
+
+4) Quiet Sanctuary (Narrative +WIS)
+When you use your connection to hidden rhythms to find or create a safe space, roll+WIS.
+ WIN: You establish a sanctuary; choose 1: it lasts until sunrise, it hides everyone within from detection, or it reveals one secret about the surrounding area.
+ HIT: You find safety but it's compromised; choose 1: it requires a trial to enter, it's temporary and will fade soon, or it draws curiosity from passersby who may investigate.
+ MISS: The space you chose as sanctuary is already occupied by something that doesn't want company - the GM tells you what.
+
+5) Inner Citadel (Thematic +INT)
+When mentally assaulted, manipulated, or forced to choose under pressure, roll+INT.
+ WIN: You are immune and gain insight; choose 1: see the attacker's true motive, learn their method of influence, or turn their attack back on them.
+ HIT: You resist but become catatonic briefly - you cannot act for a moment while your mind rebuilds its walls.
+ MISS: The assault succeeds - you accept the manipulation and act against your own interests for the rest of the scene.
+
+6) Weight of Stillness (Thematic +WIS)
+When you project your inner peace outward as an overwhelming force, roll+WIS.
+ WIN: All enemies are pacified; choose 1: they cannot fight for the remainder of the scene, they reveal their true intentions to everyone present, or you learn their plans through shared calm.
+ HIT: Enemies are unsettled but not defeated - they hesitate and the GM tells you how this changes the situation.
+ MISS: Your projection rebounds on yourself - you become so overwhelmed by stillness that you fall into a trance and cannot wake for an hour.
+

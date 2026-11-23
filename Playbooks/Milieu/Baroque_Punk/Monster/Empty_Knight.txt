@@ -1,0 +1,38 @@
+[I] Baroque Punk / Empty Knight | Heart: 3
+Signature: Looks(Imposing) Background(Clerical) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Combat)
+
+The Empty Knight is a clanking suit of obsolete plate armour animated by a splinter of the True Cross, driven to fulfil an out-of-date holy crusade in a world that has long moved on. Behind the polished visor lies only hollow steel and cold phantom breath, yet the knight issues formal challenges with genuine chivalric conviction. The tragedy is palpable: grand aspirations trapped in a shell that mortals can see through, insisting on ancient etiquette while rust creeps into the joints. But when the splinter burns bright, even emptiness can radiate divine fire.
+
+1) Crusader's Cleave (Combat +STR)
+When you swing your relic-engraved blade with crushing force, roll+STR.
+ WIN: Deal Harm 3 and choose one: shatter their shield or armour, knock down all adjacent foes, or gain a Clue about their weakness.
+ HIT: Deal Harm 2 but choose one: your momentum exposes your visor to counter-attack, your joints screech loudly alerting others, or you take Harm 1 from glancing steel.
+ MISS: Your blade buries itself in stone or wood and you are stuck; an enemy strikes you for Harm 2.
+
+2) Challenge of the Void (Social +CHA)
+When you issue a formal chivalric duel through your hollow visor, roll+CHA.
+ WIN: They accept bound by honour or dread. Choose one: no other enemies intervene, they reveal their crime before drawing steel, or they take Harm 1 from sheer intimidation.
+ HIT: They accept but choose one: unfair terrain or conditions, their allies surround the perimeter watching for an opening, or polish your blade first to compel them.
+ MISS: They laugh at your obsolete chivalry and order their minions to swarm you; take Harm 2 from the initial rush.
+
+3) Relic Radiance (Magic +WIS)
+When you expose the splinter of the True Cross in your chest core, roll+WIS.
+ WIN: Golden light bursts through your plate gaps. Choose two: blind all surrounding enemies for one exchange, purge a curse or dark magic from an ally, or illuminate hidden passages and traps.
+ HIT: The holy light blazes but choose one: it temporarily dazes your allies as well, inquisitors miles away sense the relic's activation, or you take Harm 1 from the splinter's heat.
+ MISS: The splinter flares out of control, scorching your inner framework; you are dazed and take Harm 2 while enemies press their advantage.
+
+4) Iron Rampart (Combat +CON)
+When you plant your tower shield and lock your steel joints against an assault, roll+CON.
+ WIN: You become unyielding. Take no damage from the incoming attack and choose one: push back a charging squad, protect all allies sheltering behind you, or gain a Clue about the attackers' tactics.
+ HIT: You hold the line but choose one: the force dents your armour inflicting Harm 1 to you, you are forced back a step losing ground, or your shield arm locks stiff until you wrench it free.
+ MISS: A crushing blow shatters your shield arm; it drops away and you take Harm 3 from the impact.
+
+5) Magnetic Reassembly (Recovery)
+When your limbs or armour pieces are severed and scattered, you may pull them magnetically back to your core. Choose one: reattach all severed parts instantly but take Harm 1 from the jolt, fly the pieces at surrounding enemies dealing Harm 2 before they return, or catch a disarmed weapon in mid-air as it returns to you.
+
+6) Anachronistic Lore (Exploration +INT)
+When you recall ancient histories, forgotten crusade routes, or extinct noble bloodlines, roll+INT.
+ WIN: Your memory of the old world holds true. Choose two: identify a weakness in an ancient fortress or ruin, recognize a forgotten noble lineage or seal, or locate a hidden holy shrine or relic chamber.
+ HIT: You recall the ancient truth but choose one: the information is centuries out of date requiring adaptation, the memory brings nostalgic grief distracting you, or you confuse a modern faction with an old one.
+ MISS: Your obsolete mind miscalculates; you mistake a dangerous Inquisitorial trap for a welcoming holy sanctuary and step into it.
+

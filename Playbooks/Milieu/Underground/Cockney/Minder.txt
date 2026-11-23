@@ -1,0 +1,41 @@
+[I] Underground Minder | Heart: 4
+Signature: Looks(Imposing) Background(Underworld) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Combat)
+
+A stoic protector who navigates the criminal underworld to keep their charge safe from harm. Broad-shouldered and scarred, they stand immovable between danger and the person they swore to guard. They prefer intimidation to violence but will take any blow meant for their boss without flinching. Their loyalty is absolute, their vigilance constant, and their pursuit of threats relentless until the streets are clear once more.
+
+1) Iron Wall (COMBAT +STR)
+When you step between a threat and your charge to block their attack:
+ WIN: You knock the attacker back; they stumble away from your charge, giving you room to act or retreat.
+ HIT: You stop the blow but take Harm 1 yourself; your charge is safe for now.
+ MISS: The attacker pushes past you; your charge takes Harm 2 and you are left exposed.
+
+2) Glare of Steel (SOCIAL +WIS)
+When you stare down a potential threat to make them think twice before acting:
+ WIN: They back off, deciding your charge is not worth the trouble; no violence occurs.
+ HIT: They hesitate long enough for you to move your charge or prepare; they will act soon if not dealt with.
+ MISS: Your glare is mocked; they attack immediately and catch you off guard, losing your next action.
+
+3) Taking the Blow (RISK +CON)
+When you deliberately put yourself in harm's way to absorb damage meant for your charge:
+ WIN: You take the full impact, Harm 2 at most, but remain standing; your charge is untouched.
+ HIT: You absorb it but are wounded, Harm 3; you can keep going but must spend a moment steadying yourself.
+ MISS: The blow drops you, Harm 4; your charge is safe but now exposed while you recover or fall unconscious.
+
+4) Fierce Loyalty (RISK +DEX)
+When you pursue someone who has harmed or threatened your charge:
+ WIN: You corner them before they escape; they are terrified and will surrender or flee permanently.
+ HIT: You catch up but they are ready to fight; a brawl starts with the advantage on your side.
+ MISS: They vanish into the crowd or smog; your rage makes you reckless, taking Harm 1 from overexertion.
+
+5) Escort Duty (EXPLORATION +INT)
+When you lead your charge through dangerous territory, choosing the safest route:
+ WIN: You navigate a clear path; you arrive without encountering threats.
+ HIT: You find a route but it is narrow or watched; spend a Clue to bypass an obstacle silently or accept that someone follows.
+ MISS: You lead them into a trap or dead end; the encounter is inevitable and they are ambushed first.
+
+6) Unbreakable Oath (NARRATIVE +CHA)
+When you swear an oath of protection to your charge, binding yourself to their safety:
+ WIN: The bond is sealed in their mind; when danger strikes this scene, you react before anyone else notices.
+ HIT: You make the promise but it feels hollow even to you; your charge is skeptical and watches you closely.
+ MISS: You overpromise or sound insincere; your charge loses trust in you and will question your decisions from now on.
+

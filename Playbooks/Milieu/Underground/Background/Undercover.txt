@@ -1,0 +1,38 @@
+[I] Underground / Undercover | Heart: 3
+Signature: Looks(Unassuming) Background(Underworld) Drive(Duty) Weapon(Light) Armour(Light) Kit(Subterfuge)
+
+A mole operating within the criminal underworld for an authority they may no longer believe in, balancing two lives on a razor's edge. Every interaction is performance; every ally might be watching. The constant pressure of exposure shapes their paranoia, loyalty conflicts, and willingness to sacrifice anyone - including themselves - to keep the cover intact long enough to finish the job.
+
+1) Double Life (Social +CHA)
+When you maintain your cover identity in a tense social situation where someone might see through you, roll+CHA.
+ WIN: You blend in perfectly; they accept everything you say as genuine.
+ HIT: You pass for now, but one person leaves the room to make a phone call or write something down.
+ MISS: Someone calls you out on an inconsistency; you must explain yourself immediately or flee.
+
+2) Plant the Bug (Exploration +INT)
+When you install a listening device or bug in a secure location while others are nearby, roll+INT.
+ WIN: The device is hidden and active; you gain one Clue about their plans from what it records.
+ HIT: You get it installed but leave behind a trace - a smudge, a fibre, something they might notice later.
+ MISS: Someone spots you mid-installation; you must talk your way out or run with the device still in hand.
+
+3) Forged Papers (Permission)
+You carry convincing fake identification and documents. Once per scene, when stopped at a checkpoint or asked for ID by an authority figure, present your forged papers instead of rolling. They accept them as genuine unless someone specifically inspects them with suspicion - then roll+CHA to maintain the fiction.
+
+4) Burn Notice (Recovery +CON)
+When you are cornered and about to be captured or killed while undercover, roll+CON.
+ WIN: Your pre-arranged signal reaches your handler; extraction arrives within moments and gets you out clean.
+ HIT: The signal goes through but help is delayed; you must survive one more exchange of blows or words before they arrive.
+ MISS: The signal is intercepted by the wrong party; now both your pursuers AND your own organisation know exactly where you are.
+
+5) Split Loyalty (Narrative +WIS)
+When forced to choose between following your agency's orders and keeping the gang's trust, roll+WIS.
+ WIN: You find a way to satisfy both sides without either realising what you did; gain one Clue about their inner workings.
+ HIT: You pick one side; the other becomes permanently suspicious of you from this point forward.
+ MISS: You hesitate too long and neither side believes your explanation; both move against you simultaneously.
+
+6) Show the Badge (Combat +STR)
+When you reveal your official authority to intimidate a subordinate, criminal, or corrupt official into compliance during a confrontation, roll+STR.
+ WIN: They obey immediately out of fear or respect; they step aside or give up what you want without further resistance.
+ HIT: They comply but with visible resentment; they will look for an opportunity to betray you later when you're not watching.
+ MISS: Your authority is questioned or mocked in front of others; you lose the initiative and take Harm 1 from their contemptuous attack on your position.
+

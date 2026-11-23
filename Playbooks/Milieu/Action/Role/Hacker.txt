@@ -1,0 +1,42 @@
+[I] Action / Hacker | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Technical)
+
+A digital operative who treats every environment as a network to be breached and repurposed. You prove your worth not by firing first but by making the building itself turn on its enemies - cameras become eyes, locks become traps, comms become weapons. Yet for all your claims of superiority over "meat-space" fighters, you remain hopelessly dependent on them to guard your terminal while you're plugged in. Your greatest fear isn't a bullet; it's being locked out by the very systems you command.
+
+1) Network Breach (Stealth +INT)
+When you attempt to gain unauthorised entry into a secured digital system or mainframe, roll+INT.
+ WIN: You gain root access silently without triggering counter-intrusion protocols. The GM tells you one useful detail about the network's architecture.
+ HIT: You breach but choose one: intrusion detection flags unusual traffic; access is limited to a low-privilege subdeck; or it takes twice as long while the GM describes surrounding events.
+ MISS: ICE or an active sysadmin locks your terminal down and traces your physical node. You take Harm 1 from feedback surge and the GM tells you how they're responding.
+
+2) Signal Hijack (Combat +DEX)
+When you override nearby automated defence systems to attack or block hostiles during combat, roll+DEX.
+ WIN: The automated hardware turns on the enemy, suppressing or damaging them immediately. Describe what happens.
+ HIT: The system attacks the enemy but choose one: hardware burns out after one round; signal ricochets causing secondary interference; or control reverts to manual override in seconds.
+ MISS: The security grid locks onto your cyberdeck, triggering an overload that deals you Harm 2 and targets you directly with its weapons.
+
+3) Wiretap & Scrape (Exploration +WIS)
+When you intercept and analyse local radio frequencies, encrypted comms, or security logs, roll+WIS.
+ WIN: You gather precise operational intelligence. Ask two questions from the list below. The GM answers truthfully based on what's actually being transmitted.
+ HIT: You intercept the intel but ask only one question from the list below.
+ MISS: You intercept a decoy signal or transmit your own location onto the net. The GM tells you what false information you received and how it misleads you.
+Questions: Where are enemy patrols moving? What is their current alert status? Where is the main control node? Who is communicating with whom? What recent orders have been given?
+
+4) Rig Payload (Crafting)
+When you assemble or deploy a specialised hardware exploit, USB drop, or EMP device in the field, choose one effect to achieve:
+- Disable a physical lock (requires direct contact with the mechanism)
+- Fry a nearby terminal within line of sight
+- Create an electronic distraction that draws attention away from your position
+
+5) Social Engineering (Social +CHA)
+When you manipulate an IT worker, helpdesk operator, or guard via phone or radio using technical jargon, roll+CHA.
+ WIN: They willingly hand over administrative passwords, access tokens, or schedule logs without suspicion.
+ HIT: They comply but choose one: they log the request with their supervisor; they demand secondary security verification; or they ask for your employee ID before proceeding.
+ MISS: The contact realises it is a scam and alerts physical security instantly. You take Harm 1 from stress and adrenaline as you scramble to cover your tracks.
+
+6) Feedback Loop (Recovery +CON)
+When electronic feedback, acoustic shock, or system overload strikes you through your headset or rig, roll+CON.
+ WIN: You shake off the neurological shock completely and maintain focus, but your deck broadcasts a brief signal that reveals your general location to anyone monitoring.
+ HIT: You resist most feedback but choose one: your headset burns out, deafening you for the scene; you lose your active network connection; or vertigo makes you drop what you hold.
+ MISS: The neural feedback knocks you unconscious and damages your cyberdeck beyond field repair. You take Harm 2 and must be carried to safety.
+

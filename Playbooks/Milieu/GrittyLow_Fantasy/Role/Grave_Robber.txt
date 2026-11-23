@@ -1,0 +1,38 @@
+[I] GrittyLow Fantasy / Grave Robber | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Light) Armour(Light) Kit(Subterfuge)
+
+A scavenger skilled at navigating perilous dungeons, disarming traps, and finding loot - one part treasure hunter, one part grave robber, all survivor. They move through darkness with steady hands and greedy eyes, taking from the dead what the living cannot reach. Their belt holds every tool needed to open, pick, pry, and steal; their gloves are stained with centuries of dust. They know that every tomb guards its secrets with teeth, but also that those who dare descend find more than gold - they find history itself, waiting to be claimed.
+
+1) Disarm Trap (Risk +DEX)
+When you identify and attempt to disable a mechanical or magical trap, roll+DEX.
+ WIN: You disarm it cleanly and understand its mechanism. Take the trap's components as a useful tool for later use.
+ HIT: You disarm it but choose one: it is partially damaged and may rearm, you nick yourself (Harm 1), or the work takes so long that something notices your presence.
+ MISS: The trap triggers. Take Harm 2 from its mechanism and the GM reveals what else lies ahead in this place waiting for intruders.
+
+2) Loot the Dead (Exploration +WIS)
+When you search a corpse, sarcophagus, or burial site for valuables, roll+WIS.
+ WIN: You find something good. Choose two: coins or gems, a useful item, a Clue about the location's history, or something personal that tells a story.
+ HIT: You find something but choose one: it is booby-trapped (take Harm 1 when you take it), it is less valuable than expected, or taking it offends something nearby.
+ MISS: You disturb more than intended. Something buried here wakes up and the GM describes what rises to claim its resting place back from your greedy hands.
+
+3) Pry Open (Risk +STR)
+When you force open a door, chest, coffin, or sealed container, roll+STR.
+ WIN: It opens. Choose one: quietly (no one hears), quickly (in an instant), or completely (nothing inside is damaged by your efforts).
+ HIT: It opens but choose one: it is noisy and alerts nearby creatures, you damage something valuable inside, or the effort costs you physically (take Harm 1 from strain).
+ MISS: It does not open. The metal bends, wood splinters, and whatever sealed this shut now knows someone is trying to get in where they do not belong.
+
+4) Ambush From Below (Stealth +DEX)
+When you strike an enemy from concealment - a dark corner, hiding spot, or collapsed wall - roll+DEX.
+ WIN: Deal Harm 3 with surprise. Choose two: they are stunned and lose their next action, you grab something from them, or you reposition to safety unseen by others.
+ HIT: Deal Harm 2 but choose one: your weapon sticks momentarily in them, you are exposed to others nearby who now see you clearly, or the noise alerts more enemies approaching.
+ MISS: They see you coming. You deal no harm and find yourself exposed in the worst possible position while they prepare to strike back at you first.
+
+5) Read the Script (Social +INT)
+When you encounter writing, runes, or inscriptions in an ancient language, roll+INT.
+ WIN: You decipher it completely. Gain a Clue about what the text describes and choose one: translate it aloud for others present, memorise it perfectly, or copy it down carefully.
+ HIT: You get the gist but miss nuance. Choose one: you mistranslate a critical word with consequences, reading it takes valuable time while danger approaches, or the text warns of something you have already triggered unknowingly.
+ MISS: The text is a trap, curse, or summons. Take Harm 1 from its immediate effect and the GM reveals what ancient force you have now awakened by reading aloud.
+
+6) Plunderer's Luck (Thematic)
+When you enter a new dungeon, tomb, or ruin for the first time, declare one thing about it: it contains traps, hidden caches, or lurking danger. You gain a Clue confirming your declaration and may spend that Clue later in this location to avoid one trap, find one hidden cache, or sense one danger before it strikes you down.
+

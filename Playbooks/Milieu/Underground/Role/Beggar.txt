@@ -1,0 +1,41 @@
+[I] Underground / Beggar | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A street dweller who trades secrets for survival, using the city's blind spots as armour. You know where everyone hides their shame and what they're willing to pay to keep it buried. Your worth lies not in what you carry but in what you've seen and heard from years of being invisible to those above you.
+
+1) Invisible Presence (Stealth +WIS)
+When you use your status as a worthless street dweller to slip past notice in a crowd or busy place, roll+WIS.
+ WIN: You become part of the architecture; no one sees you for the rest of the scene.
+ HIT: People see a beggar and look away, but someone with keen eyes notices your presence.
+ MISS: A guard spots you and calls out, drawing attention from everyone nearby.
+
+2) Tin Cup Rumours (Social +CHA)
+When you hold up your tin cup among passersby to gather gossip and secrets, roll+CHA.
+ WIN: You learn three specific secrets about the people or place around you. Gain a Clue.
+ HIT: You learn one secret but offend someone who overhears; they glare at you suspiciously.
+ MISS: Someone shoves your cup away in disgust; you gain nothing and lose face.
+
+3) Corner Eye (Exploration +INT)
+When you settle into your usual corner to watch and wait, using years of practice reading the city's rhythms, roll+INT.
+ WIN: You notice three details others missed. Gain two Clues about what is really happening.
+ HIT: You catch one key detail but miss the larger pattern unfolding around you.
+ MISS: You blink at the wrong moment; the critical event passes without your seeing it.
+
+4) Sympathy Trap (Social +CHA)
+When you play on a target's pity to get what you need, roll+CHA.
+ WIN: They give you more than asked for and feel guilty; they will help you again later.
+ HIT: They give exactly what you asked but grow suspicious of your motives.
+ MISS: They see through the act and become hostile; word spreads that you are a scammer.
+
+5) Alleyway Shortcut (Risk +DEX)
+When you take a hidden path through ruins, sewers, or backstreets to reach your destination quickly, roll+DEX.
+ WIN: You arrive ahead of schedule, unseen by anyone who might have stopped you.
+ HIT: You make it but emerge exhausted and filthy; take Harm 1 from the journey's strain.
+ MISS: The path is blocked or occupied; you face a threat that was not there before.
+
+6) Whispers of the Street (Narrative)
+When you call on your network of street dwellers, choose one:
+- Send an urchin to watch someone; gain a Clue about their movements but the target becomes wary.
+- Ask what's happening at a location; learn the truth but owe a favour to whoever told you.
+- Have a message delivered discreetly; it arrives within hours but may be intercepted.
+

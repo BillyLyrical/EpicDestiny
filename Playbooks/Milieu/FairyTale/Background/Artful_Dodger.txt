@@ -1,0 +1,41 @@
+[I] FairyTale / Artful Dodger | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A cheekily charming pickpocket in an oversized coat and battered top hat, navigating the dark alleys of the underworld with endless wit, lightning-fast fingers, and an infectious grin. They survive not through strength but through cleverness, creating chaos as distraction and vanishing into fog when trouble arrives. Their grand swagger masks a fragile reality where one caught hand means ruin.
+
+1) Pocket-Dip & Palm (Stealth +DEX)
+When you brush past a target or distract them to lift coin purses, keys, or letters, roll+DEX.
+ WIN: You pinch the item clean off them without raising any suspicion.
+ HIT: You get the item but choose one: they notice something missing moments later, or you drop a minor item of your own in the exchange.
+ MISS: Your hand gets caught right in their pocket; they grab you and call for help.
+
+2) Cheeky Banter (Social +CHA)
+When you talk fast, drop street slang, and flash a confident grin to disarm or confuse an authority figure, roll+CHA.
+ WIN: The target is flustered or amused, letting you pass or granting a small favour.
+ HIT: You talk your way out of immediate trouble but choose one: they demand a small bribe, or they keep a close watch on you from a distance.
+ MISS: Your cheeky attitude insults them deeply; they order their men to seize you.
+
+3) Alleycat Sprint (Risk +CON)
+When you bolt through crowded markets, scramble over high fences, or melt into dense fog to evade pursuers, roll+CON.
+ WIN: You break line of sight instantly and slip away into the shadows completely clean.
+ HIT: You lose the main chase but choose one: you lose your hat or a piece of gear along the way, or you end up cornered in an unfamiliar dead end.
+ MISS: You trip over a crate or run straight into the arms of a waiting patrol; take Harm 1.
+
+4) Brass-Knuckle Flash (Combat +STR)
+When you strike fast with brass knuckles or a pocket blade while an enemy's attention is elsewhere, roll+STR.
+ WIN: You deal your damage and trip them up before they can react.
+ HIT: You deal your damage but choose one: your knuckle-duster slips, hurting your fingers, or you pull the enemy's full fury onto yourself.
+ MISS: Your low strike gets blocked; the enemy lands a heavy counter-blow on you for Harm 2.
+
+5) Fagin's Wisdom (Exploration +WIS)
+When you evaluate a room, building, or target to spot valuable loot, hidden safe-boxes, or quick escape routes, roll+WIS.
+ WIN: You identify the most valuable item in the area and the best way to slip out once you have it.
+ HIT: You spot the prize but choose one: getting to it requires passing a dangerous security measure, or someone is actively guarding it.
+ MISS: You misjudge the setup; walking toward the loot triggers an alarm that draws guards.
+
+6) The Great Scramble (Narrative +INT)
+When you create a sudden wave of chaos by tossing stolen coins into a crowd, cutting tavern light ropes, or shouting "Stop Thief!" at an innocent bystander, roll+INT.
+ WIN: Complete bedlam breaks out; enemies are disoriented and drop their weapons while allies slip away safely.
+ HIT: Chaos erupts but choose one: your allies get caught up in the panicked crowd as well, or you lose a valuable pouch of loot in the commotion.
+ MISS: The mob turns on you instead, pinning you down until the watch arrives; take Harm 1.
+

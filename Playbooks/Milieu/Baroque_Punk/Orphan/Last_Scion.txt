@@ -1,0 +1,41 @@
+[I] Last Scion | Heart: 2
+Signature: Looks(Ragged) Background(Elite) Drive(Survival) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+The traumatised sole survivor of a slaughtered noble lineage, clad in velvet rags and hiding behind long hair. You spill your own blood to unlock secrets, invoke your extinct house's name for leverage, and forfeit ancestral wealth to protect the chosen kin who have become your true family. Your paranoia is both shield and curse - it saves lives but isolates you from trust.
+
+1) Blood on Stone (Exploration +WIS)
+Slice your palm and smear blood across stone walls or flooring to invoke an ancestral rite, roll+WIS.
+ WIN: The environment yields two secrets - hidden doors, passages, traces of past violence, or occult workings.
+ HIT: You uncover one secret, but fresh blood attracts an ambient threat or alerts nearby guards to your presence.
+ MISS: A dormant ward triggers, overwhelming you with ancestral echoes. Take Harm 1 and see only shadows of the massacre.
+
+2) Sanguine Shield (Risk +CON)
+Throw yourself into harm's way, offering your own flesh to protect an ally from attack or trap, roll+CON.
+ WIN: You absorb the blow completely. Your ally takes no harm and gains a clear opening against the threat.
+ HIT: You intercept the attack but take Harm 2. Choose one: gear breaks, you bleed profusely (next physical move at -1), or you are pinned in place.
+ MISS: Your guard crumbles. Both you and your ally take Harm 2, and the attacker gains a decisive advantage over you both.
+
+3) Paranoid Vigilance (Stealth +WIS)
+Enter a new room or venue and immediately scan for ambushes, assassins, and hidden threats, roll+WIS.
+ WIN: Your hyper-vigilance catches every threat present. You can warn allies before any attack lands.
+ HIT: You spot one suspicious figure or trap, but your nervous agitation makes you stand out to observers who now watch you closely.
+ MISS: Paranoia tricks you into seeing shadows where none exist. The actual danger lurks unnoticed and gains surprise against your party.
+
+4) Noble Mandate (Social +CHA)
+Flash your signet ring or invoke your family name to command obedience from mercenaries, servants, or minor officials, roll+CHA.
+ WIN: They recognise the weight of your house. Immediate passage, accurate information, or hesitation before attacking.
+ HIT: They obey, but demand compensation or report your whereabouts to rivals and spies who will soon arrive.
+ MISS: Your family name is deemed worthless or traitorous. Hostility erupts - guards draw weapons or doors slam shut in your face.
+
+5) Wardrobe Shadow (Stealth +DEX)
+Duck into shadows, alcoves, or narrow spaces to evade pursuers and disappear from sight, roll+DEX.
+ WIN: You vanish completely into the dark without a sound. Pursuers lose track of you entirely.
+ HIT: You escape notice, but must abandon an item of value or leave behind a clear clue pointing to your hiding spot.
+ MISS: The memory of hiding in the blood-soaked wardrobe paralyzes you. You remain exposed and pursuers close in on your position.
+
+6) Heirloom Sacrifice (Narrative +INT)
+Your party is trapped or cornered, and you forfeit an ancestral heirloom, noble title, or gold pouch to buy escape, roll+INT.
+ WIN: You bribe, buy off, or distract the threat entirely. Your entire party escapes cleanly with no further pursuit.
+ HIT: You buy the party an escape route, but take Harm 1 and the heirloom is gone forever.
+ MISS: The enemy accepts your heirloom but turns on you anyway. They keep the treasure and press their attack with renewed fury.
+

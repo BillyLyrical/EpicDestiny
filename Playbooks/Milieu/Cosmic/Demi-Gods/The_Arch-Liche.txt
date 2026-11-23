@@ -1,0 +1,42 @@
+[III] Arch-Liche | Heart: 4
+Caster: Level III: Eldritch (Necromancy), Arcane (Abjuration)
+Signature: Looks(Imposing) Background(Academic) Drive(Survival) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+An immortal master of dark magic who has conquered death by anchoring their essence into a phylactery and living domain. They command the dead as an unyielding empire, harvesting souls to fuel their eternal existence while studying forbidden lore about mortality's secrets. Their withered hands still wield absolute authority over spirits and mortals alike, yet every act of dominion over death creates new tethers to the world they seek to transcend - a constant tension between preservation and decay that defines their endless reign.
+
+1) Raise the Unresting (Magic +INT)
+When you channel necrotic force to animate corpses for a task beyond ordinary grave-tending, roll+INT.
+ WIN: The dead rise and accomplish your purpose. Name one truth about death's nature they reveal to you.
+ HIT: They rise, but choose 1: they require your constant attention or they defile the land with unnatural rot.
+ MISS: The necrotic force ruptures; the nearest living creature suffers Harm 2 and the corpses turn on each other.
+
+2) Soul Siphon (Combat +DEX)
+When you strike a living foe to drain their vital essence or harvest from a fresh corpse, roll+DEX.
+ WIN: Deal Harm 3, heal yourself of one wound, and learn one secret the victim carried in life.
+ HIT: Deal Harm 2 and gain one Clue about them, but choose 1: they curse your name as they die or a nearby ally suffers Harm 1 from backlash.
+ MISS: The soul resists; you suffer Harm 2 and the victim escapes or strikes back at you.
+
+3) Command the Threshold (Social +CHA)
+When you speak with authority to spirits, undead entities, or mortals facing their own mortality, roll+CHA.
+ WIN: They obey your command or reveal what they fear most about dying.
+ HIT: They comply temporarily, but choose 1: they demand a binding oath in return or their obedience visibly costs them (aging, weakening).
+ MISS: They reject you; the nearest spirit or undead entity turns hostile and attacks you immediately.
+
+4) Cold Calculus of the Grave (Exploration +WIS)
+When you analyze a situation through the lens of absolute immortality and inevitable decay, roll+WIS.
+ WIN: You identify two vulnerabilities, secret passages, or death-traps that others miss entirely.
+ HIT: You spot one crucial weakness, but exploiting it requires sacrificing something valuable to you.
+ MISS: Your detachment blinds you; you overlook an unpredictable factor driven by living passion or luck.
+
+5) Sovereign Necropolis (Narrative +INT)
+When you bind a location - city, fortress, or region - into your phylactery's anchor and domain, roll+INT.
+ WIN: The place becomes your sanctuary; you know everything that dies within its borders and gain authority over all spirits there.
+ HIT: The binding holds, but choose 1: living citizens form a desperate rebellion or it draws the attention of a rival power seeking to destroy you.
+ MISS: The soul-binding snaps catastrophically; the location suffers Harm 3 and your phylactery's location is revealed to enemies.
+
+6) Rewrite the Ledger of Souls (Magic +WIS)
+When you alter the fundamental records of death to erase a soul, claim what should pass on, or grant unnatural permanence, roll+WIS.
+ WIN: The law of death changes as you design; name one being affected and how their fate is altered permanently.
+ HIT: Your alteration takes hold, but choose 1: an ancient power marks you for eternal war or the change creates an unintended void that something fills.
+ MISS: Cosmic order snaps back violently; your phylactery suffers Harm 3 and all undead within sight stagger and weaken significantly.
+

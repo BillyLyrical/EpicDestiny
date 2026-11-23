@@ -1,0 +1,41 @@
+[I] Lawful Evil | Heart: 3
+Signature: Looks(Imposing) Background(Trade,Rural,Outsider) Drive(Ambition) Weapon(Improvised,Light) Armour(None) Kit(Influence,Survival)
+
+A tyrant who weaponizes law and hierarchy, binding others in chains of obligation while serving only themselves. They believe authority is legitimate only when enforced through proper channels - contracts signed, precedents set, punishments administered within jurisdiction. Their cruelty is never arbitrary; it is always sanctioned, documented, and beyond appeal. Yet their systems contain the seed of subversion: every contract has a loophole, every subject harbours resentment, every decree invites defiance. They build empires of paper and enforce them with iron.
+
+1) Tyrant's Command (Social +CHA)
+When you issue an order to someone beneath you in rank or power, roll+CHA.
+ WIN: They obey without question. You gain a concrete anchor - their signature on a document, public acknowledgment of your authority, or a debt they cannot deny.
+ HIT: They obey but choose one: they resent you and will plot against you later; they follow the letter but not the spirit; they demand a promise or reward first.
+ MISS: They defy you openly before witnesses. Your authority is challenged. You must either enforce your will with force or accept the loss of face.
+
+2) Web of Contracts (Narrative +INT)
+When you draft, invoke, or exploit a binding agreement, roll+INT.
+ WIN: The contract is airtight. You define the consequences of breach and gain leverage over the signatory - something they value that you now control.
+ HIT: The contract holds but has a complication: a loophole someone may find, an ambiguous clause open to interpretation, or a condition that benefits both parties equally.
+ MISS: The contract is flawed or the signatory had protections you missed. Your authority over them is void and the GM reveals how it backfires on you specifically.
+
+3) Exploit Weakness (Exploration +WIS)
+When you study an enemy to identify their vulnerabilities, roll+WIS.
+ WIN: You discover two exploitable weaknesses and know which will break them fastest. You gain a Clue about their hidden dependency or fear.
+ HIT: You find one weakness but acting on it causes collateral damage, alerts others, or requires sacrificing an asset you value.
+ MISS: Your analysis is flawed. The GM reveals a hidden strength or countermeasure they have prepared that you failed to anticipate.
+
+4) Blackmail (Risk +CHA)
+When you leverage compromising information to force someone against their interests, roll+CHA.
+ WIN: They comply and keep quiet. You now own a piece of them - a recurring obligation they must fulfil to maintain your silence.
+ HIT: They comply but choose one: they demand something in return; they try to expose you simultaneously; they comply so poorly it creates a new problem.
+ MISS: They call your bluff or reveal they already knew. Your leverage evaporates and they now suspect what you know about them.
+
+5) Cruel Law (Combat +STR)
+When you punish someone bound, helpless, or within your legal jurisdiction, roll+STR.
+ WIN: You inflict Harm 2 and break them - terrified, permanently marked, or publicly shamed as an example to others.
+ HIT: You inflict Harm 1 but it draws a reaction: a witness is horrified, the victim whispers a curse that may spread, or you enjoy it more than you should.
+ MISS: You exceed your legal authority. A witness objects formally, the victim fights back with surprising strength, or you damage something you needed intact.
+
+6) Iron Decree (Thematic +INT)
+When you issue a decree reshaping rules in your domain - redrawing borders, redefining laws, claiming absolute authority - roll+INT.
+ WIN: Your decree becomes law. Everyone affected must comply or face consequences you define. You gain a concrete anchor of institutional power.
+ HIT: The decree holds but the GM names a powerful faction or individual who refuses to accept it. You must enforce it or watch your authority erode.
+ MISS: The decree is rejected. A coalition forms against you and your domain becomes unstable, with competing claims emerging from within.
+

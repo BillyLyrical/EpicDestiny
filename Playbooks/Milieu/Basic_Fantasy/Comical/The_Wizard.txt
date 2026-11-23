@@ -1,0 +1,42 @@
+[II] Alternatives / The Wizard | Heart: 2
+Caster: V (Arcane)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Scholarly, Esoteric)
+
+A walking paradox of towering intellect and staggering incompetence who manipulates the fundamental forces of reality yet still struggles with basic hygiene. Their strained robes conceal a nest-like beard and overstuffed satchel; their lens-cracked spectacles hide eyes that have seen too much forbidden knowledge. They move with dignified posture that fools no one, including themselves.
+
+1) Stand Back, This Will Be Glorious (Magic +INT)
+When you cast a spell without proper preparation, roll+INT.
+ WIN: It works flawlessly. You did not need preparation anyway. The effect is exactly as intended and slightly more impressive than expected.
+ HIT: It works, but choose one: the effect is slightly different than intended, it attracts minor attention from something nearby, or it works too well and overshoots its target area.
+ MISS: The spell does something entirely different and worse. You gain a Clue about what went wrong, but must deal with the immediate consequence first.
+
+2) Forbidden Knowledge? More Like Temporarily Restricted (Exploration +WIS)
+When you pursue dangerous arcane secrets or read forbidden texts, roll+WIS.
+ WIN: You learn something genuinely valuable and troubling. Gain a Clue that reveals a hidden connection between two seemingly unrelated elements in the situation.
+ HIT: You learn something useful, but attract the attention of something best left unnoticed. It knows where you are now.
+ MISS: The knowledge learns you back. You gain a Clue, but it comes with a price: mark Harm 1 or lose a piece of gear to the entity that guards this secret.
+
+3) I Have Researched This Extensively (Social +CHA)
+When you confidently explain an esoteric magical principle or justify reckless actions with ancient lore, roll+CHA.
+ WIN: They defer to your expertise and cooperate willingly. You gain a Clue about their true intentions from their reaction.
+ HIT: They reluctantly agree, but only because they want to see you fail. They will be watching for any mistake.
+ MISS: Your explanation reveals dangerous gaps. The person you are addressing now knows something you do not, and they intend to use it against you.
+
+4) A Minor Oversight (Risk +INT)
+When your overcomplicated plan backfires or a spell goes sideways, roll+INT.
+ WIN: You salvage something useful from the wreckage. Identify the real problem and pivot to a better approach that addresses the root cause.
+ HIT: You make it worse trying to fix it, but gain a Clue about the underlying mechanism at work. The situation is now more complex but more understandable.
+ MISS: The original problem now seems quaint by comparison. Mark Harm 1 and accept that your intervention has created a new, larger issue to deal with.
+
+5) I Meant to Do That (Thematic +CHA)
+When a spell goes catastrophically wrong and you try to play it off as intentional, roll+CHA.
+ WIN: Others buy your bluff entirely. You narrate the intended effect retroactively and they accept it as deliberate design on your part.
+ HIT: They do not believe you, but the results are oddly useful anyway. Choose one benefit from the botched effect that serves your current goal.
+ MISS: Your failure is too spectacular to ignore. The person witnessing this now has leverage over you - they know your true capabilities and will remember it.
+
+6) The Tome Clearly States... (Social +WIS)
+When you reference ancient, possibly cursed lore to bend a situation to your will, roll+WIS.
+ WIN: Others defer to your expertise without question. You dictate the terms of the interaction and gain a Clue about what the lore actually means.
+ HIT: They agree, but you accidentally invoke a clause that binds you to something. You get what you want, but now owe a debt or obligation.
+ MISS: You invoke something you should not have. Mark Harm 1 as reality pushes back against your misinterpretation of ancient wisdom.
+

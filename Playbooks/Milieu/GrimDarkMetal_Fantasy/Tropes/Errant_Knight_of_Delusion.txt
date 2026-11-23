@@ -1,0 +1,42 @@
+[II] GrimDarkMetal Fantasy / Errant Knight of Delusion | Heart: 3
+Caster: I: Divine (Blessing, Holy)
+Signature: Looks(Ragged) Background(Military) Drive(Devotion) Weapon(Heavy) Armour(Heavy) Mobility(Ridden) Kit(Survival)
+
+A half-starved, rust-caked knight-errant whose profound madness forces the foul reality of storm-demons and decaying cathedrals to conform to his rigid, romantic code of chivalry. Riding an emaciated mule with a splintered wooden lance, he charges windmills and slays giants in equal measure, utterly convinced of his own majesty while the world around him rots into black salt and wizard runoff.
+
+1) Charge the Windmill (Combat +STR)
+When you lower your lance and ride directly into a foe or structure, roll+STR.
+ WIN: You strike true, dealing Harm 3 and knocking the target back or impaling it. Your mount surges forward with renewed vigour.
+ HIT: You land a punishing blow (Harm 2), but choose one: your lance splinters, your mount stumbles and you fall prone, or you ride straight into enemy lines.
+ MISS: You crash violently into stone or dirt, taking Harm 2. Your mount bolts in panic, leaving you exposed to the nearest foe's attack.
+
+2) Noble Delusion (Social +CHA)
+When you address a terrifying demon, tyrant, or abomination with courtly romance and knightly authority, roll+CHA.
+ WIN: The creature hesitates, stunned by your absolute refusal to fear it. It engages in formal discourse, giving your allies time to act while the creature watches expectantly.
+ HIT: The creature is baffled but chooses one response: it focuses all its wrath on you alone, demands a formal duel to the death, or its dark aura burns your flesh (Harm 1).
+ MISS: The monstrosity finds your chivalry offensive and attacks with unbridled brutality. Your allies must scatter as the creature tears at you first.
+
+3) Sanctified Ignorance (Risk +CON)
+When you ignore a horrific environmental hazard because you believe it to be a mere test of virtue, roll+CON.
+ WIN: Your righteous conviction protects you completely. You pass through unharmed and your allies see a clear path where they saw only death before.
+ HIT: You push through but the dark reality bites back - choose one: your armour suffers severe corrosion (armour step-down), you take Harm 2, or your mount panics and throws you.
+ MISS: Reality shatters your delusion with brutal force. You suffer the full brunt of the hazard (Harm 3) and are left gasping on the ground as your allies must decide whether to help you.
+
+4) Read the True Fiend (Exploration +WIS)
+When you study a complex situation, person, or ruined structure to uncover the demonic plot behind it, roll+WIS.
+ WIN: You perceive the hidden truth through your chivalric lens. Ask the GM two questions from this list and receive deadpan honest answers: What unholy corruption lies at the root of this place? Who here is trapped in demonic servitude and needs saving? What ancient vow or noble act can break this curse?
+ HIT: Ask one question, but your delusional interpretation forces you to adopt a strict knightly restriction for the scene (e.g., "I cannot strike from behind").
+ MISS: You completely misread the situation, mistaking an ally or innocent for an arch-demon. Your allies must correct you before disaster strikes.
+
+5) Chivalric Mantle (Magic +CHA)
+When you call upon holy vows to radiate an aura of courtly glory that repels dark magic, roll+CHA.
+ WIN: A brilliant halo of light surrounds you and your allies. All incoming magical damage or eldritch debuffs are halved for the scene, and nearby enemies recoil in discomfort.
+ HIT: The halo ignites but choose one: unstable storm-demons in the sky take notice and rain down lightning on your position, the spell drains your stamina (armour step-down), or the aura blinds your allies temporarily.
+ MISS: The spell fizzles, attracting the full attention of local eldritch entities. They converge on your location, drawn by the failed attempt at divine light.
+
+6) Reality-Bending Oath (Narrative +WIS)
+When you swear a solemn oath in the name of your courtly love or lost order to alter the flow of battle, declare one plausible narrative fact that becomes reality (e.g., "This demon's heart is vulnerable to iron," "This wall has a hidden flaw"). Choose one cost:
+- The oath imposes a severe personal taboo on you until fulfilled (the GM names it)
+- An enemy gains a parallel boon of equal weight
+- You suffer Harm 2 as reality resists your will
+

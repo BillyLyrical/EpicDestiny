@@ -1,0 +1,41 @@
+[II] Baroque Punk / Sinful Condottiere | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Survival) Weapon(Heavy) Armour(Heavy) Mobility(Foot) Kit(Combat)
+
+A battle-hardened mercenary captain burdened by blood-money and debt, ready to betray his noble paymaster and throw his disciplined heavy troops behind a lucrative heist if it secures safe retirement. Scars across a weathered jaw, fluted plate armour over tattered velvet, tired calculating eyes - this veteran knows honour does not buy bread, but authority over armed men is both power and vulnerability.
+
+1) Iron Command (Social +CHA)
+When you issue brutal, authoritative orders to mercenaries, guards, or panicked allies mid-chaos, roll+CHA.
+ WIN: They obey instantly without hesitation, holding the line or executing your maneuver perfectly.
+ HIT: They obey but choose 1: their morale shakes and they demand higher pay later; they execute the order sloppily with one mistake; you must step into danger to lead them personally.
+ MISS: Your authority breaks; troops panic, mutiny, or abandon their posts. One squad flees the field entirely.
+
+2) Sell Out the Paymaster (Risk +INT)
+When you make a secret pact with a rival faction to turn your guns against your current employer, roll+INT.
+ WIN: You orchestrate the betrayal perfectly, catching your old paymaster completely off-guard and securing your new deal without loss of troops.
+ HIT: The deal goes through but choose 1: your paymaster suspects treachery and doubles his guard; your own men grumble about broken contracts; the new employer cuts your guaranteed exit cut.
+ MISS: Your secret negotiations are exposed; your paymaster orders your immediate execution for high treason. Bounty hunters arrive within the hour.
+
+3) Wall of Steel (Combat +STR)
+When you lead a squad of heavy troops or brace your plate armour to hold a chokepoint, roll+STR.
+ WIN: You form an unbreakable barrier, dealing Harm 2 to attackers while preventing any enemy from pushing past you or harming allies behind you.
+ HIT: You hold the line but choose 1: your armour takes severe battering and you take Harm 1; an ally gets pinned; one of your men takes Harm 1.
+ MISS: The enemy line crashes through your guard, scattering your troops and leaving you surrounded. Take Harm 2.
+
+4) Battlefield Triage (Recovery +CON)
+When you bind wounds with field bandages and down harsh spirits alongside your veteran crew, roll+CON.
+ WIN: Clear a physical condition or recover 2 Heart, and mutual trust is restored as one ally gains renewed confidence.
+ HIT: Recover 1 Heart but choose 1: field surgery leaves a painful scar; your supplies run low; you spend the rest time arguing over pay shares.
+ MISS: The wounds fester or shock sets in. The wounded person takes Harm 1 and cannot move until treated again.
+
+5) Suppressive Volley (Combat +DEX)
+When you order your wheel-lock gunners or crossbowmen to lay down a devastating barrage of fire, roll+DEX.
+ WIN: Enemies in the target zone are pinned, take Harm 2, and cannot move or attack effectively while your allies advance.
+ HIT: The volley suppresses the target but choose 1: your gunners run out of powder; innocent bystanders are caught in crossfire and take Harm 1; smoke completely obscures the area for everyone.
+ MISS: The volley misfires or strikes your own allies in the chaos. One ally takes Harm 2.
+
+6) Tactical Retreat (Stealth +WIS)
+When you organise a disciplined, covered withdrawal from an unwinnable battle or compromised heist, roll+WIS.
+ WIN: You and your companions retreat safely without leaving wounded behind or giving enemies any chance to pursue.
+ HIT: You escape but choose 1: you must abandon heavy equipment or loot chests; one retainer is captured; pursuers stay right on your heels.
+ MISS: The retreat turns into a chaotic rout; your forces break and scatter into an ambush. Take Harm 1 and lose one piece of gear.
+

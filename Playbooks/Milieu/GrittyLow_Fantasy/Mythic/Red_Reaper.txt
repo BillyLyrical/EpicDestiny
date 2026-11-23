@@ -1,0 +1,41 @@
+[III] GrittyLow Fantasy / Red Reaper | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+An assassin whose name empties rooms - a shadow agent who kills with surgical precision and vanishes before the body hits the floor. Your reputation precedes you like cold wind before slaughter; targets hear your name and feel their mortality close in. You move through courts and slums alike, always watching from concealment, always planning the perfect strike that leaves no trace behind.
+
+1) Shadow Read (Exploration +WIS)
+When you study a person or place from concealment before acting, roll+WIS.
+ WIN: You see the approach route, count every threat, and identify your target clearly.
+ HIT: You learn one of those things but miss another - choose what you catch and what slips by.
+ MISS: Your scrutiny betrays you; someone perceptive notices you watching them.
+
+2) Silent Step (Stealth +DEX)
+When you move through guarded territory without detection, roll+DEX.
+ WIN: You pass completely unseen and learn something about what lies ahead inside.
+ HIT: You slip past but leave a trace - footprints, displaced dust, or a dropped item behind you.
+ MISS: You are detected and trapped between two threats that now converge on your position.
+
+3) Death Touch (Combat +DEX)
+When you strike a vital point with surgical precision, roll+DEX.
+ WIN: Deal Harm 2 to the target and choose two: they bleed profusely, are silenced, stagger back, or drop something valuable.
+ HIT: Deal Harm 1 but they grab your weapon as it enters them or cry out loud enough to alert others nearby.
+ MISS: Your strike misses entirely; you are exposed and the target now knows exactly where you stand.
+
+4) Reading the Room (Social +WIS)
+When you study a social gathering for threats and opportunities, roll+WIS.
+ WIN: Identify two targets or threats present and gain one Clue about their routines or hidden weapons.
+ HIT: You spot one threat but your scrutiny reveals your interest to others in the room watching you.
+ MISS: Your assessment is wrong; someone you assumed was safe turns out to be armed and hostile toward you.
+
+5) Mask of Faces (Performance +CHA)
+When you assume a disguise or new identity to infiltrate, roll+CHA.
+ WIN: Your disguise is flawless; gain one Clue about your assumed identity's connections or secrets.
+ HIT: The disguise holds but the real person you are impersonating appears nearby and notices you.
+ MISS: Someone recognises the real you beneath the mask and calls out your true name to those around them.
+
+6) Contract Kill (Narrative +INT)
+When you execute a formal assassination contract from planning through final blow, roll+INT.
+ WIN: The target is dead with no witnesses, evidence, or trail leading back to you; gain one Clue about the target's hidden secrets.
+ HIT: The kill is completed but choose one: a witness escapes, you take Harm 1 in the process, or the target was not who your client claimed.
+ MISS: The contract fails; the target escapes and now knows your name, making them harder to reach next time.
+

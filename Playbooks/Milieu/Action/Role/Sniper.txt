@@ -1,0 +1,38 @@
+[I] Action / Sniper | Heart: 2
+Signature: Looks(Unassuming) Background(Military) Drive(Protection) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A master marksman who operates from concealed perches beyond enemy reach, controlling engagements through patience, precision, and the single decisive shot. You calculate wind, distance, and heartbeat before pulling the trigger, turning stillness into a weapon. Your power lies not in speed or force but in the moment you choose to act - and everyone else's helplessness while they wait for it.
+
+1) One in the Chamber (COMBAT +DEX)
+When you take your moment to fire at a target from concealed range, roll+DEX.
+ WIN: Your shot finds its mark with lethal precision; the target drops or is disabled instantly and no one nearby realises where it came from.
+ HIT: You hit, but choose 1: muzzle flash reveals your general sector, the target survives wounded and takes cover, or your shot ricochets into nearby structures.
+ MISS: Your round misses or glances off heavy armour; your position is exposed immediately and hostiles open fire on you.
+
+2) Spotter's Eye (EXPLORATION +WIS)
+When you survey a location through high-magnification optics from distance, roll+WIS.
+ WIN: You map the tactical picture completely. Ask 2 questions: Where is the optimal entry point? Who is the highest-value threat present? Where are the security coverage gaps?
+ HIT: You gather useful intelligence but ask only 1 question from the list above.
+ MISS: You misread target positions or miss a counter-sniper team watching your sector; they now have you in their sights.
+
+3) Camouflaged Hide (STEALTH +DEX)
+When you set up a concealed firing position in brush, ruins, or elevated structures, roll+DEX.
+ WIN: You vanish into the environment completely, undetectable even to thermal or optical scans for as long as you remain still.
+ HIT: Your hide holds but choose 1: your line of sight is partially restricted, thermal signatures bleed out slightly, or your exit route becomes blocked.
+ MISS: A patrol or recon drone stumbles directly onto your position; they spot you and raise the alarm.
+
+4) Overwatch Killzone (THEMATIC)
+When you spend time establishing a concealed sniper nest with clear fields of fire, you designate an area as your killzone. While maintaining this position: any enemy entering your killzone must either take cover or face immediate suppressive fire from you; you may interrupt one enemy action per scene with a well-timed shot that forces them to halt or take Harm 1. This ends when you pack up, move, or are discovered.
+
+5) Iron Nerves (RECOVERY +CON)
+When you hold your position through freezing temperatures, incoming fire, or severe fatigue while waiting for the right moment, roll+CON.
+ WIN: You maintain absolute stillness and focus; physical discomfort and environmental penalties do not affect you for the scene.
+ HIT: You remain focused but choose 1: muscle stiffness slows your next action, your scope lens fogs temporarily, or you take Harm 1 from heat/cold strain.
+ MISS: Physical strain breaks your concentration or triggers a spasm; you flinch or shift position and anyone watching notices movement at your location.
+
+6) Laser Sight Ultimatum (SOCIAL +CHA)
+When you paint an enemy leader or hostile negotiator with a visible laser target designator to force compliance, roll+CHA.
+ WIN: The target recognises their immediate mortality and orders their squad to hold fire or surrender on your terms.
+ HIT: The target hesitates but choose 1: they demand a proof shot nearby, they order their men to locate your beam source, or they drop behind cover while their squad opens fire.
+ MISS: The laser reveals your exact position; heavy weapons are brought to bear on you immediately.
+

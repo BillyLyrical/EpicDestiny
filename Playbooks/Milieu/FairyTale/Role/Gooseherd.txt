@@ -1,0 +1,41 @@
+[I] FairyTale / Gooseherd | Heart: 3
+Signature: Looks(Ragged) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A dirt-speckled peasant who leads a noisy, ferocious flock of white geese, turning farmyard birds into sentinels, scouts, and sharp-beaked defenders. The Gooseherd moves through the world with country wit and watchful eyes, always ready to unleash honking chaos upon those who underestimate them or their birds.
+
+1) Release the Gaggle (COMBAT +STR)
+When you wave your willow switch and send your geese swarming over a target, roll+STR.
+ WIN: The flock deals Harm 2 to the target and blinds them with feathers for the rest of the scene.
+ HIT: The flock deals Harm 1 to the target but one goose is injured and must be carried out.
+ MISS: The geese panic and peck at you instead, dealing you Harm 1.
+
+2) Goose Step Sentinel (EXPLORATION +WIS)
+When you set your flock to guard a campsite, doorway, or perimeter, roll+WIS.
+ WIN: Nothing can approach unseen; the geese honk at the first sign of danger and you learn what it is before it strikes.
+ HIT: The geese raise an alarm but it is over a harmless woodland creature, wasting precious time.
+ MISS: A threat slips past the flock silently and you only notice when it is too late.
+
+3) Honk of Defiance (SOCIAL +CHA)
+When you and your lead gander make a loud, ridiculous scene to mock or intimidate an authority figure, roll+CHA.
+ WIN: The target loses their composure entirely, making a fool of themselves in front of everyone present.
+ HIT: The target is embarrassed but fixates their anger on you personally, singling you out.
+ MISS: Your display falls flat and the target takes it as a deliberate insult worthy of immediate punishment.
+
+4) Scavenge the Yard (CRAFTING +INT)
+When you send your birds to forage through a campsite, ruin, or market square, roll+INT.
+ WIN: They bring back exactly what you need - a lost coin, key, trinket, or useful food.
+ HIT: They find something useful but stole it from someone dangerous who will come looking for it.
+ MISS: The birds stir up trouble with a local guard dog or monster that now hunts your party.
+
+5) Golden Egg Prophecy (NARRATIVE +WIS)
+When you inspect an egg laid by your lead goose for omens and signposts, roll+WIS.
+ WIN: You gain a Clue about a coming danger or the location of a hidden sanctuary.
+ HIT: You gain a Clue but it comes with an ominous warning that complicates matters.
+ MISS: You misread the sign completely, mistaking a curse for a blessing and acting on false information.
+
+6) Stampede of the White Wings (COMBAT +CHA)
+When you sound your horn and unleash an overwhelming wave of geese upon a battlefield, roll+CHA.
+ WIN: The stampede deals Harm 3 to all enemies in the area and knocks them prone.
+ HIT: The stampede breaks the enemy line but also tramples your allies for Harm 1 each.
+ MISS: The flock gets turned around by wind or magic, trampling your own position for Harm 2.
+

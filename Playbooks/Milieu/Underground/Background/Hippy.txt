@@ -1,0 +1,41 @@
+[I] Underground Hippy | Heart: 3
+Signature: Looks(Eccentric) Background(Outsider) Drive(Rebellion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+A peaceful provocateur who disrupts established order through non-violence, altered perception, and communal connection. You wear tie-dye and bell-bottoms, carry the scent of patchouli, and believe that authority can be undone not by force but by changing how people see themselves and each other. Your methods seem harmless until they unravel the foundations of power itself.
+
+1) Anti-State Rhetoric (Social +CHA)
+When you preach against the establishment or challenge authority with peaceful logic in public, roll+CHA.
+ WIN: The target yields to your argument publicly; they abandon their current order or policy in front of witnesses.
+ HIT: They hesitate and back down, but assign a subordinate to watch you; you gain a Clue about their operations.
+ MISS: They brand you a subversive; two armed guards are sent to arrest you immediately.
+
+2) Psychedelic Shift (Magic +WIS)
+When you share a mind-altering substance or lead meditation to induce an altered state in someone, roll+WIS.
+ WIN: The target has a profound vision that reveals a hidden truth; they tell you the insight and act on it.
+ HIT: They become dazed and highly suggestible for one scene, but also paranoid about being manipulated.
+ MISS: Bad trip - the target becomes catatonic or violently paranoid; authorities are called to help them.
+
+3) Free-Love Aura (Performance +CHA)
+When you create an atmosphere of shared vulnerability among strangers at a gathering or protest, roll+CHA.
+ WIN: The group lowers their guards completely; one person reveals a secret they trust no one else with.
+ HIT: People are curious but cautious; you gain access to the space but must keep entertaining them.
+ MISS: Someone calls you a freak and leaves; others follow, breaking up the gathering entirely.
+
+4) Peace Offering (Thematic +WIS)
+When you offer food, a gift, or gesture of goodwill to an enemy who expects hostility, roll+WIS.
+ WIN: They accept and feel genuine obligation; they spare your life or grant you what you need right now.
+ HIT: They are confused but do not refuse; they treat you as neutral for one scene while they figure it out.
+ MISS: They reject it as a trick and become more hostile; you are now openly disliked by them and their allies.
+
+5) Subversive Flower (Stealth +DEX)
+When you use a non-violent object like a flower, music, or bead necklace to distract an aggressor, roll+DEX.
+ WIN: The attacker is momentarily stunned by the gesture; you slip away without taking Harm.
+ HIT: They are distracted but still aggressive; you can escape but they will pursue you relentlessly.
+ MISS: Your gesture is ignored or mocked; the attacker strikes you for Harm 2 before you can react.
+
+6) Communal Shelter (Exploration +CON)
+When you lead a group to a hidden safe house or commune to rest and recover, roll+CON.
+ WIN: The space is secure and welcoming; everyone recovers from their injuries and gains renewed confidence.
+ HIT: The space is habitable but precarious; you must spend the night keeping watch while others sleep.
+ MISS: The location is compromised by authorities; everyone takes Harm 1 from stress as they flee in panic.
+

@@ -1,0 +1,41 @@
+[I] Action / Combat Medic | Heart: 3
+Signature: Looks(Exhausted composure) Background(Military) Drive(Protection) Weapon(Light) Armour(Standard) Kit(Medical)
+
+A resilient field surgeon who stabilises catastrophic wounds under direct fire, managing triage decisions that determine who lives and who bleeds out. Calm exterior masks mounting exhaustion as they choose between patients with seconds to spare. Their expertise saves anyone but themselves, and every rescue costs something - supplies, time, or the next person in line for help.
+
+1) Field Triage (Recovery +WIS)
+When you treat a wounded ally during a brief lull in combat or behind cover, roll+WIS.
+ WIN: They recover from their injury and clear one physical debuff like bleeding or limping.
+ HIT: They recover, but choose one: your medical kit loses a charge, the treatment costs tactical initiative, or the patient's groan alerts nearby hostiles.
+ MISS: Your hasty treatment aggravates the wound; they take Harm 1 and gain a new physical debuff.
+
+2) Fire under Pressure (Combat +STR)
+When you haul a wounded ally across an exposed killzone to cover, roll+STR.
+ WIN: You reach cover safely with them, neither taking damage nor dropping anything.
+ HIT: You make it to cover, but choose one: you take Harm 1 from glancing fire, you drop medical gear, or your ally takes secondary trauma (Harm 1).
+ MISS: Enemy fire pins you down in the open while carrying them; they take Harm 2 and you must abandon them or both stay exposed.
+
+3) Stimulant Shot (Crafting +INT)
+When you administer a specialized combat adrenaline cocktail to an ally, roll+INT.
+ WIN: They move with enhanced speed and strength for the scene, ignoring all pain penalties.
+ HIT: They perform better but choose one: harsh crash afterward leaving them sluggish next scene, hyper-aggressive behaviour targeting nearest figure, or your stimulant supply runs low.
+ MISS: The cocktail causes adverse muscle spasms; they take Harm 1 and are locked in place until the scene ends.
+
+4) Rapid Diagnosis (Exploration +INT)
+When you quickly examine a wounded body, poison victim, or chemical agent site, roll+INT.
+ WIN: You identify the exact cause of injury, weapon used, or toxin instantly; gain a Clue about countering it.
+ HIT: You identify the issue but choose one: treating it requires specialized equipment you lack, or the analysis takes long enough that local conditions worsen.
+ MISS: You misidentify the trauma or toxin; your field treatment backfires and they take Harm 1.
+
+5) Combat Shock Stabilization (Risk +CON)
+When an ally takes a blow that would render them unconscious or dead, roll+CON.
+ WIN: Your emergency intervention keeps them conscious at the brink; they can still act once more before collapsing.
+ HIT: They stay conscious but choose one: you take Harm 1 keeping them upright, your last emergency medical charge burns out, or they are locked in place until the scene ends.
+ MISS: The trauma overpowers your intervention; the ally falls unconscious and takes Harm 2 from shock.
+
+6) Bedside Authority (Social +CHA)
+When you command a panicked ally, civilian, or VIP to stand firm or follow medical orders, roll+CHA.
+ WIN: They snap out of panic and follow your orders explicitly.
+ HIT: They obey but choose one: they demand immediate evacuation afterward, they require a heavy sedation promise, or they snap back into panic if left alone.
+ MISS: They panic completely, breaking cover or escalating the situation; everyone nearby takes Harm 1 from the chaos.
+

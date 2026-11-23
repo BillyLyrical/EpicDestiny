@@ -1,0 +1,42 @@
+[I] Baroque Punk / Alchemical Homunculus | Heart: 1
+Caster: Level II: Transmutation, Venom, Blood
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+A miniature humanoid brewed in an alchemist's glass retort from quicksilver, toad-root, and stolen blood, you wander the world seeking true soulhood. Your translucent glass-like skin reveals glowing amber eyes and visible quicksilver veins beneath a miniature velvet tunic. You smell of sulfur and vitriol, crowned with chipped porcelain. Mortals treat you as lab monster or pet, but through alchemical mutagens and your tiny elusive form you prove yourself more than an artificial creation - risking shattering at every step toward something greater.
+
+1) Caustic Venom Strike (Combat +DEX)
+When you strike from hiding or spit acidic vitriol into a foe's eyes, roll+DEX.
+ WIN: Deal Harm 2 as acid damage and choose one: blind the target for the scene, melt their weapon or lock, slip into narrow cover unseen.
+ HIT: You inflict Harm 1 acid damage but choose one: your acid splash singes an ally's clothing, you exhaust your venom glands (no further acid this scene), you reveal your tiny location to nearby guards.
+ MISS: Your caustic spit misfires and splashes back onto yourself for Harm 2. The target now knows exactly where you are hiding.
+
+2) Keyhole Slip (Stealth +DEX)
+When you exploit your miniature size to squeeze through keyholes, drainage grates, or cracks in stone walls, roll+DEX.
+ WIN: You pass through effortlessly and unnoticed, emerging on the other side ready for action.
+ HIT: You slip through but choose one: you drop a tiny item from your pack behind you, the squeeze cracks your glass skin (take Harm 1), you emerge into an unexpected hazard such as dripping water or crawling insects.
+ MISS: You get stuck fast in a narrow iron lock or pipe. Guards approach and spot your protruding limbs.
+
+3) Alchemical Distillation (Crafting +INT)
+When you harvest chemical ingredients from dead monsters, plague corpses, or noble larders to synthesize reagents, roll+INT.
+ WIN: You create potent alchemical products. Choose two: a vial of deadly poison for one target, an explosive flash powder charge, a healing restorative draught, a cloud of choking toxic smoke.
+ HIT: You harvest reagents and gain one product but choose one: the process releases a foul stench that alerts nearby enemies, you ruin part of the specimen leaving it useless, your tools become contaminated for future work.
+ MISS: The reagents react violently, exploding in your face for Harm 2. All remaining ingredients are destroyed.
+
+4) Plea for a Soul (Social +CHA)
+When you appeal to a mortal's compassion or superstitious dread to gain aid or mercy, roll+CHA.
+ WIN: Your unnatural fragile beauty touches their heart. Choose one: they offer you safe harbour from pursuers, they share a guarded secret with you, they protect you from an attacker at personal risk.
+ HIT: They respond but choose one: they treat you as a prized pet rather than an equal, they demand a dangerous alchemical favour in return, an Inquisitor witnesses their sympathy and takes note of you both.
+ MISS: They recoil in disgust, viewing you as an unholy homunculus demon that must be crushed. They call for help or attack immediately.
+
+5) Mutagenic Overdrive (Risk +CON)
+When you drink a concentrated cocktail of all your mutagens at once to undergo a violent monstrous surge, roll+CON.
+ WIN: Your tiny frame swells into a grotesque razor-clawed terror for one brief exchange. Choose two: deal double damage to a massive foe, tear open a heavy iron door, hurl a full-grown human across the room, grow bat-like wings for flight.
+ HIT: You achieve tremendous power but choose one: after the effect ends you collapse into a fragile cracked state (take Harm 2), your glass core sustains structural damage requiring repair, you drain all remaining mutagen supplies.
+ MISS: Your body rejects the violent mutation, shattering your glass shell from within for Harm 4. You lie in pieces on the floor.
+
+6) Analytical Sight (Exploration +WIS)
+When you examine a mechanism, alchemical potion, or anatomical specimen with your microscopic vision, roll+WIS.
+ WIN: You discern its exact nature. Choose two: identify hidden poisons or magical curses, locate the structural flaw in a vault or machine, determine the target's physical weakness, trace the origin of an unknown substance.
+ HIT: You learn its function but choose one: the intense focus strains your glass eyes (take Harm 1), you miss a secondary hidden trap nearby, the insight requires rare ingredients to act upon that you do not possess.
+ MISS: You misread a critical formula or mechanism, triggering a trap or reaction that deals Harm 2 to you or an adjacent ally.
+

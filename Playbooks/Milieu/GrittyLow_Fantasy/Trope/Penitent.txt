@@ -1,0 +1,42 @@
+[I] GrittyLow Fantasy / Penitent | Heart: 2
+Signature: Looks(Ragged) Background(Clerical) Drive(Devotion) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Survival)
+
+You carry a weight that no one else can see - a sin, a failure, a moment that defines everything you do now. You seek redemption through suffering, sacrifice, or service, but you are never sure you deserve it. Your guilt makes you reckless in combat, honest to a fault in conversation, and stubbornly enduring when others would break.
+
+1) Flagellant's Fury (COMBAT +STR)
+When you fight with the desperate strength of someone seeking pain rather than victory, roll+STR.
+ WIN: Deal Harm 2 and choose 1: break their guard, create an opening for an ally, or sacrifice your position to protect someone nearby.
+ HIT: You fight with self-destructive abandon. Choose 1: you are reckless (they get a free strike), you hurt yourself (take Harm 1), or you are exposed (your back is open).
+ MISS: Your fury turns inward. Take Harm 2 and the enemy gains the advantage.
+
+2) Confession (SOCIAL +CHA)
+When you reveal your guilt to someone, hoping to connect or manipulate them through shared pain, roll+CHA.
+ WIN: They are moved by your honesty. Gain a Clue about their own hidden guilt and they owe you a minor favour.
+ HIT: They are uncomfortable. Choose 1: they pity you (but keep their distance), they are suspicious of your motives, or they share their own guilt but demand secrecy.
+ MISS: They are repulsed. They turn on you or flee, and someone nearby witnesses your breakdown.
+
+3) Penitent's Vigil (EXPLORATION +WIS)
+When you keep watch through the night, meditating on your sins while others sleep, roll+WIS.
+ WIN: Your vigil reveals something hidden. Gain 2 Clues about dangers, people, or situations in your vicinity.
+ HIT: You sense something but cannot identify it clearly. Choose 1: you see danger but not its nature, you have a vision that stuns you (disadvantage on next action), or you feel a presence watching you.
+ MISS: Your vigil is disturbed by an intruder or threat that takes advantage of your meditation.
+
+4) Bear the Burden (RISK +CON)
+When you step in to take a hit meant for someone else, roll+CON.
+ WIN: You absorb the blow completely. The ally takes no harm and you gain a Clue about the attacker's technique or weakness.
+ HIT: You take the worst of it. Choose 1: you are wounded (take Harm 2), you are staggered (cannot act next turn), or your armour fails (lose its protection).
+ MISS: The blow is devastating. Take Harm 3 and the attacker presses their advantage against you or your ally.
+
+5) Atonement's Price (THEMATIC)
+When you endure extreme hardship - cold, hunger, pain, deprivation - to achieve a goal that matters to your penance:
+ Choose 1:
+- You push through without complaint and gain a Clue about the path forward.
+- Your body breaks down (take Harm 2) but an ally nearby gains strength from witnessing your endurance.
+- You collapse after achieving the immediate goal, requiring rest or aid before continuing.
+
+6) Absolution (SOCIAL +INT)
+When you offer forgiveness or mercy to someone who does not expect it - especially an enemy or wrongdoer - roll+INT.
+ WIN: They are stunned into stillness. Choose 1: they join your cause temporarily, they spare someone's life, or they reveal a secret they have kept.
+ HIT: They are moved but conflicted. Choose 1: they are grateful but wary, they want to earn your forgiveness through action, or they suspect you have an agenda.
+ MISS: They do not believe you. Your offer is seen as weakness or mockery, and they strike at you or your position.
+

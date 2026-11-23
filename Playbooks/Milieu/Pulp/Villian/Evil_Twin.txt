@@ -1,0 +1,38 @@
+[I] Pulp / Evil Twin | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+You are the dark reflection of someone else's life, armed with their face, their skills, and none of their morals. You infiltrate by becoming what others expect to see, then twist that trust into ruin. Your greatest weapon is not your gun or knife but the confusion you sow about who is real and who is merely wearing a borrowed skin.
+
+1) Uncanny Resemblance (Stealth +CHA)
+When you walk into a restricted area relying on your face and stolen mannerisms, roll+CHA.
+ WIN: You bypass security flawlessly. The GM gives you one Clue about the place's layout or routines.
+ HIT: You get in but arouse suspicion. Choose: leave evidence that could identify you later, or owe a guard a favour they will call in soon.
+ MISS: Someone recognises you as an imposter and raises the alarm immediately.
+
+2) Always One Step Ahead (Risk +INT)
+When you reveal a trap or contingency prepared for this exact situation, roll+INT.
+ WIN: The trap springs perfectly. Deal Harm 2 to your target and gain one Clue about their next move.
+ HIT: The trap works but catches you too. Deal Harm 1 to yourself and Harm 1 to your target.
+ MISS: They saw it coming and reverse the trap on you, dealing Harm 2 to you instead.
+
+3) Mirror Strike (Combat +DEX)
+When you mimic an opponent's fighting style to counter their attack, roll+DEX.
+ WIN: You perfectly counter them. Deal Harm 2 and disarm them or knock them prone.
+ HIT: You deal Harm 1 but take their strike in return for Harm 1.
+ MISS: You misread their technique entirely; they land a clean blow dealing Harm 3 to you.
+
+4) Gaslight (Social +CHA)
+When you try to convince someone they are wrong about a vital fact or your identity, roll+CHA.
+ WIN: They believe your lie completely and act on it without question.
+ HIT: They become uncertain and hesitant. Spend one Clue to force them to act on your lie, or they back away confused.
+ MISS: They see through the deception and grow violently angry, immediately taking hostile action against you.
+
+5) The Villain's Monologue (Narrative +WIS)
+When you corner a foe and explain your master plan to them, roll+WIS.
+ WIN: Your words paralyse them with despair; they freeze in place for the rest of the scene.
+ HIT: You buy yourself time but they notice a flaw in your plan that could be exploited later.
+ MISS: You talk too long; they use the distraction to strike you for Harm 2 or escape entirely.
+
+6) The Prestige (Thematic)
+Once per session, when you have been disguised as someone else during a scene, you can dramatically reveal your true form at any moment. When you do, immediately take one action before anyone else reacts and the GM must describe how everyone present reacts to seeing you.
+

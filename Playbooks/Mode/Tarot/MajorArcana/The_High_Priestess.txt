@@ -1,0 +1,38 @@
+[I] The High Priestess | Heart: 1
+Signature: Looks(Striking) Background(Academic) Drive(Curiosity) Weapon(Light) Armour(None) Kit(Esoteric)
+
+The silent guardian of secrets that exist between words, who reads the language of silence and dreams. You sit at the threshold where conscious knowledge ends and the vast unconscious begins, wielding what others cannot even perceive. Your power lies not in action but in perception - seeing truths hidden from all, speaking warnings no one heeds, carrying burdens of knowledge that weigh heavier with each revelation.
+
+1) Cryptic Warning (Social +CHA)
+When you deliver an ominous but carefully worded prophecy to someone who can still change their course, roll+CHA.
+ WIN: They heed your warning; choose two - they alter their plans, they owe you for the insight, you see the full picture behind what you warned about.
+ HIT: They half-believe you; choose one - they dismiss you as superstitious, they act on the wrong part of your warning, they demand proof before acting.
+ MISS: Your warning is ignored or misinterpreted; the person takes Harm 1 from the event you foresaw and blames you for not being clearer.
+
+2) Reading the Margins (Exploration +WIS)
+When you search for what is hidden in the spaces between obvious things - documents, conversations, scenes - roll+WIS.
+ WIN: You find the concealed truth; choose two - you discover what was hidden, you know who hid it, you understand why they hid it.
+ HIT: You find a clue but not the whole truth; choose one - the clue implicates someone you trust, finding it alerted whoever hid it, the clue is part of a larger pattern you do not yet grasp.
+ MISS: What you find is a trap laid for seekers; take Harm 1 and the GM reveals what was really hidden from everyone.
+
+3) Silent Observation (Stealth)
+You can always watch a scene unfold without being perceived, provided you remain still and say nothing. While observing silently, you notice details others miss: tells in speech, concealed objects, power dynamics at play. You cannot act or speak while using this ability; the moment you do, your observation ends.
+
+4) Intuitive Flash (Narrative +INT)
+When something clicks into place beyond logic - a connection between unrelated events, the true meaning behind words spoken - roll+INT.
+ WIN: The insight is clear and actionable; choose two - you know exactly what to do next, you understand the deeper truth at work, you see how seemingly separate threads connect.
+ HIT: The flash is partial or overwhelming; choose one - you understand but cannot act on it yet, the insight reveals something dangerous about yourself, acting on it requires a personal sacrifice.
+ MISS: The flash blinds you to simpler truths; take Harm 1 from overthinking and miss an obvious opportunity right in front of you.
+
+5) Behind the Curtain (Social +CHA)
+When you reveal a hidden truth to someone who is not ready to hear it, roll+CHA.
+ WIN: They accept the truth despite their unpreparedness; choose two - they are transformed by understanding, they become your devoted ally, they owe you their new perspective.
+ HIT: They resist but cannot deny it; choose one - they accuse you of lying while secretly believing you, the truth causes them visible pain, they try to destroy evidence of what you revealed.
+ MISS: The truth shatters something in them; take Harm 1 from their reaction and they now view you as a threat rather than a messenger.
+
+6) Dream Eater (Risk +WIS)
+When you enter someone's dreams to extract information or plant suggestions while they sleep, roll+WIS.
+ WIN: You gain what you seek; choose two - you learn their deepest fear, you implant a suggestion that takes root in their waking mind, you see memories from their past.
+ HIT: You gain partial knowledge at a cost; choose one - the dreamer becomes aware of your presence and will remember you, you see something in their dreams you cannot unsee, the dream fights back against your intrusion.
+ MISS: You are trapped in the dream while their body sleeps; take Harm 2 when they wake and you are forced out violently.
+

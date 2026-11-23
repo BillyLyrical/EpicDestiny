@@ -1,0 +1,42 @@
+[II] High Fantasy / Mountain Dwarf Smith | Heart: 4
+Caster: I: Arcane (Runic)
+Signature: Looks(Imposing) Background(Trade) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Technical)
+
+A stubborn subterranean artisan who bends metal and stone to their will. They anchor the front line with masterwork gear and mountain-born resilience, finding stress points in enemy armour as easily as in crumbling masonry. Their pride is unyielding; so is their hammer.
+
+1) Hammer & Anvil (Combat +STR)
+When you strike a foe's armour or weapon at its weakest point:
+ WIN: Deal Harm 2 and shatter their guard - they drop prone or lose their shield entirely.
+ HIT: Deal Harm 1, but your swing overextends; an adjacent enemy strikes you for Harm 1.
+ MISS: Your hammer sparks harmlessly off solid plate; the foe seizes the opening and deals you Harm 2.
+
+2) Temper Stone and Steel (Crafting +INT)
+When you repair damaged gear or reinforce a structure during a lull in action:
+ WIN: The work is masterwork quality - grant an ally Superior armour for this scene or seal a breach completely.
+ HIT: You finish the job, but it consumes rare materials or holds firm for only one more encounter.
+ MISS: The metal warps or stone cracks; the gear breaks entirely and you waste valuable time.
+
+3) Deep Lore of the Earth (Exploration +WIS)
+When you examine stonework, tunnels, or worked metal to discern hidden secrets:
+ WIN: You identify two key features - a structural flaw, hidden passage, trap trigger, or origin mark. Gain 2 Clues.
+ HIT: You spot one feature, but acting on it requires specialised tools or exposes you to Harm 1 from the environment.
+ MISS: You misread the stone; a support beam groans and collapses, dealing Harm 2 to whoever stands nearest.
+
+4) Runic Inscription (Magic +INT)
+When you etch an ancient dwarf rune into gear or stone before battle begins:
+ WIN: The rune glows with subterranean power - your next attack deals Harm 3, or a nearby ally shrugs off their first Harm this scene.
+ HIT: The rune holds, but it burns out after one use and leaves you drained; take Harm 1 from exhaustion.
+ MISS: The rune fractures violently, blasting you with raw ward magic for Harm 2 and shattering the item.
+
+5) Granite Stance (Combat +CON)
+When you plant your boots and refuse to yield a choke point or doorway:
+ WIN: You become an immovable barrier; no enemy passes without striking you first, and you intercept any attack aimed at adjacent allies.
+ HIT: You hold the line, but your armour buckles under the pressure - take Harm 1 and you cannot move until next turn.
+ MISS: The line breaks; enemies pour through and deal Harm 2 to whoever stands behind you.
+
+6) Masterwork Shatter (Risk +STR)
+When you strike a structural support, massive construct, or legendary weapon at its exact stress point:
+ WIN: You completely shatter the target or create a massive breach that buries one enemy under rubble.
+ HIT: You crack the target open, but flying debris strikes an ally for Harm 1 and traps your hammer in the wreckage.
+ MISS: Your hammer bounces off harmlessly; the shockwave rattles you to the bone and deals you Harm 2.
+

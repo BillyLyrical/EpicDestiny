@@ -1,0 +1,42 @@
+[II] Baroque Punk / Artificer | Heart: 3
+Caster: Level II: Transmutation, Runic
+Signature: Looks(Eccentric) Background(Trade) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Technical)
+
+A visionary inventor and master clockmaker who bends classical mechanics and volatile alchemy to deploy brass automatons, repeating crossbows, and siege engines amidst a dogmatic Renaissance. Oil-stained leather apron, brass magnifying monocle, calloused grease-smudged fingers, ticking gear-harness, dishevelled powdered wig, keen calculating eyes.
+
+1) Repeating Crossbow Burst (COMBAT +DEX)
+When you unleash a rapid hail of steel bolts from your spring-loaded repeating crossbow at a target or group:
+ WIN: Your bolts strike true, dealing Harm 2 to the target or spraying close foes for Harm 1 each. The mechanical clatter draws attention but you maintain your position.
+ HIT: You deal the damage, but choose one: the magazine jams (requires an action to clear), you consume extra ammunition, or the noise alerts distant guards.
+ MISS: The mainspring snaps or gears jam completely. You are left defenseless and take Harm 1 from recoil or a counter-attack.
+
+2) Automaton Command (COMBAT +INT)
+When you direct your clockwork companion to perform a complex tactical action (distract, body-block, seize objective):
+ WIN: The automaton executes flawlessly. It deals Harm 1 to an enemy, absorbs a blow for you or an ally, or pins an opponent in place.
+ HIT: It succeeds but takes internal strain. Choose one: its gears grind loudly (alerting others), it absorbs the hit and suffers visible damage, or it completes the task but is too wind-down to act again until repaired.
+ MISS: The automaton's spring winds down or steering locks up. It malfunctions, possibly turning on a nearby ally or dropping its objective.
+
+3) Field Disassembly (EXPLORATION +WIS)
+You can always disarm simple locks, bypass basic clockwork traps, and dismantle minor mechanisms without rolling. When facing a complex or unfamiliar device:
+ WIN: You instantly understand its internal mechanics. You safely disarm, unlock, or dismantle it in seconds and gain 1 Clue about the device's origin or purpose.
+ HIT: You bypass it but choose one: loud clattering racket, triggers minor fail-safe, or destroy your own tool to do so.
+ MISS: Trigger the trap accidentally; take Harm 1 and the device activates fully against you.
+
+4) Greek Fire & Incendiary Pots (RISK +DEX)
+When you deploy your homemade incendiary device in a dangerous situation (throwing, igniting, or setting it to explode):
+ WIN: The pot shatters and erupts into liquid fire, dealing Harm 2 to all within range and destroying wooden structures or barricades.
+ HIT: You create the effect but choose one: fumes nauseate you (disadvantage on next physical roll), must be used immediately before leaking, or costs a valuable component from your kit.
+ MISS: Volatile chemicals ignite during assembly or deployment. Take Harm 2 and the GM describes how the fire spreads to an unexpected target.
+
+5) Overclocked Fury (RISK +CON)
+When you push your bodily endurance and mechanical gear past safe operating limits for a superhuman feat of speed or power:
+ WIN: You override all physical limits for one exchange. Your mechanical gear or weapons gain maximum effect (deal Harm 3 instead of normal) and you move with unnatural speed, reaching any point on the battlefield before others can react.
+ HIT: You achieve the feat but choose one: take Harm 1 from recoil/heat, your automaton shuts down for a minute, or your main weapon breaks until repaired.
+ MISS: Your gear suffers catastrophic breakdown and your body takes the full force. Take Harm 2 and your primary weapon is destroyed.
+
+6) Machina Calculus (NARRATIVE +INT)
+When you study an architectural blueprint, city gate, or fortified ducal palace to find structural flaws or hidden passages:
+ WIN: You calculate the exact stress points and hidden features. Ask the GM two questions from the list below; gain 1 Clue when acting on the answers: Where is the weakest structural point? Where are the hidden maintenance tunnels? What mechanical security traps guard the treasury?
+ HIT: Ask one question from the list.
+ MISS: Your calculations miss a crucial redesign or secret guard post. The GM reveals a hidden complication that puts your plan at risk.
+

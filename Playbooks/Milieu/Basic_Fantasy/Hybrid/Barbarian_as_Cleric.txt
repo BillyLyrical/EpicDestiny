@@ -1,0 +1,39 @@
+[II] Alternatives / Barbarian as Cleric | Heart: 4
+Caster: Level II: Primal (Fauna, Weather), Divine (Restoration, Banishing)
+Signature: Looks(Imposing, Ragged) Background(Outsider, Rural) Drive(Protection, Revenge) Weapon(Heavy, Improvised) Armour(Standard) Mobility(Foot) Kit(Survival, Esoteric, Medical)
+
+A fierce, spirit-haunted outlander who serves as healer, protector and executioner to a people who have never trusted temples or their polished gods. You carry the old spirits in your scars, hear their counsel in the wind, and read their judgements in bone, smoke and blood. You do not pray so much as bargain, threaten, howl and occasionally apologise. Your healing is painful, your blessings are unsettling, and your curses have a habit of outliving their targets.
+
+1) The Ancestors Remember (NARRATIVE +WIS)
+When you burn an offering, examine a battle-scar, or consult the bones to ask what the ancestors remember about a person, place or injustice, roll+WIS.
+ WIN: The spirits reveal a buried truth and a concrete Clue. Ask one question about a past betrayal, hidden danger or forgotten oath; receive a truthful answer.
+ HIT: They reveal the truth, but name someone living who must pay for it.
+ MISS: The spirits speak through something nearby, exposing a terrible secret and identifying you as the one who must answer for it.
+
+2) Blood Is A Sacred Thing (RECOVERY +CON)
+When you bind a wound with your own blood, invoke an ancestor, and tend someone who has suffered Harm, roll+CON.
+ WIN: Heal 2 Harm. The patient also receives a protective ancestral blessing against the source of their injury.
+ HIT: Heal 1 Harm, but you suffer Harm 1 as the spirits take their payment.
+ MISS: The wound closes badly or the spirits reject your offering. The patient suffers Harm 1 and their affliction becomes visibly supernatural.
+
+3) The Land Takes Your Side (EXPLORATION)
+You can recognise places where the old spirits dwell and ask them for shelter, warning or intervention. They will answer when you respect their territory, leave an offering, or defend something they claim. Their protection is local and never free: trespassers are misled, hostile creatures are disturbed, and those who violate the land become known to its inhabitants.
+
+4) Wrath Of The Unburied (COMBAT +STR)
+When you confront an undead creature, demon, desecrator or oathbreaker by invoking the rage of your ancestors and striking with primal fury, roll+STR.
+ WIN: Your blow inflicts Harm 3, ignores mundane armour, and drives lesser supernatural beings into retreat.
+ HIT: Inflict Harm 2, but the spirits demand a visible sacrifice: your weapon breaks, your armour steps down, or you suffer Harm 1.
+ MISS: Your fury attracts something far worse. Your attack inflicts Harm 1, but a hostile spirit manifests and recognises you as its enemy.
+
+5) No Curse Without A Name (MAGIC +CHA)
+When you mark an enemy with blood, ash or a spoken ancestral accusation, declaring the wrong they have committed, roll+CHA.
+ WIN: The spirits recognise your judgement. Your target is afflicted with a fitting supernatural curse until they make restitution or someone breaks the curse.
+ HIT: The curse takes hold, but its burden also falls upon someone innocent who is close to the target.
+ MISS: The spirits reject your judgement. Your accusation becomes known to everyone present, and the target learns the name of an ancestor who can be used against you.
+
+6) Stand Behind Me, Kin (THEMATIC +DEX)
+When you place yourself between someone under your protection and an imminent supernatural threat, declare them kin and refuse to yield, roll+DEX.
+ WIN: You intercept the threat, suffering its Harm yourself, then drive it back. Those you protect escape immediate danger and cannot be targeted by that threat while you stand.
+ HIT: You protect them, but suffer Harm 2 and are separated from them, trapped or driven to your knees.
+ MISS: Your protection fails. You suffer Harm 2, and the threat reaches one of your declared kin before you can intervene.
+

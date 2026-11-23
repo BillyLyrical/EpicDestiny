@@ -1,0 +1,38 @@
+[I] Fairy / Brownie | Heart: 1
+Signature: Looks(Unassuming) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A secretive domestic spirit that maintains the balance of a home through silent labour and strict social contracts. You work at night, leave small gifts for those who honour you, and exact petty but devastating revenge on those who slight you or break promises. Your power grows from reciprocity - mortals must leave offerings, and in return you protect their sanctuary from harm and chaos.
+
+1) Midnight Chores (CRAFTING +INT)
+When you spend the night maintaining a home unseen by its inhabitants, roll+INT.
+ WIN: You fix something broken or clean away chaos; the inhabitants wake refreshed and find a small gift. The GM gives you a Clue about what troubles them most.
+ HIT: You complete the task but leave a trace - a lingering scent of ozone, a pattern in the dust. An observant inhabitant will notice something is wrong.
+ MISS: Your effort causes more chaos (spilled flour, misplaced keys) and you are noticed as a pest or poltergeist. The inhabitants become wary and may set traps.
+
+2) Skitter in the Floorboards (STEALTH +DEX)
+When you move through a domestic space while mortals are present, roll+DEX.
+ WIN: You reach your destination unseen and unheard; you gain a position of advantage for your next action.
+ HIT: You arrive but leave a physical clue - a tiny footprint, a displaced object. Someone will know a small creature was here.
+ MISS: You are spotted or stepped on; take Harm 1 and the inhabitants become hostile, ready to crush what they see as vermin.
+
+3) Hearth-Guard's Blessing (MAGIC +WIS)
+When you protect a mortal inhabitant from harm within their own home, roll+WIS.
+ WIN: The threat is averted without them knowing; they feel an inexplicable sense of safety and the GM gives you a Clue about future dangers to this place.
+ HIT: You stop the threat but are seen or leave a clear sign - a shimmering shield, a sudden gust. The mortal is confused and suspicious of what saved them.
+ MISS: Your protection fails or causes accidental harm to the home; the mortal blames you for the misfortune and seeks to drive you out.
+
+4) Curdling Curse (MAGIC +CHA)
+When you are insulted, ignored, or cheated by a mortal inhabitant, roll+CHA.
+ WIN: Their food spoils, their luck turns sour, or their belongings vanish for days. They feel an oppressive wrongness in the home and must appease you to end it.
+ HIT: The effect is minor - milk sours, a key goes missing - lasting only until sunrise. It annoys but does not truly frighten them.
+ MISS: Your curse backfires; you are plagued by bad luck or misfortune for days while the mortal remains unaffected and smug.
+
+5) Mischievous Sabotage (RISK +CHA)
+When you deliberately sabotage a mortal's plan or tool to teach them a lesson, roll+CHA.
+ WIN: The sabotage is perfectly timed and devastating - the weapon jams during a fight, the carriage wheel falls off. The target is humiliated and learns their lesson.
+ HIT: The sabotage works but clumsily; it causes inconvenience rather than failure and may be traced back to you as deliberate mischief.
+ MISS: Your sabotage fails spectacularly; you are blamed for the malfunction and must flee the home immediately or face iron weapons.
+
+6) Claim Your Hearth (THEMATIC)
+When you choose a home to maintain, declare what the inhabitants must leave as an offering each night (cream, bread, a coin). While they honour this contract, your moves in that home function normally. If they forget or break it, choose one: curse their food and luck until they remember; abandon the home forever; or reveal yourself fully so they see what has protected them.
+

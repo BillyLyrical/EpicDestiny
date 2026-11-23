@@ -1,0 +1,42 @@
+[II] High Fantasy / The Caregiver | Heart: 3
+Caster: Level II: Divine (Holy, Restoration)
+Signature: Looks(Polished) Background(Clerical) Drive(Protection) Weapon(Martial) Armour(Heavy) Mobility(Foot) Kit(Influence)
+
+The Caregiver (ESFJ) stands as the warm centre around which communities and crews coalesce. They draw enemies' fire onto themselves while shielding those they love, healing wounds with genuine compassion rather than mere technique. Their radiant presence inspires loyalty and courage in allies, yet their habit of giving everything leaves them perpetually drained - a beacon that burns brightest when it risks burning out entirely.
+
+1) Beacon Of Hope (Performance +CHA)
+When you rally your allies with inspiring words or a radiant display of courage, roll+CHA.
+ WIN: Choose two. An ally shakes off fear or a debility. Your allies press the attack with renewed vigour. You create a moment of respite where everyone can recover.
+ HIT: Choose one.
+ MISS: Your speech falls flat and enemies notice your desperation; they focus their next assault on you, dealing Harm 1.
+
+2) Shield Of Fellowship (Combat +CON)
+When an ally within reach is struck and you interpose yourself to take the blow, roll+CON.
+ WIN: You absorb the damage entirely; your ally takes no Harm and stands firm, owing you a favour they will repay when it matters most.
+ HIT: You take Harm 2 but your defiance inspires your ally to press on despite their fear.
+ MISS: You are struck down; take Harm 3 and your ally is shaken, taking Harm 1 from shock at seeing you fall.
+
+3) Heart's Light (Recovery +WIS)
+When you comfort or heal someone with genuine care, roll+WIS.
+ WIN: They recover fully from their wounds and are filled with renewed hope for the journey ahead.
+ HIT: They heal but the effort drains you; take Harm 1 from exhaustion as your own reserves dwindle.
+ MISS: Your healing falters; they gain no relief and you are left drained, taking Harm 2 from the failed attempt.
+
+4) United We Stand (Combat +INT)
+When you lead a group in a coordinated attack, defence, or retreat, roll+INT.
+ WIN: The group acts as one seamless unit; they succeed at their task despite overwhelming odds.
+ HIT: Your leadership holds but enemies focus on you next; take Harm 1 from their concentrated attention.
+ MISS: Coordination breaks down; the group stumbles and an enemy exploits the confusion, dealing Harm 2 to one ally of your choice.
+
+5) Aura Of Warmth (Social +CHA)
+When you spend time with a community tending to them or sharing in their daily life, roll+CHA.
+ WIN: The community's morale soars; they willingly provide aid, shelter, or vital information without expectation.
+ HIT: They offer help but at a cost; you must fulfil a small promise or obligation to them before leaving.
+ MISS: Your presence unsettles them; they withdraw and you gain no support from them this time around.
+
+6) Righteous Rebuke (Thematic +WIS)
+When you stand against cruelty or oppression with burning conviction, roll+WIS.
+ WIN: Your words strike true; the target is forced to retreat or yield through sheer moral force alone.
+ HIT: You make an impact but the weight of injustice lingers; take Harm 1 from the emotional toll of witnessing such evil.
+ MISS: Your rebuke falls flat and the oppressor mocks you, gaining confidence to press their cruelty harder still.
+

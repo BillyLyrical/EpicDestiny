@@ -1,0 +1,42 @@
+[III] FairyTale / Pied Piper | Heart: 3
+Caster: III: Illusion (Sonic, Charm), Primal (Fauna)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Revenge) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A wandering musician in patchwork cloak and feathered cap who plays melodies that bend the minds of beasts, armies, and children alike. You offer salvation from plagues and perils - for a price that must always be paid. When promises break and debts go unpaid, your silver flute becomes an instrument of retribution, leading the precious into the dark woods where they cannot return.
+
+1) The Rat-Catcher's Lure (Magic +CHA)
+When you play a piercing melody to draw forth vermin, wild beasts, or swarms from the surrounding area, roll+CHA.
+ WIN: A massive swarm gathers completely under your spell; they do exactly what you command for the scene.
+ HIT: A swarm arrives but choose one: it causes minor collateral damage, takes time to assemble, or disperses when you stop playing.
+ MISS: The song draws out something far larger and hungrier than anticipated; it attacks the nearest living thing.
+
+2) Song of the Iron Step (Social +WIS)
+When you play a rhythmic march to force an incoming guard force or hostile crowd into step, roll+WIS.
+ WIN: The marchers fall into locked hypnotic precision, forced to move in whatever direction you lead them while you play.
+ HIT: They march along but choose one: their commander resists and can act freely, the strain gives you Harm 1, or they snap out of it if you take damage.
+ MISS: The rhythm breaks violently; the crowd turns on you with outrage.
+
+3) Lullaby for the Mountain (Recovery +INT)
+When you play a soothing ancient melody to lull a raging beast or hostile crowd into slumber, roll+INT.
+ WIN: The targets fall into calm sleep until disturbed by violence; your allies can slip past safely.
+ HIT: The targets sleep but choose one: you fall asleep alongside them, your pipe cracks, or one key target remains half-awake and suspicious.
+ MISS: The soothing notes sour; the targets wake enraged and attack.
+
+4) Sound the Shatter-Note (Combat +CON)
+When you blow a singular resonant high note at structural weaknesses, glass, or heavy armour, roll+CON.
+ WIN: The target shatters - gates splinter, glass explodes into blinding dust, enemy armour cracks open.
+ HIT: The target cracks but choose one: take Harm 1 from sonic backfire, lose your breath (cannot use this move again this scene), or deafen yourself and nearby allies temporarily.
+ MISS: The note ricochets off the target and rebounds directly into you; take Harm 2.
+
+5) Whispering Winds & Rumor-Song (Exploration +DEX)
+When you catch acoustic echoes in a hall, city square, or forest to gather distant secrets, roll+DEX.
+ WIN: You hear three clear secrets, plans, or upcoming betrayals spoken anywhere in the area; gain Clues about each.
+ HIT: You hear one key secret but the wind carries your own song back to a hostile listener who now knows your location.
+ MISS: You tap into a terrifying frequency; something ancient hears you and takes notice.
+
+6) The Unpaid Toll (Narrative +CHA)
+When a town, noble, or faction refuses to honor a bargain made with you and you play the song of reckoning, roll+CHA.
+ WIN: You lead away their most precious resource - youth, livestock, gold, or workers - into the dark woods; they cannot stop the procession by force.
+ HIT: The procession begins but choose one: a brave person can stand in the doorway to break the trance for one individual, or the act marks you as a notorious outlaw across the realm.
+ MISS: The song turns dark and uncontrollable; panic erupts around you and turns violent.
+

@@ -1,0 +1,39 @@
+[II] Baroque Punk / Friar Sulfur | Heart: 2
+Caster: Level I: Illusion, Divine
+Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Influence)
+
+A defrocked cleric who performs fake miracles that become real through the faith of those watching. You know the Church's secrets because you once served it, and now you use its own rituals against it - not to prove God exists but to demonstrate that belief itself creates reality. Your fraud produces genuine spiritual results, which troubles you more than any Inquisitor ever could.
+
+1) The Feather Of The Angel (Magic +CHA)
+When you present your fake relic and declare what miracle it performs, roll+CHA.
+ WIN: The miracle happens as declared. You gain a Clue about how belief shapes reality here.
+ HIT: The miracle happens but at a cost - take Harm 1, or the GM introduces a complication tied to the relic's fraudulence.
+ MISS: The relic fails catastrophically. The crowd sees through it and turns on you.
+
+2) The Confessional (Social +WIS)
+When you hear someone's confession, real or forced, roll+WIS.
+ WIN: Choose 3: learn their deepest sin; learn who they're protecting; learn what they fear most; they owe you a favour; gain a Clue about local Church politics.
+ HIT: Choose 2.
+ MISS: They confess something that makes you their enemy - take Harm 1 from their resentment or retaliation.
+
+3) The Sermon (Performance +CHA)
+When you preach to a crowd with theatrical fervour, roll+CHA.
+ WIN: The crowd hangs on your every word. Choose one effect: turn them against someone present; make them give you something they value; make them believe a specific lie; or stir them to riot against an authority figure.
+ HIT: You sway most but not all - the GM tells you who remains unconvinced and what they plan to do about it.
+ MISS: They turn on you. Take Harm 1 from their collective wrath.
+
+4) The Defrocked's Knowledge (Exploration)
+When you encounter a Church mystery, ritual, or locked door, the GM tells you what the official histories leave out and how it works. You know what you shouldn't - the heresies, the hidden mechanisms, the unspoken rules that govern sacred places. No roll required.
+
+5) The Brimstone Bargain (Risk +INT)
+When you're cornered and invoke the smell of sulfur to terrify your pursuers, roll+INT.
+ WIN: They choose: flee and drop what they carry; surrender and beg for absolution; or attack and risk the crowd's wrath if any witnesses remain.
+ HIT: Same as WIN but they get to keep one item or have one ally assist them in their choice.
+ MISS: They win and you're exposed - take Harm 2 and lose your position of advantage entirely.
+
+6) The Indulgence Trade (Recovery +CON)
+When you grant someone absolution for a specific sin they've committed or fear committing, roll+CON.
+ WIN: They believe they're forgiven and will do what you ask within reason - one clear favour, task, or piece of information.
+ HIT: They believe but the GM introduces doubt - they'll comply but watch for signs your authority is fake.
+ MISS: They see through it. Take Harm 1 from their scorn or retaliation.
+

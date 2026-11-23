@@ -1,0 +1,42 @@
+[III] GrittyLow Fantasy / Grand Inquisitor | Heart: 4
+Caster: Level II: Divine (Holy)
+Signature: Looks(Imposing) Background(Clerical) Drive(Justice) Weapon(Martial) Armour(Standard) Kit(Esoteric)
+
+A Witchfinder who hunts magic users with terrifying efficiency, equipped with silver, alchemy, and a faith that burns hotter than any spell. Their eyes see through lies; their hands never hesitate when condemning the guilty or burning heresy from the world.
+
+1) The Accuser's Eye (Social +CHA)
+When you study a person for signs of guilt or corruption, roll+CHA.
+ WIN: You see through their mask. Gain a Clue about what they hide and they must answer one question truthfully.
+ HIT: You sense something wrong but choose: they notice your scrutiny, you misjudge the nature of their guilt, or they're hiding something unexpected.
+ MISS: Your judgment is wrong. The person turns your accusation against you, gaining leverage over you in front of others.
+
+2) Detect Witchcraft (Exploration +WIS)
+When you search a place or object for forbidden magic, roll+WIS.
+ WIN: You identify the magic and gain two Clues about its source and purpose.
+ HIT: You sense magic but choose: the caster senses your scrutiny, you miss a secondary source, or the magic is disguised as something mundane.
+ MISS: Your detection fails. The real threat remains hidden while you focus on the wrong target, giving it an opening to act.
+
+3) Sacred Rebuke (Combat +CHA)
+When you invoke your faith to disrupt magical forces, roll+CHA.
+ WIN: You dispel the magic completely and deal Harm 2 to the caster as holy power strikes them.
+ HIT: You weaken the magic but choose: the caster retaliates with Harm 1 to you, the dispel is only partial and fades soon, or your voice cracks and allies doubt your conviction.
+ MISS: Your faith wavers visibly. The magic overwhelms you, dealing Harm 2 as it surges past your feeble protest.
+
+4) Interrogation (Social +INT)
+When you question a suspect using pressure and religious authority, roll+INT.
+ WIN: They confess everything. Gain two Clues about their network and plans.
+ HIT: They reveal information but choose: they lie about one detail, they demand a concession in return, or they resist further questioning.
+ MISS: They turn the interrogation against you, revealing your own secrets to anyone listening.
+
+5) Holy Ward (Exploration +CON)
+When you prepare a location with sacred symbols and silver dust, roll+CON.
+ WIN: The ward holds perfectly. All magical effects within are weakened and enemies suffer Harm 1 when they first enter.
+ HIT: The ward holds but choose: it's visible to magic users, it requires your constant attention, or it only blocks one type of magic.
+ MISS: The ward fails. Something ancient slips through the flawed preparation and takes position inside.
+
+6) Trial by Fire (Narrative +WIS)
+When you put a suspect to the ultimate test of fire, silver, or divine judgment, roll+WIS.
+ WIN: The trial reveals absolute truth. If guilty, they are destroyed. If innocent, they gain your loyalty and a Clue about their hidden worth.
+ HIT: The trial is inconclusive but choose: the suspect survives wounded, the truth is partial (guilty of something else), or the trial draws a crowd with strong opinions.
+ MISS: Your authority is challenged publicly. The suspect escapes or you've accused an innocent, and word spreads about your error.
+

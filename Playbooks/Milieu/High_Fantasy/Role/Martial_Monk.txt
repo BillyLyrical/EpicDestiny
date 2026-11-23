@@ -1,0 +1,42 @@
+[II] High Fantasy / Martial Monk | Heart: 3
+Signature: Looks(Striking) Background(Clerical) Drive(Devotion) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A disciplined martial artist who channels internal spiritual energy into lightning-fast strikes and impossible leaps. You seek inner balance while surrounded by chaos, helping others find calm even as you prepare for violence.  Through meditation and physical perfection, you transcend ordinary limits, your open-palm strikes can shatter bone or be shattered by plate armour; your attempts at peaceful resolution may save lives or invite devastating surprise attacks.
+
+1) Flurry of Strikes (Combat +DEX)
+When you unleash a rapid combination of unarmed blows or staff strikes at a foe, roll+DEX.
+ WIN: You strike multiple times before they can react; deal Harm 2 and enter a state of heightened spiritual awareness.
+ HIT: Your flurry lands but leaves you exposed; deal Harm 1 and choose one: your opponent catches your arm, slowing your next action, you step into another foe's reach, or you overextend and stumble backward.
+ MISS: The attacker seizes your momentum and throws you off balance; they gain a clear opening to strike at your exposed side.
+
+2) Mind Over Body (Recovery +CON)
+When you channel internal energy to purge poison, mend fatigue, or steel yourself against pain, roll+CON.
+ WIN: You clear one physical debuff or recover from Harm 1, and your breathing slows to a meditative rhythm that steadies nearby allies.
+ HIT: You clear the debuff or recover from Harm 1, but choose one: the effort leaves you gasping for air, slowing your next move, your stance drops temporarily, exposing your midsection, or your concentration breaks, leaving you vulnerable to distraction.
+ MISS: Your energy flow locks up; take Harm 1 as internal pain radiates through your body and the nearest enemy notices, stepping closer to press their advantage.
+
+3) Gaze of Serenity (Social +WIS)
+When you study a person's posture and breathing to read their true state, roll+WIS. On a WIN ask two questions; on a HIT ask one:
+- What emotion are they concealing?
+- Are they preparing to attack, flee, or deceive?
+- How can I best calm their aggression?
+On a MISS you misread them entirely and the GM reveals what you actually should have seen.
+
+4) Wind Walker (Risk +DEX)
+When you run along walls, leap across chasms, or drop from great heights, roll+DEX.
+ WIN: You land gracefully at your destination, moving with effortless grace that inspires awe in witnesses.
+ HIT: You reach your target but choose one: you stumble on landing, giving pursuers a clear shot, an item falls from your belt into the void below, or you take Harm 1 from the impact.
+ MISS: You miss your footing; take Harm 2 as you crash down among the pursuers below, surrounded and exposed.
+
+5) Iron Body Deflection (Combat +CON)
+When you attempt to catch a missile or turn aside a weapon blow with bare hands after meditating or winning a previous combat exchange, roll+CON.
+ WIN: You catch or parry cleanly, taking no harm; the attacker's weapon is dislodged from their grip and clatters away.
+ HIT: You deflect the attack but choose one: your hands are bruised and numb, slowing your next physical move, you drop held gear in surprise, or you're pushed back several paces, losing your footing.
+ MISS: The attack pierces your defense; take Harm 2 as it strikes home and your arms are left shaking and useless for a moment.
+
+6) Perfect Harmony (Thematic +CHA)
+When you refuse to return violence with violence after striking first in this encounter, seeking to disarm or neutralize an enemy peacefully, roll+CHA.
+ WIN: The target stands down or is disarmed without injury; if they were hostile, they now regard you with respect and hesitation.
+ HIT: Peaceful resolution requires a compromise; choose one: accept a physical wound (Harm 1) to show your sincerity, step into danger to protect the target from their own allies, or give up something of value as tribute.
+ MISS: Your peaceful attempt is taken as weakness; the foe lunges past you toward an undefended ally, forcing everyone to react.
+

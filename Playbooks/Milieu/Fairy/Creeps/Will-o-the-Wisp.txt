@@ -1,0 +1,39 @@
+[I] Fairy / Will-o'-the-Wisp | Heart: 1
+Caster: III: Illusion, Eldritch
+Signature: Looks(Exotic) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Esoteric)
+
+A flickering manifestation of lost souls that drifts through Feywild marshes, luring travelers toward their doom with promises of safe passage. You appear as a gentle guide - a cold flame offering direction in the darkness - but your light burns brightest when fed on despair and fear. Your hunger drives you to lead others astray, yet each act of deception risks exposing your true nature.
+
+1) Misleading Glow (Social +INT)
+When you project your light to guide someone through unfamiliar terrain or danger:
+ WIN: They follow blindly for an hour; you choose the destination.
+ HIT: They follow but grow suspicious after thirty minutes and may question the path.
+ MISS: Your light flickers out; they realize the trick, flee in terror, and become Hunted by you.
+
+2) Electric Sting (Combat +CHA)
+When you strike a foe with your cold fire from close range:
+ WIN: Deal Harm 2; target is stunned for one round.
+ HIT: Deal Harm 1; target is shaken and cannot take reactions next turn.
+ MISS: Your light flares wildly; the attack misses and reveals your position to nearby threats.
+
+3) Wink Out (Risk +DEX)
+When you need to escape or hide from immediate danger:
+ WIN: You vanish instantly; reappear anywhere within fifty feet in one round.
+ HIT: You vanish but leave a trail of cold mist; you can only reappear within twenty feet.
+ MISS: You flicker and fail to disappear; revealed and take Harm 1 from the backlash.
+
+4) Lure to the Mire (Exploration +WIS)
+When you lead someone toward a specific hazard like a bog, cliff, or trap:
+ WIN: They walk directly into the danger without noticing until it is too late; they are Trapped.
+ HIT: They hesitate at the edge; you must mark them as Hunted first to force them over.
+ MISS: They stop and look around; you are spotted and the hazard is revealed to everyone nearby.
+
+5) Feed on Despair (Recovery)
+When a creature within your light suffers a critical failure or takes Harm 3 or more, you can consume their despair. Choose one: heal yourself of Harm 1, or mark them as Hunted permanently. If they are already Hunted, take both benefits.
+
+6) False Hope (Magic +WIS)
+When you project a comforting illusion to lead someone astray:
+ WIN: They believe they are safe and follow your light into a trap of your choosing.
+ HIT: They follow but are uneasy; the illusion lasts only until they reach a crossroads or decision point.
+ MISS: The illusion shatters violently; the target is blinded for one round and knows you are an enemy - everyone nearby becomes Hunted by them, not just you.
+

@@ -1,0 +1,41 @@
+[I] Baroque Punk / Strings-Bound Marionette | Heart: 2
+Signature: Looks(Striking) Background(Outsider) Drive(Rebellion) Weapon(Exotic) Armour(Light) Mobility(Augmented) Kit(Subterfuge)
+
+A life-sized wooden marionette suspended by invisible spectral strings, dancing between human grace and uncanny horror. Your painted porcelain smile never wavers even as your joints creak and silver threads fray. Mortals see either a masterpiece of craftsmanship or an unholy abomination - rarely both at once. You seek to prove yourself more than artifice, yet your very existence proves you are not alive. The strings above pull in directions you cannot always predict, sometimes tugging against what you want to do.
+
+1) Dance Of The Suspended (COMBAT +DEX)
+When you leap and strike with uncanny marionette momentum, roll+DEX.
+ WIN: You land an impossible strike for Harm 2 and choose one: retreat vertically to the rafters, trip your foe flat, or leave a silver thread snagged on them that you can tug later.
+ HIT: You strike for Harm 1 but choose one: your strings catch on nearby architecture, your joints creak loudly drawing attention, or your attacker lands a glancing blow (Harm 1 to you).
+ MISS: Your strings slacken and you collapse into a heap of wooden limbs; your foe seizes the opening.
+
+2) Decoupled Reconnaissance (EXPLORATION +DEX)
+When you detach your head or a hand to scout ahead on its own, roll+DEX.
+ WIN: Your detached part moves silently under your control; choose two: peer into a locked room, steal a small key or document, or create a distant distraction that draws eyes away from you.
+ HIT: It moves as commanded but choose one: it takes glancing damage if discovered, you lose sight of it for a moment, or it leaves sawdust behind marking its path.
+ MISS: Your detached limb is trapped, crushed, or snatched by an enemy; you must recover it or leave it behind.
+
+3) Wood And Lacquer Craft (CRAFTING +INT)
+When you spend a quiet moment repairing your wooden frame with rasps and hide glue, roll+INT.
+ WIN: Your joints are re-sealed and lacquered; recover 1 Heart and remove one physical debuff affecting you.
+ HIT: You patch the worst damage but choose one: the glue needs time to cure (you cannot use your hands effectively until it sets), you consume all your spare timber, or the varnish smell reveals your hiding place.
+ MISS: A joint cracks under pressure during repairs; take Harm 1 and your frame is more fragile until properly fixed.
+
+4) Uncanny Stare (SOCIAL +CHA)
+When you tilt your porcelain head and fix unblinking glass eyes on a mortal, roll+CHA.
+ WIN: The unnatural stillness of your gaze breaks their composure; choose one: they freeze in terror, drop what they hold, or blurt out a truth they meant to hide.
+ HIT: They are disturbed but choose one: they back away and raise their guard, call out to prove you're just a toy, or demand someone else confirm what they see.
+ MISS: They realise you are an unholy abomination and attack with frantic, destructive fury; everyone nearby takes notice.
+
+5) Puppeteer's Grip (NARRATIVE +INT)
+When you attach invisible spectral cords to a living person or corpse and pull, roll+INT.
+ WIN: You control their movements like a puppet; make them open a gate, drop a weapon, or strike at a comrade once as you direct.
+ HIT: Your strings catch hold but choose one: the target fights your grip (they can resist with a roll), the strings snap after this single action, or the strain cracks a joint in your own arm (Harm 1).
+ MISS: The target's will surges back along the spectral cords; you take Harm 2 and your hands spasm uncontrollably for a moment.
+
+6) Splintering Block (RECOVERY +CON)
+When you interpose your hollow wooden body to absorb a blow meant for yourself or an ally, roll+CON.
+ WIN: Your solid wood frame stops the strike entirely; neither you nor your ally takes Harm.
+ HIT: You block the worst of it but choose one: your outer wood splinters (take Harm 1), a limb jams temporarily, or your attacker's weapon wedges in your torso and must be pried out.
+ MISS: The crushing strike shatters your wooden torso; take Harm 3 and scatter joint-pegs that must be gathered before you can move again.
+

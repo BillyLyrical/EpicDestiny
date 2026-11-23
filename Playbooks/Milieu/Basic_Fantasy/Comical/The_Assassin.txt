@@ -1,0 +1,41 @@
+[I] Alternatives / The Assassin | Heart: 2
+Signature: Looks(Polished) Background(Academic) Drive(Ambition) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A neurotic, goth perfectionist who knows every assassin's handbook by heart but panics when blood gets on his expensive gloves - unless he has had just enough wine to steady his trembling hands. He plans kills with obsessive detail, drinks for courage, and flees at the first sign of catastrophe, all while maintaining an air of scholarly detachment about the art of murder.
+
+1) Overthinking The Perfect Kill (Exploration +INT)
+When you spend time meticulously planning an assassination, roll+INT.
+ WIN: You anticipate their routine perfectly, procure the ideal weapon for the job, and leave no traceable evidence.
+ HIT: Choose one of the above. Acting on it draws attention or requires a sacrifice.
+ MISS: Your target becomes aware of your interest in them. They take precautions that complicate your approach.
+
+2) Liquid Courage (Risk +CON)
+When you drink alcohol to steady your nerves before violence, roll+CON.
+ WIN: You become cold and efficient. Take Harm 1 from the drink but gain a Clue about your target's vulnerability.
+ HIT: You are functional but sloppy. Choose one: You are visibly intoxicated and draw attention, or you overcommit and leave yourself exposed to counterattack.
+ MISS: You either vomit at a crucial moment or black out and wake up in a compromising situation with Harm 2.
+
+3) Theoretical Expertise (Narrative +INT)
+When you cite assassin lore, history, or mechanics in a relevant situation, roll+INT.
+ WIN: Gain a Clue about the target's habits or weaknesses from your extensive reading.
+ HIT: The information is correct, but impractical or requires a risky setup to exploit.
+ MISS: Your knowledge is tragically outdated or misleading. You act on false assumptions and waste your preparation.
+
+4) Panicked Escape (Stealth +DEX)
+When you fail catastrophically and need to flee, roll+DEX.
+ WIN: You vanish into the nearest shadow, crowd, or hiding spot without a trace.
+ HIT: You escape, but must drop something important in the process - your weapon, a clue, or your dignity.
+ MISS: You are spotted during your retreat. Your pursuers close in and you take Harm 2 as they strike at your back.
+
+5) Artisanal Murder Tools (Combat +DEX)
+When you use an excessively elaborate weapon or poison, roll+DEX.
+ WIN: It works beautifully and you retrieve it afterward without leaving a trace.
+ HIT: It works, but leaves evidence - a custom monogram, rare toxin trace, or requires expensive repairs.
+ MISS: It fails spectacularly. The blade snaps, the poison is just food colouring, or the mechanism jams at the worst moment.
+
+6) Reluctant Killer's Guilt (Thematic +WIS)
+The first time in a session you take a life in cold blood, roll+WIS.
+ WIN: You rationalise it cleanly - no immediate consequences to your composure or focus.
+ HIT: You are shaken. Choose one: You obsess over the details and lose sleep, or you need to confess to someone dangerous.
+ MISS: You freeze, vomit, or have a very inconvenient moral crisis that exposes you to those nearby.
+

@@ -1,0 +1,42 @@
+[II] High Fantasy / Devout Cleric | Heart: 4
+Caster: III: Divine (Holy, Restoration, Blessing, Banishing)
+Signature: Looks(Polished) Background(Clerical) Drive(Devotion) Weapon(Martial) Armour(Heavy) Mobility(Foot) Kit(Esoteric)
+
+A devout servant of the divine who channels holy energy to mend shattered bodies and banish corrupting evils. You wear polished ceremonial mail beneath a sun-patterned stole, carry a heavy silver holy symbol, and smell faintly of incense. Each miracle you perform incurs a Sacred Debt - a concrete obligation your deity expects you to fulfil: protect a pilgrim, deliver a relic, answer a vision's riddle. The GM introduces these debts into play as anchors. Ignore one, and the next time you pray or channel divine power, the deity's response comes with an additional cost chosen from that move's HIT options, even on a WIN.
+
+1) Smite the Corrupt (Combat +STR)
+When you strike a foe with holy fury while channeling divine power, roll+STR.
+ WIN: Deal Harm 2 to the target. Your weapon glows and the wound smokes - visible proof of holy judgement that lingers for hours. Mark one Sacred Debt.
+ HIT: Deal Harm 1. Choose one: your weapon flashes too brightly, revealing your position; you overextend, leaving your guard open; or the blow draws immediate attention from nearby enemies.
+ MISS: Your strike misses as your focus falters. The target seizes the opening and deals you Harm 2.
+
+2) Consecrated Touch (Recovery +WIS)
+Once per scene, when you lay hands upon a wounded ally to channel divine restoration, roll+WIS.
+ WIN: The target recovers from all Harm they currently suffer. Their wounds knit with golden light that lingers as proof of the miracle. Mark one Sacred Debt.
+ HIT: The target recovers from one instance of Harm. Choose one: you take Harm 1 drawing in their pain; your focus exhausts you, closing off further prayer this scene; or the miracle produces a loud burst of light alerting nearby foes.
+ MISS: The divine magic turns wild. The target gains no healing and you take Harm 2 as the energy backfires through you.
+
+3) Righteous Rebuking (Social +CHA)
+When you invoke your deity's sacred authority to intimidate or halt a hostile creature, roll+CHA.
+ WIN: The creature pauses in fear or awe, yielding their position or lowering their weapon. They must answer one question truthfully before resuming hostilities.
+ HIT: The target hesitates briefly but chooses one: they demand a test of your faith; they shift focus to attack an ally instead; or the effect draws attention from a greater threat nearby.
+ MISS: Your invocation rings hollow and offends the target. They deal you Harm 1 with contemptuous mockery, and their allies gain confidence against you.
+
+4) Aegis of Faith (Risk +CON)
+When you stand firm in the path of a magical or elemental blast to protect those behind you, roll+CON.
+ WIN: You absorb the blast into your holy symbol, shielding everyone in your shadow completely. Your symbol bears a permanent new mark from the absorbed power. Mark one Sacred Debt.
+ HIT: You protect your allies but choose one: your shield or sacred relic is scorched and damaged; you take Harm 1 from strain; or you are knocked flat on your back.
+ MISS: The force shatters your warding posture. You take Harm 3, and those behind you still suffer the blast's full effect.
+
+5) Sanctified Ground (Magic)
+When you trace holy symbols in blood or sacred oil to consecrate a zone, choose one trade-off:
+ - Quick blessing: The area becomes holy soil for this scene only. Fiends and undead cannot enter without suffering Harm 1 per turn, and allies inside resist fear.
+ - Enduring ward: You spend the full scene completing the ritual. The ground remains consecrated until dawn or until you break it yourself.
+ The consecrated area pulses with faint light visible to all who pass near.
+
+6) Divine Intervention (Narrative +WIS)
+Once per session, when you offer a fervent prayer in an impossible situation to beg your deity for direct aid, roll+WIS.
+ WIN: A sudden miracle alters the situation - a collapsing archway traps pursuers, holy light blinds enemies, or a storm diverts danger. The GM describes it as concrete and immediate. Mark two Sacred Debts.
+ HIT: Divine aid arrives but choose one: it requires a sacred vow you must fulfil later; it consumes your holy symbol permanently; or it inflicts collateral chaos on the surrounding environment.
+ MISS: Your deity remains silent. You take Harm 1 from spiritual exhaustion, and no divine aid comes this session - not even through other moves.
+

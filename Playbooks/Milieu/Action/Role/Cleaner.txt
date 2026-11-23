@@ -1,0 +1,38 @@
+[I] Action / Cleaner | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Duty) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A pragmatic fixer who erases digital and physical footprints, neutralises biohazards, and converts compromised crime scenes into immaculate non-events. You move between tailored trench coats and bleach-stained coveralls with equal ease, carrying industrial solvents in a heavy-duty duffel bag while maintaining the cold, analytical gaze of someone who has seen too many bodies dumped in too many places. Colleagues depend on your tradecraft when operations go loud, yet they treat crime scenes carelessly, making your job twice as hard. You know where everyone buried their past and keep the shovel hidden.
+
+1) Scene Reconstruction (Exploration +INT)
+When you inspect a compromised room or battleground to determine what occurred, roll+INT.
+ WIN: You reconstruct the exact sequence of events, weapons used, and number of actors involved. The GM tells you one piece of evidence that would most easily expose your team.
+ HIT: You understand the basic sequence but choose 1: you miss a hidden secondary detail, or local authorities move closer to the location while you work.
+ MISS: You misinterpret key physical evidence. The GM reveals a crucial lead you exposed that brings investigators one step closer to identifying your team.
+
+2) Chemical Dissolution (Crafting +INT)
+When you apply specialised solvents or thermal charges to destroy corpses or high-value physical evidence, roll+INT.
+ WIN: The material reduces to unidentifiable ash in minutes, leaving zero trace for forensic teams. You may declare one specific detail investigators will find instead.
+ HIT: The evidence is destroyed but choose 1: noxious fumes fill the area forcing evacuation, the process takes twice as long expected, or you consume your last supply of solvents.
+ MISS: The chemical reaction fails or triggers a fire alarm. Investigators arrive to find smoking ruins and begin searching immediately.
+
+3) Ghost in the Corpse (Stealth +DEX)
+When you move bodies, contraband, or hazardous materials out of a hot zone under scrutiny, roll+DEX.
+ WIN: You transport the payload past security without raising suspicion. No one notices what you carried.
+ HIT: You transport it but choose 1: a witness catches a fleeting glance, you must abandon your transport vehicle, or you drop a personal item behind.
+ MISS: Security intercepts you handling the material. They seize the payload and begin questioning everyone nearby.
+
+4) Heavy Drag & Disposal (Combat +STR)
+When you overpower a hostile target quickly to neutralise them quietly or clear an obstacle by force, roll+STR.
+ WIN: You breach their guard, incapacitate them immediately, and drag them into cover in one fluid motion. No alarm sounds.
+ HIT: You subdue the target but choose 1: you take Harm 1 in the struggle, your equipment rustles loudly attracting attention, or you strain yourself making your next physical action harder.
+ MISS: The target breaks free and raises an immediate alarm. Nearby witnesses turn to look as shouting begins.
+
+5) Forensics Hindsight
+When a mission goes loud and you have time to assess the aftermath before investigators arrive, you may declare one specific detail they will find that misdirects them - false ballistics, forged camera footage, or evidence pointing to a rival faction. This costs either your last supply of cleaning materials or requires leaving behind a personal item that could identify you.
+
+6) Local Authority Pivot (Social +CHA)
+When you confront beat cops, first responders, or municipal inspectors at a fresh crime scene, roll+CHA.
+ WIN: You flash credentials or adopt an authoritative persona, convincing them to hand over control of the scene or look the other way entirely.
+ HIT: They step back but choose 1: they demand official verification taking time to clear, require a hefty cash payout, or log your vehicle licence plate for later reference.
+ MISS: They refuse your authority and draw weapons. Federal backup is called immediately as officers take positions around you.
+

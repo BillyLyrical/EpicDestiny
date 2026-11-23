@@ -1,0 +1,42 @@
+[II] Fairy / Fomorian | Heart: 5
+Caster: I: Curse
+Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Heavy) Armour(Exotic) Mobility(Foot) Kit(Survival)
+
+A banished giant whose twisted form and baleful gaze bring ruin to all they behold. Cracked stone skin, asymmetrical limbs, one eye larger than the other - your very presence warps the world around you. You seek to reclaim what was lost, proving your worth through overwhelming power while protecting those few who are not afraid of your monstrous shape.
+
+1) Curse Of The Evil Eye (Social +WIS)
+When you lock eyes with a target and unleash your gaze, roll+WIS.
+ WIN: The target is cursed. They must either avoid looking at you entirely or attack you recklessly without regard for their own safety.
+ HIT: The target is shaken and cannot take any action requiring focus until they spend a turn recovering, but they notice your deformity and become wary of you.
+ MISS: Your eye twitches painfully; you take Harm 1 and the target becomes hostile or disgusted, gaining leverage against you in social situations.
+
+2) Crushing Stride (Combat +STR)
+When you charge an enemy or obstacle in your path, roll+STR.
+ WIN: You smash through it, dealing Harm 3 to a single target or destroying a mundane barrier. You may move into the space occupied by the target.
+ HIT: You deal Harm 2 and knock the target prone, but your momentum carries you past them into whatever lies beyond.
+ MISS: You stumble; take Harm 1 and describe how your clumsy momentum puts you in a precarious position such as leaning against a wall or with your foot caught.
+
+3) Flesh-Distortion (Magic +INT)
+When you focus on a living creature to warp its form through understanding of anatomy, roll+INT.
+ WIN: The target's body twists; they take Harm 2 and are hindered in movement for the scene. This effect persists until high-level restoration magic or a specific ritual cures it.
+ HIT: The target is momentarily paralyzed as their joints lock, losing their next action, but they resist further distortion.
+ MISS: The distortion reflects back on you; your own limb twists painfully. Take Harm 1 and describe a lasting physical inconvenience.
+
+4) Terrifying Bellow (Social +CHA)
+When you let out a roar echoing with the weight of your exile, roll+CHA.
+ WIN: All enemies within earshot must flee or freeze for one round. You gain an opening to act first in this scene.
+ HIT: One target is frightened; they cannot move closer to you and hesitate before acting against you, but others are merely startled.
+ MISS: Your voice cracks or echoes weirdly; the target is confused but not afraid, and gains an opening to act against you.
+
+5) Ground-Shake (Risk +CON)
+When you slam your fists or feet into the earth to create a tremor, roll+CON.
+ WIN: The ground ruptures in a wide area. All targets must roll+DEX or fall prone and take Harm 2. Terrain becomes difficult to traverse for everyone.
+ HIT: One target is knocked prone and takes Harm 1, but the tremor also unsettles you; describe how it affects your footing.
+ MISS: You trigger a localized cave-in that traps you as well as your enemies. Everyone in the area is restrained until someone clears the rubble.
+
+6) Blight-Gaze (Magic)
+When you gaze upon a natural feature to corrupt it, choose one:
+- Wither plants and foul water nearby; the area becomes hazardous for an hour but provides cover or tactical advantage.
+- Spread blight across a wider region; the land withers for days, becoming toxic to all who traverse it including your allies.
+- Direct the corruption toward something specific you wish to destroy; the blight seeks that target relentlessly but may consume other things along the way.
+

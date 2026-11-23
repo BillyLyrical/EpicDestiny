@@ -1,0 +1,41 @@
+[I] GrittyLow Fantasy / Greedy Guts | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Kit(Subterfuge)
+
+You would sell your mother for silver and haggle for a better price. Gold is the only thing that matters, the only thing real, worth dying for. Everything else - loyalty, friendship, honour - is negotiable. Your fingers are stained with coin grease, your eyes cold and calculating, always appraising, always weighing what something or someone might fetch.
+
+1) Appraise (Exploration +INT)
+When you assess the value of an object, person, or situation: roll+INT.
+ WIN: You know exactly what it is worth and who would pay for it. The GM tells you its true market value and one buyer who wants it badly.
+ HIT: You see its worth but miss something. Choose 1: it is worth more than you thought, it is worth less, or there is a hidden flaw that will cost you later.
+ MISS: You misjudge entirely. The GM reveals what it actually is - usually worse than you hoped and often dangerous to possess.
+
+2) Hard Bargain (Social +CHA)
+When you drive a hard bargain buying, selling, or negotiating terms: roll+CHA.
+ WIN: You get the better deal. The other party accepts your terms and you gain something of value they did not intend to give up.
+ HIT: The deal is fair but you want more. Choose 1: they demand proof before paying, they require a personal guarantee from you, or they will remember this transaction with resentment.
+ MISS: They walk away in insult. You have lost the opportunity and made an enemy who now knows your desperation.
+
+3) Cutpurse (Combat +DEX)
+When you strike with a hidden blade or steal during a distraction: roll+DEX.
+ WIN: The strike is clean. Deal Harm 2 to your target and take something of value from them without anyone noticing.
+ HIT: You wound them but they react. Choose 1: they grab you in a clinch, they shout for help, or your blade sticks fast requiring both hands to free it.
+ MISS: They see you coming. Your target deals Harm 2 back and now everyone nearby knows you are armed and dangerous.
+
+4) Sniff Out Treasure (Risk +WIS)
+When you search a place for valuables, hidden caches, or loot: roll+WIS.
+ WIN: You find the good stuff. The GM tells you exactly where the most valuable item is hidden and how to reach it safely.
+ HIT: You find something but it is guarded. Choose 1: it is trapped, it belongs to someone dangerous who will claim it back, or taking it means leaving behind something else of equal worth.
+ MISS: You miss the obvious danger. While reaching for what you think is treasure, you trigger a trap or alarm that deals Harm 1 and draws attention to your position.
+
+5) Buy Your Way Out (Social +INT)
+When you offer money, bribes, or payment to solve a problem: roll+INT.
+ WIN: It works. The person accepts your payment and does exactly what you want - helps you, leaves you alone, or gives you what you seek.
+ HIT: They accept but with conditions. Choose 1: they want more than you offered, they demand a future favour in return, or they will remember this bribe and use it against you later.
+ MISS: They are insulted or your money is not enough. The person refuses the payment openly, making your desperation known to everyone present.
+
+6) Wealth Over Loyalty (Thematic +CHA)
+When you betray an ally or friend for better payment from another party: roll+CHA.
+ WIN: The betrayal is profitable. You gain a valuable item or sum of coin from your new patron and your former ally is left exposed and vulnerable.
+ HIT: The betrayal works but it is messy. Choose 1: your former ally escapes with proof of your treachery, they swear vengeance that will come later, or mutual friends witnessed the switch and now distrust you both.
+ MISS: They anticipated it. Your former ally reveals they expected the betrayal and have set a counter-trap for you, dealing Harm 2 and exposing you to your new patron as unreliable.
+

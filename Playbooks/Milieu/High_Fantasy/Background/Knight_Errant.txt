@@ -1,0 +1,38 @@
+[II] High Fantasy / Knight Errant | Heart: 4
+Signature: Looks(Polished) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Combat)
+
+A disciplined questing warrior bound by noble oaths, dedicated to defending the innocent, upholding martial honour, and bringing glory to their house. Their chivalric code is both shield and shackle - a source of unshakeable resolve that also blinds them to treachery dressed as courtesy. They fight not merely to survive but to prove that old virtues still matter in an age grown cynical and cruel.
+
+1) Valorous Strike (Combat +STR)
+When you strike a foe while upholding the tenets of single combat or martial honour, roll+STR.
+ WIN: Deal Harm 2 and your opponent must acknowledge your skill or yield ground.
+ HIT: Deal Harm 1 but choose one: lower your guard to their counter-attack, expose your flank to another foe, or stumble back into a worse position.
+ MISS: Your strike is turned aside; the foe gains a clear opening against you.
+
+2) Shield of the Innocent (Combat +CON)
+When you throw yourself between an incoming attack and an adjacent ally or helpless bystander, roll+CON.
+ WIN: You absorb the blow completely on your plate or shield; they take no harm.
+ HIT: You block it but choose one: your armour buckles under the impact, you are driven back several paces, or you take Harm 1 yourself.
+ MISS: Your guard crumbles; both you and your ally are exposed to the full force of the attack.
+
+3) Heraldic Knowledge (Exploration +INT)
+When you study an ancient house crest, noble banner, or knightly order's insignia, you identify their lineage, alliances, and rivalries. You gain a Clue about their current political standing or a weakness in their honour code that could be exploited socially.
+
+4) Courteous Mandate (Social +CHA)
+When you appeal to an opponent's honour, request formal parley, or invoke chivalric customs, roll+CHA.
+ WIN: They grant the parley or accept your challenge without foul play; they must state their terms openly.
+ HIT: They agree but choose one: demand hostages as tokens of faith, set strict limits on terms, or mock your noble ideals while complying.
+ MISS: They laugh at your chivalry and launch a treacherous attack before you can finish speaking.
+
+5) Challenge Champion (Risk +DEX)
+When you formally challenge the strongest enemy fighter or commander to single combat, roll+DEX.
+ WIN: They accept the duel; lesser minions must hold their fire while you fight.
+ HIT: They accept but choose one: their minions cheat or interfere, the duel is fought under treacherous conditions, or they demand you disarm first.
+ MISS: They reject the duel with contempt and order their entire force to swarm you at once.
+
+6) Iron Steadfastness (Recovery +WIS)
+When you call upon your noble oath to fight through debilitating wounds or toxins, roll+WIS.
+ WIN: Clear one status debuff or heal Harm 2; your resolve visibly hardens those watching.
+ HIT: You push through the pain but choose one: your vision blurs and wavers, you exhaust your stamina for the rest of the scene, or you must kneel momentarily to steady yourself.
+ MISS: Your body gives out under the strain; you collapse briefly, vulnerable to any nearby foe.
+

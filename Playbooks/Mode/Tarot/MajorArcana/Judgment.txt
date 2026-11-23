@@ -1,0 +1,37 @@
+[II] Judgment | Heart: 3
+Caster: Level II: Divine (Banishing, Restoration)
+Signature: Looks(Imposing) Background(Clerical) Drive(Justice) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+You are the trumpet blast that wakes the dead and demands the living answer for their choices. Where you walk, buried truths rise from their graves of old lives; where you speak, souls tremble at the weight of what they have done with what was given them. You carry the unfinished business of those who died unreckoned, and your voice carries the distance between their tombs and whatever comes after.
+
+1) Sounding the Horn (Social +CHA)
+When you call someone to answer for their past actions before witnesses, roll+CHA.
+ WIN: They confess fully; the truth is revealed to all present and they must face its consequences immediately.
+ HIT: They admit part of it but deny responsibility; choose one: they reveal only what embarrasses them least, or they blame an ally standing nearby.
+ MISS: They refuse to answer and turn on you with a public accusation that undermines your authority, taking Harm 1 from their social attack.
+
+2) Weighing the Heart (Risk +WIS)
+When you scrutinise someone's soul to judge their guilt or innocence, roll+WIS. On a success choose two:
+ - You learn their true nature and gain leverage over them
+ - They must yield to one demand of yours
+ - The knowledge burdens you; take Harm 1 as it settles in your bones
+On a miss, your judgment is clouded; you misread them entirely and they exploit this with a hard move against you.
+
+3) Final Verdict (Thematic +INT)
+When you pass sentence on someone, binding them by your words, roll+INT.
+ WIN: Your judgment is absolute - they are marked and must accept one consequence from three you name.
+ HIT: Your judgment takes effect but imperfectly; choose one: the sentence is delayed until a later moment, or it leaves you vulnerable to their retaliation.
+ MISS: Your verdict backfires - the weight of judgment falls on you instead, taking Harm 2 and exposing your own flaws publicly.
+
+4) Echoes of the Condemned (Magic)
+When you call upon spirits of those wronged to aid you in a moment of reckoning, they answer once per scene. Choose one: they lend their strength (+1 to your next roll), they reveal a hidden truth about the guilty party, or they demand a toll - name what they want and it must be paid before dawn.
+
+5) Absolution (Recovery +WIS)
+When you grant forgiveness that frees both giver and receiver, roll+WIS. On a success choose two: both parties are transformed by the act, the debt between them is cancelled forever, or the moment inspires others present to seek their own reckonings. On a miss, the absolution is rejected; the forgiven person turns on you with Harm 1 worth of bitter resentment made manifest.
+
+6) Harbinger's Cry (Performance +CHA)
+When you sound your warning or call to action before a great reckoning approaches, roll+CHA.
+ WIN: Your voice carries undeniable authority; all who hear are compelled to heed and prepare themselves for what comes.
+ HIT: Your call is heard but stirs fear or confusion; choose one: your allies hesitate and second-guess themselves, or your enemies are alerted to your presence and position.
+ MISS: Your cry goes unanswered; you are left isolated and ignored as the reckoning arrives without warning.
+

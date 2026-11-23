@@ -1,0 +1,41 @@
+[II] GrimDarkMetal Fantasy / Rat King | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A twitching beggar seated upon a towering throne of compressed garbage, wearing a crown of copper wire and commanding an endless wave of ravenous rats - a grotesque caricature of aristocratic greed and grasping ambition. The Rat King issues squeaking decrees from heaps of filth, demanding tribute from those who dare mock his ragged court. His vermin swarm gnaws through foundations, scouts ahead into darkness, and devours enemies in tides of chattering teeth. Yet for all his grandiose airs, the wire crown catches on low beams, rats chew through floorboards beneath his feet, and predators lurk waiting to scatter his loyal masses.
+
+1) Unleash the Loyal Masses (Combat +STR)
+When you signal your chattering swarm to flood over a foe, roll+STR.
+ WIN: The swarm gnaws and blinds the target, dealing Harm 2 and pinning them down. Your allies gain clear line of sight to strike.
+ HIT: The swarm inflicts Harm 1, but choose one: the rats spread out and bite an ally for Harm 1; the target crushes dozens of your rats, thinning your numbers visibly; or the chaos obscures your own vision until the next turn.
+ MISS: The target stomps through the front line, turning the swarm back toward you in panic. You take Harm 2 from frantic bites and claws as your loyal masses scatter.
+
+2) Royal Decree from the Heap (Social +CHA)
+When you issue a squeaking, arrogant command to an NPC while backed by your terrifying rat horde, roll+CHA.
+ WIN: They are unnerved by your mad confidence and yield to your immediate demand without further argument.
+ HIT: They obey, but choose one: they demand a shiny tribute from your hoard before leaving; they plot revenge, giving you a Clue about their scheme; or their panic attracts local guards who approach with drawn weapons.
+ MISS: They see through your beggar's rags and mock your "court," provoking an immediate violent response. A guard strikes you for Harm 1 as the crowd jeers.
+
+3) Sentry of the Sewers (Exploration +WIS)
+When you send scouts from your swarm ahead into dark tunnels, wizard spires, or ruins, roll+WIS.
+ WIN: Your rats squeak back critical information about traps, ambushes, or hidden treasures. You gain two Clues about what lies ahead and can act on them immediately.
+ HIT: You learn of an upcoming danger, but choose one: the rats trigger a trap early, alerting enemies to your approach; a predator eats your scout squad, thinning your swarm visibly; or the message is confused, giving you one possibly-wrong Clue.
+ MISS: Your swarm returns in frantic terror, bringing whatever nightmare hunted them straight to your feet. A large sewer predator emerges and attacks for Harm 2.
+
+4) Scavenger's Right (Risk +CON)
+When you plunge your bare hands into toxic waste, acid runoff, or sharp filth to pull out scrap or defend yourself, roll+CON.
+ WIN: You pull out something useful or withstand the hazard without injury. Your allies gain access to whatever you retrieved.
+ HIT: You survive and get the scrap, but choose one: you take Harm 1 from chemical burns or infection; you drop a piece of existing gear into the sludge permanently; or severe stomach cramps slow your movement until the next scene.
+ MISS: The toxic runoff inflicts a deep, festering wound. You take Harm 3 and must withdraw from the filth immediately as your skin blisters and peels.
+
+5) Court of the Carion King (Narrative +INT)
+When you analyze a social structure, noble court, or rival gang through the lens of pure hoard-greed and rat hierarchy, roll+INT.
+ WIN: You identify who holds actual power, what shiny bribe will turn them, and the quickest way to bring down their top figure. You gain two Clues about their internal politics.
+ HIT: You spot their power dynamic, but choose one: you must sacrifice a key piece of your hoard to turn them; the plan places an ally in grave moral danger; or the target catches you spying and confronts you directly.
+ MISS: You misjudge their motives, mistaking fanaticism for simple greed. Your scheme backfires as they reject your bribe and declare war on your "court."
+
+6) The Carpet of Fangs (Combat +DEX)
+When you open your cloak and unleash a tide of millions of vermin that coats the entire floor of a room or street, roll+DEX.
+ WIN: All enemies in the area take Harm 2, are knocked prone, and cannot move without suffering further bites. Your allies gain clear paths through the writhing mass.
+ HIT: The tide covers the room, but choose one: allies caught in the swirling sea of teeth take Harm 1; the room's floor gives way under the weight, creating a new hazard; or the swarm burns out instantly, gone until the next scene.
+ MISS: The horde goes wild, stampeding over everyone in the room including you. You and all nearby allies take Harm 2 as the vermin trample indiscriminately.
+

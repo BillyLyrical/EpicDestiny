@@ -1,0 +1,41 @@
+[I] Underground Weapon Master | Heart: 3
+Signature: Looks(Polished) Background(Underworld) Drive(Devotion) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Technical)
+
+A violent purist who treats killing as a high art form centred on the perfect tool, you view every conflict as a test of your instrument's efficacy. Your obsession with weapon maintenance and modification borders on the manic - you know the mood of each piece in your kit and can sense when one is ready for its moment. To you, reputation matters less than results; you prefer enemies to flee or surrender rather than face what you've prepared. You protect those who maintain your tools fiercely, collect debts in blood when due, and wonder constantly whether witnesses to your finest work are terrified or admiring.
+
+1) Signature Tool (COMBAT +STR)
+When you attack in melee with your chosen weapon, roll+STR.
+ WIN: Your strike is perfect; the target dies instantly. The GM describes how your tool did it.
+ HIT: You wound them badly - Harm 3 - but they stay on their feet and can still fight back.
+ MISS: Your tool jams or slips; you take Harm 2 from a counter-strike while fumbling with it.
+
+2) Lethal Balance (CRAFTING)
+When you spend time modifying your weapon for a specific target or situation, choose one:
+- The next attack with this tool ignores the target's armour entirely.
+- Your tool becomes nearly silent; no sound betrays its use until it strikes.
+- You gain a Clue about the target's habits from studying how to kill them efficiently.
+
+3) Razor's Edge (STEALTH +DEX)
+When you attempt a sneak attack or ambush from concealment, roll+DEX.
+ WIN: The target dies before they can react. No one hears or sees it happen.
+ HIT: You wound them deeply - Harm 4 - but they cry out and alert anyone nearby.
+ MISS: They spot you; your position is revealed and they gain the advantage in the fight.
+
+4) Terrifying Obsession (SOCIAL +CHA)
+When you intimidate someone by describing your weapon and its work in vivid, manic detail, roll+CHA.
+ WIN: They are terrified into compliance or flee; they cannot act against you for the scene.
+ HIT: They obey a simple command but look at you with disgust - something is wrong with you.
+ MISS: Your description repulses them; they become hostile and refuse to cooperate with you.
+
+5) Quick Draw (RISK +DEX)
+When you draw your weapon to attack first in a sudden confrontation, roll+DEX.
+ WIN: You strike before they can react; the target is killed or incapacitated instantly.
+ HIT: You both act simultaneously; you trade blows and each take Harm 2.
+ MISS: Your weapon jams or is knocked away; you are defenceless for the turn.
+
+6) Blood Splatter Art (NARRATIVE +WIS)
+When you examine a body or crime scene to understand how it was killed, roll+WIS.
+ WIN: You identify the weapon used, the killer's build and reach, and their likely escape route.
+ HIT: You identify the weapon type and general direction of flight; some details are unclear.
+ MISS: Your analysis leads you astray - you follow a false trail that puts you in danger.
+

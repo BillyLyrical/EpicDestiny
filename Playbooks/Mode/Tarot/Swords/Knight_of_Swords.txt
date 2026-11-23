@@ -1,0 +1,35 @@
+[II] Knight of Swords | Heart: 3
+Signature: Looks(Striking) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+A relentless force of nature driven by a singular goal and an uncompromising mind. You charge straight into arguments and battles without hesitation, cutting through nuance with gale-force determination, though your headlong rushes frequently blind you to hidden traps and the wreckage you leave behind.
+
+1) Charge Ahead (Risk +STR)
+When you rush blindly into danger toward a target, roll+STR.
+ WIN: You smash through; deal Harm 3 and knock the target back or create an opening for allies.
+ HIT: You deal Harm 2 but are exposed; take a counter-attack or lose your balance.
+ MISS: You overextend into a trap or ambush; take Harm 2 and the GM places you in a worse position than before.
+
+2) Blunt Truth (Social +CHA)
+When you confront someone with a hard truth they are avoiding, roll+CHA.
+ WIN: They are stunned; choose one: they must act on it immediately, they are silenced for the scene, or they reveal their true position.
+ HIT: They are shaken but defensive; their next action is hindered and they reveal a different truth.
+ MISS: Your bluntness insults them deeply; they declare immediate hostility or trigger combat.
+
+3) Cut the Line (Exploration)
+When you attempt to break through a line of enemies or escape containment, you slip through and create an opening for allies to follow. The GM cannot say no but must describe what you damage or leave behind in your wake - gear, cover, or a wounded ally.
+
+4) Furious Onslaught (Combat +STR)
+When you unleash a flurry of strikes on a single target or group, roll+STR.
+ WIN: You devastate the target; deal Harm 3 and knock back others nearby or seize their position.
+ HIT: You deal Harm 2 but lose your balance; the target is weakened but not defeated and you are exposed.
+ MISS: Your onslaught causes collateral damage to allies or innocents; take Harm 1 from overextension.
+
+5) Swift Execution (Combat +DEX)
+When a foe is wounded or distracted, you can finish them without rolling - they are neutralized. The GM chooses whether they die, surrender, or reveal something in desperation before falling. You may seize their weapon or position as they fall.
+
+6) Avatar of the Storm (Thematic +WIS)
+When you channel the storm's fury to become its avatar for one scene, roll+WIS.
+ WIN: You become a whirlwind of steel and wind; enemies are pushed back and take Harm 2, or allies can advance freely through your path.
+ HIT: The storm is erratic; it damages friends and foes alike with Harm 1 and you are exhausted after the scene.
+ MISS: You are consumed by your own storm; take Harm 3 and collapse when the fury passes.
+

@@ -1,0 +1,42 @@
+[II] Underground Poet | Heart: 2
+Caster: I: Illusion
+Signature: Looks(Ragged) Background(Underworld) Drive(Rebellion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence, Subterfuge)
+
+A street-level truth-teller who uses poetry and satire to dismantle the facades of the powerful while surviving on the fringes of a decaying city. Ink-stained fingers, thrifted suit, cigarette smoke halo, notebook tucked in breast pocket. You trade safety for revelation, knowing words can wound deeper than blades but leave no visible scars.
+
+1) Biting Satire (Social +INT)
+When you perform a satirical piece targeting a specific person or institution in public, roll+INT.
+ WIN: They are publicly humiliated and lose standing; the GM describes their immediate downfall.
+ HIT: They are offended and take -1 to their next social move against you, but mark them as watching for retaliation.
+ MISS: You are heckled into silence or arrested for libel; Harm 1 from a shove or baton strike.
+
+2) Stir the Blood (Performance +CHA)
+When you recite poetry to a crowd of marginalised people, roll+CHA and pick one:
+ WIN: They act on your words - riot, protest, or march; gain 1 Clue about their hidden grievances.
+ HIT: They are inspired but cautious; they will help you for one scene only.
+ MISS: They turn on you as a fraud; you must flee or face Harm 2 from thrown objects.
+
+3) Lay Bare Your Wounds (Thematic)
+When you share a deeply personal painful truth in verse with one listener, choose:
+ - Gain their protection once this session, but they now know your deepest shame.
+ - Force them to reveal one secret they are hiding, but expose yourself to Harm 1 from their reaction.
+ - Bind them to help you achieve one specific goal, at the cost of your own dignity in their eyes.
+
+4) Public Execution (Narrative +INT)
+When you publish writing that exposes a high-profile figure's corruption or secret, roll+INT.
+ WIN: The target is socially exiled or arrested; their influence vanishes from the city for this scenario.
+ HIT: They are discredited but remain powerful; they will actively seek revenge on you personally.
+ MISS: Your writing is dismissed as libel; you are branded a fraud and lose all trust in your social circle.
+
+5) Verse of Treason (Risk +CHA)
+When you perform an act of defiance against the ruling class in a high-stakes environment, roll+CHA.
+ WIN: You incite rebellion or distraction that lets allies achieve their goal; gain 1 Clue about enemy weaknesses.
+ HIT: You are arrested or detained; your allies must rescue you or face consequences for your boldness.
+ MISS: You are executed or imprisoned permanently; the story shifts to your allies' struggle without you.
+
+6) Voice of the Gutters (Narrative +WIS)
+When you speak for the oppressed in a formal setting such as court or city hall, roll+WIS.
+ WIN: The ruling class is forced to make a concession or change a law; the status quo shifts visibly.
+ HIT: You are heard but ignored; your words spark underground movement but no immediate systemic change.
+ MISS: You are branded a traitor and hunted by authorities; all allies present are viewed as accomplices.
+

@@ -1,0 +1,38 @@
+[III] Basic Fantasy / Thief Master | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+You are the unseen hand that moves every coin, poison, and secret in the city. From your hidden guild hall beneath a disreputable tavern, you orchestrate rackets, smuggling routes, and silent assassinations through a network of pickpockets, fences, and cutthroats who never know each other's names - let alone yours. Your ambition is boundless: control every trade route, bribe every official, own every debt in the realm. Yet you must remain invisible, striking only from shadow while your loyal lackeys take the blame. The grander your empire grows, the more it depends on petty thefts, backstabbing informants, and forged documents that could unravel at any moment. One day you will be king of the underworld; the next, a dead man floating in the river with no one to mourn you.
+
+1) Lethal Precision (Stealth +DEX)
+When you strike from shadow or attack an unsuspecting target with a concealed blade, roll+DEX.
+ WIN: You land a killing blow for Harm 3 and melt back into darkness before anyone sees your face.
+ HIT: Your blade finds its mark for Harm 2, but choose one: city guards spot the blood and give chase; you leave behind a distinctive token linking you to the deed; or your dagger sticks fast and you must abandon it in the victim's chest.
+ MISS: You miss or are parried, exposed in the open. The target strikes back for Harm 2 and raises the alarm.
+
+2) Guild Network (Thematic)
+Your underground syndicate operates beneath every major city. When you need underworld contacts, contraband, forged documents, bribed officials, or hidden passage through sewers and rooftops, declare what your network provides. The GM must honour it as already arranged. However, each use draws scrutiny: after three uses in a single session, the city watch begins investigating your operations and one of your safehouses is raided.
+
+3) Cutpurse Racket (Social +CHA)
+When you collect protection money, skim criminal profits, or move contraband through urban trade routes, roll+CHA.
+ WIN: Your syndicate thrives. You secure the full take and gain leverage over one local faction - they now owe you a favour or fear your retaliation.
+ HIT: You get the money but choose one: city watch patrols double in the district; a rival gang boss marks you for assassination; or a trusted cutpurse skims half the take and disappears.
+ MISS: The watch raids your operation. You lose the haul, take Harm 1 from a stray blade, and your identity is revealed to the constable.
+
+4) Sewer Infiltration (Exploration +WIS)
+When you navigate hidden tunnels, rooftops, or sewer networks to infiltrate a noble estate or vault, roll+WIS.
+ WIN: You bypass all outer security undetected and gain position inside with no alarm raised.
+ HIT: You find your way in but choose one: you trigger a secondary ward that will alert guards within minutes; an asset is spotted by a patrol and must flee; or you must drop valuable gear to squeeze through rusted bars.
+ MISS: You walk directly into a city watch trap. Take Harm 2, your location is compromised, and reinforcements are already on their way.
+
+5) Black Market Craft (Crafting +INT)
+When you brew exotic poisons, forge official documents, or alter stolen trade goods for sale, roll+INT.
+ WIN: The item is crafted flawlessly, ready to be used immediately or fenced for high profit.
+ HIT: The work is done but choose one: the poison requires a volatile rare ingredient that may explode; the forged document has a tiny flaw visible only to expert eyes; or the buyer demands half price and threatens exposure otherwise.
+ MISS: The trade goes wrong. If crafting poison, it leaks on you for Harm 1. If forging documents, they are spotted as fake immediately and you face arrest.
+
+6) Masterwork Heist (Risk +DEX)
+When you execute a high-stakes robbery to plunder a royal treasury or steal a legendary artefact, roll+DEX.
+ WIN: You pull off the crime of the century, escaping clean with the prize. Your reputation echoes through every underworld den in the realm.
+ HIT: You steal the prize but choose one: you must leave an operative behind as bait; the city enters total curfew and all gates are sealed; or the artefact carries a deadly curse that inflicts Harm 1 each day until removed by a specialist.
+ MISS: The vault seals shut around you or you are caught red-handed by the high constable. Take Harm 3 and face immediate pursuit from elite guards.
+

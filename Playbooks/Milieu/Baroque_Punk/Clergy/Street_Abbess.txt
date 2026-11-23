@@ -1,0 +1,42 @@
+[I] Baroque Punk / Street Abbess | Heart: 2
+Caster: II Divine (Blessing, Restoration)
+Signature: Looks(Ragged) Background(Clerical) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Medical, Scholarly)
+
+A fierce, practical street nun who hides outlaws behind altar curtains, feeds plague-ridden slums with her heavy iron ladle, and secretly teaches banned gnostic texts to protect her flock of orphans and heretics. Her threadbare habit conceals ink-stained fingers and a warm, iron-willed gaze that has stood down city guards more than once.
+
+1) Ladle & Hearth (Social +CHA)
+When you stand down guards, militia, or tax collectors using maternal authority and street respect, roll+CHA.
+ WIN: They back off completely. You gain a Clue about their patrol schedule or weak point.
+ HIT: They step back but choose 1: they demand a portion of your bread supplies, they mark your convent for future inspection, or their commanding officer takes note of your defiance.
+ MISS: They ignore your vows and push past you with steel drawn. You take Harm 1 from the confrontation.
+
+2) Scriptorium Secrets (Crafting +INT)
+When you spend quiet hours teaching a companion or orphan a forbidden cipher, mnemonic trick, or ancient defensive rite, roll+INT.
+ WIN: They master the lesson completely. Choose 1: they can now read a hidden language or cipher, or they gain an opening to act first when that knowledge becomes relevant.
+ HIT: They learn the lesson but choose 1: you exhaust your rare parchment and ink supplies, the lesson reveals a troubling truth that lowers group morale, or an Inquisitorial informant overhears part of it.
+ MISS: The lesson is misunderstood or draws immediate suspicion from nearby authorities. You take Harm 1 from the stress and exposure.
+
+3) Street Broth & Poultice (Recovery +CON)
+When you prepare a humble meal or herbal bandage for wounded companions or plague victims in a slum, roll+CON.
+ WIN: They recover vitality and clear one physical debuff or ailment. You gain a Clue about the local disease patterns or food sources.
+ HIT: They recover but choose 1: your food stores are depleted for the day, you catch a mild cough that slows your movement until rested, or a crowd gathers begging for more than you can provide.
+ MISS: The food spoils or the disease overwhelms your herbal remedies. The patient takes Harm 2 from complications.
+
+4) Altar Curtain Sanctuary (Narrative +WIS)
+When you hide an outlaw, street urchin, or companion within your convent or a neighbourhood cellar, roll+WIS.
+ WIN: They remain completely hidden from pursuers. You gain an opening to smuggle them out later without detection.
+ HIT: They are not found but choose 1: guards place a watch on the building's entrance, a nervous novice threatens to spill the secret under pressure, or supplies are consumed rapidly by the extra mouth.
+ MISS: Pursuers breach the sanctuary and discover the hiding place. The hidden person takes Harm 2 from the capture struggle.
+
+5) Maternal Shield (Risk +STR)
+When you physically step between a brutal guard or weapon and a young student or companion, roll+STR.
+ WIN: You absorb or deflect the attack completely without taking damage. Those nearby gain an opening to act boldly in your wake.
+ HIT: You protect them but choose 1: you take Harm 2 from the blow, your iron ladle shatters into useless pieces, or you are knocked off your feet and prone.
+ MISS: You are struck down, leaving both yourself and the person you shielded helpless. You take Harm 3.
+
+6) Burn the Ledgers (Social +CHA)
+When you destroy convent records, baptismal rolls, or sin logs to erase the identities of hunted heretics or allies from official knowledge, roll+CHA.
+ WIN: All legal and inquisitorial records of their crimes are permanently wiped clean. You gain a Clue about who else might have been watching those ledgers.
+ HIT: The records burn but choose 1: Church auditors suspect your direct involvement and send inspectors within a week, an innocent clerk takes the blame and is dismissed without pension, or you lose access to valuable family lineage information that might have helped later.
+ MISS: Inquisitors seize the ledgers before they burn, exposing the whole parish to scrutiny. You take Harm 1 from the confrontation.
+

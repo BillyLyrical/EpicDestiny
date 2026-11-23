@@ -1,0 +1,38 @@
+[I] GrittyLow Fantasy / Sawbones | Heart: 2
+Signature: Looks(Ragged) Background(Trade) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Medical)
+
+A field surgeon and poisoner who treats wounds brutally and uses toxins in combat. Part leech, part barber-surgeon, all sharp edges and sharper herbs. They save lives through methods that feel like killing, collect debts owed by those they've stitched back together, and carry poisons potent enough to end anyone - including themselves.
+
+1) Field Surgery (Exploration +INT)
+When you perform emergency surgery - stitching wounds, setting bones, removing embedded weapons - roll+INT.
+ WIN: The patient stabilises and the wound heals cleanly. You learn something about the injury's cause.
+ HIT: The patient survives but choose one: they mark Harm 1 from pain, the wound leaves a permanent scar, or you've used up critical supplies.
+ MISS: The surgery goes wrong. The patient worsens by Harm 2, or you introduce infection that will kill them within days unless treated again.
+
+2) Diagnose (Exploration +WIS)
+When you examine a patient, wound, poison, or disease roll+WIS.
+ WIN: You know exactly what afflicts them and how to treat it. Gain one Clue about the source of the affliction.
+ HIT: You get a partial read - choose one: you're unsure of the cause, the treatment will be costly in supplies, or the condition is spreading faster than expected.
+ MISS: You misdiagnose. Your first attempt at treatment will make things worse by Harm 1.
+
+3) Herbal Remedy (Crafting +WIS)
+When you prepare a poultice, salve, tincture, or antidote from gathered herbs roll+WIS.
+ WIN: The remedy is potent and cures the condition completely.
+ HIT: It works but choose one: the patient must rest for an hour, it tastes vile and they mark Harm 1, or it only reduces the ailment by half.
+ MISS: The remedy is wrong for the ailment or the herbs are spoiled. It does nothing - or makes things worse by Harm 1.
+
+4) Injected Toxin (Combat +DEX)
+When you deliver a poison via needle, coated blade, or contaminated food roll+DEX.
+ WIN: The toxin takes hold. Choose two: they're weakened and cannot act this turn, they're in agony and must flee or take Harm 2 if they stay and fight, or the poison reveals something - they hallucinate, speak truthfully, or their body reacts visibly to others nearby.
+ HIT: The toxin works but choose one: they notice the delivery method, the dose is too strong and may kill them within minutes, or the dose is too weak for lasting effect.
+ MISS: The poison fails to take hold, or you've poisoned the wrong person entirely.
+
+5) Triage (Social +CHA)
+When you must decide who to treat first among multiple wounded with limited time roll+CHA.
+ WIN: You make the right call. The person you treat most recovers fully and others gain enough stability to fight on their own.
+ HIT: You make a call but choose one: one person is beyond saving, the decision angers an ally who blames you, or the one you didn't treat resents you deeply.
+ MISS: Your triage is wrong. The person you treated dies anyway and others worsen by Harm 1 each.
+
+6) Bloodprice (Thematic)
+When you heal an ally or treat a wound, the patient must choose: accept your brutal treatment and mark Harm 1 from pain, purging, or the efficiency of your methods; or refuse and suffer ongoing harm as the wound worsens, infection sets in, or the condition persists. When you use poison on a foe, they now fear your craft - next time they face you, they hesitate before acting against you directly.
+

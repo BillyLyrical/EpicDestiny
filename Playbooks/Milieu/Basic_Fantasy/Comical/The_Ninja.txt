@@ -1,0 +1,41 @@
+[I] Alternatives / The Ninja | Heart: 1
+Signature: Looks(Ragged) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A goblin in a stained bedsheet who is absolutely certain it is a wise and mystical ninja from the far east - and somehow, nobody has noticed yet. You maintain this fragile fiction through dramatic vanishings, brazen thefts, jury-rigged gadgets, and an unshakeable belief that every disaster was actually part of your plan all along. Your mask must never be lifted; your bedsheet cloak must never tear. For beneath the mystique lies only a small, dirty creature who steals shiny things and drinks questionable liquids for courage.
+
+1) Mysterious Ninja Vanish (Stealth +DEX)
+When you dramatically disappear in a puff of smoke or duck behind cover to escape notice, roll+DEX.
+ WIN: You vanish completely; enemies search the wrong direction while you slip away unnoticed.
+ HIT: You disappear but leave a trace - a dropped item, scuff mark, or your bedsheet snagged on something nearby.
+ MISS: Your cloak catches fire or wraps around you like a burrito; you're stuck and visible to everyone within sight.
+
+2) Fear My Shadow Arts (Social +CHA)
+When you pose dramatically and try to intimidate someone into believing you're a terrifying phantom ninja, roll+CHA.
+ WIN: They freeze, flee, or confess - convinced by your mystique and the weight of ancient tradition behind you.
+ HIT: They comply but notice something odd about you; they'll watch you more closely from now on with suspicion.
+ MISS: They lift your mask or laugh in your face; your cover is compromised and word spreads that you're a fraud.
+
+3) Improvised Goblin Tech (Crafting +INT)
+When you have junk materials and a moment to jury-rig a gadget for the situation at hand, roll+INT.
+ WIN: Your contraption works perfectly, doing exactly what you need it to do without any complications or noise.
+ HIT: It functions but has an unintended side effect - loud noise, wrong target, or breaks after one use only.
+ MISS: The gadget explodes, collapses, or attracts unwanted attention; you've made the situation noticeably worse for everyone.
+
+4) Shinobi Theft (Risk +CHA)
+When you steal something obviously too large, too well-guarded, or through sheer brazen audacity rather than subtlety, roll+CHA.
+ WIN: You snatch exactly what you wanted without anyone noticing; it's yours to keep and enjoy later in private.
+ HIT: You get the item but leave a trace behind or attract the owner's attention as you flee with your prize.
+ MISS: You accidentally steal something else entirely - perhaps someone's pants or prized pet - and they notice immediately.
+
+5) This Was My Plan All Along (Narrative +WIS)
+When everything goes catastrophically wrong, declare "This was my plan all along!" and retroactively justify the disaster as a secret ninja technique, roll+WIS.
+ WIN: Your "plan" accidentally caused something useful - enemies crushed, paths opened, or loot scattered for you to collect.
+ HIT: Your "plan" worked partially but created a new problem; you must maintain the lie about your intentions going forward.
+ MISS: Nobody is convinced by your explanation; your "plan" just made things worse and everyone knows it was genuine chaos.
+
+6) Vicious Goblin Bite (Combat +STR)
+When you close in for a desperate, up-close attack using your teeth or an improvised weapon from your suspicious bulge, roll+STR.
+ WIN: You deal Harm 3 to your target and slip back into the shadows before they can retaliate against you.
+ HIT: You deal Harm 2 but take Harm 1 from their counter-attack as you retreat to safety behind cover.
+ MISS: Your bite misses or is blocked; you're left exposed and take Harm 2 from their swift response.
+

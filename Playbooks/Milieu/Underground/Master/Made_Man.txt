@@ -1,0 +1,41 @@
+[II] Made Man | Heart: 3
+Signature: Looks(Polished) Background(Underworld) Drive(Duty, Ambition) Weapon(Light) Armour(Standard) Mobility(Foot) Kit(Influence, Subterfuge)
+
+A sworn lieutenant of an urban syndicate who has traded personal autonomy for the protection and authority of the Family. You move through sharp suits and coded messages, binding associates with blood oaths while maintaining absolute silence under pressure. Every favour you call in creates new debts; every territory you seize breeds fresh grudges. You climb the ladder by protecting those above you while preparing to replace them.
+
+1) Sworn Blood (Social +WIS)
+When you induct a new associate into the family or reaffirm an oath of loyalty, roll+WIS.
+ WIN: They are bound by blood and honour; they will not betray the family unless forced by overwhelming power. You gain their complete trust.
+ HIT: They swear the oath, but their loyalty is shaky. Choose one: they reveal a personal weakness to you, or they demand a favour in return.
+ MISS: The ritual fails or is interrupted. The associate feels no bond and views you as weak. They will report your failure upward.
+
+2) Lieutenant's Rank (Social +CHA)
+When you use your position to command low-level thugs or intimidate civilians into obedience, roll+CHA.
+ WIN: They obey immediately and without question. You get exactly what you asked for, done efficiently.
+ HIT: They obey, but with hesitation or resentment. Choose one: they report your order to someone else in the organisation, or they do it poorly enough to cause a minor complication later.
+ MISS: They refuse or mock you openly. Your authority is questioned in front of witnesses, and word spreads that you are losing control.
+
+3) Backed by the Family (Combat +CON)
+When you are attacked by street-level thugs or rivals without major organisational backing, roll+CON.
+ WIN: You shrug off the attack and counter with brutal efficiency. The attacker is incapacitated, and your clothes remain pristine.
+ HIT: You take Harm 1 but your clothes and equipment are ruined. Spend a Clue to have them "disappear" after the fight, or accept the dishevelled appearance.
+ MISS: You take Harm 2 and lose a piece of equipment or clothing. The attackers flee, leaving you bleeding in an alley with witnesses.
+
+4) Racket Control (Exploration +INT)
+When you attempt to take over or secure a business, territory, or resource from rivals, roll+INT.
+ WIN: You seize the racket cleanly. It now generates steady income and provides tactical advantage in that area. Gain a Clue about the rival's remaining operations.
+ HIT: You take control, but it is messy. There is a lingering grudge or ongoing "tax" you must pay to keep it. Choose one: a bribe to local officials, or periodic payments to the former owner.
+ MISS: The attempt fails spectacularly, drawing heat from police and rivals alike. Lose a Clue as cleanup costs mount, and the rival gains leverage over you.
+
+5) Omertà Seal (Risk +WIS)
+When you are interrogated by law enforcement or tortured for information about the family, roll+WIS.
+ WIN: You reveal nothing. Your silence is absolute and earns you deep respect within the organisation. Gain a Clue about who sent the interrogators.
+ HIT: You give up a minor detail (a low-level associate's name, an old location) but keep core secrets safe. The interrogator is frustrated but does not break you.
+ MISS: Under pressure, you reveal a significant secret (the Boss's identity, a major shipment route). This causes immediate narrative chaos and puts you in danger from both sides.
+
+6) Blood Rights (Thematic +CHA)
+When you invoke the ancient laws of the underworld to settle a dispute or demand tribute, roll+CHA.
+ WIN: The disputed party yields immediately, fearing the blood-debt they would owe. You gain their loyalty for one scene and a Clue about their vulnerabilities.
+ HIT: They yield now but will seek revenge later. Choose what they plot: an assassination attempt, or exposing a family secret.
+ MISS: Your claim is laughed at or ignored. You have lost face and may be challenged to a duel or "hit" by the offended party within 24 hours.
+

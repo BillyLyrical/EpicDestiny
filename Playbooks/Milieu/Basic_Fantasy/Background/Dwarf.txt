@@ -1,0 +1,42 @@
+[I] Basic Fantasy / Dwarf | Heart: 4
+Signature: Looks(Imposing) Background(Trade) Drive(Protection) Weapon(Heavy) Armour(Heavy) Mobility(Foot) Kit(Survival)
+
+A stalwart subterranean warrior built like a boulder and twice as stubborn, wielding heavy iron weapons with unyielding commitment. You read stone the way others read faces, resist magic through sheer grit rather than understanding, and believe that any problem can be solved by standing firmer and swinging harder. Your grand dwarven oaths echo through corridors where no one understands them, but your party stays alive because you refuse to fall over.
+
+1) Cleave (COMBAT +STR)
+When you plant your heels and swing a heavy axe or hammer into an enemy's guard, roll+STR.
+ WIN: You deal Harm 3 and choose one: splinter their shield, knock them prone, or force them back two steps.
+ HIT: You deal Harm 2 but choose one: overextend and take Harm 1 from a counter-strike, your weapon wedges in stone requiring effort to free, or you lose footing on rubble.
+ MISS: Your heavy swing misses entirely. The enemy strikes first - take Harm 2 and they gain the initiative this round.
+
+2) Stone-Sense (EXPLORATION +WIS)
+When you study dungeon stonework, ceilings, or tunnels for hidden dangers, roll+WIS.
+ WIN: You identify all traps, weak points, and hidden passages within sight. The GM tells you exactly what to watch for.
+ HIT: You detect something unusual but choose one: it takes precious time to assess fully, or you must step close enough to inspect that you trigger a minor alarm.
+ MISS: You misread the rock strata. Your party steps onto an unstable section - everyone takes Harm 1 and the GM reveals a trap or hazard they missed.
+
+3) Spell-Biter (RECOVERY +CON)
+When you grit your teeth against hostile magic or supernatural effects, roll+CON.
+ WIN: The spell fizzles against your iron resilience. You suffer no harm and the caster looks shaken.
+ HIT: You resist most of it but choose one: your iron gear grows scorching hot (take Harm 1), the magic snaps your shield, or you're left winded and slow for a moment.
+ MISS: The supernatural force breaks through. Take Harm 3 from the spell's full effect and the GM describes how it overwhelms your stoicism.
+
+4) Infravision (STEALTH +DEX)
+When you navigate pitch-black tunnels using heat-sensing vision, roll+DEX.
+ WIN: You move undetected, spotting every living creature by their warmth. The GM tells you what's ahead and where.
+ HIT: You track them but choose one: a sudden heat source dazzles your vision momentarily, or your heavy boots make enough noise to put nearby foes on alert.
+ MISS: A thermal flare blinds your infravision. You stumble forward blindly - take Harm 1 from the fall and an enemy gets the drop on you.
+
+5) Stand Like Granite (RISK +STR)
+When you plant yourself to block a corridor against charging enemies, roll+STR.
+ WIN: You become an unmovable wall. No foe passes you this round and you take no harm from their impact.
+ HIT: You hold but choose one: your boots skid back, exposing an ally behind you, or your shield cracks under the pressure (take Harm 1).
+ MISS: The crushing weight breaks your guard. Take Harm 3 and you're thrown down - enemies pour past your position.
+
+6) Evaluation of Wealth (NARRATIVE, +INT)
+When you appraise ancient gems, gold hoards, or metalworks to determine their origin and hidden value:
+ WIN: The GM reveals its exact value, history, and any hidden curses, mechanisms, or secret compartments.
+ HIT: You identify its general value, but choose 1: the appraisal takes time, or you realize the item belongs to a hostile subterranean faction.
+ MISS: You misjudge a worthless fake as a masterpiece, or trigger a hidden trap built into the hoard. The GM makes a hard move.
+
+

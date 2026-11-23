@@ -1,0 +1,41 @@
+[I] Baroque Punk / Unscrupulous Apothecary | Heart: 3
+Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Medical)
+
+A dark cellar chemist operating from damp vaults and apothecary backrooms, distilling lethal poisons, illicit panaceas, and volatile concoctions while trading dangerous draughts for rare, hazardous ingredients. Their artistry lies in the precise balance between cure and kill - they profit from both sickness and recovery, creating dependency through addictive remedies and untraceable toxins alike.
+
+1) Brew Toxic Concoction (Crafting +INT)
+When you gather reagents and use your alchemical kit to distill a specific poison, acid, or sleep draught, roll+INT.
+ WIN: You create two doses of the desired concoction with no impurities.
+ HIT: You brew one dose, but choose one: toxic fumes fill the room (everyone nearby takes Harm 1), it requires an expensive ingredient you must scavenge later, or the mixture is unstable and will expire by nightfall.
+ MISS: The concoction explodes or leaks, exposing you to its full effect immediately. You take Harm 2 and lose all reagents used.
+
+2) Black-Market Diagnosis (Exploration +WIS)
+When you inspect a corpse, sick patient, or poisoned victim to determine what killed or afflicts them, roll+WIS.
+ WIN: You identify the exact substance or ailment, its origin, and the precise antidote required.
+ HIT: You identify the ailment, but choose one: the antidote requires a rare ingredient you do not possess, the cure will leave the victim permanently weakened, or the poison was crafted by a rival who will know you inspected it.
+ MISS: You misdiagnose entirely. Your treatment worsens the affliction and the subject takes Harm 1.
+
+3) Peddle Illicit Cures (Social +CHA)
+When you sell dangerous draughts, forbidden narcotics, or fake panaceas to desperate nobles, criminals, or guards, roll+CHA.
+ WIN: They pay your high price without question and remain completely dependent on your supply.
+ HIT: They buy the draught, but choose one: they demand a live demonstration on a servant, they pay in dangerous trade favours instead of coin, or they grow suspicious of your credentials and send someone to watch you.
+ MISS: The buyer realises your cure is dangerous or fraudulent, calling the guards or drawing steel against you.
+
+4) Acid Flask Tossing (Combat +DEX)
+When you hurl a fragile glass flask of volatile acid, blinding smoke, or toxic gas into a group of enemies, roll+DEX.
+ WIN: The flask shatters on target, dealing Harm 2 to the primary foe and covering the area in caustic smoke that blinds secondary enemies.
+ HIT: The flask shatters, but choose one: the splash hits an ally for Harm 1, the cloud blocks your party's line of sight, or you drop a second vial from your bandolier.
+ MISS: The flask shatters in your hand or drops at your feet. You take Harm 2 and all nearby allies must hold their breath or take Harm 1.
+
+5) Harvest Venom & Organs (Risk +WIS)
+When you extract glands, venom sacs, or rare organs from a defeated monster, plant, or trap, roll+WIS.
+ WIN: You harvest pristine reagents safely without damaging the specimen.
+ HIT: You harvest the reagents, but choose one: you spoil part of the specimen (gain only half), you prick your finger and take Harm 1, or the volatile reagents must be used in the very next scene.
+ MISS: You breach a gland, spraying lethal venom directly over yourself. You take Harm 3 and ruin the specimen entirely.
+
+6) Mitigate Toxin (Recovery +CON)
+When you administer a harsh, bitter antidote, purgative, or chemical neutralizer to yourself or an ally during a crisis, roll+CON.
+ WIN: Clear a poison, disease, or physical debuff immediately and recover 2 Heart.
+ HIT: Clear the condition or recover 1 Heart, but choose one: the purgative causes severe nausea (the patient cannot act next turn), the treatment takes several agonising minutes, or it leaves a lingering bitter taste that ruins concentration for the rest of the scene.
+ MISS: The antidote reacts violently with the patient's blood, inflicting Harm 2 and a worse physical debuff.
+

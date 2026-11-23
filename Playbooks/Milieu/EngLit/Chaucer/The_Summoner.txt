@@ -1,0 +1,34 @@
+[II] Medievalist / The Summoner | Heart: 2
+Signature: Looks(Polished) Background(Clerical) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Influence)
+
+You are an officer of the Church's courts, feared for your power to summon sinners and excommunicate the unrepentant. Yet your true skill lies not in justice but in manipulation: you know everyone's secrets and wield them for personal gain. Bribes, threats, and blackmail are your daily bread; you thrive in the shadows of hypocrisy and vice. Your public piety masks private corruption - you judge others while hiding your own sins behind a mask of holiness.
+
+1) Secrets Under Thumb (Social +CHA)
+When you threaten to expose someone's secret, roll+CHA.
+ WIN: They comply or pay you off; you gain leverage over them.
+ HIT: They comply but plot revenge or demand something in return.
+ MISS: Your threat backfires; they expose your own vice instead.
+
+2) Bribe or Banish (Social)
+When offered a bribe to forget a summons, choose one:
+- Take it; they owe you a favour and suspicion against you fades, but discovery damages your reputation.
+- Press charges publicly; you gain Church standing but forfeit private profit.
+
+3) Summoner's Authority (Narrative)
+When you invoke your official power to intimidate, arrest, or excommunicate, describe what you demand. If your authority is challenged or ignored, someone now actively opposes you and will seek to undermine your position.
+
+4) Hypocrite's Mask (Thematic +WIS)
+When you call out someone's hypocrisy or hidden sin in public, roll+WIS.
+ WIN: They are disgraced and lose their position of influence.
+ HIT: They are disgraced but rally support from their faction against you.
+ MISS: Your accusation backfires; it reveals your own similar vice instead.
+
+5) Drunkard's Revel (Exploration)
+When you spend time in taverns or low company gathering gossip, learn one secret about a notable person OR gain a favour from a disreputable contact. If the GM calls it that you overindulge, take Harm 1 and your reputation suffers.
+
+6) Wheels Within Wheels (Risk +INT)
+When you orchestrate a scheme of blackmail, bribery, or double-dealing, describe your plan and roll+INT.
+ WIN: Your scheme succeeds and you profit handsomely; gain leverage over all involved.
+ HIT: It works but with an unintended consequence that complicates your position.
+ MISS: The scheme unravels; you are caught in your own web and face exposure.
+

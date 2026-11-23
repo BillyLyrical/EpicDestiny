@@ -1,0 +1,41 @@
+[II] Pulp / Aerial Buccaneer | Heart: 3
+Signature: Looks(Striking) Background(Trade) Drive(Ambition) Weapon(Martial) Armour(Light) Mobility(Vehicle) Kit(Survival)
+
+A daring swashbuckling airship captain who fights atop zeppelin gasbags, fencing with a cutlass in one hand and a grappling hook in the other. Leather flight helmet, tilted aviator goggles, double-breasted captain jacket, brass grappling winch, and a confident wind-burned smirk define this romantic of the stratosphere who turns every aerial engagement into a performance of courage and style.
+
+1) Sky-Fence Dueling (COMBAT +DEX)
+When you draw your cutlass to engage a foe on narrow walkways, zeppelin rigging, or floating gasbags, roll+DEX.
+ WIN: You drive your blade home with swashbuckling style. Deal Harm 2 and choose one: disarm your foe, knock them toward the edge, or secure high ground on the rigging.
+ HIT: You land a strike but footing is treacherous. Deal Harm 1 and choose one: you overextend and lose your defensive stance, your cutlass gets stuck in rigging, or another enemy spots you.
+ MISS: Your foot slips and blade misses wide. The foe deals Harm 2 to you and gains the high ground on the walkway.
+
+2) Grappling Launch (EXPLORATION +DEX)
+When you fire your wrist-mounted grappling hook to swing across open air, climb vertical hull plating, or snatch a distant object, roll+DEX.
+ WIN: Your line anchors firmly. You reach your target cleanly and gain the advantage of position - the GM must honour this as a tactical opening for your next action.
+ HIT: The hook catches but it's rough. Choose one: cable pinches you for Harm 1, you land awkwardly and drop an item, or you swing through an obstacle into immediate danger.
+ MISS: The hook fails to bite. You plunge toward the open air below - the GM describes what breaks your fall, if anything does.
+
+3) Captain's Command (SOCIAL +CHA)
+When you bark a loud order across a roaring engine room, high-wind deck, or chaotic firefight to direct your crew or allies, roll+CHA.
+ WIN: Your voice cuts through the storm. Target allies recover their focus, clear one mental debuff each, and act on your plan without hesitation.
+ HIT: They hear you but chaos interferes. Choose one: only one ally can act on the command, your position is revealed to enemy snipers, or the action takes twice as long.
+ MISS: Your command is swallowed by engine roar. The GM chooses which ally misunderstands and acts contrary to your intent.
+
+4) Iron Gut & Cold Wind (RECOVERY +CON)
+When you take a moment to brace yourself against thin air, bite down on pain, and pull yourself back onto the catwalk, roll+CON.
+ WIN: You catch your breath and steady your nerves. Recover one Harm level and gain renewed grip - the GM must honour this as you being ready for immediate physical effort.
+ HIT: You hold on but high-altitude fatigue sets in. Choose one: hands go numb (next fine manipulation is harder), lose a charge of supplies, or harness buckles loosen.
+ MISS: High altitude sickness takes hold. Your grip slips and you take Harm 1 from the cold wind biting at your exposed skin.
+
+5) Boarding Action Charge (RISK +STR)
+When you lead a reckless charge across a boarding ramp or cable onto an enemy vessel or fortress deck, roll+STR.
+ WIN: You shatter the enemy defensive line. Deal Harm 2 to the front rank and force them back into confusion - they must react to your breach before acting on their own plans.
+ HIT: You break through but landing is brutal. Choose one: separated from allies on enemy deck, weapon flies from hand, or take return fire for Harm 1 during the breach.
+ MISS: The enemy holds the line. They deal Harm 2 to you and your boarding party must regroup before trying again.
+
+6) High-Altitude Standoff (SOCIAL +STR)
+When you hold a villain at gunpoint or blade-point on the razor edge of an open catwalk or zeppelin nose, roll+STR.
+ WIN: The sheer terror of the drop breaks their resolve. They surrender their ship, plans, or troops - choose what they yield and the GM must honour it as genuine capitulation.
+ HIT: They hesitate but try one last desperate move. Choose one: they drag you toward the ledge with them, trigger a self-destruct mechanism, or their second-in-command opens fire regardless.
+ MISS: They laugh in the face of death and push you off the edge. You plunge into open air - the GM describes what happens next.
+

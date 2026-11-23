@@ -1,0 +1,41 @@
+[I] Action / Aussie | Heart: 3
+Signature: Looks(Striking) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+You are a sun-baked, beer-drinking force of nature who wrestles crocodiles and calls it Tuesday. Bitten, stung, and thrown by the worst the bush can produce, you stand because you believe everything will work out - and usually it does. Your grin says "watch this" while your body remembers every scar. You prove your toughness to sceptics, navigate impossible terrain with bush knowledge, and shrug off wounds that would stop lesser folk. Mateship means sharing a beer in the face of danger and knowing someone has your back when you attempt something insane.
+
+1) G'day, Mate (Social +CHA)
+When you approach someone with disarming Australian friendliness to size them up or put them at ease, roll+CHA.
+ WIN: They relax completely. Choose 2: they lower their guard, reveal a personal detail, offer practical help, or fail to notice your true purpose.
+ HIT: They warm to you but stay cautious. Choose 1 from above; they watch for your angle.
+ MISS: Your friendliness strikes them as mocking or insincere. They become hostile and alert others nearby.
+
+2) Crocodile Wrestling (Combat +STR)
+When you grapple, throw, or physically dominate a large opponent or creature through raw strength, roll+STR.
+ WIN: You control the situation entirely. Choose 2: disarm them, pin them helpless, break their weapon, or terrify onlookers into submission.
+ HIT: You dominate but pay a price. Take Harm 1 and choose 1 from above.
+ MISS: Your opponent overpowers you. They take a position of advantage and deal Harm 2 to you.
+
+3) The Outback (Exploration +WIS)
+When you use bush knowledge to navigate wilderness, find resources, or read the land, roll+WIS.
+ WIN: You know exactly what to do. Choose 2: locate fresh water, find defensible shelter, discover a hidden path, or spot approaching danger early.
+ HIT: You find something useful but flawed. Choose 1 from above; it is contaminated, temporary, or partially blocked.
+ MISS: The bush confounds you. You waste time and take Harm 1 from exposure, dehydration, or a minor animal attack.
+
+4) She'll Be Right (Recovery +CON)
+When you shrug off a wound, sting, or bite because you have endured worse, roll+CON.
+ WIN: It barely phases you. Clear one existing harm track and act as if unharmed for the rest of the scene.
+ HIT: You push through but feel it. Clear half your harm tracks (round down); you move slowly and speak with difficulty.
+ MISS: The injury proves worse than expected. Take Harm 1 additional and must stop to tend yourself or risk infection later.
+
+5) Hold Me Beer (Risk +DEX)
+When you attempt an insane physical stunt - leaping a gap, riding a crocodile, surfing floodwater - roll+DEX.
+ WIN: You pull it off perfectly. Succeed at your goal and impress everyone watching; they treat you as legendary from now on.
+ HIT: The stunt works but costs you. Take Harm 2 or lose a valuable possession; choose which.
+ MISS: You fail spectacularly. Take Harm 3 and end up in an exposed, vulnerable position that enemies can exploit immediately.
+
+6) Fair Dinkum Truth (Social +INT)
+When you tell the truth so plainly or outrageously that people must believe it, roll+INT.
+ WIN: They accept your words as absolute fact. Choose 2: they act on your information immediately, trust you completely, follow your lead, or become too stunned to argue.
+ HIT: They believe you but remain suspicious. Choose 1 from above; they will verify your story later and hold resentment if proven wrong.
+ MISS: They see through you or think you mock them. Your credibility collapses; they dismiss everything you say for the rest of the scene.
+

@@ -1,0 +1,42 @@
+[II] Baroque Punk / Strigoi Noble | Heart: 3
+Caster: II (Illusion: Charm, Glamour; Eldritch: Curse)
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+An aristocrat of the night who preserves eternal youth and courtly influence by feeding on the blood of the living. You move through Renaissance salons and guild halls with velvet poise, concealing ancient predatory hunger beneath tailored doublets and perfumed hands. Your lineage stretches back centuries, maintained through careful predation and political manipulation.
+
+1) Kiss of the Vein (Recovery +CON)
+When you sink your fangs into a helpless, entranced, or willing mortal to feed:
+ WIN: You gorge deeply without lasting harm to the vessel. Recover 2 Heart and learn a secret or connection of value from them.
+ HIT: You quench your thirst and recover 1 Heart, but choose one: the vessel is left gravely weak and unable to function normally, their blood carries a trace of poison that will affect you later today, or you leave distinctive marks that could identify you as predator.
+ MISS: The feeding goes horribly wrong. The victim fights back violently, dealing Harm 2 to you, and screams for help, drawing attention from nearby guards or servants.
+
+2) Aristocratic Glamour (Social +CHA)
+When you lock eyes with a mortal and speak with supernatural, hypnotic persuasion:
+ WIN: They fall under your sway. Choose two: they reveal a coveted secret, they obey a single non-suicidal command, or they become devoted to serving you until the scene ends.
+ HIT: They are mesmerized, but choose one: the spell is brittle and breaks if they take any harm, they demand a gift or promise in return before complying, or a bystander notices your unnatural influence and grows suspicious.
+ MISS: Their mind recoils from your sinister aura. They recognize something undead about you and cry out for the Inquisition or holy protection.
+
+3) Grave-Born Might (Combat +STR)
+When you unleash your undead ferocity in close melee combat:
+ WIN: You strike with crushing force. Deal Harm 3 to your target and choose one: throw them across the room, shatter their armour, or tear a weapon from their grip.
+ HIT: You hit hard, dealing Harm 2, but your monstrous nature breaks through - choose one: your guard drops leaving you open to a counterstrike, you damage something precious in the room drawing attention, or you reveal your fangs and pale skin to nearby witnesses.
+ MISS: Your attack overextends or strikes consecrated iron. You deal no harm and take Harm 2 from the recoil or burn of holy metal.
+
+4) Mist & Shadow Veil (Stealth +DEX)
+When you dissolve into swirling nocturnal mist or slip through illuminated halls without being seen:
+ WIN: You pass undetected through doors, keyholes, or guard posts, appearing wherever shadows gather. Gain a Clue about what lies ahead from your vantage point.
+ HIT: You slip past unseen, but choose one: a draft of cold mist alerts a keen-eared guard to something unusual nearby, you leave a telltale trail of dried blood behind you, or the effort leaves you momentarily weakened and slow to react.
+ MISS: A sudden holy ward or brilliant flare of fire forces you back into tangible form, caught out in the open where everyone can see your true nature.
+
+5) Puppeteer's Decree (Narrative +INT)
+When you use your network of courtly thralls and forged genealogies to alter the political balance of a city or guild:
+ WIN: You reshape the situation to your advantage. Choose two: an official is discredited and removed from power, a rival faction's guard unit is redirected elsewhere, or a crucial document falls into your hands.
+ HIT: Your intrigue succeeds in one way, but choose one: a Medici spy or Church Inquisitor tracks the plot back toward your family name, your thrall blunders and requires quiet elimination before they talk, or you must sacrifice a valuable connection to silence a key witness.
+ MISS: Your puppet is exposed and broken under torture, revealing your dark patronages to the Papacy and turning multiple factions against you at once.
+
+6) Majesty of the Eternal Court (Risk +CON)
+When you reveal your true vampiric countenance and command an entire assembly, noble court, or garrison:
+ WIN: Absolute panic and awe wash over the room. Everyone present flees in terror, drops their weapons, or bows down in servile obedience - choose one effect for all of them.
+ HIT: The crowd bows or falters, but choose one: a fanatical priest or condottieri captain resists your gaze and rallies others to fight back, your true monstrous face is permanently recorded by witnesses who will spread the tale, or you must endure Harm 1 as the effort strains your ancient body.
+ MISS: The assembly recognizes the anti-Christ horror before them. Holy fervour erupts, and they turn on you with fire, stakes, and blessed weapons, dealing Harm 3 to you collectively.
+

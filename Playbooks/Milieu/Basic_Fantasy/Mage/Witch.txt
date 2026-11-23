@@ -1,0 +1,42 @@
+[I] Basic Fantasy / Witch | Heart: 2
+Caster: III: Eldritch (Curse), Folk
+Signature: Looks(Eccentric) Background(Rural) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Augmented) Kit(Esoteric)
+
+A cunning folk caster who brews bubbling concoctions in a portable iron cauldron, flies across torchlit corridors on a birch broomstick, and weaves eerie hexes to baffle foes. Her magic is old-fashioned and quirky but genuinely potent - delivered through dried herbs, bone charms, and piercing amber-eyed stares that make grown warriors tremble.
+
+1) Broom Flight (Exploration +DEX)
+When you mount your broomstick to swoop over obstacles or fly across a chasm, roll+DEX.
+ WIN: You soar effortlessly past the hazard and land in a position of advantage.
+ HIT: You cross safely but choose one: drop a piece of gear, your flight is noisy and draws attention, or collide awkwardly with something low.
+ MISS: Your broom veers wildly; you crash into a wall or pit (Harm 2) and your broomstick splinters.
+
+2) Evil Eye (Magic +INT)
+When you fix a target with a piercing stare and whisper an ancient hex, roll+INT.
+ WIN: The target is cursed. Choose one: they drop their weapon, fumble their next action, or trip and fall flat.
+ HIT: The hex takes root but choose one: the curse lingers on you as well, you must spend a brew ingredient, or the target singles you out in fury.
+ MISS: The hex reflects back onto you; you suffer the curse's effect instead (Harm 1).
+
+3) Strange Potion (Risk +CON)
+When you quaff or toss a volatile flask from your cauldron stock in the heat of danger, roll+CON.
+ WIN: The brew works perfectly; choose to create a sudden smoke cloud, a burst of slippery goo, or remove Harm 2 from yourself.
+ HIT: The potion works but choose one: side effect makes you cough uncontrollably, it consumes an extra ingredient, or the splash hits an ally.
+ MISS: The potion explodes; you take Harm 2 and your cauldron stock is ruined.
+
+4) Folk Reading (Social)
+When you read a person's palm, tea leaves, or facial twitches to discern their motives, choose one:
+- Learn two truths about their intentions, fears, or secret desires.
+- Learn one truth and they remain completely unaware you are prying.
+- Learn one truth and gain a Clue about something else in the room.
+
+5) Cackle of Fear (Social +CHA)
+When you let out a chilling, echoing cackle to shatter enemy morale, roll+CHA.
+ WIN: Mundane foes panic or hesitate; allies gain confidence to act boldly.
+ HIT: Foes are startled but choose one: a fierce champion singles you out, an ally acts recklessly, or the cackle alerts nearby corridors.
+ MISS: Your cackle sounds weak; enemies laugh and close in on you (Harm 1).
+
+6) Poppet Curse (Combat +STR)
+When you jab needles into a rough cloth poppet tied to a specific enemy in sight, roll+STR.
+ WIN: The target suffers severe agonising pain, taking Harm 3 and dropping to their knees.
+ HIT: The target takes Harm 2 but choose one: the poppet snaps, you take Harm 1 recoil, or the target rushes you directly.
+ MISS: The magic snaps back; the poppet tears apart and you take Harm 2.
+

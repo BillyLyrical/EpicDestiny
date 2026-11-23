@@ -1,0 +1,38 @@
+[I] GrittyLow Fantasy / Forester | Heart: 2
+Signature: Looks(Ragged) Background(Rural) Drive(Survival) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A rugged wilderness scout who reads the land like a book and moves through it unseen by all but the beasts. They track quarry that others have given up on, find food where none seems to exist, and know which paths lead to safety and which lead to teeth. But the wild watches back - every advantage they take draws something closer, curious about this two-legged creature who thinks it understands.
+
+1) Track (Exploration +WIS)
+When you follow a trail or read signs of passage, roll+WIS.
+ WIN: You learn exactly how many, when, their condition, and where they're heading. The trail is clear ahead.
+ HIT: You pick up the trail but it leads through dangerous terrain. Choose one detail to learn; the rest remains hidden.
+ MISS: The trail ends abruptly at something waiting for you - a predator, a trap, or worse.
+
+2) Aimed Shot (Combat +DEX)
+When you take time to steady yourself and loose an arrow at a specific target, roll+DEX.
+ WIN: Deal Harm 2 and choose one: pin them in place, hit a specific limb, or shoot the weapon from their hand.
+ HIT: Deal Harm 1 but your position is revealed and another foe takes notice of you.
+ MISS: The arrow goes wide. You've exposed yourself to return fire - take Harm 1.
+
+3) Forage (Crafting +INT)
+When you search the wilderness for food, water, herbs, or materials, roll+INT.
+ WIN: You find enough for everyone plus something useful - medicinal herbs, cordage, or traces of recent passage.
+ HIT: You find enough to get by but it takes hours and leads you off your intended route.
+ MISS: You find nothing edible. Worse, you've wandered into something's territory and it knows you're there.
+
+4) Read the Wilds (Risk +WIS)
+When you study a landscape for threats and opportunities before committing to action, roll+WIS.
+ WIN: The land reveals itself. Choose two: identify a shortcut, spot danger before it arrives, find shelter, or locate a resource.
+ HIT: You read one thing correctly but the terrain is shifting - weather changes, season turns, or fire approaches.
+ MISS: The wilds mislead you. You walk into exactly the danger you were trying to avoid.
+
+5) Pathfinder's Instinct (Thematic)
+When you're in natural terrain you've traversed before, or after an hour of observation in unfamiliar wilderness, you know where to go. No roll needed - you find the safest route, the best water source, and any hidden dangers within sight. However, this knowledge comes at a cost: something in the wild notices your passage and begins following.
+
+6) Call the Wild (Magic +CHA)
+When you command the wilderness itself to aid you or harm your enemies, roll+CHA.
+ WIN: The wild obeys. Choose two: beasts attack an enemy, terrain shifts to your advantage, natural barrier forms, or weather turns against foes.
+ HIT: The wild responds but on its own terms - it demands a sacrifice (your gear, blood, or something precious) and affects allies too.
+ MISS: Something ancient answers instead of the wilderness you know. It approaches, curious about what called it.
+

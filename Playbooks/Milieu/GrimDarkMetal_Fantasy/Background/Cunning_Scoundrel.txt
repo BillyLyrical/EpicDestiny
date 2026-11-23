@@ -1,0 +1,41 @@
+[I] GrimDarkMetal Fantasy / Cunning Scoundrel | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A shameless, fast-talking rogue who constantly stumbles face-first into apocalyptic catastrophes and survives through sheer audacity, pocket salt, and catastrophic good luck. They maintain a chipped porcelain grin while terrified inside, owing favours to everyone and pawning everything. Their grand posturing as mastermind strategist collapses the moment anyone actually looks - but somehow they always bounce back, turning disaster into advantage through dumb luck and desperate improvisation.
+
+1) Improvised Escape (Risk +DEX)
+When you flee danger using debris, hanging chains, or whatever's at hand: roll+DEX.
+ WIN: You slip away cleanly. Your enemies are confused and you take no harm.
+ HIT: You escape but choose one: leave a valuable item behind, draw another threat's attention, or land painfully (Harm 1).
+ MISS: Your escape backfires; you're trapped tangled in the scenery. Take Harm 1.
+
+2) Bluff and Bluster (Social +CHA)
+When you talk your way out of imminent violence with a bold lie or frantic distraction: roll+CHA.
+ WIN: They are completely taken in. Choose one: they let you go, reveal a key secret, or become an unwitting accomplice.
+ HIT: They are swayed but choose one: demand an immediate bribe, keep a guard posted on you, or your lie creates unintended complication.
+ MISS: They see through your ridiculous act and take immediate violent offence.
+
+3) Sticky Fingers (Stealth +INT)
+When you swipe something valuable mid-combat or during chaotic distraction: roll+INT.
+ WIN: You lift the item without anyone noticing. Choose one: gain a critical resource, leave no trace at all.
+ HIT: You grab it but choose one: owner realizes soon after, drop something of your own in exchange, or item is far more dangerous than expected.
+ MISS: Your hand gets caught in their belt. Take Harm 1.
+
+4) Lucky Break (Exploration +WIS)
+When you blindly fumble through a dark ruin and stumble into unexpected advantage: roll+WIS.
+ WIN: You land on something useful. Choose one: discover hidden exit or structural flaw, find forgotten stash.
+ HIT: You find opportunity but choose one: advantage is unstable and temporary, make loud noise alerting nearby foes, or break a tool in process.
+ MISS: Your blind luck runs out; you stumble directly into trap or sleeping monster.
+
+5) Bandit's Gambit (Combat +STR)
+When you risk everything in desperate wide-swinging attack to turn battle's tide: roll+STR.
+ WIN: Your wild attack connects with brutal force. Deal Harm 2 and knock target prone or disarm them.
+ HIT: You strike true for Harm 1 but choose one: weapon wedged tight in their armour, lose your footing, or expose yourself to counter-strike.
+ MISS: Your swing overcommits; you're prone and defenseless at their feet.
+
+6) Fumble Forward (Recovery +CON)
+When you fail a roll badly and try to turn blunder into immediate recovery: roll+CON.
+ WIN: You bounce back with surprising grace. Recover from one instance of Harm 1.
+ HIT: You steady yourself but choose one: look utterly ridiculous, your gear spills everywhere, or take nasty bruise (Harm 1).
+ MISS: You attempt to roll with the blow and crash harder. Take additional Harm 1.
+

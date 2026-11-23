@@ -1,0 +1,42 @@
+[III] High Fantasy / Pact-King | Heart: 4
+Caster: Level V: Eldritch (Pact)
+Signature: Looks(Imposing, Exotic) Background(Elite, Outsider) Drive(Ambition, Survival) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Influence, Esoteric)
+
+A sovereign who has traded their soul and realm to an eldritch patron, gaining near-demigod power at a price that grows with every use. You command legions of shadow-thralls, drain life from foes to heal your own wounds, and speak with authority that freezes mortals in dread - but each victory deepens the debt owed beyond mortal reckoning. Your crown is real, your sceptre genuine, yet you remain a debtor puppet whose patron watches, waits, and hungers for the final collection.
+
+1) Blade of the Eldritch Crown (Combat +STR)
+When you strike a foe with your dark weapon while channeling your patron's essence, roll+STR.
+ WIN: You deal Harm 3 and heal yourself for Harm 2 worth of wounds. Your weapon drinks deep.
+ HIT: Choose one: deal Harm 2 but your weapon cracks and needs mending; deal Harm 3 but you take Harm 1 as shadow bites back; or heal yourself for Harm 1 but the target's blood curdles into a curse that follows them - and eventually you.
+ MISS: Your patron snatches the blow. You deal no harm, your weapon is torn from your grip and hurled across the room, and your patron demands immediate payment - name something valuable you carry or lose it forever.
+
+2) Dark Sovereign's Decree (Social +CHA)
+When you speak with the full weight of your dark crown to command a group or force surrender, roll+CHA.
+ WIN: They obey instantly, frozen by dread or swept up in manic loyalty. You may issue one direct order that they will follow for the rest of the scene.
+ HIT: Choose one: they obey but one among them plots betrayal (the GM tells you who); they obey but your display draws the attention of a rival power nearby; or they obey but you must spend something precious to seal the command.
+ MISS: Your authority wavers and cracks show through. One person laughs, breaking the spell for everyone else. They turn on you with renewed hostility and gain advantage in their next action against you.
+
+3) Eyes of the Void Covenant (Exploration +WIS)
+When you peer into the shadow realm to see what is hidden - behind walls, in hearts, or beneath illusions, roll+WIS.
+ WIN: You gain three precise details about what lies concealed: a secret passage, a lie being told, or a magical trap. The void shows you clearly.
+ HIT: Choose one: you learn one truth but your eyes bleed black ichor for the rest of the scene; you glimpse something terrible lurking just beyond reality and take Harm 1; or you see too much - the GM reveals a secret that complicates your plans.
+ MISS: The void gazes back. You see a vision of your own death at the patron's hands, vivid and real. It haunts you for the rest of the session, and the GM may remind you of it at any inconvenient moment.
+
+4) Legion of the Damned (Magic +INT)
+When you tear open a rift to summon shadow-thralls or fiends to fight for you, roll+INT.
+ WIN: A host emerges - enough to overwhelm your enemies in this scene. They follow your tactical commands and hold their ground against anything short of divine intervention.
+ HIT: Choose one: the legion arrives but devours something valuable nearby; they obey but demand blood from your allies as payment; or the rift is unstable - at any moment the GM may have it collapse, trapping someone inside.
+ MISS: The summoned host turns on you. They swarm toward you first, seeking to drag you into their realm. Your enemies are momentarily distracted by the chaos, but you must fight for your own life against what you called forth.
+
+5) Siphon Life Essence (Recovery +CON)
+When you drain the vital energy of a foe or willing subject to mend wounds on yourself or an ally, roll+CON.
+ WIN: You restore all harm to yourself or one ally, and the target ages visibly - their hair whitens, skin wrinkles, strength fades. They survive but are diminished.
+ HIT: Choose one: you heal Harm 2 worth of wounds but take a necrotic mark that makes you vulnerable to fire; you fully heal your target but they become dependent on you, needing your touch to feel warmth again; or you drain too much - the target dies and their spirit clings to you as a restless ghost.
+ MISS: The life energy backfires. Instead of healing, it withers you. You take Harm 2 and age visibly for everyone to see. Your patron chuckles from beyond.
+
+6) Master of the Unspoken Pact (Risk +INT)
+When you attempt to rewrite a contract, exploit a magical loophole, or trick an enemy into a binding vow, roll+INT.
+ WIN: The target is bound by your terms. They must comply with one specific condition you name, and any violation brings immediate ruin upon them.
+ HIT: Choose one: the contract takes effect but leaves a hidden counter-clause that could be triggered later; you bind them but must sacrifice something of equal value to seal it; or your patron demands a cut - they claim ownership over whatever the target owes you.
+ MISS: You are caught in your own trap. The loophole binds you instead, and the GM names one obligation you now owe to the target or their master. It will be collected soon.
+

@@ -1,0 +1,35 @@
+[I] GrittyLow Fantasy / Conscript Peasant | Heart: 2
+Signature: Looks(Ragged) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A farmer turned soldier, pulled from the plough and thrust into the mud of war. Survival means knowing when to run and when to fight, wielding whatever is at hand with desperate strength. They endure through grit and common sense, speaking plainly to those above them and sharing their last crust with companions. Their body remembers hunger; their hands remember soil. War is just another hard day that never ends.
+
+1) Ploughman's Grip (Combat +STR)
+When you swing a farming tool, repurposed implement, or improvised weapon with desperate strength, roll+STR.
+ WIN: Deal Harm 2 and choose one: knock them back, disarm them, or create space for an ally.
+ HIT: Deal Harm 1 but your weapon cracks, you're exposed to another foe, or you draw unwanted attention.
+ MISS: Your swing fails; the target strikes you for Harm 2 or seizes your improvised weapon.
+
+2) Field Sense (Exploration +WIS)
+When you study terrain, weather, or a group for threats and opportunities, roll+WIS.
+ WIN: You spot two things—a danger and an advantage. Gain a Clue about exploiting one.
+ HIT: You spot one thing, but acting on it draws attention or costs something concrete.
+ MISS: A hidden threat emerges and strikes you first for Harm 1.
+
+3) Common Tongue (Social +CHA)
+When you speak plainly, appeal to common sense, or beg for mercy, roll+CHA.
+ WIN: They listen and respond with honesty. Gain a Clue about their true intentions.
+ HIT: They listen but demand proof, set conditions, or watch you closely before answering.
+ MISS: One turns hostile or calls for backup against you.
+
+4) Desperate Swing (Risk +STR)
+When you fight with nothing left—no plan, no weapon, just fury and fear, roll+STR.
+ WIN: You break through and choose one: scatter the enemy, create an opening for allies, or reach your objective.
+ HIT: You push through but take Harm 2, lose everything you're carrying, or overextend beyond support.
+ MISS: Enemies close in and strike you for Harm 3.
+
+5) Peasant's Bargain (Social)
+When you trade labor, food, or simple goods in a desperate situation, choose one: gain a fair deal and a Clue about local conditions, or get what you need immediately but owe a favor to someone who will collect.
+
+6) Hard Days (Recovery)
+When you forage, rest, or tend to wounds with field-expedient methods, you can always stabilize yourself and recover from one Harm, but it takes time and leaves you exposed to whatever is nearby.
+

@@ -1,0 +1,38 @@
+[I] FairyTale / Bonded Orphan | Heart: 1
+Signature: Looks(Ragged) Background(Outsider) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A lost child cast adrift in a cold world after losing parents and home, surviving by clinging fiercely to any gesture of warmth. Unbeknownst to most, they share a phantom, sympathetic bond with a long-lost twin across the world, feeling their phantom pains, distant luck, and ghostly heartbeat in the dark - though this cosmic connection does little to help when offering your last crust of bread to a stray dog that runs off with your entire food pouch. They wear hand-me-down clothes knitted for two, carry a silver split-locket on a frayed cord, and move with soft, quiet steps that betray neither fear nor malice - only desperate hope.
+
+1) Cling to Kindness (Social +CHA)
+When you offer open, vulnerable trust or a humble gift to a stranger to earn their friendship or protection, roll+CHA.
+ WIN: Their heart softens; they offer shelter, guidance, or sworn protection and share a secret about the area.
+ HIT: They help but choose 1: demand a personal keepsake in return, or warn their protection won't last long.
+ MISS: Your desperation invites cruel exploitation; they take advantage of your trust for their own gain.
+
+2) Shared Pain (Recovery +CON)
+When an ally within sight takes a severe blow and you reach out through your sympathetic bond to absorb it, roll+CON.
+ WIN: You take the impact entirely; your ally suffers no Harm while you take Harm 1.
+ HIT: The damage splits equally between you both, but you are left winded and shaken.
+ MISS: The feedback loop overloads your senses; both you and your ally are dazed and vulnerable to a follow-up strike.
+
+3) Twin's Sudden Luck (Risk +DEX)
+When you make a desperate leap, dodge a trap, or reach for a falling ledge, roll+DEX.
+ WIN: An unexplained gust of fortune guides you safely; you land on solid ground without Harm.
+ HIT: You make it, but choose 1: your locket grows ice-cold as your twin suffers phantom pain far away, or you drop a piece of gear.
+ MISS: Your luck runs dry at the worst moment; you tumble into harm and take Harm 2.
+
+4) Whittled Clay (Combat +STR)
+When you sling a clay marble or lash out with your scrap-iron knife to defend companions, roll+STR.
+ WIN: You land a sharp blow that disarms or blinds the target momentarily; they must drop their weapon or step back.
+ HIT: You deal Harm 1, but choose 1: your sling cord snaps, or you draw the target's angry focus squarely onto yourself.
+ MISS: Your strike misses wide, leaving you isolated from the group and exposed to a counterattack.
+
+5) Echo of the Lost (Exploration +WIS)
+When you close your eyes, clutch your half-locket, and listen for your twin's distant heartbeat to sense hazards or secrets, roll+WIS.
+ WIN: You gain a clear vision of hidden doors, ambushes, or the safest path; you learn one concrete detail about what lies ahead.
+ HIT: You glimpse the path, but the vision carries a sharp pang of your twin's fear, leaving you shaken and uncertain.
+ MISS: The echo distorts, leading you toward a phantom lure or dark illusion that wastes time and energy.
+
+6) Orphan's Refuge (Narrative)
+When you seek shelter for your party among forgotten urchins, street strays, or outcasts, trade one of the following for their protection and hidden routes: share your last food rations with them, give up a valuable piece of gear as collateral, or promise to help them with a dangerous errand before leaving. They honour this exchange fiercely - any who harm your party while under their roof face the full wrath of the outcast community.
+

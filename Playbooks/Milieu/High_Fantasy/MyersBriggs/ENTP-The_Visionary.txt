@@ -1,0 +1,36 @@
+[II] High Fantasy / The Visionary | Heart: 2
+Caster: Level I (Arcane)
+Signature: Looks(Eccentric) Background(Academic) Drive(Rebellion,Curiosity) Weapon(Improvised) Armour(None) Kit(Esoteric,Technical)
+
+The Visionary (ENTP) is a spark of creative chaos who treats the world's rules as suggestions waiting to be disproven. Armed with half-baked theories, improvised gadgets, and an unshakeable conviction that they've found the loophole in reality itself, they debate philosophy mid-combat and bend magic through sheer audacity rather than study. Their brilliance is undeniable but reckless - every solution creates new complications, every triumph draws unwanted attention, and their grand philosophical posturing regularly collides with petty, embarrassing reality. They don't just want to win; they want to prove a point about the fundamental nature of things, preferably in the most spectacular way possible.
+
+1) Devil's Advocate (Social +CHA)
+When you openly challenge a belief, law, or tradition in conversation, roll+CHA.
+ WIN: Pick two. They concede a specific weakness in their position aloud. They reveal one secret they were keeping from the group. You gain leverage: your next social move against them is automatic WIN.
+ HIT: Pick one of the above.
+ MISS: They publicly expose a flaw in your argument that undermines your credibility; everyone present now distrusts what you say.
+
+2) Improvised Arcana (Magic +INT)
+When you attempt an untested spell or gadget on the fly, roll+INT.
+ WIN: It works exactly as envisioned and pick one additional effect from the GM's suggestions.
+ HIT: It works but choose one. The effect is unstable and will fail soon with a backlash of Harm 1 to you. You draw unwanted attention from someone powerful nearby. It requires an absurd immediate cost like collateral damage or improvised components.
+ MISS: The magic backfires, dealing Harm 2 to you and failing entirely.
+
+3) Chaotic Misdirection (Performance +DEX)
+When you distract or deceive a foe with illusions, wit, or sheer audacity, roll+DEX.
+ WIN: They're completely fooled; you slip past them unnoticed or land a surprise attack.
+ HIT: It works but only for a moment; they'll see through it if they focus.
+ MISS: Your trick backfires - they spot your real position and gain the advantage over you.
+
+4) Debate as Dueling Art (Social +INT)
+When you parley using logic, rhetoric, or provocative questions instead of threats or charm, roll+INT instead of +CHA. On a 10+, pick one additional option from the Parley results. On a 7-9, they demand proof - your next action must back up your argument or they turn hostile.
+
+5) Unorthodox Solutions (Narrative)
+When you bypass a problem with lateral thinking instead of force or skill, describe your absurd-but-brilliant plan. You succeed but choose one consequence: the solution is temporary and the problem will return worse later; you must pay an immediate steep price that you describe; your success draws unwanted attention from someone powerful who now takes notice of you.
+
+6) Spark of Anarchy (Magic +WIS)
+When you defy a fundamental law - social, physical, or magical - to prove a point, roll+WIS.
+ WIN: Reality bends to your defiance; for a time, your point becomes true.
+ HIT: It works but the universe retaliates - choose one. A paradox forms around you that will unravel later. You attract a new enemy who understands what you did. You incur a curse that will manifest at an inconvenient moment.
+ MISS: The law reasserts itself brutally; you suffer Harm 3 and become a living example of why the rule exists.
+

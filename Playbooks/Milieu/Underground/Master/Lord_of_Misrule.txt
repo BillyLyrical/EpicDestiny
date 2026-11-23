@@ -1,0 +1,38 @@
+[III] Lord of Misrule | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge, Influence)
+
+Sovereign of the city's forgotten people, you rule from the shadows through an invisible network of outcasts, beggars, and desperate souls. Urban decay is your domain; chaos is your tool. You leverage the swarm not for glory but to protect your sanctuary, reclaim lost history, and prove that the "civilised" surface world is more chaotic than the slums you command.
+
+1) Swarm of Eyes (Exploration +WIS)
+When you seek information through your network about a person, place, or event within your territory, roll+WIS.
+ WIN: Your informants provide three clear, accurate answers.
+ HIT: One answer, but it costs a favour owed or exposes a risk to your network.
+ MISS: The information is deliberately misleading; an enemy within your swarm fed you false news.
+
+2) Monarch of Misery (Social +CHA)
+When you command your swarm to perform a task - steal, spy, harass, or intimidate - roll+CHA.
+ WIN: The task completes perfectly and discreetly; your authority is reinforced.
+ HIT: Completed but with a visible flaw that draws attention to your network's existence.
+ MISS: The task fails spectacularly and reveals your involvement to an enemy who now knows your methods.
+
+3) Street Blockade (Combat +STR)
+When you order your swarm to physically obstruct a street, building entrance, or event, roll+STR.
+ WIN: Total blockade; no one enters or leaves without your permission for the duration of the scene.
+ HIT: Partial blockade; movement is slowed and dangerous but not impossible.
+ MISS: The blockade collapses into chaos; Harm 1 to you from the resulting brawl or stampede.
+
+4) Invisible Army (Risk +DEX)
+When you call upon your full network to overwhelm a target in open conflict, choosing how they descend, pick two: emerge from sewers and alleys simultaneously; carry improvised weapons exploiting specific weaknesses; create a wall of bodies drowning out commands; strike at night or in fog when visibility is poorest. roll+DEX.
+ WIN: Your swarm descends in overwhelming numbers; the target is captured or forced to flee immediately.
+ HIT: The swarm creates massive distraction and chaos; the target escapes but takes Harm 2 from your attackers.
+ MISS: Your army turns on itself or is routed by a surprising counter-force; you take Harm 2 as your leadership falters.
+
+5) Crown of Rags (Recovery)
+When wounded in your territory, immerse yourself in the filth and decay of the sewers to heal. Choose one: recover from all current Harm but gain a lasting condition such as "Sewer Fever" or "Paranoia"; or recover from up to Harm 2 immediately with no further cost.
+
+6) Chaos Order (Narrative +INT)
+When you unleash coordinated urban sabotage to shift the balance of power in the city, roll+INT.
+ WIN: The chaos creates a permanent change in the city's social or political landscape; gain a Clue about a new vulnerability in your enemies' plans.
+ HIT: Significant disruption but temporary; the status quo eventually restores itself with more vigour, and you learn what it takes to break them permanently (gain a Clue).
+ MISS: Your sabotage triggers a crackdown targeting the underground specifically; your sanctuary is now known to authorities.
+

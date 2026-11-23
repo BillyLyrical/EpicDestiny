@@ -1,0 +1,42 @@
+[II] Basic Fantasy / Illusionist | Heart: 2
+Caster: III: Illusion (Glamour)
+Signature: Looks(Eccentric, Striking) Background(Outsider) Drive(Curiosity) Weapon(Light) Armour(None) Kit(Subterfuge, Esoteric)
+
+A clever trickster who manipulates light, sound, and perception to baffle dungeon monsters and create believable phantasms. You prove that a good lie can save a life where steel fails, though your theatrical displays sometimes collapse into embarrassing absurdity at the worst possible moment. Your magic is dismissed as dishonest by traditionalists, but you have learned that convincing an enemy they face a dragon matters more than whether it is real.
+
+1) Mirror Image (Combat +DEX)
+When you create shifting optical doubles to avoid an incoming physical attack, roll+DEX.
+ WIN: The strike hits a false double harmlessly. You gain a clear opening against that attacker.
+ HIT: The double absorbs the blow but shatters noisily, revealing your position to nearby foes.
+ MISS: The enemy ignores the false double and strikes you cleanly for Harm 2.
+
+2) Phantasmal Dread (Magic +INT)
+When you weave a terrifying spectral projection to frighten minor foes, roll+INT.
+ WIN: The illusion sends them fleeing or cowering in panic. You gain a Clue about their deepest fears.
+ HIT: They hesitate, but a stronger leader among them sees through the trick and rallies them against you.
+ MISS: The illusion fizzles into something ridiculous - a squeaking rubber chicken or similar absurdity that amuses your foes.
+
+3) Disguise Self (Stealth +CHA)
+When you wrap yourself in a glamour to pass as another humanoid, roll+CHA.
+ WIN: The illusion is seamless; you pass without suspicion and gain a Clue about their routines and secrets.
+ HIT: The disguise holds but a keen observer notices one missing detail - your accent or gait will give you away eventually.
+ MISS: The illusion flickers at the worst moment, exposing you to immediate scrutiny and hostile attention.
+
+4) Flash of Brilliance (Risk +DEX)
+When you trigger a blinding burst of light to break away from danger, roll+DEX.
+ WIN: You slip away into shadows safely and gain a Clue about nearby escape routes.
+ HIT: You escape the immediate threat but stumble blindly into another room or drop your wand in the confusion.
+ MISS: The flash catches only your own eyes; you are temporarily blinded while foes close in for Harm 1.
+
+5) Grand Illusion (Performance +CHA)
+When you put on a dramatic performance manifesting an intricate large-scale scene, roll+CHA.
+ WIN: Everyone present believes the illusion entirely. You gain two Clues about how to exploit their collective belief.
+ HIT: The illusion is convincing but maintaining it requires your absolute concentration; you cannot act in any other way.
+ MISS: The trick falls apart publicly, exposing your party's position and drawing hostile attention from all directions.
+
+6) Sense Illusions (Exploration +WIS)
+When you inspect an environment for magical trickery or false walls, roll+WIS.
+ WIN: You spot all phantasms and hidden seams in the area and learn how to bypass them safely.
+ HIT: You spot one hidden trick but cannot tell how to dispel it without touching it yourself first.
+ MISS: You mistake a real hazard for an illusion and step directly into danger for Harm 1.
+

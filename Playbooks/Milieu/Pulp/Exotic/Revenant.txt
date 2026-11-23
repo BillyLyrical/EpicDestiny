@@ -1,0 +1,38 @@
+[II] Pulp / Revenant | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Revenge) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+You were shot, buried, or thrown from a zeppelin, but you crawled out of the ditch with a bullet hole in your trench coat and payback on your mind. Graveyard dirt clings to your collar; your eyes are cold and unblinking. The body should have failed long ago, yet something keeps dragging it forward toward those who killed you - not courage or faith, but pure, simple unfinished business.
+
+1) Dead Man's Stride (COMBAT +CON)
+When you march directly through incoming fire or physical hazards toward a foe, roll+CON.
+ WIN: You close the distance unscathed and land your attack first.
+ HIT: You reach them but take Harm 1 from the barrage; choose whether to drop an item or have your armour shredded.
+ MISS: The onslaught stops you; you take Harm 2 and the foe gains the initiative.
+
+2) Voice from the Grave (SOCIAL +CHA)
+When you confront an NPC using the impossibility of your survival to make them talk, roll+CHA.
+ WIN: They break completely and reveal what you need to know.
+ HIT: They tell the truth but bolt through a window or scream for help; choose which panic they succumb to.
+ MISS: They realise you are flesh and bone after all and find courage to strike back at you with Harm 1.
+
+3) Death-Defying Leap (RISK +DEX)
+When you fling yourself from a burning zeppelin, diving plane, or skyscraper roof to pursue a target, roll+DEX.
+ WIN: You land with cinematic precision and are ready for action immediately.
+ HIT: You survive the fall but take Harm 2; choose whether to sprain a limb or damage vital evidence you carried.
+ MISS: The impact is brutal; you take Harm 4 and lie unconscious as your target escapes.
+
+4) Refuse to Rot (RECOVERY)
+When you spend a moment of quiet out of combat to patch wounds that ought to be fatal, choose 1: clear your worst injury and feel strength return, or ignore all injuries for this scene but fall unconscious when it ends.
+
+5) Name on the Bullet (NARRATIVE +INT)
+When you deduce the identity of a lieutenant or mastermind tied to your murder, roll+INT.
+ WIN: You name them and state their key vulnerability; the GM must honour this weakness in play.
+ HIT: You identify them and their weakness but they learn you are alive and actively tracking them.
+ MISS: You target the wrong person and walk into a setup orchestrated by your real killer, taking Harm 1.
+
+6) Unfinished Business (THEMATIC +STR)
+When you refuse to fall unconscious or yield despite taking catastrophic damage, roll+STR.
+ WIN: You ignore all injury effects for the remainder of the scene and press on.
+ HIT: You stay upright and fighting but cannot recover from further Harm until the scene ends; choose whether your weapon breaks or an enemy flanks you.
+ MISS: Your body finally collapses under the weight of your injuries and you fall unconscious.
+

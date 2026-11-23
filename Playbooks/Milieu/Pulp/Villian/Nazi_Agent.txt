@@ -1,0 +1,38 @@
+[II] Pulp / Nazi Agent | Heart: 3
+Signature: Looks(Polished) Background(Military) Drive(Duty) Weapon(Light) Armour(Standard) Kit(Subterfuge)
+
+A calculating state agent who believes absolute discipline conquers all chaos and idealism. You operate through dossiers, forgeries, truth serum, and the quiet threat of the Luger pistol - grand ideology sustained by petty cruelties and bureaucratic deceptions. You despise fools who believe in honour when the Reich provides order.
+
+1) Cold Interrogation (Social +CHA)
+When you question a captive or suspect using legal threats or veiled menace, roll+CHA.
+ WIN: They spill everything. Ask two questions about their motives, contacts, or hidden assets and gain one Clue on each answer.
+ HIT: They answer one question but choose one: they give a half-truth requiring verification, they make a public scene drawing attention, or their allies learn you are questioning them.
+ MISS: The target stonewalls you or calls your bluff. You take Harm 1 from their resistance and gain no information.
+
+2) Papers Please (Stealth +DEX)
+When you slip past a checkpoint, disguise yourself as local security, or move through restricted areas, roll+DEX.
+ WIN: You pass through completely unquestioned. Gain one Clue about the location's layout or routines.
+ HIT: You slip through but choose one: an alert guard marks your description for later identification, you drop a piece of gear behind you, or you must leave an ally behind to maintain cover.
+ MISS: Your cover fails instantly under scrutiny. Guards seize you and search thoroughly, discovering whatever you carry concealed.
+
+3) Calculated Execution (Combat +STR)
+When you strike a distracted or incapacitated target with brutal efficiency to eliminate them, roll+STR.
+ WIN: You deal Harm 3 with deadly precision, silencing them instantly without a struggle.
+ HIT: You deal Harm 2 but choose one: they discharge a weapon as they fall striking nearby objects, you leave clear forensic evidence of the killing, or you take Harm 1 in the brief struggle.
+ MISS: The target counter-strikes or breaks away, raising the alarm. They deal you Harm 2 and flee or call for help.
+
+4) Dossier Analysis (Exploration +INT)
+When you study stolen files, maps, or background dossiers on a rival or location, roll+INT.
+ WIN: You spot the key vulnerability. Ask two questions from this list and gain one Clue on each answer: What is their primary escape route? Who is the corrupt weak link in their organisation? Where is the object of value hidden?
+ HIT: Ask one question from the list, but the file is missing a crucial page or contains intentional misinformation that misleads you.
+ MISS: The dossier is a deliberate plant designed to lead you into an ambush. You waste time and arrive at the wrong location while your target escapes.
+
+5) Black-Coat Network (Narrative)
+When you requisition local military assets, secret police informants, or diplomatic cables in a foreign city where your organisation has established contacts, choose one: lock down a single street for fifteen minutes to intercept someone, intercept and read one enemy shipment's manifest, or establish a secure interrogation safehouse for use later this session. Each choice costs you one Clue you currently hold, representing the leverage you expend on the network.
+
+6) Terror Command (Risk +CON)
+When you assume total command of a hostile situation through terrifying officer presence and threats of state reprisal, roll+CON.
+ WIN: Enemies throw down their arms or freeze in place for one round. Your allies gain an opening to act without opposition.
+ HIT: They hesitate but choose one: a fanatic target attacks you directly dealing Harm 2, a hostage is placed in immediate danger by the group, or nearby crowds turn hostile toward everyone present.
+ MISS: Your threats trigger desperate suicidal violence from the targets. All enemies attack at once and you take Harm 3 before anyone can react.
+

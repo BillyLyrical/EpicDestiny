@@ -1,0 +1,41 @@
+[II] Alternatives / Murder Hobo | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Combat)
+
+The Murder Hobo is a satire of the chaotic, violence-prone adventurer who lives for loot and mayhem. They embody recklessness, greed, and complete disregard for consequences - charging in without plans, grabbing whatever's nearby as weapons, ransacking after fights, and ignoring fallout until it explodes back at them. Their every triumph sows seeds of future disaster, yet they persist with deluded grandeur about their own heroism while acting like violent scavengers who harm allies, alienate friends, and attract trouble wherever they go.
+
+1) Loot First, Ask Later (Exploration +DEX)
+When you ransack a place for valuables after violence, roll+DEX.
+ WIN: You find something valuable and useful that will serve you well going forward.
+ HIT: You find something but choose one: it is damaged or cursed; the loot draws unwanted attention from someone who wants it back; in your haste you leave behind something important to others.
+ MISS: You find nothing of value, and your ransacking attracts trouble - an owner returns, a guard is alerted, or something buried stirs awake.
+
+2) Charge Without Thinking (Combat +STR)
+When you charge into combat without a plan, roll+STR.
+ WIN: You deal Harm 3 to your target and gain the initiative; everyone else reacts to you now.
+ HIT: You deal Harm 2 but choose one: you leave yourself open to counterattacks; your reckless actions harm an ally or innocent for Harm 1; you draw attention of additional enemies not previously involved.
+ MISS: Your charge backfires - you stumble into something worse than what you charged at, taking Harm 2 and losing your footing entirely in the fight.
+
+3) Whatever's Handy (Combat +DEX)
+When you grab whatever is nearby and use it as a weapon, roll+DEX.
+ WIN: The improvised weapon works perfectly; deal Harm 2 and describe how creatively you wield it against your foe.
+ HIT: It works but choose one: it breaks after this strike; it is unwieldy and you take -1 to your next action; your improvisation draws unwanted attention from someone watching nearby.
+ MISS: Your improvised weapon fails spectacularly, embarrassing you and leaving you defenseless while others laugh or sneer at your clumsy attempt.
+
+4) The Past Is Ashes (Thematic +CON)
+When you ignore the fallout of your actions and keep moving forward anyway, roll+CON.
+ WIN: You shrug off consequences entirely; whatever trouble was brewing fizzles out as you walk away unbothered.
+ HIT: You avoid immediate consequences but choose one: your actions create new problems elsewhere; your disregard alienates potential allies who now distrust you; your recklessness draws unwanted attention from someone powerful.
+ MISS: Ignoring things backfires - consequences catch up all at once, dealing Harm 1 and forcing you to deal with everything you avoided simultaneously.
+
+5) Blood Calls to Blood (Risk +CHA)
+When you go berserk and attack everything in sight without discrimination, roll+CHA.
+ WIN: You deal Harm 2 to every enemy nearby; your rampage is terrifying and utterly effective against all foes.
+ HIT: You deal Harm 1 to every enemy but choose one: your rampage harms allies or innocents for Harm 1 each; you leave yourself open when the frenzy ends; additional enemies not previously involved take notice and approach.
+ MISS: In blind fury you miss everything and expose yourself, taking Harm 2 from combined attacks while everyone watches you flail uselessly at empty air.
+
+6) Mine, All Mine (Social +CHA)
+When you act purely in your own self-interest regardless of consequences to others around you, roll+CHA.
+ WIN: You gain a significant advantage or resource; everyone else must deal with what you have taken or done selfishly.
+ HIT: Your actions have an effect but choose one: they create new problems for the group; your self-interest alienates potential allies who now oppose you; someone powerful takes note and will hold it against you later.
+ MISS: Your selfishness backfires - you lose more than you gain, and everyone around you sees how petty and small-minded you truly are beneath your grandiose posturing.
+

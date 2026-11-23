@@ -1,0 +1,37 @@
+[I] Pulp / Wonder Dog | Heart: 2
+Signature: Looks(Striking) Background(Outsider) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+You are a remarkably intelligent hound, a hero on four legs who scents danger before humans can imagine it. Your loyalty runs deeper than words - you follow your chosen person into any peril, barking warnings they may ignore and leaping to protect them when all seems lost. To most people you're just an animal, but you know better: you are the pack's guardian, its nose, its first line of defence against whatever lurks in the shadows.
+
+1) What's That, Boy? (Social +CHA)
+When you bark, tug sleeves, and use expressive gestures to communicate a specific danger or lead humans somewhere urgent, roll+CHA.
+ WIN: They understand your exact message instantly and follow without hesitation. You gain a Clue about what they notice first.
+ HIT: They get the general idea but choose 1: waste time arguing amongst themselves, bring unnecessary noise that alerts others, or misinterpret one key detail of your warning.
+ MISS: They treat your barking as a nuisance and shoo you away. The danger you sensed moves closer to them unnoticed.
+
+2) Scent Danger (Exploration +WIS)
+When you sniff the air, ground, or an item to track a target or detect hidden threats, roll+WIS.
+ WIN: You pinpoint the exact location of the target, trap, or ambush. Gain a Clue about their numbers and armament.
+ HIT: You pick up the trail but choose 1: it leads through hazardous terrain that slows you down, or strong chemical fumes make following painful (take Harm 1).
+ MISS: Pungent diesel fumes or a clever decoy scent overwhelm your snout. You lose the trail entirely and take Harm 1 from inhaling.
+
+3) Ankle Snap & Tumble (Combat +DEX)
+When you dart through combat to bite a foe's ankle, grab their sleeve, or trip them, roll+DEX.
+ WIN: You bring them down or force them to drop their weapon. They cannot act until they recover it.
+ HIT: You disrupt their action but take a swift kick in return (Harm 1).
+ MISS: You leap in and run straight into a heavy boot or swinging gun butt (Harm 2). The foe is unharmed and amused by your effort.
+
+4) Go Fetch!
+When you dash into a dangerous area to snatch a small key item, weapon, or dropped object within sight, you grab it and leap clear to safety with deadpan speed. No roll needed - your instincts handle it. However, if the item is larger than your head or requires two hands to carry, this move fails and you must use another approach.
+
+5) Heroic Interposition (Narrative +CON)
+When you throw your body between a villain and an ally to absorb a blow meant for them, roll+CON.
+ WIN: You intercept the attack completely, taking reduced harm (Harm 1). Your ally remains unharmed and gains a Clue about the attacker's weakness.
+ HIT: You intercept the strike, taking full harm (Harm 2), but your ally remains entirely unharmed.
+ MISS: You leap to intercept but are knocked aside too early (Harm 2). Both you and your ally are exposed to the attack.
+
+6) Squeeze Through
+When you slip through narrow vents, drainpipes, or small openings to bypass locked doors and guards, choose one:
+- Slip through completely undetected into an advantageous position, but leave a collar tag or piece of fur behind that sharp-eyed guards might notice later.
+- Make it through quickly with no trace, but take Harm 1 from scraping against rough metal or stone.
+

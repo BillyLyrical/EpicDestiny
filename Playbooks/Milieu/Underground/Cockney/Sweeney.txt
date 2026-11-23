@@ -1,0 +1,38 @@
+[I] Underground / Sweeney | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Justice, Revenge) Weapon(Improvised) Armour(None) Mobility(Vehicle) Kit(Influence)
+
+A corrupt, hard-boiled detective who solves crimes through brutality and street smarts while ignoring the law itself. You operate in the fog-choked alleys of London's underworld, trading favours with criminals and bending procedure until it snaps. Every case you close creates new enemies among both the filth you hunt and the force you nominally serve.
+
+1) Shut It! (Social +CHA)
+When you threaten a witness or suspect into silence, roll+CHA.
+ WIN: They shut up and tell you what they're hiding.
+ HIT: They shut up but keep their secret; you get a lead on someone else involved instead.
+ MISS: They scream for help or bolt, drawing attention to your location.
+
+2) The Third Degree (Combat +STR)
+When you physically rough up a suspect to extract information, roll+STR.
+ WIN: They spill everything immediately.
+ HIT: They give partial truth; they're badly hurt and will remember this.
+ MISS: They fight back or go silent; take Harm 1 from their resistance.
+
+3) Off the Record (Narrative)
+When you decide to solve a case without following procedure, pick one:
+- The crime is officially solved but the real culprit walks free.
+- You get what you want, but Internal Affairs opens a file on you.
+- Your partner finds out and can use it against you later.
+
+4) Dirty Badge (Social +INT)
+When you flash your badge or invoke police authority to intimidate someone, roll+INT.
+ WIN: They obey out of fear; gain leverage over them for future dealings.
+ HIT: They obey but are resentful; they'll look for a way to betray you later.
+ MISS: Your badge is confiscated for the scene; you're now a civilian in their eyes.
+
+5) Granada Pursuit (Risk +DEX)
+When you chase a suspect in your unmarked Ford Granada, roll+DEX.
+ WIN: You corner them; they surrender or are captured.
+ HIT: You lose them but discover their hideout location; take Harm 1 from the near-miss.
+ MISS: You crash spectacularly; the suspect escapes and your car is totaled.
+
+6) Cracked Ribs (Recovery)
+Once per scene, when you've taken Harm and need to keep going, ignore that Harm until the end of the scene. At the end, if you haven't been healed, take it all at once.
+

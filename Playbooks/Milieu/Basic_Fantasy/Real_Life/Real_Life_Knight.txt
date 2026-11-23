@@ -1,0 +1,41 @@
+[I] Alternatives / Real Life Knight | Heart: 3
+Signature: Looks(Ragged) Background(Military) Drive(Duty) Weapon(Martial) Armour(Heavy) Mobility(Ridden) Kit(Combat)
+
+A warrior bound by oath and manorial economics, wrestling with rust, blood, and the slow death of honour in a world that rewards none of it. Your chainmail is dented, your horse is tired, and your lord's name means less each year - but you still ride out when called.
+
+1) The Weight of the Tabard (Social +CHA)
+When you invoke your lord's name to demand obedience, roll+CHA.
+ WIN: They comply. Gain a Clue about their true loyalty or hidden agenda.
+ HIT: Choose one: they obey but plot against you (GM tells you how), they demand proof and delay action, or your lord's enemies take note of the summons.
+ MISS: They laugh in your face and draw steel to test your claim.
+
+2) Charger's Weight (Combat +STR)
+When you charge mounted into enemies or use your horse's mass to overwhelm, roll+STR.
+ WIN: You trample them. Deal Harm 3 to one enemy; others scatter.
+ HIT: Deal Harm 2 but choose one: you're unhorsed, your horse panics and bolts, or you risk crushing an ally.
+ MISS: Your horse stumbles and falls. Take Harm 1 and lie on the ground, vulnerable.
+
+3) Rust in the Hinges (Recovery +CON)
+When you take a hit while wearing your worn armor, roll+CON.
+ WIN: The old mail holds. You take no Harm from this blow.
+ HIT: Choose one: a strap snaps (take Harm 1), the dent restricts movement (-1 forward on next move), or the clang draws unwanted attention.
+ MISS: The armor splits open. Take Harm 2 and the piece is ruined beyond repair.
+
+4) Prayers Won't Fill Belly (Risk +INT)
+When you forage or extort supplies from peasants, roll+INT.
+ WIN: You get enough to eat. Gain a Clue about local resentment or hidden stores.
+ HIT: Choose one: it's rotten or meager (roll CON later or suffer Harm 1), they hide better goods next time, or the local priest denounces you.
+ MISS: They resist violently. Take Harm 1 and get nothing but their hatred.
+
+5) Heraldry & Reputation (Narrative +WIS)
+When you display your heraldry or reputation to read a situation, roll+WIS.
+ WIN: Identify two key figures, threats, or opportunities. Gain a Clue about each.
+ HIT: Spot one opportunity, but acting on it risks overcommitting your limited standing.
+ MISS: You misread the room. Your reputation draws a challenge, debt collector, or enemy's attention.
+
+6) Oathbound (Thematic +WIS)
+When you sacrifice your own safety to fulfill a vow, roll+WIS.
+ WIN: You keep your word at a cost the GM names. Gain +1 forward on your next action this scene.
+ HIT: Fulfill the vow but choose one: your reputation suffers, a resource is depleted, or an enemy notices your weakness.
+ MISS: The vow costs you dearly. Take Harm 1 and the GM tells you what else is lost.
+

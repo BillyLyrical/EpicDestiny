@@ -1,0 +1,39 @@
+[III] Fairy / Lady of the Sacred Spring | Heart: 3
+Caster: V: Divine (Restoration, Blessing), Primal (Elemental, Weather)
+Signature: Looks(Striking) Background(Outsider) Drive(Duty) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+An ancient fey sovereign whose presence defines the vitality or sterility of a land's waters. She walks the boundary between life and decay, offering healing that may become dependency and prophecy that troubles those who hear it. Her feet leave damp prints on dry stone; her hair flows like river current. She carries the weight of stewardship over lands she does not rule by right but by ancient pact, choosing constantly between intervention and natural order.
+
+1) Fountain of Youth (Recovery +WIS)
+When you offer your waters to heal a wound or ailment, roll+WIS.
+ WIN: The target is fully healed and invigorated; they can push through fatigue for one action without penalty.
+ HIT: Wounds close but the target is profoundly thirsty and fatigued; they must drink clean water soon or suffer Harm 1.
+ MISS: The water provides only a superficial sheen of health; the wound closes but the underlying cause remains, and the target feels an unnatural chill in their bones that will not fade.
+
+2) Sight of the Mirror-Pool (Narrative +INT)
+When you gaze into still water to seek prophecy about a current conflict, roll+INT.
+ WIN: You see three distinct possible futures; the GM describes them truthfully and you may choose which path to pursue or warn others against.
+ HIT: One clear image appears but it is ambiguous; the GM gives you one Clue about its meaning that requires interpretation.
+ MISS: The water reflects only your own distorted, weeping face; you learn nothing of the future but gain an unsettling feeling that something watches from the depths - note this for a later hard move.
+
+3) Pure Healing (Recovery)
+When someone falls to death's door within sight of your waters, you may spend one Sacred Reserve. They are restored to full health without roll. You recover one Sacred Reserve after an hour of meditation by natural water. If you have no Reserves, the choice is yours: let decay take its place, or heal them and suffer Harm 2 yourself as you draw on your own vitality.
+
+4) Cleansing Inundation (Magic +INT)
+When you summon a torrent to wash away curse or corruption from a location, roll+INT.
+ WIN: The area is purified of all magical taint for days; any creature within must make a CON roll or be swept back 30ft by the current.
+ HIT: The corruption is washed away but the water lingers as a shallow flood making movement difficult and potentially drowning small creatures.
+ MISS: The water washes everything away - including the target's gear or their memories of the event itself.
+
+5) Deep Waters (Stealth +DEX)
+When you merge with a body of water to move unseen, roll+DEX.
+ WIN: You move through the water as if it were air and emerge anywhere within 100ft of shore completely undetected.
+ HIT: You move through the water but leave ripples or bubbles that keen observers might notice; you emerge drenched and shivering.
+ MISS: You are trapped in the depths, unable to breathe or move freely for several minutes; you must fight your way out with a STR roll or wait for help.
+
+6) Drought's Curse (Magic +CHA)
+When you withdraw your blessing from a region's waters, roll+CHA.
+ WIN: All natural water sources in the region dry up for days; crops wither, animals flee, and people become desperate and irritable.
+ HIT: One specific body of water dries up instantly; the surrounding land becomes parched and cracked within hours.
+ MISS: The curse backfires; the region is plagued by torrential rain and flooding instead, drowning what you meant to parch.
+

@@ -1,0 +1,38 @@
+[I] Action / Investigator | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Justice) Weapon(Light) Armour(Light) Kit(Subterfuge)
+
+A tenacious detective or intelligence analyst who tracks targets through subtle clues, signal intercepts, and relentless field surveillance. You see patterns where others see chaos, connecting disparate threads into a coherent picture of conspiracy and crime. Your mind is your greatest weapon - you reconstruct what happened, predict what will happen next, and never let go until the case is closed. But brilliance comes at a cost: exhaustion, exposure, and the weight of knowing truths that powerful people would kill to keep buried.
+
+1) Crime Scene Reconstruction (Exploration +INT)
+When you examine a location after violence or intrusion to determine what happened, roll+INT.
+ WIN: You reconstruct the full sequence - who was there, what they used, where they went next. The GM gives you one concrete Clue about the perpetrators' identity or destination.
+ HIT: You piece together most of it but choose one: key evidence is degraded and you miss a detail, it takes twice as long giving pursuers time to close in, or you find an unexpected secondary clue that complicates your theory.
+ MISS: You misread vital evidence and draw a confident but wrong conclusion. The GM reveals how your error will backfire when acted upon.
+
+2) Tail & Track (Stealth +DEX)
+When you follow a suspect through busy streets, transit, or traffic without being spotted, roll+DEX.
+ WIN: You shadow them to their destination unseen. The GM tells you where they're headed and what they plan to do there.
+ HIT: You maintain contact but choose one: the target gets suspicious and takes precautions, you must drop back and lose sight temporarily, or you leave behind a piece of gear that could be traced.
+ MISS: The target spots you or vanishes into the crowd, turning the pursuit around on you. They now know someone is following them.
+
+3) Interrogation (Social +CHA)
+When you press a suspect, witness, or captive for vital information they're reluctant to share, roll+CHA.
+ WIN: They reveal what they know truthfully, including details they intended to withhold.
+ HIT: They give you useful intelligence but choose one: they demand protection or payment in return, they slip in one deliberate lie alongside the truth, or they shut down completely after answering just one question.
+ MISS: They see through your approach and alert their handler or contacts that you're questioning them. Your position is now known to the opposition.
+
+4) Surveillance Stakeout (Crafting)
+When you establish a hidden observation post on a location or person and commit to watching patiently, the GM tells you one concrete detail about routines, guards, or vulnerabilities at that site. You may use this knowledge once in the following scene to create a clear tactical opening for yourself or your team.
+
+5) Pattern Recognition (Risk +INT)
+When you cross-reference intelligence under operational pressure to predict a target's next move, roll+INT.
+ WIN: You connect the data points and accurately forecast their next action or rendezvous point. The GM reveals this to you before it happens, letting you prepare.
+ HIT: You spot the pattern but choose one: your research flags your terminal to enemy counter-intelligence, you must burn a contact favour to verify it, or your timing prediction is off by a critical margin.
+ MISS: You fall for a planted red herring and lead your team directly into an ambush based on your analysis.
+
+6) Relentless Pursuit (Recovery +CON)
+When you push through severe fatigue, bad weather, or injury to keep tracking a target without stopping, roll+CON.
+ WIN: You close the gap on your target despite everything wearing you down. The GM describes how you maintain momentum when others would have collapsed.
+ HIT: You stay on their heels but choose one: you suffer physical strain (take Harm 1), you lose a non-essential item from your kit, or your pursuit causes a public scene that draws attention.
+ MISS: Your body gives out or an injury flares up badly enough that the target slips away cleanly. You're left behind, exhausted and empty-handed.
+

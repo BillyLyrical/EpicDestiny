@@ -1,0 +1,41 @@
+[II] Justice | Heart: 3
+Signature: Looks(Imposing) Background(Ellite) Drive(Justice) Weapon(Martial) Armour(Light) Kit(Influence)
+
+You are the unblinking eye that weighs every action against an absolute standard of truth. You cut through excuses, emotions, and politics to find the precise measure of what is owed—and you always collect. Your formal bearing and measured gaze inspire respect and fear in equal measure. Yet your pursuit of perfect balance creates new imbalances; every verdict carries a cost, and those who survive your judgment never forget. The blindfold sits pushed up on your forehead—you see too much to pretend otherwise.
+
+1) Weighing Words (Social +WIS)
+When you evaluate someone's statement for truth and intent, roll+WIS.
+ WIN: Choose 2: know if they lie; know their motivation; know what they hide.
+ HIT: Choose 1: they believe their own words; the truth is more complicated; they hide something else.
+ MISS: Their words deceive you; you accept a falsehood as fact and act on it.
+
+2) Demanding Evidence (Social +INT)
+When you require proof before accepting a claim, roll+INT.
+ WIN: They must produce evidence or concede; you gain a Clue about their case.
+ HIT: Partial evidence emerges that raises more questions than answers.
+ MISS: Their evidence is genuine but proves something worse than expected.
+
+3) Striking the Balance (Combat +DEX)
+When you deliver a precise, measured response to an attack, roll+DEX.
+ WIN: You neutralise the threat with exact force; no excess harm done.
+ HIT: Your strike connects but leaves you exposed; attacker deals Harm 1 before retreating.
+ MISS: Your strike misses; attacker deals you Harm 2 and gains advantage.
+
+4) Unflinching Sentence (Narrative +CON)
+When you deliver a verdict that cannot be avoided, roll+CON.
+ WIN: Target accepts the consequence immediately with no appeal.
+ HIT: They accept but vow retaliation at a later time.
+ MISS: They reject it publicly, rallying others against your judgment.
+
+5) Eye for an Eye (Combat +STR)
+When you respond to harm with precisely equivalent retribution, roll+STR.
+ WIN: Deal Harm 2; the attacker understands the cost and backs off.
+ HIT: Deal Harm 1 but create a cycle of retaliation from their allies.
+ MISS: Your retaliation is disproportionate; deal Harm 3 and become aggressor.
+
+6) Scales of Truth (Thematic +CHA)
+When you invoke absolute principle to resolve an irresolvable conflict, roll+CHA.
+ WIN: Choose 2: conflict resolved; parties accept judgment; precedent established for future disputes.
+ HIT: Choose 1: one party accepts but the other departs seething; truth revealed creates new problems.
+ MISS: The truth is worse than the conflict; both sides turn on you for exposing it.
+

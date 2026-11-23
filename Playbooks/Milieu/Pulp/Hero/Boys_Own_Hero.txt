@@ -1,0 +1,38 @@
+[I] Pulp / Boys' Own Hero | Heart: 3
+Signature: Looks(Polished) Background(Elite) Drive(Duty) Weapon(Light) Armour(Standard) Mobility(Foot) Kit(Survival)
+
+A clean-cut, square-jawed British adventurer armed with unshakeable optimism, schoolboy pluck, fair play, and an absolute refusal to panic under fire. They face overwhelming odds with a smile and a cheerful quip, expecting villains to honour the rules of sporting combat while maintaining their stiff upper lip through any hardship.
+
+1) Stiff Upper Lip (Recovery)
+You may always maintain your stoic British composure when facing pain, horror, or hardship. Describe how you brush it off with a quip, cheerful remark, or dignified silence. This prevents fear effects and mental debuffs from taking hold but does not reduce Harm taken.
+
+2) Plucky Leap (Exploration +DEX)
+When you swing from a chintz curtain, leap across a chasm, or scale a wall with schoolboy agility, roll+DEX.
+ WIN: You land perfectly at your destination, ready for action.
+ HIT: You make the jump but take Harm 1 on landing and drop one held item.
+ MISS: You misjudge the distance and tumble into the gap below, taking Harm 2.
+
+3) Tally-Ho! (Combat +STR)
+When you charge recklessly into the fray with a resounding battle cry, roll+STR.
+ WIN: Deal your damage and knock one foe prone or disarm them entirely.
+ HIT: Deal your damage but take Harm 1 from overextending your momentum.
+ MISS: Your charge plows right into an enemy trap; take Harm 2 and drop your weapon.
+
+4) Right Proper Fisticuffs (Combat +DEX)
+When you engage an opponent using Queensberry boxing rules and fair sportsmanship, roll+DEX.
+ WIN: You land a clean right hook, dealing damage and knocking the target out cold or dazed.
+ HIT: You land the strike but take Harm 1 from a wicked return blow.
+ MISS: Your opponent uses a dirty trick; they deal you Harm 2 before you can react.
+
+5) Public School Tactics (Risk +WIS)
+When you apply rugby tactics, scouting manoeuvres, or playground strategies to a tactical problem, roll+WIS.
+ WIN: Your plan works perfectly; grant an ally a clear opening against their target.
+ HIT: The tactic works but requires raw effort; one ally takes Harm 1 during execution.
+ MISS: The enemy sees through your predictable drill and exploits it for Harm 2 to you or an ally.
+
+6) Rally the Chaps (Social +CHA)
+When you deliver a cheery speech or shout words of encouragement to panicked companions, roll+CHA.
+ WIN: All affected allies clear one fear or mental debuff and stand ready.
+ HIT: They rally but draw all hostile attention directly onto yourself.
+ MISS: Your optimism strikes them as delusional; they become more panicked and one ally takes Harm 1 from stress.
+

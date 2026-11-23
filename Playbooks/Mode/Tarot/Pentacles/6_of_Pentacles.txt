@@ -1,0 +1,41 @@
+[II] The Patron | Heart: 2
+Signature: Looks(Polished) Background(Trade) Drive(Ambition) Weapon(Improvised) Armour(Light) Kit(Influence)
+
+The Patron stands at the centre of every transaction, holding the scales that measure worth and distribute fortune. You give with one hand and take with the other, believing your generosity creates order from chaos - yet those you save become bound to you by invisible chains of debt. Your purse is full but your heart keeps accounts; every coin spent expects return, every favour granted becomes leverage. The tragedy lies in your conviction that this is kindness, while those around you feel only the weight of obligation pressing down like a stone.
+
+1) Tossing a Coin (Social +CHA)
+When you offer material aid to someone in need, roll+CHA.
+ WIN: They accept gratefully; choose 2: they owe you a debt, they reveal a secret about their situation, they become your ally against a common threat.
+ HIT: They accept with suspicion; choose 1: they question your motives openly, they demand specific terms before committing, they tell others what you did.
+ MISS: They refuse and are offended by the power dynamic; they walk away and warn their associates about you.
+
+2) Measure the Scales (Exploration +WIS)
+When you assess the relative wealth, power, or resources of opposing parties, roll+WIS.
+ WIN: You see the full picture; choose 2: you know who holds the real advantage, you identify hidden debts between them, you spot who is most desperate and why.
+ HIT: You see part of the truth; choose 1: you gauge their visible wealth accurately, you sense their power dynamics, you detect underlying desperation.
+ MISS: Your assessment is dangerously wrong; one party has far more resources than apparent and they notice your miscalculation.
+
+3) Debt Owed (Narrative +INT)
+When you call in a favour or remind someone of an obligation, roll+INT.
+ WIN: They comply fully; choose 2: they fulfil the debt immediately, they offer something additional unprompted, they become your ally for this matter.
+ HIT: They comply reluctantly; choose 1: they resent it and remember your harshness, they fulfil it poorly or slowly, they seek to repay and be free of you.
+ MISS: They refuse the debt entirely; they produce evidence it was already paid or claim you never established it properly.
+
+4) Generous Grant (Risk +STR)
+When you commit significant personal resources to aid someone, risking your own security, roll+STR.
+ WIN: The grant transforms their situation; choose 2: they are fully restored and capable again, they swear lasting loyalty to you, word of your generosity spreads widely.
+ HIT: The grant helps but costs you dearly; choose 1: you are left weakened or depleted yourself, you attract the envy of nearby rivals, you now need something in return urgently.
+ MISS: The grant is wasted or exploited by them; they take it and vanish, leaving you poorer with nothing gained.
+
+5) Philanthropist's Leverage (Thematic +WIS) [SHADOW]
+When you use charitable giving as a tool for control or manipulation, roll+WIS.
+ WIN: They are bound to you through gratitude; choose 2: they obey your wishes without question, they cannot refuse your future requests, you gain political advantage through them.
+ HIT: The strings are visible to some; choose 1: they sense the manipulation but accept it anyway, others see through your scheme and take note, they plan to break free eventually.
+ MISS: The manipulation is exposed publicly; they turn on you in front of witnesses and rally support against your control.
+
+6) Balance the Books (Thematic +CHA)
+When you publicly expose financial corruption or unfair distribution through social pressure and revelation, roll+CHA.
+ WIN: The truth is revealed to all; choose 2: the guilty are publicly exposed and shamed, the system is corrected to restore fairness, you gain leverage over those who tried to hide it.
+ HIT: The truth stirs but doesn't fully break through; choose 1: whispers of corruption begin spreading among the populace, one key figure cracks under pressure and confesses partially, suspicion falls on the guilty but proof remains elusive.
+ MISS: Your exposure backfires; the corrupt parties spin the narrative to make you look like the instigator or madman.
+

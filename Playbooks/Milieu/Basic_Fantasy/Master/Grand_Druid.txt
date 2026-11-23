@@ -1,0 +1,39 @@
+[III] Basic Fantasy / Grand Druid | Heart: 3
+Caster: IV: Primal
+Signature: Looks(Imposing) Background(Clerical) Drive(Protection) Weapon(Exotic) Armour(Light) Mobility(Augmented) Kit(Esoteric)
+
+An ancient guardian of the primeval grove, draped in moss and crowned with stag antlers. You command storms, raise treants from sleeping roots, and mediate treaties between dryads and lumber barons. Your sacred stone circle hums with ley-line energy, and your weather-beaten bark-skin has seen centuries of ecological balance shift and settle.
+
+1) Call Of The Primeval Storm (Magic +WIS)
+When you channel primal energy to summon lightning, gale-force winds, or torrential rain upon a threat, roll+WIS.
+ WIN: The storm strikes with devastating force, scattering foes and energising the surrounding woods.
+ HIT: The storm obeys your call, but choose 1: it floods nearby farmland, drains your physical energy (Harm 1), or obscures line of sight for allies.
+ MISS: The storm turns wild; lightning strikes a heart tree, killing it and drawing the attention of forest spirits who demand compensation.
+
+2) Woodland Treaty And Accord (Social +CHA)
+When you mediate disputes between settlers, dryad circles, and wilderness beasts over territory or resources, roll+CHA.
+ WIN: All sides honour the accord; boundary peace is secured and a Clue about regional tensions emerges.
+ HIT: The treaty is signed, but choose 1: settlers demand timber rights, dryads require an iron sacrifice, or a rogue faction secretly breaks the pact.
+ MISS: Negotiations collapse into violence; beasts attack the nearest settlement and you must intervene immediately.
+
+3) Sanctuary Grove Communion (Recovery)
+When you retreat to your megalithic stone circle to commune with nature spirits, all PCs resting there recover from poisons, blights, and Harm up to 2 each. You also gain a Clue about the grove's current spiritual state - whether it thrives or decays.
+
+4) Awakening Of The Forest Host (Combat +STR)
+When you rouse treants, dryads, and giant beasts to march against an invading force, roll+STR.
+ WIN: The forest host smashes enemy ranks, trampling fortifications and driving invaders from the hex entirely.
+ HIT: The host overwhelms the foe, but choose 1: an ancient treant takes severe fire damage (Harm 3), wild beasts rampage out of control, or nearby settlements suffer collateral destruction.
+ MISS: Corrupted magical fire turns the forest host back in panic; they flee and abandon you to face the enemy alone.
+
+5) Beast Form Avatar (Risk +DEX)
+When you reshape your form into a massive primeval dire-beast to crush an obstacle or escape lethal harm, roll+DEX.
+ WIN: You transform seamlessly, gaining raw beast instincts that let you tear through barriers and avoid all damage.
+ HIT: You assume the beast form, but choose 1: wild instincts cloud your intellect (lose access to INT/WIS moves), your gear drops to the ground, or returning to mortal form requires an hour of rest.
+ MISS: The transformation stalls mid-shift, leaving you trapped in a fragile hybrid state vulnerable to fire and iron weapons.
+
+6) Fae Portal Sealing (Exploration +WIS)
+When you inspect, open, or seal an ancient fae gateway within your realm, roll+WIS.
+ WIN: You manipulate the gateway cleanly, unlocking two key planar secrets or routing magical energy safely.
+ HIT: You manage the portal, but choose 1: erratic fae magic leaks out affecting nearby creatures, a strange creature slips through into the woods, or closing the gate strains the local ecosystem (Harm 1 to all within range).
+ MISS: The portal bursts open wide, unleashing chaotic fae entities that immediately begin tormenting everyone present.
+

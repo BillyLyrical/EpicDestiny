@@ -1,0 +1,39 @@
+[II] Fairy / Banshee | Heart: 2
+Caster: II: Necromancy, Sonic
+Signature: Looks(Striking) Background(Outsider) Drive(Devotion) Weapon(Exotic) Armour(None) Mobility(Augmented) Kit(Esoteric)
+
+A spirit of mourning whose grief manifests as a lethal sonic force that foretells and causes death. She floats with hollow eyes and weeping face, wrapped in a ripped shroud, her translucent hair drifting like smoke. Her sorrow is not passive - it presses outward, freezing blood, cracking bones, and paralyzing the will to live. Those who hear her wail know they are marked; she mourns them already, and that mourning is their death sentence.
+
+1) Keening Wail (Social +CHA)
+When you unleash your scream at a group of creatures, roll+CHA.
+ WIN: All within earshot are paralyzed by dread for one turn and take Harm 2.
+ HIT: Choose - half flee in terror OR all take Harm 1 and must spend their next action recovering from shock.
+ MISS: Your voice cracks; only the closest target is affected, and you reveal your location to everyone nearby.
+
+2) Omen of Death (Exploration +WIS)
+When you gaze upon a creature or place and sense its demise, roll+WIS.
+ WIN: You see a vivid vision of how they will die - time, manner, location. The GM describes it in detail.
+ HIT: You get a vague premonition ("within the week," "by blade"). Ask 1 question about the nature of the death.
+ MISS: Your vision is clouded; you see only your own reflection in their eyes, reminding you of your mortality.
+
+3) Chilling Agony (Combat +INT)
+When you focus your grief into a targeted blast of cold energy, roll+INT.
+ WIN: Target takes Harm 2 and moves at half speed. If already injured, they are frozen solid for one turn.
+ HIT: Target takes Harm 1 and shivers violently; they must spend their next action shaking off the cold.
+ MISS: The blast misses or is absorbed by the environment (frosts a wall or floor). You feel drained as your energy dissipates.
+
+4) Grief's Embrace (Combat +CON)
+When you phase through a living creature to drain its vitality, roll+CON.
+ WIN: Target takes Harm 3 and staggers back gasping; they must spend their next action recovering. You recover 1 Heart.
+ HIT: Target takes Harm 2. You gain a Clue about their deepest fear or regret.
+ MISS: Your form flickers; you pass through them harmlessly and feel exhausted, needing your next action to catch your breath.
+
+5) Ethereal Float (Stealth +DEX)
+When you glide through walls or over treacherous terrain, roll+DEX.
+ WIN: You move silently and intangibly for a short duration, passing through one solid object or hazard without triggering it.
+ HIT: You can float for 1 minute, but your form is visible as a shimmering distortion that draws attention.
+ MISS: Your connection to the material plane slips; you become stuck halfway through an object until someone pulls you free.
+
+6) Terror's Echo (Narrative)
+When you imprint your sorrow onto an object or location, it becomes haunted for 24 hours. Anyone interacting with it feels a wave of grief and dread - they must spend their next action composing themselves or flee the spot entirely. You can sense when the effect is triggered.
+

@@ -1,0 +1,39 @@
+[I] Basic Fantasy / Enchanter | Heart: 2
+Caster: III: Illusion (Charm, Glamour, Sonic, Divination)
+Signature: Looks(Polished) Background(Academic) Drive(Control) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+A subtle mind-weaver who bends the wills of guards, instils sudden terror, and puts rooms of dungeon beasts into peaceful slumber. The Enchanter trades direct force for the power to make others see, feel, and choose as they wish - but their own fragile mind is always at risk from the psychic currents they command.
+
+1) Charm Person (Social +CHA)
+When you look a humanoid in the eyes and speak soothing, magical words to them, roll+CHA.
+ WIN: They treat you as an old trusted friend for the scene, answering truthfully and not attacking your party unless provoked.
+ HIT: They view you favourably but choose 1: charm ends when you make an unusual request, they demand a gift first, or you must spend a Clue to maintain it.
+ MISS: The mental touch feels violent; the target becomes immediately hostile and suspicious, taking Harm 1 from psychic backlash.
+
+2) Slumber Weave (Magic +INT)
+When you hum a gentle lullaby and blow lavender dust toward a group of minor foes, roll+INT.
+ WIN: The entire group falls into deep peaceful sleep for several minutes.
+ HIT: They slumber but choose 1: loud noises awaken them instantly, one alert foe resists, or the effort leaves you dazed (Harm 1).
+ MISS: The spell backfires; you or a nearby ally grow drowsy and drop your guard while foes close in.
+
+3) Mind Shield (Risk +DEX)
+When you duck away while weaving a brief psychic flash to confuse an incoming attack, roll+DEX.
+ WIN: The attacker hesitates in confusion, missing you entirely; they are disoriented for the rest of the exchange.
+ HIT: You avoid the worst but choose 1: drop a held item, take Harm 1 from mental feedback, or the attacker shifts focus to a nearby ally.
+ MISS: The psychic flash fails; you take Harm 2 and are left exposed.
+
+4) Read Intent (Exploration +WIS)
+When you observe an NPC closely to read their surface emotions and hidden urges, roll+WIS.
+ WIN: You learn two true facts about their current mood, immediate goals, or deepest fears.
+ HIT: You learn one true fact but choose 1: they sense your gaze and become uneasy, you take Harm 1 from mental strain, or you misinterpret a minor detail.
+ MISS: Your mind is flooded with dark disorienting thoughts; the NPC learns something about you instead.
+
+5) Instil Fear (Narrative +INT)
+When you project a phantom vision of absolute dread directly into a target's mind, roll+INT.
+ WIN: The target flees the room or drops their weapon in overwhelming terror.
+ HIT: They are terrified but choose 1: they lash out blindly before running, you take Harm 1 from psychic recoil, or a strong-willed leader snaps them out of it.
+ MISS: The nightmare vision reflects back into your own mind; you take Harm 2 and must flee or face it alone.
+
+6) Subtle Suggestion (Social, no roll)
+When you have spent time observing an NPC and know something about their character, you may offer a subtle suggestion framed as their own idea. They accept it unless it contradicts a known fact or immediate threat. This cannot force action against their nature, only nudge choices already within their range of consideration.
+

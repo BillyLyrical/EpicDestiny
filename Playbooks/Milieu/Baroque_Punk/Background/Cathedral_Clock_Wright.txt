@@ -1,0 +1,41 @@
+[I] Baroque Punk / Cathedral Clock-Wright | Heart: 3
+Signature: Looks(Eccentric) Background(Trade) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+A master artisan of cathedral bell-towers and brass saints, navigating holy vaults with fine picks, precision gearwork, and a calculating eye for structural flaws. You see the world as an intricate mechanism - every lock has its tumblers, every building its load-bearing bones, every faction its hidden springs and counterweights. Your hands know the language of tension and release, and your mind maps the blueprints beneath reality itself.
+
+1) Deconstruct Mechanism (Crafting + INT)
+When you inspect a trap, lock, or machine to understand its inner workings: roll+INT.
+ WIN: You find the flaw and can bypass, disable, or repurpose it instantly. Gain 1 Clue about its maker's methods.
+ HIT: You understand how it works but disabling it requires time, noise, or sacrificing a tool - your choice.
+ MISS: You trigger a hidden countermeasure; take Harm 1 as a spring snaps back at you.
+
+2) Fine Caliper Precision (Stealth + DEX)
+When you pick a complex lock, perform delicate surgery, or manipulate tiny parts under pressure: roll+DEX.
+ WIN: Silent and flawless. The mechanism yields without a sound.
+ HIT: You succeed but a tool snaps, something clatters, or it takes twice as long - your choice.
+ MISS: The tension spring recoils viciously; take Harm 1 and the lock jams shut.
+
+3) Read the Blueprint (Exploration + WIS)
+When you study architecture for hidden passages, structural flaws, or secret mechanisms: roll+WIS.
+ WIN: You identify two hidden features and how to exploit them. Gain 1 Clue about the building's purpose.
+ HIT: You find one hidden feature but reaching it requires passing through a guarded area.
+ MISS: Your schematic is wrong; the targeted area is reinforced or booby-trapped. Take Harm 1 from falling debris.
+
+4) Guild Negotiations (Social + CHA)
+When you leverage artisan pedigree, trade secrets, or clockwork lore to influence merchants, clerics, or guilds: roll+CHA.
+ WIN: They accept your proposition and grant access without contest.
+ HIT: They agree but demand a steep price - a precious blueprint, difficult favour, or public endorsement. Your choice.
+ MISS: They see you as thief or heretic; they alert authorities or bar the doors against you.
+
+5) Spring-Loaded Strike (Combat + DEX)
+When you strike using a hidden spring-blade, weighted plumb-line, or clockwork mechanism: roll+DEX.
+ WIN: Deal Harm 2 and choose one: bypass non-magical armour, entangle them, or disarm their weapon.
+ HIT: Deal Harm 1 but the mechanism binds - you lose your grip, expose yourself to counter-strike, or it jams. Your choice.
+ MISS: The spring misfires; take Harm 1 from the recoil and your enemy strikes first.
+
+6) Masterwork Automaton (Narrative + WIS)
+When you analyze a faction or individual as if they were an intricate clockwork mechanism: roll+WIS.
+ WIN: Ask the GM two questions about their breaking point, who controls them, or their fatal flaw. Gain 1 Clue to act on this knowledge.
+ HIT: Ask one question; the target grows suspicious of your scrutiny.
+ MISS: You treat human emotion as cold logic; the target severs ties or turns hostile, cutting off your access.
+

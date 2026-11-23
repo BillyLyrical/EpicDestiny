@@ -1,0 +1,35 @@
+[I] Basic Fantasy / Bugbear | Heart: 4
+Signature: Looks(Imposing) Background(Underworld) Drive(Terror) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Survival)
+
+A massive, fur-covered goblinoid predator who combines towering size and extended reach with uncanny silent stealth to strike from the dark. Despite enormous bulk, you move through dungeon corridors like smoke, using your +2 feet of melee reach with polearms to strike over allies' shoulders or keep foes at arm's length. Your infravision lets you see in pitch darkness up to 60 feet, making you the party's natural scout and ambush predator.
+
+1) Silent Prowl (Stealth +DEX)
+When you move your massive frame through dark halls, torchlit corridors, or tight crawlspaces without making sound, roll+DEX.
+ WIN: You glide past completely undetected. The GM tells you what lies ahead unseen by others.
+ HIT: You reach cover but choose one: leave a bulky item behind to avoid scraping stone, or freeze in an awkward cramped spot where any noise will find you.
+ MISS: A heavy step betrays your position. Enemies nearby turn toward the sound and take up defensive positions.
+
+2) Long-Reach Cleave (Combat +STR)
+When you swing a two-handed reach weapon over an ally's head or across a wide arch, roll+STR.
+ WIN: Deal Harm 3 to a target while staying safely behind your front-line ally or beyond enemy counter-reach.
+ HIT: Deal Harm 2, but choose one: your weapon tangles in the low ceiling or doorway, or you clip an ally's shield dealing them Harm 1.
+ MISS: Your swing misses wide, striking a wall and lodging your weapon. You are exposed and unarmed until freed.
+
+3) Looming Shadow (Social +CHA)
+When you step out of pitch darkness to silently intimidate or corner a target, roll+CHA.
+ WIN: The target is terrified into silence. They yield immediately, surrender an item, or answer one question without raising alarm.
+ HIT: The target is rattled but choose one: they cry out in panic as they retreat, or they draw a sidearm defensively and take a ready stance.
+ MISS: Your sudden appearance provokes an immediate desperate attack from the target against you or your party.
+
+4) Ambush Strike (Risk +DEX)
+When you launch an opening attack on an unsuspecting foe from hiding, roll+DEX.
+ WIN: Deal Harm 4 and knock the target prone or disarm them before they can react.
+ HIT: Deal Harm 2, but choose one: the force of your blow reveals your position to other nearby guards, or you lose your grip on your weapon in the strike.
+ MISS: You misjudge the angle in the dark, missing completely and stumbling into the open where all enemies see you.
+
+5) Thick Fur & Hide (Recovery)
+When braced against physical punishment or harsh environmental hazards, reduce incoming Harm by 1 step and ignore knock-down effects. Your massive body absorbs what would break lesser creatures. This applies once per encounter without rolling.
+
+6) Subterranean Tracker (Exploration +WIS)
+When you inspect tracks, broken cobwebs, or crushed fungi to stalk quarry through dark dungeons, roll+WIS. On a WIN ask two questions; on a HIT ask one; on a MISS follow a false trail into danger. Questions: How far ahead is the quarry? Are they prepared for an ambush? What route allows me to flank them silently? What are they guarding or protecting? How many foes lie ahead?
+

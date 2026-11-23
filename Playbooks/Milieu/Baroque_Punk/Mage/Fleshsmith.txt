@@ -1,0 +1,42 @@
+[II] Baroque Punk / Fleshsmith | Heart: 3
+Caster: III: Transmutation (Arcane), Necromancy (Eldritch)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Medical)
+
+A morbid natural philosopher and anatomical artisan who flays, stitches, and grafts raw human and beastly tissue to forge artificial abominations and cheat mortal frailty. They smell of formaldehyde and iron, their knuckles scarred by scalpels, eyes hollow from sleepless dissection vigils in Venetian catacombs.
+
+1) Graft and Mend (Crafting +INT)
+When you graft flayed flesh, bone, or animal parts onto a living subject, roll+INT.
+ WIN: The graft takes cleanly. Choose one: the subject gains armoured skin, night vision, or claw strikes; they recover from Harm 2; or you gain a Clue about their body's hidden weakness.
+ HIT: The graft holds but rejects - choose one: it causes agonising pain that distracts them in combat, requires fresh blood daily to survive, or mutates into a grotesque shape marking them as unnatural.
+ MISS: Severe necrosis sets in. The subject takes Harm 2 and contracts a festering infection spreading if untreated within the scene.
+
+2) Harvest the Living (Exploration +WIS)
+When you dissect or harvest tissues from a living or freshly slain target, roll+WIS.
+ WIN: You extract pristine materials. Choose two: gain preserved tissue for future grafts, learn a vital physical weakness of the creature's species, or secure a sample identifying similar foes instantly.
+ HIT: You get your materials and one benefit above, but the harvest is messy - the stench draws scavengers or alerts nearby guards to your location.
+ MISS: You ruin the tissues or release occult parasites into yourself. Take Harm 1 and lose whatever you were harvesting.
+
+3) Symbiotic Bond (Social +CHA)
+When you graft a living piece of your own flesh or blood onto a target to bind them to your influence, roll+CHA.
+ WIN: A psychic and nervous bond forms. You can share sensory perception with them, track them across any distance, or force them to hesitate before striking you - choose one use now.
+ HIT: The bond takes root but causes reciprocal feedback - whenever they suffer harm, you feel a portion of their pain as Harm 1 yourself.
+ MISS: The subject's immune force destroys the graft, causing a violent psychic shock back to your mind. Take Harm 2 and they gain lasting animosity toward you.
+
+4) Chimeric Strike (Combat +STR)
+When you manifest mutated bone-blades, whip-tendrils, or brutal muscle surges to strike an enemy, roll+STR.
+ WIN: Deal Harm 3 and choose two: bypass their armour entirely, knock them prone, or tear away tissue that you preserve for future grafts.
+ HIT: Deal Harm 2, but the sudden physical strain tears your mutated muscle - take Harm 1 or your weapon dissolves after this blow.
+ MISS: The mutation buckles mid-strike, leaving you defenceless. Your enemy gets a free attack against you and you drop whatever you are holding.
+
+5) Fleshcrafted Horror (Magic +CON)
+When you stitch together dead tissue and animate an artificial servant with dark alchemy, roll+CON.
+ WIN: The abomination rises obediently. It can perform dangerous physical feats, absorb an attack meant for an ally, or unleash a toxic cloud - choose one command now.
+ HIT: The horror rises but is unstable - it requires continuous feeding with raw meat or it turns feral and attacks the nearest living thing after this scene.
+ MISS: The reanimated mass collapses into a ravenous creature that attacks everything in sight, including you and your allies.
+
+6) Ritual of the Fleshforge (Narrative +INT)
+When you conduct a grand anatomical ritual to permanently transform a creature, ally, or yourself, roll+INT.
+ WIN: The transformation is a masterpiece. Choose two: grant permanent supernatural traits like flight or regeneration, remove all diseases and physical flaws, or forge a massive loyal chimeric titan.
+ HIT: The transformation works but at severe cost - choose one: the subject loses their human memories and intellect, or the process requires sacrificing a high-value hostage you have been holding.
+ MISS: The fleshforge ruptures; wild cancerous mutations burst forth across the laboratory, transforming everyone inside into grotesque hostile shapes.
+

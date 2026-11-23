@@ -1,0 +1,39 @@
+[I] Baroque Punk / Apennine Herbalist | Heart: 3
+Caster: I: Primal (Flora)
+Signature: Looks(Ragged) Background(Rural) Drive(Protection) Weapon(Light) Armour(Light) Kit(Survival)
+
+A wild-born solitary from the Apennine crags who guards ancient pagan traditions, mixing deadly mountain flora and soothing remedies to survive in a corrupt land. Their dirt-caked fingers know every root and fungus; their weathered goat-skin cloak hides vials of poison and salve alike. They move between village hearths and sacred groves, reading the wild signs that Church zealots have forgotten.
+
+1) Brew Poison & Remedy (Crafting +INT)
+When you gather mountain herbs and alchemical roots to prepare a bespoke potion, toxin, or antidote, roll+INT.
+ WIN: You create two doses of a potent remedy or poison with no side effects.
+ HIT: You create one dose, but choose: it requires a rare catalyst, produces toxic fumes when used, or spoils by scene's end.
+ MISS: The mixture reacts violently - Harm 1 to you and the brew is ruined.
+
+2) Pagan Folk Charm (Recovery +WIS)
+When you recite an ancient mountain incantation or weave a straw ward to cleanse an ally's affliction, curse, or rot, roll+WIS.
+ WIN: The affliction is purged completely and the target resists future dark influences for this scene.
+ HIT: Choose one: the affliction transfers to you as Harm 1, the charm burns away leaving them vulnerable again soon, or nearby Church clergy notice the pagan magic.
+ MISS: The ancient spirits demand a price - the afflicted gains a new, stranger ailment that persists until treated.
+
+3) Read the Wilds (Exploration +WIS)
+When you study mountain tracks, weather signs, or strange growths in a blighted grove, roll+WIS.
+ WIN: You discern two critical facts about safe paths, hidden threats, or natural hazards and gain a Clue for each.
+ HIT: You discern one critical fact and gain a Clue, but acting on it requires treacherous terrain or delay.
+ MISS: You misread the signs - your group stumbles into quicksand, falling rocks, or a predator's lair.
+
+4) Whisper of the Hearth (Social +CHA)
+When you appeal to superstitious peasants, rural folk, or outlaw brigands using local folklore and pagan omens, roll+CHA.
+ WIN: They treat you as a wise elder or healer, offering food, shelter, or secret paths without question.
+ HIT: Choose one: they demand a pagan ritual in return, grow terrified of your powers and keep their distance, or an Inquisitor's informant marks your presence.
+ MISS: They denounce you to the local clergy or condottieri out of panicked superstition.
+
+5) Know the Mountain Flora (Permission)
+You recognise every plant, root, fungus, and lichen of the Apennine ranges by sight and smell alone. When foraging or identifying botanical specimens, you never need to roll - you simply know what you're dealing with and its properties. This knowledge extends to which plants grow where and when they can be harvested.
+
+6) Sickle & Bramble (Combat +DEX)
+When you fight off attackers using quick sickle strikes, entangling briars, or thrown blinding powders, roll+DEX.
+ WIN: Deal Harm 2 and choose one: blind the target for this scene, entangle them so they cannot move, or steal a small item from their person.
+ HIT: Deal Harm 1, but choose one: your sickle gets stuck in them, you take Harm 1 from a retaliatory blow, or you drop a vial of volatile herbs that bursts.
+ MISS: Your attack fails and leaves you exposed - the attacker deals Harm 2 to you.
+

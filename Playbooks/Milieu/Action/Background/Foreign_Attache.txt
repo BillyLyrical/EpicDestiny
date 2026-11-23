@@ -1,0 +1,41 @@
+[II] Action / Foreign Attaché | Heart: 3
+Signature: Looks(Exotic) Background(Military) Drive(Duty) Weapon(Light) Armour(Standard) Mobility(Foot) Kit(Subterfuge)
+
+An operative trained by an overseas intelligence agency, bringing foreign tactical doctrines, exotic equipment, and diplomatic levers to local operations. You maintain formal links to a distant state apparatus while working in the gritty reality of street-level espionage. Your tailored suit conceals Kevlar; your polite accent masks interrogation techniques that break minds. You exist in the gap between high-flown protocol and petty operational truth - where diplomatic papers mean everything until they mean nothing at all.
+
+1) Foreign Doctrine (COMBAT +WIS)
+When you employ unconventional foreign tactical maneuvers against local hostiles, roll+WIS.
+ WIN: Your unfamiliar tactics catch the enemy completely off-guard. They hesitate and lose formation; take your attack or position advantage without opposition.
+ HIT: You throw the hostiles off balance, but choose 1: they recover quickly and focus fire on you (Harm 2), your exotic weapon jams from rare ammo misfire, or local allies misread your signal and move wrong.
+ MISS: The foreign maneuver fails against local field realities. Your position is exposed; take Harm 3 and the enemy seizes the initiative.
+
+2) Diplomatic Immunity (SOCIAL +CHA)
+When you invoke formal diplomatic status to halt police action or secure access, roll+CHA.
+ WIN: Local officials stand down, granting passage or releasing custody without further questioning. Your papers are accepted as absolute authority.
+ HIT: They yield to your credentials, but choose 1: they log the encounter and notify superiors (they gain a Clue about you), follow you with plainclothes agents, or demand written treaty documentation that may not exist.
+ MISS: Local authorities ignore your legal status or declare you persona non grata immediately. You are detained without comms access for an indeterminate period.
+
+3) Overseas Intel Dispatches (EXPLORATION +INT)
+When you query foreign satellite networks or overseas intelligence archives for regional information, roll+INT.
+ WIN: You access high-level satellite imagery or classified dossiers cleanly. Ask the GM two questions from this list and gain a Clue on each answer: What foreign interests are active here? Where is the blind spot in local surveillance? Who is the key asset in this sector?
+ HIT: You retrieve the intelligence, but ask only 1 question and gain 1 Clue.
+ MISS: Counter-intelligence flags your overseas query, alerting hostile handlers to your interest. They now know what you are looking for (they gain a Clue) and begin moving assets against you.
+
+4) Extradition Protocol (RISK +DEX)
+When you slip away from a local perimeter or extract an asset under sovereign diplomatic protection, roll+DEX.
+ WIN: You move the asset or yourself across borders smoothly, shielding them behind diplomatic privilege. No pursuit succeeds in stopping you.
+ HIT: You execute the extraction, but choose 1: local law enforcement files a formal protest that escalates tensions (GM gains leverage), you must abandon non-essential heavy gear behind, or your route requires a detour through hostile neutral ground.
+ MISS: The extraction breaks down at the boundary, triggering a standoff with local forces. You and the asset are trapped between two armed groups; take Harm 2 each.
+
+5) Iron Protocol (RECOVERY +CON)
+When you endure severe physical strain, environmental extremes, or sensory deprivation through foreign conditioning, roll+CON.
+ WIN: You maintain absolute operational focus, ignoring pain and fatigue for the scene. No further Harm from exhaustion or environment affects you until the scene ends.
+ HIT: You push through the strain, but choose 1: you suffer physical stiffness after the adrenaline fades (take Harm 1 at scene's end), your reaction time slows slightly on your next action, or you require extended rest afterward (cannot act for one round).
+ MISS: The physical toll breaks your conditioning. You collapse or lose focus entirely; take Harm 3 and are unable to act until someone aids you.
+
+6) Sovereign Extraction (NARRATIVE +CHA)
+When you call in an emergency evacuation from an overseas embassy transport or foreign military liaison aircraft, roll+CHA.
+ WIN: A diplomatic transport arrives swiftly at the designated coordinates, securing safe exit for your squad. All aboard are beyond local jurisdiction immediately.
+ HIT: The transport arrives, but choose 1: landing requires you to hold a hot LZ for ten minutes under fire (take Harm 2), the embassy charges the mission budget heavily (losing future support options), or local air defence units lock onto the craft (escalating the conflict).
+ MISS: Command denies extraction due to geopolitical fallout, leaving your squad stranded. Your home country officially disavows you; no further foreign aid is available this session.
+

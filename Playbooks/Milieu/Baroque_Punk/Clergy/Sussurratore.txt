@@ -1,0 +1,42 @@
+[I] Baroque Punk / Sussurratore | Heart: 2
+Caster: Level I: Illusion (Charm, Divination)
+Signature: Looks(Eccentric) Background(Clerical) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A creepy, soft-spoken confessor who uses the sacred secrecy of the booth to gather dirty sins on the elite, turning moral vulnerability into ruthless political blackmail. Velvet gloves, sunken unblinking eyes, damp silk cassock smelling of old incense and copper. Slender pale fingers and a whispering rasping voice that terrifies nobles more than any blade.
+
+1) Sin-Eater's Whisper (Social +CHA)
+When you coax or gaslight a target into revealing a hidden sin within the confessional or in private, roll+CHA.
+ WIN: They spill their dark secret completely. You gain a Clue about their deepest vulnerability.
+ HIT: They confess a key detail and you gain a Clue, but choose 1: they demand immediate absolution and bind you to secrecy; they grow deeply suspicious of your motives; the secret implicates an ally present.
+ MISS: They realise you are trapping them and turn hostile or call Inquisitorial guards.
+
+2) The Wormtongue's Leverage (Social +WIS)
+When you threaten to leak a target's dark confession to force them to grant safe passage, funds, or turn a blind eye, roll+WIS.
+ WIN: They yield completely without drawing attention. You gain a Clue about their next move.
+ HIT: They comply and you gain a Clue, but choose 1: they hire a bravo to watch you; they grant only half of what you demanded; the interaction leaks to a rival spy.
+ MISS: They call your bluff, gambling that your own reputation will burn alongside theirs.
+
+3) Peeping through the Screen (Exploration +INT)
+When you eavesdrop on a private room, study a noble's personal quarters, or decipher a hidden note, roll+INT.
+ WIN: You uncover two juicy secrets or vulnerabilities and gain a Clue about each.
+ HIT: You discover one secret and gain a Clue, but choose 1: you leave behind a subtle trace of your presence; you misread a crucial detail; you are nearly caught.
+ MISS: You are caught in the act by an armed sentry or rival interrogator.
+
+4) Gaslight & Shadow (Stealth +DEX)
+When you whisper unsettling truths or psychological doubts to unnerve a guard, target, or witness, roll+DEX.
+ WIN: The target becomes paranoid or disoriented, leaving an opening or abandoning their post.
+ HIT: They are shaken, but choose 1: they raise a general alarm out of panic; they lash out blindly in fear (Harm 1); the attempt leaves you rattled and unable to act until after others.
+ MISS: Your psychological trick fails completely, cementing their resolve against you.
+
+5) Voyeur's Rite (Magic +WIS)
+When you perform a quiet occult ritual over a personal belonging or drop of blood to sense a target's deepest guilt or desire, roll+WIS.
+ WIN: You glean their exact moral weakness or greatest fear and gain a Clue about it.
+ HIT: You sense their weakness and gain a Clue, but choose 1: the dark connection leaves you physically drained (Harm 1); you catch a glimpse of an eldritch horror attached to them; your ritual tool breaks.
+ MISS: The target's dark patron or guilty conscience strikes back through the link, shattering your mind (Harm 2).
+
+6) Compelled Silence (Narrative +INT)
+When you use a dossier of sins to legally or socially paralyse a local official, bishop, or merchant, roll+INT.
+ WIN: The official is entirely bound by your leverage. Dictate one order or policy they must enforce on your behalf.
+ HIT: They obey and you gain a Clue about their reaction, but choose 1: they secretly dispatch a letter to the High Cardinal; they demand you destroy a specific piece of evidence; their sudden compliance raises suspicion among peers.
+ MISS: They decide you are too dangerous to live and order your immediate, quiet liquidation.
+

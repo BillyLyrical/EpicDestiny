@@ -1,0 +1,38 @@
+[II] Alternatives / Ranger as Dungeoneer | Heart: 3
+Signature: Looks(Ragged, Unassuming) Background(Outsider, Military) Drive(Survival, Curiosity) Weapon(Martial, Improvised) Armour(Light, Standard) Mobility(Foot) Kit(Survival, Technical)
+
+A hardened subterranean scout who regards every ruin as wilderness and every monster as quarry. They read the underground through draughts, damp, disturbed dust, claw marks, droppings and the faintest changes in sound. They are patient, suspicious and almost impossible to hurry, often stopping the entire expedition to inspect a footprint nobody else can see.
+
+1) Read The Breath Of Stone (EXPLORATION +WIS)
+When you study subtle signs of air, water, dust, growth or disturbance to understand an underground passage, roll+WIS.
+WIN: Ask the GM two questions about what lies ahead, what recently passed, or what the environment conceals. The answers are truthful.
+ HIT: Ask one question, but your inspection disturbs something: a creature notices you, or an unstable feature shifts.
+ MISS: You mistake a warning for a safe sign and lead the expedition into an immediate environmental danger.
+
+2) Lay The Patient Snare (CRAFTING +INT)
+When you construct a trap from dungeon debris, scavenged gear or the environment itself to catch or redirect a creature, roll+INT.
+WIN: The trap works as intended, restraining the creature or forcing it through the route you chose.
+ HIT: It works, but makes a loud noise, damages something valuable, or leaves unmistakable evidence of your presence.
+ MISS: The trap catches the wrong target, or triggers before you are ready.
+
+3) The Quarry Leaves A Trail (THEMATIC)
+You can track a creature through subterranean terrain by its spoor, even when it swims through flooded passages, crawls across ceilings, or passes through darkness. You can identify its direction, approximate size and signs of injury or distress. This does not reveal its intentions, exact location, or whether the trail has been deliberately falsified.
+
+4) Hunt The Narrow Ground (COMBAT +STR)
+When you lure, corner or confront a creature in a confined passage, using the walls, rubble or constricted terrain to limit its movement, roll+STR.
+WIN: Pin it in the terrain. It cannot reach your companions without first breaking your hold or escaping the position.
+ HIT: Choose one: hold it in place while it attacks you, or drive it back but let it break into another passage.
+ MISS: It turns the terrain against you, trapping you in its reach and inflicting Harm 2.
+
+5) Feel The Warning In Your Bones (RISK +CON)
+When you test a dangerous subterranean structure by touch, weight or careful movement before trusting it with your life, roll+CON.
+WIN: Discover the danger before it gives way, and find a safe way across, around or through it.
+ HIT: You find a way through, but it costs time or destroys something you are carrying.
+ MISS: The structure fails under you. You suffer Harm 2 and are left separated from the expedition or pinned beneath debris.
+
+6) Nobody Gets Left Below (NARRATIVE +CHA)
+When you guide frightened, exhausted or disoriented companions through a dangerous underground route by giving them a clear task, signal or familiar landmark, roll+CHA.
+WIN: Everyone reaches the next safe place together, and one companion reveals something they were too afraid to say before.
+ HIT: Everyone gets through, but one companion loses something important, or refuses to follow your next instruction.
+ MISS: Your signals are misunderstood. Someone takes the wrong passage, becomes trapped, or draws a pursuing creature towards the group.
+

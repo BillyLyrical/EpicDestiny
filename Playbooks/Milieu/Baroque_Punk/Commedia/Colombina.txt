@@ -1,0 +1,41 @@
+[I] Baroque Punk / Columbina | Heart: 2
+Signature: Looks(Unassuming) Background(Elite) Drive(Protection) Weapon(Improvised) Armour(Light) Kit(Subterfuge)
+
+A sharp-tongued maidservant whose mastery of household secrets and streetwise cunning keeps foolish nobles alive amidst viperous Italian courts. You see through every lie and melodrama with kitchen pragmatism, wielding a steel bodice-dagger and iron skillet as readily as gossip and smelling salts. Underestimated by all you serve, you hold the real power - their darkest secrets tucked in your apron pockets, their lives balanced on your practical wit.
+
+1) Sharp Tongue (Social +CHA)
+When you deliver a stinging insult, snappy truth, or sharp reprimand to lower a target's pride, roll+CHA.
+ WIN: The target is completely taken aback. Choose one: they back down, drop their aggressive posture, or blurt out an honest truth.
+ HIT: They falter but choose one: demand an immediate apology, hold a bitter grudge against you, or a nearby authority takes offence.
+ MISS: Your insult lands too hard on the wrong person. They draw a weapon or call for guards immediately.
+
+2) Confidante's Ear (Narrative +WIS)
+When you lend a sympathetic ear to a distressed noble, mistress, or weary guard, roll+WIS.
+ WIN: They spill their heart to you. Gain 1 Clue about their true motives, hidden fears, or secret plans.
+ HIT: They open up but choose one: their secret implicates an ally, they demand your total silence under threat, or task you with an impossible romantic favour.
+ MISS: They realise how much they revealed and panic, accusing you of blackmail to everyone present.
+
+3) Household Subversion (Stealth +DEX)
+When you slip through back corridors, unlock domestic doors, or tamper with household items unnoticed, roll+DEX.
+ WIN: You accomplish the task quietly and cleanly without leaving a trace.
+ HIT: You manage it but choose one: a fellow servant spots you, you leave an unbolted door, or drop a minor utensil with a clatter.
+ MISS: Caught red-handed in a restricted chamber by guards who seize you and search your person thoroughly.
+
+4) Practical Wit (Thematic)
+When you cut through a noble's lie, defuse a tense spat, or fix a companion's blunder with sharp domestic truth, choose one:
+- An NPC stops their scheme and takes your direct advice without argument.
+- You gain 1 Clue about the real situation beneath the melodrama.
+- A companion recovers from Harm 1 as you ground them in practical reality.
+
+5) Domestic Triage (Recovery +WIS)
+When you patch up a wounded companion with kitchen herbs, tight linen wraps, and stern words, roll+WIS.
+ WIN: They recover from Harm 1 or clear a physical debuff. Your grounding presence steadies them for what comes next.
+ HIT: They recover from Harm 1 but choose one: the treatment is painful and they hesitate on their next action, you consume your last medical supplies, or blood spills on clean linen drawing attention.
+ MISS: Your crude triage causes an infection or reopens the wound. They suffer Harm 1 immediately.
+
+6) Slap of Reality (Combat +STR)
+When you strike a foe or hysterical ally with a bare palm, heavy skillet, or iron candlestick, roll+STR.
+ WIN: Deal Harm 2 and choose one: snap them out of fear or madness, disarm them, or knock them prone.
+ HIT: Deal Harm 1 but choose one: your makeshift weapon breaks, you take a glancing blow (Harm 1), or you lose your footing.
+ MISS: Your swing misses entirely. You are off-balance and exposed to an immediate counterattack that deals Harm 2 to you.
+

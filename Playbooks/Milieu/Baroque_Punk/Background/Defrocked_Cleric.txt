@@ -1,0 +1,39 @@
+[I] Baroque Punk / Defrocked Cleric | Heart: 2
+Caster: I (Divine, Runic)
+Signature: Looks(Ragged) Background(Clerical) Drive(Rebellion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Scholarly)
+
+An expelled monk or scholar cast out from a monastery for unearthing heretical texts, retaining deep knowledge of sacred Latin, hidden Church ciphers, and minor divine rites amidst a corrupt Renaissance. You wear a tattered wool habit with torn sleeves, bear a smudge of altar ash on your forehead, and carry a heavy brass key on a leather cord. Your fingers are perpetually ink-stained from copying forbidden manuscripts. Though defrocked, you still believe in authentic divine power - it is the institution that fell, not the faith. You maintain a satchel of suppressed texts and may consult them at any time to ask the GM one question about Church history, theology, or hidden knowledge relevant to your current situation.
+
+1) Blasphemous Litany (COMBAT +WIS)
+When you recite suppressed Latin incantations or chant anathemata to disrupt enemies, roll+WIS.
+ WIN: Deal Harm 2 to a target. Surrounding opponents must cover their ears; they cannot act until the next round.
+ HIT: Deal Harm 1 to a target. Choose one: you take Harm 1 from vocal strain, or distant guards hear the chanting and move toward your location.
+ MISS: The holy words twist in your throat. A nearby ally takes Harm 1 from the discordant sound, and an enemy gains the initiative.
+
+2) Monastic Cipher & Translation (EXPLORATION +INT)
+When you study sealed Church documents, encoded dispatches, or ancient theological runes, roll+INT.
+ WIN: You crack the code completely. Ask the GM two questions from this list: What secret directive is contained here? Who authored this and what heresy are they concealing? What hidden mechanism or passage does this describe?
+ HIT: Ask one question from the list above.
+ MISS: You trigger a hidden cryptographic trap. The document reveals a warning about your presence, and someone you are trying to deceive now knows you have been reading their correspondence.
+
+3) Rite of Absolution & Sanctorum (RECOVERY +WIS)
+When you administer a quiet monastic blessing or perform a contraband healing rite over an ally, roll+WIS.
+ WIN: The target recovers 2 Heart and is cleansed of one minor affliction.
+ HIT: The target recovers 1 Heart. Choose one: they experience vivid visions of judgement (-1 on their next mental roll), the holy energy emits a soft glow that draws attention, or you must spend an hour transcribing forbidden lore to restore your own spirit.
+ MISS: Your broken ordination causes the divine grace to sour. The target takes Harm 1 and gains a debilitating curse chosen by the GM.
+
+4) Whispers of the Scriptorium (SOCIAL +INT)
+When you engage with clergy, scholars, or inquisitors using subtle Latin phrasing or monastic jargon to pass as ordained, roll+INT.
+ WIN: They accept you as an ordained brother or high scholar. You gain access to restricted libraries, chapels, or private records without suspicion.
+ HIT: They accept your credentials but remain wary. Choose one: they assign a junior monk to escort you everywhere, they demand proof of your bishop's seal before granting full access, or you must maintain constant Latin speech for the rest of the scene.
+ MISS: They recognise you as a defrocked heretic. Monastic guards are summoned and you must flee or face imprisonment.
+
+5) Anathema Ward (MAGIC)
+When you take time to trace sacred ashes or blood in scriptural runes across a threshold, choose one: The ward holds for the rest of the scene but requires constant Latin chanting to maintain; the ward is permanent until broken by physical damage but can only repel one entity before failing; or the ward scorches anything that crosses it with holy fire (Harm 2) but also burns any ally who passes through.
+
+6) Expose the Papal Secret (NARRATIVE +CHA)
+When you publicly reveal suppressed Church records or secret papal decrees to sway a crowd or discredit a prelate, roll+CHA.
+ WIN: The revelation shocks the audience. Religious authorities lose their moral leverage in this scene, guards hesitate to obey corrupt orders, and you gain a Clue about the institution's vulnerabilities.
+ HIT: The truth takes hold but Church agents react swiftly. Choose one: an Inquisitor marks you for immediate silence, the crowd descends into unguided riot, or you must sacrifice your original manuscript as proof.
+ MISS: The Church brands your evidence as forged heresy. The populace turns against you and you must flee the city or face execution by pyre.
+

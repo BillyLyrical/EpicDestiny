@@ -1,0 +1,38 @@
+[I] GrittyLow Fantasy / Unwanted Bastard | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+Born without lineage or support, you carry the weight of a name that means nothing and a bloodline that abandoned you. You earn every scrap of respect through grit, improvisation, and the willingness to be overlooked until it matters. Your merchant past lingers in outdated knowledge and faded contacts; your present is bottles, rocks, and chains wielded with desperate fury. You want recognition but must remain nameless to survive - a contradiction that fuels every choice you make.
+
+1) Prove Your Worth (Social +CHA)
+When you demonstrate skill or courage to earn respect from those who look down on you, roll+CHA.
+ WIN: They recognise your value and treat you as an equal for this encounter. Gain a Clue about what they truly want.
+ HIT: They notice but demand more - choose one: perform another feat, reveal a secret about yourself, or accept their terms.
+ MISS: They dismiss you cruelly. You take Harm 1 from the humiliation and they gain leverage over you.
+
+2) Street Instinct (Exploration +WIS)
+When you study a situation for threats and opportunities before acting, roll+WIS.
+ WIN: You spot two things - a danger and an advantage. Gain a Clue about each.
+ HIT: You spot one thing, but acting on it draws unwanted attention or costs you something small.
+ MISS: A hidden threat strikes first, dealing Harm 1 to you and disrupting your plans.
+
+3) Scrap and Strike (Combat +DEX)
+When you fight with whatever's at hand or push through when nothing remains but fury, roll+DEX.
+ WIN: You deal Harm 2 and choose one: disarm them, create space to retreat, or draw attention elsewhere.
+ HIT: You deal Harm 1 but choose one: your weapon breaks, you're exposed to another attacker, or you hurt yourself (Harm 1).
+ MISS: Your attack fails badly. You take Harm 2 and lose your footing in the fight.
+
+4) No Name (Stealth +DEX)
+When you slip away, hide, or avoid recognition from those who would harm you, roll+DEX.
+ WIN: You're invisible to them. Gain a Clue about what they're doing while you watch unseen.
+ HIT: You escape but choose one: leave behind something valuable, miss important information, or expose yourself briefly.
+ MISS: They spot you and react aggressively - pursuit begins immediately with Harm 1 from the initial strike.
+
+5) Bastard's Luck (Risk)
+When you take a desperate gamble based on instinct rather than skill or planning, you succeed at your immediate goal but choose one concrete cost: it draws unwanted attention from a powerful figure, it costs you something you value, or it's temporary and will unravel soon.
+
+6) Endure the Rejection (Recovery +CON)
+When you push through pain, heal wounds, or survive harsh conditions that would break another, roll+CON.
+ WIN: You recover from Harm up to 2 points and feel steadier for what comes next.
+ HIT: You stabilise but choose one: the wound scars permanently, you must rest before exerting yourself again, or you recover but are exposed while doing so.
+ MISS: Your body gives out. You take Harm 1 more than expected and collapse temporarily.
+

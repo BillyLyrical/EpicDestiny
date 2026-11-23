@@ -1,0 +1,42 @@
+[II] Basic Fantasy / Warlock | Heart: 3
+Caster: III: Eldritch (Pact)
+Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A bold pact-binder who channels raw, unnatural force through a contract with a mysterious entity. Their slanted glowing eyes and strange palm glyph mark them as touched by something beyond the dungeon walls. They crave power to prove themselves worthy of their patron's strength, yet remain bound by obligations they barely understand. Every spell costs something; every bargain demands payment.
+
+1) Eldritch Blast (COMBAT +STR)
+When you hurl a beam of crackling otherworldly energy at a foe in sight, roll+STR.
+ WIN: You strike true, dealing Harm 2 and choosing one: blast the target back ten feet, shatter their guard or shield, or ignite their gear with void fire.
+ HIT: You hit your target for Harm 1, but choose one: the energy recoils and knocks you flat, you draw immediate target focus from nearby foes, or you must spend a moment steadying yourself before acting again.
+ MISS: The blast violently veers off course, dealing Harm 1 to an unintended target or object in the room. Choose what it strikes and describe the result.
+
+2) Patron's Bargain (SOCIAL +CHA)
+When you offer a minor sacrifice or promise to your patron for immediate otherworldly insight, roll+CHA.
+ WIN: Your patron grants knowledge of an NPC's weakness, hidden passage, or trap ahead. The GM answers truthfully and you gain one Clue.
+ HIT: Your patron reveals the information but demands an immediate minor favour before the scene ends. Choose what they want from the fiction.
+ MISS: Your patron demands a heavy toll - your next action must benefit them directly, not your party.
+
+3) Phase Step (RISK +DEX)
+When you step through a fold in space to instantly relocate across a room or behind cover, roll+DEX.
+ WIN: You step cleanly through the void to your destination and are ready to act immediately.
+ HIT: You arrive at your target spot but choose one: you drop a held item, the spatial tear snaps loudly and alerts nearby guards, or you arrive disoriented and must spend a moment finding your footing.
+ MISS: You get caught in the dimensional rift. You take Harm 1 and emerge tangled in debris or wedged against a wall, unable to act until freed.
+
+4) Sense Unnatural (EXPLORATION +WIS)
+When you open your senses to feel otherworldly presences, dark pacts, or strange planar entities nearby, roll+WIS.
+ WIN: You identify the exact nature, location, and weakness of any unnatural magic or entity in the area. Gain two Clues.
+ HIT: You sense the entity's presence but choose one: you take mental fatigue and must rest before acting again, you cannot pinpoint its exact position, or it senses you watching and becomes wary.
+ MISS: The unnatural aura overloads your mind. You take Harm 1 and experience a vivid hallucination that distracts you for the rest of this scene.
+
+5) Agonizing Hex (MAGIC +INT)
+When you weave a searing brand onto a target's soul, roll+INT.
+ WIN: The target suffers continuous pain whenever they attack or move, and their next action against your party fails unless they overcome the hex first.
+ HIT: The hex takes hold but choose one: maintaining it drains your focus each exchange, you take Harm 1 as backlash, or the target charges you in fury before anyone else can act.
+ MISS: The hex snaps back and burns your own mind. You take Harm 2 and forget one important detail about the current situation - describe what slips away.
+
+6) Fiendish Retribution (THEMATIC +CON)
+When you embrace your patron's dark nature and release hellish fire upon suffering harm, roll+CON.
+ WIN: You suffer the harm but release a blast that deals Harm 2 to all adjacent foes and knocks them flat. Your party gains momentum from your display of power.
+ HIT: You release the blast dealing Harm 1 to nearby foes but choose one: your armour shatters, you fall to one knee and must recover before standing, or the display exhausts you completely for this scene.
+ MISS: The dark fire erupts inward. You take Harm 3 and your patron's mark glows visibly on your skin, revealing your connection to them to all who watch.
+

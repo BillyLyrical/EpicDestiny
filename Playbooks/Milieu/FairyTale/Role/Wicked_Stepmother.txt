@@ -1,0 +1,42 @@
+[II] FairyTale / Wicked Stepmother | Heart: 2
+Caster: Level II: Arcane (Transmutation, Curse)
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A calculating matriarch of noble blood who rules through cruel elegance, dark glamours, and spiteful bargains. She turns family bloodlines into fuel for her relentless ambition, offering poisoned gifts with a smile while her obsidian mirror reveals every secret. Her magic is potent but brittle - each triumph risks exposing the withered truth beneath the velvet veil.
+
+1) Mirror, Mirror (Exploration +WIS)
+When you gaze into a polished glass or dark pool to spy on distant lands, roll+WIS.
+ WIN: You clearly observe the target's location, actions, and surroundings; gain a Clue about their plans.
+ HIT: You catch a glimpse of the target, but choose 1: the glass reveals an unsettling truth about yourself, or the target senses a cold gaze upon them.
+ MISS: The mirror darkens and turns its gaze back on you, exposing your position to whatever watches through it; take Harm 1.
+
+2) Poisoned Temptation (Social +CHA)
+When you offer a target a gift, drink, or bargain laced with hidden malice, roll+CHA.
+ WIN: They accept completely, falling under deep slumber, minor sickness, or magical compulsion as intended.
+ HIT: They take the bait, but choose 1: they insist you partake first, or they hesitate and demand a heavier bribe to finish it.
+ MISS: They recognise the trap immediately and turn those around them against you; lose any advantage in this scene.
+
+3) Cold Command (Risk +INT)
+When you issue a sharp, unyielding order to a subordinate or stepchild under pressure, roll+INT.
+ WIN: They obey without hesitation, performing the task exactly as commanded.
+ HIT: They obey, but choose 1: they do it sloppily and make an error, or they harbour burning resentment that will surface later.
+ MISS: Your authority breaks; they openly defy you and others nearby take notice of your weakness.
+
+4) Shadow Transmutation (Crafting +INT)
+When you mix nightshade, ash, and blood to brew a potion or transfigure a living creature, roll+INT.
+ WIN: You successfully craft the potion or transformation as intended; it lasts until broken by specific conditions.
+ HIT: The elixir works, but choose 1: the effect is temporary (lasting only until midnight), or it requires a rare ingredient you must now procure.
+ MISS: The brew boils over, inflicting the curse or transfiguration onto yourself or a nearby ally; take Harm 2.
+
+5) Glass Coffin Curse (Magic +WIS)
+When you lay a devastating curse of death-like slumber upon a target, roll+WIS.
+ WIN: The target falls into unbroken trance that can only be undone by a specific, near-impossible condition you set.
+ HIT: The curse takes hold, but choose 1: you must keep the target's body preserved in your own lair, or a flaw allows them to communicate through dreams.
+ MISS: The curse rebounds, wrapping around your own throat like glass shards; take Harm 3 and you cannot cast again this scene.
+
+6) Reign of Thorns (Combat +CHA)
+When you channel your absolute spite to summon a wall of toxic briars over the battlefield, roll+CHA.
+ WIN: The zone becomes deadly terrain; enemies are pinned, poisoned, and take Harm 2 while allies gain cover.
+ HIT: The thorns sweep the field, but choose 1: the wall cuts off your own retreat path, or the hazard damages allies who fail to tread carefully (they take Harm 1).
+ MISS: The dark magic snaps out of control, smothering everyone in wild briars; all present take Harm 2.
+

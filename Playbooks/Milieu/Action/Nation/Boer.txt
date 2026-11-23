@@ -1,0 +1,41 @@
+[II] Action / Boer | Heart: 3
+Signature: Looks(Ragged) Background(Rural) Drive(Survival) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Survival)
+
+You are a child of the veld - tracker, farmer, fighter. You read the land like a map and enemies like fools. Droughts, wars, and governments have tried to erase you; none succeeded because you belong to the earth itself. Patient as stone, wrathful as lightning when wronged, you survive by knowing when to wait and when to strike.
+
+1) Track and Stalk (Exploration +WIS)
+When you follow a trail across open country, reading broken grass, displaced stones, or fading prints, roll+WIS.
+ WIN: You find them and choose two: catch them by surprise, identify their numbers and gear, discover where they're heading, gain a vantage point overlooking them.
+ HIT: You find them but you're close - risk being spotted or lose the trail if you pause. Choose one.
+ MISS: The trail goes cold or leads to an ambush. Take Harm 1 from exposure or injury, and the GM reveals what's waiting for you.
+
+2) One Shot, One Kill (Stealth +DEX)
+When you take a patient, steady shot from concealment after waiting for the perfect moment, roll+DEX.
+ WIN: The shot lands perfectly. Choose two: it's silent, it takes out a key target, it causes confusion among enemies, you remain unseen.
+ HIT: The shot lands but you're compromised - spotted, only wounded them, or lost your position. Choose one.
+ MISS: You miss or they move at the wrong moment. They return fire and take Harm 1 from the exchange, or reveal reinforcements nearby.
+
+3) Veld Wisdom (Recovery +CON)
+When you use the land to heal - finding herbs, clean water, or shelter from harsh elements - roll+CON.
+ WIN: You find what's needed. Remove one wound or negative consequence, or provide food and water for your team. Gain a Clue about nearby resources or dangers.
+ HIT: You find something useful but imperfect - tainted, temporary, or guarded by local wildlife. Choose one benefit and accept the flaw.
+ MISS: The land is barren or hostile. Take Harm 1 from exposure, sickness, or animal attack, and lose track of your destination.
+
+4) Die Hard (Combat +STR)
+When you fight with the ferocity of a cornered animal because surrender means death, roll+STR.
+ WIN: You dominate the fight. Choose two: take out a key enemy, scatter remaining foes, gain tactical advantage for allies, escape cleanly to safety.
+ HIT: You dominate but pay a price - wounded, lost a weapon, or out of position. Choose one benefit and accept the cost.
+ MISS: Your ferocity isn't enough. Take Harm 2 from their attack and they press their advantage against you or your allies.
+
+5) Ossewa (Risk +INT)
+When you form a defensive position - circling wagons, fortifying a homestead, using terrain to create a stronghold - roll+INT.
+ WIN: Your position is defensible. Choose two: it holds against assault, protects your allies from Harm, gives tactical advantage for counter-attack, allows safe resupply or rest.
+ HIT: The position holds but has a weakness - flanked, low on supplies, or outnumbered. Choose one benefit and accept the vulnerability.
+ MISS: Your position is overrun or proves to be a trap. Take Harm 1 and your allies are exposed to enemy attack.
+
+6) Bliksem! (Combat +DEX)
+When you unleash your wrath upon an enemy who has wronged your people, family, or land, roll+DEX.
+ WIN: Your fury is devastating. Choose two: eliminate the enemy, destroy their operation or supplies, secure your objective completely, send a message that echoes beyond this encounter.
+ HIT: Your fury overwhelms but at cost - wounded, lost something of historical value, or created a martyr for the enemy. Choose one benefit and accept the consequence.
+ MISS: Your wrath becomes your undoing. Take Harm 2 and the enemy escapes, is avenged by allies, or your action brings greater retaliation against you.
+

@@ -1,0 +1,41 @@
+[I] FairyTale / Orphan | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A neglected child left on a cold stone doorstep or cast into the shadow of a favoured sibling, who learned to tread quietly, pick locks with bone needles, and turn family neglect into a weapon of cunning. Oversized hand-me-downs hide a wiry frame built for squeezing through gaps meant for rats; ash-smeared cheeks and scuffed knees complete the disguise of harmless poverty. Where others see a pest, you see an opportunity to slip past notice - until the moment you choose to strike.
+
+1) Shiv in the Dark (COMBAT +DEX)
+When you strike from cover or at an enemy distracted by an ally, roll+DEX.
+ WIN: You deal Harm 2 and slip back into shadow unnoticed.
+ HIT: You deal Harm 1 but your oversized coat snags on their armour, leaving you exposed.
+ MISS: Your shiv glances off; the target grabs you by the collar and demands to know who sent you.
+
+2) Tread Like Ash (STEALTH +DEX)
+When you creep past sleeping sentries or slip through quiet halls, roll+DEX.
+ WIN: You pass completely unheard and unseen, reaching your objective without a trace.
+ HIT: You move safely but drop a small trinket that clatters loudly behind you.
+ MISS: A floorboard creaks; a guard turns toward the sound with lantern raised.
+
+3) Doorstep Lockpicking (EXPLORATION +INT)
+When you use bent wires or bone needles to pick a lock, roll+INT.
+ WIN: The lock clicks open silently and instantly.
+ HIT: You pop the lock but your wire snaps inside, requiring time to fish out.
+ MISS: You trigger a needle trap; take Harm 1 from the prick.
+
+4) Pity the Scullion (SOCIAL +CHA)
+When you play up your small size and ragged clothes to disarm suspicion, roll+CHA.
+ WIN: They pity you, offering food, passage, or key information without thought.
+ HIT: They buy your act but assign you a tedious chore before letting you go.
+ MISS: They see through it, recognising you as a dishonest pickpocket; they call for guards.
+
+5) Servant's Secret Passages (THEMATIC)
+When you need to bypass a locked door or guarded area in a large building, choose 1:
+- Find a hidden servant passage but leave heavy gear behind in the cramped tunnel.
+- Climb through a high window; take Harm 1 from the fall onto the roof below.
+- Wait until nightfall when patrols thin, losing precious time.
+
+6) Rebellion of the Unfavoured (SOCIAL +CHA)
+When you rally house servants and neglected youths to rise up against their masters, roll+CHA.
+ WIN: The servants sabotage equipment and unlock doors, creating massive chaos for your enemies.
+ HIT: They assist but require your direct protection during the uprising.
+ MISS: The lord's guards crush the revolt; you and the servants are thrown into the cellar.
+

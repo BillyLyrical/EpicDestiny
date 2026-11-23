@@ -1,0 +1,41 @@
+[II] FairyTale / Knight Errant | Heart: 3
+Signature: Looks(Polished) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Heavy) Mobility(Ridden) Kit(Combat)
+
+A noble-hearted wanderer in dented plate mail who slays terrible beasts and rescues fair souls, perpetually hounded by unpaid stabling fees and mounting interest on his charger. Grand chivalric ambition collides with petty financial reality - the knight's heroic charges end as often with bailiffs as dragons, yet still he rides forth to prove his worth through deed rather than coin.
+
+1) Couched Lance Charge (COMBAT +STR)
+When you spur your steed or lower your shoulder to charge headlong into a massive threat, roll+STR.
+ WIN: You deal Harm 3, shatter their guard, and knock them prone. Your mount surges past unharmed.
+ HIT: You deal Harm 2, but choose one: your lance splinters against their armour, or your mount stumbles and you take Harm 1 from the jolt.
+ MISS: You overshoot completely, leaving yourself unhorsed and exposed. The target deals you Harm 2 as they recover.
+
+2) Pawn Shop Heraldry (SOCIAL +CHA)
+When you invoke your noble lineage or flash your family crest to secure lodging, favours, or credit, roll+CHA.
+ WIN: They grant you fine accommodations, supplies, or information on credit based on your name alone. No questions asked.
+ HIT: They grant you what you need, but choose one: they demand your shield as collateral until repayment, or word reaches your creditors of your whereabouts.
+ MISS: They recognise your crest as belonging to a bankrupt house and turn you away. Your reputation here is now tarnished.
+
+3) Stand Against the Beast (RISK +CON)
+When you plant your shield to brace against a dragon's breath, giant's club, or charging beast, roll+CON.
+ WIN: You negate all damage for yourself and anyone sheltering behind your shield. Your stance holds firm.
+ HIT: You absorb the worst of it, but choose one: your armour takes a heavy dent (reduce your Heart by 1 until repaired), or you are driven back ten paces.
+ MISS: Your guard breaks beneath the monstrous weight. You take Harm 3 and fall prone, shield buckled.
+
+4) Read the Monster's Tale (EXPLORATION +WIS)
+When you examine the lair, burn marks, or claw gouges left by a legendary creature, roll+WIS.
+ WIN: You deduce the beast's weakness, its preferred hunting hour, and what fable or trick can lure it out. Gain 2 Clues.
+ HIT: You identify its weakness, but discover a disturbing truth: the monster was created or bound by someone local. Gain 1 Clue.
+ MISS: You mistake the beast's habits and prepare the wrong countermeasure. The creature will exploit this error when it strikes.
+
+5) Debt-Laden Vow (NARRATIVE +INT)
+When you make a solemn oath to avenge a village or defeat a tyrant, putting up your remaining property as collateral, roll+INT.
+ WIN: Your vow binds all who hear it. Locals aid you with free rations and repairs until the deed is done. Gain 1 Clue about the target's vulnerabilities.
+ HIT: Your vow holds weight, but your creditors assign a stingy bailiff to follow you and track every expense incurred in fulfilling it.
+ MISS: Your vow is mocked or rejected outright. Repo-men attempt to seize your gear immediately as default on the collateral.
+
+6) Champion's Challenge (SOCIAL +CHA)
+When you call out an enemy leader, villain, or monster chief in full view of their court or minions, roll+CHA.
+ WIN: They are compelled by code or pride to fight you single-handed; their followers cannot intervene as long as the duel is fair.
+ HIT: They accept the challenge, but choose one: they insist on fighting on rigged or treacherous terrain, or they set a strict time limit for your victory.
+ MISS: They laugh off your challenge and order their entire horde to swarm you. You take Harm 1 from the initial rush.
+

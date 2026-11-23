@@ -1,0 +1,44 @@
+[I] Underground Survivor | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Kit(Survival)
+
+A living testament to human tenacity in a world determined to break them. They trust no one, refuse to lie down, and have survived things that should have killed them - leaving scars on their body and cynicism in their soul. Their greatest weapon is the simple, stubborn decision to keep breathing when everyone else has given up.
+
+1) Refuse To Die (Recovery +CON)
+When you would fall unconscious from Harm or be killed by a mundane attack, roll+CON.
+ WIN: You stay on your feet; the attacker hesitates, seeing you will not drop.
+ HIT: You survive but collapse; out of action until dragged to cover or crawling away alone.
+ MISS: You die, but not before lashing out - deal Harm 1 to whoever put you down.
+
+2) Scrappy Defiance (Risk +DEX)
+When cornered in a tight space with no clean way out, roll+DEX and pick two:
+- Slip past your pursuers into the shadows
+- Improvise an obstacle that slows them for one turn
+- Grab something useful from the environment as you go
+- Leave behind a decoy or false trail to confuse them
+- Take Harm 1 to get away faster
+
+3) Street Wisdom (Social +WIS)
+When you read a room, crowd, or person for hidden danger, roll+WIS.
+ WIN: You identify who is the real threat and what they are planning; gain a Clue about their weakness.
+ HIT: You sense something is wrong but cannot tell what - stay alert or ask someone else to watch your back.
+ MISS: You misread everything; you walk into their trap or insult the most dangerous person present.
+
+4) Last-Ditch Instinct (Exploration)
+When desperate and trapped with no clean exit, you can always find a way out by paying a price. Choose one:
+- Leave behind your most valuable piece of gear as a distraction
+- Take Harm 2 to force open a blocked path
+- Sacrifice an ally's safety - they cover your escape while you run
+- Burn a Clue you have gathered to reveal a hidden route
+
+5) Grit And Teeth (Combat +STR)
+When fighting someone bigger or stronger than you in close quarters, roll+STR.
+ WIN: You overpower them through sheer stubbornness; deal Harm 2 and they stumble back.
+ HIT: You hold your ground but take a wound - Harm 1 to you as well.
+ MISS: They pin you down; take Harm 2 and drop your weapon.
+
+6) Iron Will (Social +CHA)
+When you force someone to make a hard choice under pressure, roll+CHA.
+ WIN: They commit to what you want; they cannot back out without losing face.
+ HIT: They agree but demand something in return first - name the price.
+ MISS: Your pressure breaks them the wrong way; they refuse and become openly hostile.
+

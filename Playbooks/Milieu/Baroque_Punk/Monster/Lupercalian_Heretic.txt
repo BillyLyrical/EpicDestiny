@@ -1,0 +1,41 @@
+[II] Baroque Punk / Lupercalian Heretic | Heart: 3
+Signature: Looks(Striking) Background(Elite) Drive(Rebellion) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A Renaissance noble or vagabond carrying an ancient pagan wolf-curse, balancing refined courtly manners with primal beast-fever. Your amber eyes gleam with predatory hunger beneath silk sleeves; your calloused nails are nearly claws. The fever builds when you take damage, smell fresh blood, or rage - pushing you toward greater savagery but also risking exposure of the beast within. You stalk through candlelit ballrooms and moonlit rooftops alike, always hunting, always managing the curse that threatens to consume you. When you finally fall, the curse passes on - either your dying howl raises every stray in the district against your killers, or your final bite infects them with the same ancient hunger.
+
+1) Lupercalian Shred (COMBAT +STR)
+When you sink your claws or hunting blade into a foe with wild, ravenous force, roll+STR.
+ WIN: Deal Harm 2 and choose one: tear away their armour, drive them to the ground in terror, or leave a wound that will not close.
+ HIT: Deal Harm 1, but choose one: you overextend and open yourself to a counter-strike, your clothing tears exposing fur beneath, or all surrounding guards turn their attention to you.
+ MISS: Your wild pounce misses completely. You land off-balance with exposed throat; the foe strikes first for Harm 2.
+
+2) Apex Tracking (EXPLORATION +WIS)
+When you catch a scent on the wind and follow it across city or wilderness, roll+WIS.
+ WIN: You lock onto their trail effortlessly. Learn their exact distance, spot any ambushes waiting along the path, and gain a clear opening to strike from behind.
+ HIT: You follow the trail, but choose one: the scent passes through consecrated ground that burns your nostrils, you lead them into a dead-end alley, or running water scatters the scent for an hour.
+ MISS: The scent leads you straight into a well-prepared hunter's trap. You take Harm 2 from silver-tipped bolts or wolfsbane darts.
+
+3) Stalking Shadow (STEALTH +DEX)
+When you move silently along rooftops, dark alleyways, or shadowy cathedral rafters, roll+DEX.
+ WIN: You vanish into the gloom completely unnoticed. Position yourself for a strike from any angle without alerting your target.
+ HIT: You pass unseen, but choose one: you drop a piece of gear that clatters loudly, a sudden predatory growl slips from your throat, or you must hold your breath until your vision swims.
+ MISS: A loose roof tile slips and crashes below. Everyone in the area spots you crouched on the rafter with amber eyes gleaming.
+
+4) Predatory Magnetism (SOCIAL +CHA)
+When you use your dangerous, primal aura to intimidate or mesmerize a noble or peasant, roll+CHA.
+ WIN: They succumb to your terrifying presence. Choose one: they reveal a hidden secret out of fear, they flee the scene entirely, or they obey a simple demand without question.
+ HIT: They are shaken, but choose one: they mark you as dangerous and will seek guards later, they demand a heavy bribe to stay silent, or your eyes glow amber for a moment that everyone notices.
+ MISS: They see through your courtly pretenses to the beast within. They scream and call for the town watch or Inquisition immediately.
+
+5) Pagan Regeneration (RECOVERY +CON)
+When you allow your ancestral beast-fever to knit broken bones and close gaping wounds, roll+CON.
+ WIN: Your blood surges with primal vitality. Recover from all Harm, clear a physical debuff, and stand ready to fight again.
+ HIT: You heal your body, but choose one: severe hunger overtakes you requiring raw flesh soon, visible fur or scars remain for the scene, or you collapse exhausted after healing.
+ MISS: The wolf-fever burns out of control. Your wounds close but internal organs rupture; take Harm 3 from hemorrhaging instead.
+
+6) Pack Assembly (NARRATIVE +INT)
+When you use ancient Lupercalian calls to summon feral hounds, strays, and urban wolves, roll+INT.
+ WIN: A loyal pack answers your call. Command them to harass a squad of enemies, search a neighbourhood for a target, or create a massive public distraction.
+ HIT: The pack arrives, but choose one: they are wild and cause unintended collateral damage, an Inquisitor tracks the unnatural gathering back to you, or they demand raw meat before obeying.
+ MISS: The beasts turn hostile, driven mad by an unholy stench. They attack you and your allies for Harm 2 each.
+

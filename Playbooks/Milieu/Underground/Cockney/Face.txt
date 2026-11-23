@@ -1,0 +1,38 @@
+[I] Underground / Face | Heart: 3
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A master of social engineering who navigates the criminal underworld through charm, calculated deception, and an extensive web of contacts. The Face maintains power through polished appearances that conceal sharp calculation - every interaction is a performance where secrets are currency and leverage is everything. They trade in information, favours, and debts, always positioning themselves to profit from the chaos they help create while maintaining an aura of respectable respectability.
+
+1) Silver Tongue (Social +CHA)
+When you try to convince someone of something they don't want to believe, roll+CHA.
+ WIN: They believe you completely and act accordingly for the rest of the scene. You learn one secret they're hiding from everyone else.
+ HIT: They half-believe you but demand proof or a trade before committing. You must give them something valuable to seal the deal.
+ MISS: They see through your words entirely. Before the scene ends, they will either expose you publicly or take direct hostile action against you.
+
+2) Frictionless Lie (Narrative +INT)
+When you create a believable fake story on the fly to divert suspicion or change someone's understanding of events, roll+INT.
+ WIN: Your lie holds. Everyone present accepts your fabricated story as truth for the rest of the scene, and you gain a Clue about how it might unravel later.
+ HIT: The lie is believed but creates a new obligation - your fabricated person expects contact, or your fake documents require further backing up with additional forgeries before the scene ends.
+ MISS: Your lie fails spectacularly. You are caught in it immediately, and everyone present now distrusts everything you say until proven otherwise through concrete evidence.
+
+3) Bespoke Charm (Permission)
+Your tailored suit and impeccable manners grant you access wherever you choose to go. Present yourself appropriately at any door, pay required fees, and state your business - you will be admitted without further challenge. However, once inside, you must maintain your composure; if you act out of character or lose your cool, those around you will notice the fraud immediately.
+
+4) Network of Contacts (Exploration +WIS)
+When you call in a favour or seek information from your web of underworld connections about people, places, or events, roll+WIS.
+ WIN: You receive precisely what you sought plus one bonus detail about your situation - perhaps a rival's weakness or an overlooked opportunity. Gain a Clue that will prove valuable later.
+ HIT: You get the information but at a cost - either owe your contact a future favour, reveal one of your own secrets to them, or accept a risk they've taken on your behalf.
+ MISS: Your contact is unavailable, compromised, or demands something impossible. Worse, word reaches your enemies that you're seeking this information, alerting them to your plans before you can act on what you learn.
+
+5) Debt Collector (Combat +STR)
+When you confront someone who owes you a debt - financial or moral - and demand immediate payment through intimidation or force of personality, roll+STR.
+ WIN: They pay up immediately - money, information, or service - and are intimidated into future compliance. Gain a Clue about other debts they owe or secrets they hide that you could leverage later.
+ HIT: They offer partial payment or a delayed promise, now fearing you enough to eventually comply. But this fear breeds resentment that may lead them to plot against you later on.
+ MISS: They refuse outright, possibly turning violent or fleeing entirely. Your attempt costs you their trust forever, and any witnesses now view you as reckless rather than respectable within underworld circles.
+
+6) Smooth Operator (Risk +DEX)
+When you execute a subtle con or sleight-of-hand trick in real time while others watch - such as swapping documents, palming an item, or slipping away unnoticed from a social gathering - roll+DEX.
+ WIN: You accomplish your maneuver completely unnoticed, gaining a Clue about the situation that only someone operating at this subtle level would perceive - perhaps a hidden agenda or overlooked opportunity for greater gain.
+ HIT: You succeed but are noticed - someone asks where you're going or what you did. Spend your next action explaining it away convincingly, or face escalating scrutiny and suspicion from those watching you closely right now.
+ MISS: Your attempt becomes clumsy and obvious; you're caught red-handed. Those present see through your polished exterior to the fraud beneath, permanently undermining your authority with them in all future encounters.
+

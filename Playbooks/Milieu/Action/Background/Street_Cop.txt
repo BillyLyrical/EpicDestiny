@@ -1,0 +1,41 @@
+[I] Action / Street Cop | Heart: 2
+Signature: Looks(Imposing) Background(Underworld) Drive(Justice) Weapon(Martial) Armour(Standard) Mobility(Vehicle) Kit(Subterfuge)
+
+A former beat officer or veteran detective who understands legal protocol, interrogation limits, non-lethal control, and street-level law enforcement. They carry the weight of procedure in a world that constantly tests it, balancing formal authority against the messy reality of the streets they patrol.
+
+1) Standard Procedure (Social +CHA)
+When you order a suspect to halt, drop their weapon, or submit to arrest under colour of authority, roll+CHA.
+ WIN: They comply without resistance, dropping their weapon or submitting to cuffs.
+ HIT: They comply but choose one: demand legal representation before speaking, a bystander records the incident on video, or they attempt a brief verbal stall.
+ MISS: The target ignores your authority and draws a weapon or bolts; you take Harm 1 from the surprise.
+
+2) Tactical Breach (Combat +STR)
+When you kick down a door, slam through a barricade, or clear a room with standard entry tactics, roll+STR.
+ WIN: You breach cleanly, disorienting hostiles inside; they must react to your entrance before acting.
+ HIT: You breach but choose one: the barrier takes extra effort (you take Harm 1), you are exposed to immediate return fire, or a structural piece jams the doorway behind you.
+ MISS: The door holds firm or is rigged with a booby trap; you take Harm 2 and are vulnerable on the threshold.
+
+3) Evidence Bagging (Exploration +INT)
+When you search a crime scene, vehicle, or suspect for physical evidence or contraband, roll+INT.
+ WIN: You discover hidden evidence, weapons, or illicit goods without disturbing the scene; gain one Clue about what happened here.
+ HIT: You locate the evidence but choose one: it is partially damaged or degraded, the search takes twice as long, or you trigger a minor silent alarm.
+ MISS: You destroy or contaminate vital evidence during the search; any future attempts to use this scene for proof are compromised.
+
+4) Cruiser Pursuit (Risk +DEX)
+When you pursue a fleeing suspect or vehicle using sirens, tactical positioning, or pit manoeuvres, roll+DEX.
+ WIN: You box in the suspect or force them to pull over without causing a major civilian crash.
+ HIT: You keep pace with the target but choose one: you clip civilian property (leaving a trail for police), your vehicle takes radiator/tyre wear, or the target slips into a pedestrian zone.
+ MISS: The chase results in a severe collision; you take Harm 2 and lose visual contact with the target.
+
+5) Plea Bargain (Social +WIS)
+When you offer a captured suspect a reduced sentence or protection in exchange for actionable intel, roll+WIS.
+ WIN: The suspect breaks, giving up full details on their handler, stash house, or immediate plans; gain two Clues.
+ HIT: They talk but choose one: they demand a signed immunity agreement first, they give up only a low-level associate, or they demand immediate police protection.
+ MISS: The suspect feeds you an intentional lie to buy time for their crew to escape; you waste the interrogation window.
+
+6) Badge Authority (Thematic)
+When you invoke formal police procedure, legal protocol, or your badge's authority where the law applies, choose one:
+- Commandeer a civilian vehicle; owner faces charges if unpaid later.
+- Compel suspect compliance without resistance; they may contest in court.
+- Access police database or holding area; Internal Affairs logs entry.
+

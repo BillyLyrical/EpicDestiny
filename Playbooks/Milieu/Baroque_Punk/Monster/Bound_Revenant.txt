@@ -1,0 +1,42 @@
+[II] Baroque Punk / Bound Revenant | Heart: 2
+Caster: II (Glamour, Void, Curse)
+Signature: Looks(Striking) Background(Outsider) Drive(Revenge) Weapon(Exotic) Armour(None) Mobility(Augmented) Kit(Esoteric)
+
+An unquiet shade tethered to the earth by an unfinished opera, a bitter betrayal, or a cursed keepsake. You drift among the living as a translucent, frost-dusted figure with hollow sorrowful eyes and dragging phantom chains. Your mortal death was cut short by treachery, and now you haunt estates and cathedrals seeking resolution. Standard physical interactions require effort - you cannot carry heavy items unless bound to your anchor or cursed keepsake.
+
+1) Chilling Touch (COMBAT +CON)
+When you reach out with the freezing numbness of the grave to strike a living target, roll+CON.
+ WIN: Deal Harm 2; your cold seeps through their clothing and skin. Choose one: their weapon arm goes numb and they fumble their grip, frost locks their joints in place, or they back away in terror.
+ HIT: You inflict Harm 1, but choose one: your ghostly form flickers faint, you draw the immediate attention of nearby occultists, or the physical exertion leaves you momentarily translucent and weak.
+ MISS: Your spectral hand passes through them harmlessly as grave-chill backlash numbs your own ethereal core. They strike back with Harm 1 while you recover.
+
+2) Mournful Wail (PERFORMANCE +CHA)
+When you unleash a phantom opera aria or harrowing spectral scream, roll+CHA.
+ WIN: Sound waves of grave-grief fill the space. Choose two: panic nearby weak-willed mortals, shatter delicate glass and lanterns, force an attacker to drop their weapon, or blind foes with flying dust.
+ HIT: The wail echoes, but choose one: it alerts inquisitors across the entire estate, an ally suffers temporary deafness, or your form becomes momentarily solid and vulnerable.
+ MISS: The wail snaps your spectral tether, leaving you paralyzed for a moment while holy wards crackle around you. An enemy takes advantage with Harm 1.
+
+3) Ethereal Sight (EXPLORATION +WIS)
+When you peer past the veil of mortality to perceive invisible forces or hidden mechanisms, roll+WIS.
+ WIN: The unseen world opens to you. Choose two: spot secret doors and hidden hollows, speak with lingering residual spirits, sense active curses and holy wards, or identify a cursed object's origin.
+ HIT: You perceive the hidden truth, but choose one: a malevolent entity notices you staring back, the vision fills you with tragic grief that clouds your judgement, or you lose track of physical surroundings for a moment.
+ MISS: You are drawn into an agonizing flashback of your own death. The GM reveals a Clue about your mortal betrayal, but you take Harm 1 from spectral backlash.
+
+4) Terrifying Apparition (SOCIAL +STR)
+When you manifest your true ghastly form to terrify a mortal, roll+STR.
+ WIN: The victim is frozen or broken by sheer horror. Choose one: they drop what they are holding and flee, they answer one question truthfully, or they drop to their knees in mindless fear.
+ HIT: They are terrified, but choose one: they lash out wildly with whatever weapon they hold (Harm 1), their screams bring nearby guards, or you must spend a moment maintaining the frightening visage while exposed.
+ MISS: Their faith or madness proves stronger than your terror; they strike back with holy fervor dealing Harm 2 to your spectral form.
+
+5) Possession of the Unliving (CRAFTING +INT)
+When you pour your spirit into an inanimate object, statue, or mechanism to animate and control it, roll+INT.
+ WIN: You inhabit the object effortlessly. Choose two: manipulate a lock from the inside, spring a trap, move a statue to strike a foe (Harm 1), shield an ally, or open a sealed container.
+ HIT: You possess the item, but choose one: the object cracks or takes structural damage, your spirit becomes temporarily trapped if the object breaks, or you can only maintain control for a single scene.
+ MISS: The mechanism is warded with holy symbols, repelling your spirit and burning your spectral core. You take Harm 1 and cannot attempt possession again this scene.
+
+6) Mortal Inhabitation (NARRATIVE +CHA)
+When you attempt to slip into the mind and body of a weak-willed or sleeping mortal, roll+CHA.
+ WIN: You take total control of their physical body. Choose two: make them speak your words, walk through guarded doors, perform a specific task without suspicion, or access their personal effects.
+ HIT: You enter their mind, but choose one: they fight your control and resist your commands, the host takes Harm 1 if forced into dangerous actions, or you can only maintain control for a single scene.
+ MISS: Their soul violently expels your shade, leaving you dazed and anchored near a priest or exorcist who now knows of your presence. You take Harm 2 from the spiritual backlash.
+
