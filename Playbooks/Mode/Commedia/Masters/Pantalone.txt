@@ -1,0 +1,41 @@
+[I] Commedia / Pantalone | Heart: 2
+Signature: Looks(Eccentric) Background(Trade) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Influence)
+
+Pantalone is the wealthy, miserly merchant whose greed and lust drive him to constant scheming. He believes his wealth makes him invincible and clever, yet he is perpetually duped by servants, rivals, and his own vanity. His moves reflect his obsession with coins, his inappropriate advances on younger women, and his fragile ego that crumbles under public scrutiny.
+
+1) Count Your Coins (Social +CHA)
+When you display your wealth or status to influence someone, roll+CHA.
+ WIN: They are impressed; gain a Clue about their desires or they yield to your demand.
+ HIT: They are impressed but notice something specific; choose one (a weakness in your position, a rival's mark on you).
+ MISS: Your display attracts the wrong attention; take Harm 1 from embarrassment and a thief or rival schemes against you.
+
+2) The Master's Scheme (Social +INT)
+When you devise a scheme to outmaneuver a rival or secure an asset, roll+INT.
+ WIN: The scheme works perfectly; gain leverage over the target or acquire the asset without cost.
+ HIT: It works, but at a price; choose one (sacrifice something valuable, create a new enemy).
+ MISS: The scheme unravels publicly; your servant or rival exposes it, and you lose face and resources.
+
+3) Lustful Advance (Performance +CHA)
+When you make an over-the-top romantic advance on someone younger or uninterested, roll+CHA.
+ WIN: They are momentarily charmed; gain a Clue about their secrets or they grant you a favour.
+ HIT: Mixed results; choose one (they reject you but you gain an ally elsewhere, they play along with ulterior motives).
+ MISS: Public scandal; take Harm 1 from humiliation and your reputation is damaged in the district.
+
+4) Penny-Pinching (Risk +WIS)
+When you refuse to spend money or resources to solve a problem, relying on frugality instead, roll+WIS.
+ WIN: Your frugality pays off; find a clever workaround that saves resources and achieves the goal.
+ HIT: Problems arise; choose one (allies grow frustrated and demand compensation, suffer a setback due to lack of investment).
+ MISS: Disaster strikes from your greed; take Harm 2 or lose a valuable item/asset.
+
+5) Coin Shield (Combat +DEX)
+When you scatter coins or valuables to distract attackers or create cover, roll+DEX.
+ WIN: Attackers are distracted by the glitter; they miss their attacks this turn, and you gain a Clue about their position.
+ HIT: They hesitate but still attack; take Harm 1, or one attacker is distracted while others press on.
+ MISS: The coins scatter uselessly; attackers are amused or angered and strike harder (take Harm 2).
+
+6) The Curse of Avarice (Thematic +CON)
+When you sacrifice your safety or relationships to protect or acquire wealth, roll+CON.
+ WIN: You secure the wealth; gain a significant advantage or asset, but alienate someone close to you.
+ HIT: Greed comes at a price; choose one (lose something valuable like reputation or an ally, gain a new rival).
+ MISS: Avarice leads to ruin; take Harm 3 and lose the wealth you risked everything for.
+

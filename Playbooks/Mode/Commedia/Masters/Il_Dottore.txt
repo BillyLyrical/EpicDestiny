@@ -1,0 +1,35 @@
+[I] Commedia / Il Dottore | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly,Medical)
+
+Il Dottore is the pompous, verbose scholar who believes himself a fountain of wisdom while dispensing nothing but empty words and dubious remedies. He launches into long monologues filled with Latin phrases and academic jargon, utterly convinced of his own expertise even when catastrophically wrong. Well-meaning but self-important, he cannot resist correcting others or inserting himself as authority wherever knowledge is discussed. His grand airs constantly collide with petty reality - his elixirs backfire, his diagnoses confuse more than they help, and his dramatic exits fall flat.
+
+1) Pompous Diagnosis (Recovery +WIS)
+When you examine someone's ailment and declare your diagnosis aloud, roll+WIS.
+ WIN: Your diagnosis is correct; they recover from one minor affliction entirely.
+ HIT: You're half-right; choose - they recover but gain a new minor complaint, or you identify the cause but cannot cure it yet.
+ MISS: Your treatment confuses everyone; the patient takes Harm 1 and you must explain yourself at length while they suffer.
+
+2) Erudite Babble (Social +INT)
+When you overwhelm someone with academic jargon to confuse or distract them, roll+INT.
+ WIN: They're completely baffled; they do what you suggest or reveal a secret in their confusion.
+ HIT: They're confused but suspicious; choose - they hesitate, giving you an opening, or they ask a question that exposes your ignorance.
+ MISS: Someone cuts through your babble with a simple observation; everyone sees how empty your words are and you lose face.
+
+3) The Miracle Elixir (Risk +DEX)
+When you administer one of your home-brewed remedies to someone in need, roll+DEX.
+ WIN: It works exactly as promised, curing the ailment entirely without side effects.
+ HIT: It helps but with a consequence; choose - temporary relief only, or full cure but they gain an odd new trait like hiccups or vivid dreams.
+ MISS: The elixir backfires spectacularly; the recipient takes Harm 2 and you must concoct an antidote on the spot.
+
+4) Academic Authority (Social)
+When a decision must be made or expert advice is needed, you may declare yourself the authority and everyone must listen to your opinion first. If they follow your advice and things go wrong, roll+INT: on 10+, your foresight prevents disaster; on 7-9, you're right but too late to help; on 6-, your expertise led them astray and you bear full blame.
+
+5) The Last Word (Thematic)
+When someone dismisses your advice or contradicts you publicly, you may immediately interject with a cutting retort. Choose one: they're left speechless but everyone else tenses in secondhand embarrassment; you win the argument but they remember this slight and hold a grudge; your words sting so much that an ally feels compelled to defend them against you.
+
+6) Grandiose Exit (Performance +CHA)
+When you need to leave a situation dramatically to save face or escape blame, roll+CHA.
+ WIN: You exit with such style that everyone applauds; no one follows and your reputation is intact.
+ HIT: Your exit draws attention; choose - they're too stunned to pursue, or they laugh but let you go.
+ MISS: Your dramatic departure falls flat; someone calls after you "You forgot something!" and everyone turns to watch you scramble back.
+

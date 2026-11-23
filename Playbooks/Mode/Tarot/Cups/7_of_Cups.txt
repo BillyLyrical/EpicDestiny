@@ -1,42 +1,42 @@
-[II] 7 of Cups | Heart: 2
-Caster: Level II: Illusion (Glamour, Charm)
+[I] Tarot / Seven of Cups | Heart: 2
 Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
 
-A weaver of shimmering possibilities who conjures desires and delusions to disorient the unwary. They struggle to distinguish their own visions from truth, offering tantalising glimpses of what could be while risking entrapment in their own fantasies. Their power lies not in force but in shaping perception itself, making reality malleable through the art of suggestion and illusion.
+A weaver of shimmering possibilities who conjures false choices, staged illusions, and shifting impressions to disorient the unwary. They walk the line between sharp sleight-of-hand and uncanny intuition, offering tantalising glimpses of what could be while risking getting lost in their own schemes. Their edge comes not from brute force but from shaping what others expect and believe - working as smoke and mirrors in grounded scenes, or reinforcing real glamour and illusion when magic is in play.
 
-1) Daydream (Exploration +INT)
-When you study a situation or object in depth to envision outcomes, roll+INT.
- WIN: You perceive three potential futures. Choose one: act on the best with advantage, warn an ally of specific danger, or identify a hidden element and gain 1 Clue.
- HIT: You see one probable future and its cost. Choose one: it is useful but incomplete, comes with a warning about what to avoid, or reveals partial truth and you gain 1 Clue.
- MISS: Distracted by terrifying falsehood. Choose one: you are misled into wrong action, alert enemies to your presence, or see a vision that frightens you (Harm 1).
+1. Daydream (Exploration +INT)
+When you study a situation, person, or object closely to read how things might unfold, roll+INT.
+ WIN: You map out three plausible branches. Choose 1: act on the sharpest opening with advantage, warn an ally of a specific trap, or spot a hidden detail and gain 1 Clue.
+ HIT: You see one likely turn and its catch. Choose 1: the read is useful but incomplete, it flags a hazard to avoid, or it gives a partial truth and 1 Clue.
+ MISS: Your own expectations cloud the picture. Choose 1: you misread the angle and walk into trouble, you draw unwanted attention while sizing things up, or a grim hunch rattles you (Harm 1).
 
-2) Paint a Picture (Social +CHA)
-When you describe a vivid vision to someone to persuade them, roll+CHA.
- WIN: They believe it is real for the scene. Choose one: they act on it as truth, reveal their own deepest desire to you, or become your ally against a common foe.
- HIT: They are intrigued but skeptical. Choose one: they ask a question you must answer honestly, demand proof before acting, or proceed with caution and delay.
- MISS: They see through it immediately. Choose one: they are offended by the deception, expose you to others nearby, or become hostile toward you.
+2. Paint a Picture (Social +CHA)
+When you pitch a vivid story or vision to sway someone's choices, roll+CHA.
+ WIN: They buy into the picture for the scene. Choose 1: they act on your framing as if it is settled fact, let slip what they truly want, or back your play against a rival.
+ HIT: They are hooked by the prospect but keep their guard up. Choose 1: they press a pointed question you must answer straight, demand proof before moving, or stall for time.
+ MISS: The pitch rings hollow or backfires. Choose 1: they call the bluff and turn sour, they tip off others in the room, or they push back hard against you.
 
-3) Offer a Dream (Risk +WIS) [SHADOW]
-When you tempt someone with a vision of their heart's desire, roll+WIS.
- WIN: They are mesmerised and follow your lead. Choose one: they ignore other priorities for the scene, share a secret with you, or owe you a debt of gratitude.
- HIT: They are tempted but hesitant. Choose one: they demand a price before committing, test your vision to see if it holds, or waver between desire and doubt.
- MISS: The dream turns into a nightmare. Choose one: they flee in terror from the vision, attack you as the source of their fear, or are traumatised (Harm 1) by what they saw.
+3. Offer a Dream (Risk +WIS)
+When you dangle what someone craves most to bend their priorities, roll+WIS.
+ WIN: They chase the bait and lose sight of other angles. Choose 1: they drop other concerns for the scene, confess a secret they meant to keep, or owe you a favour.
+ HIT: They are tempted but hesitate to bite. Choose 1: they name a steep price first, test the angle before committing, or waffle between greed and caution.
+ MISS: The bait turns sour and snags you. Choose 1: they bolt in alarm or panic, they lash out at you thinking they are being played, or the strain leaves you rattled (Harm 1).
 
-4) Hallucinatory Maze (Combat +INT)
-When you cast an illusion over an area to confuse enemies, roll+INT.
- WIN: The area becomes a labyrinth of illusions for one hour. Choose one: enemies lose their way and cannot find exits, you navigate freely while others are lost, or you set traps within the maze that deal Harm 1 to those who trigger them.
- HIT: The area is confusing for thirty minutes. Choose one: movement through it is halved, visibility is obscured making ranged attacks difficult, or one enemy becomes trapped and cannot leave until freed.
- MISS: The maze collapses on you as well. Choose one: you are trapped with your targets in the confusion, the collapse causes Harm 1 to everyone inside including you, or enemies find you easily through the debris of failed illusions.
+4. Hallucinatory Maze (Combat +INT)
+When you turn terrain, cover, or crowd movement into a confusing tangle of false leads and shifting sights, roll+INT.
+ WIN: The area becomes a disorienting maze for a while. Choose 1: foes lose their bearings and cannot find clean lanes, you slip through cleanly while others flounder, or you rig messy traps that deal Harm 1 to those who blunder into them.
+ HIT: You muddle the space for a short spell. Choose 1: movement through it slows to a crawl, sightlines get messy making ranged shots harder, or one foe gets boxed in until they fight or scramble free.
+ MISS: The tangle snares your side too. Choose 1: you get caught in the confusion alongside your targets, the messy scramble inflicts Harm 1 on nearby people including you, or foes track your movements through the chaos.
 
-5) Mirage Craft (Magic +DEX)
-When you create a high-fidelity illusion that mimics reality, roll+DEX.
- WIN: The illusion lasts until dispelled. Choose one: it can interact with the environment physically, it fools all senses of those who encounter it, or it records what happens within it for you to review later.
- HIT: The illusion is convincing but fades after ten minutes. Choose one: it fools sight only, sound only, or smell only - pick which sense it deceives.
- MISS: The illusion manifests as something grotesque and wrong. Choose one: it attacks the nearest target dealing Harm 1, it reveals your position to enemies, or it cannot be controlled and wanders off on its own.
+5. Mirage Craft (Tactical +DEX)
+When you stage a convincing decoy, misdirection, or counterfeit impression to fool observers, roll+DEX.
+ WIN: The ruse holds until someone closely tests or breaks it. Choose 1: it physically interacts with the scene (a rigged prop, decoy, or staged setup), it convinces observers across multiple senses, or it lets you watch how others react before showing your hand.
+ HIT: The trick holds for a brief window. Choose 1: it only fools the eye, only fools the ear, or only works at a glance - pick which angle holds.
+ MISS: The ruse slips and gives the game away. Choose 1: it backfires and deals Harm 1 to a nearby target, it exposes your position or cover, or the decoy runs off-script and creates fresh trouble.
 
-6) Reality Untethered (Narrative +WIS)
-When you attempt to make an illusion permanent or real, roll+WIS.
- WIN: One illusory object becomes tangible and real for one minute. Choose one: it can be carried and used as a tool or weapon, it can cause Harm 2 to those it strikes, or it reveals a hidden truth about the situation.
- HIT: The object becomes real for only a few seconds. Choose one: it is fragile and breaks easily under stress, it is incomplete lacking key features, or it draws unwanted attention from nearby observers.
- MISS: You accidentally swap reality with the illusion. Choose one: something vital in the area is now fake and non-functional, you lose something real that matters to you, or the swap attracts the attention of powerful entities who notice the distortion.
+6. Reality Untethered (Narrative +WIS)
+When you push a bluff, decoy, or half-truth so hard that it briefly acts like the real thing, roll+WIS.
+ WIN: A staged or imagined element carries real weight for a brief moment. Choose 1: it serves as a usable tool or makeshift weapon, it hits hard enough to deal Harm 2, or it forces a hidden truth into the open.
+ HIT: The moment holds for only a heartbeat. Choose 1: it is flimsy and gives way under pressure, it is missing a key piece or detail, or it draws sharp scrutiny from nearby observers.
+ MISS: What is real and what is staged flip on you. Choose 1: a useful or needed element turns out to be a dud or dead end, you lose something real that matters to you, or the fallout draws heavy attention from dangerous players.
+
 

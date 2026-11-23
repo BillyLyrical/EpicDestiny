@@ -1,0 +1,37 @@
+[I] Commedia / Scapino | Heart: 2
+Signature: Looks(Polished, Eccentric) Background(Underworld, Trade) Drive(Ambition, Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge, Influence)
+
+Scapino is a smooth-talking trickster valet and calculated con-man who spins elaborate ruses, fake emergencies, and tangled lies to rescue his masters or companions from scrapes of their own making. Always armed with a fresh disguise, a false errand, and a plausible-sounding fabrication, he builds grand, rickety schemes that work brilliantly until two contradictory stories collide in the same room. 
+
+1) Tangled Fabrication (SOCIAL +CHA)
+When you weave a plausible lie, false alibi, or urgent cover story to mislead a credulous mark or authority, roll+CHA.
+ WIN: They swallow your story whole, granting you a Clue, safe passage, or a free hand in the scene.
+ HIT: They buy the ruse for now, but ask a sharp follow-up question or demand immediate proof.
+ MISS: Your story trips over its own details; they spot the lie and gain concrete leverage against you.
+
+2) Clever Disguise (Stealth +INT)
+When you adopt a false identity and commit fully to the role, roll+INT.
+ WIN: Your disguise is convincing. You gain access or information as if you were that person. Learn something useful about their secrets.
+ HIT: You are believed, but must maintain the charade under pressure or sacrifice something valuable (e.g., an item of clothing).
+ MISS: The disguise unravels embarrassingly. You are exposed and mocked. Harm 1 from humiliation.
+
+3) Fake Emergency (THEMATIC)
+Once per scene, you may declare a sudden, urgent crisis - a fire, arrest, duel, or swooning relative - to draw guards, hosts, or rivals away from your current spot. Those taken in rush off at once, though your false alarm makes future warnings harder to believe.
+
+4. Patching The Seams (NARRATIVE)
+Whenever two of your lies or schemes threaten to collide in front of witnesses, choose 1:
+- Blame the contradiction on a meddling third party, but turn that bystander into a bitter enemy.
+- Shift the blame onto a willing ally's scheme, but put them squarely in the spotlight.
+- Bluff through the clash as a deliberate double-cross, but surrender a prop, coin, or secret to keep face.
+
+5) Quick Escape (Risk +DEX)
+When you use your agility and wit to make a dramatic exit, leaving your pursuers confused or distracted, roll+DEX.
+ WIN: You escape with style. They lose track of you completely.
+ HIT: You escape, but leave something important behind or create a new problem (e.g., alert others).
+ MISS: Your escape fails hilariously. You trip into a trap or cause a public spectacle. Harm 2 from the fall or pursuit.
+
+6) Cunning Manipulator (Social +INT)
+When you manipulate someone into doing your dirty work, roll+INT.
+ WIN: They fall completely and act as intended. You gain leverage over them or their situation.
+ HIT: It works but choose one: they realise the trick and grow hostile, or your actions create a new complication.
+ MISS: Your scheme backfires; you are at the centre of the chaos you created.

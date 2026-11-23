@@ -1,0 +1,41 @@
+[I] Commedia / Brighella | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A cunning, resourceful servant who thrives on manipulation and self-interest. Unlike lighter-hearted tricksters, Brighella is a schemer at heart - smooth-talking, ambitious, and willing to bend or break rules to rise above his station. He maintains cool composure while weaving webs of lies, always calculating how every situation can serve his advancement in status, wealth, or power.
+
+1) Silver Tongue (Social +CHA)
+When you charm, flatter, or fast-talk someone into doing what you want, roll+CHA.
+ WIN: They do as you ask and feel pleased about it. You gain a Clue about their true desires.
+ HIT: They comply but notice your manipulation. Choose: they demand something in return, or another nearby person takes offence.
+ MISS: Your words backfire. The target turns on you with contempt, and someone else overhears your scheme.
+
+2) Opportunist's Eye (Exploration +INT)
+When you scan a situation for openings to exploit, roll+INT.
+ WIN: You spot two exploitable weaknesses or opportunities. Take one Clue about each.
+ HIT: You find one clear opening but create a new complication by noticing it. The GM tells you what attention you've drawn.
+ MISS: You misread the situation entirely. Someone else exploits your error, gaining an advantage over you.
+
+3) The Double-Cross (Risk +INT)
+When you betray or deceive someone who trusts you for personal gain, roll+INT.
+ WIN: Your deception works flawlessly. You gain what you wanted and they remain convinced of your loyalty.
+ HIT: You get what you want but leave a trail. They will eventually discover the betrayal - the GM tells you when.
+ MISS: The betrayal is exposed immediately. Take Harm 1 from their reaction, and you lose whatever advantage you sought.
+
+4) Cool Composure (Thematic +WIS)
+When pressure mounts and you must keep your emotions hidden while reading others' true intentions, roll+WIS.
+ WIN: You remain perfectly calm and discern the genuine feelings beneath everyone's words. Gain one Clue about a hidden motive present.
+ HIT: Your composure holds but you misread one person's intentions. The GM tells you who and how.
+ MISS: Your mask slips. Someone notices your true anxiety or calculation, gaining leverage over you.
+
+5) Strings of Influence (Social +CHA)
+When you manipulate the relationships between two or more people to serve your purposes, roll+CHA.
+ WIN: You turn them against each other or toward a goal of your choosing. Gain one Clue about how to exploit the resulting dynamic further.
+ HIT: The manipulation works but creates an unexpected alliance between two parties that complicates your position.
+ MISS: Your meddling is discovered. Both parties unite in suspicion against you, and one takes concrete action to undermine you.
+
+6) Last Call Showdown (PERFORMANCE +CHA)
+When you stake everything on a bold tavern bluff, public exposure, or high-stakes wager to flip a losing room in your favour, roll+CHA.
+ WIN: Turn the tables in grand style, seizing a vital Clue, allegiance, or prize while rivals scramble.
+ HIT: Pull off the reversal, but lose a cherished hideout, contact, or piece of property in the fallout.
+ MISS: Your bluff or greed explodes in front of everybody; take Harm 2 as enemies pile on at once.
+

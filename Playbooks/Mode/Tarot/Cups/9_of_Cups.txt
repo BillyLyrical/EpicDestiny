@@ -1,5 +1,4 @@
-[II] 9 of Cups | Heart: 2
-Caster: Level I: Illusion (Glamour)
+[I] Tarot / Nine of Cups | Heart: 2
 Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
 
 The Satisfied radiates fulfilled desire and effortless abundance, embodying the world's answered prayers. Their presence makes comfort magnetic and suffering seem like weakness. Yet beneath the luminous contentment lurks the gluttonous hoarder who consumes without sharing, and the smug arrogant who dismiss all want as failure. They move through life barefoot in luxury, scent of honey trailing behind them, unblinking gaze fixed on the next pleasure to claim or bestow.
@@ -19,11 +18,11 @@ When you indulge in a meal, drink, or moment of luxury during rest, roll+CON.
 3) Share the Bounty (Thematic)
 When you offer a luxury item or sensory experience to another person, they accept it but owe you a debt. The debt must be called in within three days or it dissolves into mere gratitude. You may call in one debt at a time; when collected, the debtor grants you a favour proportionate to what they received.
 
-4) Wish Granted (Magic +WIS)
-When you witness someone express a deep longing or desire, roll+WIS.
- WIN: Manifest the object or experience they crave for one scene; choose one: they are grateful forever and loyal to you, the manifestation reveals a hidden truth about them, it appears without cost or flaw.
- HIT: Manifest a flawed or temporary version; choose one: it fades after one hour leaving them disappointed, it is incomplete in some obvious way, it comes with a minor but annoying cost to them.
- MISS: The manifestation is twisted; choose one: it causes them distress rather than joy, it attracts hostile attention from nearby creatures, it backfires and harms you instead of them.
+4) Wish Granted (Social +WIS)
+When you witness someone express a deep longing or desire and move to deliver on it, roll+WIS.
+ WIN: You put the object, opening, or experience they crave into their hands for the scene; choose 1: they become deeply loyal to you, what they get exposes a hidden truth about them, or it lands cleanly with no strings attached.
+ HIT: You deliver a flawed or short-lived version; choose 1: the moment sours or fades quickly leaving them let down, it is missing a key piece or detail, or it comes with an awkward catch or price for them.
+ MISS: The delivery goes sideways; choose 1: getting what they asked for brings them distress instead of joy, it draws unwanted heat or rival attention onto the scene, or the ploy backfires and leaves you taking Harm 1.
 
 5) Citadel of Contentment (Exploration +DEX)
 When establishing a camp or claiming a space for rest in a dangerous area, roll+DEX.

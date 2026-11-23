@@ -1,0 +1,38 @@
+[I] Orazio | Heart: 2
+Signature: Looks(Polished, Striking) Background(Trade) Drive(Ambition, Devotion) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+Orazio is the confident, charming lover who believes romance should be a joyful game rather than a source of stress or conflict. He approaches love with enthusiasm and optimism, using his natural charisma and playful wit to navigate courtship drama, rival suitors, and disapproving authority figures alike. Where others see obstacles, Orazio sees opportunities for flirtation and fun; where tension builds, he injects humour and lightheartedness to keep spirits high. His carefree nature makes him a favourite among the Innamorati, though his tendency to treat serious matters as games can lead to misunderstandings and complications that even his charm cannot easily smooth over.
+
+1) Charming Flirt (Social +CHA)
+When you flirt with someone to win their affection or distract them from what they are doing, roll+CHA.
+ WIN: They are captivated; choose one: they yield to your request, reveal a secret, or turn their attention away from others present.
+ HIT: They respond positively but choose one: a rival notices and takes interest, they misinterpret your intentions as deeper than intended, or you must give them something of value (a gift, promise, or favour).
+ MISS: Your flirtation backfires; the target is offended or amused at your expense, and an authority figure or rival nearby takes notice and approaches.
+
+2) Playful Banter (Social +INT)
+When you engage in witty banter with someone to sway their opinion or gain information, roll+INT.
+ WIN: Your wit disarms them; choose one: you gain a Clue about their plans or secrets, their stance softens towards your position, or you expose a flaw in their argument that others notice.
+ HIT: You score points but choose one: they become defensive and less forthcoming, your cleverness offends someone nearby who values sincerity, or you inadvertently reveal something about yourself.
+ MISS: Your banter falls flat or is misunderstood; the target feels mocked or patronised, and the social atmosphere turns cold towards you.
+
+3) Romantic Optimist (Thematic)
+When a romantic situation seems dire or complicated, you may declare one aspect of it to be less serious than it appears, treating it as a playful challenge rather than a crisis. This changes how others perceive the moment and gives you an opening to act boldly without fear of immediate consequences. However, if you later fail in this bold action, the reality of the situation returns with greater force.
+
+4) Carefree Pursuit (Risk +DEX)
+When you chase after your beloved or evade a pursuer through crowded streets or social gatherings, roll+DEX.
+ WIN: You reach your destination or lose your pursuer effortlessly; choose one: you arrive in style that impresses onlookers, you pick up something useful along the way, or you create a distraction that benefits an ally.
+ HIT: You succeed but choose one: you suffer Harm 1 from the exertion or a stumble, you attract unwanted attention from bystanders who remember your face, or you must abandon something you were carrying.
+ MISS: You are caught or lose sight of your target; a pursuer grabs you or corners you, and an authority figure nearby steps in to intervene.
+
+5) Lighthearted Meddler (Social +WIS)
+When you insert yourself into another couple's romantic situation to create distraction or advantage, roll+WIS.
+ WIN: Your meddling works perfectly; choose one: the two parties argue amongst themselves, giving you time and space, they reveal a secret to each other that changes their dynamic, or one of them turns to you for advice or support.
+ HIT: You stir up trouble but choose one: both parties become suspicious of your motives, one of them takes offence and confronts you directly, or the distraction draws attention from an authority figure towards all three of you.
+ MISS: Your meddling backfires; the couple reconciles or becomes more united against a common enemy (you), and they share information about your activities with others nearby.
+
+6) Grand Gesture (Thematic +CHA)
+When you risk everything on a bold, public romantic act to win over your beloved or impress rivals and authority figures alike, roll+CHA.
+ WIN: Your gesture is unforgettable; choose two: your beloved is moved to declare their feelings openly, rivals are humiliated or discouraged, an authority figure approves or overlooks your transgression, or you gain lasting social capital in the community.
+ HIT: Your gesture has impact but choose one: you pay a steep price in money or reputation, your beloved now expects similar grand gestures from you, or a powerful rival vows to outdo your gesture publicly.
+ MISS: Your grand gesture becomes a public spectacle of failure; your beloved is embarrassed or offended, rivals mock you openly, and an authority figure punishes you with a fine, banishment, or Harm 1.
+

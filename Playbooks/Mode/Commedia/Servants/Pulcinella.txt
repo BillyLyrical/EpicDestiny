@@ -1,0 +1,39 @@
+[I] Commedia / Pulcinella | Heart: 3
+Signature: Looks(Ragged, Eccentric) Background(Underworld, Rural) Drive(Survival, Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge, Survival)
+
+Pulcinella is a crooked-backed, hook-nosed cynic and seditious household buffoon who plays the grinning idiot while ruthlessly sabotaging every master, magistrate, and constable above him. Squawking with shrill, mocking glee as he pretends to misunderstand plain orders, he turns errands into ruinous literal-minded disasters and greets threats of the gallows with a cackle and a heavy wooden slapstick.
+
+1) Feigned Stupidity (SOCIAL +CHA)
+When you squawk, blink blankly, and pretend to misunderstand a direct order, threat, or accusation from someone in authority, roll+CHA.
+ WIN: They write you off as a harmless half-wit and drop their guard, granting you a Clue or free run of the room.
+ HIT: They buy the dullard act for now, but bark a fresh errand at you or keep a suspicious eye on your hands.
+ MISS: Your mocking smirk slips through; they see the insolence at once and single you out for immediate punishment.
+
+2) Gutter-Eye View (EXPLORATION +WIS)
+When you slouch in doorways, eavesdrop from beneath staircases, or inspect a household's hidden vices while dismissed as furniture, roll+WIS.
+ WIN: Uncover a dirty secret, hidden stash, or vital Clue that exposes how your betters really operate.
+ HIT: Catch a useful Clue or weakness, but a steward, guard, or rival spots you loitering where you ought not be.
+ MISS: Your cynical snooping lands you right in the path of trouble; take Harm 1 as a door, boot, or trap catches you out.
+
+3) Sideways Obedience (THEMATIC)
+Once per scene, when given a clear instruction, message, or duty by a superior or host, carry it out to the most destructive literal extreme. You sabotage their objective while maintaining complete plausible deniability, though no one in the room will trust you with anything fragile afterwards.
+
+4) Seditious Mischief (NARRATIVE)
+Whenever you stir up resentment, plant a ruinous rumour, or sabotage a pompous display from underneath, choose 1:
+- Turn two proud superiors or guards against one another in public, but draw angry scrutiny onto the servants' quarters.
+- Rig a chair, step, or ceremonial prop to fail at the worst second, but leave a splinter or tool that points to your handiwork.
+- Feed a constable, bailiff, or rival a maliciously false tip, but provoke a sudden sweep that corners an ally.
+
+5) That's The Way To Do It (COMBAT +STR)
+When you lay into a bully, constable, or puffed-up adversary with a heavy wooden cudgel, slapstick, or pan while cackling wildly, roll+STR.
+ WIN: Inflict Harm 2 and send them sprawling in a heap, knocking loose a key, badge, or weapon in the clatter.
+ HIT: Inflict Harm 1 and rattle their teeth, but your wild swing leaves you wide open or draws fresh onlookers.
+ MISS: They duck your cudgel and counter-strike hard; take Harm 2 as you get clubbed flat onto the cobbles.
+
+6) Devil And The Gallows Finale (PERFORMANCE +CHA)
+When you stake everything on an outrageous public farce - mocking the magistrate, turning an arrest or execution into riotous puppet-show chaos, or cudgelling every authority figure in reach - roll+CHA.
+ WIN: The crowd erupts in uproarious anarchy; you seize a vital prize or Clue and strut away unscathed while officials scramble.
+ HIT: You spark a glorious commotion that breaks their grip, but burn every bridge in the quarter or leave an ally exposed.
+ MISS: The law and the gentry close ranks at once; take Harm 2 as irons, clubs, and furious hands pile onto you.
+
+

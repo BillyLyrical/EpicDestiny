@@ -1,0 +1,38 @@
+[I] Commedia / La Ruffiana | Heart: 2
+Signature: Looks(Eccentric, Ragged) Background(Underworld, Trade) Drive(Ambition, Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence, Subterfuge)
+
+La Ruffiana is a meddlesome, garrulous, shameless old woman who has somehow made herself indispensable to the romantic and social lives of an entire community. She trades gossip, arranges assignations, brokers marriages, manufactures scandals and interferes in affairs that are absolutely none of her business. She is simultaneously a wicked old busybody, driven by curiosity, appetite and the irresistible temptation of other people's secrets, and a self-proclaimed Grand Mistress of Intrigue, convinced that she is an unparalleled strategist of human behaviour.
+
+1) Everybody's Business (SOCIAL +WIS)
+When you insinuate yourself into somebody else's private affairs, extracting gossip, spreading rumours or investigating a juicy secret, roll+WIS.
+ WIN: Discover a genuine secret, vulnerability or hidden desire. Gain a Clue and identify someone who can confirm it.
+ HIT: Discover something useful and gain a Clue, but the subject learns you have been poking around.
+ MISS: Your meddling uncovers something genuinely useful and gives you a Clue, but you accidentally reveal a secret of your own to the wrong person.
+
+2) A Little Advice, My Dear (SOCIAL +CHA)
+When you offer unsolicited romantic or personal advice with the confidence of someone who knows everybody's business, roll+CHA.
+ WIN: They follow your advice and immediately take the specific action you recommend. You also learn what they secretly hope will happen.
+ HIT: They follow your advice, but misunderstand one important detail and create an embarrassing complication.
+ MISS: They follow your advice anyway, achieving the immediate outcome you wanted, but they involve somebody entirely unsuitable and publicly attribute the idea to you.
+
+3) I Know Just The Person (THEMATIC)
+You always seem to know somebody who knows somebody. When you need an introduction, intermediary, discreet messenger, romantic accomplice or useful local contact, you can introduce an appropriate acquaintance, even in an unfamiliar neighbourhood. They can provide access or information, but they have their own interests, expectations and inconvenient personal connections. The GM establishes what they want from you.
+
+4) The Grand Design (NARRATIVE +INT)
+When you construct an elaborate scheme involving at least two other people, exploiting their desires, jealousies, secrets or misunderstandings, roll+INT.
+ WIN: Your scheme unfolds as intended. Establish two specific fictional arrangements or misunderstandings that the GM must honour, creating a clear opportunity for your desired outcome.
+ HIT: Your scheme creates the opportunity, but one participant acts unexpectedly and threatens to expose your involvement.
+ MISS: Your scheme accidentally produces the immediate outcome you wanted, but through an entirely different arrangement. Somebody else takes credit, an innocent person becomes involved, or your own secret is exposed.
+
+5) Nobody Understands The Game (PERFORMANCE +CHA)
+When you dramatically reveal that you have understood a situation better than everyone else, presenting your interpretation as an ingenious revelation, roll+CHA.
+ WIN: Everyone present accepts your explanation and acts upon it. Choose one person to reveal something they were trying to conceal.
+ HIT: Your explanation convinces some of those present, but another person publicly challenges your version of events.
+ MISS: Everyone acts on your interpretation, producing the result you wanted, but they misunderstand your motives completely and attribute your success to someone else.
+
+6) I Meant To Do That! (RISK +DEX)
+When one of your elaborate interventions goes spectacularly wrong and you attempt to turn the resulting chaos into an opportunity, roll+DEX.
+ WIN: Turn the disaster into a triumph. Escape immediate danger, expose an enemy's secret or secure an unexpected advantage. Choose one.
+ HIT: You salvage the situation and achieve one immediate objective, but suffer Harm 1 or lose an important relationship, opportunity or possession.
+ MISS: Your apparent disaster creates exactly the opening you needed. Escape the immediate predicament or secure the desired opportunity, but suffer Harm 1 and become publicly associated with an outrageous scandal, embarrassing misunderstanding or spectacularly inappropriate affair.
+

@@ -1,0 +1,41 @@
+[III] Henry IV | Heart: 3
+Signature: Looks(Striking) Background(Elite) Drive(Ambition, Duty) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Influence)
+
+The Prodigal Prince who must become King. You carouse with thieves and tinkerers in smoky taverns while your father's realm fractures into rebellion. Every night of excess is calculated; every loyal disreputable friend is a future liability you will have to discard. You know the crown demands what Falstaff cannot give: distance, severity, the willingness to wound those who love you most for strangers who will never know your name. Your transformation terrifies you - not because kingship is hard, but because it requires betraying everything that made you human.
+
+1) Prodigal Revels (PERFORMANCE +CHA)
+When you throw yourself into carousing with disreputable company to prove your worth or ease your conscience, roll+CHA.
+ WIN: You win their loyalty and gain a Clue about local grievances or plots whispered over drink.
+ HIT: You gain loyalty but choose: offend a respectable observer who will report your conduct, or wake with Harm 1 from excess and forgotten promises.
+ MISS: Rivals spread rumours you stole your host's silver goblet and were caught red-handed; you also owe money or favours to those present.
+
+2) Face the Rebel (COMBAT +STR)
+When you confront an armed rebel leader single-handedly in open combat before witnesses, roll+STR.
+ WIN: You defeat them decisively; their forces waver and at least one captain defects to your side.
+ HIT: You wound or capture the rebel but take Harm 2, or win while they rally their men with a defiant speech stirring sympathy among spectators.
+ MISS: The rebel bests you publicly; you suffer Harm 3 and must retreat, your martial reputation shattered in this encounter.
+
+3) Endure the Father's Gaze (SOCIAL +WIS)
+When a powerful elder or parental figure openly expresses disappointment in you before others, roll+WIS.
+ WIN: You read their true concern beneath the criticism and respond to earn grudging respect; they reveal one private worry to you alone.
+ HIT: You understand but choose: swallow your pride and agree publicly, closing off your own plans, or defend yourself sharply and gain a Clue about their hidden fears at the cost of temporary coldness.
+ MISS: Their words strike too deep; you react poorly before everyone and they withdraw support, leaving you exposed to rivals' advances.
+
+4) Cast Off the Old Friend (THEMATIC +INT)
+When you deliberately distance yourself from a loyal but disreputable companion to advance your standing or purpose, roll+INT.
+ WIN: You break the bond cleanly; they accept it with characteristic wit and give you insider knowledge of underworld contacts as parting advice.
+ HIT: They let you go but choose your cost: they spread a story that you abandoned them over a disputed inn bill, or they follow you to court loudly claiming kinship before important guests.
+ MISS: Your attempt fails; they cling closer, publicly declaring their bond at the worst moment and forcing you to acknowledge them before those who should not know such associations.
+
+5) Bear the Crown's Weight (NARRATIVE +CON)
+When you assume direct responsibility for a failing enterprise, faction, or territory that others have abandoned, roll+CON.
+ WIN: You stabilise the situation through sheer presence; morale improves and at least one critical problem resolves as people coordinate under your authority.
+ HIT: You hold things together but choose: work yourself into physical exhaustion (Harm 1) to keep functioning, or make a harsh decision that saves the enterprise but alienates one key supporter betrayed by your severity.
+ MISS: The weight crushes you momentarily; you falter publicly and someone else seizes initiative, leaving you to manage the aftermath of their bolder but riskier choice.
+
+6) Proclaim Redemption (PERFORMANCE +CHA)
+When you address a gathered crowd or assembly to declare your transformation and win allegiance through words alone, roll+CHA.
+ WIN: Your speech moves them; they pledge support openly and at least one sceptic is visibly converted into an advocate for you.
+ HIT: You stir them but choose: promise more than you can deliver, creating future expectations that may break you, or reveal too much private struggle, gaining empathy but losing aura of invulnerable authority.
+ MISS: The crowd senses insincerity; one voice calls you "Prince of the Tavern" and others join in mockery, turning the assembly against you.
+

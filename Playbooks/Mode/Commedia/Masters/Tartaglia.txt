@@ -1,0 +1,41 @@
+[I] Commedia / Tartaglia | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+Tartaglia is the stuttering notary or pompous bureaucrat who fancies himself a master of logic and rhetoric while turning every situation into farce. His speech impediment and love of convoluted language make him both obstacle and accidental hero, creating chaos through miscommunication while desperately seeking respect and authority he never quite achieves.
+
+1) The Stuttering Oratory (Performance +CHA)
+When you deliver a long-winded, stuttering speech to impress or confuse others, roll+CHA.
+ WIN: Your speech dazzles your audience. They are moved to action in your favour - choose one: they yield to your request, reveal what they know, or turn against their own plans.
+ HIT: Your words land but with a twist. Someone misunderstands you in a way that creates an opening for you or an ally, but also offends or alienates someone important present.
+ MISS: Your speech spirals into absurdity. You are publicly mocked and your audience is inspired to pursue a foolish plan of their own that complicates matters for everyone.
+
+2) The Bureaucratic Runaround (Social +INT)
+When you use convoluted logic or bureaucratic jargon to confuse or delay others, roll+INT.
+ WIN: Your tactics work flawlessly. You gain leverage over your target - they must answer to your terms, produce documentation, or wait while you process their request.
+ HIT: Your confusion works but creates a new problem. A rival takes advantage of the chaos you have created, or you must sacrifice something valuable to maintain your credibility.
+ MISS: Your tactics backfire hilariously. You are caught in a contradiction of your own making and lose face completely - your target now has proof of your incompetence to share with anyone they choose.
+
+3) The Overcomplicated Plan (Thematic +WIS)
+When you devise an unnecessarily complex plan to solve a problem, roll+WIS.
+ WIN: Your plan works, but with a twist that only you understand. You gain a significant advantage or reward, though the path to it bewilders everyone else involved.
+ HIT: Your plan achieves its goal but at unexpected cost. Someone close to you is alienated by your methods, or you must take a personal risk to see it through.
+ MISS: Your plan backfires spectacularly. It causes an explosion of complications - traps are triggered, alliances fracture, and the original problem becomes worse than before.
+
+4) The Pompous Authority (Social +CON)
+When you assert your expertise or authority in a situation despite your nervousness, roll+CON.
+ WIN: Your confidence convinces others. You gain leverage over someone important - they defer to your judgement and follow your lead for the duration of the scene.
+ HIT: Your assertion creates mixed results. Your authority is challenged by a rival who demands proof of your credentials, or you must sacrifice something valuable to maintain your credibility.
+ MISS: Your authority is exposed as a sham. You are publicly humiliated - someone produces evidence that you lack the qualifications you claimed, and your status is ruined in this circle.
+
+5) The Malapropism (Performance +CHA)
+When you use the wrong word at the wrong time to hilarious effect, roll+CHA.
+ WIN: Your blunder works in your favour. Your mistake disarms or confuses your target enough that they reveal something they meant to keep secret, or make a hasty decision you can exploit.
+ HIT: Your blunder creates mixed results. You offend someone important present, but the distraction gives you or an ally an opening to act unnoticed.
+ MISS: Your blunder spirals into absurdity. You are mocked mercilessly and your words inspire a foolish plan that backfires on everyone involved, including yourself.
+
+6) The Feigned Injury (Risk +INT)
+When you pretend to be injured or incapacitated to avoid danger, roll+INT.
+ WIN: Your ruse is convincing. You escape unscathed while your enemies waste time tending to your wounds - they are distracted long enough for you or an ally to act.
+ HIT: Your ruse works but with consequences. Someone notices the deception and draws unwanted attention, or you must take a risk to maintain the pretence as others close in to inspect you.
+ MISS: Your ruse backfires spectacularly. You are caught red-handed faking your injury and suffer Harm 1 from their reaction - they strike you for the insult of being so obviously deceived.
+

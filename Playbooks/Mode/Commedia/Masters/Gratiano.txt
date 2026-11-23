@@ -1,0 +1,38 @@
+[I] Commedia / Gratiano | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+An elderly scholar of pompous pretensions, Gratiano believes himself a fountain of wisdom while delivering rambling speeches that confuse rather than clarify. He craves intellectual recognition and respect, offering unsolicited advice and overcomplicating simple matters with elaborate schemes. His grandiose self-image constantly collides with his actual foolishness, creating farce wherever he goes. Others humour or avoid him, yet his absurd misunderstandings occasionally stumble onto truth through sheer luck rather than insight.
+
+1) The Grand Oration (Social +CHA)
+When you deliver a pompous, long-winded speech to impress or bewilder an audience, roll+CHA.
+ WIN: Your words dazzle them. They grant your request or reveal what they know.
+ HIT: They are impressed but distracted. You get what you want, but they now misunderstand something important about the situation.
+ MISS: Your speech reveals your ignorance. Someone exposes a flaw in your reasoning and turns against you.
+
+2) Overcomplicate the Obvious (Risk +INT)
+When you turn a simple task into an elaborate scheme involving unnecessary steps, roll+INT.
+ WIN: The complexity works. You gain a significant advantage or discover something hidden.
+ HIT: It works but creates a new problem. Choose: you succeed but now owe someone a favour, or you succeed but have drawn unwanted attention to yourself.
+ MISS: The complexity backfires. Your scheme collapses and you have made the original task harder to accomplish.
+
+3) Unsolicited Wisdom (Thematic +WIS)
+When you offer lengthy advice that no one asked for, roll+WIS.
+ WIN: Despite being unwanted, your advice is genuinely helpful. They succeed because of it.
+ HIT: Your advice helps but they are annoyed by it. They take your suggestion and it works, but now view you as meddlesome or presumptuous.
+ MISS: Your advice makes things worse. Following your suggestion leads to a setback or new complication for them.
+
+4) Assert Authority (Social +CHA)
+When you claim expertise in a situation where others look to you for guidance, roll+CHA.
+ WIN: They accept your authority completely. You direct the situation as you wish.
+ HIT: They comply but are watching for mistakes. You lead, but if you falter they will turn on you immediately.
+ MISS: Someone challenges your expertise and exposes you as a fraud. You lose face and credibility in their eyes.
+
+5) Endless Digression (Narrative +CON)
+When you need to stall or delay action through prolonged speech, roll+CON.
+ WIN: Your interminable monologue holds everyone's attention. No one can interrupt you or take meaningful action against you for a full scene.
+ HIT: You buy time but they grow restless. They tolerate your speech until the end of the next exchange, then cut you off abruptly.
+ MISS: Your attempt to stall backfires. Someone cuts you off and turns your delay into an accusation of evasion or cowardice.
+
+6) Comic Misunderstanding (Thematic)
+When you misinterpret a situation due to your own pretensions or distractions, your error reveals an unexpected opportunity that others missed but also creates a new complication based on your mistake. You gain one Clue about the true nature of the situation, but must also accept one disadvantage caused by your misunderstanding, such as offending someone important, revealing yourself to be wrong publicly, or pursuing a false lead alongside the genuine insight.
+

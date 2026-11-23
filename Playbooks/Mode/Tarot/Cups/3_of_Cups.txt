@@ -1,5 +1,5 @@
-[II] 3 of Cups | Heart: 2
-Signature: Looks(Striking) Background(Trade) Drive(Protection) Weapon(Light) Armour(None) Kit(Influence)
+[I] Tarot / Three of Cups | Heart: 2
+Signature: Looks(Striking) Background(Trade) Drive(Protection) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
 
 The Reveller weaves festivals into shields against darkness, turning gatherings into sacred rituals of healing. Beneath the glittering eyes and laughter lines lurks the attention-addict who cannot bear silence, making every celebration secretly about themselves while genuinely believing they comfort others. Their wine-stained fingertips pour solace that tastes faintly of salt - grief masked as joy for all to share.
 
@@ -27,7 +27,7 @@ When two parties are in conflict and you mediate through shared ritual or drink,
  HIT: They agree to talk but the grudge remains; choose 1: they may still attack if provoked, they demand a concession from one another, they watch you warily throughout.
  MISS: The mediation fails; choose 1: they turn on each other immediately, they turn their anger on you instead, the conflict escalates beyond words.
 
-5) Circle of Joy (Performance +CHA) [SHADOW]
+5) Circle of Joy (Performance +CHA)
 When you lead a dance or song in a circle of at least three people, roll+CHA.
  WIN: All participants feel euphoria and ignore minor pains for this scene; choose 1: enemies are disoriented by the spectacle, allies gain temporary resilience, the rhythm compels everyone to move as one.
  HIT: Some are entranced, others resist; choose 1: the effect is patchy across the group, one person is fully affected while others watch, the magic flickers uncertainly.

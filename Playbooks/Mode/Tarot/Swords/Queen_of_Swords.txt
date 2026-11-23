@@ -1,4 +1,4 @@
-[II] Queen of Swords | Heart: 3
+[I] Tarot / Queen of Swords | Heart: 2
 Signature: Looks(Imposing) Background(Clerical) Drive(Justice) Weapon(Martial) Armour(Light) Kit(Scholarly)
 
 A judge forged by tragedy who wields absolute clarity as both weapon and shield. You have suffered deeply and emerged with zero tolerance for nonsense, masking your heart behind an icy analytical persona that dispenses fairness without fear or favour - though your blade cuts the guilty and the innocent alike. Your presence commands silence; your verdicts reshape power dynamics across districts and factions.
@@ -28,14 +28,14 @@ When you analyze a person's motives or secrets, roll+WIS.
  MISS: Your assessment is wrong; the target learns something about you instead, gaining leverage.
 
 5) Unflinching Judgment (Narrative +CHA)
-When you pass a binding sentence on an NPC or group based on evidence, roll+CHA. Spend 1 Clue to make it magically enforced rather than socially enforced.
- WIN: The sentence is binding; the target must comply and the power dynamic shifts in your favour.
- HIT: The sentence is imposed but fragile; it can be broken with effort and creates enemies for you.
- MISS: Your judgment falls on an innocent; a rebellion against your authority begins to form.
+When you pass a binding sentence on an NPC or group based on evidence, roll+CHA. Spend 1 Clue to back the sentence with ironclad leverage, witnesses, or inescapable terms so it holds by hard pressure rather than mere social standing.
+WIN: The sentence sticks; the target must comply and the power dynamic shifts in your favour.
+HIT: The sentence holds but is fragile; it can be broken with effort and makes enemies for you.
+MISS: Your judgment lands on the wrong target or overreaches; a rebellion or backlash against your authority begins to form.
 
 6) Sever Ties (Risk +STR)
 When you forcefully break a social or magical bond between two entities, roll+STR.
- WIN: The bond is severed permanently; both parties are stunned and you gain leverage over them.
+ WIN: The bond is severed decisively; both parties are stunned and you gain leverage over them.
  HIT: The bond is weakened but not broken; it transfers partially to you, creating an unwanted connection.
  MISS: You sever the wrong tie; break a relationship that mattered and take Harm 1 from the backlash.
 

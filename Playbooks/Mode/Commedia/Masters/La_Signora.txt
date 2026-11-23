@@ -1,0 +1,41 @@
+[I] Commedia / La Signora | Heart: 2
+Signature: Looks(Striking) Background(Elite) Drive(Ambition) Weapon(None) Armour(Light) Mobility(Foot) Kit(Influence)
+
+The Signora commands rooms through wit, vanity, and theatrical dominance. She turns every encounter into a performance where she must appear superior, charming, and in control - even as her schemes risk collapsing into public farce. Her power lies not in force but in making others believe they choose what she desires.
+
+1) The Cutting Remark (Social +CHA)
+When you deliver a sharp insult or witty retort to wound someone's pride, roll+CHA.
+ WIN: Your words strike true. They are stunned into silence and must answer your next question honestly or yield one advantage to you.
+ HIT: You wound them but they rally. Choose: they become openly hostile toward you, or their ally steps forward to challenge you.
+ MISS: Your wit falters publicly. They mock you back with a remark that sticks, and everyone present remembers it.
+
+2) The Grand Entrance (Performance +DEX)
+When you make a dramatic entrance designed to command attention and set the tone, roll+DEX.
+ WIN: All eyes fix on you. You dictate the opening terms of the encounter and gain one Clue about who here holds real power.
+ HIT: You capture attention but at a cost. Choose: your entrance reveals something private about yourself, or it provokes an unexpected rival to step forward.
+ MISS: Your grand gesture collapses into farce. Everyone laughs - even those you meant to impress - and the moment passes to someone else.
+
+3) The Art of Manipulation (Social +INT)
+When you weave charm, flattery, or subtle pressure to steer someone toward your design, roll+INT.
+ WIN: They do as you wish without suspicion. You gain one Clue about their hidden motives or vulnerabilities for future use.
+ HIT: They comply but grow wary. Choose: they demand a favour in return later, or another present begins watching your methods closely.
+ MISS: Your manipulation unravels before them. They see through you completely and turn your own words against you publicly.
+
+4) The Feigned Faint (Risk +WIS)
+When you pretend to collapse from shock, illness, or emotion to escape danger or draw sympathy, roll+WIS.
+ WIN: Your performance is flawless. You slip away unnoticed or someone carries you to safety while your enemies are distracted.
+ HIT: They believe you but the situation worsens. Choose: your rescuers take you somewhere unwanted, or your enemies grow suspicious and search for proof.
+ MISS: Someone discovers your deception and exposes it cruelly before everyone present, leaving you stranded in their mockery.
+
+5) The Passionate Outburst (Thematic +CHA)
+When you unleash a dramatic display of emotion - rage, grief, ecstasy - to overwhelm the moment, roll+CHA.
+ WIN: Your passion sweeps all before it. Those who oppose you falter and must choose between joining your cause or withdrawing entirely.
+ HIT: You move them but exhaust yourself. Choose: you reveal too much of your true feelings, or your outburst draws unwanted attention from beyond the room.
+ MISS: Your display curdles into hysteria. They back away in fear or disgust, and one calls for help or an orderly to restrain you.
+
+6) Queen's Decree (Narrative +CON)
+When you declare a rule that must be obeyed - "No one leaves," "We vote now," "This ends here" - roll+CON.
+ WIN: Your word becomes law for this moment. All present accept your decree without argument, and it holds until the scene's end.
+ HIT: They grumble but comply. Choose: one person openly resents you and plots against you later, or enforcing the decree costs you a personal favour owed to someone important.
+ MISS: Someone challenges your right to command and openly defies you, forcing the others to pick sides immediately in open argument.
+

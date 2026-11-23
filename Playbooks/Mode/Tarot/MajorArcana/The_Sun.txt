@@ -1,39 +1,38 @@
-[II] The Sun | Heart: 3
-Caster: Level II: Divine (Holy, Restoration)
-Signature: Looks(Striking) Background(Clerical) Drive(Devotion) Weapon(Martial) Armour(Light) Kit(Esoteric)
+[I] Tarot / The Sun | Heart: 2
+Signature: Looks(Striking) Background(Clerical) Drive(Devotion) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Esoteric)
 
-The blazing noon that makes it impossible for shadows to hide. Your light is generous and relentless - it exposes everything, which makes you both the most beloved and the most dangerous person in any room. You bring absolute clarity and infectious vitality, but your radiance burns indiscriminately: allies and enemies alike must endure what you illuminate.
+The blazing noon that makes it impossible for shadows to hide. Your presence is generous and relentless - it exposes everything, which makes you both the most beloved and the most dangerous person in any room. You bring absolute clarity and infectious vitality, but your scrutiny burns indiscriminately: allies and enemies alike must endure what you illuminate. In grounded play it reads as blinding candour, unshakeable morale, and ruthless exposure of secrets, while doubling as real solar or holy radiance when a magical milieu or class brings it to the table.
 
 1) Brilliant Smile (Social +CHA)
-When you greet someone with genuine warmth and openness, roll+CHA.
- WIN: Their guard drops completely; pick two: they trust you implicitly, reveal a truth they meant to keep, or are physically disarmed by your presence.
- HIT: They warm to you but stay cautious; pick one: they're suspicious of your warmth, reveal only a partial truth, or test you with a pointed question.
- MISS: They see through the smile; they turn cold and openly hostile toward you.
+When you meet someone with genuine warmth, candour, and openness, roll+CHA.
+ WIN: Their guard drops completely; choose 2: they trust you on sight, they let slip a truth they meant to keep, or they lower their weapons and stand down.
+ HIT: They warm to you but keep one eye open; choose 1: they wonder what angle you are playing, they share only half the truth, or they test your sincerity with a sharp question.
+ MISS: Your warmth feels blinding or artificial; they turn cold and openly hostile toward you.
 
 2) Unmasking the Dark (Narrative +INT)
-When you shine light on a hidden deception or corruption, roll+INT.
- WIN: The truth blazes into view; pick two: everyone present sees it clearly, the deceiver is exposed to all, or the corruption is cleansed from sight.
- HIT: Partial revelation; pick one: the deceiver denies it convincingly, only some believe what they've seen, or the corruption retreats but remains lurking.
- MISS: The darkness resists your light; you learn something unsettling about yourself instead of the truth you sought.
+When you drag a hidden lie, scheme, or rot into plain view, roll+INT.
+ WIN: The truth stands exposed in full daylight; choose 2: everyone in the room sees it beyond doubt, the deceiver is discredited on the spot, or the scheme collapses immediately.
+ HIT: A partial exposure; choose 1: the deceiver talks their way out of the worst of it, only half the room buys what you uncovered, or the rot goes underground instead of vanishing.
+ MISS: Your spotlight swings back on you; you uncover an ugly truth about yourself or your own side instead.
 
 3) Inevitable Dawn (Exploration +WIS)
-When you press forward with absolute certainty that the light will come, roll+WIS.
- WIN: Dawn arrives as promised; pick two: you find what was hidden, know exactly where to go next, or inspire others to keep going despite exhaustion.
- HIT: Dawn is delayed; pick one: you must wait in discomfort, the waiting costs you something precious, or dawn reveals something unwelcome.
- MISS: The darkness holds firm; you lose your way and take Harm 1 from exposure.
+When you push forward through grim, dark, or hopeless ground with unshakeable certainty that a break is coming, roll+WIS.
+ WIN: The breakthrough hits right on cue; choose 2: you spot what was hidden in the gloom, you find the clean route forward, or you rally exhausted companions to keep moving.
+ HIT: The break takes longer than planned; choose 1: you endure a miserable, draining wait, the delay costs you something valuable, or the clear light reveals an unwelcome threat.
+ MISS: The gloom refuses to break; you lose your bearings and take Harm 1 from exposure or sheer exhaustion.
 
 4) Burning Energy (Combat +CON)
-When you channel the sun's heat through your body as a weapon, roll+CON.
- WIN: Devastating radiance strikes true; pick two: the target takes Harm 2, the area is illuminated for all to see, or enemies within sight flee or freeze in terror.
- HIT: The energy connects but costs you; pick one: you take Harm 1 from the strain, the energy proves unstable and sputters out, or it affects nearby allies as well.
- MISS: The heat backfires on you; you take Harm 2 and your weapon is ruined by the overload.
+When you throw your full vitality, heat, and momentum into an all-out assault, roll+CON.
+ WIN: Your strike hits like a flash of noon heat; choose 2: the target takes Harm 2, the clash draws every eye and lights up the scene, or nearby foes freeze or break ranks.
+ HIT: The surge lands but leaves a mark; choose 1: you take Harm 1 from overexerting yourself, your momentum burns out fast, or your reckless sweep catches nearby allies too.
+ MISS: You burn yourself out; you take Harm 2 and your weapon or gear is wrecked in the clash.
 
 5) Infectious Joy (Thematic +CHA)
-When you share genuine happiness with those around you, choose one: allies become emboldened against their fears, enemies hesitate as joy disarms them, or allies gain the initiative in any conflict - but everyone present becomes momentarily vulnerable as they let their guards down in pleasure.
+When you share genuine, unguarded joy with those around you, choose 1: allies shake off fear and doubt, enemies hesitate as your sheer good cheer throws them off balance, or allies seize the initiative in the next clash - though everyone present drops their guard for a beat in the warmth of the moment.
 
 6) Solar Flare (Risk +STR)
-When you unleash a burst of light so intense it burns everything within reach, roll+STR.
- WIN: Total illumination; pick two: all shadows are destroyed, all illusions are shattered, or you are temporarily invulnerable to Harm for the rest of the scene.
- HIT: Light with cost; pick one: allies are blinded by the glare, the light exposes hidden dangers nearby, or you are weakened afterward and take Harm 1.
- MISS: The light spirals out of control; everyone within sight takes Harm 1, including you.
+When you erupt in an overwhelming burst of fury, glare, or physical force that leaves nowhere to hide, roll+STR.
+ WIN: Total exposure and dominance; choose 2: every hiding spot or cover in reach is blown wide open, every bluff or disguise in the scene shatters, or you shrug off incoming Harm through sheer unstoppable momentum for the rest of the scene.
+ HIT: Overwhelming force with fallout; choose 1: allies are dazzled or thrown off by the sudden outburst, the commotion draws hidden dangers straight to you, or the effort leaves you spent for Harm 1.
+ MISS: The outburst spirals out of control; everyone within reach takes Harm 1 in the chaos, including you.
 

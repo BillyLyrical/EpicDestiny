@@ -1,0 +1,39 @@
+[I] Commedia / Il Causidico | Heart: 2
+Signature: Looks(Polished, Striking) Background(Trade, Elite) Drive(Ambition, Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence, Subterfuge)
+
+Il Causidico is a slippery pettifogger and courtly fixer who blends silky flattery, secret knowledge, and weaponised legal technicalities to turn other people's ambitions into binding traps. He never gives a straight answer when a compliment, a hypothetical, or a stamped codicil will do, and he knows everyone's debts, affairs, and grudges well enough to convince two bitter enemies that he is each man's closest confidant while quietly arranging their mutual ruin.
+
+1) Silky Evasion (PERFORMANCE +CHA)
+When you dodge a direct accusation or demand with smooth flattery, courtly grace, and a non-answer, roll+CHA.
+ WIN: They feel charmed or flattered and drop the issue, granting you a Clue or safe passage.
+ HIT: They accept your deflection for now, but a sharp bystander notices your evasion and demands proof.
+ MISS: Your slippery phrasing sounds like a confession; your adversary presses their advantage and corners you publicly.
+
+2) Fine Print Ambush (NARRATIVE +INT)
+Once per scene, when a contract, dowry, truce, debt, or oath is invoked or disputed, roll+INT.
+ WIN: Spot or plant a binding loophole, seal defect, or clause that bends the deal to your advantage.
+ HIT: Uncover a usable Clue in the wording, but enforcing it triggers a bitter dispute with a powerful witness.
+ MISS: You misread the clause or drop the wrong paper; your own client's scheme backfires and implicates you.
+
+3) Two Enemies One Confidant (SOCIAL)
+Once per scene, you may whisper tailored assurances to two rival parties so each believes you are their secret ally. Both act boldly against the other, though neither will trust you alone once the collision begins.
+
+4) Weaponised Courtesy (THEMATIC)
+Whenever you turn an insult, secret, or legal technicality into a polite compliment before witnesses, choose 1:
+- Humiliate a rival with a smiling backhanded remark, but make a new enemy in the room.
+- Trade a juicy piece of gossip for a favour or Clue, but hand leverage over your own affairs to a gossip.
+- Smooth over a tense standoff with courtly poise, but surrender a personal token, scroll, or promised fee.
+
+5) Inkwell And Scabbard (COMBAT +STR)
+When you lash out in close quarters with a heavy inkstand, brass seal, or walking cane to break free, roll+STR.
+ WIN: Inflict Harm 2 and knock them off balance, seizing a document, key, or opening to slip away.
+ HIT: Inflict Harm 1 and create space, but spill ink over your finery or snap your cane.
+ MISS: They turn your strike against you; take Harm 2 as you are pinned down or disarmed in front of onlookers.
+
+6) Ante-Chamber Recovery (RECOVERY +CON)
+When you slip into a quiet ante-chamber, carriage, or side alley with spiced wine and smelling salts after a gruelling negotiation, roll+CON.
+- WIN: Recover Harm 2 and piece together a Clue about who is pulling the strings behind the scenes.
+- HIT: Recover Harm 1, but a creditor, suitor, or messenger corners you before you can catch your breath.
+- MISS: Rich wine and frayed nerves catch up with you; take Harm 1 and leave an incriminating note behind.
+
+

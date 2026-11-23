@@ -1,0 +1,39 @@
+[I] Commedia / Il Capocomico | Heart: 2
+Signature: Looks(Striking, Eccentric) Background(Trade, Outsider) Drive(Ambition, Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence, Subterfuge)
+
+Il Capocomico is an outrageously cruel, egomaniacal theatrical impresario who treats real life as his personal production, where everybody is an actor, every disaster is a cue, and every crowd must be bullied or dazzled into applause. He oscillates wildly between imperiously admiring his own genius and splenetically bewailing his misfortune to have such inept underlings, yet he fiercely guards his troupe's standing when rival patrons or magistrates threaten the show.
+
+1) Command The Stage (PERFORMANCE +CHA)
+When you seize the spotlight with a sweeping speech, dramatic entrance, or theatrical flourish to bend a crowd's mood, roll+CHA.
+ WIN: The audience hangs on your words; they cheer, yield space, or turn against an adversary you mock.
+ HIT: You hold their attention, but a heckler, rival, or constable demands a straight answer or an encore.
+ MISS: Your grand gesture lands flat or sparks a riot; the crowd turns hostile and you expose yourself to danger.
+
+2) Re-Write The Scene (NARRATIVE +INT)
+Once per scene, when a plan goes wrong or an ally botches an action, twist the mishap into intentional art; roll+INT.
+ WIN: Declare the blunder deliberate stagecraft; you gain a Clue from the confusion and force a stunned witness to play along.
+ HIT: Salvage the moment as slapstick or suspense, but you must improvise a dangerous stunt or cover for an ally's mistake.
+ MISS: You cannot spin your way out of the mess; a watchful foe spots the truth and gains concrete leverage over your company.
+
+3) Splenetic Tantrum (SOCIAL)
+Once per scene, you may fly into a roaring, foot-stamping tirade at an underling or bystander to force immediate compliance. They obey or cower at once, but they lose a treasured prop, item, or piece of dignity, and word of your cruelty spreads.
+
+4) Cue The Underlings (THEMATIC)
+Whenever you bark a stage cue at allies or bystanders during a crisis, choose 1:
+- Order a desperate distraction, but an ally takes Harm 1 from reckless exposure.
+- Demand a prop, disguise, or escape route on cue, but a player or NPC must abandon a useful item behind.
+- Push an ally into the spotlight to cover your retreat, but they draw the primary threat's attention.
+
+5) Cane And Curtain Rod (COMBAT +STR)
+When you lash out with a rolled prompt-book, stage prop, or heavy boot against someone ruining your scene, roll+STR.
+ WIN: Inflict Harm 2 and knock them back off balance, clearing a path or snatching an object from their grasp.
+ HIT: Inflict Harm 1 and drive them away, but your prop breaks or you lose your footing in the scuffle.
+ MISS: They wrest the prop away or strike back hard; take Harm 2 and lose control of the room.
+
+6) Curtain Call Recovery (RECOVERY +CON)
+When you slip behind the scenes after a gruelling performance or brawl to catch your breath with wine and smelling salts, roll+CON.
+ WIN: Recover Harm 2 and spot a hidden exit, eavesdropper, or Clue left behind in the wings.
+ HIT: Recover Harm 1, but an aggrieved actor, creditor, or suitor corners you before you can rest.
+ MISS: Your voice gives out or the drink hits too hard; take Harm 1 and lose your footing when trouble bursts in.
+
+

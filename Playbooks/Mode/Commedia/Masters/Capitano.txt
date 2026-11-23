@@ -1,0 +1,41 @@
+[I] Commedia / Il Capitano | Heart: 1
+Signature: Looks(Eccentric) Background(Military) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+Il Capitano is the braggart soldier who tells tales of slaying dragons while trembling at the sight of a rat. He wants everyone to see him as a heroic figure of importance, and he will boast, pose, and bluster his way into any situation - then flee dramatically when reality catches up. His lies create expectations he cannot meet, but his cowardice sometimes saves lives in unexpected ways.
+
+1) The Grand Boast (Social +CHA)
+When you make an extravagant claim about your prowess in battle, love, or heroism to impress or intimidate someone, roll+CHA.
+ WIN: They believe you completely. You gain a concrete advantage - they yield, offer something, or back down from their position.
+ HIT: They are impressed but suspicious. You get what you want, but they demand proof later or set a test for you to pass.
+ MISS: Your boast is exposed as empty talk. They mock you openly and take a concrete advantage over you - seizing an item, claiming your position, or revealing your fraud to others nearby.
+
+2) Coward's Retreat (Risk +DEX)
+When you flee from danger in a dramatic, over-the-top fashion that draws attention, roll+DEX.
+ WIN: You escape unscathed with style. Your retreat creates a concrete opening for allies - enemies are distracted, confused, or pursuing you instead of them.
+ HIT: You escape but leave something behind or create a new problem. Choose: abandon an item or ally to your pursuers, or draw the attention of someone more dangerous than what you fled.
+ MISS: Your retreat fails spectacularly. You trip, stumble into view, or trigger something - taking Harm 2 and becoming easier to catch than before.
+
+3) Blustering Threat (Social +STR)
+When you intimidate someone by standing tall, pointing your weapon, and declaring dire consequences in a booming voice, roll+STR.
+ WIN: They are cowed by your physical presence and bluster. They yield concretely - stepping aside, handing over what you want, or backing down from their threat.
+ HIT: Your threat works but at a cost. They comply while nursing resentment that will surface later, or they comply but warn someone else about you first.
+ MISS: Your bluster rings hollow. They laugh in your face and take a concrete aggressive action against you - striking first, calling for help, or publicly humiliating you.
+
+4) The Tall Tale (Narrative +INT)
+When you spin an elaborate, exaggerated story to manipulate a situation or convince people of something impossible, roll+INT.
+ WIN: Your tale captivates them completely. You gain concrete leverage - they act on your fiction as if it were true, giving you what you need.
+ HIT: They are entertained but not fully convinced. You get partial results and must either back up your story with action soon or risk exposure.
+ MISS: Someone in the audience knows better. They call out specific details of your tale as false, turning the group's attention to scrutinising you instead.
+
+5) Heroic Pose (Performance +DEX)
+When you strike a dramatic pose or make a grand gesture meant to inspire others or command everyone's attention at once, roll+DEX.
+ WIN: Your pose is awe-inspiring. Everyone present focuses on you and your cause - allies are rallied concretely and enemies hesitate.
+ HIT: You capture attention but it is mixed. Some are inspired while others see through the performance; you gain allies' focus but also draw unwanted scrutiny from a powerful observer.
+ MISS: Your pose spirals into absurdity. Instead of inspiring, you become the object of mockery - losing face concretely as people laugh rather than rally.
+
+6) Feigned Injury (Stealth +WIS)
+When you pretend to be injured or incapacitated to avoid danger or draw sympathy, roll+WIS.
+ WIN: Your ruse is convincing. They believe you are out of the fight and take concrete action based on that - leaving you alone, lowering their guard, or offering help you can exploit.
+ HIT: They believe you but remain cautious. You avoid immediate danger but they keep watching you closely, ready to react if you move.
+ MISS: Your performance is spotted as fake. They press their advantage against you concretely - attacking while you are "wounded", searching you thoroughly, or dragging you into the situation anyway.
+

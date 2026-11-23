@@ -1,39 +1,38 @@
-[II] The Magician | Heart: 2
-Caster: Level II: Arcane (Evocation, Transmutation)
+[I] Tarot / The Magician | Heart: 2
 Signature: Looks(Striking) Background(Academic) Drive(Ambition) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Esoteric)
 
-The Magician bridges spirit and matter through sheer force of will, turning raw potential into deliberate reality. You hold all four tools of creation - cup, sword, wand, coin - and know that every miracle demands its price. Your power lies not in what you can do but in your refusal to accept the world as given; where others see limits, you see materials waiting to be shaped. Yet each working costs something: a drop of blood, a memory, a piece of your future self. You walk between creation and destruction, always reaching for the next greater transformation while paying the accumulating debt.
+The Magician bridges intent and circumstance through sheer force of will, turning raw potential into deliberate reality. You hold all four tools of craft - cup, sword, wand, coin - and know that every breakthrough demands its price. Your edge lies not in what you can do but in your refusal to accept the world as given; where others see limits, you see materials waiting to be shaped. Yet each gambit costs something: a drop of blood, a memory, a piece of your future self.
 
 1) Sleight of Hand (Stealth +DEX)
 When you manipulate an object without anyone noticing, roll+DEX.
- WIN: The object is yours; choose 2: no one suspects you, you plant something else in its place, you learn its secret purpose.
- HIT: You take it but it is noticed; choose 1: the owner marks you, you only get part of what you wanted, the object activates when you touch it.
- MISS: You are caught mid-theft and must drop everything to escape.
+ WIN: The object is yours; choose 2: no one suspects you, you plant something else in its place, or you figure out how it works.
+ HIT: You take it but someone clocks the move; choose 1: the owner marks you, you only get part of what you wanted, or the item goes off or reacts when you touch it.
+ MISS: You are caught mid-move and must drop everything to get clear.
 
-2) Name the Element (Magic +INT)
-When you identify the dominant magical energy in a place or creature, roll+INT.
- WIN: You read the currents perfectly; choose 2: you know how to harness it, you know how to disrupt it, you sense who last channeled it.
- HIT: You get a partial reading; choose 1: the element resists you, the reading is contaminated, the energy reacts to your attention.
- MISS: The element lashes out at your intrusion, inflicting Harm 1.
+2) Name the Element (Investigation +INT)
+When you pinpoint the dominant force, motive, or pressure driving a person, place, or situation, roll+INT.
+ WIN: You read the currents cleanly; choose 2: you spot how to work it to your advantage, you see how to throw a spanner in it, or you catch who started it.
+ HIT: You get a partial read; choose 1: the situation pushes back against you, your read is muddied by noise, or the pressure shifts because you probed it.
+ MISS: Probing too hard blows back on you, dealing Harm 1.
 
 3) Focus the Will (Narrative)
-When you take a moment to center yourself before a decisive action, declare one aspect of the situation with absolute clarity. The GM must honour this declaration as fact for the duration of the scene. You can use this once per session.
+When you take a beat to steady yourself before a decisive move, state one concrete detail about the situation with total conviction. The GM treats that statement as settled fact for the scene. You can use this once per session.
 
 4) Binding Word (Social +CHA)
-When you speak with the weight of absolute authority, roll+CHA.
- WIN: They obey; choose 2: they do exactly as you command, they owe you for the compliance, they cannot tell anyone you forced them.
- HIT: They resist but bend; choose 1: they comply but resent it, they delay their obedience, they obey the letter but not the spirit.
- MISS: Your authority is challenged openly and you lose face before everyone present.
+When you speak with the weight of absolute certainty and command, roll+CHA.
+ WIN: They cave and obey; choose 2: they carry out your exact order, they owe you for backing down, or they keep quiet about being leaned on.
+ HIT: They push back but give ground; choose 1: they comply with bitter resentment, they stall or drag their feet, or they follow the letter of your words rather than the spirit.
+ MISS: Your authority gets called out in front of everyone and you lose face on the spot.
 
-5) As Above So Below (Magic +INT)
-When you mirror a natural event to produce a magical effect, roll+INT.
- WIN: The reflection is flawless; choose 2: the effect exceeds your intention, you leave no trace of magic, you understand the principle behind it.
- HIT: The effect works but is imperfect; choose 1: it is unstable, it draws attention from the other side, it costs more than expected.
- MISS: The mirror cracks and the effect rebounds on you, inflicting Harm 1.
-
+5) As Above So Below (Tactical +INT)
+When you mirror an existing pattern, habit, or event to force a matching outcome elsewhere, roll+INT.
+ WIN: The parallel lands cleanly; choose 2: the payoff goes further than you planned, you leave no trace tying it back to you, or you nail the underlying pattern behind it.
+ HIT: The parallel works but comes with a hitch; choose 1: the setup is shaky, it draws unwanted eyes from behind the scenes, or it costs more than you bargained for.
+ MISS: The pattern flips on you and rebounds, dealing Harm 1.
+ 
 6) The Quickening (Risk +CON)
-When you drain life force from a living thing to empower yourself, roll+CON.
- WIN: The power floods through you; choose 2: you gain a temporary ability, your next action succeeds automatically, the source is permanently weakened.
- HIT: You gain partial power; choose 1: the source fights back, the power is contaminated with memory, you cannot stop the drain.
- MISS: The stolen life turns on you and withers within you, inflicting Harm 2.
+When you feed off someone's panic, exhaustion, or momentum - or burn a vital resource to the bone to fuel your own push, roll+CON.
+ WIN: The surge hits you hard; choose 2: you pick up a temporary edge, your next move lands cleanly without a roll, or the source is left badly spent.
+ HIT: You grab part of the surge; choose 1: the source pushes back against you, the rush carries messy baggage or memory, or you cannot shut the tap off easily.
+ MISS: The siphon turns inward and drains you instead, dealing Harm 2.
 
