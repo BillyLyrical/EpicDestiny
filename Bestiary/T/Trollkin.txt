@@ -1,0 +1,42 @@
+NAME: Trollkin
+HEART: 4 (huge monster/champion)
+ARMOUR: Natural (thick rubbery hide and bony plates)
+TERRITORY: Swamps, fetid marshes, cursed wilderness, ruined forests
+TAGS: Regenerative, Terrifying, Brutal, Messy, Savage, Keen Smell
+
+ATTACKS:
+- Crushing Claw (Harm 3, close): Massive clawed hand slams down, crushing bone and armor. On a hit, the target is knocked prone or pushed back several yards.
+- Rend Bite (Harm 4, hand): Jaws clamp onto flesh, tearing out chunks. The wound bleeds heavily and is difficult to staunch without fire or acid cauterization.
+
+SPECIAL QUALITIES:
+- Regeneration: At the start of each turn, wounds knit shut and lost limbs regrow unless the troll has taken fire or acid damage since its last turn. This makes it nearly impossible to kill through attrition alone.
+- Keen Smell: Can track prey by scent through dense underbrush, darkness, or foul air. Detects fear-sweat and blood from great distances.
+- Foul Stench: Reeks of rot and decay. Creatures starting their turn adjacent to it must overcome nausea or be sickened, dropping items or stumbling.
+
+TACTICS:
+1) Charge recklessly into combat, relying on regeneration to outlast foes through sheer durability.
+2) Grapple weaker targets with crushing claws, pinning them while delivering rending bites.
+3) Retreat to shadowed cover when overwhelmed, healing its wounds before returning stronger.
+
+INSTINCTS:
+- To hunt and devour the living, especially warm-blooded prey that moves quickly.
+- To protect its territory from intruders who trespass into its swamp or ruin.
+- To retreat and regenerate when outmatched, only to return later with renewed hunger.
+
+DESCRIPTION:
+The trollkin is a hulking, gangly monstrosity standing nearly nine feet tall, with rubbery green skin stretched over massive bones. Its long arms end in hooked claws the size of scimitars, and its mouth bristles with jagged yellow teeth that drip saliva onto the ground. Eyes like dull coals glow with feral hunger, fixed on anything that breathes or bleeds. The creature moves with a loping, uneven gait, leaving deep prints in mud and soft earth. Its stench hits first - a wall of rotting meat, stagnant water, and old blood that makes the stomach turn. When it roars, the sound is not animal but something older: grinding stones and breaking wood mixed together. It does not think; it hungers, strikes, and heals.
+
+VARIANTS:
+
+1) Limestone Troll - This ancient troll's skin has begun to calcify over centuries of exposure to mineral-rich waters. In moonlight or bright daylight, its hide hardens into stone-like plates that turn aside blades and arrows as if they were twigs. It moves slower than ordinary trolls but can shrug off attacks that would cripple lesser creatures. Fire remains effective against it, cracking the stony shell and exposing soft flesh beneath.
+
+2) Gilded Courtier Troll - A grotesque parody of nobility, this troll wears tattered finery scavenged from fallen travelers: silk ribbons around its neck, a rusted crown atop its bald head, and rings on each claw-finger. It moves with unsettling grace for such a massive creature, sidestepping attacks and striking at precise weak points - the gap between mail links, the soft underarm, the eye socket. Its harm is greater against armored foes because it knows exactly where to bite.
+
+3) Rune-blooded Troll - Born from the frozen wastes where old gods once walked, this troll bears glowing runes carved into its flesh that pulse with dark magic. When it wounds a victim, the cut fills not with blood but with black ink-like substance that spreads through veins and muscles. The cursed wound continues to fester and grow unless the rune is scraped out or burned away; victims feel their strength drain as the mark consumes them from within.
+
+4) Carrion Devourer Troll - This troll thrives on battlefield refuse and mass graves, its body a patchwork of scars where it has eaten itself to survive famines. It can consume any organic matter mid-fight - fallen soldiers, rotting vegetation, even its own shed skin - to knit wounds shut instantly. A carrion devourer grows stronger the more death surrounds it; in a field littered with corpses, it becomes nearly unstoppable as it feeds and heals simultaneously.
+
+5) Chain-wrought Penitent Troll - Bent under the weight of iron chains wrapped around its limbs and torso, this troll drags itself forward with mournful wails. The chains end in thorn-tipped hooks that lash out to bind victims, pinning them against walls or trees while the troll approaches for a killing bite. It targets those who carry guilt - murderers, oath-breakers, liars - sensing their spiritual weight like a predator smells blood. The more sinful its prey, the harder it strikes.
+
+6) Patchwork Chimera Troll - This troll's body never settles; flesh and bone rearrange themselves constantly as if caught in perpetual metamorphosis. One moment it has six arms ending in different weapons - claws, blades, hooks. The next, acidic blood bubbles from pores all over its skin, burning anything nearby. Extra eyes open along its spine to watch for ambushes; tentacles sprout from its mouth to snatch fleeing prey. No two encounters with a patchwork chimera troll are alike because the creature itself is never the same twice.
+

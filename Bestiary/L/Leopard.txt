@@ -1,0 +1,41 @@
+NAME: Leopard
+HEART: 3 (large beast)
+ARMOUR: Natural (dense muscle and spotted coat provide cover rather than plating)
+TERRITORY: Jungles, savannas, mountains, forest edges, rocky outcrops
+TAGS: Solitary, Stealthy, Agile, Ambush Predator, Close
+
+ATTACKS:
+- Claw Swipe (Harm 2, close, slashing): Rakes across flesh with curved claws, opening deep grooves that bleed freely.
+- Bite (Harm 3, hand, piercing): Clamps jaws around throat or skull, crushing windpipe and bone in a single savage snap.
+
+SPECIAL QUALITIES:
+- Ambush Hunter: When striking from stealth, the leopard deals Harm 3 regardless of attack type and pins its target to the ground, forcing them to struggle free before acting again.
+- Tree-Hauler: Can drag prey or corpses up into trees with effortless strength, securing kills out of reach of scavengers and rival predators.
+- Camouflage: Nearly invisible when motionless in dappled light or tall grass; enemies must notice subtle signs like a flicking tail or fixed golden eyes to spot it before it strikes.
+
+TACTICS:
+1) Stalk from downwind through cover, then explode into motion for a surprise pounce on the weakest target.
+2) Retreat with kills into trees or rocky crevices to avoid confrontation and feed in safety.
+3) If wounded or outnumbered, feign death or vanish into foliage rather than fight to the death.
+
+INSTINCTS:
+- To hunt unseen and strike without warning.
+- To secure kills from scavengers and defend its territory fiercely when challenged.
+
+DESCRIPTION:
+Muscle coiled beneath spotted fur, eyes like molten gold in the dusk—the leopard is patience made flesh. It moves through the underbrush with silent grace, a ghost of the wild that leaves only snapped twigs and missing livestock as proof of its passage. When it hunts, it does not roar or announce itself; it simply appears, strikes with explosive speed, and vanishes before the blood is dry. A cornered leopard or one protecting its kill becomes a terrifying foe, its quiet elegance replaced by primal ferocity that has toppled hunters twice its size.
+
+VARIANTS:
+
+1) Spotty McPounce - A wide-eyed, grinning leopard with exaggerated paws and a jaunty leaf hat, this cartoonish predator lives in a candy-colored jungle where it breaks into jazz scat when excited. Its Slapstick Ambush deals Harm 2 but comically flattens the target, who loses their next action while unfurling; on a particularly lucky strike, it follows up with a cheerful musical number that charms all nearby creatures.
+
+2) Sher-E-Dil - A regal, jewel-collared leopard whose fur shimmers with saffron and emerald highlights, moving to the rhythm of unseen tabla drums. This Bollywood-inspired beast only hunts those who break oaths or harm lovers, appearing during monsoons to leap between palace balconies in slow motion. Its Drama of Destiny allows it to reroll a failed attack once per scene if it serves a greater romantic or karmic purpose, and defeated foes are left alive but humiliated in verse.
+
+3) Shadow of Amber - This Roger Zelazny-inspired leopard walks the thin places between worlds, its eyes holding galaxies and its pelt shifting between shadow and flame. It speaks in riddles laced with melancholy and offers cryptic bargains to lost travelers. Its Walk the Pattern ability lets it teleport short distances through reflections or shadows, striking from unexpected angles without warning; it deals Harm 3 and has Heart 4 due to its supernatural endurance.
+
+4) The Black Leopard of Moonlight Manor - A cursed nobleman transformed by a gypsy's wrath, this old horror movie leopard stalks fog-draped English moors in a tattered smoking jacket, leaving monogrammed cufflinks beside its kills. It only strikes during full moons and is immune to harm from non-silvered weapons; if reduced to 0 Heart, it reverts to unconscious human form and begs for mercy in a posh accent.
+
+5) Ocelotl's Wrath - Not truly a leopard but a jaguar-puma hybrid sacred to Tezcatlipoca, this Aztec-themed beast is ink-black with star-flecked fur and obsidian claws that gleam like night itself. It serves as a divine executioner hunting warriors who broke ritual vows or failed their gods. Its Mirror of Smoke attack deals Harm 4 and forces the victim to sacrifice 1 point of maximum Heart permanently or suffer haunting visions that impose -1 on all actions until atonement is made.
+
+6) Rot-Spotted Stalker - A mangy, pus-weeping leopard from a cruel Mork Borg-inspired wasteland, this feral prophet of the dying world consumes hope rather than flesh, leaving hollowed-out corpses that whisper blasphemies. Its Blighted Pounce deals Harm 3 and causes the victim to lose 1 point of a random attribute permanently; the leopard heals 1 Heart for every point of despair it inflicts, growing stronger as its prey's spirit breaks.
+

@@ -1,0 +1,41 @@
+NAME: Harpy
+HEART: 2 (small predatory bird-woman; can be felled by a few solid blows)
+ARMOUR: None (feathers and skin offer no real protection)
+TERRITORY: Coastal cliffs, rocky islands, ruined temples overlooking the sea
+TAGS: Flying, Cunning, Seductive, Terrifying, Pack Hunter
+
+ATTACKS:
+- Talons (Harm 2, close, messy): The harpy's sharp claws rake through flesh, leaving deep bleeding wounds that weep and sting.
+- Swooping Strike (Harm 3, reach, flying): Diving from above with full weight and momentum, the harpy strikes before pulling up at the last moment.
+
+SPECIAL QUALITIES:
+- Flight: Harpies fly nimbly between cliffs and ruins, hard to pin down or escape. They can hover briefly to survey prey below.
+- Siren's Call: The harpy's haunting voice enchants those who hear it, compelling them to move toward her against their better judgment. Those caught in the melody must resist with willpower or be drawn into danger, often off cliffs or into traps.
+
+TACTICS:
+1) Use song to lure victims into traps or off cliffs before attacking physically.
+2) Attack from above using mobility to stay out of reach of weapons and spells.
+3) Retreat if outmatched, returning later with reinforcements from the nest.
+
+INSTINCTS:
+- To lure and ensnare the unwary with beauty and song.
+- To protect their nests and territory fiercely against intruders.
+- To revel in the suffering of those they catch, prolonging torment when possible.
+
+DESCRIPTION:
+Harpies are grotesque creatures with bird bodies and women's faces, their ragged wings stained dark from years of scavenging high above the world. Their talons are perpetually sharp and bloodied, honed on the bones of sailors and travelers who heard their song and followed. Despite their foul appearance, harpies possess hauntingly beautiful voices that can ensnare even the most resolute mind. They nest in high, inaccessible places where they watch and wait for prey to wander into their clutches, cruel and sadistic in their predation.
+
+VARIANTS:
+
+1) Tempest Harpy - Feathers crackle with static electricity and its voice carries the rumble of distant thunder. When it screeches, lightning arcs between nearby metal objects and those caught in the blast take Harm 2 from electrical discharge. Heart 3 (hardier due to storm magic). Often found on isolated sea stacks where storms gather.
+
+2) Bloodfeather Harpy - Its feathers are permanently stained crimson and it hunts with frenzied aggression, often diving straight at prey without using song first. Attacks deal Harm 3 instead of 2, and when it scores a hit the victim bleeds heavily until tended. More reckless in combat but equally deadly.
+
+3) Chorus Harpy - This harpy's song is so potent it can ensnare multiple listeners simultaneously, even those with strong wills. Its Siren's Call affects everyone within earshot rather than just the nearest target, and victims must resist twice to break free. Prefers hunting in groups where their combined voices create an irresistible melody that draws entire ships onto rocks.
+
+4) Rotwing Harpy - Matted feathers drip with filth and its breath carries the stench of decay. When it attacks, wounds fester and become infected; victims who don't receive treatment within a day find themselves weakened and feverish. Its territory is marked by piles of rotting bones and the smell hangs heavy in the air around its nest.
+
+5) Dusk Harpy - Feathers as black as midnight allow it to blend into shadows, making it nearly invisible at dawn or dusk. It strikes from concealment with a surprise attack dealing Harm 3, then melts back into darkness before prey can respond. Hunts primarily during twilight hours when its camouflage is most effective against the dimming light.
+
+6) Steel Talon Harpy - Its talons are naturally metallic and incredibly hard, capable of piercing armor that would stop ordinary claws. Attacks bypass Light armour entirely and deal Harm 3 against Medium or heavier protection. These harpies are patient hunters that wait for well-armed prey before making their move, often targeting knights and soldiers rather than common travelers.
+

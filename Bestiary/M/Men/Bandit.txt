@@ -1,0 +1,39 @@
+NAME: Bandit
+HEART: 2 (standard human)
+ARMOUR: Light (leather armor, padded jerkin)
+TERRITORY: Roads, forests, abandoned buildings, outskirts of towns
+TAGS: Opportunistic, Ruthless, Cunning, Pack Hunter, Quick
+
+ATTACKS:
+- Shortsword Strike (Harm 2, close, Quick): A fast thrust or slash aimed at the throat, ribs, or legs. The bandit fights dirty and fast, looking for openings rather than trading blows.
+
+SPECIAL QUALITIES:
+- Dirty Fighter: When attacking a distracted, surprised, or unaware foe, the strike deals Harm 3 instead of Harm 2. Bandits exploit hesitation and poor positioning instinctively.
+
+TACTICS:
+1) Ambush travelers or isolated targets from cover, striking before they can form a defense.
+2) Use numbers and dirty tricks to gain the upper hand, surrounding victims and attacking from multiple angles.
+3) Flee if the fight turns against them, abandoning wounded comrades without hesitation.
+
+INSTINCTS:
+- To plunder and steal whatever valuables are within reach
+- To avoid fair fights at all costs, preferring ambush over open combat
+- To survive at any cost, even if it means betraying allies or leaving others behind
+
+DESCRIPTION:
+A rough, hardened figure with a scarf pulled over their face and a glint of greed in their eyes. The bandit is an opportunistic predator, preying on the weak and unwary along trade routes and forest paths. Quick with a blade and quicker to run when the odds shift, they rely on ambushes, intimidation, and underhanded tactics rather than martial skill. Often working in small gangs of three to six, they coordinate through hand signals and shouted commands, their loyalty lasting only as long as the gold flows. Their camps are squalid but functional, filled with stolen goods, half-eaten food, and the constant tension of men who would kill each other for a better cut.
+
+VARIANTS:
+
+1) Blackthorn Poachers - Skilled hunters turned outlaw, they wear cloaks of leaves and animal pelts that blend them into woodland surroundings. They use bows and traps to ambush travelers in dense forests, setting elaborate snares and pit traps along game trails. Their arrows are coated with a paralyzing poison derived from forest fungi, causing victims to freeze in place rather than die outright - making capture easier. HEART 2, ARMOUR None (rely on stealth), ATTACKS: Poison Arrow (Harm 1, far, Paralyzing) and Snare Trap (Harm 1, close, Restraining). They fight from cover and never engage in open combat unless absolutely necessary.
+
+2) River Rats - A gang of waterway bandits who attack from small flat-bottomed boats along major trade rivers. Using hooks, nets, and grappling irons, they drag victims into the water where they are at a disadvantage. Expert swimmers who can hold their breath for extended periods, they are deadly in aquatic combat and often drown their prey rather than cut them down. HEART 2, ARMOUR Light (oil-treated leather), ATTACKS: Hook Swing (Harm 2, close, Pulling) and Drowning Grapple (Harm 1 ongoing, hand). They prefer to attack caravans crossing bridges or boats moored at night.
+
+3) Battlefield Deserters - Former soldiers who fled the battlefield and now prey on travelers with military precision. Wearing tattered uniforms and carrying mismatched but well-maintained weapons, they fight in coordinated formations even when outnumbering their victims by only a few. They use shield walls, feigned retreats, and disciplined volleys of arrows before closing for melee. HEART 3 (trained veterans), ARMOUR Medium (dented mail and wooden shields), ATTACKS: Shield Bash (Harm 2, close, Knockback) and Spear Thrust (Harm 3, reach). They are more dangerous in groups than any other bandit type due to their tactical coordination.
+
+4) Cinderbrand Arsonists - A gang of fire-worshipping bandits who burn villages, caravans, and waystations to the ground as a form of religious expression. Carrying torches, flasks of oil, and bundles of dry kindling, they create walls of flame to trap their victims before cutting them down in the smoke-filled chaos. Immune to fear effects and gaining confidence when near flames, they are fanatical and unpredictable. HEART 2, ARMOUR None (wear loose cotton robes), ATTACKS: Oil Flask Throw (Harm 3, near, Igniting) and Torch Swing (Harm 1, close). Their attacks often create ongoing fire hazards that spread if not extinguished.
+
+5) Hollow Men - Bandits who wear eerie, featureless wooden masks carved to resemble blank faces with no eyes or mouths. Operating exclusively at night, they strike silently from the darkness and vanish as quickly as they appear. Their masks make them unsettlingly hard to read emotionally and seem to dampen sound around them. They move in perfect unison, never speaking aloud but communicating through subtle gestures. HEART 2, ARMOUR Light (stiff canvas coats), ATTACKS: Silent Dagger Thrust (Harm 3, hand, Sneak). Their presence alone causes unease and hesitation in victims, often freezing people in place long enough for the attack to land.
+
+6) Chain Gang Marauders - Escaped prisoners still wearing their iron leg chains, which they have learned to use as brutal weapons. Desperate and violent, they fight with reckless abandon that makes them dangerous despite their lack of training. Their chains can entangle opponents' limbs or disarm them mid-swing, and the constant clanking sound they make serves as both warning and intimidation. Resistant to pain and non-lethal damage due to years of hardship, they keep fighting long after most would fall. HEART 3 (hardened by suffering), ARMOUR None (worn prison clothes), ATTACKS: Chain Swing (Harm 2, close, Entangling) and Shackle Strike (Harm 1, hand). They are particularly effective at disarming opponents and preventing escape.
+

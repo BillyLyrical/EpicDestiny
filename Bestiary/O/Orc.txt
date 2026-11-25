@@ -1,0 +1,40 @@
+NAME: Orc
+HEART: 3 (hulking brute)
+ARMOUR: Light (scavenged mail, hides, or bolted plates)
+TERRITORY: Ruined fortresses, war camps, underground lairs
+TAGS: Gruesome, Organized, Savage, close
+
+ATTACKS:
+- Crude Sword, Axe or Spear (Harm 2, close, messy): A heavy, notched blade or shaft driven home with brute muscle, leaving ragged wounds and broken gear.
+
+SPECIAL QUALITIES:
+- Pack Tactics: Orcs fight in tight packs and pile onto targets together; when attacking alongside an ally, they gain stronger leverage, force harder choices on a HIT, and step Harm up by 1 on a clean hit.
+- Warband Grit: When led by a strong chief or fighting in familiar ground, orcs hold formation and press an advantage rather than breaking easily.
+
+TACTICS:
+1. Surround and overwhelm weaker foes using pack numbers.
+2. Use brute strength to smash through shields, barricades, or defences.
+3. Retreat to regroup if outnumbered, or set ambushes in familiar terrain.
+
+INSTINCTS:
+- To dominate and conquer
+- To pillage and destroy
+- To prove strength through violence
+
+DESCRIPTION:
+A hulking brute with jagged tusks and bloodshot eyes, clad in scavenged armour and wielding a notched scimitar, axe, or spear. Orcs move in packs, their guttural war cries echoing across battlefields and camps as they carve a path of ruin.
+
+VARIANTS:
+
+1. Wood Orc - Bark-mottled skin, vine-tangled hair, and stone-and-wood axes mark these forest guardians whose breath smells of rot and damp earth. Blending seamlessly into timber and brush, they can vanish from sight in woods and strike from ambush before prey spots them.
+
+2. Frostblood Marauder - Pale-skinned raiders scarred by frostbite and wrapped in fur-lined gear, striking coastal settlements from longships. Their weapons carry a numbing chill, and they shrug off freezing cold and biting winds without slowing down.
+
+3. Bogrot Berserker - Caked in swamp muck, algae, and festering sores, these ambushers rise out of mires with rusted blades and snapping jaws. Their foul bite spreads a feverish rot that clouds minds and saps strength over time.
+
+4. Ironjaw Reaver - Filing their teeth and bolting iron plates onto their jaws turns close-quarters brawls into bone-crushing mauls. Their iron jaws can crunch weapons or armour in a clinch, and they laugh off fear and intimidation.
+
+5. Huskarl Warchief - Draped in trophy armour taken from fallen foes, this ruthless warband commander drives ranks forward with equal parts menace and authority (Heart 4). Nearby orcs fight with stiffer nerve and steadier push, while any who show weakness risk swift, bloody punishment.
+
+6. Cursed Wightborn - Raised by dark rituals with rotting flesh and stubborn sinew, these tireless shock troops serve warlords without flinching. Immune to poison and rot, they still decay slowly unless they feed on fresh flesh to hold themselves together.
+

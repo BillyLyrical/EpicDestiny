@@ -1,0 +1,42 @@
+NAME: Vampire
+HEART: 4 (supernatural endurance, centuries of existence)
+ARMOUR: Ward (supernatural resilience; sunlight, holy water, and wooden stakes bypass it)
+TERRITORY: Ancient castles, forgotten crypts, shadowy cities
+TAGS: Undead, Cunning, Predatory, Terrifying, Intelligent, Hoarder
+
+ATTACKS:
+- Clawed Grasp (Harm 3, hand, Messy): Raking claws tear at flesh, leaving deep wounds that bleed freely.
+- Life-Draining Bite (Harm 4, hand, Piercing, Ongoing): Sinks fangs into the victim's neck; the wound continues to drain vitality even after the vampire releases its prey.
+
+SPECIAL QUALITIES:
+- Blood Drinker: When the vampire bites a target, it drinks deeply and is restored by the fresh blood.
+- Regeneration: The vampire knits itself back together over time unless struck by sunlight, holy water, or a wooden stake.
+- Charm Gaze: Locks eyes with a target; if they cannot look away, their will bends to the vampire's desires for a short while.
+
+TACTICS:
+1) Use Charm Gaze to turn enemies against each other or create distractions.
+2) Target isolated prey with Life-Draining Bite, using Blood Drinker to sustain itself.
+3) Retreat into darkness or mist if seriously wounded, relying on Regeneration to recover.
+
+INSTINCTS:
+- To feed on the blood of the living.
+- To manipulate and control others.
+- To protect its lair and hoard of treasures.
+
+DESCRIPTION:
+The vampire is a creature of the night, its pale skin stretched taut over a gaunt frame and its eyes glowing with a predatory hunger. It moves with an unnatural grace, its voice a silken whisper that can charm or terrify. The vampire is not just a monster; it is a symbol of the seductive and corrupting power of immortality, a predator that preys on the living to sustain its cursed existence.
+
+VARIANTS:
+
+1) Nosferatu - A grotesque, rat-like horror with twisted features and hunched posture, dwelling in sewers and forgotten catacombs. Its bite carries a wasting plague; victims grow weaker day by day unless cured, their flesh turning grey and cold as the disease takes root. Heart 3, Ward armour.
+
+2) Vampire Lord - A regal, commanding figure whose mere presence exudes authority over lesser vampires and mortal thralls alike. Those who stand near it feel an overwhelming dread that makes them want to flee or kneel; only iron will keeps them standing. Heart 5, Heavy Ward armour.
+
+3) Shadow Stalker - A master of stealth whose form blends seamlessly with darkness, found in shadowy cities and dense forests. It steps from one shadow to another, appearing and vanishing at will, making it nearly impossible to pin down or escape from. Heart 3, Light armour.
+
+4) Blood Maiden - A seductive beauty who moves through high society, preying on the wealthy and powerful with her enchanting smile. Her gaze can ensnare several minds at once, binding them as loyal thralls who will defend her to the death without question. Heart 2, None armour.
+
+5) Feral Vampire - A savage, bestial creature whose humanity has long since been consumed by hunger. When it bites, it feeds with frantic intensity, dealing greater harm and drinking deeper than any other vampire, leaving its victims half-eaten husks. Heart 4, Natural armour.
+
+6) Ancient Vampire - Centuries old and withered, yet possessing immense power over dark forces. It can summon swarms of bats to obscure vision, shroud itself in mist to escape injury, or twist the very air around it into choking tendrils that strangle its foes. Heart 5, Ward armour.
+

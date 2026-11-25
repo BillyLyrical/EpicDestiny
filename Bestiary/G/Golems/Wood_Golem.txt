@@ -1,0 +1,40 @@
+NAME: Wood Golem
+HEART: 4 (large construct)
+ARMOUR: Natural (hardened wood, resists slashing and piercing)
+TERRITORY: Ancient forests, enchanted groves, abandoned workshops
+TAGS: Construct, Unnatural, Guardian, Slow but Deliberate, Close
+
+ATTACKS:
+- Splintered Strike (Harm 3, close, messy): Swings massive wooden limbs that crack and splinter on impact, sending shards flying.
+- Rooted Slam (Harm 2, close, forceful): Plants itself firmly and slams down with crushing weight, shaking the ground beneath its foes.
+
+SPECIAL QUALITIES:
+- Fire Burns Deeply: Flames sear into its wood, bypassing its natural armor and causing it to smolder, crack, and weaken over time.
+- Immune to Decay: Poison and disease pass through it without effect; it does not rot, age, or tire.
+
+TACTICS:
+1) Uses its size and strength to overpower foes in close combat, favoring direct confrontation.
+2) Roots itself to the ground when threatened by ranged attacks or attempts to push it back.
+3) Grapples and crushes enemies with its massive wooden limbs, holding them until they break.
+
+INSTINCTS:
+- To protect sacred places from intruders who would desecrate them.
+- To obey its creator's commands without question, even long after the creator has passed.
+
+DESCRIPTION:
+A towering figure of polished wood and gnarled roots, carved with intricate runes that glow faintly green in the dim light. Its movements are slow but deliberate, like an ancient tree swaying in the wind. The air around it smells of sap and earth, and when it speaks, its voice creaks like bending branches under weight. It stands as a silent sentinel, patient and unyielding, waiting for those who would disturb what it guards.
+
+VARIANTS:
+
+1) Runic Sentinel - This wood golem is carved from dark mahogany and bound with silver chains, its surface covered in glowing esoteric runes that pulse with arcane energy. It hums with a low resonant tone as if channeling ancient power. When threatened, the runes flare brightly and release a burst of magical force (Harm 2 to all within close range) that bypasses armor entirely. Its silver chains can also snare and restrain foes who get too close.
+
+2) Golempati - Shaped like a massive humanoid with the head of a buffalo, this teakwood golem is adorned with intricate carvings of flowers and vines. Its red-glowing eyes track prey as it breathes out incense-scented smoke. When it spots a group of enemies, it charges forward in a stampede (Harm 3 to all in its path), scattering foes like dry leaves before turning on the survivors with its great wooden horns.
+
+3) Hollow Prince - Carved from pale birchwood into the shape of a regal prince wearing a crown of twisted thorns, this golem moves with jerky puppet-like grace. Its face is a frozen lifeless mask that never changes expression. It lures victims closer by appearing wounded or vulnerable, then embraces them (Harm 2 plus ongoing harm as thorns pierce flesh), holding on until they bleed out or are rescued.
+
+4) Patchwork Scarecrow - A lanky figure made of mismatched wood and burlap held together with rusty nails and twine, this golem has a sack head stuffed with straw and eyes that gleam with cunning despite its awkward shuffling gait. When surrounded, it attacks wildly in all directions (Harm 2 to all adjacent foes), its flailing limbs creating a storm of strikes that overwhelm groups who underestimate its ferocity.
+
+5) Blightwood Golem - Twisted and corrupted, this golem is made of blighted wood covered in oozing sores and sprouting mushrooms. Its sickly green eyes glow with malevolent intelligence as it reeks of decay. Every attack it lands spreads rot (Harm 2 plus ongoing harm as flesh blackens and dies), and over time the fungal growths on its body release toxic spores that choke and weaken anyone nearby who breathes them in.
+
+6) Verdant Knight - A noble knightly figure made of polished oak and adorned with living ivy and flowers, this golem carries a massive leaf as a shield and a sharpened branch as a sword. Its voice is deep and resonant like the creaking of an ancient tree. When struck, it raises its leaf-shield at just the right moment to deflect the blow entirely (blocks one attack per round), then strikes back with precision targeting weak points in armor or formation.
+

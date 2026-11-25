@@ -1,0 +1,41 @@
+NAME: Straw Golem
+HEART: 2 (small construct, easily damaged but persistent)
+ARMOUR: Light (woven straw and twine, offers minimal protection)
+TERRITORY: Farmlands, abandoned barns, cursed fields, haystacks
+TAGS: Construct, Unnatural, Flammable, Terrifying, Messy, Stealthy
+
+ATTACKS:
+- Rustling Grasp (Harm 2, close): The golem lunges with stiff straw arms, grabbing and crushing. Its grip is dry and relentless, dragging victims toward piles of loose straw where they can be smothered.
+- Choking Straw Cloud (Harm 1, near, bypasses armour): It shakes itself apart momentarily, releasing a dense cloud of choking chaff that fills lungs and eyes. The particulate works its way into wounds and crevices regardless of protection.
+
+SPECIAL QUALITIES:
+- No Mind: Immune to charm, fear, illusion, or any attempt to influence it mentally. It operates on simple programmed drives.
+- Highly Flammable: Fire is devastating to it. A single torch or spark can ignite the entire body, causing rapid destruction and panic as it stumbles about burning.
+
+TACTICS:
+1) Ambush from within haystacks or straw piles, waiting until prey is close before erupting into motion.
+2) Deploy Choking Straw Cloud to disorient multiple foes, then press in with Rustling Grasp attacks on the impaired.
+3) Drag grappled victims deeper into straw-filled areas where escape becomes harder and suffocation risk grows.
+
+INSTINCTS:
+- Protect its territory from intruders who might disturb it or steal what it guards.
+- Harvest life force to sustain itself and send energy back to its creator.
+- Mimic human behavior enough to lure victims closer before revealing its true nature.
+
+DESCRIPTION:
+A shambling figure of straw and twine, bound together with ancient knotted rope that has frayed over decades of use. Its hollow eyes glow faintly with sickly yellow light, like embers dying in a cold hearth. Movements are jerky and mechanical, like a marionette controlled by an unseen hand pulling strings from below ground. It smells of dry rot, old earth, and the particular mustiness of things left too long in damp storage. As it moves, it produces rustling whispers that sound almost like words but never quite form them. The straw is matted with age, some strands broken and protruding like brittle hair.
+
+VARIANTS:
+
+1) Leshy's Straw Servant - Infused with the spirit of a forest entity, this golem incorporates moss, twigs, dried mushrooms, and gnarled branch antlers into its woven body. It moves silently through woods, eyes glowing like banked embers. When it grabs a foe, roots burst from the ground to entangle them, holding fast while the golem works. It lures travelers with whispers mimicking loved ones calling from deeper in the forest, then retreats into the trees if outmatched, returning later when prey is tired and alone. Heart 3 due to spirit infusion.
+
+2) Scarecrow's Revenge - Once a humble field scarecrow cursed by a scorned witch, this golem wears a grotesque painted smile mask and patched colorful rags. It carries a rusty scythe that drips dark ichor. Anyone struck by the scythe begins to wither visibly, their strength draining as if aging rapidly under harsh sun. It waits motionless in fields for hours, luring the curious closer with its stillness, then laughs maniacally when it strikes. The laughter unnerves even hardened fighters.
+
+3) The Straw Widow - Shaped like a voluptuous woman wrapped in a tattered wedding dress, this golem has a cracked porcelain mask face stained with tear-like marks. It hums a haunting lullaby as it moves, the voice both soothing and deeply unsettling. Anyone who hears the song fully must resist falling into a deep sleep; those who fail drift off standing or sitting, vulnerable to its long straw-stuffed arms that strangle with gentle but inexorable pressure. It feigns vulnerability to gain sympathy before attacking.
+
+4) Wicker Watcher - A towering figure of woven wicker and straw adorned with pagan symbols and animal bones, this golem has a glowing ember in its hollow chest and eyes burning with ancient malevolent intelligence. It can ignite itself deliberately, becoming a walking fire that deals severe harm to all nearby as it charges through enemies. It sacrifices captured foes in fiery rituals, using its size to intimidate and crush. When threatened, it may burn itself to create a wall of flame forcing retreat. Heart 4 due to massive size.
+
+5) Straw Slasher - A hulking patchwork monstrosity stitched together with burlap and barbed wire, this golem has crude rusty blades for hands and a burlap sack face with a blood-drawn smile. Its blade attacks cut deep and cause bleeding that is hard to stop due to the barbed wire embedded in its strikes. It stalks prey slowly, building tension before striking without warning. Even when apparently destroyed, it tends to reassemble itself over time from remaining parts, making it seem immortal to those who encounter it repeatedly. Harm 3 from blade attacks.
+
+6) The Straw Child - Small and childlike, made of straw and old stained clothing with a blank featureless mask face, this golem carries a tattered doll and whispers in a child's voice begging for help or companionship. Anyone who touches it must resist being overcome with guilt that paralyzes their ability to attack it; the guilt feels genuine and crushing. It pretends to be lost to gain sympathy, uses its doll as distraction or weapon, and exploits emotional vulnerabilities rather than fighting physically. Heart 1 due to small size but psychologically potent.
+

@@ -1,0 +1,41 @@
+NAME: Clockwork Duelist
+HEART: 3 (man-sized construct with durable brass and steel frame)
+ARMOUR: Medium (polished brass and steel plating)
+TERRITORY: Abandoned workshops, clockwork cities, opulent ballrooms, forgotten dueling halls
+TAGS: Mechanical, Precise, Relentless, Elegant, Construct, Intelligent
+
+ATTACKS:
+- Rapier Thrust (Harm 3, hand): A calculated thrust with its jeweled rapier that seeks gaps in armor and flesh alike.
+- Flourish and Feint (Harm 2, hand): A dazzling display of blade work designed to disorient before striking.
+
+SPECIAL QUALITIES:
+- Perfect Timing: The duelist's mechanisms sync to the flow of combat; it almost always moves first unless caught completely off guard.
+- Self-Winding Mechanism: When brought down, the duelist can wind itself back up once per encounter, rising again with renewed purpose before its gears finally seize.
+
+TACTICS:
+1) Open with a dazzling flourish to disorient opponents and establish dominance.
+2) Follow with precise, calculated rapier strikes aimed at vital points.
+3) Retreat to reassess the battlefield when pressed, seeking better positioning for the next exchange.
+
+INSTINCTS:
+- Defend its creator's legacy against all intruders.
+- Uphold the code of honor in every engagement.
+- Eliminate threats with ruthless mechanical efficiency.
+
+DESCRIPTION:
+The Clockwork Duelist stands as a masterpiece of forgotten engineering, its polished brass body adorned with intricate engravings and jeweled accents that catch the light with each calculated movement. Its glowing eyes betray no emotion, only the cold logic of ancient programming driving it forward. Each step is measured, each strike deliberate - a mesmerizing blend of grace and lethality that speaks to an era when artistry and warfare merged in brass and steel. The rapier at its side is not merely a weapon but an extension of its unyielding will, waiting for the moment to sing its final note against unworthy foes.
+
+VARIANTS:
+
+1) Gilded Cavalier - This aristocratic relic bears gold filigree across its armor and speaks in melodic chimes. It marks a single foe as its target through a formal challenge, ignoring all others while dealing Harm 4 strikes against its chosen opponent until either falls. Its programming is steeped in the rituals of honor-bound combat.
+
+2) Iron Masquerade - Adorned with swirling patterns and gemstones, this duelist detaches its ornate mask to create an illusory double that dances among the real fighters. Attackers must discern which figure is genuine before striking, as blows aimed at the phantom pass through empty air while the true duelist closes in for the kill.
+
+3) Steamsworn Blade - A product of industrial ingenuity, this variant hisses and vents steam from joints and seams, its eyes glowing like molten iron. It can overclock its mechanisms to unleash a devastating lunge dealing Harm 4 that knocks targets off their feet, trading elegance for raw mechanical power.
+
+4) Clockwork Corsair - Bearing nautical motifs across its frame, this duelist echoes with the creak of ship timbers in its voice. When struck, it can parry and immediately counterattack before retreating to a safer distance without provoking pursuit, embodying the daring spirit of high-seas swordsmanship.
+
+5) Silver Sentinel - Polished to a mirror sheen, this guardian moves with supernatural fluidity as it protects ancient vaults and treasures. It can deflect incoming blows and riposte in the same motion, its precision so absolute that attackers find themselves wounded before they realize their strike has been answered.
+
+6) Brass Balladeer - This opera-house relic emits harmonic resonance through its movements, performing a mechanical waltz that restores Heart to itself or nearby allies. Its haunting melody inspires courage while its rapier work remains deadly, blending the power of music with lethal precision in every step and strike.
+

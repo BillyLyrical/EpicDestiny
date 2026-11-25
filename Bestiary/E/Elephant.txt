@@ -1,0 +1,43 @@
+NAME: Elephant
+HEART: 4 (huge land mammal, champion of its kind)
+ARMOUR: Natural (thick wrinkled hide resists piercing and slashing)
+TERRITORY: Savannahs, jungles, ancient ruins overgrown with vegetation
+TAGS: Huge, Territorial, Intelligent, Pack Hunter, Messy, Deafening
+
+ATTACKS:
+- Trample (Harm 4, close, Messy Forceful): The elephant charges and drives its massive weight into foes, crushing them beneath its feet or against the ground.
+- Gore (Harm 3, reach, Piercing): It lunges forward with tusks extended, driving one or both into a target with focused force.
+- Trumpet Blast (Harm 2, close, Deafening Ward-piercing): A piercing shriek that rattles bones and shatters concentration, bypassing protective wards through sheer sonic force.
+
+SPECIAL QUALITIES:
+- Thick Hide: Its dense skin shrugs off light weapons; blades glance away unless they find a soft spot.
+- Keen Senses: It detects hidden or invisible creatures within close range through smell, hearing, and seismic vibrations in the ground.
+- Herd Mentality: When fighting alongside other elephants, it fights with greater courage and coordination, pressing attacks more aggressively.
+
+TACTICS:
+1) Charge into combat to knock aside smaller foes with its sheer mass before they can organize.
+2) Use its trunk to grab enemies or objects and hurl them at other targets.
+3) Retreat and regroup with the herd if outnumbered or taking serious harm, never fighting alone when kin are near.
+
+INSTINCTS:
+- Protect the herd above all else, especially calves and matriarchs.
+- Defend territory from intruders who encroach on feeding grounds or water sources.
+- Remember past wrongs and seek vengeance against those who have harmed it or its family.
+
+DESCRIPTION:
+The elephant moves like a slow mountain given life, each footfall sending tremors through the earth. Its wrinkled gray skin hangs in folds over massive bones, and its tusks curve like ancient ivory scythes. Small intelligent eyes watch with calm awareness from beneath heavy brows, and when it trumpets, the sound rolls across the landscape for miles. In combat, it is deliberate but unstoppable, using its weight and strength to overwhelm rather than strike quickly.
+
+VARIANTS:
+
+1) Dustcharger - This savannah elephant kicks up blinding clouds of sand when it charges. When it makes a Trample attack, all creatures in close range must shield their eyes or be blinded for the rest of the scene while taking Harm 2 from flying grit and debris. The dust obscures vision for everyone, friend and foe alike.
+
+2) Canopy Warden - Living deep in jungle thickets, this elephant has learned to use its environment as a weapon. Its trunk can whip vines at enemies with surprising force; on a successful attack, the target is restrained by tangled vegetation until freed or cut loose. The warden prefers ambush tactics, waiting hidden among trees before striking.
+
+3) Bonecrusher - A particularly aggressive bull that specializes in finishing downed foes. When it Tramples a prone or restrained creature, it deals Harm 5 instead of 4 and the target's armour is reduced by one step as bones crack beneath its weight. This elephant seeks out wounded enemies to crush rather than pursuing healthy ones.
+
+4) Memoryhorn - This ancient matriarch carries echoes of fallen herd members within her. When she uses Trumpet Blast, spectral shapes of past elephants briefly manifest in close range, each dealing Harm 2 to nearby enemies before fading. The spirits are intangible and pass through walls, striking from unexpected angles.
+
+5) Emberhorn - Found near volcanic regions or geothermal vents, this elephant's tusks glow with internal heat. Its Gore attack deals an additional Harm 1 as fire damage and ignites flammable objects it strikes. The heat radiating from its body makes close combat uncomfortable for enemies who linger too long nearby.
+
+6) Glacierback - Dwelling in high mountain valleys where snow never melts, this elephant's trunk is perpetually coated in ice magic. When it attacks with its trunk or Tramples, the target must resist being frozen in place; if they fail, they are immobilized until the ice cracks or melts away. The cold air around it slows all movement within close range.
+

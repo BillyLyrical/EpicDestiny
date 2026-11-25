@@ -1,0 +1,41 @@
+NAME: Demon Brute
+HEART: 4 (huge monster, takes heavy punishment before falling)
+ARMOUR: Natural (thick, grotesque hide that shrugs off light blows)
+TERRITORY: Ruined monasteries, cursed battlefields, plague-ridden villages, and the edges of civilization where the veil between worlds is thin.
+TAGS: Demon, Chaotic, Destructive, Monstrous, Terrifying, Intelligent
+
+ATTACKS:
+- Rust-Crusted Cleaver (Harm 4, hand, Messy): Swings a massive blade dripping with black ichor that sizzles on contact; wounds fester and bleed heavily.
+- Abyssal Slam (Harm 3, close, Forceful): Drives both fists down in a crushing blow that knocks foes prone and staggers them.
+
+SPECIAL QUALITIES:
+- Unholy Vitality: Knits itself back together between strikes; only sacred fire or blessed steel truly wounds it.
+- Chaotic Aura: Its presence overwhelms nearby creatures with visions of madness, making them hesitate, flee, or act on base instinct.
+
+TACTICS:
+1) Charges recklessly into the thick of battle, swinging its cleaver wildly to maximize carnage.
+2) Uses Abyssal Slam to knock enemies prone, then hacks at them while they're vulnerable.
+3) Targets holy symbols, clerics, and anyone radiating order or purity, seeking to defile them.
+
+INSTINCTS:
+- Destroy and defile all that is pure or orderly.
+- Spread chaos and despair wherever it goes.
+- Revel in the suffering of others.
+
+DESCRIPTION:
+The Demon Brute stands as a grotesque, hulking monstrosity, its body a patchwork of mismatched flesh, jagged bone, and oozing sores. Its face blends animal and human features into something worse - too many eyes blink independently while a mouth full of broken, jagged teeth grins in perpetual hunger. The rust-crusted cleaver it wields drips with foul black ichor that sizzles when it hits the ground. This creature is pure chaos given form, reveling in destruction and leaving only ruin behind. Its laughter is a guttural, gurgling sound echoing with the screams of its victims.
+
+VARIANTS:
+
+1) Plaguebearer Hulker - Bloated and pustulent, this brute carries a cloud of flies and rot that spreads to those it strikes; wounds fester into gangrene and anyone who damages it in melee risks infection from the swarm clinging to its swollen flesh.
+
+2) Flame-Eater Ravager - Charred and blackened with smoldering cracks glowing like coals, this variant consumes fire to heal itself or belches a stream of flame dealing Harm 3 at close range that ignites everything nearby; it seeks out hearths and torches first, turning warmth into inferno.
+
+3) Bonegrinder Butcher - A towering figure adorned with bone spurs and trophies, its massive cleaver shatters bones on impact dealing Harm 4; when it drops one foe, it immediately turns to the next without pause, reveling in the sound of breaking joints.
+
+4) Wailing Tormentor - Gaunt and emaciated with a mouth that stretches too wide, this brute unleashes a deafening scream dealing Harm 2 at close range filled with the voices of the damned; those who hear it freeze in terror or drop their weapons as despair overwhelms them.
+
+5) Hollowfiend Abomination - A skeletal figure with hollow eyes and a void where its heart should be, this variant drains life force from those it touches dealing Harm 3; victims grow cold and gray, their strength sapping away until they collapse into empty husks while the abomination grows more vital.
+
+6) Gorehorn Behemoth - Bull-like and covered in thick matted fur, this brute charges with massive bloodstained horns that deal Harm 4 piercing through armor and flesh alike; if it knocks a target down, it follows up immediately with its cleaver before the victim can rise.
+

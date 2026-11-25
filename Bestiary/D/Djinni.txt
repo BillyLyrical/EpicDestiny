@@ -1,0 +1,43 @@
+NAME: Djinni
+HEART: 4 (large magical elemental)
+ARMOUR: Ward/Magical (shimmering semi-corporeal form deflects mundane strikes)
+TERRITORY: Desert oases, ancient ruins, storm-wracked skies
+TAGS: Magical, Proud, Elemental Air, Trickster, Intelligent, Devious
+
+ATTACKS:
+- Whirlwind Strike (Harm 3, close, forceful magical): The djinni spins into a vortex of sand and wind that hurls foes backward and knocks them prone.
+- Sandblast (Harm 2, near, blinding area): A cone of stinging grit erupts from the djinn's hands, filling eyes and lungs with desert dust.
+- Chain Lightning (Harm 4, far, piercing magical): Cracks of blue-white lightning arc from the djinni's fingertips, leaping between targets in a chain of searing bolts.
+
+SPECIAL QUALITIES:
+- Master of the Winds: The djinni commands gusts that extinguish fires, lift it aloft out of reach, or knock unanchored creatures to the ground.
+- Wishgranter: It can grant one wish to a mortal, but twists the wording to serve its own capricious agenda.
+- Ethereal Form: The djinn can phase into invisibility and intangibility, slipping through walls and becoming immune to physical attacks for a time.
+
+TACTICS:
+1) Open with Sandblast to blind and disorient before closing in with Whirlwind Strike.
+2) Remain airborne and out of reach, picking off targets with Chain Lightning from far range.
+3) Offer a wish to a desperate foe, then exploit the twisted result to sow chaos among the party.
+
+INSTINCTS:
+- To test the moral fiber of mortals through cruel bargains and riddles
+- To revel in displays of power that inspire awe and dread
+- To guard ancient secrets buried beneath desert sands
+
+DESCRIPTION:
+A towering figure of swirling sand and crackling lightning, its eyes burning like twin desert storms. The djinni's voice rolls like distant thunder, and its laughter carries the promise of both wonder and ruin. It moves with capricious grace, appearing as a shimmer in the heat haze before solidifying into a being of immense power. Bound by ancient laws yet free to interpret them however it pleases, the djinn is at once feared and revered - a creature whose motives shift like the sands themselves.
+
+VARIANTS:
+
+1) Whispering Zephyr - A barely visible shimmer in the air that delights in eavesdropping and blackmail. It can whisper a secret directly into a target's mind, compelling them to act on it - confess a crime, betray an ally, or flee in panic. Heart 3, Armour None (nearly intangible).
+
+2) Sandstorm Sultan - A swirling vortex of sand and wind that rules vast desert territories and commands lesser air elementals as its court. It can summon a massive sandstorm lasting minutes, blinding all within and making navigation impossible. Heart 5, Heavy Natural armour of packed sand.
+
+3) Lightning Caller - Crackling with static electricity, this djinni brings sudden violent storms wherever it goes. Its signature attack calls down a bolt of lightning from the sky that stuns its target for several heartbeats after dealing Harm 4. Tags: Storm Bringer, Volatile.
+
+4) Mirage Weaver - A master of illusion whose form constantly shifts between shapes and colors. It creates false oases, phantom treasures, and ghostly figures to confuse and mislead enemies. Those who interact with its illusions must succeed on a Wits roll or be deceived. Tags: Illusionist, Elusive.
+
+5) Oasis Guardian - A gentle breeze carrying the scent of water and flowers that fiercely protects sacred desert springs. It can summon a pool of restorative water that heals Harm 2 to those who drink from it, but attacks intruders with Harm 3 gusts of wind. Tags: Territorial, Benevolent.
+
+6) Wishbinder - A swirling vortex of golden light specializing in binding mortals to contracts through their own wishes. If a mortal breaks the pact, they suffer escalating curses - loss of strength, constant bad luck, or eventual petrification into desert stone. Tags: Contractual, Patient, Ruthless.
+

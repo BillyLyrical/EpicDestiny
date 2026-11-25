@@ -1,0 +1,38 @@
+NAME: Herd Animals
+HEART: 2 (man-sized prey creature)
+ARMOUR: None
+TERRITORY: Open plains, grasslands, meadows, savannas
+TAGS: Group, Prey, Instinctive, Fast, Herd Animal
+
+ATTACKS:
+- Trampling Rush (Harm 2, close, Messy): The herd surges forward as one mass, hooves pounding the earth. Anyone caught in their path is trampled and knocked down beneath a tide of bodies.
+
+SPECIAL QUALITIES:
+- Strength in Numbers: When three or more move together they act with unified purpose - harder to scatter, more intimidating, and their stampede becomes a force that flattens obstacles and drowns out sound. A panicked herd loses all control and surges forward indiscriminately, trampling friend and foe alike.
+
+TACTICS:
+1) Flee en masse when startled, trampling anything blocking their path to safety
+2) Circle wounded members protectively, forming a living barrier of bodies and horns
+3) Stampede in unison when the largest or boldest among them bolts forward
+
+INSTINCTS:
+- To move as one body, sharing fear, hunger, and direction without thought
+- To protect the young and weak by surrounding them with the strong
+
+DESCRIPTION:
+Herd animals are not predators, but they are far from harmless. Bound by instinct and rhythm, they move like a single organism - hooves thundering, breath steaming, eyes wide with shared fear. Alone, they're skittish and weak; together, they're a force of nature that flattens forests and drowns out screams beneath their unified stride.
+
+VARIANTS:
+
+1) Savannah Sentinels - Majestic antelope with lion-like manes stand taller than horses, their spiraling horns catching the sun as they graze golden grasses. When predators approach, they form defensive phalanxes, elders remembering ancient paths and forgotten watering holes. Once per day the herd bellows a resonant call that reveals hidden threats to all who hear it, an ancestral warning passed down through generations of vigilance.
+
+2) Frosthoof Migrators - Shaggy pale-furred beasts with hooves like ice picks migrate across frozen tundra in eerie silence, guided by magnetic fields only they can sense. Their thick hides repel cold and their milk never spoils. While on snow or ice their dense fur and fat layer reduce harm from attacks; anyone who grapples them feels the deep cold seep into their bones, slowing their movements as frost creeps up their limbs.
+
+3) Thunderherd Sauropods - Gentle giants the size of houses with necks like swaying towers travel in slow rumbling caravans through fern-choked valleys, stripping treetops bare. Despite their massive size they flee from anything smelling of blood or fire. As a group action they can stomp in unison, causing localized tremors that knock enemies off balance and fill their ears with roaring static for several moments. Heart 4 due to their enormous bulk.
+
+4) Glimmerhoof Grazers - Adorable doe-eyed creatures with pastel fur, butterfly-wing ears, and sparkling tails frolic in sun-dappled meadows where flowers bloom beneath their steps. Harmless until someone threatens their young, at which point the whole herd sings a haunting lullaby that puts foes into dreamy stupor. Enemies nearby must resist falling into peaceful slumber as the melody wraps around them like warm blankets, drawing them down into sleep from which waking feels distant and unimportant.
+
+5) Rusthoof Scavengers - Mutated survivors with patchy metal-plated hides, glowing red eyes, and hooves fused with scrap iron roam irradiated plains in tight-knit packs, feeding on rusted vehicles and toxic shrubs. Their milk is acidic and their hides are riddled with bullet scars that tell stories of past battles. They recover when moving through debris or wreckage, as if the ruins themselves heal them - each step over twisted metal knits wounds closed and restores strength lost to radiation sickness.
+
+6) Wispmare Herd - Ethereal ghostly deer with antlers of woven mist and hooves that never quite touch the ground appear only on moonless nights, drifting through haunted forests and cursed moors. Farmers say seeing them means death is near, but they never harm the living unless provoked. Non-magical weapons pass through their translucent bodies; when finally destroyed they dissolve into fog and reform elsewhere at dawn, leaving behind only the smell of old rain and forgotten graves.
+

@@ -1,0 +1,42 @@
+NAME: Boogeyman
+HEART: 4 (large shadow entity)
+ARMOUR: Light (semi-corporeal form)
+TERRITORY: Dark corners, under beds, closets, forgotten attics, and the edges of nightmares
+TAGS: Stealthy, Terrifying, Magical, Amorphous, Hand, Near
+
+ATTACKS:
+- Clawed Grasp (Harm 3, hand): The Boogeyman's shadowy claws rend flesh and soul, leaving wounds that smell of damp earth and rotting wood.
+- Whispered Fear (Harm 2, near, ignores armour): Its voice slithers into your mind, unraveling sanity with the victim's deepest fears made manifest as psychic pressure.
+
+SPECIAL QUALITIES:
+- Shadow Step: The Boogeyman melts into shadows and reappears anywhere within sight where darkness exists, making it nearly impossible to pin down or corner.
+- Fear Feast: When it inflicts fear or terror on a victim, the creature visibly swells with renewed vitality as it feeds on their panic.
+- Unyielding: Mundane weapons pass through its form; it reforms in the darkest corner of the world after several days if destroyed.
+
+TACTICS:
+1) Lurk in the darkest corner of the room, waiting for a victim to let their guard down before striking.
+2) Whisper the victim's deepest fears to paralyze them with dread before closing in for the kill.
+3) Retreat into shadows when outnumbered, only to return when the party is separated or exhausted.
+
+INSTINCTS:
+- To feed on fear and despair, growing stronger as its victims panic.
+- To corrupt innocence and twist it into darkness, preying especially on children and the hopeful.
+- To hide in places where light cannot reach, preserving itself for the next opportunity to strike.
+
+DESCRIPTION:
+The Boogeyman is a living nightmare, a patchwork of shadows and jagged edges that shifts and writhes without ever becoming fully solid. Its glowing hollow eyes track you from every dark corner, and its too-wide grin reveals rows of jagged teeth that seem to multiply as it laughs. It smells of damp earth and rotting wood, and its low guttural rumble echoes in your chest like a second heartbeat. This is the thing that watches from the closet, the hand that brushes your ankle under the bed, the voice whispering your name when you're alone at night. Not flesh but fear itself given form, it thrives on the terror of the innocent and grows bolder with each scream it hears.
+
+VARIANTS:
+
+1) The Crawl Space Man - A gaunt figure that emerges from beneath floorboards and ceiling joists, its limbs too long and jointed wrong. It moves silently through walls and drops onto victims from above, dealing Harm 3 with crushing embraces that snap bones like dry twigs. Heart 3, Natural armour (chitinous skin).
+
+2) The Ceiling Spider - A many-legged horror that hangs motionless in corners until someone passes below, then descends on a thread of webbing to inject paralytic venom. Its bite deals Harm 2 and leaves victims frozen for minutes at a time. Heart 2, Stealthy, Poisonous tags.
+
+3) The Doorway Figure - Always just outside your sight when you glance back, this tall thin shape waits patiently in hallways and doorframes. It never approaches directly but appears closer each time you look away, eventually stepping into the light to deal Harm 3 with a single swift blow. Heart 4, Patient tag.
+
+4) The Pillow Breath - A warm exhalation against your neck while you sleep that gradually becomes claws digging in. This intimate horror deals Harm 2 but is nearly impossible to wake up from or shake off once it begins feeding on your dreams. Heart 1, Intimate tag.
+
+5) The Staircase Shadow - Appears only when climbing or descending stairs at night, always one step ahead of you. It trips victims down flights of steps for automatic Harm 3 and laughs with a sound like tumbling stones. Heart 2, Opportunistic tag.
+
+6) The Window Watcher - A silhouette against the glass at night that mimics your movements before doing something wrong, like smiling too wide or waving goodbye as you sleep. It deals Harm 1 but its presence causes ongoing dread and paranoia in anyone who sees it. Heart 3, Mimic tag.
+

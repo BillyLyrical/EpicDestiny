@@ -1,0 +1,42 @@
+NAME: Necrotic Vulture
+HEART: 2 (small undead bird, fragile but animated by necromancy)
+ARMOUR: Light (brittle bones and tattered feathers offer minimal protection)
+TERRITORY: Desolate wastelands, plague-ridden villages, necromantic lairs
+TAGS: Undead, Flying, Telepathic, Stealthy, Spy
+
+ATTACKS:
+- Rotting Peck (Harm 2, close): The vulture's beak tears into flesh, spreading necrotic filth. On a hit, the target contracts a vile infection that worsens over time unless treated with potent medicine or magic.
+- Dive Bomb (Harm 3, far to close): The vulture swoops from above for a devastating strike but leaves itself exposed and vulnerable afterward.
+
+SPECIAL QUALITIES:
+- Necrotic Sight: Its creator sees through its eyes at any distance, making it an invaluable spy that cannot be deceived about what it witnesses.
+- Unyielding Bond: Telepathically linked to its maker; if the vulture is destroyed, the creator suffers psychic backlash (Harm 2) and knows immediately where it fell.
+- Silent Watcher: Moves with unnatural silence, nearly impossible to detect until it strikes or chooses to reveal itself.
+
+TACTICS:
+1) Circle high above and observe, reporting everything back to its master through their telepathic bond.
+2) Strike from above when commanded or when prey appears vulnerable and unaware.
+3) Retreat to safety rather than engage in prolonged combat unless specifically ordered otherwise.
+
+INSTINCTS:
+- Spy on enemies and relay all information to its creator without delay.
+- Feast on the dead and dying, spreading decay wherever it lands and feeds.
+- Avoid direct confrontation with armed foes unless commanded or cornered.
+
+DESCRIPTION:
+A grotesque creation of necromantic sorcery, this once-noble bird of prey has been twisted into a tool of undeath. Its feathers are patchy and decayed, revealing the dark bones beneath through rotting flesh. The eyes glow with a faint, sickly light that seems to pierce through walls and distance alike. Its beak drips with viscous black ichor that reeks of death and stagnation. When it flies, the motion is jerky and unnatural, as if controlled by strings from beyond the grave. It circles silently above battlefields and plague camps, waiting for its master's command or for fresh carrion to fall.
+
+VARIANTS:
+
+1) Plague-Bearer Vulture - This variant carries not just one disease but a swarm of them in its rotting body. When it lands near living creatures, Harm 1 miasma spreads within close range, and any who breathe it must resist contracting multiple ailments simultaneously. Its creator uses these birds to blight entire villages before invading.
+
+2) Bone-Beak Spy - Enhanced through additional necromantic rites, this vulture can project its telepathic link outward, allowing its master not just to see but to hear conversations within near range. It often perches on rooftops or in trees outside important buildings, gathering secrets that cost fortunes elsewhere.
+
+3) Graveyard Sentinel - Larger and more aggressive than standard necrotic vultures (Heart 3), these guard specific necromantic sites and tombs. They attack intruders without waiting for commands, diving with Harm 3 strikes and screeching warnings to other undead guardians in the area. Their feathers are stained with grave dirt and old blood.
+
+4) Rot-Wing Scavenger - These massive birds (Heart 3) feed primarily on fresh corpses rather than carrion, often following armies into battle. Their attacks deal Harm 3 and leave wounds that refuse to heal naturally. Multiple scavengers working together can strip a fallen warrior clean in minutes, leaving only bones and clothing behind.
+
+5) Whispering Watcher - This variant maintains telepathic contact not just with its creator but with other nearby undead creatures. It serves as a coordinator for necromantic forces, relaying orders between separated groups and warning of approaching threats. Destroying one causes confusion among the entire undead force it oversees.
+
+6) Ash-Fed Vulture - Created from cremated remains rather than natural death, this variant has no true body but exists as a swirling mass of grey ash held together by necromantic energy (Natural armour). Physical attacks pass through it unless they deal Harm 3 or greater, and fire only makes it more agitated. It leaves trails of cold ashes wherever it flies.
+

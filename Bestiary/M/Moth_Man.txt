@@ -1,0 +1,43 @@
+NAME: Moth Man
+HEART: 2 (fragile humanoid)
+ARMOUR: None (fine downy fur offers no protection)
+TERRITORY: Abandoned towns, dense forests, and moonlit fields
+TAGS: Winged, Nocturnal, Terrifying, Uncanny, Stealthy
+
+ATTACKS:
+- Fluttering Strike (Harm 2, close): The Moth Man dives in a blur of wings, striking with sharp forelegs. Its erratic movement distracts foes, making it hard to track or counterattack.
+- Dust Cloud (Harm 1, close area): It shakes its wings loose, releasing a choking cloud of glowing scales that stings eyes and clogs throats, blinding and disorienting anyone caught within.
+- Hypnotic Gaze (Harm 2, near): Its huge compound eyes lock onto a target, pulsing with an unnatural light. The victim feels their thoughts slow and drift, leaving them open to attack or suggestion.
+
+SPECIAL QUALITIES:
+- Moonlit Flight: Moves silently through the air, its wings shimmering in moonlight. Can hover, dart, and change direction instantly, staying just out of reach.
+- Uncanny Presence: Its mere appearance unsettles onlookers. Those who see it feel a creeping dread that freezes them or drives them to flee without needing to be struck.
+- Dust of Forgetfulness: Sheds fine glowing powder that drifts into the air. Anyone breathing it finds their memory of recent events fading, forgetting the Moth Man's presence or actions entirely for a time.
+
+TACTICS:
+1) Opens combat by releasing a Dust Cloud to blind and disorient enemies before closing in with Fluttering Strikes.
+2) Uses Hypnotic Gaze on a single isolated foe to incapacitate them while it deals with others.
+3) Stays airborne, using Moonlit Flight to dodge attacks and reposition, only descending when an opening appears.
+
+INSTINCTS:
+- To seek out sources of light and warmth, drawn like a moth to flame
+- To spread fear and confusion among those who intrude on its territory
+- To protect its roost from predators and rival creatures
+
+DESCRIPTION:
+The Moth Man stands roughly human-sized but moves with an insectile jerking grace. Its body is covered in fine, downy fur the color of dried leaves, and from its back extend enormous moth wings that shimmer with iridescent patterns when moonlight strikes them. Its head is dominated by huge compound eyes that reflect light like polished stones, and a long proboscis twitches constantly as it samples the air. It appears at night, often near abandoned buildings or open fields, and witnesses report feeling an overwhelming sense of dread in its presence. Folklore holds it to be an omen of disaster, appearing before tragedies to herald what is coming.
+
+VARIANTS:
+
+1) The Harbinger - This Moth Man has tattered wings and eyes that glow with a malevolent red light. It appears only before great disasters, and its Uncanny Presence is so potent that those who see it are paralyzed by fear of what is to come rather than the creature itself. Its Hypnotic Gaze deals Harm 3 as it implants visions of doom directly into the victim's mind.
+
+2) The Lantern Lurker - Drawn specifically to artificial lights, this variant has a faint bioluminescent glow emanating from its body. It uses its Dust of Forgetfulness more aggressively, erasing memories of entire encounters so that victims never know they were attacked or what happened to them. Its Fluttering Strike deals Harm 1 but leaves the victim confused and disoriented for an extended period.
+
+3) The Swarmcaller - This Moth Man is surrounded by a constant swirling cloud of tiny moths that act as extensions of its body. When it attacks, the swarm joins in, making its Dust Cloud deal Harm 2 and affecting a wider area. It can also summon additional swarms to block paths or obscure vision during combat.
+
+4) The Moonlight Phantom - A ghostly variant that flickers like a dying flame, this Moth Man is partially ethereal. Physical attacks pass through it unless they carry magical properties or are made with silvered weapons. Its Hypnotic Gaze can reach across greater distances, and its Dust of Forgetfulness causes victims to forget not just recent events but entire periods of their lives.
+
+5) The Dust Weaver - This variant is a master of illusion, using its glowing powder to create false images and phantom lights. It can project illusions that distract or mislead enemies, making them attack empty air or walk into hazards. Its Fluttering Strike deals Harm 1 but the victim sees multiple Moth Men attacking from different directions, causing confusion.
+
+6) The Heart of the Swarm - A massive ancient Moth Man whose body is a swirling vortex of countless smaller moths and dust. It has Heart 4 due to its composite nature, as damaging it requires destroying many individual components. Its Dust Cloud deals Harm 2 and creates a blinding cloud that lasts for an extended period, while its Hypnotic Gaze can affect multiple targets simultaneously.
+

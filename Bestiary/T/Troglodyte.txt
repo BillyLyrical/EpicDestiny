@@ -1,0 +1,42 @@
+NAME: Troglodyte
+HEART: 3 (large, tough brute)
+ARMOUR: Natural (slick, scaly skin)
+TERRITORY: Underdark caverns, subterranean rivers, sunless ruins
+TAGS: Amphibious, Nocturnal, Primitive, Terrifying, Pack Hunter, Messy, Stealthy
+
+ATTACKS:
+- Claw Slash (Harm 2, hand): Rakes with webbed claws, leaving deep gouges that bleed freely
+- Needle Bite (Harm 3, hand): Sinks needle-like teeth into flesh, injecting numbing venom that slows the victim's movements and thoughts
+
+SPECIAL QUALITIES:
+- Stench Aura: Emits a foul, overpowering odor of rotting fish and stagnant water. Creatures within close range feel nauseated, their stomachs churning until they leave the area or grow accustomed to it
+- Amphibious: Breathes both air and water with equal ease, moving between submerged caves and dry tunnels without pause
+- Darkvision: Sees perfectly in complete darkness, giving it an edge in the lightless depths where surface-dwellers stumble blind
+
+TACTICS:
+1) Waits in murky water or shadowy crevices, using its stench to disorient prey before striking
+2) Ambushes from underwater, dragging victims down for a quick kill with needle bites
+3) Retreats into narrow tunnels or deep water if outmatched, luring pursuers into traps
+
+INSTINCTS:
+- To defend its territory from any intruder that enters the underdark
+- To hunt and devour anything that moves in the darkness above or below
+- To avoid bright light and open spaces where it feels exposed
+
+DESCRIPTION:
+The troglodyte is a grotesque hybrid of fish, lizard, and human, its body covered in slick, scaly skin that gleams wetly even in dry air. Its mouth is filled with needle-like teeth that click together as it sniffs the darkness for prey. Bulbous, lidless eyes stare unblinkingly ahead, adapted to the perpetual night of the underdark. It moves with quick, furtive motions, its webbed hands and feet making no sound on stone or in water. Primitive but cunning, the troglodyte is a symbol of the primal, alien forces that dwell in the hidden places beneath the world's surface.
+
+VARIANTS:
+
+1) Gillsnout Troglodyte - This variant has developed enlarged gill slits along its neck and jaw, allowing it to remain submerged for extended periods. It hunts primarily underwater, ambushing prey from below with devastating surprise attacks that deal Harm 4 when striking from water. Its scales are a deep iridescent blue, nearly invisible in dark pools.
+
+2) Barbed Troglodyte - Lined along its spine are venomous spines that it can launch like projectiles when threatened. These barbs inflict Harm 1 but carry potent toxin that causes muscles to spasm and fail over time. The creature itself is slightly smaller and more agile, favoring hit-and-run tactics from a distance.
+
+3) Carrion Troglodyte - Its flesh is rotting and diseased, covered in pustules and weeping sores that drip acidic fluid. When it bites, the wound becomes infected, causing ongoing harm as the flesh blackens and dies. This variant moves slowly but relentlessly, drawn to places of death and decay where it feeds on remains.
+
+4) Dusk Troglodyte - Its scales are a deep inky black, absorbing what little light exists in the deepest caverns. It moves with unnatural silence, striking from darkness with such speed that victims often feel only the bite before realizing they've been attacked. Attacks from complete darkness deal Harm 3 instead of 2.
+
+5) Flintback Troglodyte - Its scales have hardened over generations into something resembling stone, making it nearly impervious to harm. This variant has Heart 4 and can shrug off attacks that would fell lesser creatures. It moves slowly but with tremendous power, capable of crushing bones and breaking weapons with its massive jaws.
+
+6) Ravenous Troglodyte - A savage, bloodthirsty predator whose teeth and claws are perpetually stained red. When it kills prey, it devours part of the corpse immediately, healing itself in the process. This variant has Heart 3 but can recover one point after a successful kill, making it dangerous in prolonged fights or when hunting in packs.
+

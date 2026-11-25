@@ -1,0 +1,41 @@
+NAME: Ogre
+HEART: 4 (huge monster/champion)
+ARMOUR: Natural (thick scarred hide and crude bone-and-rust armor)
+TERRITORY: Blighted villages, cursed forests, ruins of fallen civilizations
+TAGS: Huge, Brutal, Chaotic, Terrifying, Earthshaker, Devourer
+
+ATTACKS:
+- Crushing Maul (Harm 4, close): The ogre swings its massive spiked club, shattering bones and pulverizing flesh. On a hit, it can slam the ground to create a shockwave that knocks nearby creatures prone unless they leap or roll away.
+
+SPECIAL QUALITIES:
+- Unstoppable Force: Cannot be pushed back or stunned by mundane force; shrugs off blows that would stagger lesser beings and keeps advancing.
+- Chaos-Touched: Black oily blood; wounds emit acrid smoke. Magic affects it less readily - spells and enchantments fizzle against its chaotic nature unless cast with particular focus.
+- Foul Stench: Reeks of rot and decay. Creatures starting their turn beside it are sickened, gagging and stumbling, unless they move away or hold their breath.
+
+TACTICS:
+1) Charges directly at the weakest-looking target, usually a child or small folk who cannot fight back.
+2) Uses Earthshaker slam to knock multiple foes prone before finishing them off with overhead club swings.
+3) When reduced to low Heart, devours fallen victims to regain strength and morale, growling with satisfaction as it chews.
+
+INSTINCTS:
+- Smash and destroy anything in its path that moves or breathes.
+- Feast on the weak and helpless, especially children whose flesh is tender.
+- Serve darker powers in exchange for strength and protection from greater threats.
+
+DESCRIPTION:
+The ogre is a towering monstrosity, its bloated body a patchwork of scars, tattoos, and filth. Its eyes glow with dim malevolent light, jagged teeth stained with the blood of victims. It wields a crude spiked club forged from remnants of past conquests, each spike a grim reminder of its savagery. Ogres are agents of chaos, often serving as enforcers for darker forces. Their lairs are littered with gnawed bones, torn clothing, and broken toys. The ogre's laughter is a deep guttural rumble that shakes the earth; its roar heralds doom. To face an ogre is to confront raw unbridled fury of a world gone mad.
+
+VARIANTS:
+
+1) Hollow-Bone Ogre - A lighter, more agile variant with fragile but flexible bones (Heart 3). It can climb walls and squeeze through narrow gaps that would trap normal ogres. Strikes fast with Harm 3 attacks but can lash out twice in one turn when cornered. Hunts in pairs, coordinating to flank prey from above and below.
+
+2) Swamp-Rot Ogre - Marsh-dwelling ogre encrusted with algae, mud, and dead vegetation (Natural armor reduces harm by 2). Its stench is so potent that anyone within close range must move away or be sickened for the entire scene. Can partially submerge itself in water, making it hard to hit and allowing it to ambush from below.
+
+3) Chain-Bearer Ogre - Wears heavy iron chains as both weapon and armor (Heavy tier). Its attack does Harm 4 and can grapple victims, dragging them into its lair or crushing them against walls. The clanking chains give away its position but terrify small folk who hear them approaching at night through abandoned buildings.
+
+4) Ember-Vein Ogre - Infused with forge-fire magic; its blood runs molten and its wounds glow red (Harm 4 attacks set targets ablaze until doused). Resistant to fire itself, it walks through flames unharmed. Found near ancient forges or volcanic vents, often guarding hoards of metal, weapons, and half-finished constructs.
+
+5) Whispering Ogre - Cunning variant that speaks in riddles and lies (Devious tag). It mimics voices of loved ones to lure victims closer before striking with Harm 4. Uses traps, ambushes, and psychological terror rather than brute force alone; Heart 4 but fights smarter, manipulating foes into killing each other when possible.
+
+6) Grave-Shriek Ogre - Reanimated corpse-ogre that doesn't need to eat or breathe (Immune to poison, disease, and starvation). Its roar causes primal fear - creatures must flee or freeze in terror for a moment as their hearts pound wildly. Found in mass graves and ancient battlefields, rising when the moon is full to wander and hunt the living.
+

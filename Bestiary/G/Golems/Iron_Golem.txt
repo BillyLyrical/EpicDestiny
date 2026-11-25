@@ -1,0 +1,41 @@
+NAME: Iron Golem
+HEART: 4 (Huge - takes severe punishment before breaking)
+ARMOUR: Heavy (Riveted iron plates, nearly impervious to conventional weapons)
+TERRITORY: Ancient ruins, forges, places of arcane industry
+TAGS: Construct, Magical, Relentless, Cold, Reach, Terrifying
+
+ATTACKS:
+- Iron Fist (Harm 4, close): Massive clenched hand strikes with crushing force, capable of denting plate armor and breaking bones. On a solid hit, the target is staggered or knocked back several feet.
+- Seismic Stomp (Harm 3, area): The golem slams its foot down, sending shockwaves through stone floors that knock nearby creatures off balance and can topple unsteady objects.
+
+SPECIAL QUALITIES:
+- Self-Repair: When damaged near scrap metal or broken weapons, the golem can absorb fragments to mend itself over time, reducing visible damage.
+- Immune to Fire and Poison: Its iron body does not burn easily and has no organs to poison. Mind-affecting magic passes through it without effect.
+- Rune-Bound: Glowing runes etched into its joints pulse with binding magic that keeps the construct animated and focused on its task.
+
+TACTICS:
+1) Use Seismic Stomp to scatter groups of enemies, isolating weaker targets.
+2) Grapple heavily armored foes and crush them with Iron Fist attacks.
+3) Absorb broken weapons or armor mid-battle to restore itself while pressing the attack.
+
+INSTINCTS:
+- Protect its creator's legacy by destroying all intruders who enter its domain
+- Maintain order through relentless, methodical destruction of anything unauthorized
+
+DESCRIPTION:
+Towering and silent, the Iron Golem stands as a hulking monument to forgotten craftsmanship. Its body consists of patchwork iron plates bolted together with massive rivets, each joint reinforced with layers of metal. Faint blue runes glow beneath its surface, pulsing in rhythm with its deliberate movements. The golem's eyes burn with cold, mechanical light - not alive, but certainly aware. Every step it takes shakes the ground, and the air around it smells of oil, hot metal, and old dust. It moves with purposeful precision, an unstoppable force that does not tire, feel fear, or show mercy.
+
+VARIANTS:
+
+1) Rust-Eater Golem - This ancient construct has been exposed to centuries of weathering; its iron body is pitted, corroded, and covered in jagged rust formations that drip orange flakes as it moves. When it grabs a foe, their metal weapons and armor begin to rapidly corrode, becoming brittle and unreliable within moments. Heart 3 (weakened by age), but its Rusting Grasp attack deals Harm 2 plus ongoing degradation to equipment.
+
+2) Furnace-Born Golem - Forged in hellfire forges rather than mundane smithies, this golem radiates intense heat that warps the air around it. Its iron body glows cherry-red at stress points, and when damaged, it releases bursts of superheated steam that scald nearby creatures (Harm 2 area). It is immune to fire damage entirely and can walk through flames unharmed.
+
+3) Ironworks Sentinel - Built as a massive locomotive-like guardian for industrial complexes, this golem features pistons, gears, and smokestacks integrated into its frame. It moves with a rhythmic chugging sound and can charge forward at tremendous speed, dealing Harm 4 to anyone in its path while knocking them prone. Its Full Steam Charge tactic makes it devastating against fleeing enemies.
+
+4) Clockwork Artisan - A masterpiece of intricate engineering adorned with brass fittings, spinning gears visible through transparent panels, and a glowing crystal power core. This golem moves with elegant precision rather than brute force, gaining an extra attack each round when its internal mechanisms spin up to full speed (Clockwork Overdrive). Its retractable drill-fists deal Harm 3 but can bore through armor more effectively.
+
+5) Alchemical Masterpiece - Polished to a mirror shine and engraved with alchemical symbols and astrological charts, this golem represents the pinnacle of occult craftsmanship. It can temporarily transmute portions of its body into other materials - becoming stone-like for extra defense (effectively Ward armor) or mercury-like to slip through narrow gaps. Its calculated intelligence makes it a cunning opponent that exploits weaknesses.
+
+6) Star-Metal Guardian - Constructed from iridescent alien metal rather than earthly iron, this sleek golem hums with otherworldly energy and features glowing circuitry lines tracing its form. It can emit gravity pulses that pull enemies toward it or fling them away (Harm 2 plus displacement), making close combat unpredictable. Its Planar tag reflects its extraterrestrial origins and unusual properties compared to standard iron constructs.
+

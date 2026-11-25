@@ -1,0 +1,43 @@
+NAME: Men
+HEART: 2 (standard human build; fragile to heavy blows but resilient in numbers)
+ARMOUR: Light (leather jerkins, padded gambesons; some wear chain or plate)
+TERRITORY: Villages, towns, roads, forts, and any settled land
+TAGS: Intelligent, Organized, Pack Hunter, Devious, Versatile, Hand/Close/Reach/Near/Far depending on weapon
+
+ATTACKS:
+- Sword Strike (Harm 2, close): A trained cut or thrust with a steel blade; can disarm or wound the arm if it misses by little.
+- Bow Shot (Harm 1, far): An arrow loosed from a bow; may pin to wood or strike vital spots for Harm 2 on a lucky shot.
+- Club Swing (Harm 1, close): A heavy blow with a mace, hammer, or staff; can stagger or knock prone.
+- Spear Thrust (Harm 2, reach): A thrusting attack that keeps foes at bay; may pin to the ground if it catches deep.
+
+SPECIAL QUALITIES:
+- Trained in Arms: Men fight with discipline and technique, coordinating attacks and covering each other's weaknesses.
+- Adaptable Tactics: They can switch strategies mid-fight, exploiting openings or retreating when pressed.
+- Command Structure: Groups of men follow orders from a leader, acting as one coordinated unit rather than individuals.
+
+TACTICS:
+1) Form ranks and advance steadily, maintaining shield wall or spear line.
+2) Target wounded or isolated foes first to break morale.
+3) Fall back in good order when losing ground, regrouping for another assault.
+
+INSTINCTS:
+- Hold the line against any threat to their charge or territory.
+- Exploit weakness and divide opponents before engaging fully.
+
+DESCRIPTION:
+Men are the most common foe on settled lands - soldiers, guards, bandits, and mercenaries in leather, chain, or plate. They fight with steel swords, bows, spears, and shields, relying on training and numbers rather than supernatural power. A single man is no great threat, but a company of them moves as one organism, disciplined and deadly. Their eyes are sharp with calculation; they assess, adapt, and strike where it will hurt most.
+
+VARIANTS:
+
+1) Town Guard - Armed with halberds and round shields, these guards patrol streets and marketplaces. They fight in tight formation and can Harm 2 with their polearms at reach range. Their special quality is Challenge: they call out to draw attacks toward themselves, protecting those behind them.
+
+2) Highwayman Bandits - These raiders ambush travelers on lonely roads, using crossbows (Harm 1, far) and short swords. They are Stealthy and Devious, striking from cover before revealing themselves. Their tactic is to wound first, then close for the kill.
+
+3) Mercenary Veterans - Battle-hardened professionals who have seen decades of war. They wear Heavy armour (chainmail or plate) and wield greatswords that deal Harm 2 at close range. Their special quality is Unshakable: they do not rout easily and can inspire others to stand firm.
+
+4) Militia Levies - Farmers pressed into service with pitchforks, scythes, and rusty swords. They have Heart 1 individually but fight in large numbers (Size 3-4). Their weapons deal Harm 1 but their sheer mass overwhelms foes through attrition.
+
+5) Elite Knights - Mounted warriors in full plate armour who charge with lances (Harm 2 at near range during the charge, then switch to swords). They are Terrifying and have Natural armour from their horses plus Heavy plate. Their special quality is Shock: a successful charge knocks opponents prone or back several yards.
+
+6) Assassin - A single trained killer who strikes from shadows with poisoned daggers (Harm 1 but causes ongoing weakness) or garrotes. Stealthy, Devious, and Intelligent, this variant has Heart 1 but can bypass armour entirely by targeting unguarded spots. Their instinct is to eliminate the leader first.
+

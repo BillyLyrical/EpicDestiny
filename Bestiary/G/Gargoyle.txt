@@ -1,0 +1,43 @@
+NAME: Gargoyle
+HEART: 2 (man-sized stone creature; durable but not massive)
+ARMOUR: Natural (stone hide steps down incoming harm by 1)
+TERRITORY: Ruins, cathedrals, and ancient castles
+TAGS: Stealthy, Ambusher, Construct, Winged, Terrifying
+
+ATTACKS:
+- Stone Claw (Harm 2, hand): Rakes with jagged stone talons that dig deep and tear flesh.
+- Wing Buffet (Harm 1, close): Slams massive wings to knock foes off balance and send them stumbling backward.
+- Bite (Harm 2, hand): Snaps jaws shut in a messy, crushing bite that shreds and mauls.
+
+SPECIAL QUALITIES:
+- Stone Camouflage: When motionless, the gargoyle appears as an ordinary carved statue; only close inspection or magical insight reveals it is alive.
+- Winged Flight: Can take to the air with clumsy but effective flapping flight, though it cannot hover or maneuver gracefully.
+- Stone Flesh: Immune to poison, disease, and mind-affecting effects; its body is living rock animated by ancient magic.
+
+TACTICS:
+1) Ambush from above, dropping onto prey before they realize the statue has moved.
+2) Blend in among other gargoyles or architectural details to avoid detection when not attacking.
+3) Focus on weaker or isolated targets, dragging them away from the group to finish off privately.
+
+INSTINCTS:
+- Guard its territory against all intruders who approach without permission.
+- Obey commands from its creator or master, acting as a loyal sentinel.
+- Destroy anything that threatens the structure it protects or the beings within it.
+
+DESCRIPTION:
+The gargoyle is a grotesque winged creature of living stone, its body carved into a nightmarish visage with bulging eyes and twisted features. It perches motionless on rooftops and ledges, waiting for the perfect moment to strike, its eyes glowing faintly with malevolent intent when it finally moves. Its wings are broad and leathery despite being made of rock, and its claws scrape against stone surfaces as it scuttles into position. When it attacks, the sound is like grinding millstones, a terrible noise that echoes through ancient halls.
+
+VARIANTS:
+
+1) Magma Gargoyle - This variant's body glows with internal heat, veins of molten rock pulsing beneath its surface. Its claws deal Harm 3 and ignite flammable objects on contact, leaving trails of fire as it strikes. It radiates warmth that makes nearby air shimmer.
+
+2) Shard Gargoyle - Composed of crystalline stone, this gargoyle shatters into a burst of razor-sharp fragments when struck by a heavy blow. All creatures within close range take Harm 2 from the flying shards, and the gargoyle reforms slowly from the scattered pieces.
+
+3) Umbral Gargoyle - This shadowy variant can slip between areas of darkness within sight, appearing and disappearing like smoke. It strikes with sudden, unexpected ferocity after emerging from shadows, catching foes off guard before they can react.
+
+4) Rust Gargoyle - Its touch corrodes metal; when it hits a target with its claws or bite, the damage is accompanied by rapid decay of any metal gear or armor worn. Weapons rust and break, shields crumble, and chainmail turns to brittle flakes.
+
+5) Chillwing Gargoyle - When this gargoyle flaps its wings, it unleashes a freezing gust that chills everything nearby. Creatures in close range take Harm 1 from the cold and find their joints stiffening, making movement sluggish until they warm up or shake off the chill.
+
+6) Lifedrinker Gargoyle - This variant's bite drains vitality; when it bites successfully, it deals Harm 2 and simultaneously restores some of its own damaged body, knitting stone cracks closed as it feeds on the life force of its victim.
+

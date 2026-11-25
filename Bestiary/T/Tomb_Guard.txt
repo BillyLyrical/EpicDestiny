@@ -1,0 +1,43 @@
+NAME: Tomb Guard
+HEART: 3 (man-sized undead warrior; cursed endurance keeps it fighting)
+ARMOUR: Medium (rusted plate, chainmail, and ancient shield)
+TERRITORY: Ancient tombs, crypts, burial mounds, forgotten mausoleums
+TAGS: Undead, Terrifying, Loyal, Relentless, Guardian, Organized
+
+ATTACKS:
+- Rusted Sword Strike (Harm 2, hand): The guard's corroded blade swings with stiff but deadly precision; the wound festers and refuses to close.
+- Shield Bash (Harm 1, hand): A heavy blow from its ancient shield that staggers and can knock a foe off balance or prone.
+
+SPECIAL QUALITIES:
+- Unyielding: Feels no pain, fear, or fatigue; immune to mind-affecting effects and cannot be driven back by intimidation alone.
+- Cursed Vigor: When reduced to zero Heart it collapses into ruin but reforms within moments unless its tomb is desecrated or the binding curse is broken.
+- Necrotic Aura: The air around it grows cold and stale; those who linger nearby feel their vitality wane and wounds slow to heal.
+- Eternal Vigil: Never sleeps, never tires; senses any intrusion into its domain regardless of stealth or silence.
+
+TACTICS:
+1) Forms a shield wall with other tomb guards to block corridors and chokepoints.
+2) Attacks in coordinated groups, overwhelming intruders through numbers and disciplined formation.
+3) Feigns retreat to lure enemies deeper into the tomb where traps and ambushes await.
+
+INSTINCTS:
+- To protect the tomb and everything within it from desecration.
+- To punish any living creature that disturbs the eternal rest of the dead.
+- To serve the will of its ancient master, even across centuries of decay.
+
+DESCRIPTION:
+A Tomb Guard is a skeletal or zombified warrior bound by dark magic to defend its resting place forever. Clad in rusted armor and wielding corroded weapons, it moves with stiff but deliberate purpose. Its hollow eyes glow with faint malevolent light, and the air around it carries the acrid scent of grave dust and decay. When it speaks, if it speaks at all, the voice is a hollow echo that seems to come from far below ground. These guardians do not age or tire; they simply wait, eternally vigilant, for the next intruder foolish enough to disturb their slumber.
+
+VARIANTS:
+
+1) Norse Barrow Warrior - Clad in fur-lined mail and wielding a heavy axe with round shield, this guard bears glowing runes etched into its bones that chill the air. Its strikes carry Harm 3 and leave wounds that numb and slow the victim's movements as frost creeps through their veins. Heart 4 due to its massive build and runic fortification.
+
+2) Celtic Wight - Adorned with bronze ornaments and ancient knotwork patterns, this guard is wreathed in eerie mist and speaks in echoing curses. When struck down it releases a binding curse on its killer that causes ongoing Harm 1 as old wounds reopen and memories of death press upon them until the curse is lifted through ritual or time.
+
+3) Penitent Knight - Clad in tattered vestments over rusted chainmail, this guard carries blasphemous holy symbols and forces intruders to confront their deepest guilt. Its touch inflicts Harm 2 and paralyzes victims with overwhelming dread of judgment unless they confess aloud or break through the psychic weight through sheer will.
+
+4) Desert Sentinel - Wrapped in linen bandages beneath golden armor inscribed with hieroglyphs, this guard moves with unnaturally fluid grace despite its age. It can summon a swirling sandstorm that blinds intruders and deals Harm 1 per round as grit abrades exposed skin and fills lungs with ancient dust.
+
+5) Grotesque Marionette - Exaggeratedly large-jointed and creaking, this guard moves in jerky unnatural motions like a puppet animated by dark strings. Its presence causes creeping dread that forces intruders to flee or face Harm 2 as their own shadow seems to reach for them; it attacks with a comically oversized weapon dealing Harm 3 on successful strikes.
+
+6) Chivalric Warden - Clad in rusted plate and wielding a chipped broadsword, this guard speaks in archaic poetic riddles and honors twisted codes of conduct. When struck down it rises one final time for a single devastating attack dealing Harm 4 as its oath-bound fury peaks before true death finally claims it; it will parley with intruders who show proper respect to the dead.
+

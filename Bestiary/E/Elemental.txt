@@ -1,0 +1,42 @@
+NAME: Elemental
+HEART: 4 (large)
+ARMOUR: Ward (elemental resilience - mundane weapons glance off; fire cannot harm a Fire Elemental, water cannot drown a Water Elemental, etc.)
+TERRITORY: Elemental planes, places of raw natural power (volcanoes, deep oceans, mountain peaks, storm-wracked cliffs, ancient forests)
+TAGS: Magical, Amorphous, Terrifying, Primal, Ancient
+
+ATTACKS:
+- Elemental Strike (Harm 4, hand): A crushing, burning, freezing, or drowning blow that leaves the victim marked by the element - scorched skin, frostbite, crushed bones, or waterlogged lungs.
+- Elemental Surge (Harm 3, close area): A burst of elemental energy that engulfs everything nearby, forcing all caught in it to scatter or take harm; creates ongoing environmental hazard (smoldering debris, flooding, falling rocks, biting wind).
+
+SPECIAL QUALITIES:
+- Elemental Form: Immune to mundane attacks of its own element. Cannot be harmed by fire if made of fire, water if made of water, etc.
+- Primal Core: When destroyed, releases a burst of its element in all directions - everyone nearby must flee or take Harm 3 from the explosion of raw force.
+- Bound Essence: Can be bound or controlled by powerful magic, but constantly struggles to break free; when weakened, instinctively tries to return to its home plane.
+
+TACTICS:
+1) Use Elemental Surge to scatter and weaken groups before focusing on individuals.
+2) Target the weakest or most vulnerable foe with focused Elemental Strikes.
+3) Retreat into its element (fire into lava, water into river) to recover or escape when pressed.
+
+INSTINCTS:
+- To protect its elemental domain from intrusion
+- To consume or destroy intruders who disturb it
+- To return to its home plane when weakened or dying
+
+DESCRIPTION:
+Elementals are living embodiments of primal forces, raw and untamed. They are not creatures of flesh but of pure elemental energy shaped into vaguely humanoid or bestial forms. Their presence warps the environment around them - air shimmers with heat, ground trembles, water churns, shadows deepen. Their movements are accompanied by the roar of flames, crash of waves, rumble of earth, or howl of wind. Ancient and powerful, they operate on instincts as old as the world itself: preserve their domain, destroy intruders, return home when dying.
+
+VARIANTS:
+
+1) Stone Colossus - A hulking behemoth made of jagged stone and packed earth with glowing veins of molten magma running through its body. Its eyes are deep dark pits and its voice is a low grinding rumble. Moves slowly but with immense power, crushing everything in its path; each step causes the ground to tremble. Heart 5 (huge), Natural armor (layered stone plates). Special move: Quake Stomp - slams the ground creating a shockwave that knocks everyone nearby prone and cracks the earth beneath them (Harm 3, close area, knockdown).
+
+2) Storm Wraith - A swirling mass of wind and lightning whose form constantly shifts and reforms. Its eyes crackle with electricity and its voice is a howling gale. Moves with blinding speed, darting through the air like a storm; delights in scattering enemies and leaving them disoriented. Heart 3 (man-sized), No armor (constantly moving). Special move: Cyclone Grasp - creates a vortex that lifts victims off their feet and hurls them against walls or into each other (Harm 2, reach, throws and disorients).
+
+3) Flame Titan - A towering figure of living flame radiating intense heat; its body flickers and roars like a bonfire. Eyes are glowing embers and its touch sets everything ablaze. Leaves a trail of ash and cinders in its wake; laughter is the crackle of burning wood. Destruction incarnate, consuming all in its path. Heart 4 (large), Ward armor (heat-resistant). Special move: Inferno Wave - unleashes a wall of flame that rolls forward engulfing everything in its path (Harm 4, near area, sets things on fire and forces retreat).
+
+4) Tide Bringer - A swirling mass of water whose form constantly shifts and flows. Eyes are deep dark pools and its voice is the roar of the ocean. Moves with fluid grace but possesses undeniable strength; can flood entire areas dragging victims into depths to drown. Heart 4 (large), Natural armor (dense water mass). Special move: Tidal Crush - engulfs a victim in a crushing wave that pins them against surfaces or drags them underwater (Harm 3, hand, drowns and immobilizes).
+
+5) Umbral Shade - A living void, a patch of darkness given form. Body is a shifting mass of shadows with faint glowing pinpricks for eyes. Moves silently blending into darkness; touch is cold and draining. Thrives in places of despair, feeding on fear and sorrow. Heart 3 (man-sized), No armor (insubstantial). Special move: Umbral Grasp - reaches into a victim's shadow to drain their life force, bypassing physical defenses entirely (Harm 2, hand, drains stamina and ignores armor).
+
+6) Glacier Lord - A towering figure of jagged ice glistening in dim light. Eyes are frozen orbs and its voice is the crack of breaking ice. Moves with slow deliberate grace leaving a trail of frost; touch freezes flesh solid and presence turns air bitterly cold. Heart 4 (large), Heavy armor (thick ice shell). Special move: Glacial Spike - hurls a massive shard of ice that pierces through armor and flesh alike, freezing the wound as it enters (Harm 4, far, piercing and freezing).
+

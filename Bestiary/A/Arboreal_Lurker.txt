@@ -1,0 +1,41 @@
+NAME: Arboreal Lurker
+HEART: 3 (tough, resilient predator)
+ARMOUR: Natural (bark-like hide reduces incoming Harm by 1)
+TERRITORY: Dense ancient forests, mist-shrouded groves, abandoned woodland ruins
+TAGS: Stealthy, Solitary, Intelligent, Camouflaging, Tentacled, Ambush Predator, Alien, Forest Dweller, Close/Reach
+
+ATTACKS:
+- Tendril Lash (Harm 3, close/reach, Piercing, Entangling): Whips out a barbed tentacle that pierces flesh and wraps around the victim. On a hit, the target is grappled or pulled closer; if it misses, the lurker gains advantage on its next attack due to the entanglement attempt.
+- Inky Fog (Harm 1 ongoing, area): Expels a cloud of dark, acrid mist that obscures vision and chokes those within. Targets in the fog take Harm 1 each round unless they hold their breath or escape; visibility is reduced to near zero.
+
+SPECIAL QUALITIES:
+- Camouflage: Blends seamlessly into trees and undergrowth. Requires a successful Discern Realities roll (or equivalent perception check) to spot before it attacks.
+- Tentacle Regrowth: Severed tentacles regrow over time, making dismemberment ineffective as a long-term strategy.
+- Alien Intelligence: Understands tactics, sets traps, and can communicate with other lurkers or forest creatures.
+
+TACTICS:
+1) Waits motionless in camouflage until prey is within striking distance, then strikes with Tendril Lash.
+2) Uses Inky Fog to obscure vision, disorient prey, and cover its movements or retreat.
+3) Wraps victims in tentacles to immobilize them, then drags them into the canopy to consume safely.
+
+INSTINCTS:
+- Ambush and consume intruders who enter its territory.
+- Protect and expand its forest domain by eliminating threats.
+- Retreat into mist or shadows when outnumbered or severely wounded.
+
+DESCRIPTION:
+The Arboreal Lurker is a grotesque fusion of plant and alien horror, its body a gnarled mass of bark-like flesh and writhing tentacles. Its eyes glow faintly with an otherworldly intelligence, and its movements are eerily silent. It thrives in the darkest parts of the forest, where its camouflage and inky fog make it a near-invisible predator that strikes from above or within the undergrowth.
+
+VARIANTS:
+1) Stillness Stalker - Clings to tree trunks with perfect stillness; its attack is completely silent, preventing victims from crying out for help. If it hits, the target cannot alert others nearby.
+
+2) Dread-Mist Lurker - Its Inky Fog induces paranoia and dread; targets in the fog must roll +WIS or suffer a penalty to all rolls due to fear and confusion.
+
+3) Treetop Reaper - Specializes in dragging victims into the treetops; on a successful Tendril Lash, it hoists the target upward, dealing Harm 2 from the violent ascent and exposure.
+
+4) Grove Speaker - Speaks in guttural alien tones to warn intruders; its voice unnerves foes, compelling them to flee momentarily if they fail a CHA roll.
+
+5) Root-Binder - Warps the forest around it, causing vines and roots to lash out at enemies; adds Harm 1 from environmental attacks each round while engaged.
+
+6) Veil-Stepper - Vanishes into fog or shadows immediately after attacking, becoming untargetable until it strikes again from a new position.
+

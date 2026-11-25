@@ -1,0 +1,43 @@
+NAME: Giant Wasp
+HEART: 3 (man-sized predator with chitinous armor)
+ARMOUR: Natural (chitinous exoskeleton deflects glancing blows)
+TERRITORY: Forests, meadows, abandoned ruins near hives
+TAGS: Aerial, Agile, Territorial, Venomous, Pack Hunter, Messy
+
+ATTACKS:
+- Stinger Jab (Harm 3, hand): The wasp dives and drives its dagger-like stinger into flesh, injecting paralyzing venom that can immobilize prey for the hive to carry away.
+- Mandible Bite (Harm 2, hand): Jaws snap shut on exposed skin or limbs, tearing messy wounds as the wasp struggles to grip and drag its victim.
+
+SPECIAL QUALITIES:
+- Paralyzing Venom: A successful stinger jab can leave prey numb and unable to move, making them easy to carry back to the nest for the larvae.
+- Aerial Agility: The wasp darts through the air with predatory grace, striking from unexpected angles and retreating before retaliation.
+- Swarm Coordination: Multiple giant wasps hunt together, focusing their attacks on a single target until it falls.
+
+TACTICS:
+1) Circle above prey, waiting for the perfect moment to dive-bomb with a stinger jab.
+2) Use hit-and-run aerial strikes to harass and weaken enemies before committing.
+3) When numbers allow, swarm a single target with coordinated venomous attacks.
+
+INSTINCTS:
+- Defend the hive and its brood from any intruder at all costs.
+- Paralyze prey and carry it back to feed the growing larvae.
+- Patrol territory aggressively, driving out or killing anything that encroaches.
+
+DESCRIPTION:
+The giant wasp is a sleek, armored nightmare of iridescent black and amber, its wings humming with a sound that sends chills down the spine. Man-sized and built for ruthless efficiency, it moves through the air like a living arrow - darting, turning, and striking with predatory precision. Its stinger hangs like a curved dagger from its abdomen, and its mandibles can tear through flesh and bone alike. This is not merely an insect; it is nature's cold, unfeeling brutality given wings.
+
+VARIANTS:
+
+1) Jungle Stinger - Vibrant green and perfectly camouflaged among dense foliage, this wasp strikes from hiding with devastating surprise. Its ambush attacks deal Harm 4 as it exploits the element of shock before its victim can react.
+
+2) Sandsting Wasp - Sandy yellow and adapted to arid deserts, this variant's venom carries a desiccating quality that withers flesh over time. Victims of its sting find their wounds drying out and cracking unless treated promptly.
+
+3) Frostwing Wasp - Its wings frosted with ice crystals, this wasp thrives in cold mountainous regions. Its sting numbs flesh with freezing venom, slowing victims' movements until they warm up or receive aid.
+
+4) Bloodthorn Wasp - Deep blood-red with a barbed, serrated stinger designed to tear as it withdraws.
+Its wounds bleed profusely and refuse to clot, dealing ongoing Harm 1 until the wound is properly bound.
+
+5) Hive Guardian - Larger and more aggressive than standard giant wasps, these protect the hive entrance. They have Heart 4 and deal Harm 4 with their stinger jabs when defending the nest itself.
+
+6) Sporecarrier Wasp - Infected with a parasitic fungus that grows across its body in pale patches, this wasp spreads spores to new hosts. When killed, it bursts into a cloud of infectious spores that can sicken nearby creatures.
+

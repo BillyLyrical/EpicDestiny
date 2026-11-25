@@ -1,0 +1,41 @@
+NAME: Yeti
+HEART: 3 (large humanoid brute)
+ARMOUR: Natural (thick matted fur and tough hide)
+TERRITORY: Snow-capped mountains, icy caves, frozen wastelands
+TAGS: Stealthy, Territorial, Terrifying, Cold-Adapted, Ambusher, Solitary
+
+ATTACKS:
+- Rending Claws (Harm 3, close, messy): Razor-sharp blackened claws tear through flesh and bone in savage swipes.
+- Frostbite Slam (Harm 2, close, knockback): A powerful blow that sends victims sprawling into the ice, leaving them numb with cold.
+
+SPECIAL QUALITIES:
+- Snowcloak: In snowy or icy environments the yeti blends seamlessly with its surroundings, nearly invisible until it strikes.
+- Frost Aura: The air around the yeti is unnaturally cold; frost forms on nearby surfaces and non-adapted creatures struggle to move and fight effectively.
+
+TACTICS:
+1) Ambush prey from within the snow, using camouflage to remain unseen until the moment of attack.
+2) Drag victims into deeper freezing cold where it holds the advantage over warm-blooded hunters.
+3) Retreat into the icy wilderness when injured, luring pursuers into deadly terrain and traps.
+
+INSTINCTS:
+- To protect its mountain territory from any intruders who trespass.
+- To hunt and devour warm-blooded creatures that wander too high.
+- To hoard shiny objects and trinkets found among the dead or lost travelers.
+
+DESCRIPTION:
+The yeti is a towering ape-like creature covered in thick matted fur that glistens with frost crystals. Its eyes glow pale blue like distant stars, and its breath freezes in the air forming icy plumes. Blackened cracked claws hang from massive hands, and when it roars the sound echoes through the mountains like a blizzard howling through stone. Yetis are solitary cunning predators lurking in the highest peaks where few dare to tread. They are not mindless beasts but ancient hunters steeped in the magic of frozen wastes, patient and deliberate in their stalking.
+
+VARIANTS:
+
+1) Crimson-Fur Yeti - This yeti's coat is permanently stained red from the blood of its victims. It hunts with insatiable hunger and enters a feeding frenzy when wounded, striking faster and harder but leaving itself open to counterattacks. Its claws deal Harm 3 in close messy strikes while it bears the Reckless tag during frenzies.
+
+2) Howl-Singer Yeti - Touched by mountain spirits this yeti can summon blinding snowstorms with a piercing cry. When threatened it unleashes its Howl-Song which fills the area with swirling ice and wind, impairing vision and movement for all who are not adapted to extreme cold.
+
+3) Cliff-Dancer Yeti - Adapted to the steepest rock faces this variant drops from above onto prey below. It pins victims against stone or ice with its full weight, dealing ongoing pressure damage while it feeds. Its ambushes come from reach and near ranges as it leaps from ledges.
+
+4) Glacier-Horn Yeti - Jagged crystalline horns protrude from this yeti's skull like frozen spears. Before closing in it hurls shards of ice at enemies from far range, dealing Harm 2 with piercing effect that can pin targets to walls or ground. Its fur is encrusted with frost that glitters dangerously.
+
+5) Mist-Pelt Yeti - This spectral variant flickers like a heat mirage even in freezing air. Its form phases partially through solid objects allowing it to strike from impossible angles and bypass natural armour entirely. Victims feel cold fingers pass through their defenses before the wound appears.
+
+6) Deep-Wound Yeti - The claws of this yeti leave wounds that never fully heal as long as the victim remains in cold environments. Each strike inflicts Harm 2 but also creates a lingering frozen injury that saps strength and slows movement over time unless treated with fire or warmth.
+

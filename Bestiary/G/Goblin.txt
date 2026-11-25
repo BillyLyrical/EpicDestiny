@@ -1,0 +1,42 @@
+NAME: Goblin
+HEART: 2 (small, wiry creature; breaks or routs after a few solid hits)
+ARMOUR: None (tattered clothing offers no real protection)
+TERRITORY: Caves, forests, abandoned ruins, sewers, taverns, lonely roads
+TAGS: Sneaky, Cowardly, Vicious, Pack Hunter, Nimble, Hoarder, Devious
+
+ATTACKS:
+- Rusty Dagger (Harm 2, Close, Piercing): A crude, corroded blade thrust at exposed flesh. The wound is small but nasty, prone to infection if not cleaned.
+- Ambush Strike (Harm 3, Close, Surprise): When attacking from concealment or the shadows, the goblin's first strike lands harder, catching the victim off guard.
+
+SPECIAL QUALITIES:
+- Nimble Escape: When outnumbered or injured, a goblin can disengage and retreat without penalty, slipping away into darkness or cover.
+- Pack Tactics: Goblins fight better in numbers. When two or more goblins attack the same target, their strikes are harder to dodge and their morale is steadier.
+- Trap Sense: Years of living in dangerous places have given goblins an instinct for snares, pitfalls, and crude traps set by others.
+
+TACTICS:
+1) Ambush from shadows, striking at isolated or distracted targets first.
+2) Use numbers to overwhelm; swarm a single victim rather than spreading out.
+3) Flee if outmatched or taking heavy harm, regrouping to return with reinforcements or a trap.
+
+INSTINCTS:
+- To steal and hoard shiny things, especially coins, jewelry, and polished metal trinkets.
+- To avoid direct confrontation with stronger foes, preferring tricks and traps over fair fights.
+- To torment the weak and helpless, delighting in causing chaos and suffering for its own sake.
+
+DESCRIPTION:
+A small, wiry creature standing barely three feet tall, with beady eyes that gleam with malice and a wicked grin that reveals needle-like teeth. Goblins wear tattered clothing scavenged from travelers or corpses, and wield crude, rusted weapons cobbled together from scrap metal and bone. Their true danger lies not in their size or strength but in their cunning, unpredictability, and willingness to strike when least expected. They move with a skittering, jerky gait, always darting between cover, never standing still long enough to be hit easily.
+
+VARIANTS:
+
+1) Gutter Goblin - A twisted, sewer-dwelling variant with slick greenish skin and glowing yellow eyes. It can climb walls and ceilings, and its dagger is coated in a crude poison that causes temporary blindness. Heart 2, Harm 2 (poison adds ongoing harm). Territory: sewers, cellars, underground tunnels.
+
+2) Púca-Rider - These goblins ride ragged, emaciated horses that seem almost spectral, their hooves leaving no prints. The mounts' eyes glow faintly in the dark, and the goblins wear patchwork cloaks made of stolen cloth with faces smeared in ash. They lead travelers astray before robbing them blind. Heart 3 (mounted), Harm 2. Territory: lonely roads, moors, crossroads at night.
+
+3) Harpy's Brood - Scrawny goblins with mangy feathers sprouting from their arms and backs. They can't truly fly but leap and glide unnervingly well, scavenging over battlefields and ambushing weakened travelers. Their shrill cackling cries echo through the hills, and their feathers carry a disease that causes hallucinations if inhaled. Heart 2, Harm 2. Territory: rocky hillsides, ruins, high places overlooking roads.
+
+4) Goblin Cartographers - A band obsessed with mapping every inch of the world, carrying scrolls and quills while arguing loudly over the placement of rocks and trees. Their maps are nonsensical and magical, causing those who follow them to become hopelessly lost. They're more interested in their work than fighting but will defend themselves viciously if interrupted. Heart 2, Harm 1 (quill scratches). Territory: anywhere they're currently mapping; often found at crossroads or landmarks.
+
+5) Ale-Swilling Tavern Goblin - Perpetually drunk goblins lurking in tavern corners, stealing mugs of ale and causing chaos by spilling drinks or starting brawls. They have bulbous noses, red-rimmed eyes, and a knack for tripping patrons or spiking drinks. When sober enough to fight, they're surprisingly vicious with tankards and bottle shards. Heart 2, Harm 2 (blunt). Territory: taverns, inns, alehouses.
+
+6) Black Cauldron Stirrer - These goblins carry a small, blackened cauldron that they claim can bring the dead back to life, using it to extort villages into making sacrifices. In reality, the cauldron only creates shambling, mindless husks, and each use slowly consumes the goblins' own souls. They're fanatical and ruthless in their demands. Heart 3 (fanaticism), Harm 2. Territory: village outskirts, graveyards, places of death and mourning.
+

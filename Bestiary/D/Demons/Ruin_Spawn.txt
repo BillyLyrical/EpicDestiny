@@ -1,0 +1,42 @@
+NAME: Ruin Spawn
+HEART: 3 (tough alien flesh, breaks under sustained assault)
+ARMOUR: Natural (dense hide resists blades and blunt force alike)
+TERRITORY: Abyssal rifts, ruined strongholds, places where order has already begun to fail
+TAGS: Chaotic, Destructive, Planar, Terrifying, Pack Hunter, Reach
+
+ATTACKS:
+- Claw Sweep (Harm 3, reach): Swings both arms in a wide arc that catches multiple foes, tearing at armor and flesh alike
+- Gore Charge (Harm 4, close): Lowers its horned head and charges forward, trampling obstacles and anyone foolish enough to stand in its path
+- Rend (Harm 2, hand): Grabs with hooked claws and pulls apart what it holds, leaving ragged wounds that bleed freely
+
+SPECIAL QUALITIES:
+- Abyssal Vitality: Does not tire or grow hungry; fights until destroyed rather than retreating when wounded
+- Chaos Aura: Those nearby find their plans unraveling - tools break, words are misunderstood, allies hesitate at critical moments
+- Regeneration: Minor wounds close over minutes as alien cells knit together; only fire and holy artifacts halt the process
+
+TACTICS:
+1) Charges the most heavily armed foe to draw attention while packmates flank weaker targets
+2) When wounded, grows more reckless and aggressive rather than seeking cover
+3) Uses terrain destructively - topples walls, shatters pillars, creates chaos that benefits its unpredictable fighting style
+
+INSTINCTS:
+- Tear down what stands tall; bring structures, hierarchies, and fortifications to ruin
+- Spread disorder wherever it goes; leave nothing as it found it
+
+DESCRIPTION:
+A Ruin Spawn stands nearly eight feet tall, its body a twisted fusion of muscle, bone, and chitinous plates that seem grown rather than born. Two curved horns spiral from its forehead, and its eyes burn with cold red light that sees not just the present but the decay waiting in all things. It moves with jerky, unpredictable motions - one moment still as stone, the next exploding into motion without warning. Its hands end in hooked claws that drip a corrosive fluid, and when it speaks, the sound is like grinding stones mixed with distant laughter. The air around it smells of ozone and old blood.
+
+VARIANTS:
+
+1) Skitterling - A small demon no taller than a child, moving on four limbs with elongated arms that end in needle-like fingers. Heart 2, but attacks in swarms of three to five. Its special quality is Burrow: it can dig through soft earth and rubble quickly, emerging beneath foes to claw upward. Skitterlings prefer to undermine foundations - literally and figuratively - gnawing at supports and sowing doubt among defenders before the larger demons arrive.
+
+2) Warlord Incarnate - A towering demon champion wearing armor forged from the bones of defeated heroes. Heart 5, Heavy Armour (bone and iron plates). It wields a massive axe that deals Harm 4 on any swing and can cleave through shields as if they were parchment. Its special quality is Command: nearby lesser demons fight with renewed fury when it is present, and its mere appearance causes unarmored foes to falter. Warlords lead Abyssal assaults personally, standing at the front where death comes thickest.
+
+3) Whisperer of Ruin - A slender, almost elegant demon that moves silently and speaks in a voice like silk over gravel. Heart 2, Light Armour (fine robes that shimmer with unnatural light). Instead of claws it carries a dagger that deals Harm 2 but always strikes vital spots - the wound may be small but it bleeds heavily and slows recovery. Its special quality is Persuasion: it can convince one target to act against their own interests for a brief moment, creating openings for its allies. Whisperers infiltrate courts and councils before the physical invasion begins.
+
+4) Furnace Fiend - A demon wreathed in perpetual smoke and embers, its body composed partly of living rock that glows from within. Heart 4, Natural Armour (stone-like skin). Its attacks deal Harm 3 and ignite flammable materials on contact; a single strike can start fires that spread rapidly. Special quality is Heat: the air around it grows oppressive and hot, causing discomfort to those who must fight near it for extended periods. Furnace Fiends are sent when the Abyss wants something not just destroyed but consumed by fire.
+
+5) Bone Collector - A gaunt demon that carries a sack of bones behind which it drags itself on knobby knees. Heart 3, None (its body is fragile but it fights with desperate ferocity). It attacks with a staff made from fused femurs, dealing Harm 2, but its true power lies in its special quality: Reanimation. Bones near it - animal or human - can stir and move as crude servants for a short time, creating distractions and additional threats. Bone Collectors are scavengers that arrive after the fighting to gather what remains.
+
+6) Tide Caller - A demon with webbed hands and feet, gills along its neck, and eyes like deep water. Heart 4, Natural Armour (thick, rubbery skin). It fights with a trident that deals Harm 3 and can pull foes toward it from near range. Its special quality is Drown: wherever it stands, moisture gathers - puddles form, walls weep, and eventually shallow water covers the ground, making footing treacherous for those not adapted to wet conditions. Tide Callers are deployed when the Abyss wishes to corrupt fresh water sources or sink coastal settlements.
+

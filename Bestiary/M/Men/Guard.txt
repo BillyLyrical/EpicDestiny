@@ -1,0 +1,38 @@
+NAME: City Watch or Militia
+HEART: 2 (standard human guard)
+ARMOUR: Medium (chainmail or brigandine)
+TERRITORY: Cities, towns, guard posts, patrol routes
+TAGS: Organized, Vigilant, Disciplined, Close, Reach
+
+ATTACKS:
+- Shortsword Thrust (Harm 2, close): A quick, practiced stab aimed at vital spots. If the target is already wounded or off-balance, this strike can drop them outright.
+- Spear Jab (Harm 2, reach): An extended thrust that keeps foes at bay while still landing solid blows. Effective against charging enemies and useful for holding a line.
+
+SPECIAL QUALITIES:
+- Shield Wall: When fighting alongside another ally carrying a shield, incoming Harm is reduced by 1 as they interlock defenses and cover each other's gaps.
+
+TACTICS:
+1) Fight in formation with allies to protect flanks and maintain mutual support.
+2) Use shields and defensive stances to hold the line against superior numbers.
+3) Call for reinforcements when outnumbered or facing a skilled opponent.
+INSTINCTS:
+- To maintain order and protect the innocent within their jurisdiction.
+- To enforce the law, even with force if necessary.
+
+DESCRIPTION:
+A stern-faced guard clad in chainmail, their shield emblazoned with the crest of their city or town. The City Watch patrols the streets with a watchful eye, ready to respond to trouble at a moment's notice. While not as skilled as professional soldiers, their loyalty and determination make them formidable when defending their home. They prefer to subdue troublemakers peacefully but will draw blood if the situation demands it.
+
+VARIANTS:
+
+1) Ironcloak Sentinels - Heavily armored guards who patrol city walls and gates in reinforced chainmail cloaks. Armed with halberds, they fight in tight formations that make them deadly in groups. Their armor is Heavy rather than Medium, and their halberd strikes deal Harm 3 at reach. They are trained to hold chokepoints and will not retreat until ordered or killed.
+
+2) Lantern Watch - Night watchmen who carry colored glass lanterns to signal each other through the city's dark alleys. Skilled trackers of criminals, they use their lanterns to blind foes momentarily before striking with short swords at Harm 2 close range. They operate in pairs and can coordinate attacks from multiple directions, making escape difficult for those caught after dusk.
+
+3) Houndmasters - Guards who patrol with trained attack dogs that track fugitives and intimidate troublemakers. The hounds deal Harm 1 but are relentless, always returning to bite even when wounded. The masters themselves fight with short swords at Harm 2 close range while commanding their beasts to flank and harass enemies. A houndmaster can call for backup from nearby patrols through whistle signals that carry far into the night.
+
+4) Riverwardens - A militia that patrols city waterways in small boats, catching smugglers and thieves on the docks and canals. Skilled swimmers and fighters, they use harpoons at reach dealing Harm 2 to pull enemies into the water or onto their boats. They carry nets to immobilize foes and are comfortable fighting in wet, slippery conditions where others struggle.
+
+5) Blackstone Arbiters - Grim enforcers known for their black cloaks and stone-faced demeanor who maintain order in the city's slums. Hardened against bribery and intimidation, they carry manacles to restrain criminals rather than kill them. Their short sword strikes deal Harm 2 at close range, but their real power lies in their network of informants and their ability to track down anyone hiding within the city limits.
+
+6) Crossbow Sentries - Guards stationed on rooftops and towers who pick off threats from a distance with deadly precision. Their crossbows fire bolts at far range dealing Harm 2, and they can coat bolts with sleeping poison to incapacitate rather than kill targets. They work in teams of two or three, covering each other's blind spots and providing overlapping fields of fire that make approaching their positions dangerous.
+

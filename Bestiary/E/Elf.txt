@@ -1,0 +1,38 @@
+NAME: Elf
+HEART: 2 (standard humanoid frame)
+ARMOUR: Light with Ward (fine leather reinforced by subtle enchantments)
+TERRITORY: Ancient forests, hidden glades, mystical ruins
+TAGS: Graceful, Magical, Wise, Stealthy, Precise
+
+ATTACKS:
+- Elven Longbow (Harm 2, Near, Precise): A whisper-thin arrow flies true, finding gaps in armor and striking vital points with surgical accuracy
+
+SPECIAL QUALITIES:
+- Fey Step: Once per battle, the elf blinks out of sight and reappears a short distance away, escaping danger or gaining tactical advantage as if stepping between moments
+
+TACTICS:
+1) Strike from concealed positions at range before revealing themselves
+2) Use terrain and magic to remain elusive, never standing still long enough to be pinned down
+3) Retreat gracefully when pressed into melee, regrouping to strike again
+
+INSTINCTS:
+- To protect ancient lands and secrets from those who would desecrate them
+- To outwit and outmaneuver foes through cunning rather than brute force
+
+DESCRIPTION:
+A tall, slender figure with sharp features and an otherworldly glow that seems to emanate from within. The elf moves with effortless grace, each step silent and deliberate as if they have all the time in the world. Clad in finely crafted leather armor that gleams faintly with magical energy, they carry a bow that hums softly when drawn. Their eyes hold centuries of wisdom, making their presence both captivating and intimidating to those who meet them.
+
+VARIANTS:
+
+1) Thornbound Exiles - Outcast elves marked with thorny tattoos signifying their banishment, these fiercely territorial hunters live deep in the forest where they excel at trapping and ambush tactics. They deal Harm 3 with their snares and poisoned blades, and while distrustful of outsiders, they may trade forest knowledge for rare supplies. Their exile has made them harder and more pragmatic than their kin.
+
+2) Moonveil Stalkers - Emerging only under moonlight, these pale-skinned elves with silver hair blend seamlessly into the night. They are master trackers whose arrows fly unseen in darkness, dealing Harm 3 when striking from shadow. Nearly invisible after dark, they move silently across any terrain and prefer to hunt in coordinated pairs that flank their prey before loosing volleys of silent bolts.
+
+3) Riverwhisper Traders - Living aboard small boats and rafts, these elves travel waterways trading crafted goods between settlements. They can breathe underwater for short periods and possess an innate sense of river currents and weather patterns. Their trade goods often carry minor enchantments, and they use their knowledge of water routes to move information as well as merchandise across vast distances.
+
+4) Frostroot Sentinels - Guardians of ancient groves in the frozen north, these elves have skin pale as snow and eyes like ice crystals. They wield weapons carved from enchanted frostwood that deal Harm 3 and leave wounds that refuse to heal properly in cold weather. Resistant to freezing temperatures, they can freeze standing water with a touch and maintain vigil over their territories through centuries of unbroken watch.
+
+5) Shadowthorn Spies - Covert operatives who serve hidden enclaves as scouts and infiltrators, these elves wear cloaks that seem to drink light itself. They carry daggers coated in paralyzing venom that deals Harm 2 but leaves victims frozen in place for a time. Masters of stealth and deception, they can become nearly invisible for brief moments and excel at gathering secrets from unsuspecting targets.
+
+6) Starleaf Healers - Dwelling in secluded glades where starlight filters through ancient trees, these elves tend to the sick and wounded using herbs gathered under specific celestial alignments. They can mend wounds with a touch when working beneath open sky at night, though their powers wane during daylight hours. Their healing knowledge extends to poisons and curses alike, making them valuable allies to those who can reach their remote sanctuaries.
+

@@ -1,0 +1,41 @@
+NAME: Bear
+HEART: 3 (large, tough brute)
+ARMOUR: Natural (thick fur and dense hide)
+TERRITORY: Forests, mountains, tundras, lakeshores
+TAGS: Solitary, Strong, Territorial, Animal, Keen Smell
+
+ATTACKS:
+- Maul (Harm 3, hand, Messy): Crushing bite that tears flesh and bone; leaves deep wounds that bleed heavily.
+- Claw Swipe (Harm 2, hand, Forceful): Sweeping arc of curved claws that knocks targets back or drags them off balance.
+
+SPECIAL QUALITIES:
+- Unyielding: When reduced to Heart 0, the bear staggers but does not fall; it makes one final desperate attack before collapsing.
+- Keen Smell: Tracks prey by scent over long distances and through darkness; detects hidden creatures or food sources easily.
+
+TACTICS:
+1) Charges headlong at threats to intimidate or crush them with raw momentum.
+2) Uses size and strength to grapple, pin, and hold prey while delivering crushing bites.
+3) Retreats to defensible terrain like dense brush or rocky outcrops if badly wounded or outnumbered.
+
+INSTINCTS:
+- To defend its territory from intruders, especially during feeding season.
+- To secure enough food for survival and winter fat reserves.
+- To protect its cubs with lethal aggression toward any approaching threat.
+
+DESCRIPTION:
+Bears are massive, powerful creatures with shaggy fur, sharp curved claws, and a roar that shakes the ground beneath your feet. They move with deliberate weight, each step measured and strong, yet when they attack they become terrifyingly fast. Solitary hunters and foragers, bears can take down large prey or defend their domain with brutal efficiency. Their presence commands both awe and dread; to encounter one is to face the raw power of the wild itself.
+
+VARIANTS:
+
+1) Grizzly Bear - A hulking brown-furred predator of mountains and forests whose muscles ripple beneath thick hide. Its roar can be heard for miles, shaking leaves from trees. Special move: Terrifying Roar - once per encounter it lets out a bone-shaking bellow that freezes nearby creatures in place or sends them fleeing; those who stand their ground feel their courage tested as primal fear grips them.
+
+2) Polar Bear - White-furred giant of frozen tundras, its thick blubber and fur insulating against bitter cold. Expert swimmer and hunter that stalks seals on ice floes with patient cunning. Special move: Icebreaker Charge - charges through snow and ice without slowing, knocking aside obstacles and striking with Harm 4 on the initial impact as it crashes into its target.
+
+3) Rabid Bear - Driven mad by disease or curse, this bear froths at the mouth with bloodshot eyes and erratic but relentless movements. It attacks anything that moves, friend or foe alike. Special move: Frenzied Assault - makes two rapid claw attacks in succession but tears at itself in its madness, taking Harm 1 to itself after each frenzied turn as it wounds itself along with its prey.
+
+4) Raccoon Bear - Smaller, clever cousin resembling a cross between bear and raccoon; nimble, curious, and surprisingly dexterous with paws that manipulate objects like hands. Heart 2 instead of 3. Special move: Cunning Trickster - uses environment creatively by throwing rocks, creating distractions, or manipulating objects to gain tactical advantage through clever positioning rather than brute force.
+
+5) Fey Bear - Mystical protector of ancient forests whose fur shimmers with otherworldly glow; speaks in riddles and is revered by druids and woodland spirits. Special move: Nature's Wrath - calls upon the forest itself as vines snare foes (Harm 1, immobilized) and roots trip them while awakened woodland spirits aid the bear in combat.
+
+6) Lake Bear - Adapted to aquatic life with sleek water-resistant coat and webbed paws; expert fisher that dives deep to catch prey beneath the surface. Special move: Drowning Grasp - on a successful hit drags prey into deep water where they must struggle for air; underwater the bear strikes with Harm 3 while its victim gasps and flails helplessly.
+

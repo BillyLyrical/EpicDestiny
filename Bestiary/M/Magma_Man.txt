@@ -1,0 +1,43 @@
+NAME: Magma Man
+HEART: 3 (tough brute, large humanoid)
+ARMOUR: Natural (molten, semi-fluid body that shifts and reforms)
+TERRITORY: Volcanic craters, lava flows, geothermal vents, underground magma chambers
+TAGS: Elemental, Fire, Territorial, Stoic, Volcanic, Geothermal Sense, Reach
+
+ATTACKS:
+- Molten Fist (Harm 3, hand): A crushing blow from a fist of flowing rock that sears flesh and leaves burning wounds that fester.
+- Lava Splash (Harm 2, near, area): Hurls globules of molten slag in an arc, scorching multiple foes and igniting flammable materials.
+- Fiery Embrace (Harm 2, hand, grapple): Grabs a foe with both arms, squeezing and burning until they are released or consumed.
+
+SPECIAL QUALITIES:
+- Living Lava: Immune to fire and heat-based attacks. Radiates intense heat that scorches anyone who touches it or stands too close for long.
+- Volcanic Resilience: Can reform its body from surrounding molten rock if destroyed, unless its core is cooled with water or ice or shattered by a massive blow.
+- Geothermal Sense: Detects vibrations and heat signatures through the ground, making stealth approaches nearly impossible within its territory.
+
+TACTICS:
+1) Opens combat with Lava Splash to scatter foes and force them into vulnerable positions near lava flows.
+2) Advances on the strongest opponent, trading Molten Fist blows while using its fluid body to dodge counterattacks.
+3) Uses Fiery Embrace on weakened or isolated foes to remove them from the fight through sustained burning damage.
+
+INSTINCTS:
+- To protect the volcano and its hidden treasures from intruders
+- To punish those who disrespect the sacred fire or pollute the vents
+- To maintain the balance between earth and flame within its domain
+
+DESCRIPTION:
+A towering figure of molten rock and flowing lava, constantly shifting and reforming like a living sculpture. Its eyes glow like embers deep in caverns of cooling stone, and when it speaks, the sound is a rumbling growl that echoes like distant thunder from the mountain's heart. Magma Men move with deliberate, heavy steps that crack the ground beneath them, leaving trails of smoking ash. They are ancient, patient beings who have watched civilizations rise and fall while they tend their eternal fires below.
+
+VARIANTS:
+
+1) The Caldera Warden - A massive guardian standing at the rim of a sacred crater, its body etched with glowing runes that pulse like a slow heartbeat. Heart 4, Ward armour from the protective magic of the runes. Commands lesser fire spirits and can trigger controlled eruptions to bury intruders in fresh lava flows.
+
+2) The Cinderspeaker - A leaner, more refined Magma Man whose body is studded with volcanic crystals that chime when it moves. Lower physical power but greater spiritual insight; Harm 1 on attacks but can summon a fire spirit ally (Heart 2, Harm 2) to fight beside it and commune with the volcano's ancient memories.
+
+3) The Forgehand - A hulking smith whose arms end in massive hammers of cooled basalt. Heart 3, Heavy armour from plates of forged volcanic metal fused to its body. Deals Harm 4 with its hammer strikes and can create crude weapons or tools from molten ore during combat, offering them to allies or hurling them at foes.
+
+4) The Smoke Stalker - A stealthy variant shrouded in a perpetual cloud of cooling ash that obscures its form. Heart 2, Light armour from the insulating ash layer. Moves silently despite its size and strikes from concealment with Harm 3 surprise attacks before melting back into the smoke to reposition.
+
+5) The Flame Weaver - An agile, dancer-like Magma Man whose body flows like liquid fire rather than solid rock. Heart 2 but exceptionally fast; can move through enemies in a single turn, dealing Harm 1 to each it passes and igniting them with trailing sparks of flame.
+
+6) The Volcanic Heart - A colossal ancient being that is the physical manifestation of the volcano itself. Heart 5, Heavy natural armour from layers of compressed stone and magma. Its attacks deal Harm 4 across wide areas, and when struck down it triggers a minor eruption that reshapes the battlefield with new lava channels and steam vents.
+

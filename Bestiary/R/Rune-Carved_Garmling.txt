@@ -1,0 +1,41 @@
+NAME: The Rune-Carved Garmling
+HEART: 4 (huge monster/champion)
+ARMOUR: Ward (rune-empowered bones)
+TERRITORY: Ancient burial mounds, cursed forests, forgotten crypts
+TAGS: Planar, Magical, Pack Leader, Terrifying
+
+ATTACKS:
+- Rune-Etched Fangs (Harm 4, Close): The Garmling lunges with spectral fangs that drip arcane energy. Its bite sears runes of pain into the flesh of its victim, leaving a mark that throbs with cold fire until magically cleansed.
+
+SPECIAL QUALITIES:
+- Runic Howl: When the Garmling howls, the sound echoes with the anguish of the dead. All who hear it feel runes of agony carve themselves into their skin, dealing Harm 2 and leaving an ongoing mark that pulses with pain. This howl can also summon spectral allies from nearby burial mounds.
+- Rune-Bound Regeneration: Standing on hallowed or cursed ground, the Garmling's bones knit together with rune-forged energy at the start of each turn, restoring its vitality.
+- Spectral Pack Leader: The Garmling commands a pack of up to six spectral warriors, directing them with eerie growls and howls. It fights as their leader, coordinating attacks and protecting its charges.
+
+TACTICS:
+1) Howl at the start of combat to summon spectral warriors and carve runes of pain into all foes within earshot.
+2) Target the weakest or most isolated foe first, using its speed to flank and overwhelm them with its pack.
+3) If severely wounded, retreat to a nearby burial mound to regenerate while its spectral warriors hold off enemies.
+
+INSTINCTS:
+- To guard ancient burial sites at all costs, punishing any who disturb the dead.
+- To howl its mournful song to summon allies when threatened.
+- To hunt intruders with brutal efficiency, leaving no survivors.
+
+DESCRIPTION:
+A massive, skeletal wolf with glowing runes etched into its bones, the Rune-Carved Garmling is a terrifying guardian of ancient secrets. Its hollow eye sockets burn with an otherworldly light, and its howls echo with the anguish of the dead. The runes on its bones pulse with arcane power, and its fangs drip with spectral energy. When it howls, the very air seems to shudder, and runes of pain sear themselves into the flesh of those who hear it. This monstrous spirit is a relentless foe, commanding packs of Spectral Warriors to slaughter any who dare disturb its resting place.
+
+VARIANTS:
+
+1) Bone-Weaver Garmling - This variant's runes pulse with animating energy that stirs bone fragments around it into motion. It weaves these shards into shields against attacks and hurls them as projectiles dealing Harm 2 at near range. Its body is reinforced by the constant flow of bone-dust, granting it Natural armour from its own weaving abilities.
+
+2) Grave-Singer Garmling - Instead of a howl, this variant produces a mournful song that echoes through burial mounds like wind through hollow teeth. Those who hear it must resist being overcome by grief and despair; some drop their weapons, others flee in terror, remembering loved ones long buried. Its Song of the Dead deals Harm 1 but imposes powerful emotional effects on all within earshot.
+
+3) Rune-Eater Garmling - This variant hunts magical creatures and artifacts, consuming runes to fuel its own power. When it kills a foe bearing magic items or inscriptions, it grows temporarily stronger, its bones glowing brighter with each consumed symbol. Its attacks deal Harm 4 and it bears the Hoarder tag as it collects consumed runes within its skeletal frame.
+
+4) Pack-Born Garmling - Smaller than the standard Garmling but found in larger numbers of up to a dozen individuals. Each deals only Harm 2 with its bite, but they overwhelm through sheer numbers and coordinated attacks. They have Heart 3 each but fight as an organized pack with high morale, never breaking until their leader falls.
+
+5) Mound-Warden Garmling - Bound to a single burial mound, this variant becomes nearly invincible when defending its territory. It has Heart 5 while on its home ground and can regenerate even without hallowed soil. However, if dragged away from the mound by force or trickery, it weakens significantly, dropping to Heart 3 as its connection to the earth fades.
+
+6) Spirit-Howler Garmling - This variant's howl doesn't just summon spectral warriors; it can banish spirits or call forth the ghosts of specific individuals who died nearby. Its special quality allows it to target particular foes with personalized hauntings, dealing Harm 2 and imposing fear based on their past regrets and unfinished business in life.
+

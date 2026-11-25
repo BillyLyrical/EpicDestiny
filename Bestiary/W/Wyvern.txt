@@ -1,0 +1,42 @@
+NAME: Wyvern
+HEART: 3 (large horse-sized predator with natural toughness)
+ARMOUR: Natural (scaled hide)
+TERRITORY: Mountain peaks, jagged cliffs, remote wilderness
+TAGS: Flying, Territorial, Predatory, Venomous, Aerial Hunter, Keen Senses
+
+ATTACKS:
+- Venomous Stinger (Harm 3, close): The wyvern whips its barbed tail forward, driving the stinger into flesh. Venom courses through the wound, causing ongoing harm until treated or the toxin wears off.
+- Dive Bomb (Harm 4, far to close): From high above, the wyvern folds its wings and plunges like a stone, talons extended. The impact is devastating but leaves it vulnerable as it pulls up from the dive.
+
+SPECIAL QUALITIES:
+- Aerial Predator: In the sky, the wyvern is nearly untouchable. It circles at altitude where few weapons reach, picking its moment with patient precision.
+- Keen Senses: Its eyes detect movement and heat from great distances. Prey hiding in brush or shadow means little against a hunter that sees through light obscurement and low light alike.
+- Terrifying Roar: A bone-chilling shriek that echoes across valleys. Creatures nearby must steel themselves or find their courage breaking, legs trembling as instinct screams at them to flee.
+
+TACTICS:
+1) Circle high above hunting grounds, scanning with keen eyesight for any sign of prey
+2) Select a vulnerable target and dive bomb it, then immediately retreat upward before counterattack can land
+3) If grounded or wounded, use venomous stinger repeatedly on the nearest threat while backing toward escape route
+
+INSTINCTS:
+- Hunt and kill for food or sport, preferring large mammals that provide substantial meals
+- Defend its territory fiercely from any intruder, whether rival predator or passing traveler
+- Retreat to the skies when outmatched, trading ground for altitude where it holds advantage
+
+DESCRIPTION:
+The wyvern is a creature of primal majesty and terror, a scaled predator that rules mountain skies with ruthless efficiency. Its body is lean and muscular, built for speed and power, with two powerful legs ending in razor-sharp talons meant to tear through hide and bone. Vast leathery wings cast ominous shadows as it soars overhead, the rhythmic beating echoing across valleys below. The wyvern's most fearsome weapon rests at its tail tip: a venomous stinger that drips with deadly toxin capable of felling even hardy prey. Solitary by nature, each wyvern claims vast territories marked by the bones of previous victims scattered near its cliffside lair. Though lacking true dragon intelligence, these hunters are patient and calculating, stalking targets for hours before striking with lethal precision.
+
+VARIANTS:
+
+1) Thornback Wyvern - This variant sports thick, thorn-like protrusions along its spine and tail that serve as both warning and weapon. When grabbed or attacked in melee, the thorns rake the attacker for Harm 2. Its scales are rougher and duller than standard wyverns, giving it a more ancient, weathered appearance suited to rocky highland environments where it blends with craggy outcroppings.
+
+2) River Wyvern - Adapted to wetland hunting, this pale-green variant has webbed talons and can dive underwater for short periods to ambush fish, amphibians, and wading birds. Its venom acts differently than the mountain variety: slower to kill but causing progressive paralysis that leaves prey alive but helpless, perfect for fresh meat consumption. It nests on river islands rather than cliffs.
+
+3) Shadow Wyvern - Living in deep forests where sunlight barely penetrates, this variant has evolved near-invisibility in dim light through dark, light-absorbing scales. Smaller and more agile than its open-sky cousins, it strikes from darkness with a Harm 3 stinger attack that often catches prey completely off guard. It prefers hunting at dawn and dusk when shadows are longest.
+
+4) Sand Wyvern - This desert-dwelling variant features pale, sand-colored scales that make it nearly invisible against dunes and rocky wastelands. It can burrow briefly to ambush from below or escape midday heat, emerging only during cooler hours. Its stinger delivers a venom mixed with fine silica particles that cause additional internal damage as the creature moves.
+
+5) Ironscale Wyvern - Unusually thick, metallic-looking scales give this variant Heavy natural armor at the cost of reduced speed and maneuverability in flight. It compensates with a powerful bite attack dealing Harm 4 in addition to its stinger, often pinning prey between jaws and talons before delivering the killing venomous strike. Found in volcanic regions where mineral-rich soil contributes to its distinctive hide.
+
+6) Ancient Wyvern - Centuries old and wiser than typical wyverns, this variant possesses a subtle magical aura that grants it Ward-level protection against mundane weapons. It hunts with extraordinary patience, sometimes waiting days for the perfect moment rather than striking impulsively. Its eyes hold intelligence bordering on cunning, and it has been known to manipulate weaker creatures into leading prey into its territory before making its move.
+

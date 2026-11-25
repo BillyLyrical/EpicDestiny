@@ -1,0 +1,41 @@
+NAME: Hippopotamus
+HEART: 4 (huge, barrel-chested beast; takes a lot to put down)
+ARMOUR: Natural (thick, rubbery hide that shrugs off light blows)
+TERRITORY: Rivers, swamps, lakes, and muddy banks
+TAGS: Territorial, Aggressive, Massive, Aquatic, Pack Hunter, Messy
+
+ATTACKS:
+- Crushing Bite (Harm 4, hand): Jaws snap shut with bone-breaking force; can grab prey and drag it underwater to drown.
+- Trample (Harm 3, close, area): Charges forward on land, crushing anything in its path into the mud.
+
+SPECIAL QUALITIES:
+- Aquatic Ambush: Moves swiftly and silently submerged; when attacking from underwater, its trample deals Harm 4 instead of 3.
+- Territorial Fury: When defending its stretch of river or lake, it fights with desperate savagery - its hide seems to thicken (armour steps down harm by 2) and its strikes land harder (all attacks deal Harm 5).
+
+TACTICS:
+1) Ambush intruders from underwater, lunging with massive jaws.
+2) Charge threats on land, trampling everything in its path.
+3) Retreat to deeper water to lure pursuers into its domain.
+
+INSTINCTS:
+- Defend its territory at all costs.
+- Dominate its stretch of river or lake.
+- Crush and drown any perceived threat.
+
+DESCRIPTION:
+The hippopotamus is a hulking, river-dwelling beast with a barrel-shaped body, thick gray hide, and a mouth that can open wide enough to swallow a man whole. Despite its seemingly docile appearance when wallowing in the mud, it is one of the most dangerous creatures in its habitat - fiercely territorial and quick to attack anything that encroaches on its domain. Its sheer size and strength make it a force to be reckoned with, and its bellowing roar can be heard for miles. Hippos move surprisingly fast both in water and on land, and they hunt in loose pods that defend shared territory against rivals and predators alike.
+
+VARIANTS:
+
+1) Mire King Hippopotamus - This algae-covered beast rules the deepest, most fetid swamps where sunlight barely penetrates. Its eyes glow with a predatory gleam adapted to murky water, and it moves through swampy terrain without penalty, creating waves of mud that knock targets prone. When it charges through mire, anyone caught in its path must brace or be swept into the sucking depths (Harm 3 plus ongoing hazard pressure from drowning).
+
+2) Carrion Feaster Hippopotamus - Found near battlefields and cursed rivers stained red with blood, this savage variant thrives on death itself. Its eyes burn crimson, and when it tastes fresh blood, it enters a frenzy that makes it nearly unstoppable (all attacks deal Harm 5) but leaves its hide vulnerable (armour drops to None). It will pursue wounded prey for miles, driven by an insatiable hunger.
+
+3) River Rock Hippopotamus - Born from mineral-rich volcanic rivers, this rare variant has developed a hide as tough as stone itself. Its skin is rough and gray-black, covered in calcified nodules that make conventional weapons glance off harmlessly (armour steps down harm by 2). It moves slowly but deliberately, an immovable object that charges with the weight of a boulder tumbling downhill.
+
+4) Flood Bringer Hippopotamus - This massive specimen commands the tides themselves; its presence causes rivers to swell and flood banks to crack open. Coastal tribes revere it as a living force of nature. It can summon a wave of water to crash over enemies (Harm 3 area, knocks targets prone) and deliberately raises water levels to trap pursuers or flush out prey from hiding places along the shore.
+
+5) Sore-Skin Hippopotamus - Bloated with disease, this variant spreads sickness wherever it goes. Its hide is riddled with weeping sores, and its breath reeks of decay. When it exhales in anger, a cloud of noxious gas drifts over nearby creatures (ongoing poison hazard that weakens and sickens). Anything it bites contracts festering wounds that refuse to heal without magic or potent medicine.
+
+6) Wraith of the Deep Hippopotamus - A ghostly, translucent spirit haunting misty rivers and lakes at dawn and dusk. Said to be the vengeful soul of a slain river god, it phases through solid objects and enemies alike, dealing Harm 3 to all in its path as it passes. Physical weapons pass through it harmlessly; only magic or sacred relics can wound this spectral predator that feeds on fear and sorrow rather than flesh.
+

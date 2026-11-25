@@ -1,0 +1,42 @@
+NAME: Hobgoblin
+HEART: 2 (man-sized humanoid)
+ARMOUR: Light (leather armor and tough hide)
+TERRITORY: Borderlands, ruined forts, dense forests, slums
+TAGS: Organized, Brutal, Militaristic, Cunning, Unflappable, Pack Hunter
+
+ATTACKS:
+- Scimitar Slash (Harm 2, hand): A curved blade wielded with brutal efficiency, cutting deep and fast.
+- Whip Crack (Harm 1, reach): A cruel lash that stings, startles, and can yank a foe off balance or into submission.
+
+SPECIAL QUALITIES:
+- Disciplined Tacticians: When three or more hobgoblins fight together, they move as one unit, covering each other's weaknesses and striking in unison. They rarely panic or break formation.
+- Iron Will: Hobgoblins do not flinch at terror, gore, or death. Fear-based effects pass over them like wind through stone.
+- Slavers' Cruelty: A hobgoblin exploits any opening - a restrained foe, a surprised victim, someone running away takes worse harm as the hobgoblin drives its blade home with practiced savagery.
+
+TACTICS:
+1) Flank and surround enemies, using numbers to overwhelm and cut off retreat.
+2) Soften foes with ranged weapons or traps before closing in for the kill.
+3) Target the weakest or most vulnerable enemy first to break morale and scatter the rest.
+
+INSTINCTS:
+- Dominate and enslave the weak, building a hierarchy of power and submission.
+- Expand territory through conquest, claiming land and resources by force.
+- Enforce discipline within their ranks, punishing failure and rewarding obedience.
+
+DESCRIPTION:
+Hobgoblins are not mere brutes - they are the iron fist of the wilds, grim reflections of militaristic order given flesh. Their leathery skin runs the color of dried blood, eyes glint with cold calculation, and movements are precise and deliberate. They are slavers, conquerors, drillmasters; their camps echo with captive cries and steel on steel. Hobgoblins are monsters of control rather than chaos, and where they march, freedom dies under boots and whip-cracks. Their presence is a blight - not of destruction, but of subjugation.
+
+VARIANTS:
+
+1) Slum Kingpin - This hobgoblin trades leather armor for a tailored coat, scimitar for a concealed blade. It rules the slums through protection rackets and smuggling operations, its voice a low growl laced with threats. When confronted, it demands tribute first; if refused, it snaps fingers and its thugs move in. Harm 2 attacks become Harm 3 when striking from ambush or during extortion.
+
+2) Stage Villain - Polished armor gleams like a mirror, movements choreographed into deadly dance. This hobgoblin speaks in booming theatrical tones, every action designed to intimidate and impress. Before attacking, it delivers a dramatic monologue that stuns listeners (Harm 1 psychic shock) as they stand transfixed by its performance.
+
+3) Forest Shaman - Bones and feathers adorn this hobgoblin's armor; its eyes glow with eerie light. Servant of dark forest spirits, it whispers haunting curses that carry ancient weight. It can call upon roots and vines to snare foes (Harm 1 binding) or summon spectral wolves from the treeline to harass and bite.
+
+4) Blood Priest - Runes etched into its armor, hands stained with ritual blood, this hobgoblin leads savage ceremonies to old gods. Before battle, it performs a quick sacrifice that empowers nearby hobgoblins (their attacks deal Harm 3 instead of 2 for the fight). Its chants echo through night, driving listeners toward frenzy or despair.
+
+5) Rebel Leader - Patched armor, crude weapons, grizzled and downtrodden appearance. This hobgoblin rallies peasants and oppressed folk to its cause with hoarse slogans of rebellion. When it raises a fist in defiance, nearby commoners join the fight (adding 2-4 Heart 1 peasant fighters). It fights not for glory but survival.
+
+6) Chain Master - Cruel overseer whose whip cracks through air as it drives captives forward. Armor adorned with trophies from victims; eyes cold and merciless. It commands enslaved prisoners to fight for it, forcing them into the fray (2-3 Heart 1 slave fighters who attack until killed). If slaves fall too quickly, the Chain Master lashes out in rage (Harm 3 attacks).
+

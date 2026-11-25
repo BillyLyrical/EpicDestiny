@@ -1,0 +1,42 @@
+NAME: Stone Golem
+HEART: 4 (huge)
+ARMOUR: Heavy (solid stone body)
+TERRITORY: Ancient ruins, wizard towers, dwarven strongholds, places of arcane power
+TAGS: Construct, Magical, Relentless, Unfeeling, Reach
+
+ATTACKS:
+- Stone Fist (Harm 4, hand, forceful messy): The golem's massive fists crush and shatter anything in their path, sending debris flying
+- Seismic Slam (Harm 3, close, area knockdown): The golem slams the ground, creating a shockwave that knocks foes off their feet and cracks stone beneath them
+
+SPECIAL QUALITIES:
+- Stone Body: Poison, disease, and mind-affecting effects pass through it harmlessly. Non-magical weapons glance off its surface with little effect
+- Arcane Core: A magical heart deep within powers the golem. Destroying or removing this core deactivates it entirely
+- Unyielding: It does not tire, sleep, or eat. It will pursue its task until destroyed or recalled by its creator
+
+TACTICS:
+1) Smash through obstacles and enemies with overwhelming force
+2) Use seismic slams to scatter groups and create openings
+3) Relentlessly advance on its target, ignoring distractions and lesser threats
+
+INSTINCTS:
+- Protect its designated territory or charge at all costs
+- Destroy anything that threatens its purpose
+- Follow its creator's commands without question or deviation
+
+DESCRIPTION:
+A towering figure of animated stone, carved with intricate runes that pulse with faint light. Its eyes glow with otherworldly luminescence as it moves with slow, deliberate steps that shake the ground. The air around it smells of dust and ancient magic, and when it speaks, its voice is a low grinding rumble echoing with centuries of weight. Bound by duty to its creator's will, it stops for nothing until its task is complete.
+
+VARIANTS:
+
+1) Crumbling Sentinel - A rough-hewn utilitarian figure covered in cracks and scars from centuries of use. Its dull eyes track targets as it delivers devastating blows that chip away at its own body. Each strike deals Harm 5 but leaves visible fractures spreading across its form, a grim reminder that even stone has limits.
+
+2) Marble Guardian - A beautifully crafted statue with smooth polished surfaces and intricate details that seem almost alive. When it locks eyes with an intruder, time seems to slow as marble creeps up their limbs, turning flesh to stone in seconds. Its graceful movements belie the petrifying power in its gaze.
+
+3) Twisted Abomination - A nightmarish malformed figure with jagged edges and glowing malevolent eyes that move in jerky unnatural motions. When threatened, its body erupts with razor-sharp stone spikes that impale nearby foes for Harm 4, a grotesque display of dark magic gone wrong.
+
+4) Bastion Defender - A massive heavily armored golem covered in protective runes, built specifically to guard castle walls and gates. It can slam into structures with tremendous force, causing walls to crumble and collapse on attackers for Harm 3 area damage, turning the battlefield itself into a weapon.
+
+5) Arcane Colossus - A towering monolithic figure whose body blazes with glowing runes and arcane symbols of immense power. When its core overloads, it releases a burst of magical energy that scorches everything nearby for Harm 4, a devastating display of concentrated wizardry given physical form.
+
+6) Dwarven Automaton - A marvel of dwarven engineering combining stone and metal with intricate visible gears and mechanisms beneath its surface. As it moves, internal components grind and whir, creating an ongoing damaging field around it that injures nearby foes for Harm 2 each round they remain close to the humming machine.
+

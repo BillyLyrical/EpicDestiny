@@ -1,0 +1,42 @@
+NAME: Spark Lizard
+HEART: 2 (small but resilient due to arcane charge)
+ARMOUR: None (its erratic motion makes it hard to strike cleanly)
+TERRITORY: Ruined temples, lightning-scarred wastelands, and places where the veil between worlds is thin. Drawn to arcane energy and ancient machinery.
+TAGS: Arcane, Erratic, Fast, Terrifying, Small
+
+ATTACKS:
+- Arc Surge (Harm 3, close, shocking): The Spark Lizard releases a burst of electricity that arcs through the air to strike its target. Those hit find their muscles locked in spasms, stunned for a moment as the current courses through them.
+- Bite (Harm 2, hand, messy): If its electricity fails, the Spark Lizard lunges with its jagged, glass-like teeth, tearing into flesh and leaving deep, humming wounds.
+
+SPECIAL QUALITIES:
+- Living Conduit: The Spark Lizard is surrounded by a crackling aura of electricity. Anyone striking it with a conductive weapon or touching it takes Harm 1 as the shock travels through them.
+- Erratic Movement: Its body flickers and jerks unnaturally, making it difficult to target. Ranged attackers must contend with its unpredictable motion, often finding their shots passing through empty air where the lizard just was.
+- Overcharge: Once per battle, the Spark Lizard can unleash a massive discharge of electricity in all directions. All nearby creatures take Harm 3 as the raw arcane energy blasts outward without warning.
+
+TACTICS:
+1) Opens combat with Arc Surge to stun and disorient prey before closing in.
+2) If its shock fails or the target resists, it immediately follows up with a vicious Bite attack.
+3) Uses Overcharge when surrounded or when multiple foes close in, then flees if the situation turns dire.
+
+INSTINCTS:
+- To feed on the electrical energy of living beings, draining their vitality to sustain its own unnatural existence.
+- To defend its lair, a place charged with strange, otherworldly power that it has claimed as its own.
+- To flee if its electricity fails or it takes significant harm, only to return later when it has recharged and grown stronger.
+
+DESCRIPTION:
+The Spark Lizard is a nightmare given form—a lizard-like creature with translucent, glassy scales that shimmer with an unnatural light. Its body crackles with electricity, and its movements are jerky and erratic, as if it's not entirely of this world. Its eyes glow like dying embers, and its mouth is filled with jagged, crystalline teeth that seem to hum with energy. In combat, it relies on its electric discharges to incapacitate prey, only resorting to its vicious bite if its shocks fail. It is unpredictable and alien, its movements impossible to anticipate. Adventurers who encounter a Spark Lizard often find themselves paralyzed by fear—or by the creature's deadly touch.
+
+VARIANTS:
+
+1) Static Skink - A smaller, quicker cousin of the Spark Lizard that hunts in pairs. Its shocks are weaker but come faster, zapping prey repeatedly until they collapse from exhaustion rather than a single massive blow. Heart 1, its Arc Surge deals Harm 2 but it can unleash two surges before needing to recharge. It relies on speed and numbers, darting around foes and striking from unexpected angles.
+
+2) Thunderjaw Lizard - A stockier, more brutal variant that favors its bite over electricity. Its jaw is reinforced with crystalline bone, allowing it to crush armor and bone alike. Heart 3, its Bite deals Harm 3 and can pin a target in place until the lizard tears free or is struck down. It uses its Arc Surge mainly to stun prey before delivering the killing bite.
+
+3) Rune-Scale Spark Lizard - This variant bears glowing arcane runes across its scales that pulse with stored energy. It has Ward armour from the magical inscriptions, reducing incoming harm. Heart 2, but it can absorb a spell or magical attack directed at it, storing the energy to fuel a more devastating Arc Surge later in combat. The runes flare brighter as it charges up.
+
+4) Sky-Caller Spark Lizard - Born during violent lightning storms, this larger variant maintains a connection to the tempests above. Heart 3, its Arc Surge deals Harm 4 and can strike at near range by calling down a bolt of lightning from the sky. Once per battle, it can unleash a massive storm-bolt that strikes any target within sight, bypassing cover and armor alike.
+
+5) Shard-Scale Spark Lizard - Its scales are made of brittle, glass-like crystal that shatters when struck, releasing both razor-sharp fragments and bursts of electricity. Heart 2 with Natural armour from its crystalline hide. When an attacker strikes it in melee, the lizard's scales explode outward, dealing Harm 1 to the attacker as shards and sparks fly. It prefers to stand its ground and let foes impale themselves on its defensive burst.
+
+6) Phase-Spark Lizard - This variant flickers between this world and a parallel dimension of pure electrical energy, making it difficult to pin down or strike cleanly. Heart 2 with the tag Phasing. Once per battle, it can step sideways into the other dimension to avoid an attack entirely, then reappear behind its target for a surprise Arc Surge. Its movements leave trails of static in the air as it phases back and forth.
+

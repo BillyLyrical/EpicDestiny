@@ -1,0 +1,43 @@
+NAME: Giant Devil
+HEART: 4 (Huge champion of the Nine Hells)
+ARMOUR: Heavy (Infernal iron hide that glows with internal fire)
+TERRITORY: Ruined citadels, cursed battlefields, deepest pits of the Nine Hells
+TAGS: Lawful, Evil, Organized, Terrifying, Intelligent, Infernal, Reach weapon
+
+ATTACKS:
+- Hellfire Cleaver (Harm 4, reach): Swings a massive blade wreathed in hellfire that melts through ordinary defenses and leaves burning wounds that fester
+- Crushing Grip (Harm 3, hand): Grabs an enemy with iron fingers, squeezing until bones crack; can use the victim as a shield or hurl them into allies
+- Commanding Shout (no harm, near): Booms like a war drum, striking fear into hearts and causing lesser foes to falter in their resolve
+
+SPECIAL QUALITIES:
+- Infernal Aura: Flames nearby grow brighter and hotter; non-magical weapons strike with less force against its heated hide
+- Tactical Mastermind: Commands lesser devils and mortal minions with flawless precision, making them fight as one coordinated unit under its direction
+- Unholy Resilience: When brought low, can draw life from a fallen minion's essence to recover one Heart point
+
+TACTICS:
+1) Opens combat with Commanding Shout to scatter and demoralize foes before charging in with Hellfire Cleaver
+2) Grapples weaker enemies with Crushing Grip, using them as shields or throwing them into clustered allies
+3) Retreats strategically when pressed, luring pursuers into traps or ambushes set by its minions
+
+INSTINCTS:
+- To dominate and control all life within sight
+- To enforce the strict hierarchy of the Nine Hells through fear and force
+- To punish disobedience with brutal, calculated efficiency
+
+DESCRIPTION:
+The Giant Devil stands as a towering monstrosity of muscle and infernal iron, its skin cracked and glowing with molten fire from within. Its eyes burn with cold, calculating malice rather than mindless rage, and its voice booms like a war drum that commands both fear and obedience. This creature is not a brute but a general of the Nine Hells, a master strategist who turns battlefields into hellscape through careful planning and overwhelming force. Its presence alone makes the air shimmer with heat, and its minions fight with fanatical loyalty beneath its iron gaze.
+
+VARIANTS:
+
+1) The Infernal Warmonger - A living siege engine covered in jagged spikes, its arms ending in massive spiked warhammers that crush fortifications and scatter armies. Heart 5. Special move: Siegebreaker Slam - slams both hammers into the ground, sending a shockwave of Harm 3 to all nearby enemies who must brace or be knocked prone.
+
+2) The Chainlord - Bound in heavy rusted chains it wields as weapons, this sadistic torturer delights in dragging victims into the depths for eternal torment. Special move: Chain Snare - lashes out with chains at near range, grappling a target and pulling them closer each round unless they break free; deals Harm 2 on contact.
+
+3) The Hellfire Tyrant - Wreathed in eternal flames, its body is a living pyre that commands legions of fire elementals and imps to burn enemies to ash. Special move: Infernal Conflagration - unleashes a wave of hellfire in a wide arc dealing Harm 4 to all caught in it and igniting flammable materials; creates ongoing fire hazard in the area.
+
+4) The Blood Marshal - A grim, disciplined commander covered in scars and trophies from countless battles, turning chaotic skirmishes into orderly slaughters through ruthless efficiency. Special move: Battlefield Decree - issues a command that forces all enemies to choose: attack it directly or flee in terror; those who hesitate take Harm 1 from the weight of its judgment.
+
+5) The Soul Harvester - Carries a massive scythe forged from the souls of its victims, stalking battlefields to reap the dying and fuel its infernal power with their essence. Special move: Soul Reap - when it reduces an enemy to zero Heart, it steals their soul to heal itself for one Heart point and fights with renewed vigor until the next dawn.
+
+6) The Iron Inquisitor - Clad in blackened spiked armor wielding a flaming scourge, this relentless hunter seeks out heretics and traitors who defy the laws of the Nine Hells. Special move: Judgment Strike - marks a target as a heretic; all attacks against the marked target deal one additional harm for the next minute, and the target cannot hide or flee from the Inquisitor's gaze.
+

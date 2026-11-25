@@ -1,0 +1,43 @@
+NAME: Unicorn
+HEART: 3 (horse-sized mythical beast with enchanted resilience)
+ARMOUR: Ward/Magical (shimmering, enchanted hide that repels mundane harm)
+TERRITORY: Enchanted forests, sacred groves, and cursed glades
+TAGS: Majestic, Mystical, Terrifying, Swift, Solitary, Guardian
+
+ATTACKS:
+- Gore (Harm 3, close, piercing): The unicorn's spiraled horn glows with otherworldly light as it charges, punching through armor and flesh alike. On a successful strike, the target is knocked back several yards.
+- Trample (Harm 2, close, sweeping): Continuing its charge, the unicorn drives past its initial target, striking all creatures in its path with hooves and body weight.
+
+SPECIAL QUALITIES:
+- Purifying Strike: When the unicorn's gore attack connects, its horn purges corruption from the wound. Any magical enhancements or curses affecting the target are disrupted or destroyed as holy light floods through them.
+- Aura of Purity: The unicorn radiates cleansing light in a wide area around itself. Creatures within this aura are immune to poison, disease, and mind-affecting effects; wounds close faster and spirits lift.
+- Mystic Speed: Moving with supernatural grace, the unicorn covers ground swiftly and evades attacks as if dancing. It can turn on a dime, leap great distances, and appear almost weightless in motion.
+- Healing Touch: Once per encounter, the unicorn can press its horn against an ally's wounds, channeling restorative magic that mends flesh, knits bone, and restores vitality to near-full health.
+
+TACTICS:
+1) Charge at the greatest threat or most corrupted creature present, using its piercing gore to break through defenses.
+2) If surrounded or outnumbered, trample through enemies while maintaining forward momentum toward open ground.
+3) When protecting a sacred site, position itself between intruders and the grove's heart, using its aura to bolster defenders.
+
+INSTINCTS:
+- Defend sacred places and those it deems pure of heart from corruption and evil.
+- Purge blight and decay wherever it finds them, driven by an innate need to restore natural balance.
+- Flee or fight desperately if cornered by those who would capture, cage, or harm it without cause.
+
+DESCRIPTION:
+The unicorn stands as a creature of myth made flesh, a being of pure radiant beauty that embodies nature's divine power. Its coat shimmers with an otherworldly light, shifting between silver and white like moonlight on fresh snow. The spiraled horn atop its brow glows with soft ethereal radiance, pulsing gently as if alive with its own heartbeat. Deep pools of ancient wisdom fill its eyes, and its movements flow with a grace that seems to bend the very air around it. Wherever the unicorn walks, vibrant life flourishes; flowers bloom in its footsteps and wounded animals stir toward healing. It is not merely a symbol of purity but an active force of nature, a guardian drawn to sacred places where the veil between worlds grows thin.
+
+VARIANTS:
+
+1) Grove Sentinel - This ancient unicorn has bonded with a specific forest over centuries, growing larger and more territorial as the woods themselves have aged around it. Heart 4, Ward/Magical armor reinforced by living bark and root that weave across its hide. Its gore attack (Harm 3) can summon protective thorns and vines from the earth to entangle enemies alongside the physical wound. It rarely leaves its grove but will pursue intruders for miles if they threaten its domain.
+
+2) Springwater Unicorn - Found near sacred healing springs and underground rivers, this variant's horn drips with restorative water that never ceases flowing. Heart 3, Light armor (its hide is softer, more supple from constant moisture). Its aura of purity is stronger, creating a zone where wounds heal rapidly and poison loses potency within moments. When it gorges an enemy (Harm 2), the wound fills with cleansing water that flushes out toxins but stings terribly if any corruption remains in the victim's body.
+
+3) Highland Charger - A rugged mountain variant adapted to harsh, thin air and steep slopes. Heart 4, Heavy natural armor of thick hide, dense muscle, and bone-like ridges along its spine and shoulders. Its trample attack deals Harm 3 as it charges down rocky inclines with tremendous momentum, and it can leap chasms that would stop lesser creatures. More aggressive than forest unicorns, it views all intruders on highland territory as threats to be driven off or destroyed.
+
+4) Silvernight Unicorn - Nocturnal and elusive, this variant emerges only under moonlight when its silver coat blends with the night sky. Heart 3, Ward/Magical armor that makes it nearly invisible in darkness; enemies must rely on sound or magic to detect it. It possesses a Stealthy tag and can phase briefly into moonbeams to evade attacks entirely. Its purifying strike works only at night, when lunar light empowers its horn to Harm 4 against creatures of shadow or evil.
+
+5) Blighted Unicorn - Once pure, this unicorn has been corrupted by dark magic, pollution, or prolonged exposure to a cursed land. Heart 4 (corruption has made it more resilient but also more unstable), Light armor as its once-shimmering hide has grown patchy and dull with splotches of gray and black. Its aura no longer heals but instead spreads a creeping blight that withers plants and saps vitality from living things nearby. Its gore attack (Harm 4) injects corruption into wounds, causing ongoing decay unless magically cleansed. It retains its instincts to purge evil but now perceives all life as tainted.
+
+6) Elder Unicorn - An ancient patriarch or matriarch of unicorn kind, this variant has lived for millennia and accumulated vast wisdom and power. Heart 5 (massive supernatural endurance from centuries of existence), Ward/Magical armor enhanced by layers of accumulated enchantments that glow like constellations across its body. It moves more slowly than younger unicorns but can unleash a single devastating magical effect once per encounter: either a wave of purifying light that strikes all enemies for Harm 3 or a restorative burst that fully heals all allies within range. Its presence alone commands respect from other mythical creatures, and it often serves as a judge or oracle in matters concerning the natural world.
+

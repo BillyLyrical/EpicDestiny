@@ -1,0 +1,41 @@
+NAME: Manticore
+HEART: 3 (large predatory beast)
+ARMOUR: Natural (thick matted fur and leathery hide)
+TERRITORY: Desolate wastelands, crumbling ruins, barren mountain crags
+TAGS: Solitary, Stealthy, Terrifying, Cunning, Near Range, Pack Hunter
+
+ATTACKS:
+- Spiked Tail Volley (Harm 3, near): The manticore flicks its barbed tail in a sweeping arc, sending venomous spines streaking toward prey. Those struck feel burning pain spread through their veins unless they quickly treat the wound.
+- Ambush Pounce (Harm 4, hand): Dropping from cover or short flight, the manticore crashes down on its victim with claws and jaws extended, pinning them beneath its weight.
+
+SPECIAL QUALITIES:
+- Keen Senses: The manticore tracks prey by scent and sound alone, hunting effectively in complete darkness or dense fog.
+- Wings of Despair: Though it prefers to stalk on the ground, the manticore can take to the air for short bursts to ambush from above or escape when wounded.
+- Unnatural Hunger: It consumes its kills entirely - flesh, bone, armor, and all - leaving nothing behind but a faint oily residue.
+
+TACTICS:
+1) Stalk prey from shadows or elevated positions before striking without warning.
+2) Use tail volleys to harass multiple targets and force them apart.
+3) Retreat into ruins or rocky terrain when outmatched, dragging wounded prey away to finish later.
+
+INSTINCTS:
+- To toy with victims, savoring their fear before delivering the killing blow.
+- To hoard grisly trophies from its kills in its lair.
+
+DESCRIPTION:
+A nightmare given flesh - a grotesque fusion of lion, bat, and scorpion that moves with predatory grace through wastelands and ruins. Its matted fur is streaked with dried blood and filth; its human-like face twists into a permanent snarl revealing rows of jagged teeth. The eyes burn with feral, calculating intelligence as the spiked tail twitches eagerly behind it. This is not mindless savagery but patient cunning - a hunter that understands fear and exploits it mercilessly. Its lair resembles a charnel pit: shattered armor, broken weapons, and gnawed bones mark where previous victims met their end.
+
+VARIANTS:
+
+1) Ruin Manticore - This variant has adapted to dwell exclusively in ancient stone structures, its fur taking on gray tones that blend with crumbling walls. It can squeeze through narrow passages and collapsed doorways, emerging unexpectedly from within the architecture itself. Heart 2, but gains the ability to ambush from inside walls or floors.
+
+2) Desert Scourge - Evolved for extreme heat, this manticore has lighter fur and larger wings that help dissipate body temperature. It hunts during midday when others seek shade, and its venom causes rapid dehydration in addition to pain. Harm 3 on tail attacks becomes Harm 4 if the victim is already thirsty or exhausted.
+
+3) Trophy Collector - Obsessed with collecting specific items from its kills rather than consuming them, this variant leaves bodies intact but stripped of weapons, jewelry, and distinctive gear. Its lair overflows with organized piles of loot, and it will sometimes spare a target who carries something particularly interesting. Gains Hoarder tag; attacks at Harm 2 to wound rather than kill when collecting.
+
+4) Winged Terror - Unlike its ground-bound cousins, this manticore has fully developed wings and spends most of its time aloft. It rarely lands except to feed or rest, diving from great heights for devastating strikes. Heart 3 but gains Far Range on ambush attacks; can attack multiple targets in a single dive before pulling up.
+
+5) Brood Manticore - A rare female variant that guards a nest of eggs and young. She is more aggressive and less cunning than solitary manticores, attacking anything that approaches her territory without hesitation. Heart 4 due to protective fury; fights until destroyed rather than retreating. Her venom is weaker (Harm 2) but she attacks faster with multiple strikes per round.
+
+6) Ancient One - An elderly manticore of immense size and experience, its fur white and sparse, revealing scarred leathery skin beneath. It has learned to use tools and traps, setting elaborate snares in its territory. Heart 5, Natural armor becomes Heavy; attacks at Harm 4 but moves slowly. Prefers to ambush with prepared traps rather than direct confrontation.
+

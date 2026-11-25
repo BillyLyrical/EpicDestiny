@@ -1,0 +1,42 @@
+NAME: Rhinoceros
+HEART: 4 (huge monster/champion)
+ARMOUR: Heavy (thick, armored hide that shrugs off blades and arrows)
+TERRITORY: Savannas, grasslands, dense forests, riverbanks
+TAGS: Massive, Territorial, Thick-Skinned, Solitary, Keen Smell, Slow but Relentless
+
+ATTACKS:
+- Gore (Harm 4, close): The rhino lowers its head and drives its horn upward in a brutal thrust that can lift a person into the air before dropping them.
+- Trample (Harm 3, reach): During a charge, the rhino crushes anything small enough underfoot, pinning victims against the ground or objects.
+
+SPECIAL QUALITIES:
+- Thick Hide: Most weapons glance off its skin; only heavy blows to the eyes, ears, or throat find purchase.
+- Charge: When it spots a threat and has clear ground ahead, nothing stops its forward momentum once begun.
+- Keen Smell: Despite poor eyesight, it detects intruders by scent from great distances and tracks them relentlessly.
+
+TACTICS:
+1) Snort and assess threats at range before committing to action.
+2) If provoked or cornered, charge in a straight line toward the nearest target.
+3) After charging, turn slowly and gore any remaining threats with deliberate power.
+
+INSTINCTS:
+- Defend its territory from intruders that approach too close.
+- Protect its young at all costs when calves are nearby.
+- Graze and wallow in peace without disturbance.
+
+DESCRIPTION:
+The rhinoceros is a massive, prehistoric-looking beast whose body forms a fortress of muscle and thick gray hide. Its horn gleams in the sunlight as it lowers its head to charge, and though it appears slow and lumbering, the creature moves with startling speed when provoked. Thunderous footsteps shake the ground with each step, while small beady eyes betray fierce intelligence beneath wrinkled skin. Snorting breath signals either curiosity or imminent violence from this ancient predator that demands respect from all who cross its path.
+
+VARIANTS:
+
+1) Black Rhino - Smaller and more aggressive than its white cousin, this rhino charges at the slightest provocation with a shorter but faster run-up. Its horn is narrower and more curved, dealing Harm 5 on successful goring attacks that catch victims off-guard. It prefers scrubland and thorn bushes where it can ambush travelers hiding among dense vegetation.
+
+2) White Rhino - The largest land mammal in most regions, this gentle grazer rarely attacks unless cornered or protecting a calf. Its broad mouth is adapted for grazing rather than browsing, and its massive bulk gives it HEART 5 but makes it slower to turn during charges. When it does charge, however, the impact deals Harm 4 to everything within reach as it plows through obstacles like dry grass.
+
+3) Forest Rhino - A smaller, shaggy-coated variant that dwells in dense tropical forests where visibility is poor. Its keen smell compensates for near-blindness in thick undergrowth, and it moves silently despite its weight by padding carefully over fallen logs and soft earth. This stealthy hunter deals Harm 3 with surprise attacks from concealed positions among the trees.
+
+4) Swamp Rhino - Adapted to wetland environments, this rhino has webbed feet and can charge through shallow water with equal ferocity as on dry land. Its skin is darker and more wrinkled, secreting a muddy coating that protects against insects and sunburn. It ambushes prey wading in rivers or crossing marshy ground, dealing Harm 4 with underwater goring attacks that drag victims beneath the surface.
+
+5) Hornless Rhino - Born without horns due to genetic mutation or injury, this variant relies on body weight and trampling rather than goring. It charges directly at targets and attempts to crush them against trees, rocks, or other obstacles. While its attacks deal only Harm 2, it has HEART 4 and can pin multiple victims simultaneously during a full-speed charge through open terrain.
+
+6) Matriarch Rhino - An elderly female who leads small family groups of related rhinos including calves and younger adults. She possesses exceptional wisdom about territorial boundaries and danger signs, often warning her group before threats arrive. When defending her young, she fights with desperate ferocity that grants her attacks Harm 4 even against larger predators, using experience to target vulnerable spots despite her age-slowed movements.
+

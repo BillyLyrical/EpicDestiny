@@ -1,0 +1,41 @@
+NAME: Centaur
+HEART: 3 (large, sturdy creature; takes several solid hits before falling)
+ARMOUR: Light (leather and chainmail, or natural hide depending on tribe)
+TERRITORY: Forests, plains, rugged hills
+TAGS: Stealthy, Organized, Tribal, Pack Hunter, Expert Archer
+
+ATTACKS:
+- Hoof Strike (Harm 3, close): Powerful kick that can knock a target off balance or send them sprawling backward.
+- Bow Shot (Harm 2, far): Precise arrow fire; centaurs are expert archers who can hit moving targets while riding at full speed.
+
+SPECIAL QUALITIES:
+- Keen Senses: Detects intruders at great distances through sound and smell, rarely caught by surprise.
+- Swift Runner: Can cover ground rapidly, pursuing fleeing enemies or retreating when outmatched.
+- Tribal Coordination: Fights in coordinated groups with shared tactics, covering each other's weaknesses.
+
+TACTICS:
+1) Hide in terrain until the last moment, then strike suddenly from concealment.
+2) Surround enemies and attack from multiple directions to overwhelm defenses.
+3) Fall back to higher ground for ranged advantage, raining arrows on pursuers.
+
+INSTINCTS:
+- Defend their territory against any intruder who crosses into their lands
+- Protect herd members at all costs, even sacrificing themselves for the group
+- Honor nature spirits through ritual and maintain balance in their domain
+
+DESCRIPTION: Half-human, half-horse beings who roam wild lands in tight-knit tribes. Proud and fierce, they blend seamlessly into forests and plains, striking with precision before vanishing like shadows. Their keen senses and unmatched speed make them formidable hunters and defenders of the natural world. Centaurs move with a rolling gait that covers great distances without tiring, their human torsos upright and alert while their powerful equine bodies carry them over rough terrain as easily as flat ground.
+
+VARIANTS:
+
+1) Cinderstride Tribe - These centaurs dwell near volcanic regions where the earth breathes fire. Their coats shimmer with heat like molten rock cooling in air, and their hooves leave smoldering tracks that ignite dry grass. They are immune to ordinary flames and can breathe out sparks that set flammable objects alight. When they charge into battle, the ground itself seems to burn beneath them.
+
+2) Glacierback Tribe - Roaming frozen tundras where ice never melts, these centaurs have coats as white as fresh snow and breath that crystallizes in the cold air. They can create temporary walls of ice to block enemies or freeze water surfaces solid for crossing. Their arrows are tipped with enchanted ice that never thaws, dealing Harm 3 when they strike deep into flesh.
+
+3) Bramblehide Tribe - Entwined with living vines and blooming flowers, these centaurs appear as if the forest itself has grown them from soil and seed. They can command plants to grow rapidly, entangling enemies in thickets of thorns or summoning roots to trip pursuers. Their arrows glow with green light and cause wounds that fester like rotting leaves.
+
+4) Thunderhoof Tribe - Born during violent storms, these centaurs crackle with static electricity and their eyes flash like lightning bolts. They can call down bolts of lightning from clear skies or charge their weapons with electricity that arcs between targets. When they stamp the ground, thunder echoes and enemies are stunned by the sudden noise and light.
+
+5) Twilight Walker Tribe - Cloaked in perpetual shadow, these ethereal centaurs flicker like mirages at dusk when the veil between worlds grows thin. They can become invisible in dim light or phase partially through solid objects to slip past barriers. Their attacks deal Harm 2 but leave targets feeling cold and drained, as if touched by death itself.
+
+6) Steelshod Tribe - Clad in gleaming metal armor forged in their own smithies, these industrious centaurs strike sparks against stone with every step. They can repair damaged weapons or armor mid-battle using portable tools and resist piercing damage from arrows and spears. Their heavy warhammers deal Harm 3 and can crush bone or dent even the finest plate mail.
+

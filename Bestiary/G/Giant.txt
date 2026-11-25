@@ -1,0 +1,42 @@
+NAME: Giant
+HEART: 4 (huge monster/champion)
+ARMOUR: Medium (thick hide or crude armor)
+TERRITORY: Mountains, hills, tundras, ruined fortresses
+TAGS: Huge, Strong, Territorial, Intelligent, Hoarder, Organized
+
+ATTACKS:
+- Crushing Slam (Harm 3, hand): The giant swings a massive fist or weapon with devastating force, capable of breaking bones and sending victims flying.
+- Hurl Boulder (Harm 3, far): The giant picks up rocks or debris and hurls them at enemies from distance, using terrain to soften targets before closing in.
+- Stomp (Harm 2, close, area): The giant pounds the ground with tremendous force, creating tremors that knock nearby creatures off their feet and disrupt formations.
+
+SPECIAL QUALITIES:
+- Towering Presence: Giants command attention through sheer size; weaker creatures often freeze or submit without a fight when confronted by one.
+- Earthshaker: When stomping, the giant can choose to create wider tremors that affect larger areas, potentially collapsing unstable ground or structures.
+- Regal Authority: Some giants lead and direct lesser humanoid creatures like ogres and goblins, coordinating attacks and assigning roles in battle.
+
+TACTICS:
+1) Open with ranged boulder throws to thin out enemy numbers before engaging directly.
+2) Use stomps to break up tight formations and isolate vulnerable targets for crushing slams.
+3) Retreat to elevated ground or choke points where their size becomes an advantage rather than a liability.
+
+INSTINCTS:
+- To dominate territory and crush anyone who dares challenge their authority
+- To hoard treasure and display wealth as proof of power over rivals
+
+DESCRIPTION:
+Giants stand as living monuments to raw physical might, towering over all other creatures with shoulders like boulders and hands that could crush skulls. Their voices boom across valleys, carrying the weight of absolute conviction in every word. Whether draped in furs scavenged from mountain beasts or wearing crude armor hammered together by their own smiths, giants radiate an aura of territorial pride. They move with deliberate, heavy steps that shake loose stones and send small animals scattering. Despite their brutish appearance, many giants possess cunning intelligence, using their environment strategically and ruling over domains with a combination of force and calculated manipulation.
+
+VARIANTS:
+
+1) Thunderhead Giant - This giant's skin crackles with static electricity, and its eyes glow like distant lightning. It wields a massive iron hammer that it uses to summon bolts from the sky. Special move: Lightning Strike - once per battle, the giant raises its hammer and calls down a bolt of lightning dealing Harm 4 to one target and everyone within close range of them.
+
+2) Glacier Giant - A towering figure composed partly of ice and ancient frost, this giant thrives in frozen wastelands where temperatures never rise above freezing. Its breath forms visible clouds of cold mist that freeze moisture instantly. Special move: Freezing Breath - the giant exhales a cone of frigid air; anyone within close range must brace themselves or become encased in ice, immobilized until freed by others or melting over time.
+
+3) Forgefire Giant - This master smith's skin bears permanent scorch marks from decades of working with molten metal. It carries a massive hammer that glows red-hot at the striking end, dripping sparks as it swings. Special move: Molten Splash - when the giant strikes with its heated hammer, molten metal sprays outward in all directions, dealing Harm 2 to everyone within close range who isn't wearing heavy armor or protection against heat.
+
+4) Bedrock Giant - Covered in rocky growths and mineral deposits, this giant blends seamlessly into mountainsides and stone walls. It can merge with rock surfaces to hide or ambush prey that passes by. Special move: Stone Merge - the giant sinks into adjacent stone terrain, becoming invisible until it chooses to emerge; while merged, only Harm 3 attacks can reach it, and it can sense vibrations from approaching creatures within near range.
+
+5) Bogheart Giant - A hulking, moss-covered giant dwelling in fetid swamps where decay reigns supreme. It reeks of rotting vegetation and stagnant water, dragging a massive club made from petrified wood soaked in toxic sludge. Special move: Toxic Cloud - when enraged or wounded, the giant exhales a cloud of noxious gas that fills close range; anyone breathing it suffers ongoing harm each round until they escape to fresh air or hold their breath successfully.
+
+6) Zephyr Giant - This rare giant possesses wings formed from storm clouds and wears a crown of crackling lightning arcs. It soars above battlefields, hurling thunderbolts and boulders from heights that make it nearly impossible to reach with conventional weapons. Special move: Aerial Barrage - the giant flies high into the sky and rains down projectiles or lightning bolts on targets below, ignoring cover and dealing Harm 3 to anyone within a wide area beneath it.
+

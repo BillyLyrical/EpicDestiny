@@ -1,0 +1,41 @@
+NAME: Barrow Wight
+HEART: 3 (Man-sized but unnaturally resilient undead warrior)
+ARMOUR: Medium (Ancient cursed armor fused to withered flesh)
+TERRITORY: Burial mounds, ancient barrows, cursed battlefields, forgotten crypts
+TAGS: Undead, Cursed, Terrifying, Occult, Hoarder, Intelligent
+
+ATTACKS:
+- Spectral Blade (Harm 3, hand, Piercing/Magical): Swings a blade of cold light that cuts through flesh and bone alike, leaving wounds that glow faintly blue in the dark.
+- Chill of the Grave (Harm 2, close, Draining/Bypasses Armour): Grabs with skeletal hands, sapping warmth and vitality; victims feel their blood slow and grow thick as if sinking into wet earth.
+
+SPECIAL QUALITIES:
+- Unholy Resilience: Mundane steel passes through it like smoke; only silver, blessed metal, or enchanted weapons leave lasting wounds.
+- Aura of Dread: Those within close range feel an instinctive terror that makes their legs tremble and their thoughts scatter into panic.
+
+TACTICS:
+1) Rises from its tomb to ambush intruders with a sudden strike from the shadows.
+2) Uses chilling touch to weaken enemies before finishing them with its spectral blade.
+3) Retreats deeper into the barrow when pressed, luring pursuers away from safety and toward more horrors.
+
+INSTINCTS:
+- Guard its burial mound and the treasures interred within it against all who would plunder.
+- Punish the living for disturbing its eternal rest with violence and cold.
+- Spread the curse of undeath to those it slays, adding them to its growing barrow-folk.
+
+DESCRIPTION:
+The Barrow Wight stands as a gaunt figure in rusted armor that has grown into its bones over centuries. Its eyes burn with cold malevolent light, fixed on intruders with ancient hatred. The air around it smells of decay and old dust, and whispers drift from the mound behind it like wind through dry grass. It moves with deliberate slowness but strikes with sudden speed, its spectral blade cutting through torchlight itself. When it speaks, the voice comes not from a mouth but from the stones themselves, grinding together in words that chill the blood.
+
+VARIANTS:
+
+1) Lithic Wight - This wight has absorbed so much of its burial mound that it has become stone and soil rather than flesh; its body is compressed gravel and clay held together by ancient magic. It moves with crushing weight, each step cracking flagstones, and can hurl fist-sized rocks at near range for Harm 2. Its armour is Natural (layered sediment), making it harder to wound but slower to react.
+
+2) Fungal Wight - Overgrown with bioluminescent fungi that pulse with sickly green light, this wight drifts through its barrow leaving trails of spores in its wake. Those who breathe the spores begin coughing and seeing shadows move at the edge of vision; prolonged exposure causes skin to rot like overripe fruit. Its Chill of the Grave attack also spreads fungal growth on the victim's body for ongoing Harm 1 each day until treated.
+
+3) Tidal Wight - Buried in a coastal mound that flooded centuries ago, this wight drips with saltwater and carries the stench of drowned things. It can summon pools of brackish water from thin air to trap enemies' feet or extinguish flames. Its spectral blade is replaced by a harpoon-like weapon made from whalebone that deals Harm 3 at reach range, and victims struck by it find their wounds weeping saltwater that stings and refuses to clot.
+
+4) Sovereign Wight - Once a king buried with full honours, this wight wears a rusted circlet and carries the authority of its former station even in death. It commands lesser undead within its barrow, directing them as an army directs soldiers. When it kills a living creature, that corpse rises moments later as a shambling thrall under its control. Its Aura of Dread affects not just fear but also compels obedience; those who fail to flee instead find themselves bowing and listening.
+
+5) Resonant Wight - This wight's voice carries power beyond mere sound; when it speaks or sings, the air itself vibrates with force that can shatter pottery, crack bones, or induce madness through relentless noise. Its primary attack is a shriek at near range dealing Harm 2 to all who hear it, and those caught in its barrow chamber find themselves unable to think clearly as echoes of ancient songs loop endlessly in their skulls. It prefers to fight from behind cover, using sound rather than blade.
+
+6) Lattice Wight - Constructed not from a single corpse but from the interwoven bones of many buried together over generations, this wight resembles a cage given animation. It can extend bony tendrils at reach range to grapple enemies for Harm 1 and pin them in place. When damaged, pieces of it break off and fall away like dry twigs, revealing more skeletal structure beneath; it must lose most of its body before finally collapsing into a heap of disconnected bones.
+

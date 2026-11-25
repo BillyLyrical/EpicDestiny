@@ -1,0 +1,40 @@
+NAME: Zombie Tiger
+HEART: 3 (large undead predator)
+ARMOUR: Light (rotting flesh hardened by divine will)
+TERRITORY: Abandoned cathedrals, overgrown monastic gardens, cursed pilgrimage routes
+TAGS: Undead, Holy, Ferocious, Terrifying, Guardian, Symbolic
+
+ATTACKS:
+- Claws of Penitence (Harm 3, hand, Messy/Divine): Tearing claws that rend flesh and bone, leaving grievous bleeding wounds with a faint golden glow as if the tiger is an instrument of divine judgment
+
+SPECIAL QUALITIES:
+- Resurrected by Grace: Cannot be truly destroyed unless its body is blessed with holy water and a prayer recited over remains; otherwise rises again after several days
+- Aura of Contrition: Creatures within close range feel profound guilt, must act to atone for sins or become stunned by remorse; those who fail are paralyzed with fear and guilt
+
+TACTICS:
+1) Stalks prey through overgrown sacred grounds before pouncing with devastating claws
+2) Uses aura of contrition to weaken victims' resolve before delivering killing blow
+3) Guards specific holy sites with fanatical devotion, attacking any who approach without reverence
+
+INSTINCTS:
+- Punish the wicked and remind the living of their sins
+- Guard sacred places even in death
+- Seek out those who have strayed from righteousness
+
+DESCRIPTION:
+A grotesque yet awe-inspiring creature whose once-majestic form has become a patchwork of rotting flesh and exposed bone. Its matted, decayed fur still bears faint stripes that shimmer with golden hue as if touched by divine light. Cold, righteous fire burns in its eyes while its movements remain unnervingly precise, guided by higher power beyond mere animal instinct. The zombie tiger moves through abandoned holy places like a penitent spirit given flesh, hunting those who have forgotten their obligations to faith and community.
+
+VARIANTS:
+
+1) Martyr Tiger - This variant willingly absorbs harm meant for others, its body knitting back together with each wound received as if suffering brings it closer to redemption. It has Heart 4 due to regenerative properties but deals only Harm 2 attacks focused on driving enemies away rather than killing them. Its special quality is that any creature standing beside it when struck takes reduced harm as the tiger interposes itself.
+
+2) Inquisitor Tiger - More intelligent and calculating, this variant corners prey methodically rather than pouncing immediately. It deals Harm 3 but has a special move where it forces victims to answer questions about their deeds before attacking; truthful answers may spare them while lies provoke ferocious retaliation. Its aura induces anxiety about being discovered rather than guilt.
+
+3) Pilgrim Tiger - Wandering endlessly along pilgrimage routes, this variant offers cryptic guidance or warnings to travelers before turning on those who ignore its counsel. It has Heart 2 but can travel vast distances without rest. Its special quality allows it to appear at crossroads during moments of decision, and creatures that follow its direction gain advantage while those who defy it face Harm 4 attacks.
+
+4) Reliquary Tiger - Sacred relics embedded within its decaying body make this variant harder to destroy; it has Heart 4 and Ward armor from holy artifacts fused into its form. However, destroying the tiger releases these relics, potentially blessing or cursing nearby creatures depending on what was carried. Its attacks deal Harm 3 but also impart temporary spiritual effects based on the specific relic involved.
+
+5) Confessor Tiger - This variant forces victims to confess their sins aloud before it will attack them properly. It has Heart 2 and deals Harm 2, but its special quality is that confessed sins become manifest as physical weaknesses the tiger can exploit for additional harm. Creatures who refuse to speak or lie find themselves targeted by Harm 4 attacks of divine wrath.
+
+6) Processional Tiger - Appearing in groups during religious processions or festivals, these variants hunt cooperatively with coordinated tactics. Each has Heart 2 and deals Harm 2 individually, but when three or more attack together they function as a single entity with Heart 5 and Harm 3 attacks. Their special quality is that they move in synchronized patterns that are difficult to break apart, forcing enemies to deal with the group rather than individuals.
+

@@ -1,0 +1,42 @@
+NAME: Demon Grunt
+HEART: 2 (Cannon fodder, breaks under sustained pressure)
+ARMOUR: None (Twisted flesh offers no protection)
+TERRITORY: Ruined villages, cursed battlefields, fringes of hellish realms
+TAGS: Chaotic, Frenzied, Pack Hunter, Messy, Terrifying in Numbers, Disposable
+
+ATTACKS:
+- Rusty Cleaver Swing (Harm 2, hand, Messy): A wild overhead chop with a notched iron blade that leaves ragged wounds and sprays blood.
+- Filthy Claw Rake (Harm 1, hand, Tearing): Scabrous fingers dig into flesh, leaving infected grooves that weep pus.
+- Wretched Bite (Harm 1, hand, Diseased): Jaws snap shut on exposed skin or limbs, injecting rot with every tooth.
+
+SPECIAL QUALITIES:
+- Chaos Spawn: When a Demon Grunt dies, it may burst into three smaller imp-like creatures that scatter and attack independently. Each has Heart 1 and deals Harm 1 with tiny claws.
+- Frenzied Pack: When attacking alongside two or more other grunts, their combined frenzy makes each strike land as Harm 2 regardless of the weapon used.
+
+TACTICS:
+1) Swarm in overwhelming numbers, closing distance quickly to overwhelm through sheer chaos.
+2) Target the weakest or most isolated foe, tearing them apart with claws and teeth while others hold off reinforcements.
+3) Throw themselves as living shields for stronger demons, absorbing blows without hesitation or fear.
+
+INSTINCTS:
+- Destroy anything orderly, pure, or structured that they encounter.
+- Serve stronger demons without question, following commands blindly into death.
+- Spread chaos and corruption through mindless violence wherever they go.
+
+DESCRIPTION:
+Demon Grunts are the dregs of hellish realms, twisted malformed creatures born from raw chaotic energy. They stand hunched with mismatched limbs, jagged teeth jutting from swollen jaws, and eyes that burn with mindless hatred. Their bodies are covered in sores, scars, and patches of inflamed skin that reek of rot and sulfur. Though weak individually, they move as a single frenzied organism when gathered together, overwhelming foes through sheer numbers and disregard for their own survival. They clatter and shriek as they advance, weapons swinging wildly, leaving trails of blood and broken bones in their wake.
+
+VARIANTS:
+
+1) Plague Carrier - A bloated, pustule-covered horror whose body oozes vile fluids that spread disease with every step it takes. When killed, it explodes in a shower of filth that deals Harm 1 to all nearby creatures and leaves them weakened by sickness for days afterward. Heart 2, Armour None.
+
+2) Firebrand Imp - A small cackling demon wreathed in flickering flames that delights in setting fires and causing panic among its enemies. It can leap onto a target dealing Harm 2 fire damage and leaving them burning until extinguished. More agile than other grunts, it darts in and out of combat with ease. Heart 1, Armour None.
+
+3) Gibbering Mite - A hunched creature with too many mouths that babble incessantly in a maddening chorus capable of driving listeners to the brink of insanity. Its gibbering forces nearby enemies to struggle against confusion and fear unless they can escape the noise or cover their ears. Heart 1, Armour None.
+
+4) Bone Gnawer - A skeletal rat-like demon with jagged teeth that scavenges on the dead and dying around battlefields. When an enemy falls nearby, it devours the remains and regains its footing as if refreshed by the meal. Cowardly but vicious when cornered or hungry. Heart 2, Armour None.
+
+5) Shadowling - A semi-corporeal demon made of living darkness that strikes from shadows and vanishes before retaliation can be mounted. It fades into any dim area becoming nearly invisible until it chooses to attack again. Prefers ambush tactics over direct confrontation. Heart 1, Armour None.
+
+6) Rotspawn - A squirming maggot-infested horror whose body constantly decays and regenerates in a cycle of repulsive renewal. At the start of each round it knits itself back together recovering from wounds unless struck by fire or blessed weapons that halt its regenerative processes. Heart 3, Armour None due to its resilient flesh.
+

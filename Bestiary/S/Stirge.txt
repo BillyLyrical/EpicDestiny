@@ -1,0 +1,41 @@
+NAME: Stirge
+HEART: 1 (small, fragile blood-drinker)
+ARMOUR: None (soft, leathery hide that tears easily once grabbed or swatted)
+TERRITORY: Damp caves, ruined belfries, stagnant swamps, hollow trees, shadowy eaves
+TAGS: Swarmer, Stalker, Blood-Drinker, Horrific, close, near
+
+ATTACKS:
+* Needle-Proboscis Latch (Harm 2, close, piercing): Darts in on leathery wings and drives a long, hollow beak straight through cloth, leather, or flesh to drink.
+* Claw & Wing Buffet (Harm 1, close, messy): Flails with hooked legs and spiny wing-tips to blind, scratch, or pull loose gear while lining up a clean bite.
+
+SPECIAL QUALITIES:
+* Clinging Feed: Once a stirge sinks its proboscis in, it hangs on tightly and keeps draining blood until pulled or knocked off, forcing the victim to spend effort or take extra strain rather than fighting cleanly.
+* Dim-Light Flitter: Darting, erratic flight in gloom, brush, or torch-lit shadows makes it awkward to swat with slow, heavy swings.
+
+TACTICS:
+1. Lurk upside-down in shadows, rafters, or thick foliage until warm blood or movement passes underneath.
+2. Dive in packs from different angles so defenders cannot swat every bird-sized pest at once.
+3. Scatter or drop off if doused in burning oil, hit with sharp blasts, or driven back when its brood-mate is crushed.
+
+INSTINCTS:
+* To drink warm blood until bloated and heavy
+* To ambush lone or distracted targets in dim places
+* To swarm in numbers where prey is plentiful
+
+DESCRIPTION:
+A grotesque cross between a giant mosquito, a bat, and a scrawny fowl, with a long, needle-sharp proboscis, leathery wings, and hooked limbs. Bloated ones sag heavy and dark-bellied with stolen blood, while hungry ones dart like dark arrows through twilight and damp air.
+
+VARIANTS:
+
+1. Bloated Gorger - Swollen and sluggish from recent feeding with dull, blood-heavy eyes and thick, taut skin (Heart 2). It hits hard when it lunges into a target and bursts with foul dark blood if struck down up close.
+
+2. Ash-Winged Cave-Flitter - Soot-dusted wings and pale, eyeless sense-pits let it navigate pitch-dark tunnels and chimney flues without light. It slips out of total darkness cleanly and strikes first against foes relying on sight.
+
+3. Bog-Rot Stirge - Slimy, moss-streaked, and bred in stagnant fens where carrion and rot abound. Its proboscis leaves a stinging, feverish welt that saps strength and makes wounds slow to mend.
+
+4. Razor-Beak Hunter - A leaner, sharper-billed strain with a reinforced, bone-hard proboscis built to punch through hides and mail. It steps Harm up by 1 when piercing light or medium armour on a solid strike.
+
+5. Brood-Mother Queen - Larger and tougher than ordinary stirges with a rhythmic, pulsing abdomen and a clutch of hungry young nearby (Heart 3). She draws nearby stirges into a tighter, bolder pack and sheds tiny hatchlings when pressed.
+
+6. Spark-Stung Drifter - Drawn to static, storm-charged air, hearth-sparks, or residual arcane shimmer around ruins and towers. Its bite carries a sharp, numbing sting that jars limbs and disrupts steady focus.
+

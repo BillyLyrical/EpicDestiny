@@ -1,0 +1,42 @@
+NAME: Drowned Witch
+HEART: 2 (humanoid-sized undead; can take a few solid blows before breaking)
+ARMOUR: Light (sodden, rotting flesh and tattered rags provide minimal protection)
+TERRITORY: Forgotten wells, murky marshes, desolate moors, stagnant ponds
+TAGS: Undead, Terrifying, Vengeful, Aquatic, Regenerating, Stealthy
+
+ATTACKS:
+- Drowned Grasp (Harm 3, close, Cold/Choking): The witch's bloated waterlogged hands claw at her victim, their touch freezing and suffocating. On a hit the target feels cold seep into their bones and struggles to draw breath as if underwater.
+- Wailing Cry (Harm 2, close, Terrifying): A piercing otherworldly scream that shakes the soul. Creatures caught in range must steady themselves or freeze with primal fear for a moment.
+
+SPECIAL QUALITIES:
+- Waterlogged Form: Immune to cold and water-based attacks. Moves effortlessly through water, mud, and marsh without slowing. Can emerge from any standing water within her territory.
+- Veil of Hair: Her sodden black hair perpetually obscures her face in a shifting curtain. Direct attacks against her are harder to land as she seems to flicker between solid and spectral.
+- Revenant's Return: When reduced to zero Heart, the witch collapses into a pool of stagnant water. Unless her remains are purified with salt and fire within hours, she reforms from the depths, renewed and more vengeful.
+
+TACTICS:
+1) Lure victims near water sources where she can emerge unexpectedly and drag them in.
+2) Use Wailing Cry to panic groups before closing for Drowned Grasp attacks on isolated targets.
+3) If overwhelmed, retreat into nearby water to regenerate and return later when prey is weaker or alone.
+
+INSTINCTS:
+- Drag the living into the depths to drown alongside her eternal suffering.
+- Haunt places where she was wronged, seeking vengeance against descendants or intruders.
+- Spread her curse by turning others into drowned wretches bound to the water with her.
+
+DESCRIPTION:
+The Drowned Witch rises from forgotten wells and murky marshes as a spectral horror of pale, bloated flesh dripping stagnant water. Her long sodden hair clings to her face in a perpetual veil that obscures her features, making her seem both present and insubstantial. She moves with unnatural grace through mud and water, her tattered rags trailing like seaweed. The air around her smells of decay and deep stillness, the silence between waves. Her touch brings the cold of the grave and the weight of drowning, as if she carries the ocean's bottom in her hands.
+
+VARIANTS:
+
+1) Drowned Bride - A witch who drowned on her wedding night, her tattered white gown trailing seaweed and her veil fused to her bloated face. She seeks to drown others in shared sorrow, her touch carrying the weight of lost love and betrayal. Her lair is a sunken chapel where she hums a haunting wedding march that draws the lonely toward the water's edge.
+
+2) Hollowed Crone - A witch whose body has become a waterlogged shell, her hollow eyes and mouth pouring endless streams of brackish water. She represents forgotten wisdom drowning those who disrespect old ways. Her lair is a flooded library of ruined tomes where she whispers half-remembered truths that drive listeners mad with longing for knowledge they cannot grasp.
+
+3) Child of the Depths - Appears as a drowned child with pale skin glowing faintly in dark waters, luring victims with innocent cries for help before dragging them into the abyss. Her lair is a submerged playground of broken toys and bones where she plays eternal games with those who answer her calls.
+
+4) Siren's Wrath - A witch whose voice is a hypnotic melody drawing sailors to their doom, her hair writhing like eels and her breath smelling of salt and decay. She hoards the ships she has sunk in a graveyard of broken hulls beneath the waves, singing them into deeper ruin with each passing tide.
+
+5) Blackened Hag - A witch whose skin is charred and blistered from drowning as punishment for dark magic, seeking revenge on the living with touch that burns with the cold of the deep. Her lair is a scorched flooded forest where dead trees rise like fingers accusing the sky.
+
+6) Widow of the Waves - Drowned herself in grief after losing her family to the sea, appearing as a spectral figure with arms eternally reaching for lost loved ones. She drowns others to fill the void in her soul, her lair a sunken village where phantom children still play on empty streets beneath the waves.
+

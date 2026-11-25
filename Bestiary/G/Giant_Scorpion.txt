@@ -1,0 +1,41 @@
+NAME: Giant Scorpion
+HEART: 3 (large, tough brute)
+ARMOUR: Natural (chitinous exoskeleton)
+TERRITORY: Sun-baked deserts, rocky wastelands, underground caverns
+TAGS: Stealthy, Predatory, Venomous, Solitary, Territorial
+
+ATTACKS:
+- Pincer Crush (Harm 2, close, Messy): The scorpion's massive segmented claws snap shut on a target, crushing and tearing with brutal force.
+- Stinger Strike (Harm 3, close, Piercing, Venomous): Its barbed tail lashes out in lightning speed, driving venom-laced stinger deep into flesh.
+
+SPECIAL QUALITIES:
+- Thermal Sight: Detects warm-blooded prey through sand, rock, and darkness by sensing body heat.
+- Poison Resistant: Immune to toxins and venoms; unaffected by poison-based attacks or hazards.
+- Sandstrider: Moves silently across loose terrain, leaving no tracks; can vanish beneath the surface at will.
+
+TACTICS:
+1) Ambush prey from beneath sand or behind rocks, striking without warning.
+2) Pin target with pincers to immobilize, then deliver lethal stinger strike.
+3) Retreat into burrow or crevice when outnumbered or wounded.
+
+INSTINCTS:
+- To hunt and paralyze prey for later consumption.
+- To defend its territory from any intruder that crosses its path.
+
+DESCRIPTION:
+A hulking chitinous horror two meters long, with segmented claws like iron tongs and a barbed tail dripping venom. Its glossy exoskeleton gleams amber in sunlight, polished by years of desert wind. Eight legs move it with unnatural silence across the sands, each step calculated and patient. Multiple eyes glint with cold malice as it stalks, waiting for the perfect moment to strike. Despite its fearsome appearance, there is an almost regal quality to it - a guardian of ancient, forgotten magic buried beneath the dunes.
+
+VARIANTS:
+
+1) Dune Phantom - Pale yellow and nearly invisible against desert sands, this scorpion erupts from below ground to drag prey into burrows. Its venom induces vivid hallucinations that disorient victims, making them lose track of direction and time. Heart 2, but gains Surprise tag on first attack each encounter.
+
+2) Cavern Stalker - Black-shelled and light-absorbing, this variant thrives in pitch darkness beneath the earth. It crawls silently along cave walls and ceilings, dropping onto prey from above. Its stinger glows with faint bioluminescent venom that it uses to lure curious creatures closer. Gains Climber tag; attacks from above deal Harm 3 regardless of target armour.
+
+3) Frosttail - Found in icy wastelands where no other scorpion survives, this creature's exoskeleton is coated in permanent frost. Its jagged ice-covered claws shatter frozen flesh with ease, and its venom rapidly lowers body temperature, causing paralysis and frostbite that spreads through the victim's veins. Attacks carry Freezing tag; targets must resist ongoing cold damage after being struck.
+
+4) Emberclaw - Dwelling near volcanic vents and geothermal springs, this fiery-red scorpion radiates intense heat that makes approach unbearable. Its claws glow red-hot like forge embers, igniting flammable materials on contact, while its stinger drips magma-like venom that burns rather than poisons. Attacks carry Burning tag; can set objects ablaze with pincer strikes.
+
+5) Swarmcaller - Smaller and golden-hued, this scorpion is rarely encountered alone. It emits a high-pitched chitter that summons dozens of lesser scorpions to overwhelm enemies while it strikes from the shadows. Heart 2 but commands a swarm that deals Harm 1 collectively; swarm can be dispersed with fire or heavy blows.
+
+6) Phase Scorpion - Translucent and flickering, this eerie variant seems to exist between moments of time. It can briefly become intangible, slipping through attacks as if made of smoke before solidifying again to strike. Its venom induces creeping dread and paranoia in victims, who feel watched by unseen horrors long after the sting heals. Gains Evasive tag; once per encounter it avoids an attack entirely by phasing out of reach.
+

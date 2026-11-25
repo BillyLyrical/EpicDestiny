@@ -1,0 +1,41 @@
+NAME: Pumpkinhead
+HEART: 3 (tough construct built to endure)
+ARMOUR: Medium (gnarled wooden flesh and brittle bone)
+TERRITORY: Witch's lairs, cursed forests, desolate farmlands
+TAGS: Construct, Terrifying, Loyal, Witchbound, Fire-Infused
+
+ATTACKS:
+- Flame-Wreathed Claw (Harm 3, close): The Pumpkinhead's skeletal hands ignite with eerie flickering flames as it slashes at its prey, searing flesh and clothing alike.
+- Burning Gaze (Harm 2, near): Its glowing eyes lock onto a target, pouring concentrated heat that sets the victim ablaze until they can extinguish the flames.
+
+SPECIAL QUALITIES:
+- Jack-O'-Lantern Glow: The Pumpkinhead's head emits an unsettling flickering light that unnerves creatures nearby, casting twisted shadows and filling them with dread.
+- Constructed Flesh: Immune to poison, disease, and mind-affecting effects; non-magical attacks strike less effectively against its wooden body.
+- Witchbound: Magically bound to a witch or warlock master; if its master is harmed it flies into a rage that makes it fight with desperate fury until the threat falls.
+
+TACTICS:
+1) Guards its master or lair at all costs, refusing to retreat unless reduced to splinters and ash.
+2) Burns intruders with ruthless efficiency, using its flame attacks to drive them back or finish them off.
+3) Stalks the night as a harbinger of doom, its glowing visage visible for miles to warn those who dare approach.
+
+INSTINCTS:
+- To protect its master's domain against any and all threats
+- To reduce trespassers to charred remains through relentless flame attacks
+
+DESCRIPTION:
+The Pumpkinhead is a grotesque construct, a gaunt skeletal figure with a grinning jack-o-lantern for a head. Its hollow eyes and jagged mouth glow with eerie flickering light that casts twisted shadows in all directions. Its body is a patchwork of gnarled wood and brittle bone, moving with jerky yet deliberate motions as if animated by some malevolent force. These creatures serve witches and warlocks as guardians and enforcers, utterly loyal with hollow heads filled only by their master's will. They possess cruel calculating intelligence and take grim pleasure in their work, their lairs thick with the scent of smoke and decay from those who crossed their masters.
+
+VARIANTS:
+
+1) Ashen Pumpkinhead - This variant has been burned so thoroughly that its wooden body is mostly blackened ash held together by residual magic. Instead of bright flames it exhales choking clouds of hot ash and embers that fill the air, making breathing difficult for anyone nearby. Its attacks deal Harm 2 but leave victims coughing and blinded by drifting particulates.
+
+2) Harvest Pumpkinhead - Created during autumn festivals and bound to agricultural witches, this variant has a plump orange head carved with seasonal symbols rather than a simple grin. It carries a scythe of twisted vine and deals Harm 3 with its sweeping cuts. Where it walks, crops wither or grow unnaturally fast depending on the witch's command.
+
+3) Hollow Pumpkinhead - This variant is completely empty inside; when struck, it produces deep resonant echoes that seem to come from far away. Its attacks deal only Harm 2 but each hit sends a wave of disorienting sound through the victim's skull, leaving them reeling and uncertain of their footing for a time after being struck.
+
+4) Ember Pumpkinhead - Smaller than standard Pumpkinheads with a head no larger than a child's fist, this variant burns at an intense white-hot temperature. Its attacks deal Harm 4 but it has only Heart 2 due to its diminutive size. The heat radiating from it makes standing close uncomfortable and can ignite flammable materials without direct contact.
+
+5) Withered Pumpkinhead - Instead of fire, this variant exudes decay and blight. Its head is a shriveled brown pumpkin with cracked skin, and where its touch lands flesh ages rapidly and turns brittle. Attacks deal Harm 2 but leave wounds that refuse to heal normally, continuing to deteriorate over days unless treated with magic or potent poultices.
+
+6) Crowned Pumpkinhead - An elite variant serving powerful warlocks, distinguished by a twisted iron crown fused to the top of its pumpkin head. It has Heart 4 and deals Harm 3 with each attack. The crown grants it limited command authority over lesser constructs, allowing it to coordinate attacks from multiple Pumpkinheads as if they were a single organized unit.
+

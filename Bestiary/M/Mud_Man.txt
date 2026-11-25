@@ -1,0 +1,43 @@
+NAME: Mud Man
+HEART: 2 (man-sized humanoid)
+ARMOUR: None (semi-solid muddy form that splashes and reforms)
+TERRITORY: Swamps, bogs, muddy riverbanks, waterlogged forests
+TAGS: Elemental Earth, Silent, Deceptive, Territorial, Patient
+
+ATTACKS:
+- Mud Slam (Harm 2, hand): The Mud Man hurls a dense fist-sized clod of packed earth and pebbles that strikes with the weight of a hammer blow.
+- Bog Grasp (Harm 2, hand): Its fingers elongate into sticky tendrils that wrap around limbs or throats, pinning victims in place as mud fills their mouth and nose.
+- Mud Splatter (Harm 1, near): It flings a spray of foul sludge across multiple foes, clogging eyes and ears with the stink of rotting vegetation.
+
+SPECIAL QUALITIES:
+- Living Mud: The creature reshapes itself at will, squeezing through narrow gaps between stones or reforming after being struck; it never truly falls unless its Heart is spent.
+- Swamp Camouflage: In muddy or watery terrain it blends perfectly with the landscape, becoming nearly invisible until it moves to attack.
+- Bog's Embrace: When threatened, the Mud Man can sink into the swamp floor and vanish beneath the surface, reappearing elsewhere moments later.
+
+TACTICS:
+1) Open with Mud Splatter to blind and disorient before closing in for a killing blow.
+2) Use Bog Grasp on the weakest or most isolated target to remove them from the fight.
+3) When outnumbered, retreat into the swamp using Swamp Camouflage and wait for an ambush opportunity.
+
+INSTINCTS:
+- To protect the swamp and its buried secrets from intruders
+- To punish anyone who tramples reeds, pollutes water, or speaks loudly in the bog
+- To drag trespassers beneath the surface where they can join the drowned dead
+
+DESCRIPTION:
+A hunched humanoid figure composed entirely of wet, dripping mud. Its eyes are hollow pits filled with stagnant water; its mouth is a ragged tear that oozes sludge when it moves. It walks without sound, leaving no footprints because it IS the ground. Mud Men are said to be the spirits of those who drowned in the swamp, cursed to wander forever between the water and the earth. They do not speak but they hear everything. They wait with infinite patience for the moment someone steps where they should not.
+
+VARIANTS:
+
+1) Bog Guardian - This ancient Mud Man wears a crown of twisted roots and mossy stones. It stands watch over sacred burial mounds in the deepest part of the swamp, commanding lesser earth spirits that rise from the mud to assist it. Its Mud Slam deals Harm 3 as it channels the weight of centuries into each strike.
+
+2) Mud Shaman - Covered in bioluminescent algae that glows faintly green at night, this Mud Man communes with the drowned dead. It can call forth a watery spirit servant (Heart 1, Harm 1) to fight beside it and knows the names of everyone who has ever sunk into its swamp.
+
+3) Quicksand Lurker - This variant maintains a patch of quicksand around itself at all times, making the ground beneath any pursuer treacherous. Those who chase it find themselves sinking inch by inch while it watches from just beyond reach, patient and cruel.
+
+4) Marsh Stalker - More fluid than other Mud Men, this one flows like liquid mud rather than holding a fixed shape. It can move through dense reeds and undergrowth without slowing, striking from unexpected angles before reforming into humanoid shape to deliver its blow.
+
+5) Swamp Wraith - The vengeful spirit of a murdered traveler, this Mud Man burns with cold hatred. Its touch chills the blood and slows the heart; victims struck by its Bog Grasp feel their own life force draining away as it feeds on their fear and despair.
+
+6) Heart of the Swamp - A massive ancient being the size of a small hill, this is not merely a Mud Man but the swamp itself given form. It does not hunt individuals; it swallows entire settlements that encroach too far onto its territory, digesting them over decades into fertile soil for new reeds to grow.
+

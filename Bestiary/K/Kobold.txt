@@ -1,0 +1,42 @@
+NAME: Kobold
+HEART: 2 (small humanoid, drops after a couple solid hits)
+ARMOUR: Light (scrappy scaly skin offers minimal protection)
+TERRITORY: Caves, ruins, underground warrens, abandoned mines
+TAGS: Cowardly, Clever, Numerous, Pack Hunter, Stealthy, Hoarder, Near, Hand, Far
+
+ATTACKS:
+- Dagger Stab (Harm 2, hand): Quick thrust with a crude blade or sharpened bone; aims for gaps in armor and soft flesh.
+- Sling Stone (Harm 1, far): Hurls pebbles from a leather sling to harass foes at distance, often as distraction before closing.
+
+SPECIAL QUALITIES:
+- Darkvision: Sees clearly in dim light and darkness up to near range.
+- Trapmaker: Sets simple snares, pitfalls, and tripwires that deal Harm 1 or pin targets briefly.
+- Swarm Tactics: In groups of three or more, kobolds coordinate attacks, flanking and overwhelming isolated foes.
+
+TACTICS:
+1) Ambush from concealed positions using darkness and terrain.
+2) Deploy traps and distractions to weaken and divide opponents before engaging directly.
+3) Flee and regroup when outmatched, drawing pursuers into deeper warrens or toward reinforcements.
+
+INSTINCTS:
+- Protect their lair and hoard at all costs.
+- Steal shiny objects and valuable trinkets from travelers.
+- Avoid direct confrontation with superior foes; prefer cunning over courage.
+
+DESCRIPTION:
+Kobolds are small, reptilian humanoids standing barely three feet tall, with scaly hides ranging from dull brown to sickly green. Their beady eyes gleam with perpetual mischief and malice, set in flat, snout-like faces filled with needle teeth. They move with jerky, twitching motions, always skulking or darting rather than walking steadily. Though individually weak and prone to panic, kobolds make up for their frailty through sheer numbers, elaborate trap networks, and a collective cunning that belies their cowardly reputation. Their warrens smell of damp stone, stale food, and the metallic tang of hoarded trinkets.
+
+VARIANTS:
+
+1) Drowsy Kobold - These kobolds have been warped by exposure to ancient subterranean knowledge, their scales slick with an oily sheen and their eyes glowing faintly. When nearby, they murmur maddening secrets in voices that seem to come from inside the listener's own skull; anyone who hears them must shake off the confusion or be stunned for a moment as reality wavers. They worship something nameless deep below the earth.
+
+2) Scorch-scale Kobold - Tainted by demonic influence, these kobolds have charred black scales and eyes that burn like dying coals. They can spit small balls of hellfire that deal Harm 2 at near range and ignite flammable objects, using their flames to light torches, cook food, or simply watch things burn with sadistic delight.
+
+3) Ramp Kobold - More beast than humanoid, these feral kobolds have jagged teeth, wild unkempt scales, and a permanent snarl. When hunting in packs of three or more, they enter a frenzy that makes them bolder and harder to kill; their attacks become more vicious (Harm 2) and their scaly hides seem tougher as adrenaline surges through them.
+
+4) Prank Kobold - These tricksters have patchwork scales in earthy tones and oversized ears that twitch at every sound. They delight in causing trouble, placing minor curses on foes that make equipment malfunction or steps falter; a cursed weapon might jam, a shield buckle might snap, or boots might suddenly feel twice as heavy.
+
+5) Wailing Kobold - Emaciated and wretched with dull cracked scales, these harbingers of doom emit a piercing screech that signals the end is near. All nearby creatures must steel themselves against despair or find their resolve crumbling; those overcome act hesitantly and fearfully for a time as hope drains from them.
+
+6) Bumbling Kobold - More comical than threatening, these kobolds have goofy grins, oversized ears, and a perpetual air of confusion. Their bumbling antics cause chaos in battle; they might accidentally drop weapons on allies, trigger their own traps, or trip over nothing at all. Sometimes their clumsiness helps the party by distracting enemies or creating openings.
+

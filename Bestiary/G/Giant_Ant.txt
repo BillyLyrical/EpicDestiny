@@ -1,0 +1,41 @@
+NAME: Giant Ant
+HEART: 3 (man-sized chitinous brute)
+ARMOUR: Natural (glossy exoskeleton deflects glancing blows)
+TERRITORY: Forests, jungles, and sprawling underground colonies
+TAGS: Swarming, Industrious, Communal, Hive Mind
+
+ATTACKS:
+- Mandible Crush (Harm 3, hand, Piercing): The ant snaps its massive serrated mandibles shut on a target, shearing through flesh and bone with mechanical precision.
+- Acid Spray (Harm 2, near, Corrosive/Ongoing): A stream of burning digestive fluid arcs from the ant's mouthparts, eating away at skin, leather, and unwarded metal alike.
+
+SPECIAL QUALITIES:
+- Swarm Tactics: When multiple giant ants attack the same target together, they coordinate their strikes to pin, trip, or overwhelm rather than simply adding damage - one bites while another sprays acid, or several drag a fallen foe under them.
+- Hive Mind: A giant ant is never truly alone. Killing one draws more from the colony; the creatures move and react as extensions of a single vast intelligence that perceives through all its workers at once.
+
+TACTICS:
+1) Overwhelm prey with coordinated numbers, surrounding and swarming rather than fighting fair.
+2) Use acid spray to force enemies back or scatter them before closing in for mandible attacks.
+3) Sacrifice individual ants to draw fire or trigger area effects while the colony advances.
+
+INSTINCTS:
+- Gather food and resources for the hive at any cost, including dragging away living prey.
+- Defend the queen and nest with relentless, fanatical fury when threatened.
+- Expand the colony's territory by claiming new ground and eliminating rivals.
+
+DESCRIPTION:
+The giant ant is a marvel of natural engineering - a creature built for perfect efficiency and communal purpose. Its glossy black exoskeleton shimmers in dappled sunlight, and its mandibles click with metronomic precision as it assesses threats and opportunities alike. These ants move in eerie unison, their actions dictated by an unseen intelligence that flows through the colony like blood through veins. They are tireless workers capable of stripping a forest bare or dismantling a carcass in minutes, but when threatened they become something else entirely: a coordinated, relentless force that swarms over enemies with ruthless coordination. The giant ant is not merely an insect; it is nature's reminder that unity and purpose can overcome almost any obstacle.
+
+VARIANTS:
+
+1) Soldier Ant - Larger and more heavily armored than its kin, the soldier ant serves as the colony's frontline defender. Its mandibles are massive and serrated like garden shears, capable of crushing bone and tearing through mail. When soldiers fight together they form a living wall that blocks passage and protects workers behind them. Heart 4, Heavy Natural Armour.
+
+2) Acid Drone - This variant carries a swollen abdomen packed with corrosive digestive fluids. It sprays acid in wide arcs that eat through wood, stone, and flesh alike, and when killed its ruptured body explodes in a burst of burning fluid that damages all nearby creatures. Harm 3 on its spray attack, explodes for Harm 2 to adjacent targets when destroyed.
+
+3) Harvester Ant - Built for carrying heavy loads, the harvester ant has powerful legs adapted for hauling leaves, seeds, and even small animals back to the colony. It can spit a sticky resin that binds limbs and weapons together, immobilizing targets until they struggle free or are cut loose by allies. Adds Entangling tag to its attacks.
+
+4) Queen's Guard - These elite ants protect the queen with fanatical devotion. Larger, faster, and more aggressive than ordinary workers, they fight with desperate courage when their charge is threatened, throwing themselves at attackers without regard for their own survival. Harm 3 on mandible attacks, never retreats while the queen lives.
+
+5) Tunnel Ant - A master digger with powerful forelegs and reinforced mandibles adapted for burrowing through soil and soft stone. It can quickly collapse tunnels to trap enemies or create barriers, and often ambushes prey by emerging suddenly from beneath their feet. Can force targets to fall prone or become buried when it attacks from underground.
+
+6) Spore Ant - Infected with a symbiotic fungus that grows in patches across its back, this variant spreads spores as it moves. When killed, the fungal growth bursts into a cloud of drifting spores that infect nearby creatures, causing feverish illness and weakness over time unless treated. Adds Infectious tag; targets exposed to its death spores must seek medical attention or suffer ongoing Harm 1 effects.
+

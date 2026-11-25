@@ -1,0 +1,42 @@
+NAME: Gloomgast
+HEART: 3 (resilient shadow creature)
+ARMOUR: Ward (intangible, shadowy form; vulnerable to light and magic)
+TERRITORY: Deep forests, misty moors, forgotten pathways
+TAGS: Stealthy, Deceptive, Shadowy, Otherworldly, Close
+
+ATTACKS:
+- Memory-Draining Touch (Harm 2, close): Its cold fingers brush your mind, erasing a cherished memory and leaving you disoriented. The incorporeal touch slips past armor and flesh alike.
+- Soul Devour (Harm 4, close): It grasps at your essence, consuming your shadow and leaving you hollow - unable to feel emotions or recognize loved ones until the shadow is restored by magic.
+
+SPECIAL QUALITIES:
+- Shadow Mimicry: The Gloomgast can perfectly mimic the voices of those its victim knows, luring them into isolation with whispers of comfort or cries for help.
+- Incorporeal Form: It phases through solid objects and takes reduced harm from non-magical attacks. Bright light or magical energy disrupts its form.
+- Memory Erosion: On a successful touch attack, the victim forgets a key detail about their past - a loved one's name, a pivotal moment, or their own purpose.
+
+TACTICS:
+1) Mimic familiar voices to draw victims away from safety and into isolation.
+2) Strike from shadows, targeting those who stray from the group.
+3) Phase through obstacles to escape retaliation or reposition for another attack.
+
+INSTINCTS:
+- To lure the living into darkness with false promises of comfort
+- To feast on shadows and memories, leaving victims hollow and lost
+- To spread despair and isolation among travelers in remote places
+
+DESCRIPTION:
+A faceless, humanoid figure made of swirling darkness, the Gloomgast drifts silently through deep woods and mist-shrouded moors. Its form shifts like smoke caught in a breeze, never quite solid, never quite real. Where it steps, light dims and air grows cold. It preys on the lonely and lost, calling out with stolen voices of those held dear. Once alone with its victim, it devours their shadow - not just the darkness beneath them, but the essence that makes them whole. Its touch is a creeping void that steals memories, leaving victims adrift in a world they no longer recognize.
+
+VARIANTS:
+
+1) Mistwalker Gloomgast - Born from dense moorland fogs, this variant can dissolve into thick mist at will, becoming invisible and untargetable for a time. It surrounds its prey with the fog, whispering lies and half-remembered truths until they are hopelessly lost. Its Ward armor increases while in mist form as it becomes nearly impossible to strike.
+
+2) Wailing Gloomgast - This variant's voice carries an echoing lament that terrifies listeners into fleeing blindly. The mournful wail reaches near range, dealing Harm 3 and forcing victims to abandon their positions in panic. Those who hear it feel fragmented memories of their own deaths, as if the Gloomgast has already consumed them.
+
+3) Lantern Gloomgast - Appearing as a flickering ghostly light in the distance, this variant lures travelers off safe paths into deeper territory. Its hypnotic glow operates at far range, drawing victims forward without thought until they are alone with it. It strikes only when its prey has followed completely away from safety.
+
+4) Hollowveil Gloomgast - This cunning variant can temporarily assume the appearance of someone it has consumed, wearing their face like a macabre mask. It uses stolen memories to manipulate groups, sowing distrust among allies before striking at the weakened. Its Deceptive tag becomes especially potent as it can impersonate party members or NPCs.
+
+5) Nightshade Gloomgast - Thriving in ancient sunless forests where light has never touched, this variant extends writhing tendrils of shadow that lash out like whips with reach range. It can ensnare and drain multiple victims simultaneously, dealing Harm 2 to each target it touches as the tendrils pull them closer for its Soul Devour attack.
+
+6) Eclipse Gloomgast - A harbinger of unnatural darkness, this larger variant (Heart 4) blots out sunlight or moonlight in its presence and saps magical energy from the area. Its touch not only erases memories but also drains the will to live itself, leaving victims in a catatonic state even if physically unharmed. Light sources near it flicker and die as it approaches.
+

@@ -1,0 +1,42 @@
+NAME: Wild Boar
+HEART: 3 (tough brute/large beast)
+ARMOUR: Natural (thick, bristly hide and layers of fat step down incoming Harm by 1)
+TERRITORY: Dense forests, overgrown thickets, cursed farmlands
+TAGS: Ferocious, Territorial, Relentless, Close Range
+
+ATTACKS:
+- Gore (Harm 3, close): The boar charges with terrifying speed, its tusks gleaming like daggers as it aims to impale its prey. If it has been charging for a moment, this attack deals Harm 4 instead.
+- Trample (Harm 2, close): As the boar barrels forward, it crushes anything in its path beneath its hooves and bulk. This can affect multiple targets or knock creatures prone.
+
+SPECIAL QUALITIES:
+- Thick Hide: Its bristly coat and fat make light blows and claws glance off; slashing and piercing attacks find little purchase unless they strike vital spots.
+- Unyielding Fury: When badly wounded (Heart drops to 1), the boar's eyes blaze with desperate rage. Its attacks become more savage (increase Harm by 1) but it will not retreat or flee, pressing its assault until it falls or kills.
+- Keen Snout: The boar can track prey by scent through dense underbrush, darkness, or even after a delay, making escape difficult for those who wound and run.
+
+TACTICS:
+1) Spot an intruder in its territory and immediately charge to gore them before they can react.
+2) If the target tries to flee, use its keen snout to track them relentlessly until it catches up or exhausts itself.
+3) When protecting its young or herd, position itself between the threat and the vulnerable, trampling anyone who gets too close.
+
+INSTINCTS:
+- To charge and gore any intruder that enters its territory.
+- To protect its young or herd at all costs, even against greater foes.
+- To root through the earth for food, leaving destruction in its wake and marking its domain.
+
+DESCRIPTION:
+The wild boar is a creature of raw, primal fury, embodying the untamed savagery of the wilderness. Its massive, muscular body is covered in thick, bristly fur that seems to repel harm itself, and its tusks are sharp and deadly, capable of tearing through flesh and bone with ease. The boar's eyes gleam with a fierce, almost demonic light, and its snort is a sound of pure menace that echoes through the forest. When it moves, the ground trembles slightly, and when it charges, nothing stands in its way.
+
+VARIANTS:
+
+1) Sow of the Sounder - A mother boar with piglets nearby. She is more defensive but ferocious when her young are threatened. Heart 3, Natural Armor. Special: When her piglets are attacked or she perceives them in danger, her Gore attack deals Harm 4 and she gains the Relentless tag (will not stop attacking until the threat is gone). Tactics focus on protecting the piglets.
+
+2) Old Tusk - An ancient, scarred boar that has survived many seasons. It is larger and tougher but slower. Heart 4, Heavy Natural Armor (steps down Harm by 2). Its tusks are enormous and curved. Special: Its Gore attack can pin a target to the ground or against a wall for one round before releasing them with another burst of harm. Tactics involve using its size and experience to outmaneuver foes.
+
+3) Mud-Bathed Brawler - A boar that has rolled in thick mud, giving it a slick, armored coating. Heart 3, Natural Armor (mud adds an extra layer, stepping down Harm by 1 more for a total of 2 against light attacks). Special: Its Trample attack leaves a trail of slippery mud that can cause pursuers to stumble or fall if they follow too closely. Tactics involve fighting in muddy terrain to its advantage.
+
+4) Night Stalker Boar - A boar adapted to hunting at night, with larger eyes and a more stealthy approach despite its size. Heart 3, Natural Armor. Special: It can move silently through underbrush (Stealthy tag) and ambush prey from cover. Its first attack in an encounter deals Harm 4 due to the surprise. Tactics involve stalking and ambushing rather than charging openly.
+
+5) Iron-Jawed Boar - A boar with particularly strong jaws and tusks that have grown thick and blunt over time, making it a crusher rather than a piercer. Heart 3, Natural Armor. Special: Its Gore attack deals Harm 3 but can crush weapons or armor on contact, potentially breaking a held item or damaging light armor. Tactics involve targeting armed foes to disarm them before finishing the job.
+
+6) Plague-Carrier Boar - A boar that has been wandering through diseased lands, carrying sickness in its body and breath. Heart 3, Natural Armor. Special: Any creature it wounds with its Gore or Trample attacks contracts a minor ailment (such as fever, chills, or weakness) that persists until treated, representing the plague it carries. Tactics involve spreading disease among foes rather than just killing them outright.
+

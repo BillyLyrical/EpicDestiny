@@ -1,0 +1,43 @@
+NAME: Graveyard Walker
+HEART: 2 (man-sized corpse; pain-insensitive but physically fragile)
+ARMOUR: None (rotting flesh offers no protection)
+TERRITORY: Graveyards, plague-ridden villages, cursed ruins, mass graves
+TAGS: Undead, Relentless, Mindless, Pack Hunter, Messy, Hand
+
+ATTACKS:
+- Clawing Grasp (Harm 2, hand): The zombie lunges with stiff, rotting arms, its nails tearing at exposed skin and clothing. A successful grab can drag a victim off balance or into the press of other corpses.
+- Rot-Bite (Harm 3, hand): The zombie clamps its jaw onto flesh, sinking teeth deep. The wound festers rapidly; if not cleaned and treated within hours, the infection spreads, weakening the victim day by day until fever takes them.
+
+SPECIAL QUALITIES:
+- Pain-Insensitive: Injury does not slow or deter a graveyard walker. It continues attacking even as limbs are severed or its body is crushed, driven only by hunger.
+- Fragile Anatomy: Despite its endurance, the corpse itself is brittle. A blow to the head that destroys the brain or a strike that severs the spine stops it permanently; otherwise it reforms from scattered parts if reanimated magic persists nearby.
+- Relentless Pursuit: The zombie never tires, never flees, and never gives up. It will chase prey for days across any terrain, shambling forward with unchanging determination.
+- Disease Carrier: Its bite transmits a wasting plague. Victims who survive the initial wound must seek herbal remedies or magical cleansing within three days or begin to weaken, their flesh turning gray and cold as the infection takes root.
+
+TACTICS:
+1) Shamble forward in a slow, unbroken line, overwhelming prey through sheer numbers rather than speed or cunning.
+2) Focus bites on isolated targets to spread disease through the group, weakening them over time while more corpses close in.
+3) Surround and cut off escape routes, using their bodies as a wall that no living creature can push through without killing each one individually.
+
+INSTINCTS:
+- To feed on the warm flesh of the living, especially those who have recently died or are dying.
+- To spread death and decay to all nearby life, turning the world into a graveyard like its own.
+- To obey the will of whatever raised it, if such a master exists; otherwise it wanders aimlessly until it smells blood.
+
+DESCRIPTION:
+The graveyard walker is a shambling mockery of the human form, its body bloated and gray with decay. Its eyes are milky and vacant, fixed on nothing but the scent of life. The stench of rot clings to it like a second skin, and its movements are jerky and unnatural, as if controlled by some distant puppeteer. It moans gutturally, a sound that echoes through empty streets and abandoned buildings. These creatures do not think or plan; they simply hunger. They rise from graves in the dead of night when the soil is soft and the moon is hidden, stumbling out to feast on anyone foolish enough to be awake. To face one is to confront death itself, returned to walk among the living.
+
+VARIANTS:
+
+1) Bog Sinkers - Waterlogged corpses that have lain in swamps or riverbeds for decades, their flesh swollen and pale as river stones. They move slowly through mud and shallow water, dragging victims beneath the surface where they drown and join the sinking mass of drowned dead. Their grasp is slippery and strong; once pulled underwater, escape requires cutting away at them with a blade. Heart 2, Armour None, but they can drag targets into hazardous terrain that complicates combat.
+
+2) Pyre Walkers - Corpses that emerged from funeral pyres still smoldering, their skin blackened and cracked like cooling slag. They radiate heat and leave trails of ash as they move; flammable objects near them catch fire easily. Their touch burns, and they are particularly dangerous in dry seasons or wooden buildings. Heart 2, Armour Light (charred outer layer), attacks deal Harm 3 with the added fiction of burning wounds that are hard to stop bleeding from.
+
+3) Dust Husks - So old that their flesh has crumbled away entirely, leaving only brittle bones held together by dried sinew and residual magic. They make a rattling sound as they move and can be broken apart relatively easily, but when destroyed they scatter into dust that reforms minutes later if the reanimation source is nearby. Heart 1 (fragile), Armour None, but nearly impossible to permanently kill without destroying the animating force itself.
+
+4) Ghouls - More intelligent and agile than standard zombies, ghouls retain fragments of their former cunning. They move quickly, hunt in coordinated packs, and can be bargained with or tricked under certain circumstances. Their hunger is more refined; they prefer fresh meat and will stalk prey for days before striking. Heart 2, Armour None, but they use tactics like ambush and feints rather than brute force.
+
+5) Rune-Bound Corpses - Animated by carved sigils etched into their skin or bones with iron needles and blood. These zombies guard specific locations such as tombs, vaults, or ancient libraries, and cannot leave their designated area. The runes glow faintly when they are active, and destroying the markings stops them permanently. Heart 3 (reinforced by magic), Armour Light (runic protection), but they are bound to their post and will not pursue fleeing enemies beyond a certain distance.
+
+6) Chain-Gang Walkers - Corpses bound together with rusted iron chains, forced to move as a single unit by the weight of their collective restraints. They clank and scrape as they advance, and breaking one link does not free them; all must be severed or the entire chain collapses into a tangled heap. Heart 3 (reinforced by shared animation), Armour Medium (iron chains provide some protection), but they move slowly and can be tripped or entangled more easily than individual zombies.
+
