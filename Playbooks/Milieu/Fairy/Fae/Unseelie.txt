@@ -1,0 +1,41 @@
+[I] Fairy / Unseelie | Heart: 2
+Signature: Looks(Eccentric) Background(Outsider) Drive(Revenge) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+An agent of the Unseelie Court, this fey creature wears a charming mortal guise while harbouring feral cunning and compulsive spite. They steal not for need but because objects call to them; they bargain not for fairness but to bind others in cleverly worded debts. Every advantage they take carries the seed of its own undoing - their nature is both gift and curse, making them brilliant manipulators who constantly risk being manipulated by their own wild heart.
+
+1) Compulsive Acquisition (Stealth +DEX)
+When you steal something that catches your eye, roll+DEX.
+ WIN: You take it without a trace; no one notices or cares.
+ HIT: You get it but leave behind a clue to your passage or true nature.
+ MISS: Your theft is discovered and you are exposed as fey.
+
+2) Spite Made Manifest (Magic +CHA)
+When you curse someone who has wronged you with an ironic fate, roll+CHA.
+ WIN: The curse takes hold exactly as intended; they suffer fittingly.
+ HIT: The curse works but rebounds slightly onto you or a nearby ally.
+ MISS: Your spite backfires; the target thrives while you decline.
+
+3) A Deal in Silver Tongue (Social +CHA)
+When you propose a bargain to a mortal, roll+CHA.
+ WIN: They accept your terms and you gain exactly what you sought.
+ HIT: They accept but discover an unintended consequence of the deal.
+ MISS: The deal binds you instead; you must fulfil their wish first.
+
+4) Read Their True Want (Social +WIS)
+When you charm someone into lowering their guard, roll+WIS.
+ WIN: You learn what they truly desire or fear most.
+ HIT: You glimpse it but they sense your probing and grow wary.
+ MISS: They see through to your own desires instead; you are exposed.
+
+5) Feral Strike from Nowhere (Combat +DEX)
+When you ambush an enemy from concealment, roll+DEX.
+ WIN: Deal Harm 2; your strike is swift and merciless.
+ HIT: Deal Harm 1 but reveal yourself or create a new threat.
+ MISS: Your attack misses and leaves you open to counterattack.
+
+6) Shed Mortal Pretense (Thematic +WIS)
+When you abandon your human guise to face danger directly, roll+WIS.
+ WIN: Your true fey nature empowers you; deal Harm 2 or gain a decisive edge.
+ HIT: You succeed but appear monstrous; mortals flee or attack in terror.
+ MISS: The wild overwhelms you; you lose control and act on base instinct.
+

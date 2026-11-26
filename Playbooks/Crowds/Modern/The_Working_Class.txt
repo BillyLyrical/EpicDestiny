@@ -1,0 +1,41 @@
+[III] Crowds / The Working Class | Heart: 3 | Size: 5 | Morale: 2
+Population: Millions of wage earners, dockers, millhands, clerks, cleaners, and delivery folk scattered across tenements, shifts, factories, and suburbs, mostly sleeping through the noise until stirred or sedated.
+Signature: Looks(Ragged, Unassuming) Background(Trade, Rural) Drive(Survival, Rebellion) Weapon(Improvised) Armour(Light) Mobility(Foot, Transport) Kit(Survival, Technical)
+
+A vast, mostly slumbering majority whose daily bread, sore backs, and rented rooms hold up the whole world while rarely noticing its own weight. Its named leads pull along a sharp fault line: the Firebrand Organiser wants strike action and open defiance, the Shop Steward wants steady wages and safe hours, and the Cynical Elder wants a quiet life and a decent tea. Its internal fault line is resignation versus solidarity-habitual deference and exhaustion keep it quiet until a grievance bites deep enough to turn routine drudgery into a slow, unstoppable tide.
+
+1) Slow Grind (THEMATIC)
+While the Crowd sits at Morale 1 or 2 and nobody brings an active spark, it remains drowsy and hard to steer directly, yet ordinary work, trade, and repair keep turning without stopping. Whenever a faction tries to force sudden mass action out of a cold Crowd, they must first give them a concrete reason to care.
+
+2) Sedate The Feed (SOCIAL +CHA)
+When you pump soothing stories, distraction, celebrity gossip, or bleak fatalism into the papers, screens, and talk of a district where the Crowd is stirred, roll+CHA.
+ WIN: The fury dulls into numbness; step Morale down by 1 and pacify an immediate threat or protest.
+ HIT: They half-tune out, but choose 1: leave a bitter pocket awake, or draw hostile eyes to your media hook.
+ MISS: The spin backfires as a shameless lie; step Morale up by 1 and gain 1 Clue about what people actually resent.
+
+3) Rouse The Dormant Mass (PERFORMANCE +CHA)
+When an agitator or speaker names a shared injustice in front of workers on shift, break, or picket line, roll+CHA.
+ WIN: A cold spark catches; step Morale up by 1 and gain 1 Clue about a leverage point or bottleneck.
+ HIT: You stir their anger, but choose 1: step Morale down by 1 from exhaustion or fear, or expose your speaker to retaliation.
+ MISS: Nobody bites and people head home; step Morale down by 1 and lose access to the floor for now.
+ 
+4) Down Tools (NARRATIVE +WIS)
+Requires: Morale 3 or higher, and active workers within reach of your word or example.
+When you call a walkout, slowdown, or refusal across yards, depots, or offices, roll+WIS.
+ WIN: Machinery stalls and ledgers freeze; stall a rival operation or lock down a vital hub cleanly.
+ HIT: Most walk out, but choose 1: holdouts stay on the job under bosses' eyes, or step Morale down by 1.
+ MISS: Scabs cross the line or panic scatters the walkout; suffer Harm 1 among pickets and step Morale down by 1.
+
+5) Inexorable Tide (COMBAT +STR)
+Requires: Morale 4 or higher, and massed presence in a street, yard, or district.
+When the roused Crowd marches together without flinching against barricades, guards, or entrenched lines, roll+STR.
+ WIN: Sheer weight rolls over resistance; inflict Harm 3 and seize ground or break a blockade.
+ HIT: You grind forward slowly, but choose 1: suffer Harm 2 from close resistance, or step Morale down by 1.
+ MISS: A bottleneck or volley checks the advance; suffer Harm 2, step Morale down by 1, and lose momentum.
+
+6) Class Memory (EXPLORATION +INT)
+Once per session, when you lean on old union songs, family tales, shop-floor tricks, or hard-won survival habits across the district, roll+INT.
+ WIN: Old wisdom pays off; gain 2 Clues and a safe refuge, cache, or secret route through working quarters.
+ HIT: You find something useful, but choose 1: stir an old feud between rival trades, or gain only 1 Clue.
+ MISS: A bitter grudge or informer betrays the trail; suffer Harm 1 and hand a rival faction a lead on you.
+

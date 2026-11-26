@@ -1,0 +1,42 @@
+[III] Crowds / The King's Court | Heart: 3 | Size: 3 | Morale: 3
+Population: ~120 courtiers, ministers, heralds, pages and liveried guards packed into palace wings, antechambers and council rooms
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(Standard) Mobility(Foot) Kit(Influence)
+
+The King's Court is a venomous aristocratic chamber of lords, ladies-in-waiting, chamberlains and royal retainers who scheme against each other yet close ranks against commoners. Named leads include the Lord Chamberlain who craves control of access, the Royal Favourite who hungers for personal favour, and the Grand Master of Ceremonies who wants spectacle to mask rot. The fault line runs between public deference to the monarch and private contempt, with rank-and-file courtiers resenting the leads' extravagance while envying their proximity. Logistics choke on crowded halls, duelling rapiers, poisoned letters and the need for witnesses; the court cannot act in secret without servants overhearing and cannot move as one without jamming corridors.
+
+1) Poison Whispers (Social +CHA)
+When you spread venomous gossip in a court audience to ruin a rival's standing roll+CHA.
+ WIN: Rival is exiled from court, their allies lose face and you gain a Clue about their secret.
+ HIT: Rival's standing is damaged but choose one: the monarch questions your motives, a rival launches a counter rumour, or a servant leaks your words to the hall.
+ MISS: Monarch sees through slander, your primary target gains royal protection and Morale steps down by 1 as courtiers whisper about you.
+
+2) Close Ranks (Social +CON)
+When an outsider or commoner threatens aristocratic privilege in a room the court can see roll+CON.
+ WIN: Court unites and shuts the outsider out, Size steps up by 1 as guards and retainers rally.
+ HIT: You repel the outsider but choose one: internal feuds flare immediately after, a rival poaches your supporters, or Morale steps down by 1 from strain.
+ MISS: Outsider plays factions against each other, Morale steps down by 1 and Size steps down by 1 as guards desert.
+
+3) Royal Warrant (Narrative +INT)
+When you invoke hereditary right or a royal decree before witnesses to seize land or arrest a target roll+INT.
+ WIN: Decree is absolute, local authorities submit and you gain a Clue about the monarch's private doubts.
+ HIT: Warrant is executed but choose one: commoners riot in the streets, a rival challenges your interpretation, or Morale steps down by 1 from overreach.
+ MISS: Monarch revokes warrant publicly, you suffer Harm 2 from duelling reprisals and Morale steps down by 1.
+
+4) The Courtesan's Veil (Stealth +DEX)
+When you use a masque or concealed dagger to remove an inconvenience where the court is watching roll+DEX.
+ WIN: Target is quietly removed without trace, no suspicion falls on the inner circle.
+ HIT: Target is removed but choose one: you leave a noble token behind, Size steps down by 1 in the bloody struggle, or Morale steps down by 1 as servants gossip.
+ MISS: Attempt fails publicly in throne room, court is placed under house arrest and you suffer Harm 1 from guards.
+
+5) Pedigree & Precedent (Exploration +WIS)
+When you consult heraldry or royal records to find leverage against a rival's claim roll+WIS.
+ WIN: You uncover damning flaw, strip target of legal standing and gain a Clue about their bloodline.
+ HIT: You find leverage but choose one: search reveals an embarrassing truth about your own line, it takes days of tedious research, or Morale steps down by 1 from bickering scholars.
+ MISS: Records prove rival's claim superior, you lose face and Morale steps down by 1.
+
+6) Grand Masque (Performance +CHA)
+When you host a lavish ball or hunt to manipulate political mood with the court present roll+CHA.
+ WIN: Court is dazzled and pacified, Morale steps up by 1 and you gain a Clue about a rival's secret affair.
+ HIT: Event succeeds but choose one: a rival stages a minor coup at the party, Size steps down by 1 from intoxicated rowdiness, or Morale steps down by 1 from cost.
+ MISS: Uninvited low-born guest causes public embarrassment, Morale steps down by 1 and you suffer Harm 1 from a duel.
+

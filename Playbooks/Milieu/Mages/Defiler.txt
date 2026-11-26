@@ -1,0 +1,61 @@
+[III] Defiler | Heart: 1
+Caster: Level III (Arcane)
+Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A defiler draws power from degradation itself, corrupting land, life, and law to fuel spells that transcend ordinary limits. Where others preserve, the defiler consumes; where others seek balance, they embrace decay as a source of strength. Their magic leaves scars on the world - withered fields, sickened beasts, uneasy hearts - but those scars are also their power, their protection, and their price.
+
+Cantrips: Wither a plant or small creature instantly. Create a patch of barren, cracked earth. Summon a foul stench that lingers for minutes. Cause minor decay in an object (rust, rot, brittleness). Make your eyes glow with sickly green light briefly. Produce a burst of cold, damp mist from your hands.
+
+1) Defile and Cast (Magic +INT)
+When you cast a spell by defiling the surrounding area, roll+INT. On a 10+, choose 2. On a 7-9, choose 1. On a 6-, the GM chooses 1 for you.
+ WIN: Your spell succeeds and choose 2 below.
+ HIT: Your spell succeeds but choose only 1 below.
+ MISS: Your spell fails; the GM chooses 1 below as backlash.
+ - Your spell deals Harm 2 to its target(s)
+ - Your spell affects an additional target or area within sight
+ - You do not expend a spell slot for this casting
+ - The corruption withers plants, sickens animals, and unsettles people nearby
+
+2) Corrupted Ground (Exploration +WIS)
+When you are in an area you have corrupted or sense nearby corruption, roll+WIS. On a 10+, choose 2. On a 7-9, choose 1. On a 6-, the GM chooses 1 for you.
+ WIN: The corrupted ground aids you; choose 2 below.
+ HIT: It helps but at a cost; choose only 1 below.
+ MISS: The corruption turns against you or others; the GM chooses 1.
+ - You gain Armour 1 from the thickened, unnatural soil
+ - Your spells cast here deal Harm 1 more than normal
+ - You sense the location and strength of corrupted areas within a mile
+ - One enemy entering the area suffers Harm 1 from its effects
+
+3) Dark Pact (Risk +CHA)
+When you call on your patron for aid - to breathe fire, summon fiends, raise undead, or bend minds - roll+CHA. On a 10+, choose 2. On a 7-9, choose 1. On a 6-, the GM chooses 1 for you.
+ WIN: Your patron answers fully; choose 2 below.
+ HIT: They answer but demand payment; choose only 1 below.
+ MISS: They refuse or impose their own will; the GM chooses 1.
+ - Your patron's power manifests as described in your fiction
+ - You gain Armour 1 from their protective presence this scene
+ - One enemy within sight is struck with fear or pain (Harm 1)
+ - Your patron demands a specific favour, to be named later
+
+4) Sacrificial Rite (Magic +CON)
+When you sacrifice a living creature to fuel your magic, roll+CON. On a 10+, choose 2. On a 7-9, choose 1. On a 6-, the GM chooses 1 for you.
+ WIN: The rite succeeds; choose 2 below.
+ HIT: It works but imperfectly; choose only 1 below.
+ MISS: The sacrifice fails or backfires; the GM chooses 1.
+ - You cast one spell without expending a slot or components
+ - You heal yourself or an ally of Harm 2
+ - One enemy within sight suffers Harm 2 from sacrificial energy
+ - The creature's death attracts unwanted attention to you
+
+5) Arcane Lore (Exploration +INT)
+When you research magical secrets, ancient history, or forbidden knowledge, roll+INT. On a 10+, choose 2. On a 7-9, choose 1. On a 6-, the GM chooses 1 for you.
+ WIN: Your research yields rich results; choose 2 below.
+ HIT: You learn something but it's incomplete; choose only 1.
+ MISS: You uncover unwanted truths; the GM chooses 1.
+ - You learn a specific weakness of your enemy or situation
+ - You discover how to cast one spell more effectively this session
+ - You uncover a hidden path, door, mechanism, or clue
+ - Your research attracts the attention of a knowledgeable NPC
+
+6) Dark Arts Specialization (Permission)
+You have mastered one branch of dark arts: Enchantment, Illusion, Necromancy, or Transmutation. Once per session, when using your chosen art in an unconventional way beyond standard spells - enchanting an object permanently, creating a long-lasting illusion, binding a spirit to a location, transmuting materials on the fly - describe what you want and the GM will tell you if it's possible and at what cost based on the fiction.
+

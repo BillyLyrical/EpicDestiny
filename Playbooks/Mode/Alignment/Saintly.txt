@@ -1,0 +1,36 @@
+[I] Alignment / Saintly | Heart: 3
+Caster: Level I Divine (Blessing, Restoration)
+Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Medical)
+
+The Saintly walks among the broken and weary, offering what they themselves possess in abundance: hope. They measure their worth not by what they keep but by what they give away - comfort to strangers, shelter from danger, a hand extended when all else has failed. Their compassion is boundless yet their body finite; every act of mercy costs them something, every sacrifice leaves its mark. They are drawn to those who cannot save themselves and repelled by cruelty in any form, even the polite kind.
+
+1) A Light In The Darkness (Social +CHA)
+When you offer hope or comfort to those in despair, roll+CHA.
+ WIN: They take decisive action; you learn one true thing about their situation.
+ HIT: They are inspired but hesitate at a specific choice; your words trouble them.
+ MISS: Your words expose a hidden wound; they turn on you with Harm 1 worth of resentment or flee in shame.
+
+2) Selfless Sacrifice (Risk +CON)
+When you put yourself between danger and someone else, roll+CON.
+ WIN: The danger strikes you but you endure it; those protected gain a clear opening to act.
+ HIT: You take Harm 2 but the others are safe; your injury draws unwanted attention from nearby threats.
+ MISS: You fail to stop the danger; everyone takes Harm 1 and you are left exposed and vulnerable.
+
+3) Divine Guidance (Magic +WIS)
+When you pray or meditate for clarity before acting, choose one: a vision of what will happen if you proceed, knowledge of one hidden fact relevant to the situation, or a moment of perfect calm that steadies everyone near you against fear. You must act on this guidance within the scene or it fades into nothing.
+
+4) Miraculous Intervention (Magic +CHA)
+When you call upon divine power in a moment of need, roll+CHA.
+ WIN: Choose two: heal someone's Harm 2, banish one hostile presence from the area, inspire awe that freezes enemies momentarily, reveal a hidden path or resource.
+ HIT: Choose one effect above; additionally, the miracle draws the attention of something powerful and curious to your location.
+ MISS: The power answers but not as expected; you heal yourself instead of others, or the banished thing returns worse, or awe turns to terror in witnesses.
+
+5) Bearer Of Burdens (Recovery +CON)
+When you take on another's suffering or pain as your own, roll+CON.
+ WIN: Their Harm 2 transfers to you; they are restored and you gain clarity about the source of their suffering.
+ HIT: You absorb their pain but it leaves a lasting mark - chronic ache, scar, or recurring nightmare; they recover fully.
+ MISS: The burden is too great; you take Harm 3 and they remain unchanged, now watching you struggle with what they passed to you.
+
+6) Sanctuary Of Peace (Exploration +WIS)
+When you establish a safe haven for the weary in a dangerous place, the area becomes temporarily protected: environmental Harm is reduced by one step, and those within gain respite from pursuit for the scene's duration. However, if you leave it unattended or fail to tend to its inhabitants' needs, the sanctuary collapses and exposes everyone inside to whatever was kept out.
+

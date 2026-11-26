@@ -1,0 +1,50 @@
+[II] OG Animist | Heart: 3
+Caster: Level II: Primal (Flora, Fauna)
+Signature: Looks(Eccentric) Background(Rural) Drive(Devotion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The OG Animist channels the Wind of Life itself, drawing power from Ghyran's endless green. They commune with nature spirits, coax growth into wounds, and command beasts and plants alike - but each act of magic pulls them further from humanity. Their hair turns to vines, their skin to bark, their thoughts slow like roots sinking deep. The more life they give, the less human they remain; the verdant world embraces them even as it consumes what was once flesh and blood.
+
+Cantrips:
+- Entangling Vines: Summon creeping vines that restrain one target for a short time.
+- Healing Blossom: A flower blooms, restoring Harm 1 to a nearby creature.
+- Thorn Barrier: Create a wall of thorns blocking passage; crossing deals Harm 1.
+- Verdant Growth: Cause plants to surge upward, creating cover or hindering movement.
+- Purify Water: Cleanse contaminated water so it is safe to drink.
+- Summon Swarm: Call insects that harass and distract all nearby foes for a moment.
+
+1) Commune with the Green (Magic +WIS)
+When you seek guidance from nature spirits or project your spirit into the natural world to scout ahead, roll+WIS.
+ WIN: The spirits give clear insight or your spirit moves freely, returning safely with what you need to know.
+ HIT: You gain the information but choose one: a spirit claims a debt from you; leafy patches grow on your skin that won't fade for a week; the message arrives tangled in riddles requiring time to unravel.
+ MISS: The spirits curse you with rooted thoughts - your mind slows as if sinking into soil. Gain Harm 1 and act on instinct rather than reason until you rest.
+
+2) Verdant Mending (Recovery +CON)
+When you heal a creature or mend something living by coaxing growth from the earth, roll+CON.
+ WIN: The healing is complete and lasting, restoring full vitality without alteration.
+ HIT: The target heals fully but becomes altered in one way: their skin takes on bark-like texture; they develop a permanent floral scent; new hair grows like moss or vines; they feel an inexplicable pull toward a specific place.
+ MISS: The growth runs wild - the target sprouts uncontrolled foliage, gaining Harm 1 as overgrowth chokes them. They must be pruned carefully to survive.
+
+3) Call the Wild Things (Combat +CHA)
+When you call upon plants, animals, or insects to aid you in a fight or task, roll+CHA.
+ WIN: The natural world responds swiftly and obediently, doing exactly what you need without cost.
+ HIT: They respond but are unruly - choose one: they demand food or water before acting; they accomplish the task but leave destruction in their wake; they turn on someone nearby for a moment before returning to your side.
+ MISS: The creatures arrive but see you as prey or rival. You must fight them off, taking Harm 2 from their attack.
+
+4) Root and Branch (Risk +CON)
+When you draw on the life force of the land to enhance yourself or amplify magic, roll+CON.
+ WIN: Your power surges without cost - your magic is amplified and you feel invigorated by green energy flowing through you.
+ HIT: The amplification works but alters you physically. Choose one: your skin turns green and leafy; your thoughts become slow and rooted for a day; you can photosynthesise, needing no food but becoming weak in darkness; plants grow from your joints, making movement stiff.
+ MISS: You draw too much - the land's vitality overwhelms you. Gain Harm 2 as your body begins petrifying into wood; you must be cut free or healed before becoming permanent part of the landscape.
+
+5) Verdant Veil (Stealth +DEX)
+When you shroud yourself or an ally in living foliage to evade detection, roll+DEX.
+ WIN: You become nearly invisible among the greenery, perfectly concealed from all who search.
+ HIT: You are hidden but the foliage clings - choose one: it leaves a trail of displaced plants behind you; movement becomes difficult as vines tangle your limbs; the growth begins incorporating you, and after an hour you'll be rooted in place unless you break free.
+ MISS: The vegetation reacts violently, wrapping around you like a cage. Take Harm 1 from thorns and remain trapped until someone cuts you loose or you struggle free at great effort.
+
+6) Totem's Bargain (Magic +CHA)
+When you invoke the power of a totem - animal, plant, or natural force - for yourself or an ally, roll+CHA.
+ WIN: The totem grants its full blessing without cost, empowering you as promised.
+ HIT: The boon comes with a price - choose one: the recipient becomes more like the totem (plant-like growths, beast features); the totem demands a sacrifice of blood or memory; the power fades quickly and must be renewed constantly; an enemy nearby senses the totem's presence and is drawn toward you.
+ MISS: The totem rejects your invocation and strikes back. Take Harm 2 from its wrath - thorns, claws, roots, or whatever form it takes.
+

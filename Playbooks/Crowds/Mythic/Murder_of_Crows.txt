@@ -1,0 +1,42 @@
+[I] Crowds / Murder of Crows | Heart: 1 | Size: 3 | Morale: 3
+Population: ~80-120 sentient corvids across three rooftop roosts in the district
+Signature: Looks(Imposing) Background(Underworld) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Subterfuge)
+
+A murder of sentient crows and ravens operating from three rooftop roosts, governed by their Raven Parliament. The Parliament Speaker demands order and long-term hoarding; the Silver-Thief raids constantly for shinier objects; the Blind Seer-Raven delivers omens regardless of risk to the flock. They trade stolen secrets and brass buttons with mortals as currency, eavesdrop from every balcony, and strike with coordinated dives that target eyes first. Their shiny hoard draws predators, human traps, and internal squabbles - but it also opens doors no other Crowd can reach.
+
+1) Dive for the Eyes (COMBAT +DEX)
+When the murder swoops down to scratch, peck, and disorient a target with diving beaks and talons, roll+DEX.
+ WIN: The target is blinded or disarmed; deal Harm 2 and take no harm.
+ HIT: You batter the target but choose one: take Harm 1 in the swirling melee, step Size down by 1 as birds are struck down, or the target breaks free into cover.
+ MISS: The enemy swats the flock away brutally; take Harm 2 and step Morale down by 1.
+
+2) Shadow from the Eaves (STEALTH +INT)
+When the flock tracks a target through rooftops and alleys without being seen, roll+INT.
+ WIN: You shadow completely unseen, gaining full awareness of their route and destination.
+ HIT: You shadow them but choose one: step Size down by 1 as a crow catches an updraft, drop a shiny trinket with a clatter, or a hawk spots the flock.
+ MISS: The flock is spotted and driven off by missile fire; take Harm 2 and get scattered across the district.
+
+3) Perch and Listen (EXPLORATION +WIS)
+When the flock perches near open windows to gather secret intelligence from mortal conversations, roll+WIS.
+ WIN: You overhear three vital secrets regarding enemy plans, hidden vaults, or true names.
+ HIT: You overhear one secret but choose one: spend a shiny trinket to buy off a house-cat, learn only a cryptic fragment, or a servant spots the flock and shuts the shutters.
+ MISS: The roosting spot was a trap; take Harm 2 and step Morale down by 1 as crossbow bolts fly into the flock.
+
+4) Squawk the Omen (PERFORMANCE +CHA)
+When the flock perches in unison to deliver a chilling, unnatural squawk of doom to intimidate mortals, roll+CHA.
+ WIN: Onlookers panic or freeze in superstitious dread, abandoning their posts or weapons.
+ HIT: The omen unsettles them but choose one: step Morale down by 1 as squabbles break out mid-squawk, the target lashes out in fear, or the effect lasts only moments.
+ MISS: The display is mocked or ignored; take Harm 1 as the target retaliates directly at the flock.
+
+5) Trade the Shiny (SOCIAL +INT)
+When the flock trades a stolen secret or trinket with a mortal for food, favors, or information, roll+INT.
+ WIN: The mortal is delighted or awed, granting what you seek and giving you an extra shiny object.
+ HIT: The barter succeeds but choose one: they demand a much shinier object in return, step Morale down by 1 as negotiations drag on, or they try to capture a corvid as a pet.
+ MISS: The mortal attempts to trap or rob the flock during the exchange; take Harm 2 and they seize your offered trinket without giving anything in return.
+
+6) Blackout the Square (COMBAT +STR)
+When the entire murder plunges from the clouds in a swirling vortex of wings and talons to lock down an area, roll+STR.
+ WIN: The sky turns black with feathers; enemies take Harm 2, drop their weapons in horror, and you gain Clues from scattered items.
+ HIT: The plunge holds the square but choose one: step Size down by 1 from archer fire, take Harm 2, or innocent bystanders suffer scratch damage.
+ MISS: A sudden updraft or net cannon rips into the vortex; step Size down by 1, step Morale down by 1, and get pinned to the rooftops.
+

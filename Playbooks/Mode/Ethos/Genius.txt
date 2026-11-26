@@ -1,0 +1,43 @@
+[I] Genius | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical)
+
+The Genius sees the world as a puzzle to be solved, a system of cause and effect waiting to be mapped. Brilliant but socially awkward, they trust logic over instinct and invention over tradition. Their greatest strength - seeing connections others miss - is also their fatal flaw: they overcomplicate simple problems and underestimate human irrationality. They create gadgets that sometimes work, devise plans that almost succeed, and deliver wit that occasionally lands. The gap between their vision and reality is where both comedy and tragedy live.
+
+Cantrips: Illuminate darkness with cold light; Recall any fact you have ever learned; Make an object slightly heavier or lighter; Speak in a voice carrying over noise; Start or stop a small mechanical device; Read the last message written on a surface.
+
+1) Eureka! (Thematic +WIS)
+When you have a sudden flash of inspiration about a problem, roll+WIS.
+ WIN: Brilliant solution that works perfectly. The GM gives you a Clue showing how to implement it immediately.
+ HIT: Good idea but choose one: costly in resources, risky to execute, or incomplete without help from an ally.
+ MISS: Terrible idea that backfires - Harm 1 to yourself or an ally, and the situation worsens noticeably.
+
+2) Master Plan (Narrative +CHA)
+When you devise a plan for a complex operation and explain it to your allies, roll+CHA.
+ WIN: Everyone who follows the plan knows exactly what to do when things go wrong. The GM must honour this preparation in the fiction.
+ HIT: They understand but choose one: the plan has a flaw you missed, requires a sacrifice from someone, or attracts unwanted attention.
+ MISS: Your allies misunderstand key elements and act at cross-purposes, creating immediate confusion.
+
+3) Inventor's Touch (Crafting +DEX)
+When you spend time and resources to invent something new or improve existing gear, roll+DEX.
+ WIN: You create it and it works as intended. Describe what it does and how it helps.
+ HIT: It works but choose one: unstable and might fail later, unreliable and works only sometimes, or conspicuous and draws attention.
+ MISS: You create something else entirely, or it malfunctions immediately - Harm 1 to you from the failure.
+
+4) Deduction (Exploration +INT)
+When you use logic and observation to solve a mystery or puzzle, roll+INT.
+ WIN: You figure it out and gain a useful Clue that advances your position meaningfully.
+ HIT: You figure it out but choose one: miss something important, reveal something about yourself, or offend someone with your arrogance.
+ MISS: Wrong conclusion - you are confident but mistaken, leading you and possibly others astray.
+
+5) Smartass (Social +CHA)
+When you use wit and sarcasm to mock or provoke someone, roll+CHA.
+ WIN: They lose their cool and react as you want - revealing information, making a mistake, or backing down.
+ HIT: They are annoyed but the GM chooses how they react, and it is not what you wanted.
+ MISS: They are unfazed and turn your wit against you, provoking you into an unwanted reaction instead.
+
+6) Scientific Method (Risk +WIS)
+When you conduct an experiment or test a hypothesis using scientific principles and tools, roll+WIS.
+ WIN: Reliable results - you learn something new and useful, gaining a Clue about the subject.
+ HIT: Partial or ambiguous results - interesting but not very useful information that raises more questions.
+ MISS: False or dangerous results - Harm 1 to you from the experiment going wrong, wasting time and resources.
+

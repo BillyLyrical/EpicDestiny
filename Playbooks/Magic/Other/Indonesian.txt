@@ -1,0 +1,86 @@
+# The Indonesian Grimoire
+
+The Ajian tradition draws power from ancient Javanese mantras, binding spirits to iron blades and calling upon the Hyang who slumber beneath volcanic soil. Practitioners trade in blood, jasmine oil, and gold - every invocation demands payment, whether a splash of vitality for healing or a handsome noble as tribute to Ratu Kidul herself. The magic is intimate and dangerous: brass needles driven into candle flames curse enemies by their birth-day, while lines of lime and turmeric powder keep Pocong ghosts at bay. Those who wield these arts walk between the world of men and the realm of spirits, invoking ancestral tigers like Prabu Siliwangi's Macan Putih or opening stone doors to pocket-realms where time moves differently.
+
+Cantrips
+ Kindle a candle flame without match or flint.
+ Make stagnant water taste sweet and drinkable.
+ Cause an iron door latch to stick fast shut.
+ Summon a brief puff of cooling evening wind.
+ Make your voice carry clearly across a crowded market.
+ Cause a small stone to float briefly above your palm.
+
+Spells
+
+1) Ajian Brajamusti (I, Evocation/Combat, STR)
+When you recite the ancient Javanese mantra to condense the weight of iron into your knuckles:
+ WIN: Your unarmed strike hits with the force of a falling boulder, dealing 2 harm and shattering non-magical shields, doors, or armor.
+ HIT: The strike connects, but choose 1: the force recoils into your arm (take -1 forward to physical precision), your strike destroys a valuable item on the target's person, or the ground beneath your feet shatters, ruining your balance.
+ MISS: The iron weight slips from your control. Your punch hits solid wall or rock, dealing 1 harm to your own hand. Mark XP.
+
+2) Sumpah Jarum Ghoib / Phantom Needle (I, Curse/Stealth, INT)
+When you drive a brass needle into a candle flame while chanting a target's birth-day:
+ WIN: The target suffers sudden, mysterious sharp pains from within. They take 1 harm and suffer -1 forward on all physical actions due to blinding agony.
+ HIT: The needle strikes, but choose 1: the target immediately realizes a curse is being cast and knows your general direction, the candle burns down rapidly, or the spell takes several minutes of uninterrupted focus to take effect.
+ MISS: The candle flame snaps black. The phantom needle targets your own flesh instead, dealing 1 harm. Mark XP.
+
+3) Mantra Pagar Ghaib (I, Abjuration/Defense, WIS)
+When you circle a camp or doorway while drawing a line of lime and yellow turmeric powder:
+ WIN: Malicious spirits, Pocong, and lesser shape-shifters cannot cross the line or pass through the threshold for the scene.
+ HIT: The ward holds, but choose 1: a heavy rain or wind threatens to wash the line away, a powerful entity can force its way through by taking harm, or the ward emits a faint sulfurous smell that alerts nearby sentries.
+ MISS: The line is broken by an imperfect stroke. Restless spirits are drawn directly to the gap, swarming your position. Mark XP.
+
+4) Ajian Pancasona (I, Restoration/Recovery, CON)
+When you press your hands to the bare earth and chant the secret verse of renewal:
+ WIN: As long as your body touches the soil, you clear 1 harm instantly and recover from a single non-fatal wound or poison.
+ HIT: The earth heals you, but choose 1: your skin takes on a stony, brittle texture (-1 forward to agility), the healing roots you to the spot for several minutes, or the earth draws a splash of your blood in trade.
+ MISS: The earth rejects your plea. The dark soil drains your vitality instead, dealing 1 harm and leaving you fatigued. Mark XP.
+
+5) Call of the Keris Pusaka (I, Divine/Combat, WIS)
+When you partially unsheathe a heirloom Keris dagger to rouse its bound spirit:
+ WIN: The spirit blade rattles, granting your next melee attack +1 harm and guiding it around parries.
+ HIT: The blade rouses, but choose 1: the spirit demands a fresh offering of jasmine oil or blood after battle, the knife grows scalding hot to hold, or it forces you to fight aggressively without retreating.
+ MISS: The Khodam takes offense at being summoned casually. The blade bites your palm for 1 harm and refuses to unsheathe. Mark XP.
+
+6) Flight of the Leak / Detik Bali (I, Transmutation/Stealth, DEX)
+When you detach your head and entrails from your torso at night to fly under the cover of darkness:
+ WIN: You gain brief aerial flight and night vision, allowing you to scout ahead or pass over a single wall or barrier.
+ HIT: You take flight, but choose 1: your stationary body remains completely helpless back at camp, returning to your torso takes double the time if surprised, or the scent of blood follows your path.
+ MISS: An unexpected sunrise or sacred talisman traps your head mid-flight, dealing 2 harm and leaving you stranded away from your body. Mark XP.
+
+7) Pelaris Kemenyan / Incense of the Market-Ghost (II, Charm/Social, CHA)
+When you burn sweet benzoin resin to invoke a Gundul or Toyol spirit over an entire market or gathering:
+ WIN: Merchants, guards, and local authorities throughout the area become instantly captivated by your charm, granting your party rich discounts, safe passage, and willingness to share secret rumors.
+ HIT: They succumb to the charm, but choose 1: onlookers notice the faint, unnatural smell of funeral incense, several targets become clingy and suspicious after the spell wears off, or the spirit demands a cut of your gold.
+ MISS: The spirit turns mischievous, stealing items from multiple members of your party and vanishing into the air. Mark XP.
+
+8) Gaze of the Crocodile King (II, Glamour/Exploration, CHA)
+When you submerge yourself in river water and invoke the sovereign of the reptilian Siluman over an entire waterway:
+ WIN: You breathe underwater, move with terrifying aquatic speed, and command all river beasts along the stretch to carry your party across perilous waters or attack enemy forces.
+ HIT: The river king grants your request, but choose 1: you gain sharp reptilian eyes that struggle in bright sunlight (-1 forward to perception), the river beasts demand a live sacrifice from your party, or you emerge coated in heavy mud.
+ MISS: The river spirits view your entire group as prey, dragging several members beneath the current for 1 harm each and water-logging all gear. Mark XP.
+
+9) Roar of the Ciu-Tiger / Macan Putih (II, Blessing/Combat, STR)
+When you invoke the ancestral white tiger of Prabu Siliwangi to possess your form during a skirmish:
+ WIN: You take on savage tiger-like speed and strength for the engagement - your physical strikes deal 3 harm, your roar paralyzes all minor foes with fear, and you move silently through jungle terrain.
+ HIT: The tiger spirit possesses you, but choose 1: civilized speech becomes impossible for the scene, the spirit urges you to attack the largest foe single-handedly while ignoring others, or your exertion leaves you ravenously hungry afterward.
+ MISS: The wild spirit overwhelms your mind, causing you to lash out blindly at friend and foe alike throughout the skirmish. Mark XP.
+
+10) Wrath of Ratu Kidul (II, Weather/Narrative, WIS)
+When you wear green silk upon the cliffside and call upon the Queen of the Southern Ocean during a coastal engagement:
+ WIN: Massive sea storms, towering rogue waves, and howling winds erupt along the coast, destroying enemy ships in the harbor and flooding coastal strongholds.
+ HIT: The ocean queen answers, but choose 1: anyone wearing green in your party is swept into the ocean, the storm damages nearby friendly docks, or she demands a handsome noble companion as tribute.
+ MISS: Ratu Kidul is angered by your intrusion into her realm. A rogue wave drags several members of your squad into the deeps. Mark XP.
+
+11) Curse of the Santet Pring (III, Curse/Narrative, INT)
+When you bury a bound bamboo figurine under the floorboards of an adversary's stronghold:
+ WIN: A dark plague of glass, rust, and sharp splinters manifests throughout your enemy's domain - leaders fall bedridden, guards suffer severe sickness, and all faction moves within the territory take -2 ongoing for the chapter.
+ HIT: The curse takes hold, but choose 1: a local Dukun can trace the curse back to your ritual site if they investigate, several innocent targets throughout the domain catch the affliction, or your own body suffers a high fever that weakens you.
+ MISS: The Santet magic bounces off the target's protective talismans, flying back to inflict the gruesome affliction upon your entire party instead. Mark XP.
+
+12) Opening of the Candi Door (III, Spatial/Narrative, INT)
+When you recite the forbidden stone inscriptions of the ancient Medang Kingdom during an eclipse at a ruined temple:
+ WIN: You open a permanent portal through ancient stone ruins, allowing your faction to move troops and supplies between strongholds instantly or establish trade routes through hidden pocket-realms.
+ HIT: The stone portal opens, but choose 1: ancient guardian statues awaken to test your worth in combat first, the portal closes quickly (stranding anyone left behind), or time moves differently on the other side.
+ MISS: The ancient stone mechanism snaps shut violently, severing the portal link and burying the entrance under tons of collapsed stone. Mark XP.
+

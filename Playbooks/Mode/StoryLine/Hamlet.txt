@@ -1,0 +1,41 @@
+[I] StoryLine / Hamlet | Heart: 2
+Signature: Looks(Eccentric) Background(Elite) Drive(Revenge) Weapon(Light) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+The Prince of Denmark returns from university to find his father dead, his mother remarried to his uncle, and a ghost demanding vengeance. Brilliant but paralyzed by analysis, he schemes through indirect means - plays within plays, feigned madness, philosophical rants that mask genuine terror. Each delay costs lives; each scheme backfires into deeper entanglement. He knows what must be done but cannot bring himself to do it until circumstances force his hand, and by then the web of death has grown too large to escape.
+
+1) The Ghost's Revelation (Exploration +WIS)
+When you learn a shocking truth that demands action, roll+WIS.
+ WIN: You grasp its full weight and identify one concrete path forward. The GM tells you what must be done.
+ HIT: You understand the truth but it fractures your resolve. Choose 1: take Harm 1 from shock, or lose track of one crucial detail (GM's choice).
+ MISS: The truth overwhelms you. You act on instinct rather than understanding - do something rash that reveals your knowledge to someone nearby.
+
+2) The Play Within the Play (Social +INT)
+When you set a scheme or trap to expose someone's guilt or secret, roll+INT.
+ WIN: Your target reacts exactly as planned, revealing their secret to everyone present. You gain 1 Clue about their next move.
+ HIT: The scheme works but your target notices you engineered it. They now actively distrust and watch you.
+ MISS: The scheme backfires spectacularly. An innocent party is implicated instead, and your target gains an ally who will defend them.
+
+3) The Hesitation of Conscience (Thematic +CHA)
+When you have a clear opportunity to act decisively but pause to consider the consequences, roll+CHA.
+ WIN: Your deliberation reveals a better path. The GM tells you how acting now would have gone wrong, and you avoid that fate.
+ HIT: You see the complications but still delay. Someone else takes advantage of your inaction - an ally acts without you or an enemy gains ground.
+ MISS: Your hesitation becomes paralysis. The opportunity vanishes entirely and a worse situation replaces it (GM's choice).
+
+4) The Descent into Madness (Risk +CON)
+When you are overwhelmed by grief, anger, or despair in front of others, roll+CON.
+ WIN: You channel your turmoil into a performance so convincing that everyone present believes you've lost your mind. They lower their guard around you for the rest of the scene.
+ HIT: Your emotional display is genuine and unsettling. One person nearby becomes afraid of you; another tries to comfort or help you (GM's choice which).
+ MISS: You lose control entirely. Say or do something that cannot be taken back - insult a powerful figure, reveal a secret, or physically strike someone present.
+
+5) The Duel of Fates (Combat +STR)
+When you face a pivotal confrontation where your life and purpose hang in the balance, roll+STR.
+ WIN: You act with absolute resolve. Deal Harm 3 to your opponent and they must yield or flee - no further resistance from them this scene.
+ HIT: The fight is brutal and costly. Deal Harm 2 but take Harm 1 yourself, and something precious is broken or lost (your weapon, a piece of armour, an ally's faith).
+ MISS: You are wounded and falter. Take Harm 2 and your opponent gains the upper hand - they can dictate terms or press their advantage immediately.
+
+6) The Rest is Silence (Narrative +DEX)
+When you meet your end in a moment of tragic resolution, roll+DEX.
+ WIN: Your death brings meaning to those who witness it. One ally gains permanent inspiration (they may re-roll one failed roll this session), and the GM describes how your story will be remembered.
+ HIT: Your death is tragic but incomplete. The person you intended to reach never learns what you wanted to say, or your killer escapes justice.
+ MISS: Your death is senseless and forgotten. No one notices for a time, and whatever you hoped to accomplish dies with you.
+

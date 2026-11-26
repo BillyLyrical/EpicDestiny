@@ -1,0 +1,50 @@
+[II] Oracle | Heart: 2
+Caster: Level II Caster, Divine Domain (Divination, Curse)
+Signature: Looks(Eccentric) Background(Clerical) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Oracle stands between the mortal world and the capricious wills of gods who speak in riddles and demand blood. Trained from childhood to enter trance states and interpret the threads of fate, you have learned that prophecy is never a gift - it is always a transaction. Each vision costs something: sanity, flesh, or the peace of those who hear your words. You are both seer and sacrifice, bearing truths too terrible for ordinary minds while the Fates watch with amusement as mortals struggle to escape destinies you have already witnessed. Your power grows not through study but through suffering; every wound, every loss, every moment of despair opens another window onto the labyrinthine future that awaits us all.
+
+Cantrips:
+- Cast a shadow that moves independently of you for one minute.
+- Cause a coin or die to land on any face you choose.
+- Make your voice echo as if spoken by many at once.
+- Reveal the true name of one creature within sight for ten seconds.
+- Turn water in a cup into wine, or vice versa, for an hour.
+- Write a message that appears only when held to flame.
+
+1) Veil of the Pythia (Magic +WIS)
+When you enter a trance to commune with the divine, roll+WIS.
+ WIN: The gods grant you a clear vision revealing one critical truth or path forward. Ask the GM one question about the future and receive an unambiguous answer.
+ HIT: The vision is fragmented and cryptic. You learn something true but must interpret it yourself; the gods also demand a small sacrifice (Harm 1 or lose a minor item).
+ MISS: The trance consumes you. You are lost in the labyrinth of time until someone pulls you free, and when you emerge you remember only a single terrible detail that haunts you.
+
+2) Threads of Moira (Exploration +INT)
+When you gaze upon a creature to discern their fate, roll+INT.
+ WIN: You see the threads of their life clearly. Ask the GM three questions about their past, present, or future and receive truthful answers.
+ HIT: You see only fragments. Ask two questions but one answer is deliberately misleading; additionally, the vision leaves you marked by the Fates (one NPC now knows your name).
+ MISS: The threads recoil from you. You learn nothing, but a Fate takes notice of your intrusion and will cross your path before long.
+
+3) Cursed Prophecy (Social +CHA)
+When you utter a prophecy aloud to those who can hear it, roll+CHA.
+ WIN: Your words carry the weight of destiny. The prophecy is true and inevitable; choose one person affected and they gain an advantage as fate bends toward their success.
+ HIT: The prophecy is true but its wording is twisted. It will come to pass at a terrible cost to someone present; you know who, but cannot prevent it without breaking your own gift.
+ MISS: Your hubris blinds you. The prophecy is false, and the gods punish you by revealing one of your own secrets to those who heard you speak.
+
+4) Eyes of the Abyss (Risk +CON)
+When you stare into darkness to see what lies beyond mortal sight, roll+CON.
+ WIN: You glimpse hidden truths - secrets of the gods, the nature of reality, or the true face of a foe. Gain one Clue about whatever you sought to understand.
+ HIT: You see something you were not meant to see. Gain one Clue but take Harm 1 as the vision scars your mind; describe what haunts you.
+ MISS: The darkness stares back and remembers you. Take Harm 2, and for the rest of this session every time you close your eyes you see it waiting.
+
+5) Sanctuary of Apollo (Magic +WIS)
+When you consecrate a space as a sanctuary of the divine, roll+WIS.
+ WIN: The area is imbued with sacred power. All within are healed of Harm 1 and evil creatures cannot enter without rolling+CON to resist.
+ HIT: The sanctuary is imperfect. It heals one person of Harm 1 but attracts the attention of a malevolent force that will seek to defile it before long.
+ MISS: Your consecration fails and draws divine wrath. Take Harm 1, and all within the space must roll+WIS or be struck by a minor affliction (choose: blindness for an hour, deafness for an hour, or inability to speak for an hour).
+
+6) Blood of the Seer (Crafting +DEX)
+When you offer your blood in ritual exchange for knowledge from beyond, roll+DEX.
+ WIN: The gods grant you a vision of unparalleled clarity. Ask the GM three questions and receive direct answers; the blood loss is minor.
+ HIT: The vision is clouded but real. Ask two questions, one answer is true and one is half-true; take Harm 1 from blood loss.
+ MISS: The gods take more than you offered. Take Harm 2, and for seven days you see only in shades of red - the colour of sacrifice.
+

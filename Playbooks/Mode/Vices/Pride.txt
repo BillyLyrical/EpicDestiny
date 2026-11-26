@@ -1,0 +1,38 @@
+[I] Vices / Pride | Heart: 3
+Signature: Looks(Striking, Polished) Background(Elite, Military) Drive(Ambition) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Influence)
+
+A character of Pride treats deference as a birthright and humiliation as intolerable, turning every duel, court, or crisis into a test of standing that scales from back-alley bravado to defying kings and gods. They command awe through unshakeable bearing and sharp contempt, yet their refusal to yield exposes blind spots, inflames rivals, and invites catastrophic falls when grand posture collides with inconvenient truth.
+
+1) Condescending Riposte (Combat +DEX)
+When you punish an opening left by an overconfident foe in close quarters, roll+DEX.
+ WIN: You disarm or off-balance them, take Harm 0, and gain a clear opening to strike next.
+ HIT: You inflict Harm 2, but leave your guard open for their counter.
+ MISS: Your flourish overreaches; they inflict Harm 2 and take positional advantage.
+
+2) Imperious Command (Social +CHA)
+When you issue a disdainful order or sharp rebuke to subordinates, crowds, or nobles before you, roll+CHA.
+ WIN: They obey or back down immediately, losing leverage or position in the scene.
+ HIT: They comply reluctantly, but gain a Clue about your motives or resent your contempt.
+ MISS: They defy you publicly, rallying opposition and inflicting Harm 1 as your reputation takes a knock.
+
+3) Reading the Fraud (Exploration +INT)
+When you study a rival, ruler, or boastful speaker to spot false authority, hidden fear, or pretension, roll+INT.
+ WIN: You gain 2 Clues and pinpoint an exact leverage point against them.
+ HIT: You gain 1 Clue, but tip your hand that you are sizing them up.
+ MISS: You misread the room and take Harm 1 as a hidden threat catches you off guard.
+
+4) Raising the Wager (Risk +CHA)
+When you refuse to back down and publicly double the stakes of a confrontation or bargain, roll+CHA.
+ WIN: Rivals yield ground or match your terms, handing you control of the immediate stakes.
+ HIT: The stakes lock in, but you must accept a harsh personal forfeit if you lose.
+ MISS: Your bluff is called in front of witnesses; suffer Harm 1 and lose standing in the scene.
+
+5) Planting the Standard (Narrative)
+When you declare a non-negotiable personal standard or claim in a room or faction's territory, establish that rule in the fiction; anyone who breaks it must answer to you directly, though every witness now watches your every move.
+
+6) Unbending Neck (Recovery +CON)
+When you refuse to stay down, kneel, or yield to terror despite mounting punishment, roll+CON.
+ WIN: You shake off disorientation, keep fighting at full pressure, and reduce incoming Harm by 1.
+ HIT: You stay on your feet, but take Harm 1 from sheer strain and earn a visible scar.
+ MISS: Your stubbornness breaks against reality; you fall hard, take Harm 2, and lose your footing.
+

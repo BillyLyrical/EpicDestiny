@@ -1,0 +1,38 @@
+[I] Diligence | Heart: 3
+Signature: Looks(Unassuming, Polished) Background(Trade, Academic) Drive(Duty, Ambition) Weapon(Light, Improvised) Armour(Light, Standard) Mobility(Foot) Kit(Survival, Scholarly)
+
+A character of Diligence treats steady work and thorough follow-through as an unshakeable anchor, turning dogged persistence into leverage that scales from patching gear in a cellar to rebuilding shattered wards, fortifying positions, and outlasting grander schemes. Their careful discipline earns hard-won credibility and catches small flaws others miss, yet relentless grind can narrow their view, turn tasks into obsession, and leave them blind to sudden shifts around them.
+
+1) Step by Step (Combat +STR)
+When you press a foe with steady, methodical blows and footwork to wear them down in close quarters, roll+STR.
+ WIN: You grind down their guard, inflict Harm 2, and force them back on their heels.
+ HIT: You inflict Harm 1, but take a measured hit as you hold your line.
+ MISS: You stay locked into the routine too long; take Harm 2 as they break your rhythm.
+
+2) Word Kept (Social +CHA)
+When you trade on proven follow-through and a kept promise to win trust or leverage in a deal, roll+CHA.
+ WIN: They trust your word and grant access, backing, or a clear concession.
+ HIT: They back you cautiously, but set a strict deadline or learn a Clue about your habits.
+ MISS: A past slip or missed detail catches you out; take Harm 1 as credibility cracks.
+
+3) Fine-Tooth Check (Exploration +INT)
+When you inspect a site, mechanism, ledger, or trail carefully for small flaws, clues, or hidden seams, roll+INT.
+ WIN: You gain 2 Clues and pinpoint an exact flaw, lock, or trail others overlooked.
+ HIT: You gain 1 Clue, but spend precious time while the wider scene shifts.
+ MISS: You get bogged down in minutiae; take Harm 1 as a real danger closes in.
+
+4) See It Through (Risk +CON)
+When you push through gruelling labour, fatigue, or danger to finish a task you started, roll+CON.
+ WIN: You finish the job cleanly and claim an immediate advantage from the completed work.
+ HIT: You get it done, but take Harm 1 from exhaustion or leave a rough edge.
+ MISS: The grind breaks your hold; take Harm 2 and fail to finish before trouble hits.
+
+5) Raise and Mend (Narrative)
+When you build, repair, or fortify a structure, route, or safeguard in a location, declare what holds stronger or opens up; the ground situation shifts in your favour, though heavy work draws eyes and takes real time.
+
+6) Set the Routine (Recovery +WIS)
+When you fall back on disciplined routine, prep, and steady pacing after hard trouble, roll+WIS.
+ WIN: You restore your footing, steady your nerves, and reduce incoming Harm by 1.
+ HIT: You keep moving steadily, but take Harm 1 from stiff strain or rigid habit.
+ MISS: Routine fails against sudden shock; take Harm 2 and lose your rhythm.
+

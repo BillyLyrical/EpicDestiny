@@ -1,0 +1,48 @@
+[II] Druid | Heart: 3
+Caster: Level II: Primal (Flora, Fauna, Elemental)
+Signature: Looks(Eccentric) Background(Rural) Drive(Protection) Weapon(Light) Armour(None) Kit(Survival)
+
+A druid is bound to a specific land - its forests, mountains, coasts, or wastes - and draws power from the spirits that inhabit it. They can shift into animal forms native to their territory, speak with beasts and plants, and command elemental forces when necessary. But nature's gifts come with costs: every spell demands payment, every transformation risks losing oneself in another creature's instincts, and disrupting the balance of life invites retaliation. A druid walks between worlds - human enough to understand ambition and fear, yet wild enough to be feared by those who know what they can become.
+
+Cantrips:
+- Spark a flame or extinguish it with a gesture
+- Cause a seed to sprout into a vine in seconds
+- Make your voice carry like wind across open ground
+- Turn water fresh or brackish at will
+- Summon a small breeze to cool or chill
+- Make leaves rustle as if whispering secrets
+
+1) Shapeshift (Risk +WIS)
+When you call upon spirits of nature to change your shape into an animal from your land, roll+WIS.
+ WIN: You take the form and hold 3 Nature. Spend 1 to make a move natural to that form or return to human shape.
+ HIT: Hold 2, but the GM chooses one aspect (size, speed, or senses) that is wrong.
+ MISS: Hold 1; you are in the animal's body but it retains its own instincts and may not do what you want.
+
+2) Spirit Tongue (Social +WIS)
+When you speak with a beast, plant, or spirit of nature, roll+WIS.
+ WIN: They understand you fully and respond honestly to your question or request.
+ HIT: They respond, but their perspective is alien - they reveal something true but not what you expected.
+ MISS: You attract the attention of a nearby predator or hostile spirit that now regards you as prey.
+
+3) Elemental Mastery (Magic +INT)
+When you unleash the power of fire, water, earth, or air, roll+INT. On 10+, choose two; on 7-9, choose one.
+ - Deal Harm 2 to a target or area
+ - Create or manipulate the element in a useful way
+ - Protect yourself or an ally from that element's harm
+ - Avoid drawing unwanted attention from nearby creatures
+
+4) Balance of Nature (Thematic +CHA)
+When you act in harmony with the natural order around you, roll+CHA.
+ WIN: You gain a clear opening or Clue that others miss; describe it to the GM.
+ HIT: You see something useful but also notice a threat or imbalance growing nearby.
+ MISS: Your attempt backfires - overwhelmed by nature's indifference, you take Harm 1 and lose your footing in the situation.
+
+5) Herbalism (Crafting +CON)
+When you prepare a remedy, poison, or draught from natural ingredients, roll+CON.
+ WIN: It works exactly as intended with no side effects.
+ HIT: It works but has a minor side effect - choose: slow-acting, nauseating taste, or attracts insects.
+ MISS: The mixture is wrong; whoever consumes it takes Harm 1 and gains a debility until treated.
+
+6) Ritual of the Land (Permission)
+When you perform a ritual in your attuned land, describe what you seek and the GM tells you the price - ingredients, time, sacrifice, or favour owed to a spirit. Pay the price and the effect comes to pass as described. Nature always collects its due eventually; the GM will remind you when that day arrives.
+

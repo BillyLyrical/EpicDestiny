@@ -1,0 +1,41 @@
+[II] Spider Jerusalem | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Justice, Rebellion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Morality Class is for those who see the world's filth and refuse to look away. You are a cynical truth-teller in a society built on lies, driven by an unshakeable moral code beneath layers of grime and sarcasm. Your weapon is exposure; your battlefield is public opinion. You want nothing more than peace on some distant mountain, but the world's corruption keeps dragging you back into its stinking machinery.
+
+1) The Truth at Any Cost (Exploration +INT)
+When you pursue a story or expose a lie despite danger, roll+INT.
+ WIN: You uncover the truth and gain leverage - your enemies must reveal one secret or withdraw.
+ HIT: You find the truth but it puts you or an ally in immediate danger; take Harm 1 or mark them exposed.
+ MISS: The truth escapes for now, but someone notices your digging; a new enemy takes notice and moves against you.
+
+2) Bowel Disruptor (Combat +DEX)
+When you use your infamous weapon to incapacitate or intimidate, roll+DEX.
+ WIN: Your target is neutralized - they flee, surrender, or are out of the fight entirely.
+ HIT: They're affected but retaliate; take Harm 1 from their response or they call for backup.
+ MISS: The disruptor misfires or misses; your target laughs and takes advantage, dealing you Harm 2.
+
+3) The Word (Social +CHA)
+When you write or speak publicly to inspire rebellion or expose corruption, roll+CHA.
+ WIN: Your words ignite action - allies rally and enemies hesitate or back down in shame.
+ HIT: Your words have impact but draw unwanted attention; authorities notice and a new threat emerges.
+ MISS: Your message falls flat or is twisted; you lose credibility with one faction and gain another's enmity.
+
+4) Cynicism as Armor (Thematic +WIS)
+When you use your jaded worldview to see through lies, manipulation, or false promises, roll+WIS.
+ WIN: You perceive the truth clearly and call out the deception; those involved must react to being exposed.
+ HIT: You see the truth but it's more complicated than expected; gain a Clue but learn something unsettling.
+ MISS: Your cynicism blinds you to genuine sincerity or real opportunity; you misjudge someone important.
+
+5) The Mountain Dream (Recovery +WIS)
+When you seek solitude and peace away from the world's chaos, even briefly, roll+WIS.
+ WIN: You find clarity and renewal; recover 1 Heart and gain resolve for what comes next.
+ HIT: You find solace but the world drags you back before you're ready; recover half your Heart (round down).
+ MISS: The peace is shattered by bad news or an urgent call; you learn something that makes returning worse.
+
+6) Rage Against the Machine (Risk +STR)
+When you confront a corrupt system or authority figure head-on, physically or directly, roll+STR.
+ WIN: You strike a blow that shakes them to their core - they yield, retreat, or are publicly humiliated.
+ HIT: You make an impact but the system retaliates; take Harm 2 or mark yourself as wanted by authorities.
+ MISS: The machine crushes back harder than expected; you're overpowered and must flee or face Harm 3.
+

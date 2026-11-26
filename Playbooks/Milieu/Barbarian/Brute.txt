@@ -1,0 +1,43 @@
+[II] Barbarian / Brute | Heart: 4
+Signature: Looks(Imposing) Background(Outsider) Drive(Protection) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+A towering warrior from beyond the pale of civilisation, driven by a fierce loyalty to those who cannot protect themselves. Beneath the fur and bone ornaments beats a surprisingly thoughtful heart, though it expresses itself through violence, grand gestures, and occasionally terrible poetry. They charge where others hesitate, speak their mind in thunderous declarations, and carry the weight of every life they have taken - or failed to save.
+
+1) Rampage (COMBAT +STR)
+When you charge into a group of enemies with overwhelming force, roll+STR.
+ WIN: You smash through them. Deal Harm 3 to one enemy and send two others stumbling back, giving your allies clear openings.
+ HIT: You deal Harm 2 to one enemy but take Harm 1 from the chaos as blades find you in the crush.
+ MISS: Your charge carries you past the enemies into something worse - a trap, a chasm, or an even greater foe waiting beyond.
+
+2) One-Liner Carnage (PERFORMANCE +CHA)
+When you deliver a dramatic quip while dispatching an enemy, roll+CHA. On a WIN choose two; on a HIT choose one:
+- Your allies gain confidence and act with renewed purpose.
+- Nearby enemies hesitate, shaken by your theatrical brutality.
+- You land the killing blow with particular flair.
+- The moment becomes talk of the taverns for weeks to come.
+On a MISS your line falls flat and the enemy you meant to finish off laughs at you before striking back.
+
+3) Unstoppable Force (RISK +CON)
+When pain, injury, or exhaustion should stop you but you refuse to yield, declare what you push through and accept one consequence:
+- You ignore Harm 2 currently affecting you until the scene ends.
+- You act despite a wound that would normally incapacitate you.
+- You keep moving when your body screams for rest.
+The cost: after the immediate crisis passes, you collapse or suffer Harm 1 as everything catches up with you at once.
+
+4) Tragic Roar (THEMATIC +WIS)
+When you channel your deepest pain and rage into a primal scream that shakes the air itself, roll+WIS.
+ WIN: Your roar strikes terror into enemies' hearts; two flee or drop their weapons in despair. Your allies find sudden courage.
+ HIT: One enemy is shaken but your roar also reveals your position to hidden foes or draws unwanted attention from beyond.
+ MISS: The emotion overwhelms you - you lose track of the battle, roaring at nothing while danger closes in unnoticed.
+
+5) Improvised Weapon (COMBAT +DEX)
+When caught unarmed or surprised, you can grab any nearby object and wield it as a weapon with deadly effectiveness. A chair becomes a club; broken glass becomes an edge; even a heavy book can crush windpipes. You deal Harm 2 with your improvised choice, but the moment the scene shifts or you need to move quickly, it breaks or is discarded.
+
+6) The Brute's Redemption (SOCIAL +INT)
+When you have a rare moment of clarity and choose to do what is right rather than what is easy or violent, roll+INT. On a WIN choose two; on a HIT choose one:
+- Someone who despised you begins to see your worth.
+- You prevent a conflict from escalating further.
+- You gain a genuine ally who owes you nothing but respect.
+- Your action inspires others to lay down their arms.
+On a MISS your attempt at goodness is clumsy and misread as weakness or mockery, making things worse.
+

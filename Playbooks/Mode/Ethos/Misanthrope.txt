@@ -1,0 +1,41 @@
+[I] Misanthrope | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+The Misanthrope has seen through society's pretensions and found them wanting. They prefer solitude, books, and their own thoughts to the noisy disappointment of other people. Yet they cannot fully withdraw - occasionally they must emerge to assert their superiority or impose their bleak wisdom on others. Their tragedy: while they disdain humanity, they still crave understanding. Their comedy: grand philosophical postures collapsing under petty reality.
+
+1) Hell is Other People (THEMATIC +WIS)
+When you shut yourself away from annoying company to brood in peace, roll+WIS.
+ WIN: You gain a Clue about the situation from your quiet reflection.
+ HIT: You find peace but someone important tries to reach you and fails.
+ MISS: Your isolation makes you paranoid; you imagine threats that are not there.
+
+2) Existential Dread (SOCIAL +CHA)
+When you unload your bleak philosophy on an unsuspecting soul, roll+CHA.
+ WIN: They are shaken into honesty; they reveal a secret or true motive.
+ HIT: They are disturbed but brush it off with forced cheerfulness.
+ MISS: They laugh at you or call you a crank; you feel foolish.
+
+3) The Loner's Resolve (RISK +INT)
+When you tackle something alone, refusing everyone's help, roll+INT.
+ WIN: You succeed completely and elegantly on your own terms.
+ HIT: You succeed but exhaust yourself or break something valuable.
+ MISS: Your stubborn independence fails; the situation worsens without others' aid.
+
+4) Cynic's Eye (EXPLORATION +WIS)
+When you scrutinize someone's words for their real, hidden meaning, roll+WIS.
+ WIN: You see through them completely and gain leverage over them.
+ HIT: You detect the truth but they notice your scrutiny.
+ MISS: Your cynicism blinds you; you misread their intentions entirely.
+
+5) Superior Mind (PERFORMANCE +INT)
+When you demonstrate your intellectual superiority to someone lesser, roll+INT.
+ WIN: They are impressed or intimidated; take a Clue about them.
+ HIT: They are cowed but resent it deeply; they will remember this slight.
+ MISS: Your pretensions show through; they see you as pompous and empty.
+
+6) Misanthrope's Solace (RECOVERY +CON)
+When you retreat to be alone and recover from the world, roll+CON.
+ WIN: You heal Harm 1 and gain renewed clarity.
+ HIT: You recover but feel hollow and disconnected afterward.
+ MISS: Your solitude deepens your despair; take Harm 1.
+

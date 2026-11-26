@@ -1,0 +1,86 @@
+# The Cyber Grimoire
+
+The Chrome Codex records the fusion of ancient spellcraft and modern circuitry, a tradition born in the back-alley workshops where magicians first learned to channel mana through copper wire and silicon chips. Its practitioners - called cybermancers or riggers depending on who you ask - weave spell-code into their implants, bind elemental spirits into deck hardware, and project their consciousness through the wireless grid itself. The magic demands a price: every incantation draws power from bio-batteries and neural processors, and failed workings risk frying both flesh and machine alike. Corporate factions guard their own grimoires jealously, while street-level practitioners trade spell-sequences like contraband data-packs. To read the Chrome Codex is to understand that the boundary between soul and software has long since dissolved - what remains is simply current flowing through whatever vessel happens to be available.
+
+## Cantrips
+- Snap your fingers and a nearby light flickers on or off at will.
+- Make an unlocked electronic door click open as if by an invisible hand.
+- Project your voice so it plays from every speaker in the building simultaneously.
+- Cause a coin to hover and spin in mid-air for a few seconds.
+- Briefly phase a small object through another solid object like a ghost.
+- Flicker into view on any security camera feed within line of sight momentarily.
+
+## Spells
+
+1) Digital Glitch (I, Cyber-Magick/Combat, DEX)
+When you cast a localized EMP-bind onto a target's cyberware or smart-weapon:
+ WIN: The target's cyberware or smartgun glitches out, disabling their attack and dropping their defences.
+ HIT: The cyberware freezes, but choose 1: the energy feedback drains your deck battery (taking 1 strain), the glitch causes collateral electrical damage to a nearby terminal, or the target's backup systems kick in after one round.
+ MISS: The feedback bounces off their internal firewall, locking up your own cyber-eyes or deck interface. Mark XP.
+
+2) Signal Scrying (I, Cyber-Magick/Exploration, INT)
+When you open your cyber-eyes to sense wireless data-streams, node connections, and hidden cameras:
+ WIN: You map out all hidden surveillance, encrypted signals, and network nodes in the immediate facility.
+ HIT: You read the network, but choose 1: the sheer volume of data-noise causes a severe headache (taking 1 strain), a network ICE trace spots your intrusion, or you only detect half the active signals present.
+ MISS: You plug directly into an active trap-node, taking 1 mental harm as anti-intruder software blasts your nervous system. Mark XP.
+
+3) Pixel Cloak (I, Cyber-Magick/Stealth, DEX)
+When you weave spell-code to distort light and digital camera feeds around your body:
+ WIN: You become invisible to both organic eyes and digital optical sensors for the scene.
+ HIT: The cloak holds, but choose 1: moving faster than a walk causes obvious visual distortion, the spell drains 1 strain from your bio-battery, or it fails against thermal imaging equipment.
+ MISS: The spell flickers out loudly, leaving a bright pixelated outline that highlights your exact position to security. Mark XP.
+
+4) Bio-Tech Alignment (I, Cyber-Magick/Recovery, CON)
+When you run an automated repair programme while channeling mana into broken cyber-implants or damaged flesh:
+ WIN: You clear 2 harm and restore full functionality to damaged cyber-limbs or internal implants.
+ HIT: The target is patched up, but choose 1: the alignment requires a fresh power cell, the spell leaves the target's limb sluggish (inflicting 1 strain), or it only repairs organic tissue or cyberware, not both.
+ MISS: The mana-current short-circuits the cyberware, dealing 1 additional harm to the target. Mark XP.
+
+5) Rigging Hijack (I, Cyber-Magick/Control, INT)
+When you project your mind through the local wireless grid to commandeer a single enemy drone or security turret:
+ WIN: You take absolute control of the device, using its sensors and weaponry against your foes.
+ HIT: You hijack the target, but choose 1: the original rigger launches a counter-trace against your deck, your organic body stands helpless and exposed while you pilot remotely, or the device's systems degrade under your foreign control after one round of use.
+ MISS: Black ICE inside the device's command deck fries your commlink, dealing 1 harm to your brain. Mark XP.
+
+6) Overclock Flesh (I, Cyber-Magick/Combat, STR)
+When you channel raw mana directly into your internal wired reflexes and cyberware actuators:
+ WIN: You gain supernatural speed and reflexes, striking twice in an eye-blink and dodging incoming fire with ease.
+ HIT: You overclock successfully, but choose 1: the extreme heat burns out an internal chip (taking 1 harm), you suffer severe muscle fatigue afterward (taking 1 strain), or your enhanced state lasts only until the end of the current exchange.
+ MISS: Your cyberware locks up mid-motion, leaving you completely immobile for the turn. Mark XP.
+
+7) Materialise Black ICE (II, Cyber-Magick/Magic, INT)
+When you pull lethal matrix anti-intruder programmes out of the grid and project them as physical astral constructs across the battlefield:
+ WIN: Multiple Black ICE constructs attack your enemies' minds and cyberware directly, dealing severe mental harm and melting their gear.
+ HIT: The Black ICE manifests in force, but choose 1: it requires your constant focus to direct at specific targets, it indiscriminately attacks any active cyber-user nearby including allies, or the constructs dissipate after striking once each.
+ MISS: The Black ICE turns its lethal bio-feedback routines upon your own neural network and those of your companions. Mark XP.
+
+8) Ghost in the Machine (II, Cyber-Magick/Social, CHA)
+When you speak directly to the machine-spirits or AIs controlling an entire facility's automated systems:
+ WIN: The system AIs view you as their root administrator, unlocking doors, wiping log files, turning off traps, and deploying security assets at your command throughout the site.
+ HIT: The AIs comply broadly, but choose 1: they leave a permanent digital footprint that a decker can trace back to you, they demand a massive data download or resource transfer as payment, or their cooperation creates subtle inefficiencies that alert human overseers.
+ MISS: The collective AI identifies you as a malicious virus, locking down the entire facility and triggering lethal countermeasures against everyone inside. Mark XP.
+
+9) Mana-Grid Surge (II, Cyber-Magick/Risk, WIS)
+When you link your personal cyberware into a high-voltage power grid and tap the local mana leyline to unleash an electromagnetic and astral shockwave across the combat zone:
+ WIN: The surge shorts out all enemy electronics in the area and knocks back foes with a blast of raw energy.
+ HIT: The surge erupts effectively, but choose 1: your personal cyberware suffers severe fried wiring (taking 2 strain), the blackout brings corporate strike teams straight to your location within minutes, or friendly electronic devices are also disabled by the wave.
+ MISS: The combined power surge feedback melts your deck and deals 2 harm directly to your nervous system. Mark XP.
+
+10) Cybermantic Binding (II, Cyber-Magick/Crafting, CON)
+When you ritualistically bind an elemental spirit into a piece of high-grade cyberware or deck hardware intended for use by your entire operation:
+ WIN: The cyberware gains permanent magical properties, granting bonus dice to all who use it and immunity to digital hacking.
+ HIT: The binding succeeds, but choose 1: your spiritual core is permanently degraded (taking a -1 maximum strain penalty), the bound spirit occasionally whispers maddening thoughts to anyone nearby, or the artifact requires regular maintenance rituals to keep the spirit contained.
+ MISS: The spirit rebels against its metal cage, destroying the cyberware and ripping into your soul with psychic backlash. Mark XP.
+
+11) Digital Avatar Transmutation (III, Cyber-Magick/Travel, INT)
+When you dematerialise your physical body and convert your soul and cyberware into raw data packets for transit across your domain's network:
+ WIN: You instantly travel through the Matrix grid, re-emerging from any connected terminal or screen anywhere within your operational territory.
+ HIT: You rematerialise intact at your destination, but choose 1: your physical form suffers digitisation trauma (taking 2 harm), you leave behind corrupted files that compromise your identity and cover stories, or the transit window is briefly open to interception by rival domain operators.
+ MISS: Your data stream gets intercepted by a corporate firewall, trapping you in digital limbo until someone extracts you at great cost. Mark XP.
+
+12) Cybermantic Resurrection (III, Cyber-Magick/Narrative, WIS)
+When you force astral spirits back into deceased subjects' bodies while hooking their brains to advanced life-support cyberware, creating loyal revenants for your domain:
+ WIN: The subjects return to life as cybernetic revenants, possessing superhuman strength, digital immunity, and absolute obedience to your will.
+ HIT: The subjects awaken as functional revenants, but choose 1: their humanity is completely lost (leaving them unfeeling machine-monsters), the ritual requires a constant sacrifice of fresh battery power and blood to maintain them, or they retain fragmented memories that occasionally surface as erratic behaviour.
+ MISS: The corpses reanimate as insane, uncontrollable cyber-ghouls that immediately try to slaughter everyone in the laboratory. Mark XP.
+

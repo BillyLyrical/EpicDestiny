@@ -1,0 +1,38 @@
+[II] Reactionary | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Influence)
+
+The Reactionary clings to tradition, order, and the wisdom of past generations while the world rushes headlong into radical change. Stuffy-minded yet sincere, they grumble against modernity's excesses with grandiose conviction that often outstrips their actual influence. They believe society is held together by invisible threads of custom and precedent, and that without them everything will descend into chaos. Their resistance is frequently ineffectual but never absent; even when defeated, they maintain the dignity of having stood firm against the tide of progress.
+
+1) Invoke Tradition (Social +INT)
+When you cite established precedent, custom, or authority to block a proposed change, roll+INT.
+ WIN: Your citation halts the change; those present accept your judgement as binding for now.
+ HIT: The change is delayed, but choose one: someone important turns against you, you expose a hypocrisy in the tradition you defend, or you create a new minor problem while stopping the old one.
+ MISS: Your appeal falls flat; the change proceeds and at least one person present openly mocks your authority.
+
+2) Rally the Old Guard (Social +CHA)
+When you rally allies to defend the status quo against encroaching change, roll+CHA.
+ WIN: Your allies stand united with you, ready to act as a cohesive block against the change.
+ HIT: They rally, but choose one: one ally questions your leadership privately, your rallying cry attracts unwanted attention from reformers, or you must make a costly promise to secure their support.
+ MISS: Your allies falter and refuse to stand with you; you face the change alone while they retreat to safety.
+
+3) The Good Old Days (Narrative +WIS)
+When you compare the current situation to a past era to sway opinion, roll+WIS.
+ WIN: Your comparison strikes a chord; those listening gain a Clue about how the present problem mirrors a solved historical issue, and they are swayed by your perspective.
+ HIT: They are somewhat swayed, but choose one: someone points out a flaw in your idealised version of the past, your comparison reveals an uncomfortable truth about the present, or you accidentally inspire someone to take radical action contrary to your intent.
+ MISS: Everyone sees through your rose-tinted glasses; your credibility is damaged and at least one person openly ridicules your historical knowledge.
+
+4) Stand Against Change (Risk +CON)
+When you physically or socially take a stand against radical change, even at personal cost, roll+CON.
+ WIN: Your stand halts the immediate advance of the change; those pushing it must reconsider their approach.
+ HIT: You delay them, but choose one: you suffer Harm 1 from the confrontation, you create a new enemy who vows to oppose you specifically, or you must give up something valuable to maintain your position.
+ MISS: Your stand fails; the change pushes past you and you suffer Harm 2 from the effort or retaliation.
+
+5) Appeal to Common Sense (Performance)
+When you attempt to persuade others to reject a radical idea by appealing to practical experience and common sense rather than abstract theory, ask the GM one question about how the proposed change would practically affect daily life for ordinary people; they must answer truthfully based on established fiction. If your appeal is reasonable given their answer, those listening are swayed to doubt the radical idea (they gain a Clue about its practical flaws). If your appeal ignores their answer or is unreasonable, at least one listener becomes more convinced of the radical idea instead.
+
+6) Hold the Line (Risk +STR)
+When you make a desperate final stand to preserve the old ways against overwhelming change, roll+STR.
+ WIN: You hold; the change is halted or reversed in this instance, and those who witnessed your stand are inspired to join you or take similar stands themselves.
+ HIT: You hold for now, but choose one: you suffer Harm 2 from the strain, you create a powerful new enemy who will return with greater force, or you must abandon some cherished tradition to survive this encounter.
+ MISS: Your stand breaks; the change overwhelms you and you suffer Harm 3. However, in your defeat you gain a Clue about the true source or driving force behind this particular wave of change - knowledge that might help stop it next time, if anyone is left to hear it.
+

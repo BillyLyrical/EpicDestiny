@@ -1,0 +1,41 @@
+[II] Boss Hogg | Heart: 2
+Signature: Looks(Imposing) Background(Rural) Drive(Ambition) Kit(Influence)
+
+The corrupt small-town authority figure who thrives on backroom deals, favour debts, and the petty abuse of power. You project confidence and grand airs while running a web of obligations that keeps everyone off-balance. Your schemes are crude but effective; your enemies underestimate you at their peril. Every success creates leverage for tomorrow, every failure risks exposure to those who matter.
+
+1) Backroom Deal (Social +CHA)
+When you arrange a shady deal behind closed doors, roll+CHA.
+ WIN: The deal goes through exactly as planned and one party now owes you a favour the GM must honour.
+ HIT: The deal works but comes with strings attached or an unintended consequence that complicates your position.
+ MISS: The deal falls apart and your scheme is exposed to someone who matters, creating immediate trouble.
+
+2) Call in the Favour (Risk +INT)
+When you pressure someone into doing your dirty work, roll+INT.
+ WIN: They comply without question; choose 1-3: they act now, they provide information, they divert attention elsewhere.
+ HIT: They agree but demand something specific in return or only half-heartedly follow through.
+ MISS: They refuse and turn against you, revealing your manipulation to others nearby.
+
+3) Official Authority (Narrative +WIS)
+When you invoke your position to overrule someone or bend procedure, roll+WIS.
+ WIN: They back down; your decision stands unquestioned by those present.
+ HIT: They comply but file a complaint, seek higher authority, or publicly grumble about the injustice.
+ MISS: Their challenge gains traction and you look foolish in front of others who witness the dispute.
+
+4) Grease the Wheels (Combat +DEX)
+When you bribe or intimidate someone quickly and crudely, roll+DEX.
+ WIN: They cave immediately; you get exactly what you wanted with no further fuss.
+ HIT: They comply but demand more than offered or hold a grudge that will surface later.
+ MISS: They refuse and now know your methods; they take Harm 1 from the confrontation but vow to watch for your next move.
+
+5) Spin the Narrative (Performance +CHA)
+When you manipulate public perception of an event, roll+CHA.
+ WIN: Everyone believes your version; you come out looking like the hero or the victim as desired.
+ HIT: Your spin works but leaves some people suspicious or requires further cover-up to maintain.
+ MISS: Your lies are exposed and your credibility takes a hit that will affect future attempts.
+
+6) What They Don't Know (Thematic +INT)
+When you leverage someone's hidden shame, choose 1:
+- Learn their secret (gain Clue) but they know you're digging into their past
+- Force them to do one thing for you now; they'll remember this humiliation
+- Protect their secret in exchange for a favour owed later that the GM must honour
+

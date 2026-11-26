@@ -1,0 +1,47 @@
+[III] OG Liche | Heart: 4
+Caster: Level III: Eldritch (Necromancy, Curse)
+Signature: Looks(Imposing) Background(Academic) Drive(Survival) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+An ancient undead sorcerer who has cheated death through forbidden ritual. The Liche commands necrotic magic, raises and controls the dead, and sustains itself through a hidden phylactery. Its presence withers life and inspires dread; its ambition is boundless but its humanity erodes with each century of undeath.
+
+Cantrips:
+- Animate a corpse as a shambling servant for one hour
+- See in magical or natural darkness up to sixty feet
+- Cause a wound to fester, inflicting Harm 1 over time
+- Chill the air within ten feet, slowing movement
+- Speak with the recently dead for brief answers
+- Turn your eyes into hollow sockets that frighten mortals
+
+1) Aura of Dread (Social +CHA)
+When you stand revealed and let your undead nature wash over those nearby, roll+CHA.
+ WIN: All within sight are frozen in terror; they cannot act against you this scene.
+ HIT: They tremble and hesitate; one may still move or speak but at great cost to their courage.
+ MISS: Your aura backfires - a mortal nearby laughs in derision or flees screaming, drawing unwanted attention.
+
+2) Necrotic Grasp (Combat +WIS)
+When you seize a living foe with your skeletal hand and drain their vitality, roll+WIS.
+ WIN: You deal Harm 3 to them and restore yourself from one wound.
+ HIT: You deal Harm 2 but they wrench free, leaving you exposed for an attack or escape.
+ MISS: Your grasp fails; the life force rebounds, inflicting Harm 1 on you as decay spreads across your hand.
+
+3) Command the Dead (Magic +CHA)
+When you raise corpses or direct existing undead to serve you, roll+CHA. Choose how many and what they must do.
+ WIN: They obey perfectly for one hour, acting with coordinated purpose.
+ HIT: They obey but move slowly, groan loudly, or one acts on its own morbid whim.
+ MISS: The dead rise but turn toward the nearest living thing - possibly you or your allies.
+
+4) Dark Ritual (Risk +INT)
+When you perform a forbidden rite beyond ordinary spellcasting to achieve a sweeping effect, roll+INT. State what you seek.
+ WIN: The ritual succeeds fully; describe the dramatic transformation it brings about.
+ HIT: It works but at a steep price - choose: Harm 2 to yourself, reveal your phylactery's location to one observer, or attract a hostile entity from beyond.
+ MISS: The ritual collapses catastrophically; something ancient and hungry stirs where you worked the magic.
+
+5) Phylactery's Protection (Recovery)
+When reduced to zero Heart, your body crumbles but your phylactery preserves your essence. You reform after one day near it, restored to full Heart. However, describe how the destruction of your body exposed or compromised your phylactery's secrecy - a pursuer now knows more than before.
+
+6) Soul Cage (Thematic +WIS)
+When you trap a dying soul in an artefact to fuel your power or interrogate it, roll+WIS.
+ WIN: The soul is bound; gain one Clue from its knowledge or use its essence to empower one future magic Move this session.
+ HIT: The soul is trapped but screams ceaselessly, disturbing nearby mortals and drawing scrutiny.
+ MISS: The soul escapes into your phylactery instead - it now whispers to you constantly, knowing secrets you would prefer forgotten.
+

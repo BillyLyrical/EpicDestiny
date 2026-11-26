@@ -1,0 +1,38 @@
+[I] Hafling / Hafling Hero | Heart: 1
+Signature: Looks(Unassuming) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A plucky, underestimated champion who triumphs through wit, luck, and sheer stubbornness. Small in stature but enormous in heart, the Hafling Hero proves that courage comes in packages no one notices until it is too late. They love home, good food, and simple comforts, yet find themselves drawn into adventures far beyond their quiet village.
+
+1) Small And Unnoticed (Stealth +DEX)
+When you hide in plain sight or pretend to be harmless, roll+DEX.
+ WIN: Enemies dismiss you entirely; act unseen until you choose otherwise.
+ HIT: You are overlooked but noticed after acting - take Harm 1 from their surprise reaction when discovered.
+ MISS: They see through your pretense and focus all attention on you immediately.
+
+2) Halfling Bravery (Social +CHA)
+When you share a tale of home or courage with companions at rest, roll+CHA.
+ WIN: Everyone present shakes off fear and doubt; they face what comes next with confidence.
+ HIT: They are inspired but one person confesses a lingering secret fear that could be exploited.
+ MISS: Your tale reveals too much about yourself - someone learns a personal weakness of yours.
+
+3) Second Breakfast Advantage (Recovery)
+When you take a moment to eat, drink, or rest amid chaos, recover from one injury by reducing Harm by 1 step and clear one debility. If you share with an ally they do the same, but only if you trust them completely - betrayal tastes bitter even in crisis.
+
+4) Luck Of The Hobbit Hero (Narrative +WIS)
+When fate seems against you and all other options fail, roll+WIS.
+ WIN: A fortunate coincidence saves you from immediate danger; the universe bends just enough.
+ HIT: You are saved but something valuable breaks or is lost in the process.
+ MISS: Your luck runs out completely - take Harm 2 and lose any remaining advantage here.
+
+5) Sting Like A Bee (Combat +DEX)
+When you strike an enemy who underestimates your size, roll+DEX.
+ WIN: Your blow lands with uncanny precision - deal Harm 3 and choose one: disarm, trip, or leave them reeling.
+ HIT: You hit but they realize their mistake - deal Harm 2 but expect immediate retaliation.
+ MISS: You miss and expose yourself - take Harm 1 from their counterattack.
+
+6) No Such Thing As Too Far (Risk +CON)
+When you pursue a goal against all reason, past exhaustion, roll+CON.
+ WIN: Ignore one injury or debility until the task is done; nothing stops you now.
+ HIT: You push through but afterward collapse - take Harm 1 and must rest before acting again.
+ MISS: Your body gives out at the worst moment - take Harm 2 and must be carried by an ally.
+

@@ -1,0 +1,35 @@
+[II] Persona / Eternal Optimist | Heart: 2
+Caster: Level I Divine (Blessing, Restoration)
+Signature: Looks(Striking) Background(Clerical) Drive(Protection) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Eternal Optimist believes the best is always possible and makes it so through sheer force of cheerful conviction. They radiate warmth that genuinely heals and inspires, yet their refusal to acknowledge grim reality can blind allies to danger or make genuine suffering seem trivialised. Their hope is both gift and burden - a tangible power that uplifts everyone nearby while demanding they share in the belief.
+
+1) Inspiring Word (Social +CHA)
+When you rally an ally with words of hope before they act, roll+CHA. On a 10+, choose two. On a 7-9, choose one.
+ WIN: They act without hesitation; They ignore their injuries for now; They convince someone else to join them; You learn what truly frightens them
+
+2) Radiant Aura (Magic +CON)
+When you project your optimism as tangible warmth to comfort or heal nearby allies, roll+CON.
+ WIN: All allies within sight recover Harm 1 and feel renewed purpose
+ HIT: Allies recover Harm 1 but you take Harm 1 from the effort of maintaining such brightness
+ MISS: Your aura flickers; one ally feels your optimism as hollow and takes Harm 1 to their spirit
+
+3) Hopeful Resolve (Thematic +STR)
+When despair threatens the party and you refuse to accept it, declare that someone nearby is not defeated. They must be within earshot of your voice or gesture. This costs nothing but your word. However, if they fail their next action, they take Harm 2 from the weight of your faith on them.
+
+4) Optimistic Vision (Exploration +WIS)
+When you look for the best possible outcome in a dire situation, roll+WIS. On a 10+, choose two. On a 7-9, choose one.
+ WIN: You see a path to success that others miss; You identify what would make this moment better; You gain a Clue about hidden potential; You spot someone who still believes
+
+5) Uplifting Spirit (Performance +DEX)
+When you perform, joke, or gesture to lift everyone's mood at once, roll+DEX.
+ WIN: All present feel genuine joy and recover Harm 1; tension breaks completely
+ HIT: Most feel better but one person resents being cheered up; they take Harm 1
+ MISS: Your performance falls flat or becomes awkward; you take Harm 1 from embarrassment
+
+6) Blind Faith (Risk +INT)
+When you bet everything on a positive outcome despite the odds, roll+INT.
+ WIN: The improbable good thing happens; gain two Clues about why fate favoured you
+ HIT: Something good happens but at unexpected cost; choose who pays and how
+ MISS: Your faith is shattered; take Harm 2 and everyone nearby sees your doubt
+

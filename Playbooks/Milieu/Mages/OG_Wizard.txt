@@ -1,0 +1,50 @@
+[III] OG Wizard | Heart: 2
+Caster: Domain (Arcane, Eldritch)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Kit(Scholarly)
+
+The OG Wizard is a grand vizier of the arcane, a scholarly magician who commands djinn, binds spirits, and weaves talismans from ancient knowledge. His power lies not in brute force but in ritual, bargain, and the careful manipulation of forces older than memory. Yet every spell risks the whims of what he summons; his elegant incantations may twist into catastrophe as easily as triumph. He walks between wisdom and hubris, always one misjudged word from unleashing chaos upon himself and all around him.
+
+Cantrips:
+- Summon a small flame to light your way or warm your hands.
+- Cause sand to shift and reveal hidden objects beneath it.
+- Whisper a message that only one person can hear across any distance.
+- Create a brief mirage of water to distract or deceive.
+- Bind a minor spirit to carry a small object for you.
+- Inscribe a protective sigil that wards off petty thieves and pests.
+
+1) Scholar's Insight (Exploration +INT)
+When you study a problem, enemy, or magical phenomenon to uncover its weakness or true nature, roll+INT.
+ WIN: You learn its vulnerability and gain a Clue about how to exploit it.
+ HIT: You discover something useful but the subject notices your scrutiny or another entity takes interest in your research.
+ MISS: Your analysis is flawed; you misjudge entirely and overlook a hidden danger that will reveal itself at the worst moment.
+
+2) Talisman of Protection (Crafting +WIS)
+When you create a talisman to shield an ally from harm or curse, roll+WIS.
+ WIN: The talisman absorbs one significant blow or curse, protecting its bearer completely.
+ HIT: It works but the talisman is destroyed in the process or begins whispering dark secrets to its bearer.
+ MISS: The talisman backfires, harming its bearer for Harm 1 and attracting unwanted attention from nearby entities.
+
+3) Whisper of the Djinn (Social +CHA)
+When you call upon a djinn to aid an ally or accomplish a task through bargain, roll+CHA.
+ WIN: The djinn grants them a powerful boon exactly as requested.
+ HIT: The djinn helps but demands a favour in return or imposes a condition that will trouble you later.
+ MISS: The djinn twists the wish to its own ends, interpreting your request literally with disastrous results for everyone involved.
+
+4) Sandstorm's Fury (Risk +INT)
+When you summon a sandstorm to obscure or scatter your enemies, roll+INT.
+ WIN: The storm engulfs your foes, leaving them blinded and disoriented while your allies remain clear.
+ HIT: The storm works but also hinders your allies, reducing their effectiveness until it passes.
+ MISS: The storm grows into a cataclysmic tempest that traps everyone in its fury, dealing Harm 1 to all caught within.
+
+5) Rite of Binding (Magic +WIS)
+When you attempt to bind a spirit or magical creature to your will through ritual, roll+WIS.
+ WIN: The binding is successful; the creature serves you faithfully for the duration.
+ HIT: The binding works but the creature resents you and may rebel at a critical moment of need.
+ MISS: The binding fails and the creature escapes its prison, seeking revenge against you and your companions.
+
+6) Words of Power (Performance +CHA)
+When you invoke an ancient incantation to alter reality or command magical forces, roll+CHA.
+ WIN: The spell works as intended with full effect.
+ HIT: The spell works but has unintended side effects or drains you severely, leaving you vulnerable to attack.
+ MISS: The spell spirals out of control, creating chaos that affects everyone nearby including yourself and your allies.
+

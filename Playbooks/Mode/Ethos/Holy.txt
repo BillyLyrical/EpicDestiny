@@ -1,0 +1,47 @@
+[II] Holy | Heart: 3
+Caster: Level II: Adventure (Divine)
+Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Martial) Armour(Superior) Mobility(Foot) Kit(Esoteric)
+
+You are a holy warrior, cleric, or prophet who channels divine power through faith, ritual, and sacred duty. Your patron deity watches over you, granting blessings and miracles when you pray sincerely - but also judging your sins and failures with merciless clarity. You bear the weight of a dark secret that haunts your conscience, yet you lead others with authority and inspire them to follow your sacred mission. The gap between your holy aspirations and human frailty defines every choice you make; grand divine power flows through a flawed mortal vessel.
+
+Cantrips:
+- Lay hands on the wounded to ease their pain and close minor wounds.
+- Speak words of blessing that fortify allies against fear and doubt.
+- Brand unholy creatures with searing light, revealing their true form.
+- Call down a momentary shield of faith to ward off supernatural harm.
+- Whisper prayers that calm agitated minds and soothe troubled spirits.
+- Ignite a small eternal flame that never burns out or dims.
+
+1) Pray for Divine Favor (Magic +WIS)
+When you pray to your patron deity for guidance or assistance in a moment of need, roll+WIS.
+ WIN: Your deity grants you a clear sign and tangible benefit - choose one: gain a Clue about the situation, an enemy hesitates or flees, or you recover from Harm 1.
+ HIT: You receive a vague hint or minor boon that requires interpretation - your deity's will is subtle but present.
+ MISS: Your deity is displeased or silent; something sacred to you is damaged or lost, and you gain a debility until you atone.
+
+2) Invoke Holy Symbol (Social +CHA)
+When you display or invoke your holy symbol to turn undead, inspire allies, or rebuke the unholy, roll+CHA.
+ WIN: Choose one: unholy creatures flee or cower; allies gain courage and act with renewed purpose; an enemy acting against divine principles is shaken and must confess their transgression.
+ HIT: Your invocation works but draws unwanted attention or reveals your position to hidden foes.
+ MISS: The symbol falters - perhaps it's cracked, tarnished, or you've lost faith momentarily. An unholy creature laughs at you or an ally doubts your authority.
+
+3) Confess Sinner's Guilt (Thematic +CON)
+When you confess your dark secret or shameful past to someone you trust, roll+CON. Your sin haunts you - perhaps a betrayal, cowardice, or unnamed desire.
+ WIN: They accept your confession; the weight lifts momentarily and you clear one debility. You gain their loyalty or a Clue about redemption.
+ HIT: They accept but expect something in return, or reveal they know more about your sin than you expected - perhaps they share it themselves.
+ MISS: Your confession backfires spectacularly. They betray the secret to others, use it against you immediately, or doubt its sincerity with cruel mockery. Take Harm 1 from shame and exposure.
+
+4) Command Faithful Flock (Social +INT)
+When you call upon your followers or supporters for help, advice, or action in your name, roll+INT.
+ WIN: They do exactly what you ask and provide useful information or assistance beyond expectation - perhaps they've uncovered something significant.
+ HIT: They comply but expect something in return, give incomplete information, or their actions create a minor complication that must be addressed.
+ MISS: They refuse, betray your trust, or mislead you - perhaps they've grown restless, heard rival teachings, or fear for themselves.
+
+5) Unleash Divine Wrath (Combat +STR)
+When you smite an enemy with your weapon in the name of your deity, roll+STR.
+ WIN: You deal Harm 3 and choose one: stun them, knock them back, set them ablaze with holy fire, or make them vulnerable to further attacks.
+ HIT: You deal Harm 2 but choose one complication: expose yourself to danger from other foes, anger your deity temporarily, or draw unwanted attention from powerful entities.
+ MISS: Your strike misses or is parried; in your arrogance you overreach and take Harm 1 from divine backlash or enemy counterattack.
+
+6) Pursue Holy Mission (Narrative)
+Your sacred duty drives you forward - perhaps to convert a city, destroy an ancient evil, or find a lost relic. When you act in accordance with your deity's will, gain a Clue about the next step and inspire those around you; they act with renewed purpose. When you neglect your mission for petty concerns - greed, lust, fear - take Harm 1 from spiritual decay and choose one: your holy symbol tarnishes visibly, an ally publicly questions your faith, or an enemy gains concrete advantage over you.
+

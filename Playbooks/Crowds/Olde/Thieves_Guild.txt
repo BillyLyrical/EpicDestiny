@@ -1,0 +1,42 @@
+[I] Crowds / Thieves Guild | Heart: 2 | Size: 2 | Morale: 3
+Population: Fifteen to thirty cutpurses, second-story burglars, back-alley fences, crooked tavern keepers, and street lookouts operating out of cellar dens, pawnshops, and dockside taverns across a medium-sized market town.
+Signature: Looks(Unassuming, Shady) Background(Urban, Trade) Drive(Greed, Survival) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Subterfuge, Influence)
+
+A scrappy, pragmatic fraternity of local thieves, fences, and grease-palmed watchmen who survive by knowing every loose shutter, blind alley, and bribe-taker in town without drawing the baron's iron boot. Its named leads pull along a classic underworld fault line: the Cautious Fence wants quiet skims, clean ledgers, and zero dead bodies; the Hungry Footpad wants bolder scores and turf expansion; and the Crooked Bailiff wants his cut paid on time and no trouble on his beat. Their internal fault line is honour among thieves versus easy betrayal - tight enough to protect the turf when outsiders poke around, yet always one bad pinch or short payout away from someone selling out a rival crew.
+
+1) Grease The Watch (SOCIAL +CHA)
+When you slip coin, drink, or blackmail to town guards, clerks, or magistrates to look the other way or bury a warrant, roll+CHA.
+ WIN: The heat vanishes; clear official scrutiny, gain 1 Clue on watch patrols or rivals, and keep operations smooth.
+ HIT: They take the bribe, but choose 1: demand double next time, tip off a rival to your move, or leave a paper trail.
+ MISS: Your contact flips or gets replaced; a raid hits a safe house, suffer Harm 1, and step Morale down by 1.
+
+2) Fence The Hot Goods (THEMATIC +INT)
+When you move stolen coin, marked jewellery, or risky contraband through pawnshops, smugglers, and back-room buyers, roll+INT.
+ WIN: Clean payout with zero trace; turn loot into steady coin and gain 1 Clue about who is buying or hunting in town.
+ HIT: You move the goods, but choose 1: take a steep cut that steps Morale down by 1, or hold onto one hot item nobody dares touch yet.
+ MISS: The buyer is an informant or the mark is cursed/traced; draw immediate trouble and step Morale down by 1.
+
+3) Case The Joint (EXPLORATION +WIS)
+When lookouts, beggars, and servants watch a manor, counting-house, or caravan stop over a day or night, roll+WIS.
+ WIN: You map guards, locks, and habits cleanly; gain 2 Clues and a concrete entry point or blind spot.
+ HIT: You learn the layout, but choose 1: a sharp guard spots your watchers, or one key detail turns out wrong on the night.
+ MISS: Your scouts walk into a sting or rival crew; suffer Harm 1 and hand the target advance warning.
+
+4) Cutpurse Swarm (STEALTH +DEX)
+When street urchins, pickpockets, and jostlers work a crowded market square, festival, or tavern rush, roll+DEX.
+ WIN: Clean lift; lift keys, letters, or coin pouches undetected and gain 1 Clue from the lifted papers.
+ HIT: You grab the prize, but choose 1: the mark notices moments later and raises a hue and cry, or you lift the wrong target's goods.
+ MISS: A nimble hand gets caught red-handed; suffer Harm 1 in the scuffle and step Morale down by 1 as the square locks down.
+
+5) Whisper Network (NARRATIVE +INT)
+When you tap tavern maids, ostlers, night-soil men, and urchins to spread a rumour or track someone through town, roll+INT.
+ WIN: Word or eyes cover every ward within hours; gain 2 Clues on your quarry or plant a story everyone repeats as fact.
+ HIT: The network delivers, but choose 1: the rumour mutates badly, or a rival broker hears what you are asking.
+ MISS: False leads send your crew into an alley trap; suffer Harm 1 and step Morale down by 1.
+
+6) Melt Into The Alleys (DEFENSE +DEX)
+When watchmen, bounty hunters, or rival heavies corner a crew in the streets and you scatter through rooftops, cellars, and boltholes, roll+DEX.
+ WIN: Everyone vanishes like smoke; escape clean and leave pursuers chasing shadows.
+ HIT: Most slip away, but choose 1: step Size down by 1 as a few get pinched or go to ground, or abandon your tools and stash.
+ MISS: Exits are blocked; suffer Harm 2 in a tight alley clash and step Morale down by 1.
+

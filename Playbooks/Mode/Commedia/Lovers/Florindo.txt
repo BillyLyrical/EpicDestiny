@@ -1,13 +1,13 @@
 [I] Florindo | Heart: 2
 Signature: Looks(Striking) Background(Elite) Drive(Devotion) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
 
-Florindo is the passionate, dramatic lover who wears his heart on his sleeve and pursues romance through grand gestures and impulsive acts. He sees himself as a bold romantic hero willing to risk everything for love, yet his emotional intensity often overwhelms his better judgement, creating public scandals, misunderstandings, and farcical complications. His genuine devotion makes him both charming and frustrating - he will challenge rivals to duels, defy authority figures, and make extravagant declarations, but his dramatic flair frequently sabotages what he loves most through over-the-top displays and tragicomic misreadings of situations.
+Florindo is the passionate, dramatic lover who wears his heart on his sleeve and pursues romance through grand gestures and impulsive acts. He sees himself as a bold romantic hero willing to risk everything for love, yet his emotional intensity often overwhelms his better judgement, creating public scandals, misunderstandings, and farcical complications that test even the most devoted beloved's patience.
 
 1) Grand Gesture (Social +CHA)
 When you perform an extravagant romantic gesture to prove your love, roll+CHA.
  WIN: Your beloved is deeply moved and openly acknowledges your devotion; bystanders spread tales of your romance.
- HIT: Your beloved is charmed but demands proof through a specific task or sacrifice before committing.
- MISS: A rival or authority figure witnesses the gesture and uses it to publicly mock you or block your pursuit.
+ HIT: Your beloved is charmed but demands a specific task or sacrifice before committing.
+ MISS: A rival or authority figure witnesses the gesture and uses it to publicly mock you.
 
 2) Passionate Declaration (Performance +CHA)
 When you express your love in a heartfelt, dramatic manner before others, roll+CHA.
@@ -34,8 +34,8 @@ When you stand firm for your love against social pressure or authority, roll+CON
  MISS: Your resolve breaks under pressure; you concede something important to your beloved's cause.
 
 6) Tragic Misunderstanding (Narrative +WIS)
-When romantic idealism clouds your judgement of a situation, roll+WIS.
+When you misread a romantic situation due to idealism, roll+WIS.
  WIN: Despite the confusion, you stumble into a fortunate outcome that advances your romance.
- HIT: The misunderstanding creates chaos; you must clarify before it damages your reputation or relationship.
+ HIT: The misunderstanding creates chaos; clarify before it damages your reputation or relationship.
  MISS: You offend someone important or declare affection to the wrong person in front of witnesses.
 

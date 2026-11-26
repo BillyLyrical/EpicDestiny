@@ -1,0 +1,41 @@
+[II] Pirate / Savvy Pirate | Heart: 2
+Signature: Looks(Eccentric) Background(Underworld) Drive(Survival) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A rum-soaked scoundrel who survives on wit rather than strength, this pirate talks their way out of nooses and into treasure. Their legendary reputation precedes them - sometimes as a saviour, often as a nuisance. They carry a magical compass that points not north but to whatever they desire most, though it has a habit of revealing inconvenient truths along the way.
+
+1) Savvy Talk (Social +CHA)
+When you use your wit, charm, or cunning to talk your way out of a tight spot or manipulate someone into doing what you want, roll+CHA.
+ WIN: They do exactly what you want and like you for it. You gain their trust or admiration.
+ HIT: They agree but choose one: they demand something in return now, they suspect your true motives, or they will tell others what happened.
+ MISS: They see through your act completely. They react badly, take advantage of you, or reveal a secret about you to someone nearby.
+
+2) Swashbuckle (Combat +DEX)
+When you engage in flashy, acrobatic sword fighting or perform a daring stunt with blade in hand, roll+DEX.
+ WIN: You deal Harm 2 and choose one: avoid their attack entirely, impress onlookers into awe, or gain advantageous position over them.
+ HIT: You deal Harm 1 but they land a blow for Harm 1 to you, or you lose something valuable during the fight.
+ MISS: You miss spectacularly. They deal Harm 2 to you and gain the upper hand in the encounter.
+
+3) Rum and Revelry (Thematic +CON)
+When you use drinking, gambling, or other debauched pleasures as cover for your real plans or to gather information in a tavern or port, roll+CON.
+ WIN: You enjoy yourself and gain useful insight, contact, or intelligence from the revelry. No ill effects follow.
+ HIT: You get what you came for but choose one: spend too much money, attract unwanted attention, wake with terrible hangover (Harm 1), or reveal a secret while tipsy.
+ MISS: Your cover is blown or you overindulge. Suffer Harm 1 and lose something valuable - coin, gear, or reputation among those present.
+
+4) Pirate's Compass (Exploration +WIS)
+When you consult your magical compass to find what you desire most at this moment, roll+WIS.
+ WIN: The compass points true and gives you a clear clue about how to reach your goal. You gain 1 Clue.
+ HIT: It points the right way but choose one: it also indicates nearby danger, it changes direction frequently confusing you, or it reveals something you would rather not know.
+ MISS: The compass spins wildly and points to something you do not want - a rival, an old enemy, or trouble that was better left alone.
+
+5) Invoke the Code (Social +CHA)
+When you invoke the Pirate's Code to settle a dispute, negotiate terms, or assert authority over other pirates or sailors, roll+CHA.
+ WIN: Everyone accepts your ruling. You get your way and gain respect from those present.
+ HIT: They agree but choose one: someone resents your authority, someone plans to betray you later, or the Code's wording creates an unexpected obligation for you.
+ MISS: The Code is invoked against you or proves irrelevant. Someone challenges your interpretation publicly and gains leverage over you.
+
+6) Curse of the Black Pearl (Magic +WIS)
+When you are affected by a curse, encounter cursed treasure, or attempt to lift or transfer a supernatural affliction, roll+WIS.
+ WIN: Choose one: remove the curse entirely, transfer it to another target, or use its power to your advantage for this scene.
+ HIT: The curse affects you or them in an unexpected way - inconvenient but not fatal. You gain 1 Clue about its nature.
+ MISS: The curse worsens or spreads. Suffer Harm 2 and the affliction now affects someone or something else nearby that matters to you.
+

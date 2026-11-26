@@ -1,43 +1,39 @@
-[II] Musketeers | Heart: 3 | Size/Cohesion: Solid Pack / Steady Brotherhood
-Signature: Looks(Striking) Background(Military) Drive(Honour) Weapon(Martial) Armour(Light) Mobility(Ridden) Kit(Combat)
+[II] Crowds / Musketeers | Heart: 3 | Size: 3 | Morale: 3
+Population: ~40 swashbuckling brothers in matching tabards across three Paris companies
+Signature: Looks(Striking) Background(Military) Drive(Duty, Honour) Weapon(Martial) Armour(Light) Mobility(Ridden) Kit(Combat, Influence)
 
-A tight-knit cadre of swashbuckling swordsmen and named leads (such as Athos, Porthos, or Aramis) who fight, banter, and stand shoulder-to-shoulder in defence of honour, comrades, and the realm. Because they move as a noticeable, proud company rather than quiet shadows, cramped corridors, royal politics, and overconfident flourishes regularly complicate their plans.
+The Musketeers are a legendary cadre of swashbuckling martial brothers who act, fight, and sacrifice as a single heroic unit in defence of honour and the realm. Led by the brooding wisdom of Athos, the vain but loyal Porthos, and the courtly schemer Aramis, they maintain three companies across Paris that answer to both their own code and the Crown's whims. Their fault line runs between personal honour - the right to duel any slight - and duty to the King, who often demands dishonourable compromises. Conspicuous in their matching tabards and plumed hats, they fill taverns with song and streets with clashing steel; their Size makes stealth impossible but their reputation opens doors that money cannot.
 
-1) Blade and Formation (Combat +STR)
-When you press a coordinated line of steel and weight against foes in melee, roll+STR.
- WIN: You carve through their guard; inflict Harm 2 and force the enemy to yield ground or lose formation.
- HIT: You strike home, but choose 1: suffer Harm 1 in return, or leave your line overextended.
- MISS: Your thrust is turned aside; your Cohesion drops to Fractious and you suffer Harm 2.
+1) Coordinated Strike (COMBAT +STR)
+When your leads order every rapier to strike a single target at once, roll+STR.
+ WIN: The target falls under a storm of steel; deal Harm 3 and choose one: disarm them, drive them back through their own line, or wound their champion.
+ HIT: Your assault lands but costs you; deal Harm 2 and step Morale down by 1 as the press exhausts your rank-and-file.
+ MISS: The target's guard holds; they counter-thrust into your lines for Harm 2 to those nearest, and a rival lead claims credit for surviving.
 
-2) Daring Feint (Performance +DEX)
-When you stage an acrobatic stunt or sharp-tongued mockery to throw opponents off balance, roll+DEX.
- WIN: You break their rhythm; gain a Clue about their intent and open a clear lane for allies.
- HIT: The trick lands, but choose 1: suffer Harm 1 from a misstep, or draw sharp scrutiny from nearby foes.
- MISS: Your stunt falls flat; your Cohesion becomes Fractious and you suffer Harm 1.
+2) Swashbuckling Flourish (PERFORMANCE +DEX)
+When you perform a daring acrobatic feat together before an audience that matters, roll+DEX.
+ WIN: Onlookers are awestruck; gain a Clue about the situation from their reactions and step Morale up by 1 as your reputation swells.
+ HIT: The stunt works but draws unwanted eyes; gain the Clue but a court rival or guard captain takes note of your presence.
+ MISS: You embarrass yourselves publicly; step Morale down by 1 and an enemy lead mocks your display, gaining leverage over you socially.
 
-3) Brotherhood's Resolve (Recovery +CON)
-When you stand firm together through gruelling travel, bad weather, or bitter hardship without breaking ranks, roll+CON.
- WIN: You keep the cadre steady; clear Harm 1 and lock in a Steady Cohesion state.
- HIT: You endure, but choose 1: suffer Harm 1 from exhaustion, or your Size thins to a smaller pack.
- MISS: Fatigue and bad tempers fray the line; your Cohesion drops to Fractious and you suffer Harm 1.
+3) Brotherhood's Resolve (RECOVERY +CON)
+When you endure physical hardship together through shared grit rather than retreat, roll+CON.
+ WIN: You shrug off the strain; heal Harm 2 to those caught in it and step Morale up by 1 as your bond strengthens visibly.
+ HIT: You endure but at a cost; heal Harm 1 and step Size down by 1 as some brothers fall out exhausted or wounded beyond fighting.
+ MISS: The hardship breaks your spirit; take Harm 2 to the most exposed members and step Morale down by 1 as bickering erupts over who suffered most.
 
-4) Covering Fire (Stealth +INT)
-When you lay down timed pistol shots or staged diversions so a comrade or ally can move unseen, roll+INT.
- WIN: Your distraction draws every eye; your ally reaches their mark unnoticed and you gain a Clue on the defenders.
- HIT: The cover works, but choose 1: your Size thins as ammunition runs low, or nearby foes pinpoint your position.
- MISS: Your timing misfires into crossfire; you suffer Harm 2 and lose your concealed position.
+4) Queen's Favour (SOCIAL +CHA)
+When you call upon royal backing, noble contacts, or your heroic reputation for assistance from those above, roll+CHA.
+ WIN: You secure what you need immediately - an audience, escorts, supplies - and gain a Clue about court politics from the transaction.
+ HIT: You get assistance but owe a dangerous favour; a rival courtier learns of your request and begins plotting against you.
+ MISS: Your request is denied or turned into a trap; step Morale down by 1 as the Crown's indifference stings, and authorities become hostile to your presence.
 
-5) One for All (Risk +WIS)
-When you throw the cadre into harm's way to shield a comrade, ally, or innocent from immediate danger, roll+WIS.
- WIN: You turn the threat aside; the ward escapes unharmed and you gain a Clue about who orchestrated the danger.
- HIT: You hold the line, but choose 1: suffer Harm 2, or your Size thins from taking the brunt.
- MISS: The blow breaks past your guard; you suffer Harm 2 and the ward is caught in danger.
+5) One for All (RISK +WIS)
+When you sacrifice your own safety or position to protect a comrade or innocent bystander, roll+WIS.
+ WIN: Your sacrifice saves them completely; step Morale up by 1 as the bond between brothers visibly strengthens and outsiders take note.
+ HIT: You save them but at great personal cost; step Size down by 1 as those who gave themselves are left unable to continue fighting.
+ MISS: Your sacrifice is in vain; the target still suffers Harm 2 and you lose a brother to the effort (step Size down by 1).
 
-6) All for One (Social +CHA)
-When you rally wavering comrades or appeal to onlookers with your sworn code to stand with you, roll+CHA.
- WIN: Your oath rings true; your Cohesion rises to Locked-In and nearby allies gain a clear tactical opening.
- HIT: They answer your call, but choose 1: your Size swells with unruly hangers-on, or you owe a costly favour.
- MISS: Your appeal falls flat or rings hollow; your Cohesion drops to Fractious and onlookers turn hostile.
-
-
+6) All for One (NARRATIVE)
+When your leads declare that no enemy shall stand against the brothers united, you may act in unison on any single task requiring coordination - moving heavy objects, holding a position, or delivering a message - without rolling. You succeed unless the fiction demands otherwise. But if one brother falls during this unity, all feel it: step Morale down by 1 when any member takes Harm 3 or more while you stand together.
 

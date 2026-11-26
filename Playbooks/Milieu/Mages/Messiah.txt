@@ -1,0 +1,50 @@
+[III] Messiah | Heart: 3
+Caster: Level II Divine (Restoration, Blessing)
+Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(None) Armour(Light) Mobility(Foot) Kit(Influence)
+
+The Messiah walks among mortals claiming divine origin, gathering followers through preaching and miracle while enduring mockery, betrayal, and ultimately death. Their power grows not from force but from sacrifice, forgiveness, and the stubborn refusal to abandon their calling even when it costs them everything. Each act of compassion risks humiliation; each revelation of glory risks terrorising those meant to be saved.
+
+Cantrips:
+- Mending: Repair a small broken object with a touch.
+- Light: Create a steady glow from your hand or an object.
+- Purify Food and Drink: Make spoiled provisions safe to consume.
+- Guidance: Whisper advice that proves unexpectedly wise.
+- Sacred Flame: Flicker of holy fire that singes but does not burn.
+- Blessing: Speak words that calm fear in those who hear them.
+
+1) Preach Your Gospel (Social +CHA)
+When you preach to a crowd or perform a public deed meant to inspire faith, roll+CHA.
+ WIN: You convert listeners; gain followers who will act on your word and spread your message.
+ HIT: You gain some followers but draw unwanted attention from local authorities or rival factions.
+ MISS: The crowd mocks you; one person becomes an active enemy who works against your movement.
+
+2) Work a Miracle (Magic +WIS)
+When you channel divine power to heal, multiply provisions, or alter reality for others' benefit, roll+WIS.
+ WIN: The miracle succeeds fully; witnesses are moved to faith and remember it forever.
+ HIT: The miracle works but costs you - take Harm 1 or lose something precious to you.
+ MISS: The power fails visibly; doubters point out your weakness and one follower abandons you.
+
+3) Turn the Other Cheek (Thematic +CHA)
+When someone harms you and you choose forgiveness over retaliation, roll+CHA.
+ WIN: They are moved by your compassion; they join your cause or leave you in permanent peace.
+ HIT: They hesitate, conflicted - you gain an opening to act but they remain wary of you.
+ MISS: They mock your mercy and strike again with greater force, dealing Harm 2.
+
+4) Lay Down Your Life (Risk +CON)
+When you sacrifice yourself to protect others or endure suffering for their sake, roll+CON.
+ WIN: You bear the burden; those you protected are safe and gain a lasting blessing of your choosing.
+ HIT: You endure but lose something precious - a memory, possession, or you alienate someone important.
+ MISS: The sacrifice breaks you; take Harm 3 and your cause suffers a visible setback.
+
+5) The Second Coming (Narrative +WIS)
+Once per session, when you die, you may choose to return after three days in a new body resembling your old one. When you appear, roll+WIS.
+ WIN: You emerge before your followers; they rejoice and spread word of your resurrection, strengthening your movement.
+ HIT: You appear before enemies or rivals who fear you and begin plotting against your return.
+ MISS: You emerge among strangers who are confused and suspicious; your identity is openly questioned.
+
+6) The Transfiguration (Magic +INT)
+When you choose to reveal your true divine nature to someone who has witnessed both your miracles and your suffering, roll+INT.
+ WIN: They are awed by your glory; they follow your lead without question and become your most devoted champion.
+ HIT: They are shocked and frightened by your power; they obey but keep their distance from you.
+ MISS: They are horrified by what they see as blasphemy; they oppose your will and warn others against you.
+

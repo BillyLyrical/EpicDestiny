@@ -1,0 +1,39 @@
+[I] Crowds / The Skinheads | Heart: 3 | Size: 1 | Morale: 3
+Population: A dozen or so shaved heads in boots and braces, moving as one pack through the city's rougher streets.
+Signature: Looks(Imposing) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Combat)
+
+The Skinheads are a street-level white supremacist crew bound by blood oaths, steroid-fuelled bulk, and the written code of the 88 Rulebook posted in their brewery hideout. Their named leads - the scarred veteran who remembers the old days, the young hothead pushing for bigger scores, and the bookkeeper tracking debts and enemy lists - constantly jockey for control while the rank-and-file drink, train, and wait for orders. The crew's fault line runs between those who want to build something lasting and those content to burn through targets like cigarettes; even their own allies in the wider Aryan Brotherhood consider them loose cannons. They move as a pack, speak with one voice when provoked, and fracture into bickering rivals when the pressure drops or the drinks run out.
+
+1) Blood In Blood Out (Social +CHA)
+When you force a newcomer to prove loyalty by hurting someone or something they care about, roll+CHA.
+ WIN: They're yours through fear and gratitude; step Morale up by 1 as the crew bonds over shared blood.
+ HIT: They comply but resent it; mark that they'll betray you when the chance comes.
+ MISS: The newcomer fights back against your whole crew; everyone takes Harm 1 from the chaos.
+
+2) The 88 Rulebook (Narrative)
+The crew operates by written rules posted in their hideout. When someone breaks the code, name them and the whole crew turns on them - no discussion needed. Outsiders who learn the rules can use them against you too.
+
+3) Boot Party (Combat +STR)
+When your entire crew attacks a single target at once from every angle, roll+STR.
+ WIN: They're overwhelmed and broken; take what you want or leave them for dead.
+ HIT: You crush them but leave evidence - blood, prints, witnesses who saw the whole pack descend.
+ MISS: The target turns the tables using your own weight against you; two crew members fall with Harm 2 each.
+
+4) Prison Rules (Risk +CON)
+When you corner someone in a space too small for them to run or fight back, roll+CON.
+ WIN: They break completely - kneel, confess, or do whatever you demand.
+ HIT: They submit but remember; mark that they'll seek revenge when the chance comes.
+ MISS: The confined space works against you; your own crew gets tangled up and takes Harm 1 each.
+
+5) Scapegoat (Social +INT)
+When you pin the crew's crimes on an outsider or minority group, roll+INT.
+ WIN: Authorities bite; they hunt the wrong people while you slip away clean.
+ HIT: It works but leaves loose ends - someone notices the pattern and starts digging.
+ MISS: The truth comes out publicly; step Morale down by 1 as shame spreads through the crew.
+
+6) Swan Song (Combat +CON)
+When the crew fights knowing they'll probably die, roll+CON.
+ WIN: You go down swinging hard; take someone important with you into the grave.
+ HIT: You take a few with you but most of the crew falls; step Size down by 1.
+ MISS: You break completely before landing a real blow; the enemy walks away untouched while your crew routs.
+

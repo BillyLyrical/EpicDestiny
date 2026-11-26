@@ -1,0 +1,39 @@
+[II] Fairy / Seeli | Heart: 2
+Caster: Level II: Primal (Flora), Illusion (Glamour)
+Signature: Looks(Striking) Background(Outsider) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Seelie are ancient, luminous beings who guard the boundary between our world and the Otherworld. They appear beautiful and generous, bestowing gifts and weaving enchantments, but their kindness carries an eternal melancholy - every boon binds its recipient to Fey whims, every illusion echoes with longing for a realm mortals cannot truly enter.
+
+1) Glamour of the Ever-Living (Social +CHA)
+When you weave an illusion to enchant or deceive someone, roll+CHA.
+ WIN: The illusion holds perfectly under scrutiny; they believe it completely and act on it without doubt.
+ HIT: They believe it but notice a faint wrongness - a melancholy echo that makes them uneasy yet unable to dismiss what they see.
+ MISS: The glamour twists back, revealing one of your own secrets to them instead while exposing the illusion as false.
+
+2) Blessing of the Green (Magic +WIS)
+When you bestow a gift or boon upon a mortal, roll+WIS and choose:
+ WIN: They gain what they need most right now; it works flawlessly for one week before fading naturally.
+ HIT: The gift arrives but binds them to your whims - they must favour you once within the month or suffer Harm 1.
+ MISS: The gift becomes a curse; they receive exactly what they asked for in the worst possible way, turning against you.
+
+3) Dance of the Twilight Court (Performance)
+You may always dance to charm or beguile those who watch. Your movements carry genuine magic that stirs desire and softens resistance. However, while dancing you cannot defend yourself effectively - any attack against you during your performance deals Harm 2 instead of its normal amount. The enchantment lasts as long as you keep moving; when you stop, the spell breaks abruptly.
+
+4) Veil of the Sidhe (Exploration +INT)
+When you step between the mortal world and the Otherworld, roll+INT.
+ WIN: You cross seamlessly, leaving no trace behind and arriving exactly where intended in the Otherworld.
+ HIT: You arrive but something follows - a fragment of the mortal realm clings to you, or an Otherworld creature notices your passage.
+ MISS: The boundary tears; chaos spills forth as both worlds bleed together at that spot for one hour, confusing all present.
+
+5) Oath of the Evergreen (Narrative +CON)
+When you swear a binding oath with a mortal or Fey being, roll+CON.
+ WIN: The oath seals with ancient magic; its terms become unbreakable law between you both, witnessed by the Otherworld itself.
+ HIT: The oath holds but its conditions prove harsh or open to interpretation - one party will find themselves bound in unexpected ways.
+ MISS: The oath backfires on you specifically; its magic turns against your interests while remaining binding on the other party.
+
+6) Thorned Embrace (Combat +WIS)
+When you command natural growths to protect yourself or ensnare an enemy, roll+WIS.
+ WIN: Thorns and vines obey perfectly, creating a barrier that blocks all passage or trapping your target securely for one round.
+ HIT: The growths comply but act erratically - they harm allies as well as enemies, dealing Harm 1 to anyone caught in their reach.
+ MISS: The natural world rebels; the thorns and vines seize you instead of your intended target, pinning you down until freed.
+

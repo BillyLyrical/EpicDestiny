@@ -1,0 +1,86 @@
+# The Elric Grimoire
+
+A slim volume bound in black sharkskin, its pages brittle as old bone. Within lie the invocation formulae, drug recipes, and pact-terms passed down through the sorcerer-emperors of Melniboné. Magic here is never free: it demands silver tokens dropped into the deep, blood pledges to chaos queens, or the slow erosion of one's own vitality. The elemental lords Straasha, Groomsheet, and Kakatal answer only when properly bribed; the Dead Gods' hounds hunger for living flesh; and the actor-demons will warp any who mispronounce their names. To wield these arts is to trade with forces older than humanity itself - and they always collect what is owed.
+
+## Cantrips
+- Flick a coin so it spins forever on its edge, never falling.
+- Make your shadow detach and creep ahead of you by a few paces.
+- Whisper into a flame until it speaks back in a child's voice.
+- Cause all mirrors in the room to show yesterday's reflections.
+- Bind a wound shut with a thread of silver light from your fingertip.
+- Make an enemy's weapon feel suddenly heavy and cold in their grip.
+
+## Spells
+
+1) Call of Straasha (I, Elemental/Exploration, WIS)
+When you whisper the ancient pact-words of Melniboné over open water to invoke the Lord of the Water Elementals:
+ WIN: Calm waters become swift currents, or rough seas smooth out completely. Water-dwelling beasts will not attack your vessel for the scene.
+ HIT: Straasha hears your call, but choose 1: the water elemental demands a shiny silver token dropped into the deep, the altered current leaves your vessel slightly off-course, or the spell drains your physical stamina (-1 forward to endurance).
+ MISS: You offend the Lord of the Waves. A sudden violent swell capsizes your craft or knocks you overboard for 1 harm. Mark XP.
+
+2) Sight of the Sorcerer-Emperor (I, Divination/Exploration, INT)
+When you swallow powdered dream-straw and gaze into a flame to project your vision across distance:
+ WIN: You peer into distant lands or hidden rooms. Ask the GM two of the following questions; they will answer truthfully: What defenses protect the inner sanctum? Where is the artifact or captive held? What dark power does my enemy command?
+ HIT: Ask one question, but the drug leaves your limbs heavy and sluggish - take -1 forward to agility checks.
+ MISS: Your vision is intercepted by a rival sorcerer, who sends a searing mental jolt back through the flame for 1 harm. Mark XP.
+
+3) Ward of the Law-Singers (I, Abjuration/Defense, WIS)
+When you trace the harsh, geometric lines of the Cosmic Law upon a door or shield:
+ WIN: Demons, chaos-beasts, and warped sorcery cannot cross the threshold or affect the bound object for the duration of the scene.
+ HIT: The ward holds, but choose 1: the cold geometry burns to the touch (-1 forward to DEX), the ward shatters after absorbing one massive chaotic blow, or it glows blindingly white (ruining stealth).
+ MISS: The rigid forces of Law reject your imperfect caster's heart, rendering the ward useless and numbing your hands. Mark XP.
+
+4) Elixir of the Bone-Tower (I, Restoration/Recovery, CON)
+When you drink a crimson drug brewed from rare herbs of Imrryr to sustain a frail or broken body:
+ WIN: You ignore all harm, exhaustion, and physical debuffs for the remainder of the scene, gaining +1 forward to all physical moves.
+ HIT: The potion sustains you, but choose 1: when the scene ends you crash severely (take 2 harm from sudden fatigue), you become instantly dependent on the drug to function, or your senses become uncomfortably heightened (-1 to perception against bright light/noise).
+ MISS: The potion turns to poison in your veins, causing violent spasms and dealing 2 harm directly. Mark XP.
+
+5) Breath of Groomsheet (I, Transmutation/Stealth, DEX)
+When you invoke the Lord of the Air Elementals to shroud your squad in gale-borne invisibility:
+ WIN: Howling winds swirl around your party, muffling all sound and blurring your forms so you pass entirely unnoticed by physical sentries.
+ HIT: The wind covers you, but choose 1: the fierce gale scatters light gear or loose papers from your pack, your party cannot hear each other speak, or the winds die down abruptly if you stop moving.
+ MISS: Groomsheet's winds turn wild and hostile, hurling your companions against walls or rocks for 1 harm each. Mark XP.
+
+6) Hounds of Dharzi (I, Summoning/Combat, CHA)
+When you blow an ivory hunting horn to summon the terrifying, mutated beasts of the Dead Gods:
+ WIN: A pack of monstrous hound-beasts erupts from the shadows, tearing into foes for 2 harm and pinning key targets to the ground.
+ HIT: The hounds answer, but choose 1: they demand living flesh to feed upon before departing, they do not distinguish friend from foe if an ally bleeds, or they dissolve back into mist after two turns.
+ MISS: The mutated hounds turn their savage hunger upon the horn-blower, attacking your party immediately. Mark XP.
+
+7) Flame-Tongue of Kakatal (II, Evocation/Combat, INT)
+When you invoke the Fire Lord of the Underworld to unleash living elemental flame across a battlefield:
+ WIN: Searing, sentient crimson fire erupts in a wide swath, dealing 2 harm to a group of foes and melting iron shields or stone barriers.
+ HIT: The fire strikes, but choose 1: the flames spread out of control into surrounding structures, the intense heat deals 1 harm to you, or the Fire Lord demands a scorched sacrifice after the battle.
+ MISS: Kakatal's fire turns inward, consuming your own robes or hands for 2 harm. Mark XP.
+
+8) Mask of the Actor-Demons (II, Glamour/Stealth, CHA)
+When you whisper the true name of a chaotic shapeshifter to steal another mortal's identity for an infiltration:
+ WIN: Your body, voice, and attire completely transform into an exact physical duplicate of a target you have observed, lasting for the entire scene.
+ HIT: The disguise takes hold, but choose 1: key memories of the target do not transfer (risking exposure under questioning), taking damage causes the illusion to flicker, or the demon's voice occasionally bleeds through your speech.
+ MISS: The actor-demon warps your feature into a hideous, distorted caricature, leaving you unrecognizable and horrified (-1 to all moves). Mark XP.
+
+9) Command of Xiombarg (II, Pact/Risk, CHA)
+When you offer a blood pledge to the Queen of the Swords to empower a martial strike against an elite guard:
+ WIN: Your weapon erupts with chaotic energy. Your next strike deals 3 harm, ignores all armor, and cleaves through non-magical defenses effortlessly.
+ HIT: The strike succeeds, but choose 1: Xiombarg claims a permanent piece of your luck (-1 to your next major fate check), your weapon shatters from the raw power, or you take 1 harm from feedback.
+ MISS: The Chaos Queen finds your offering paltry. Your strike misses entirely and your weapon is warped into useless slag. Mark XP.
+
+10) Song of the Dead Gods (II, Curse/Narrative, WIS)
+When you sing the mournful, despairing dirge of the fallen pre-human lords to break an enemy army's morale:
+ WIN: Despair and existential horror overtake an entire regiment or garrison. Soldiers drop their arms, guards weep uncontrollably, and leaders lose all will to fight (-2 ongoing to faction actions in the area).
+ HIT: The dirge takes hold, but choose 1: your own companions suffer deep melancholy (-1 forward to morale), the song draws ancient undead from surrounding graves, or your voice is lost for days.
+ MISS: The song breaks your own mind with grief. Take 2 harm and suffer a severe mental debuff. Mark XP.
+
+11) Pact of Arioch (III, Pact/Narrative, CHA)
+When you cry out 'Blood and Souls for my Lord Arioch!' to summon the Duke of Hell in aid of a siege or domain crisis:
+ WIN: Arioch personally intervenes - granting you vast sorcerous power, slaying an elite adversary instantly, or tearing down an impregnable fortress.
+ HIT: Arioch grants your wish, but choose 1: he demands the soul of a loved one or key ally in exchange, your physical form becomes permanently tainted by chaos mutation, or you are forced into a dangerous immediate quest for the Lords of Chaos.
+ MISS: Arioch takes amusement in your desperation. He drains your life energy, dealing 3 harm and leaving you helpless. Mark XP.
+
+12) Rending of Stormbringer (III, Void/Narrative, STR)
+When you draw the black runesword to feast upon the souls of an entire enemy force or stronghold:
+ WIN: You slay a titan, god, or entire regiment in a single sweeping scene. You gain endless temporary vitality, but the blade reshapes the outcome of the campaign map completely.
+ HIT: The black blade feasts, but choose 1: the sword slays a beloved companion in the chaos, the blade grows temporarily uncontrollable in your grip, or the cosmic Balance is shattered (bringing about an apocalyptic era).
+ MISS: The daemon blade turns in your hand. Stormbringer drinks your own soul, ending your mortal existence instantly. Mark XP.
+

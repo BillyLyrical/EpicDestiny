@@ -1,0 +1,84 @@
+# The Fate Grimoire
+
+This grimoire treats reality as an intricate tapestry woven from countless threads of probability, each strand representing a possible outcome waiting to be drawn taut or severed entirely. Its practitioners learn to read the subtle signs that foreshadow events and nudge outcomes through careful intervention in the fabric of chance. The magic operates on a principle of transactional balance - every thread pulled tightens another somewhere else, and fortune borrowed must eventually be repaid with interest. Notable among its users are the Oracle Guilds who maintain prophecy archives across major trade cities, and the enigmatic Threadwrights who operate in shadow to alter the fates of kings and merchants alike. The atmosphere surrounding this tradition is one of solemn inevitability mixed with quiet hope; practitioners understand that while they cannot create new threads, they can guide existing ones toward more favourable configurations, always mindful that the loom itself watches and remembers every alteration made.
+
+Cantrips
+- Flick a coin; it hovers briefly before landing, showing you luck's current tilt.
+- Sense which of two immediate paths carries slightly better fortune for today.
+- Cause a dropped item to land softly as if caught by an unseen hand.
+- Make two strangers accidentally meet at precisely the moment fate intends.
+- Read minor future events in scattered cards with brief but genuine accuracy.
+- Nudge a stuck mechanism to function smoothly, as if destiny greased its gears.
+
+1) Omen of the Loom (I, Fate/Exploration, WIS)
+When you read the subtle signs in your immediate surroundings to divine imminent danger:
+ WIN: You gain clear foresight of the hazard ahead, granting you and nearby companions safe passage or the element of surprise.
+ HIT: You sense the coming threat, but choose 1: the vision is cryptic, giving you only seconds to react, you mistake the exact direction of the danger, or a minor omen distracts you from the real peril.
+ MISS: You misread the signs completely, stepping directly into a trap or ambush. Mark XP.
+
+2) Thread of Favour (I, Fate/Risk, CHA)
+When you invoke luck to nudge a coin toss, game of chance, or split-second gamble before you:
+ WIN: The result lands overwhelmingly in your favour, bending probability visibly toward success.
+ HIT: You win the gamble, but choose 1: an onlooker suspects you cheated, your good fortune costs you a minor personal item, or the favourable outcome attracts unwanted attention from nearby rivals.
+ MISS: Fate snaps back violently, causing an embarrassing failure in full view of everyone present. Mark XP.
+
+3) Inevitable Deflection (I, Fate/Combat, DEX)
+When you step aside just as an attack would land, relying on destiny rather than reflexes:
+ WIN: You avoid the strike entirely, causing the attacker to overextend and expose a flaw in their defence.
+ HIT: You dodge the strike, but choose 1: the attack hits your weapon or gear instead, damaging it, you lose your footing and fall prone, or debris from the near-miss scrapes your skin.
+ MISS: You step directly into the path of the blow, suffering heavy harm. Mark XP.
+
+4) Auspicious Greeting (I, Fate/Social, CHA)
+When you introduce yourself to a stranger, claiming your meeting was foreordained by fate itself:
+ WIN: The target feels an undeniable sense of kinship and treats you as a trusted acquaintance from the start.
+ HIT: The target is willing to talk, but choose 1: they believe you owe them a debt from a past life, they expect a significant favour in return, or their hospitality comes with subtle strings attached.
+ MISS: The target views your claim as a sinister omen and becomes deeply hostile toward you. Mark XP.
+
+5) Borrowed Moment (I, Fate/Recovery, CON)
+When you draw a thread from a future where you were healthy to mend your current body:
+ WIN: You clear 2 harm or a severe physical condition instantly, feeling renewed vitality surge through you.
+ HIT: You heal the harm, but choose 1: the injury returns double fold when the scene ends, you take on a ghostly, unnatural appearance for the day, or your hands tremble with borrowed fatigue thereafter.
+ MISS: You accidentally pull from a far worse future, suffering 2 additional harm immediately as the wound worsens. Mark XP.
+
+6) Tangled Lines (I, Fate/Stealth, DEX)
+When you alter the threads of probability to slip past a guarded checkpoint or search party nearby:
+ WIN: A series of improbable coincidences distracts all guards, allowing you to walk past unnoticed and continue on your way.
+ HIT: You slip past, but choose 1: you drop an item that leaves a clear clue to your identity, an ally gets separated from the group in the confusion, or the distraction draws attention to another part of the area.
+ MISS: The coincidences line up against you, bringing every guard in the immediate vicinity straight to your position. Mark XP.
+
+7) Inevitable Strike (II, Fate/Combat, STR)
+When you strike with a weapon during combat, knowing the blow was fated to land since the dawn of time:
+ WIN: Your attack hits a critical vulnerability in the enemy formation or key combatant, dealing maximum harm and ignoring all armour or magical shields protecting them.
+ HIT: The strike lands true, but choose 1: the force shatters your weapon, you take 1 strain as fate demands balance, or the impact sends shockwaves that stagger nearby allies as well.
+ MISS: The thread snaps; your attack misses completely and leaves you disarmed amid the chaos of battle. Mark XP.
+
+8) Weaver's Insight (II, Fate/Narrative, WIS)
+When you gaze upon a key figure during a confrontation to perceive their ultimate narrative destiny:
+ WIN: You learn their true tragic flaw, inevitable doom, or the single condition required to defeat or redeem them, gaining decisive strategic advantage for the engagement.
+ HIT: You learn a fragment of their fate, but choose 1: learning it binds your own destiny to theirs temporarily, the revelation inflicts 1 mental strain on you, or the insight comes too late to fully exploit in this skirmish.
+ MISS: You perceive a false future crafted by a cruel twist of fate, acting on misdirection that worsens your tactical position. Mark XP.
+
+9) Sever the Strand (II, Fate/Magic, INT)
+When you strike at the unseen magical thread linking an enemy spellcaster or war machine to their source of power during battle:
+ WIN: The target's magical shields, active spells, or divine blessings are permanently severed for the duration of the engagement, leaving them vulnerable.
+ HIT: The connection breaks, but choose 1: the severed energy releases a violent shockwave hitting allies and foes alike, your own magic is muted for the rest of the scene, or the target's power surges briefly before fading entirely.
+ MISS: The target's thread lashes out, binding your own magical power to their control temporarily as they draw strength from you. Mark XP.
+
+10) Turn of the Wheel (II, Fate/Risk, CHA)
+When you force a dramatic reversal of fortune during a losing skirmish or desperate battlefield situation:
+ WIN: A major tactical advantage suddenly presents itself - enemy weapons fail, unexpected allies arrive, or the terrain collapses in your favour - shifting momentum decisively.
+ HIT: Fortune shifts to help you, but choose 1: the sudden turn causes collateral damage to the area around you, an ally pays a heavy personal cost for the reversal, or the advantage proves fleeting as new threats emerge immediately.
+ MISS: The wheel turns against you instead, plunging your party into an even more desperate predicament with fewer options remaining. Mark XP.
+
+11) Pronounce Prophecy (III, Fate/Narrative, WIS)
+When you speak a formal, binding prophecy concerning your domain or a rival faction's stronghold during a major confrontation:
+ WIN: The prophecy weaves into the tapestry of reality; events across the region align over time to ensure it comes to pass within that domain.
+ HIT: The prophecy binds regional fate, but choose 1: a dark, unforeseen twist enters the prediction affecting innocent parties, a rival seer learns how to subvert your words through counter-rituals, or fulfilling the prophecy requires sacrifices from your own people.
+ MISS: The prophecy backfires, dooming you and your companions to suffer the tragic fate you tried to speak into being across the domain. Mark XP.
+
+12) Reweave the Tapestry (III, Fate/Magic, WIS)
+When you perform an epic ritual during a siege or major set-piece to erase or rewrite a foundational event in your domain's history:
+ WIN: The regional timeline permanently shifts; the chosen historical event never occurred within this domain, reshaping local power structures and alliances to match the new reality.
+ HIT: History rewrites itself locally, but choose 1: temporal paradoxes tear through the domain, spawning strange anomalies and creatures from other times, all memory of your original identity is erased from the region's populace, or the altered history creates new enemies where old ones once stood loyal.
+ MISS: The threads of time collapse around you within the domain, trapping you in a timeless void while local reality shatters into fragmented possibilities. Mark XP.
+

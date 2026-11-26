@@ -1,12 +1,12 @@
 [I] Beatrice | Heart: 2
-Signature: Looks(Polished) Background(Ellite) Drive(Devotion) Weapon(None) Armour(None) Mobility(Foot) Kit(Influence)
+Signature: Looks(Polished) Background(Elite) Drive(Devotion) Weapon(None) Armour(None) Mobility(Foot) Kit(Influence)
 
-Beatrice is the strong-willed Innamorata who refuses to wait passively for love to find her. Educated, articulate, and fiercely independent, she navigates romantic entanglements with equal parts passion and pragmatism. She demands a partner worthy of her intellect and will not sacrifice her autonomy for romance's sake. Where others see obstacles - disapproving parents, rival suitors, social convention - Beatrice sees puzzles to solve through wit, boldness, and strategic cunning. Her grand romantic ideals constantly collide with petty social realities, producing both comedy and genuine heartache as she strives to be truly understood rather than merely adored.
+Beatrice is the strong-willed Innamorata who refuses to wait passively for love to find her. Educated, articulate, and fiercely independent, she navigates romantic entanglements with equal parts passion and pragmatism. She demands a partner worthy of her intellect and will not sacrifice her autonomy for romance's sake. Where others see obstacles - disapproving parents, rival suitors, social convention - Beatrice sees puzzles to solve through wit, boldness, and strategic cunning..
 
 1) The Witty Retort (PERFORMANCE +INT)
-When you use sharp wit or clever argument to win admiration, deflect criticism, or turn a social situation in your favour, roll+INT.
- WIN: Your words land perfectly. You gain the upper hand and one person present is genuinely impressed by your intellect.
- HIT: You make your point but at a cost - choose: you wound someone's pride unnecessarily, or your cleverness reveals too much about yourself.
+When you spar verbally in a romantic or social contest of wits, using sharp repartee to prove your intellectual worthiness, roll+INT.
+ WIN: Your words land perfectly. One person present is genuinely impressed and yields the conversational floor to you.
+ HIT: You make your point but choose: you wound someone's pride unnecessarily, or your cleverness reveals too much about yourself.
  MISS: Your wit backfires into something awkward or cruel; someone takes genuine offence and withdraws their goodwill from you.
 
 2) Defy Convention (THEMATIC +CHA)
@@ -27,11 +27,8 @@ When you confront your lover about their actions, testing whether they are worth
  HIT: The confrontation stirs something in them - choose: they become defensive but engaged, or they admit fault but demand you examine yourself too.
  MISS: Your challenge wounds rather than tests; they withdraw emotionally or respond with bitterness that poisons the relationship.
 
-5) Read the Heart (EXPLORATION +WIS)
-When you engage someone in deep conversation to discern their true intentions and character beneath appearances, roll+WIS.
- WIN: You perceive their genuine nature clearly. Gain a Clue about what they truly want or fear most in this matter.
- HIT: You glimpse something real but incomplete - choose: you learn their desire but not their fears, or their fears but not their desires.
- MISS: Your probing seems intrusive; they conceal themselves more carefully and you misread them entirely on the key point.
+5) Read the Heart (EXPLORATION)
+When you engage someone in intimate conversation about their desires and fears, you may ask one pointed question. They must answer honestly, though they may choose which truth to reveal if multiple apply. You gain a Clue about what they truly want or fear most in this matter.
 
 6) Orchestrate the Encounter (NARRATIVE +INT)
 When you scheme to bring people together or apart for romantic purposes, manipulating circumstances behind the scenes, roll+INT.

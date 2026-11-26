@@ -1,0 +1,38 @@
+[I] Creepy Nerd | Heart: 1
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity, Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical)
+
+The Creepy Nerd sees patterns where others see chaos. Brilliant but socially inept, they analyse everything with unsettling intensity and explain their insights in ways that both illuminate and alienate. Their solutions work - but never without a cost, and never without making everyone around them slightly uncomfortable. They pursue understanding above all else, even when it drives people away.
+
+1) Obsessive Focus (Risk +INT)
+When you spend hours analysing a problem or situation, roll+INT.
+ WIN: You gain deep insight into the core issue, uncover a hidden flaw or weakness, and devise a clever workaround - all without drawing unwanted attention.
+ HIT: Choose two of the above benefits.
+ MISS: You gain only one benefit, but your obsessive focus reveals something unsettling about yourself that others notice.
+
+2) Socially Awkward Brilliance (Social +CHA)
+When you attempt to explain a complex idea to someone, roll+CHA.
+ WIN: They understand perfectly and are impressed by your intellect; they trust your judgement on the matter.
+ HIT: They grasp part of it but find you condescending or unsettling; they'll follow your advice but watch you warily.
+ MISS: They misinterpret your explanation entirely, leading to confusion or conflict between them and you.
+
+3) Creepy Charisma (Social +WIS)
+When you use your unsettling demeanour to manipulate or intimidate someone, roll+WIS.
+ WIN: They are unnerved and do what you ask immediately; however, they will actively avoid you in the future.
+ HIT: They comply but demand something specific in return, or begin spreading rumours about your strange behaviour.
+ MISS: They see through your act completely and turn the tables on you, exposing your manipulation to others.
+
+4) Master of Efficiency (Risk +DEX)
+When you devise a plan to optimise a task or process, roll+DEX.
+ WIN: The task completes in half the expected time with no complications; everything runs smoothly.
+ HIT: It finishes faster than planned, but you must sacrifice quality or expend extra resources to make it work.
+ MISS: Your over-optimisation creates a critical failure or unintended consequence that worsens the original problem.
+
+5) Unsettling Predictions (Exploration +INT)
+When you make a bold prediction about the future, roll+INT.
+ WIN: Your prediction proves accurate and provides everyone present with a clear tactical advantage.
+ HIT: It's partially true but comes with an unexpected twist; those who trusted it must adapt quickly.
+ MISS: It's wildly wrong, and you mislead everyone who believed you - they now distrust your judgement entirely.
+
+6) Tech Savant (Crafting)
+When you tinker with technology or machinery, you can always make it work - but at a cost. Choose one: it becomes unstable and may fail later; it consumes more resources than expected; or it works only in one specific way that limits future use.
+

@@ -1,0 +1,50 @@
+[III] Sorcerer King | Heart: 4
+Caster: Level III: Arcane (Evocation), Eldritch (Curse)
+Signature: Looks(Imposing) Background(Elite) Drive(Ambition) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Esoteric)
+
+You are an ancient sorcerer who has ruled your city-state for centuries, drawing power from the land itself and paying the price in its gradual decay. Your spellbook contains knowledge older than nations, and your body - though mortal in origin - has been sustained by magic so potent that death has become a mere inconvenience. You command armies, spies, and temples, yet you know that true power lies not in subjects but in secrets: the forbidden arts that let you transform into a colossal dragon, defy mortality itself, and bend lesser minds to your will. Your dominion is absolute, but it rests on a foundation of stolen life force, and one day the land may rise up against its master.
+
+Cantrips:
+- Withering Touch: Your target ages visibly and suffers Harm 1.
+- Ashen Breath: You exhale magical ash that blinds or chokes nearby foes.
+- Stone Skin: Your skin hardens like rock, granting Light Armour until the scene ends.
+- Mind Snare: A creature must roll+WIS or be charmed by you for a moment.
+- Ley Line Sight: You perceive magical currents and hidden enchantments in the area.
+- Puppet String: An object or small creature moves as if pulled by invisible strings.
+
+1) Defile and Cast (Magic +INT)
+When you cast a spell by draining the life force from the land around you, roll+INT.
+ WIN: Your spell takes effect and choose two: it deals Harm 2 to all targets; it affects an additional target or area; you need no material component; it draws no unwanted attention. The land wilts visibly.
+ HIT: Choose one of those effects. The GM describes how the defiling magic warps something nearby - a building cracks, crops wither, or someone nearby ages.
+ MISS: Your spell misfires or is weaker than intended. Something vital to you or your domain is damaged by the backlash - choose: Harm 1 to yourself; a key resource is depleted; an enemy gains leverage against you.
+
+2) Command Your Domain (Social +CHA)
+When you summon the full weight of your city-state's power behind a demand, roll+CHA.
+ WIN: They do what you ask and fear your authority. You gain a Clue about their plans or weaknesses.
+ HIT: They comply but demand something in return or begin plotting against you. The GM tells you what they want or how they'll betray you.
+ MISS: They defy you openly. Your authority is challenged publicly, and the GM introduces a rival faction or rebel leader who exploits this moment of weakness.
+
+3) Assume Dragon Form (Risk +CON)
+When you transform into your colossal dragon shape to crush opposition, roll+CON.
+ WIN: You become a fearsome dragon with Superior Armour and deal Harm 3 in your attacks for the scene. Your presence alone makes lesser beings flee or submit.
+ HIT: You transform but suffer Harm 1 from the strain, or you lose control momentarily and damage something you meant to preserve. Choose which.
+ MISS: The transformation goes wrong. You're stuck partially transformed, deal Harm 2 to yourself, or your dragon form triggers a disaster that endangers your domain.
+
+4) Defy Death (Recovery +CON)
+When you suffer Harm that would kill you, roll+CON.
+ WIN: Your ancient body knits itself together. You survive with no lasting damage and feel renewed vitality.
+ HIT: You survive but pay a price - choose: a permanent physical flaw; loss of one spell or ability; your domain suffers a calamity (famine, plague, or invasion).
+ MISS: Death claims you at last. But your legacy endures - the GM describes how your death reshapes the political landscape and what curse or monument you leave behind.
+
+5) Unearth Forbidden Knowledge (Exploration +INT)
+When you delve into secrets that others have forgotten or fear to know, roll+INT.
+ WIN: The GM tells you something interesting and useful about the subject - a weakness, a hidden path, or a powerful truth you can exploit.
+ HIT: You learn something fascinating but not directly what you sought. However, it suggests another approach or reveals an unexpected connection.
+ MISS: The knowledge overwhelms or misleads you. You gain a false Clue, attract the attention of something ancient and hostile, or suffer Harm 1 from psychic strain.
+
+6) Ensnare with Magic (Social +WIS)
+When you enchant, corrupt, or dominate someone through your sorcery, roll+WIS.
+ WIN: They become bound to your will for a time. You can command them as a pawn in your schemes.
+ HIT: They're influenced but retain some autonomy - they'll follow your lead unless it conflicts with their deepest desire, which the GM reveals to you.
+ MISS: Your magic backfires on them or you. They become immune to your charms, turn your own enchantment against you, or attract a rival sorcerer's attention.
+

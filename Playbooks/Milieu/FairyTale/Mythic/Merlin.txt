@@ -1,0 +1,47 @@
+[II] FairyTale / Merlin | Heart: 2
+Caster: Level II: Illusion (Glamour, Divination), Arcane (Abjuration)
+Signature: Looks(Unassuming) Background(Elite) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric, Subterfuge)
+
+The young sorcerer-in-training who serves as Prince Arthur's attendant and secret protector. With a mix of magic, trickery, and foresight, Merlin navigates the treacherous court of Camelot, shaping Arthur's destiny while hiding his true power behind a mask of harmless servitude. His moves revolve around subtle influence, clever manipulation, and the occasional flash of dark, occult magic that hints at forces beyond mortal comprehension.
+
+Cantrips:
+- Make an object appear slightly different in colour or size
+- cause a brief flicker of light or shadow
+- muffle sound in a small area for a moment
+- make something taste or smell different
+- cause a minor object to float briefly;
+- create the illusion of a distant sound
+
+1) Omen Reader (Magic +INT)
+When you read signs, omens, or cast lots to foresee an outcome, roll+INT.
+ WIN: You see a clear vision of what's to come and how to influence it. The GM tells you the most likely outcome and one way to change it.
+ HIT: You glimpse a possible future but it's fragmented. Choose one: the vision reveals a danger you didn't anticipate; the future is mutable and your actions could change it; the vision comes with a cryptic warning that may be misinterpreted.
+ MISS: The omen shows you a lie. Acting on it will lead you astray, and something ancient notices your attempt to peer beyond its veil.
+
+2) Servant's Mask (Social +CHA)
+When someone scrutinises your actions or you must reveal power while maintaining your servant facade, roll+CHA.
+ WIN: Your cover holds perfectly; they see only what you intend - a harmless servant doing menial work.
+ HIT: They're satisfied but remain watchful. Choose one: they report their suspicion to someone in authority; you must perform an additional trivial task to maintain the illusion; your power is slightly diminished while under observation.
+ MISS: Your mask slips. They glimpse something beyond mere servitude - a flash of magic, knowledge, or intent that marks you as dangerous. Someone will investigate.
+
+3) Twist the Thread (Social +INT)
+When you manipulate events or people through subtle nudges, carefully timed words, or arranged coincidences to steer them toward your desired outcome, roll+INT.
+ WIN: They act exactly as you intended, believing it their own idea. You gain leverage over the situation that persists until resolved.
+ HIT: Your manipulation works but with a cost. Choose one: they realise they've been played and resent you; your meddling draws unwanted attention from someone powerful; the outcome isn't quite what you hoped for - something important is missing or wrong.
+ MISS: Your scheme backfires. The situation spirals in an unexpected direction, and those you manipulated turn their suspicion toward you as the instigator.
+
+4) Eavesdrop on Fate (Stealth +DEX)
+When you listen in on conversations, intercept messages, or gather secrets while remaining unnoticed, roll+DEX.
+ WIN: You learn something valuable - a secret, plan, or piece of information that could change everything - and remain completely undetected.
+ HIT: You hear something useful but at a cost. Choose one: you're seen or overheard by someone dangerous; the information is incomplete or deliberately misleading; you learn something about yourself or your allies that you wish you hadn't heard.
+ MISS: You're caught in the act. Your reputation takes a hit, and those who discovered you now take precautions against further eavesdropping.
+
+5) Dark Bargain (Risk +WIS)
+When standard magic won't suffice and you must tap into forbidden or dangerous power to achieve your goal, state what you need accomplished and choose one cost: the magic leaves a physical mark on you that cannot be hidden; it affects someone you care about in an unpredictable way; it draws the attention of something ancient and malevolent that will seek you out later. The GM describes how the forbidden power manifests and accomplishes your goal, but also honours the cost you chose.
+
+6) Guide the King (Narrative +CHA)
+When you guide or protect Arthur in a moment of crisis, using your knowledge of his character and destiny to help him rise to the occasion, roll+CHA.
+ WIN: Arthur acts with wisdom and courage beyond his years. His destiny is strengthened, and he gains confidence that will serve him well. You gain ongoing influence over his decisions while supporting him.
+ HIT: Arthur succeeds but at a cost. Choose one: he's left scarred or changed by the experience; your involvement is noticed, putting your secret at risk; the victory comes with a hidden consequence that will surface later.
+ MISS: Arthur falters under pressure. His faith in you - and perhaps in himself - is shaken, making future guidance more difficult.
+

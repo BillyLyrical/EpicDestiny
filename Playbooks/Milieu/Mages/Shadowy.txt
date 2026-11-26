@@ -1,0 +1,42 @@
+[II] Shadowy | Heart: 3
+Caster: Level II: Domain (Necromancy, Evocation)
+Signature: Looks(Striking) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A creature of shadow and hunger, you move between worlds - the living, the dead, and the feral beasts that roam the margins. You feed on life force to sustain yourself, drawing vitality from those around you while whispering secrets learned from graveside spirits. Your plans are patient traps laid over months; your fires consume what others cannot see coming. Always hungry, always plotting, you are both predator and parasite - grand in ambition yet dependent on the warmth of other lives.
+
+1) Command the Feral (Social +CHA)
+When you try to tame or befriend a wild or hostile creature through your predatory presence, roll+CHA.
+ WIN: You gain its trust and loyalty; it obeys your commands.
+ HIT: It respects you but choose one: it demands something from you, has a hidden agenda, or will only obey temporarily.
+ MISS: You anger or frighten it; it attacks you for Harm 2 or flees.
+
+2) Ignite the World (Magic +INT)
+When you set something ablaze with magic or explosives, roll+INT.
+ WIN: You create a blazing inferno that does exactly what you want.
+ HIT: The fire spreads but choose one: it attracts unwanted attention, damages something you care about, or burns back at you for Harm 1.
+ MISS: You fail to ignite anything or burn yourself or an ally for Harm 2.
+
+3) Speak with the Dead (Magic +WIS)
+When you communicate with spirits of the dead, roll+WIS.
+ WIN: You get a clear and helpful message from the spirit.
+ HIT: You get a vague or cryptic message but choose one: it asks something in return, disturbs the afterlife balance, or draws other spirits' attention.
+ MISS: No response or a hostile one; the spirit attacks your mind for Harm 1.
+
+4) Lay Your Trap (Thematic +INT)
+When you devise a clever plan or ambush strategy, roll+INT.
+ WIN: Your plan works flawlessly and you gain an advantage.
+ HIT: It works but choose one: unexpected complication, someone betrays you, or you must make a hard choice.
+ MISS: Your plan backfires; the opposition gains the upper hand.
+
+5) Melt into Darkness (Stealth +DEX)
+When you move stealthily in darkness or among crowds, roll+DEX.
+ WIN: You are unseen and unheard by anyone.
+ HIT: Most do not notice but choose one: someone spots you, follows you, or you leave a trace behind.
+ MISS: Someone catches you; they can act against you immediately.
+
+6) Devour the Living (Risk +CON)
+When you consume the life force of a living being, roll+CON.
+ WIN: You drain its vitality and heal yourself, recovering up to Harm 3.
+ HIT: You recover Harm 1 but choose one: it resists and harms you for Harm 1, screams alerting others, or curses you with its dying breath.
+ MISS: You fail to drain anything; the victim strikes back for Harm 2.
+

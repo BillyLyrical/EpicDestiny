@@ -1,0 +1,49 @@
+[II] Alchemist | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical, Medical)
+
+The Alchemist pursues perfect transformation through constant risky experimentation. They brew potions, hurl weaponized flasks, mutate themselves, and dream of the Philosopher's Stone - all while accepting that every success carries the seed of an unexpected side effect. Their lab is wherever they stand, their tools are reagents and curiosity, and their greatest enemy is their own impatience for results.
+
+Cantrips:
+- Produce a puff of coloured smoke from your flask
+- Make a liquid taste like something else entirely
+- Cause a small object to rust or corrode instantly
+- Create a brief flash of light and loud bang
+- Make a surface slippery with oily residue
+- Temporarily change the colour of any substance
+
+1) Brew Potion (Crafting +INT)
+When you spend time and reagents brewing a potion, roll+INT.
+ WIN: The potion works exactly as intended, stable and potent.
+ HIT: It works but choose one: limited duration, unwanted side effect, attracts attention, weaker version than planned.
+ MISS: The mixture is unstable - it misfires on the drinker or bursts in their hands for Harm 1.
+
+2) Throw Alchemic Flask (Combat +DEX)
+When you hurl a weaponized flask at a target, choose an effect and roll+DEX. Choose from: choking gas stuns briefly; toxic fumes impair attacks until cured; acid ignores armour; resin binds a limb; explosive deals Harm 2 in a small area.
+ WIN: Your chosen effect strikes the target cleanly.
+ HIT: It hits but choose one: splashes an unintended target, exposes you to danger, or shatters harmlessly.
+ MISS: The flask misses and bursts near you - take Harm 1 from your own concoction.
+
+3) Strange Medicine (Recovery +CON)
+When you treat someone with curious tonics from your kit, roll+CON. You may heal Harm or cure a poison, disease, or mental malady.
+ WIN: Full recovery, and the pain and drugs make them babble a secret to you. Ask what they reveal.
+ HIT: Recovery but choose one: painful treatment (Harm 1), temporary weakness, or groggy confusion.
+ MISS: The tonic backfires - Harm 1 to the patient or their condition worsens in an unexpected way.
+
+4) Experiment and Analyze (Exploration +INT)
+When you taste a liquid or spend time analyzing a substance, roll+INT. Ask up to two questions from this list; spend reagents for all three. What is this made of? What could be made from it? Who created it and how old is it?
+ WIN: The GM answers your questions truthfully.
+ HIT: You learn the truth but also discover something unsettling about the substance, or it reacts to your analysis.
+ MISS: You misidentify it dangerously - treat it as something else for a time, with consequences.
+
+5) Mutate Yourself (Risk +CON)
+When you drink a mutagen to alter your physical form, roll+CON. Effects last until you end them or the GM says otherwise. On success choose benefits; on failure choose drawbacks from this list: +1 or -1 to any stat (max +3, min -3); increased or reduced speed; enhanced or impaired senses; natural weapon or vulnerability; resistance or weakness to an element or condition.
+ WIN: Two benefits, no drawbacks.
+ HIT: One benefit and one drawback.
+ MISS: Two drawbacks, no benefits.
+
+6) Attempt Transmutation (Magic +WIS)
+When you attempt to create the Philosopher's Stone or perform a grand transmutation of base matter, roll+WIS.
+ WIN: Success - turn any metal into gold OR grant extended life to one creature. Choose one.
+ HIT: Success but choose one: only one effect manifests, you attract powerful enemies, or you lose something valuable in the process.
+ MISS: Catastrophic failure - the substance transmutes into something alive and hostile, or you age decades in an instant.
+

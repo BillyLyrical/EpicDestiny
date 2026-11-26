@@ -1,0 +1,42 @@
+[III] Alignment / Tyrant | Heart: 4
+Caster: Level I: Eldritch (Curse)
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Influence)
+
+The Tyrant is a blasphemous black knight, a robber baron who rules through fear and unchivalrous brutality. They see the world as a hierarchy of strength where the weak exist to be exploited or sacrificed. Their reign is marked by iron-fisted rule, public executions that send messages, and a willingness to betray oaths for advantage. They inspire terror in their enemies but also sow the seeds of rebellion with every cruel act. The Tyrant believes power justifies any atrocity, yet they constantly face the irony that their own brutality may one day destroy them.
+
+1) Iron-Fisted Rule (Social +STR)
+When you demand obedience through fear and intimidation, roll+STR.
+ WIN: They submit completely and follow your orders without question.
+ HIT: They obey but resent you; choose one: they plot revenge or make a costly mistake under pressure.
+ MISS: Rebellion breaks out immediately; take Harm 2 from the uprising.
+
+2) Make an Example (Combat +CON)
+When you commit brutal violence to send a message, roll+CON.
+ WIN: All witnesses are terrified and back down permanently.
+ HIT: They are shocked but one bold figure steps forward to challenge you publicly.
+ MISS: Your brutality inspires coordinated attack; take Harm 3 from the mob.
+
+3) Exploit the Weak (Social +CHA)
+When you take advantage of someone's desperation or vulnerability, roll+CHA.
+ WIN: You gain their loyalty, resources, or service without resistance.
+ HIT: They comply but reveal a secret about themselves to regain dignity.
+ MISS: Their desperation turns to rage; they sacrifice themselves to hurt you (Harm 2).
+
+4) Blasphemous Aura (Magic +WIS)
+When you defile a sacred place or act in defiance of the gods, roll+WIS.
+ WIN: You gain a dark blessing; choose one: resist Harm for the scene or frighten all enemies present.
+ HIT: You gain the blessing but attract divine attention; the GM introduces a holy enemy seeking your destruction.
+ MISS: The gods strike back immediately; take Harm 3 and lose any blessings.
+
+5) Spend Their Lives (Risk +INT)
+When you sacrifice others to achieve your goal, roll+INT.
+ WIN: Your plan succeeds flawlessly with no immediate consequences.
+ HIT: It works but leaves a trail of destruction; choose one: new enemies or damaged reputation among allies.
+ MISS: The sacrifice is wasted; the survivors turn on you and take Harm 2 from them.
+
+6) Strike from Behind (Combat +DEX)
+When you attack a foe in a dishonourable or underhanded way, roll+DEX.
+ WIN: You deal devastating damage (Harm 4) and leave them broken or humiliated.
+ HIT: You deal Harm 3 but your dishonour is witnessed; they gain an ally or witness who remembers.
+ MISS: Your attack fails and you are exposed as a coward; take Harm 2 from their counter-attack.
+

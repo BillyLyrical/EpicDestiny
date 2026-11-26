@@ -1,0 +1,50 @@
+[II] Baba Yaga | Heart: 3
+Caster: Level II: Primal (Flora), Arcane (Transmutation)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Ridden) Kit(Esoteric)
+
+An ancient witch of thresholds and tests, Baba Yaga offers hospitality that is always a trap, wisdom wrapped in riddles, and gifts that carry curses. She craves company but devours guests who stay too long; she wants to be needed yet drives everyone away with her iron nose and bone fence. Her hut thinks for itself, her mortar flies by whim, and every favour she grants demands payment in blood or memory.
+
+Cantrips:
+- Kindle the Hearthfire: Summon flame that reveals unsettling shadows in its glow.
+- Whisper of the Wind: Send messages carried to unintended ears along with yours.
+- Thread of Fate: Mend wounds or objects with glowing thread that never quite fades.
+- Bane of the Harvest: Wither plants or spoil food as reminder of decay's reach.
+- Cackle of the Crow: Mimic bird calls that unnervingly draw all nearby attention.
+- Dust of Forgetfulness: Erase minor memories but leave lingering unease behind.
+
+1) Hut on Chicken Legs (Risk +WIS)
+When you command your hut to move or act against its grain, roll+WIS.
+ WIN: The hut obeys completely, carrying you swiftly or defending you fiercely.
+ HIT: It complies but draws unwanted attention or moves erratically; choose one.
+ MISS: The hut rebels - it carries someone else instead of you, and you are left behind.
+
+2) Bone-Fence Whispers (Magic +INT)
+When you consult the skulls on your fence for hidden truths, roll+INT.
+ WIN: They reveal a genuine secret worth knowing; gain 1 Clue.
+ HIT: They speak truth but demand a price - name something you will give up.
+ MISS: The skulls lie with malicious intent; you learn something false that seems true.
+
+3) Flight of the Mortar (Exploration +DEX)
+When you take to the skies in your mortar guided by the pestle, roll+DEX.
+ WIN: You soar effortlessly to any destination within sight or memory.
+ HIT: You arrive but leave a trail of debris behind you that marks your path.
+ MISS: Your flight falters; crash down taking Harm 2 and breaking something precious.
+
+4) Curse of the Iron Nose (Social +CHA)
+When you curse those who offend or defy you, roll+CHA.
+ WIN: The curse takes hold as intended; they suffer exactly what you decree.
+ HIT: The curse works but binds you to their fate - when they fall, so do you.
+ MISS: The curse rebounds, afflicting you instead with its full weight.
+
+5) Brew of Transformation (Crafting +CON)
+When you concoct a potion to change form or essence, roll+CON.
+ WIN: The transformation works perfectly; you become what you intended.
+ HIT: It functions but carries an unsettling side effect - describe one physical change.
+ MISS: The potion is toxic; drink it and take Harm 3, or watch someone else do so.
+
+6) Feast of the Lost (Thematic +WIS)
+When you offer food and shelter to desperate souls as a test, roll+WIS.
+ WIN: You learn their true nature and gain leverage over them.
+ HIT: You help them but reveal a piece of your own pain; they now know your weakness.
+ MISS: Your aid is rejected or turned against you; the guest becomes an enemy.
+

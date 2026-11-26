@@ -1,0 +1,38 @@
+[I] Virtues / Chastity | Heart: 3
+Signature: Looks(Polished, Unassuming) Background(Clerical, Military) Drive(Devotion, Duty) Weapon(Light, Martial) Armour(Light, Standard) Mobility(Foot) Kit(Scholarly, Combat)
+
+A character of Chastity anchors every action in singleness of focus and fidelity to a chosen vow, turning self-mastery over appetites and distractions into leverage that scales from holding a narrow bridge to standing unmoved before courts, tempters, and corrupting powers. Their discipline cuts through noise and manipulation, yet rigid devotion can harden into cold detachment, harsh judgement of others, or brittle snapback when long-denied pressures break through.
+
+1) Measured Guard (Combat +DEX)
+When you fight with tight, disciplined restraint to avoid reckless swings or rage traps in close quarters, roll+DEX.
+ WIN: You hold your guard, strike cleanly for Harm 2, and deny them a counter-opening.
+ HIT: You land Harm 1, but give up ground to keep your posture disciplined.
+ MISS: Your rigid stance gets baited out of position; take Harm 2 as they break through.
+
+2) Unmoved Terms (Social +WIS)
+When you hold firm on your terms in the face of flattery, bribes, or emotional pressure, roll+WIS.
+ WIN: They abandon the angle and meet your terms or yield a useful Clue about their ploy.
+ HIT: You hold your line, but they press a sharp cost or learn a Clue about your vow.
+ MISS: The pressure cracks your composure; take Harm 1 as you yield ground you meant to keep.
+
+3) Clear Sight (Exploration +INT)
+When you strip away glamour, flattery, or emotional bait to read what is really happening in a scene, roll+INT.
+ WIN: You gain 2 Clues and see past the distraction to the real mechanism or motive.
+ HIT: You gain 1 Clue, but tip off whoever set the lure that you are not biting.
+ MISS: The illusion or bait clouds your judgement; take Harm 1 as a hidden threat strikes.
+
+4) Stand Uncorrupted (Risk +CON)
+When you hold the line against intense allure, corruption, or relentless pressure that tempts you to break your vow, roll+CON.
+ WIN: You hold fast without compromise and turn their temptation into an opening.
+ HIT: You keep your vow intact, but take Harm 1 from the strain or lose a helpful ally.
+ MISS: Your restraint buckles under the weight; take Harm 2 and compromise your boundary.
+
+5) Sworn Threshold (Narrative)
+When you declare a sanctuary, oath-bound space, or clear moral boundary in a location or gathering, establish what cannot cross or happen there while you hold it; anyone who violates it invites direct reckoning, though you are bound by the same rule.
+
+6) Stripped Clear (Recovery +WIS)
+When you clear away noise, attachments, and distractions to reset your mind after hard trouble, roll+WIS.
+ WIN: You regain sharp focus, steady your nerves, and reduce incoming Harm by 1.
+ HIT: You clear your head, but take Harm 1 from cold detachment or a severed bond.
+ MISS: Stripping back leaves you hollow and exposed; take Harm 2 as shock hits home.
+

@@ -1,0 +1,50 @@
+[II] OG Thaumaturge | Heart: 2
+Caster: Level II: Arcane (Evocation, Abjuration, Transmutation, Runic)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Kit(Scholarly, Esoteric)
+
+The OG Thaumaturge is a master of magical theory and practice who bends reality through precise ritualistic workings. Meticulous in preparation yet bold in execution, they approach magic as both science and art - measuring twice before casting once. Their elaborate rituals impose order on chaotic arcane forces, but this very precision makes them vulnerable when caught off-guard or interrupted. They respect knowledge above all else and view the world through the lens of what can be understood, manipulated, and improved through magical craft.
+
+Cantrips:
+- Arcane Bolt: Unleash a bolt of magical energy dealing Harm 1 to one target.
+- Mystic Shield: Create a shimmering shield granting +1 Armour for yourself or an ally.
+- Telekinetic Grasp: Move, lift, or throw small objects with your mind.
+- Invisibility Cloak: Weave a spell of invisibility on yourself or another creature.
+- Arcane Sight: See magical auras and energies invisible to normal sight.
+- Runic Lock: Seal an object or door with a simple magical lock only you can open.
+
+1) Ritual Casting (Magic +INT)
+When you perform a prepared ritual to create a magical effect, roll+INT.
+ WIN: The ritual succeeds perfectly and the effect is stable.
+ HIT: The ritual works but requires an extra component, takes longer, or has one unintended side effect - your choice.
+ MISS: Your magic spirals; pick two: the effect fails, you take Harm 1, a nearby object is destroyed, or something unexpected manifests.
+
+2) Arcane Insight (Exploration +WIS)
+When you study a magical effect, creature, or artifact to understand it, roll+WIS.
+ WIN: Ask the GM three questions about its nature, weaknesses, or properties.
+ HIT: Ask one question, but your study draws unwanted attention from something nearby.
+ MISS: You misread the magic; state what you thought you learned - it is wrong in a dangerous way.
+
+3) Channel Power (Risk +CON)
+When you channel raw magical energy to unleash an unprepared spell under pressure, roll+CON.
+ WIN: The spell is powerful and precisely controlled as described.
+ HIT: The spell works but causes collateral damage or leaves you vulnerable - your choice.
+ MISS: The magic overwhelms you; take Harm 2 and the effect backfires on a nearby target of the GM's choice.
+
+4) Ward of Protection (Magic +WIS)
+When you create a magical barrier to shield yourself or others, roll+WIS.
+ WIN: The barrier absorbs all harm until you dismiss it.
+ HIT: The barrier is weaker; it breaks after absorbing one instance of Harm 2 or more.
+ MISS: The ward forms but traps someone inside with you - your choice who.
+
+5) Arcane Surge (Thematic +INT)
+When you push your magical abilities to their absolute limits for a miraculous effect, roll+INT.
+ WIN: You achieve the extraordinary effect you envisioned.
+ HIT: You succeed but take Harm 1 and must rest before casting again this scene.
+ MISS: Your surge attracts attention from beyond; something notices you and will come looking.
+
+6) Dispel Magic (Combat +CHA)
+When you attempt to counter or unravel an active magical effect through force of will, roll+CHA.
+ WIN: The effect is completely dispelled instantly.
+ HIT: The effect is weakened or temporarily suppressed for a short time.
+ MISS: Your effort rebounds; the magic strengthens and affects you directly - take Harm 1.
+

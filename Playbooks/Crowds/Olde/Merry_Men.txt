@@ -1,0 +1,42 @@
+[II] Crowds / Merry Men | Heart: 2 | Size: 2 | Morale: 3
+Population: Around two dozen bowmen, tricksters, and misfits scattered across woodland hideouts
+Signature: Looks(Striking) Background(Rural) Drive(Rebellion) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A cheerful brigade of noble forest outlaws who steal from tyrant lords, protect the common folk, and turn every clash into theatrical spectacle. Their leader Robin Hood dreams of toppling the Sheriff entirely; his second Little John prefers careful raids that keep the band fed and armed. The minstrel Will Scarlet pushes for ever-bolder stunts to make their legend grow, clashing with the older members who remember what happens when showmanship outruns sense. They operate from hidden glades deep in Sherwood, moving loot through peasant safehouses before royal patrols can trace them back.
+
+1) Arrow Storm (COMBAT +DEX)
+When you unleash a hail of arrows from the treeline at your foes, roll+DEX.
+ WIN: Your volley is devastating; deal Harm 2 to all exposed enemies and choose one: force enemy retreat, pin them behind cover, or step Morale up by 1.
+ HIT: Your volley lands but choose one: step Size down by 1 as archers run dry and fall back, hit unintended collateral scenery, or draw direct counterfire dealing Harm 1 to the band.
+ MISS: Your volley misses completely; enemies close the gap rapidly and deal Harm 2 to the band.
+
+2) For the People! (SOCIAL +CHA)
+When you rally the common folk to rise up against tyranny or lend aid, roll+CHA.
+ WIN: Your words ignite their spirits; commoners assist eagerly and step Morale up by 1.
+ HIT: They assist but choose one: they demand a bribe or extra convincing, draw the eye of local watchmen, or require a sacrifice from the band.
+ MISS: Your words fall flat; commoners are too terrified to act and step Morale down by 1.
+
+3) Merry Mischief (RISK +INT)
+When you cause theatrical chaos or a clever distraction to assist an ally, roll+INT.
+ WIN: The mischief works perfectly; your ally strikes first unopposed and the enemy is thoroughly bewildered.
+ HIT: The distraction works but choose one: draw unwanted guard attention to yourselves, cause unintended collateral damage, or trap an ally in the chaos.
+ MISS: The mischief backfires horribly; you end up trapped in your own prank and deal Harm 1 to the band.
+
+4) Greenwood Endurance (RECOVERY +CON)
+When you retreat to your secret woodland glade to nurse wounds and feast, roll+CON.
+ WIN: The band recovers in safety; heal Harm 2 or step Morale up by 1.
+ HIT: You recover but choose one: sheriff's hounds trace the outer perimeter, supplies run low, or internal arguments flare up stepping Morale down by 1.
+ MISS: Your hideout is compromised; authorities raid the glade dealing Harm 2 to the band and forcing immediate flight.
+
+5) Swashbuckling Showdown (COMBAT +STR)
+When you engage in a dramatic, theatrical duel or quarterstaff brawl, roll+STR.
+ WIN: Your skill and flair overpower your opponent; deal Harm 2 and step Morale up by 1.
+ HIT: You win the engagement but choose one: take Harm 1 in the struggle, lose a weapon or item, or your opponent escapes swearing revenge.
+ MISS: You are humiliated or defeated in the brawl; take Harm 2, step Morale down by 1.
+
+6) Rob from the Rich (NARRATIVE +CHA)
+When you seize a noble's tax wagon, treasury, or cargo to redistribute to the poor, roll+CHA.
+ WIN: You seize the wealth cleanly; gain popular support and step Morale up by 1.
+ HIT: You seize the loot but choose one: step Size down by 1 in the fray, a high-value hostage complicates matters, or the Sheriff places a massive bounty on your heads.
+ MISS: The tax wagon is an iron trap; heavily armed knights spring an ambush dealing Harm 2 to the band and stepping Morale down by 1.
+

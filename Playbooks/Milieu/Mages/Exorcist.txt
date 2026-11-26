@@ -1,0 +1,50 @@
+[II] Exorcist | Heart: 3
+Caster: Level II Divine (Banishing)
+Signature: Looks(Imposing) Background(Clerical) Drive(Duty) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Exorcist stands at the boundary between the mundane world and the realm of spirits, demons, and ancient evils that seep through cracks in reality. Armed with faith, ritual knowledge, and blessed artifacts, they confront possessions, banish entities, and protect the innocent from corruption beyond their comprehension. Yet for all their spiritual authority, an Exorcist remains painfully mortal - their grand pronouncements echo hollowly when a demon laughs back, and every miracle exacts its toll in blood, doubt, or sacrifice. They must maintain unwavering conviction while confronting evidence that might shatter any lesser mind's faith. Their power grows not from training or talent but from the depth of their belief - and the willingness to pay whatever price the divine demands.
+
+Cantrips:
+- Create a small flame that burns cold and blue
+- Make water taste faintly of iron or salt
+- Cause a bell to ring without being struck
+- Produce the scent of frankincense or myrrh
+- Make a surface briefly glow with pale light
+- Speak in a voice that echoes as if from far away
+
+1) Banish the Unholy (Magic +WIS)
+When you perform an exorcism to expel a demon, spirit, or possession from a person, place, or object, roll+WIS.
+ WIN: The entity is cast out and cannot return for 24 hours. You learn its true name.
+ HIT: The entity departs but leaves behind corruption. Choose one: the host takes Harm 1, the location becomes haunted, or the entity whispers a secret about you to everyone present.
+ MISS: The entity resists and lashes out. It inflicts Harm 2 on the nearest person (you or an ally) and gains control over something in the vicinity - a weapon, door, or piece of furniture.
+
+2) Read the Signs (Exploration +INT)
+When you examine traces of demonic activity - scorch marks, possessions, disturbed earth, or ritual circles - roll+INT.
+ WIN: Ask the GM three questions from this list: What is this entity? What does it want here? How can it be banished? Who summoned it? What is its weakness?
+ HIT: Ask one question. The GM answers truthfully but also reveals who else knows this information - a rival, enemy, or faction now aware of your investigation.
+ MISS: You misread the signs entirely. The GM tells you what you think you found, and then reveals what's actually there - something worse or more unexpected.
+
+3) Wield Sacred Artifacts (Thematic)
+When you use a holy symbol, relic, blessed weapon, or consecrated object against an unholy foe, choose one:
+- Channel its power for a moment of brilliance: your next attack against that foe cannot be dodged or blocked. The artifact is spent and must be re-blessed.
+- Fortify yourself with its presence: reduce incoming Harm by 1 until the end of the scene, but you cannot use it offensively.
+- Invoke its history: learn one fact about a past owner's encounter with similar evil, gaining a Clue.
+
+4) Speak with Authority (Social +CHA)
+When you command a demon, spirit, or possessed person to do something or reveal information through ritual speech or holy words, roll+CHA.
+ WIN: They obey your command fully and cannot resist. You may issue one additional minor command.
+ HIT: They obey but twist your words. Choose one: they reveal embarrassing rather than useful information, they comply in a way that draws unwanted attention, or they obey now but gain a claim on you for future service.
+ MISS: Your authority crumbles. The entity mocks you, revealing a truth about your own doubts or fears that everyone present hears. It gains leverage over you for the rest of the scene.
+
+5) Stand Between Them and Death (Combat +CON)
+When you physically interpose yourself between an unholy threat and someone else - taking a blow meant for them, shielding them with your body or weapon - roll+CON.
+ WIN: You absorb the full impact. The protected person is unharmed and inspired; they gain a Clue about how to fight back effectively.
+ HIT: You protect them but take Harm 2 yourself. Your sacrifice shakes the entity momentarily - it hesitates, giving everyone a moment of respite.
+ MISS: You fail to shield them adequately. Both you and the person you tried to save take Harm 1, and the entity presses its advantage aggressively.
+
+6) Call Upon the Divine (Magic +WIS)
+When all else fails - when you are at your lowest point, wounded or desperate, with no other options remaining - you may call upon your patron deity for direct intervention. This can only be done once per session. Describe what miracle you need and roll+WIS.
+ WIN: Your patron answers with unmistakable power. Choose one: all unholy creatures within sight are banished instantly; everyone present is healed of all Harm; or a single target of your choice is destroyed utterly.
+ HIT: Your patron answers but demands payment. The intervention occurs as you chose, but immediately after, something of value to you is taken - an ally's loyalty, a treasured possession, or years of your life (you age visibly).
+ MISS: Silence from your patron. Instead, another presence answers - not divine, not demonic, but older. It offers help, but the terms are unclear and everyone present feels dread.
+

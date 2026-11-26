@@ -1,0 +1,47 @@
+[II] Psychic | Heart: 2
+Caster: Level I: Illusion (Divination)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Psychic perceives the hidden architecture of mind and spirit. Where others see flesh, they sense thought-currents; where silence reigns, they hear residual echoes of the departed. Their gift is also their curse: every intrusion into another's consciousness thins the walls around their own. They walk perpetually between worlds - the waking and the dreamt, the living and the lingering - and neither fully accepts them.
+
+Cantrips:
+- Project a fleeting image into someone's peripheral vision
+- Make your voice echo faintly in an empty room
+- Cause a single hair to stand upright on a target's neck
+- Briefly make an object feel impossibly heavy or light
+- Create the sensation of being watched for ten seconds
+- Muffle all sound within arm's reach for three seconds
+
+1) Read Surface Thoughts (Social +INT)
+When you focus on a creature and attempt to hear their current thoughts, roll+INT.
+ WIN: You perceive their surface thoughts clearly. Ask the GM one question about what they are thinking or planning right now.
+ HIT: You grasp their thoughts but something brushes against your own mind in return. Choose: they sense you probing; you absorb a fragment of their memory that is not yours to keep; or you take Harm 1 as their mental defences spark back.
+ MISS: Their mind recoils and lashes out. They become alert, suspicious, and actively try to evade you. You also take Harm 1 psychic feedback.
+
+2) Sense Emotional Currents (Exploration +WIS)
+When you attune yourself to the emotional atmosphere of a place or group, roll+WIS.
+ WIN: You perceive the dominant emotion present and its source. Ask the GM two questions about what people here feel, fear, or desire most deeply.
+ HIT: You sense the emotions but they flood into you as well. Choose one consequence: you temporarily share their strongest feeling; your own emotional state becomes obvious to everyone nearby; or a restless spirit drawn to such intensity takes notice of you.
+ MISS: The emotional weight crushes you momentarily. Harm 1, and for the rest of the scene you react impulsively to whatever mood surrounds you rather than thinking clearly.
+
+3) Commune with Residual Spirits (Magic +WIS)
+When you open your awareness to detect lingering spirits or echoes of the dead, roll+WIS.
+ WIN: You perceive all nearby residual presences and may briefly commune with one. It shares a warning, memory, or fragment of truth relevant to your situation.
+ HIT: A spirit responds but is confused, hostile, or incomplete. Choose: it speaks in riddles you must interpret; it demands an offering before revealing anything useful; or its presence becomes anchored to you temporarily, visible only to you.
+ MISS: You disturb something that preferred silence. A residual presence - not necessarily friendly - now follows your psychic signature for the rest of the day.
+
+4) Forge Telepathic Bond (Social)
+When you spend meaningful time with a willing creature and establish a lasting mental link, no roll is required. The bond persists until broken by death or deliberate severing. While bonded, you may at any time reach through the link to share one brief thought, emotion, or sensory impression with them - they cannot refuse reception but need not respond. However, while the bond exists, any psychic attack directed at either of you automatically affects both equally.
+
+5) Shield Your Mind (Risk +INT)
+When someone attempts to read your thoughts, influence your emotions, or otherwise intrude upon your consciousness, roll+INT.
+ WIN: You erect an impenetrable mental barrier. Their attempt fails completely and they cannot try again against you for one hour.
+ HIT: You block them but the effort leaves traces. Choose: they know you are shielding rather than simply being unreadable; your shield extends to others nearby as well, making all of you detectable as a group; or maintaining it costs you Harm 1 mental strain.
+ MISS: They penetrate your defences and learn something about you that you did not wish revealed. The GM tells them what they discover - make it meaningful but not instantly fatal.
+
+6) Psionic Outburst (Combat +CHA)
+When you unleash raw psychic energy at one or more nearby creatures, roll+CHA.
+ WIN: Choose one effect: all targets are stunned and cannot act until after your next turn; each target must reveal a secret they are keeping to the group; or all targets are driven back in panic, fleeing if possible.
+ HIT: The outburst works but spills beyond your control. Choose: allies within range suffer the same effect as enemies; you take Harm 2 as the energy rebounds through your own nervous system; or the psychic shockwave attracts the attention of something powerful that was nearby but previously unaware of you.
+ MISS: The energy fractures and misfires. You take Harm 3, all targets are merely confused rather than affected as intended, and a psychic predator - drawn to such potent discharges - now knows your location.
+

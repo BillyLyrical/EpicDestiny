@@ -1,0 +1,42 @@
+[I] Hafling / Hafling Mafioso | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Hobbit Mobster isn't a hero; they're a survivor with a knife and a ledger full of debts. Small enough to slip through cracks, sly enough to make giants owe them favours, and ruthless enough to collect when the time comes. Where happily ever after means living to see another dawn with the bodies buried deep, these halfling operators run the underworld's smallest but most dangerous enterprises. 
+
+1) Nice Little Earner (Exploration +INT)
+When you case a joint or mark a target, roll+INT.
+ WIN: Pick 3 advantages from your observations.
+ You can learn which pockets are heavy, find hidden safes or backdoors, overhear blackmail material, or ensure no one remembers your face. 
+ HIT: Pick 1; the mark notices you're interested in them.
+ MISS: You learn something useful but alert someone who shouldn't know.
+
+2) Feet Like Shadows (Stealth +DEX)
+When you slip into a place you shouldn't be, roll+DEX. Hobbits don't sneak - they just go where they're not wanted and hope no one notices the calling card left behind.
+ WIN: You're in, unseen and untroubled.
+ HIT: You get inside but leave a trace - missing pet, bloodstain, or whispered rumour about what really happened to Old Man Proudfoot.
+ MISS: Someone sees you enter and decides to follow.
+
+3) The Offer You Can't Refuse (Social +CHA)
+When you leverage a favour or pressure someone into cooperation through underworld means, roll+CHA. Everyone owes everyone something; your job is collecting.
+ WIN: They play along completely, no strings attached.
+ HIT: They agree but will want payback - specify what they'll demand later.
+ MISS: They refuse and take immediate action against you.
+
+4) This Ain't No Second Breakfast (Risk +CON)
+When you consume something questionable - rotten, poisoned, or still alive - roll+CON. You've eaten things that would make a troll gag; this is just another meal.
+ WIN: It's just food; no effect on you whatsoever.
+ HIT: It stays down but you taste it for days - take Harm 1.
+ MISS: The sewers are always hungry - take Harm 2 and suffer lasting consequences.
+
+5) Small Target, Big Knife (Combat +DEX)
+When you ambush an enemy who underestimates you due to your size or appearance, roll+DEX. Nobody expects the halfling to strike first with a blade that big.
+ WIN: Deal Harm 3; they never saw it coming.
+ HIT: Deal Harm 2; they scream loudly, drawing attention from nearby.
+ MISS: They're faster than they look - take Harm 1 and they get their weapon out.
+
+6) The Family Always Collects (Social +CHA)
+When you call in a favour from the Halfling Mafia for backup or muscle, roll+CHA. You're never truly alone as long as you can pay the debt.
+ WIN: The boys show up swift, brutal, and deniable - exactly what you need.
+ HIT: They help but the Boss expects repayment soon - specify what they'll want.
+ MISS: They're busy with other business; word spreads that you're in trouble.
+

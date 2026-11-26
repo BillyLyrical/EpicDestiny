@@ -1,0 +1,38 @@
+[I] Mr Darcy | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Devotion) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+You are a figure of noble bearing and hidden fire, whose polished composure conceals passions fierce enough to consume you. Society sees your dignity; only intimates glimpse the brooding intensity beneath. Your pride is both shield and cage - it protects from humiliation but imprisons your heart in silence. When love or ambition stirs, it builds toward reckoning that will either elevate you to glory or reduce you to ruin. The shadow of Heathcliff walks beside you: warning of what happens when reserve shatters and passion runs unchecked.
+
+1) Noble Reserve (Social +CHA)
+When you maintain your composure in the face of provocation or scandal, roll+CHA.
+ WIN: Your dignity remains intact; they cannot read your reaction and must show their hand first.
+ HIT: You keep composure but choose one: they misread your silence as contempt, or you suppress a truth that will trouble you later.
+ MISS: Your reserve cracks - an uncharacteristic outburst reveals too much about what truly matters to you.
+
+2) Silent Devotion (Narrative +WIS)
+When you act selflessly for someone you care about without seeking recognition, roll+WIS.
+ WIN: The GM reveals how your efforts improve their situation in a way they will never forget, even if unacknowledged.
+ HIT: Your gesture helps but choose one: it is discovered and creates awkwardness, or you sacrifice something important to yourself.
+ MISS: Your efforts backfire - your actions cause unintended harm that the person blames on someone else entirely.
+
+3) Haughty Dismissal (Social +CHA)
+When you use your status or wit to shut down an opponent or rival, roll+CHA.
+ WIN: They are left speechless and humiliated; witnesses see them as foolish, not you.
+ HIT: Your dismissal works but choose one: it alienates neutral observers, or your rival vows revenge that will come at a worse moment.
+ MISS: Your attempt backfires - you reveal more about your own insecurities than intended, and they turn the exchange against you.
+
+4) The Confession (Thematic +INT)
+When you reveal your true feelings to someone, risking vulnerability, roll+INT.
+ WIN: Your honesty resonates; they respond with understanding or reciprocation that changes everything between you.
+ HIT: Your confession is heartfelt but choose one: it is met with skepticism, or your vulnerability leaves you exposed to rejection from others who overhear.
+ MISS: Your feelings are rejected and used against you - the person shares your words with others as gossip or leverage.
+
+5) The Brooding Storm (Risk +WIS)
+When you retreat into solitude to grapple with overwhelming emotions, roll+WIS.
+ WIN: You gain clarity and resolve; take a Clue about what you must do next, even if it frightens you.
+ HIT: You find some peace but choose one: your absence creates problems for those depending on you, or your brooding deepens toward something more dangerous.
+ MISS: Your solitude consumes you - you spiral into despair and emerge with a reckless plan that will cost someone dearly.
+
+6) The Grand Gesture (Thematic)
+When you commit to a dramatic, self-sacrificing act to prove your worth or love, describe what you give up and who must witness it. You gain their lasting loyalty or public admiration, but accept one permanent consequence: a debt owed to someone powerful, an altered reputation that cannot be undone, or the loss of something irreplaceable that once defined you.
+

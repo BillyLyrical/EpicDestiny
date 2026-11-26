@@ -1,0 +1,43 @@
+[II] Inquisitor | Heart: 2
+Signature: Looks(Unassuming) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+You are a thinker, philosopher, and skeptic whose mind is both weapon and prison. You wrestle with moral and existential questions that torment you and those around you. Your intellect dissects beliefs, exposes hypocrisies, and confronts suffering with cold analysis - but the weight of knowing too much crushes your spirit even as it sharpens your insight.
+
+Cantrips: Whisper of Doubt (plant uncertainty in a glance), Cold Fire (flame that illuminates without heat), Weight of Words (voice carries unusual authority), Mirror of Truth (reflection shows true expression), Chain of Reason (invisible thread links two ideas), Silence the Noise (dampen sound within arm's reach).
+
+1) The Grand Inquisitor (Social +INT)
+When you challenge someone's beliefs or morality with a compelling argument, roll+INT.
+ WIN: They are shaken to their core; they reveal a secret fear or conviction they've kept hidden from everyone else.
+ HIT: They resist but are troubled; choose one: they lash out in anger at you personally, or they demand concrete proof of your claims before considering them valid.
+ MISS: Your argument backfires spectacularly; they turn against you with renewed conviction and take one immediate hostile action against you or your allies.
+
+2) The Problem of Evil (Thematic +WIS)
+When you confront suffering or injustice and question its purpose aloud, roll+WIS.
+ WIN: You gain insight into the situation's deeper cause and a Clue about how to act against it effectively rather than merely reacting.
+ HIT: Overwhelmed by doubt; choose one: you become paralyzed for a moment as despair grips your limbs, or you act recklessly in defiance of all caution and prudence.
+ MISS: Your questioning leads to crushing despair; take Harm 1 as the weight of meaningless suffering physically manifests in your weary body.
+
+3) Cold Logic (Exploration +INT)
+When you use reason and intellect to solve a problem or outwit an opponent, roll+INT.
+ WIN: Your logic is flawless; you gain the upper hand and identify the optimal path forward that others missed entirely.
+ HIT: Your reasoning is sound but choose one: it takes longer than expected as you work through every detail methodically, or it alienates an ally who feels dismissed by your cold analysis.
+ MISS: Your logic fails at a critical point; the situation spirals out of control and your opponent gains a clear advantage over you that they exploit immediately.
+
+4) The Devil's Advocate (Social +CHA)
+When you argue for a morally reprehensible position to test someone's convictions, roll+CHA.
+ WIN: They are deeply shaken by your words; they reveal their true moral flexibility or breaking point to you in a moment of vulnerability.
+ HIT: They resist but are troubled; choose one: they question their beliefs privately later when alone, or they turn on you in anger for your cruel intellectual provocation.
+ MISS: Your argument convinces them of the wrong path; they act on it and blame you for leading them astray from what they believed was right.
+
+5) The Burden of Knowledge (Risk +WIS)
+When you confront a truth too terrible to bear, roll+WIS.
+ WIN: You find a way to cope with the knowledge and gain a Clue about how others might handle similar truths in the future without breaking.
+ HIT: Overwhelmed by what you've learned; choose one: you withdraw into isolation for a time to process it alone away from prying eyes, or you lash out in anger at those around you who don't understand.
+ MISS: The truth breaks you; take Harm 2 as despair physically manifests - your body rebels against the weight of knowing too much about the world's cruelty.
+
+6) The Socratic Method (Narrative +CHA)
+When you use relentless questioning to expose hypocrisy or ignorance publicly, roll+CHA.
+ WIN: They are exposed and humiliated before all present; they either flee the situation in shame or reveal a secret under the pressure of your unrelenting questions.
+ HIT: They resist but are shaken; choose one: they retaliate against you later when you're vulnerable and alone, or they demand proof of your claims to save face before others.
+ MISS: Your questioning backfires on you; they turn the tables and expose one of your own hypocrisies instead, leaving you the object of everyone's scrutiny and judgment.
+

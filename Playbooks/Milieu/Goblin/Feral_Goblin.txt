@@ -1,0 +1,41 @@
+[I] Goblin / Feral Goblin | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+The Feral Goblin is a primal scavenger who survives by being smarter, meaner, and filthier than everyone else. Civilization is a lie to them - the world is a brutal place where the strong prey on the weak. They embrace their inner beast through pack tactics, feral mutations, and devouring magical items, knowing that no one else will save them. Their story is one of survival at any cost, where the weak are devoured and the strong are corrupted by power gained through grotesque transformation.
+
+1) Scavenger's Feast (Exploration +WIS)
+When you rummage through garbage, corpses, or ruins for something useful, roll+WIS.
+ WIN: You find exactly what you need, even if it is gross.
+ HIT: You find something useful but it is cursed, broken, or actively trying to escape your grasp.
+ MISS: You attract something hungry or angry that was also scavenging; take Harm 1 from its attention.
+
+2) Pack Tactics (Stealth +DEX)
+When you lie in wait with your goblin kin or other feral creatures to ambush prey, roll+DEX.
+ WIN: Your pack strikes together and deals devastating damage; enemies are left reeling and disoriented.
+ HIT: You deal good damage but your prey escapes or calls for reinforcements before it falls.
+ MISS: Your pack scatters in panic, leaving you alone and surrounded by confused enemies.
+
+3) Filthborn Resilience (Risk +CON)
+When you endure poison, disease, or filth that would sicken others, roll+CON.
+ WIN: You not only survive but thrive; gain a temporary physical advantage like heightened senses or tougher skin.
+ HIT: You survive but develop a grotesque mutation such as oozing sores or an extra eye.
+ MISS: You are incapacitated and begin to rot, attracting carrion eaters that take notice of you.
+
+4) Rat King's Whispers (Social +CHA)
+When you commune with vermin or other feral creatures for information or aid, roll+CHA.
+ WIN: They obey your commands and share useful secrets about their surroundings.
+ HIT: They obey but demand a favour in return such as food, shelter, or your firstborn child.
+ MISS: They see you as a threat and swarm you; take Harm 1 from their combined assault.
+
+5) Feral Frenzy (Combat +STR)
+When you lose yourself to primal rage in battle, roll+STR.
+ WIN: You deal double damage and are immune to fear or pain for the duration of the fight.
+ HIT: You deal double damage but cannot tell friend from foe; attack your nearest ally as well.
+ MISS: You collapse from exhaustion after the frenzy ends, leaving you vulnerable to a free strike.
+
+6) Eat da Shiny (Magic +INT)
+When you devour something magical or valuable to absorb its power, roll+INT.
+ WIN: You gain a random magical ability for the next hour without side effects.
+ HIT: You gain the ability but it comes with a terrible side effect like growing a tail or your voice becoming a shrill screech.
+ MISS: The item was cursed; you are now the target of a powerful entity's wrath that will hunt you down.
+

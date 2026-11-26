@@ -1,0 +1,38 @@
+[II] The Avenger | Heart: 3
+Signature: Looks(Ragged) Background(Outsider) Drive(Revenge) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Combat)
+
+You are a force of retribution, driven by a burning desire to make those who wronged you pay for their crimes. Your pain fuels your strength, but it also threatens to consume you. You walk a fine line between justice and vengeance, and your journey is one of fire, fury, and the search for closure that may never come.
+
+1) Hunt The Guilty (Exploration +WIS)
+When you track down someone connected to your torment, roll+WIS.
+ WIN: You find them quickly and learn their weakness - gain a Clue they can be exploited.
+ HIT: You find them but they are prepared; they know why you're coming or have set a trap for you.
+ MISS: You find the wrong person, or the right person has already fled to somewhere dangerous.
+
+2) Burning Resolve (Risk +CON)
+When you draw on your pain and anger to push through a challenge, roll+CON.
+ WIN: You succeed and the memory of what was done to you sharpens your focus - gain a Clue about how to finish this properly.
+ HIT: You succeed but your anger makes you reckless; take Harm 1 or leave yourself exposed to one specific threat.
+ MISS: Your fury overwhelms you; you fail and take Harm 2, or you succeed at the cost of revealing something embarrassing about your torment to those nearby.
+
+3) Wrathful Strike (Combat +STR)
+When you attack someone you blame for your suffering, roll+STR.
+ WIN: Deal Harm 3 and leave them reeling - they must spend their next action recovering.
+ HIT: Deal Harm 2 but your fury leaves you open; the target gets a free strike at you or escapes your grasp.
+ MISS: You miss or deal only Harm 1, and your rage makes you predictable to those watching.
+
+4) Eyes Of Vengeance (Social)
+When you confront someone who wronged you or your loved ones, you may demand they face what they've done. They must either confess something true about their guilt, yield an advantage to you, or flee in fear - but if they flee, you cannot pursue them this scene without giving up the confrontation entirely.
+
+5) Relentless Pursuit (Risk +DEX)
+When you chase down a fleeing enemy connected to your torment, roll+DEX.
+ WIN: You catch them and deal Harm 2 before they can regroup.
+ HIT: You catch them but the chase leaves you winded; take Harm 1 or lose something you were carrying.
+ MISS: They escape into somewhere worse - deeper into hostile territory where you're at a disadvantage.
+
+6) Final Reckoning (Narrative +CHA)
+When you face the one ultimately responsible for your suffering, roll+CHA.
+ WIN: You achieve your vengeance and find closure; describe how it changes you permanently.
+ HIT: You achieve your vengeance but it leaves you hollow - gain a lasting Quirk reflecting what you've lost.
+ MISS: You fail to bring them down, or worse - they reveal the truth about your torment that breaks something in you.
+

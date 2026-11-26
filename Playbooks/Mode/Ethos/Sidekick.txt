@@ -1,0 +1,41 @@
+[I] Sidekick | Heart: 2
+Signature: Looks(Unassuming) Background(Outsider) Drive(Devotion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+The Sidekick thrives in another's shadow, finding purpose not in glory but in enabling greatness. You are the loyal friend who stands by through triumph and disaster, the witty companion who lightens heavy moments, and the unseen hand that steps up when all else fails. Your value lies not in what you achieve alone but in what you make possible for others - a truth that brings both comfort and quiet resentment. You see more than those ahead of you, know more than they realise, yet choose (or are forced) to remain second. In your proximity to greatness, you have found something perhaps greater: the power to shape events from the margins.
+
+1) Stand By (Social +CHA)
+When you aid or comfort your hero in a moment of need, roll+CHA.
+ WIN: They trust you completely; they gain confidence to act boldly where they would have hesitated.
+ HIT: They reveal a vulnerability or secret that could be used against them later.
+ MISS: They push you away at the worst moment, acting alone despite the risk.
+
+2) Lighten the Load (Performance +CHA)
+When you use wit, humour, or distraction to ease tension or divert attention, roll+CHA.
+ WIN: The mood lifts; people become more cooperative with your plans.
+ HIT: You draw unwanted attention from someone who should not notice you.
+ MISS: You make an enemy who will actively work against you going forward.
+
+3) Step Up (Risk +DEX)
+When things go wrong and you reveal a hidden talent or skill at the critical moment, roll+DEX.
+ WIN: Others are awed by your unexpected competence and treat you differently.
+ HIT: People wonder who you really are, attracting future scrutiny.
+ MISS: You expose your limitations to those watching (Harm 1).
+
+4) Take the Fall (Thematic +CON)
+When you cover for your hero's mistake by accepting blame or drawing fire onto yourself, roll+CON.
+ WIN: They owe you a debt remembered when you need it most.
+ HIT: You preserve their reputation but leave yourself weakened (Harm 1).
+ MISS: The truth emerges; both of you suffer consequences (Harm 1 each).
+
+5) Second Sight (Exploration +WIS)
+When your proximity to the action gives you insight others lack, consult your intuition about a situation involving your hero. Roll+WIS.
+ WIN: You gain a Clue about what's really happening.
+ HIT: You learn something disturbing that makes it hard to act normally.
+ MISS: Your confidence leads you astray; you give bad advice at a critical moment.
+
+6) Call on the Bond (Social)
+You and your hero share an unspoken understanding forged through shared experience. When you need their help or they need yours in a pinch, invoke this bond once per session. Choose one:
+- They act on your behalf immediately, as if present themselves.
+- You gain access to something they possess or know without asking.
+- They forgive a mistake you've made that would otherwise cost you dearly.
+

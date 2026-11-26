@@ -1,0 +1,50 @@
+[II] Psychopomp | Heart: 2
+Caster: Level I: Eldritch (Necromancy)
+Signature: Looks(Unassuming) Background(Outsider) Drive(Duty) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+You ferry souls between the world of the living and what comes after. Death is not an end to you but a threshold, and you are its attendant. You carry a scythe for reaping those whose time has come, read the weight of fate in every face, and bargain with spirits as if they were unruly clients. Your duty is solemn but your methods are pragmatic; you have seen too many souls lost to bureaucracy or malice to treat the passage lightly.
+
+Cantrips:
+- Summon a wisp of cold light to illuminate dark places
+- Cause a chill that makes nearby creatures shiver and hesitate
+- Speak in a voice that echoes as if from beyond the grave
+- Make your shadow move independently for a brief moment
+- Touch an object and learn when its owner will die
+- Create a faint sound of tolling bells within earshot
+
+1) Crossing Over (Magic +WIS)
+When you escort a soul to the afterlife, roll+WIS.
+ WIN: You deliver the soul safely. The GM gives you a Clue about that soul's life or death.
+ HIT: You deliver the soul but choose one: encounter a minor underworld hazard, attract the attention of a passing spirit, or arrive exhausted (Harm 1).
+ MISS: You lose the soul to something else in the dark, or an unwanted entity claims it instead and demands payment from you.
+
+2) Soul Sight (Exploration +INT)
+When you look into someone's soul, roll+INT.
+ WIN: You see their true nature, one deep secret, and a glimpse of their fate.
+ HIT: Choose one of those three things to perceive clearly.
+ MISS: You see something false or disturbing that convinces you momentarily - perhaps they are already dead, or destined to betray everyone they love.
+
+3) Spirit Ally (Magic +CHA)
+When you call upon a spirit to aid you in a task, roll+CHA.
+ WIN: The spirit does exactly what you ask and departs satisfied.
+ HIT: The spirit helps but choose one cost: it demands a future favour from you, lingers nearby making itself known to others, or requires a tangible offering before acting.
+ MISS: The spirit refuses your terms entirely, or worse - agrees on deliberately misleading conditions that backfire when invoked.
+
+4) Reaper's Scythe (Combat +STR)
+When you swing your scythe at a soul due to die, roll+STR.
+ WIN: You reap the soul cleanly and deal Harm 3 to its body or vessel.
+ HIT: You reap the soul but choose one: make loud noise that draws attention, spend ammunition or wear the blade, or take Harm 1 from recoil.
+ MISS: Your scythe passes through empty air - the soul was not ready, or you struck something else entirely and deal no harm.
+
+5) Ghost Whisperer (Social +WIS)
+When you attempt to understand a ghost's message or motive, roll+WIS.
+ WIN: You comprehend both what the ghost says and why it haunts this place.
+ HIT: Choose one: understand its words clearly, or grasp its underlying motive but not its specific claims.
+ MISS: You misunderstand critically - perhaps taking metaphor literally - and the ghost grows agitated, manifesting more violently (Harm 1 to you or nearby).
+
+6) Death's Door (Risk +DEX)
+When you enter or exit the underworld through a threshold, roll+DEX.
+ WIN: You cross smoothly and unnoticed by whatever guards this passage.
+ HIT: You cross but choose one: leave a trace that others might follow, alert a guardian to your presence, or take Harm 1 from the transition's strain.
+ MISS: The threshold rejects you - you emerge in the wrong place entirely, or find yourself temporarily trapped between worlds while something else slips through.
+

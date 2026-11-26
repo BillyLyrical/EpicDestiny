@@ -1,0 +1,39 @@
+[II] Crowds / Small Orc Warband | Heart: 3 | Size: 2 | Morale: 4
+Population: ~30 scarred raiders, a handful of warg-riders, and a shaman's apprentices, marching in loose, boastful columns.
+Signature: Looks(Ragged) Background(Military) Drive(Rebellion) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+Led by a reckless Warlord and a cautious Shaman, this Small Orc Warband is a loose coalition of thirty scarred raiders and a handful of warg-riders. They desire glory, plunder, and the appeasement of ancestral spirits, marching in boastful, undisciplined columns. Their internal fault line lies between reckless charges and cautious rituals, while the rank-and-file simply crave meat and loot. They habitually taunt foes, scavenge the dead, and overextend their supply lines, creating logistical friction through their sheer noise and messy camps. Under pressure, they shift from a terrifying horde into a fractured, bickering mob, their tragicomic cruelty often undone by their own greed and bad timing.
+
+1) Savage Charge (COMBAT +STR)
+When the warband surges forward to crash into a fortified line or shield wall, roll+STR.
+ WIN: They shatter the formation. Deal Harm 2 to the target and step their Morale up by 1.
+ HIT: They break the line but take Harm 1 from the clash, or the target slips away.
+ MISS: The charge splinters. They take Harm 2 and step their Morale down by 1 as they stumble.
+
+2) Boastful Taunt (PERFORMANCE +CHA)
+When the warriors howl insults and brandish bloody trophies to goad a specific foe into a duel, roll+CHA.
+ WIN: The foe is enraged and charges blindly. They lose their tactical advantage and expose a vital Clue.
+ HIT: The foe engages, but the warband must choose one: take Harm 1 from a trap, or step their Size down by 1.
+ MISS: The taunt backfires horribly. The foe rallies their allies, stepping their Morale down by 1.
+
+3) Scavenge the Fallen (RISK +CON)
+When the raiders pause to strip corpses and claim crude trophies in the heat of battle, roll+CON.
+ WIN: They gather vital supplies. Step their Size up by 1 as emboldened recruits rush from the treeline.
+ HIT: They gain a Clue about the enemy weakness, but leave their flank open to Harm 1.
+ MISS: A feigned corpse strikes back. They suffer Harm 2 and drop a crucial piece of loot.
+
+4) Ancestral Blood-Rite (MAGIC +WIS)
+When the shaman spills blood to invoke the ancestors fury upon the screaming warband, roll+WIS.
+ WIN: The warriors ignore pain. Step their Morale up by 1; they ignore the next Harm 1 they suffer.
+ HIT: The spirits answer but demand a toll. Step their Size down by 1 as the weakest members collapse.
+ MISS: The ancestors reject the offering. The shaman takes Harm 2, and their Morale drops by 1.
+
+5) Warg-Runner Flank (STEALTH +DEX)
+When the warg-riders slip through the shadows to ambush a retreating or isolated target, roll+DEX.
+ WIN: They corner the quarry. The target loses their escape route and must surrender or face Harm 2.
+ HIT: They harry the target, forcing them to drop supplies or take Harm 1, but the riders scatter.
+ MISS: The wargs are spooked by a trap. The riders take Harm 1 and retreat, stepping their Size down by 1.
+
+6) Spoils of the Raid (NARRATIVE)
+When the warband secures a camp and divides the plunder, the Warlord and Shaman compete for the best cuts.
+The warband secures a Clue about their next target. However, the rank-and-file demand a feast. Step their Morale down by 1 unless the players offer a concession or extra loot.

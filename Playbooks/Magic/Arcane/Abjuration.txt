@@ -1,0 +1,92 @@
+# The Arcane Grimoire
+
+A grimoire of abjuration magic, devoted to the art of keeping things out and unmaking what has intruded. Its pages detail the construction of barriers, the nullification of hostile enchantments, and the sealing of thresholds against unwanted passage. Practitioners of this tradition understand that protection demands a price - every ward consumes energy, every dispelling exacts a toll, and every banishment risks drawing something else in its place. The spells within range from simple personal shields to vast domes of force capable of shielding entire strongholds, all bound by the same principle: reality can be made resistant to change, if one is willing to pay the cost.
+
+## Cantrips
+- Flicker a candle into flame with a snap of your fingers.
+- Cause a small object to become momentarily weightless.
+- Make a faint humming sound emanate from your palm.
+- Briefly make an unlocked door feel stuck and resistant.
+- Produce a brief flash of cold light like distant lightning.
+- Cause a drop of water to freeze into ice in midair.
+
+## Spells
+
+### Tier I
+
+1) Ward Shield (I, Abjuration/Combat, WIS)
+When you project a shimmering barrier to deflect an attack in a room:
+ WIN: The incoming strike or projectile is completely absorbed or turned aside.
+ HIT: The strike is blocked, but choose 1: the force of impact knocks you off balance, your shield flickers out immediately, or energy bleeds through to scorch your clothes.
+ MISS: The barrier shatters on impact, leaving you completely exposed to the blow. Mark XP.
+
+2) Nullify Spark (I, Abjuration/Combat, INT)
+When you unravel a minor spell or magical effect in a room:
+ WIN: The target spell is snuffed out completely before it can take hold.
+ HIT: The magic is dispelled, but choose 1: a harmless burst of light draws attention to you, it leaves a lingering static shock in your limbs, or it consumes your immediate focus.
+ MISS: The spell feeds on your abjuration, doubling its strength or area. Mark XP.
+
+3) Aegis Seal (I, Abjuration/Exploration, STR)
+When you place a warding glyph on a door, hatch, or small passage in a room:
+ WIN: The threshold is sealed tight against all physical and magical intrusion.
+ HIT: The portal is sealed, but choose 1: the glyph burns brightly and reveals its location, it drains your stamina, or the seal cracks if struck by heavy force.
+ MISS: The seal backfires, locking you and your allies inside the room instead. Mark XP.
+
+4) Cleanse Affliction (I, Abjuration/Narrative, WIS)
+When you purge a minor curse, toxin, or magical ailment from a person in a room:
+ WIN: The affliction is cleanly neutralised, leaving the target restored.
+ HIT: The affliction is purged, but choose 1: the process is excruciatingly painful for the target, the ailment passes temporarily into your own body, or it leaves a visible scar.
+ MISS: The affliction mutates under your touch, worsening the target's condition. Mark XP.
+
+5) Banishment (I, Abjuration/Combat, WIS)
+When you force an extraplanar entity or summoned creature out of a room:
+ WIN: The entity is cast back into its home plane instantly, leaving no trace behind it.
+ HIT: The creature is banished, but choose 1: the planar tear leaves a lingering cold spot in the room, it drags a small object with it as it departs, or it leaves behind a faint noxious smell.
+ MISS: The banishment ritual fails, binding the creature's attention directly onto you. Mark XP.
+
+6) Sanctuary Sphere (I, Abjuration/Exploration, WIS)
+When you weave a protective dome around yourself and nearby allies in a room:
+ WIN: All inside the sphere are completely protected from environmental hazards and hostile detection for a short time.
+ HIT: The dome holds, but choose 1: no one inside can attack or cast spells outward through it, maintaining it prevents you from resting, or it glows faintly in the dark.
+ MISS: The dome collapses unexpectedly, catching everyone inside completely off guard. Mark XP.
+
+### Tier II
+
+7) Spellbreak Surge (II, Abjuration/Combat, INT)
+When you release a wave of countermagic to shatter active enchantments in a skirmish zone:
+ WIN: All hostile magical effects, shields, and ongoing spells in the area are instantly unravelled.
+ HIT: The magic is broken, but choose 1: friendly enchantments in the area are also destroyed, the magical feedback deafens you temporarily, or it drains your spellcasting reserves significantly.
+ MISS: The feedback loop detonates, dealing severe shock damage to you and nearby allies. Mark XP.
+
+8) Fortress Inviolable (II, Abjuration/Combat, WIS)
+When you raise a dome of protective force over a fortified position or tactical area:
+ WIN: All physical bombardment and destructive magic crash harmlessly against the barrier for the duration of the engagement.
+ HIT: The dome protects the area, but choose 1: line of sight and outward attacks are completely blocked for your own forces, sustaining the dome physically exhausts you, or the ground inside tremors violently with each impact.
+ MISS: The barrier shatters under the first heavy strike, sending razor-sharp force shards through your own lines. Mark XP.
+
+9) Mass Dispersion (II, Abjuration/Narrative, INT)
+When you strip curses, wards, or lingering magical blights from a compound or estate:
+ WIN: The grounds and buildings are cleansed, permanently breaking dark rituals and magic barriers within the property.
+ HIT: The area is cleansed, but choose 1: the displaced magical energy causes minor weather anomalies on the grounds, the process destroys local magic items, or it leaves parts of the estate dead to magic for a time.
+ MISS: The gathered dark magic collapses inward onto you, burdening your soul with several of the purged curses. Mark XP.
+
+10) Aegis Mirror (II, Abjuration/Risk, STR)
+When you attempt to reflect a major spell or attack back at its caster during combat:
+ WIN: The entire assault is caught and turned back on the enemy with redoubled force.
+ HIT: The attack is reflected, but choose 1: your weapon or magical focus shatters from the strain, the feedback destroys your immediate cover, or you take severe internal injuries.
+ MISS: The mirror effect fails, causing the incoming attack to strike you directly instead. Mark XP.
+
+### Tier III
+
+11) Realm Aegis (III, Abjuration/Narrative, WIS)
+When you weave a web of wards and seals across an entire stronghold or manor estate:
+ WIN: The property becomes immune to extraplanar invasions, mass teleportation by enemies, and large-scale magical assaults for an extended period.
+ HIT: The estate is secured, but choose 1: all magical travel within the grounds becomes impossible, local magical creatures lose their power while on the property, or maintaining the web requires regular ritual upkeep from your staff.
+ MISS: The wards lock in reverse, trapping everyone inside the estate within an impenetrable bubble isolated from the outside world. Mark XP.
+
+12) Absolute Unmaking Protection (III, Abjuration/Thematic, INT)
+When you seal a Domain against all forms of destruction, alteration, and erasure:
+ WIN: The location becomes completely unalterable - immune to time magic, planar incursions, reality-warping effects, and any attempt to undo or destroy it.
+ HIT: The Domain is sealed, but choose 1: no new construction or changes can be made within its boundaries ever again, your identity becomes partially fused with the protective barrier, or a fragment of void is trapped inside alongside mortal creation.
+ MISS: The warding fails catastrophically, severing the location's connection to stable reality and dissolving it into nothingness. Mark XP.
+

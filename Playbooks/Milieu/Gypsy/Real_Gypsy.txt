@@ -1,0 +1,41 @@
+[I] Gypsy / Real Gypsy | Heart: 2
+Signature: Looks(Eccentric) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A Romani traveler who lives by the road, trading in charms, prophecies, and folk magic among the settled folk. You speak their tongues but keep your own counsel, reading omens in tea leaves and iron filings while selling luck to those too proud to admit they fear it. Your ancestors whisper warnings in your dreams; you honour them by never staying long enough for trouble to take root.
+
+1) The Road Knows Its Own (Exploration +WIS)
+When you navigate unfamiliar terrain or find safe passage for your group, roll+WIS.
+ WIN: You discover a hidden route with clean water, shelter, or friendly travelers waiting.
+ HIT: The way is safe but you must leave an offering - a story told to the wind, a coin buried, or a promise made aloud.
+ MISS: Bandits lie in wait, the border is closed, or a bad omen blocks your path entirely.
+
+2) Borrowed Tongue, Silver Words (Social +CHA)
+When you persuade or deceive outsiders with smooth talk and careful lies, roll+CHA.
+ WIN: They believe you completely and act as you wish - for now.
+ HIT: They agree but demand collateral: your horse, a future favour, or the laughter of a child present.
+ MISS: They see through you and resent the trickster in your blood; one draws a weapon or calls others to witness.
+
+3) Iron and Coin Keep the Devil Away (Social +INT)
+When you barter with a token of fortune - charm, prophecy, or cursed trinket - roll+INT.
+ WIN: The trade is fair and the magic works as promised, for good or ill.
+ HIT: They pay your price but the item carries unintended consequences that surface soon.
+ MISS: They accuse you of fraud; a mob gathers and someone throws the first stone.
+
+4) No Fire Burns Forever (Stealth +DEX)
+When you flee persecution or vanish from a hostile place, roll+DEX.
+ WIN: You are gone like smoke, leaving no trail for pursuers to follow.
+ HIT: You escape but must abandon something precious - your pack, your horse, or a companion's hand.
+ MISS: They find you before you reach cover and close in with iron tools raised.
+
+5) The Blood Remembers (Magic +WIS)
+When you seek guidance through omen, dream, or divination from ancestral voices, roll+WIS.
+ WIN: The spirits show you truth - clear, actionable, and never simple. Gain a Clue about what lies ahead.
+ HIT: You glimpse a fragment clouded by fear or desire; the vision is real but misleading in one way.
+ MISS: The vision becomes a curse that haunts your waking hours for three days, costing you sleep and focus.
+
+6) Weaving the Invisible (Recovery +CON)
+When you heal or protect with folk magic - mending broken trust, stolen luck, or wounds of the road - roll+CON.
+ WIN: The magic holds strong; the wound closes or the protection settles like warm iron over skin.
+ HIT: It works but demands sacrifice: a drop of your blood, a memory lost forever, or years off your life.
+ MISS: The magic twists back on you; the sickness or curse transfers to your own body as Harm 1.
+

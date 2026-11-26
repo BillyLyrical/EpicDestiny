@@ -1,0 +1,47 @@
+[II] Shadow Mage | Heart: 2
+Caster: Level II: Eldritch (Void)
+Signature: Looks(Unassuming) Background(Outsider) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Augmented) Kit(Esoteric)
+
+The Shadow Mage treats darkness not as absence but as substance to be shaped, wielded, and inhabited. They move between light and shade like a predator slipping through reeds, their power growing from what others fear or overlook. Their magic is intimate and insidious - bolts of condensed night, bodies dissolved into formless gloom, convincing duplicates raised from mere silhouette. Yet for all their command over shadow, they remain dependent on the interplay with light; without contrast, their art fades. They carry a bonded creature of darkness as extension of will and leverage against foes, and their cloak itself seems woven from twilight.
+
+Cantrips:
+- Create a pocket of darkness large enough to hide in or obscure sight
+- Make your voice echo from multiple directions simultaneously
+- Cause nearby shadows to writhe and move with unnatural purpose
+- Compress your body briefly to slip through narrow openings
+- Leave behind a lingering shadow duplicate that fades after moments
+- Detect living creatures by sensing their shadows through walls
+
+1) Shadow Bolt (Combat +INT)
+When you hurl a bolt of condensed shadow energy at an enemy, roll+INT.
+ WIN: Deal Harm 3 and choose one: blind them for the scene, drain their resolve so they hesitate before acting, or leave no trace that you attacked.
+ HIT: Deal Harm 2 and choose one: your attack draws attention from nearby enemies, you feel a chill backlash (Harm 1), or the target senses shadow magic at work.
+ MISS: The bolt dissipates harmlessly and the enemy takes a moment to strike back at you with Harm 2.
+
+2) Shadow Step (Exploration +DEX)
+When you slip into one shadow and emerge from another within sight, roll+DEX.
+ WIN: You arrive instantly and silently where you intended.
+ HIT: You arrive but make noise or take longer than expected; nearby creatures notice movement in the shadows.
+ MISS: You emerge somewhere else entirely - a place of deeper darkness that is not safe.
+
+3) Shadow Form (Magic +WIS)
+When you dissolve your body into living shadow, roll+WIS.
+ WIN: You become intangible for as long as you wish, passing through walls and immune to physical harm.
+ HIT: You remain in shadow form but lose one benefit: you cannot pass through solid objects, or you are vulnerable to bright light, or you cannot speak.
+ MISS: The transformation goes wrong; your shadow detaches from you and moves on its own while you stand exposed.
+
+4) Shadow Puppet (Social +CHA)
+When you raise a convincing shadow duplicate of yourself or another person, roll+CHA.
+ WIN: The puppet acts exactly as you will it for the duration of the scene.
+ HIT: The puppet is convincing but has its own agenda; it may betray your intentions at a critical moment.
+ MISS: The puppet forms but is grotesque and hostile; everyone present sees through the illusion immediately.
+
+5) Veil of Night (Stealth +CON)
+When you wrap yourself in shadow to hide, sneak past guards, or deceive observers, roll+CON.
+ WIN: You become perfectly concealed; no one notices your presence or actions.
+ HIT: You remain hidden but someone develops a suspicion that something is wrong.
+ MISS: Your shadow flickers and betrays you; whoever was watching now knows exactly where you are.
+
+6) Bond with the Darkling (Thematic)
+Your bonded shadow creature extends your reach and influence. When you use it as leverage in negotiations or to intimidate opponents, they must yield or face its attack. If they choose to fight it, it deals Harm 2 before being driven off. You may also send it ahead to scout; when it returns, gain a Clue about what lies beyond.
+

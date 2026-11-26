@@ -1,0 +1,47 @@
+[II] OG Skaven Mage | Heart: 2
+Caster: Level II: Arcane (Evocation, Transmutation), Eldritch (Curse, Void)
+Signature: Looks(Eccentric) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+A warpstone-addled spellcaster from the warrens beneath the world, equal parts sorcerer and schemer. You channel the Horned Rat's chaotic favour through rituals of plague, shadow, and unstable technology, always sacrificing others to climb one rung higher in the endless rat race for power. Your magic works, but at a price you never pay yourself.
+
+Cantrips:
+- Flicker into brief invisibility among shadows
+- Cause a wound to fester with unnatural speed
+- Make a small object burst into green warpfire
+- Summon a cloud of choking, stinking smoke
+- Teleport a short distance in a skittering blur
+- Infuse a weapon with crackling static charge
+
+1) Warpstone Surge (Magic +INT)
+When you crush and consume warpstone to power a spell beyond its normal limits, roll+INT.
+ WIN: The magic erupts with terrible force; your spell achieves its full effect and the GM grants you one additional magical consequence of your choice.
+ HIT: Your spell works but the warpstone burns through you; take Harm 1 and describe a temporary mutation or physical change that fades in an hour.
+ MISS: The warpstone rejects you; take Harm 2, your spell fizzles into something worse than nothing, and the GM describes how it backfires on those nearest to you.
+
+2) Sacrifice to the Horned Rat (Thematic +WIS)
+When you offer a living creature or valuable object as tribute to the Horned Rat in exchange for immediate aid, choose one:
+- A minor creature yields a momentary burst of luck; your next roll this scene gains no penalty from disadvantage.
+- A sentient being grants power over death; one ally who would fall unconscious instead stirs back with Harm 1.
+- Something precious to you opens the way; you may pass through any barrier or obstacle as if it were mist, but it is destroyed in the process.
+
+3) Plague of Betrayal (Magic +CHA)
+When you cast a spell that spreads disease among your enemies while whispering suspicion into their minds, roll+CHA and choose one:
+ WIN: They fall ill with Harm 1 each and turn on one another; pick two foes to fight or flee from each other.
+ HIT: The plague takes hold but so does the paranoia in you; take Harm 1 and describe a delusion that colours your next decision.
+ MISS: The disease spreads uncontrollably; everyone within earshot including allies takes Harm 1, and the GM chooses one person who now believes you caused it deliberately.
+
+4) Warp-Tech Improvisation (Crafting +INT)
+When you scavenge parts to build or modify a magical device under pressure, you may create it instantly but must accept one flaw: it is unstable and might explode for Harm 2 at an inopportune moment; it requires a constant supply of warpstone dust to function; or it attracts the attention of something that wants it more than you do. The GM decides when the flaw manifests.
+
+5) Skitter into Shadow (Stealth +DEX)
+When you use shadow magic to vanish and reappear elsewhere, roll+DEX.
+ WIN: You slip away unseen and may take one additional action before anyone notices your absence.
+ HIT: You escape but leave behind a trace; the GM chooses whether someone finds an item of yours, sees your shadow linger too long, or hears the skittering echo of your departure.
+ MISS: The shadows grab hold of you; you reappear somewhere unexpected and take Harm 1 from whatever you land on or in.
+
+6) The Rat Ascends (Narrative +CON)
+When you are reduced to Harm 4 or more and refuse to fall, roll+CON.
+ WIN: Your body erupts into a temporary monstrous form; for the rest of the scene you deal Harm 2 with unarmed attacks and may make one additional attack each turn, but when it ends you collapse unconscious.
+ HIT: You surge forward with desperate strength; gain one extra attack this turn and ignore all Harm until the end of the scene, then take Harm 3 as your body fails.
+ MISS: The transformation goes wrong; you become something even the Horned Rat does not recognise, and the GM describes what happens to you for the rest of the session.
+

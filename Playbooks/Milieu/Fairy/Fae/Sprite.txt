@@ -1,0 +1,41 @@
+[I] Fairy / Sprite | Heart: 1
+Signature: Looks(Striking) Background(Rural) Drive(Duty) Weapon(Light) Armour(Standard) Mobility(Augmented) Kit(Survival)
+
+Sprites are forearm-sized forest wardens with mosaic dragonfly wings, chromatic hair and tattooed skin. Proud beyond reason, they serve as elven scouts and assassins whose stinging poisoned blades belittle their stature. They take every slight as mortal insult, yet remain fiercely loyal to those who earn their respect.
+
+1) Sting of the Thorn (COMBAT +DEX)
+When you strike with your poisoned blade, roll+DEX.
+ WIN: Your strike lands true and the poison takes immediate effect. Deal Harm 2 and choose one: they are paralysed, disoriented (-1 ongoing), or bleed out over time.
+ HIT: The poison works but they resist long enough to retaliate. Deal Harm 1 and they make a free attack against you.
+ MISS: Your blade misses and the poison splashes back. You take Harm 1 from your own toxin.
+
+2) Whisper of the Canopy (STEALTH +WIS)
+When you move silently through forest or undergrowth, roll+WIS.
+ WIN: You become one with shadows and leaves, invisible and untraceable until you choose to reveal yourself. Gain a Clue about nearby threats.
+ HIT: You remain hidden but leave a subtle clue behind - a fallen leaf, faint shimmer, or displaced twig that sharp-eyed foes might notice.
+ MISS: Your presence is betrayed by rustle or glint. Enemies are alerted and one moves to intercept you.
+
+3) Pride of the Forest (SOCIAL +CHA)
+When you demand respect or retribution for a slight against you or your domain, roll+CHA.
+ WIN: Your commanding presence makes them hesitate, flee, or offer amends immediately. They remember this encounter fondly.
+ HIT: They comply but only out of fear or mockery. They will seek revenge later when you are vulnerable.
+ MISS: Your demand is met with laughter or hostility. The conflict escalates and they draw their weapons.
+
+4) Mosaic Wings (RISK +DEX)
+When you take flight to evade danger or pursue a target, roll+DEX.
+ WIN: You soar effortlessly above the fray, leaving enemies grounded and bewildered. Choose your new position freely.
+ HIT: You fly but your wings catch light or make noise, drawing attention from others nearby who were not previously involved.
+ MISS: A sudden gust or obstacle grounds you abruptly. You take Harm 1 and land in an exposed position.
+
+5) Venomcraft (CRAFTING +INT)
+When you harvest or concoct poison from forest materials, roll+INT.
+ WIN: You create a potent toxin with devastating effect of your choice - paralysis, agony, madness, or death over time.
+ HIT: The poison works but has an unintended side effect such as instability, affecting the wrong target, or requiring unusual delivery method.
+ MISS: The process backfires and you or a nearby ally suffer the poison's effects yourself. Take Harm 1.
+
+6) Heart of the Grove (MAGIC +WIS)
+When you call upon the forest for aid in dire need, roll+WIS.
+ WIN: The forest answers with shelter, healing, or powerful ally such as awakened tree or swarm of insects. Choose one concrete benefit.
+ HIT: The forest responds but its aid comes at a cost - it demands a favour, draws unwanted attention, or binds you to protect something new.
+ MISS: The forest turns against you, seeing you as intruder. Vines snare you and creatures close in. Take Harm 1.
+

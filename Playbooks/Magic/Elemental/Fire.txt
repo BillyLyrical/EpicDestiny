@@ -1,0 +1,86 @@
+# The Fire Grimoire
+
+This weathered tome, bound in heat-warped leather that still radiates warmth, contains the accumulated knowledge of fire magic passed down through generations of pyromancers. The spells within are not mere tricks but transactions with the primal force of flame itself; each casting demands payment in energy, risk, or both. The book's pages are stained with soot and its margins filled with warnings about backfires, unintended ignitions, and the insatiable hunger of fire spirits once summoned. Practitioners who master these arts learn that fire is never truly extinguished - it merely waits for the next spark to reignite it.
+
+[Cantrips]
+- Spark a candle to life without match or flint
+- Warm your hands against an invisible pocket of heat
+- Make embers glow brighter in a dying hearth
+- Create a brief flash of light like striking flint
+- Cause a small object to smoulder and smoke briefly
+- Produce the sound of crackling fire from empty air
+
+[Spells]
+
+1) Produce Flame (I, Primal/Elemental [Fire], WIS)
+When you snap your fingers and will a small flame to life in your palm:
+ WIN: You conjure a torch-sized flame that sheds bright light in a 20-foot radius. It does not burn you or your clothing. You can hurl it as a ranged attack (dealing 1 Harm), or use it to ignite flammable objects.
+ HIT: The flame appears, but choose 1: it flickers dangerously and may go out in strong wind, it is hotter than intended so you take 1 Harm if you hold it too long, or it is visible from a great distance.
+ MISS: The flame erupts as a small explosion in your face. Take 1 Harm and lose your eyebrows for the scene. Mark XP.
+
+2) Burning Hands (I, Primal/Elemental [Fire], WIS)
+When you thrust your open palms forward and unleash a cone of searing flame:
+ WIN: The flames wash over everything within reach, dealing 2 Harm to all targets caught in the blast. Flammable objects ignite and thin metal or glass melts.
+ HIT: The flames erupt, but choose 1: the cone is narrower and only hits one target, the fire is weaker at 1 Harm, or you singe your own hands for 1 Harm.
+ MISS: The fire backfires, scorching your arms and chest. Take 2 Harm and your clothing catches fire; spend an action to put it out. Mark XP.
+
+3) Heat Metal (I, Primal/Elemental [Fire], WIS)
+When you point at a metal object within reach and cause it to glow red-hot:
+ WIN: The metal becomes searing hot. If it is armour or a weapon, the wielder must drop it or take 2 Harm. If it is a lock or hinge, it weakens or melts. The heat lasts several minutes.
+ HIT: The metal heats up, but choose 1: it takes a few seconds to reach dangerous temperature, giving the target time to drop it, it is not hot enough to cause harm but makes holding it uncomfortable (-1), or you accidentally heat multiple objects including your own gear.
+ MISS: The metal becomes impossibly cold instead, freezing solid and becoming brittle. If struck it shatters, and the sudden cold causes a burst of frost that deals 1 Harm to you. Mark XP.
+
+4) Flame Blade (I, Primal/Elemental [Fire], WIS)
+When you draw a blade of pure flame from thin air:
+ WIN: You wield a fiery weapon that deals 2 Harm and ignores armour. It sheds bright light and can ignite flammable materials. The blade lasts for several minutes while you hold it.
+ HIT: The blade forms, but choose 1: it is shorter like a dagger at 1 Harm, it is unstable and may flicker out if you take damage, or it is so bright it gives away your position (-1 to stealth).
+ MISS: The blade explodes in your hand, dealing 1 Harm to you and setting your clothes on fire. Mark XP.
+
+5) Fire Shield (I, Primal/Elemental [Fire], WIS)
+When you wrap yourself or an ally in a flickering aura of protective flame:
+ WIN: The recipient gains +1 Armour against physical attacks and any creature that strikes them in melee takes 1 Harm from the fire. The shield also provides resistance to cold damage for several minutes.
+ HIT: The shield forms, but choose 1: it is weaker with no armour bonus and only 1 Harm to attackers, it is visible and intimidating causing -1 to social rolls with non-combatants, or it consumes oxygen making you winded (-1 to physical rolls).
+ MISS: The shield is too hot; you catch fire. Take 1 Harm each turn until you extinguish yourself by spending an action. Mark XP.
+
+6) Flaming Sphere (I, Primal/Elemental [Fire], WIS)
+When you conjure a rolling ball of fire and send it careening across the floor:
+ WIN: The sphere rolls in a direction of your choosing, dealing 2 Harm to any creature it passes through. It ignites flammable objects and leaves a trail of burning ground. You can direct it each turn as an action for several minutes.
+ HIT: The sphere forms, but choose 1: it is slower at 10 feet per turn instead of 20, it is smaller dealing only 1 Harm, or you can only control it for a few moments before it dissipates.
+ MISS: The sphere explodes prematurely, dealing 1 Harm to you and everyone nearby. Mark XP.
+
+7) Wall of Fire (II, Primal/Elemental [Fire], WIS)
+When you sweep your arm and create a roaring curtain of flame up to 20 feet long and 10 feet high:
+ WIN: The wall blocks passage. Any creature that passes through takes 4 Harm (or 2 if they move quickly). The wall also emits intense heat, forcing anyone within 10 feet to Defy Danger or take 1 Harm per turn. It lasts for the scene.
+ HIT: The wall rises, but choose 1: it is shorter at only 5 feet high and can be jumped over, it is narrower at 10 feet long, or it requires constant fuel so you must feed it with your own energy causing 1 Harm per turn you maintain it.
+ MISS: The wall erupts chaotically; flames burst in all directions. Everyone in a 20-foot radius takes 2 Harm and the area becomes difficult terrain. Mark XP.
+
+8) Fireball (II, Primal/Elemental [Fire], WIS)
+When you launch a bead of scorching fire to a point within range where it explodes:
+ WIN: The fireball deals 4 Harm to all targets in a 20-foot radius. Objects catch fire and the blast leaves a scorched crater. Allies caught in the blast take 2 Harm unless they dive for cover.
+ HIT: The fireball detonates, dealing 3 Harm to all in the area. Choose 1: the blast is larger than intended catching allies or innocents, it ignites something important you did not want burned, or you singe yourself in the process for 1 Harm.
+ MISS: The fireball fizzles but the energy backfires; you take 2 Harm and are thrown backward 10 feet. Mark XP.
+
+9) Fire Storm (II, Primal/Elemental [Fire], WIS)
+When you call down a conflagration that rains fire in a wide area:
+ WIN: The area is consumed by swirling flames. All creatures within take 4 Harm (or 2 with a successful Defy Danger). Structures burn and the ground becomes molten for the rest of the scene, dealing 1 Harm per turn to those who enter.
+ HIT: The fire storm hits, but choose 1: the area is smaller at a 20-foot radius, the damage is reduced to 3 Harm, or you lose control so the flames spread unpredictably possibly hitting allies or setting unintended fires.
+ MISS: The storm fails to manifest but the air becomes superheated. Everyone in the area including you takes 2 Harm from heat exhaustion, and you cannot cast fire spells for the rest of the scene. Mark XP.
+
+10) Incendiary Cloud (II, Primal/Elemental [Fire], WIS)
+When you conjure a roiling cloud of ash and embers that fills a large area:
+ WIN: The cloud deals 3 Harm per turn to anyone inside and obscures vision completely. It lasts for several turns and you can move it slowly. Creatures that start their turn in the cloud take damage and must Defy Danger to escape.
+ HIT: The cloud forms, but choose 1: it is smaller at a 10-foot cube, it is less damaging at 2 Harm per turn, or it is stationary and cannot be moved.
+ MISS: The cloud explodes into a fireball centered on you. You take 3 Harm and everyone nearby takes 2 Harm. Mark XP.
+
+11) Fire Elemental Form (III, Primal/Elemental [Fire], WIS)
+When you allow the flame to consume your body, transforming into a living being of fire:
+ WIN: You become a humanoid shape of pure flame for the scene. You are immune to fire damage, deal 3 Harm to anyone who touches you, and can move through fire unharmed. Physical weapons cannot harm you, but water or strong wind can extinguish you. You can speak and cast spells, though any spell with a material component may be consumed.
+ HIT: The transformation works, but choose 1: you cannot speak or cast spells while in this form, you leave a trail of fire that ignites everything you touch, or the form is unstable so you must Defy Danger each turn to maintain it.
+ MISS: The fire consumes you partially; you take 3 Harm, your clothes burn off, and you are disoriented (-1 to all rolls) until you recover. Mark XP.
+
+12) Summon Fire Elemental (III, Primal/Elemental [Fire], WIS)
+When you draw a circle of flame, place the coal at its centre, and call upon the primordial spirit of inferno:
+ WIN: A Greater Fire Elemental erupts from the flames; a towering incandescent being of living fire. It obeys your commands for the scene, attacks with 4 Harm ignoring armour, can set anything alight with a touch, and is immune to non-magical physical damage. It remains until dismissed or banished.
+ HIT: The elemental appears, but choose 1: it is bound to a specific task and will not deviate, it is smaller as a Lesser Fire Elemental dealing 3 Harm, or it is dangerously wild so it will attack the nearest source of fuel including your allies if not constantly commanded.
+ MISS: The elemental erupts uncontrollably, setting everything in a 30-foot radius ablaze. Everyone takes 4 Harm and the area becomes an inferno that spreads rapidly. You must Defy Danger to escape or take additional harm. Mark XP.
+

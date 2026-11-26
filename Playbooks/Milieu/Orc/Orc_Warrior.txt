@@ -1,0 +1,41 @@
+[II] Orc / Orc Warrior | Heart: 4
+Signature: Looks(Imposing, Ragged) Background(Military, Rural) Drive(Survival, Revenge) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat, Survival)
+
+The Orc Warrior is a creature of bonecrushing fury and ironhide endurance, forged in a world where every victory demands blood and sacrifice. They do not fight for glory or redemption - they fight because the world demands it, and they have learned to answer with tooth, claw, and unyielding rage. Their strength comes from consuming what defeats them, from the hearts of fallen enemies and the echoes of dead comrades who still whisper in the dark.
+
+1) Bonecrash Fury (COMBAT +STR)
+When you unleash your rage in battle and swing for the kill, roll+STR.
+ WIN: You deal Harm 3; your target staggers back, giving you a clear opening against another foe.
+ HIT: You deal Harm 2 but strike wildly - choose one: hit an ally for Harm 1, or lose track of attackers until next round.
+ MISS: Your rage turns inward; you collapse exhausted and take Harm 2 from your own wild swing missing entirely.
+
+2) Heart-Eater's Bargain (THEMATIC +CON)
+When you rip out and consume the heart of a fallen enemy, roll+CON.
+ WIN: You absorb their strength - gain a Clue about their greatest fear or secret, and they cannot be raised as an undead creature.
+ HIT: You gain their strength but inherit a fragment of their memories; the GM reveals one troubling truth you now share with them.
+ MISS: The heart poisons you; take Harm 1 and until you perform a cleansing ritual (GM's choice), you hear their voice urging you toward their unfinished business.
+
+3) War-Stomp (SOCIAL +CHA)
+When you stomp the ground and roar to cow your enemies into submission, roll+CHA.
+ WIN: Your foes falter; they must yield ground or flee, giving your warband a clear tactical advantage.
+ HIT: They hesitate in fear but their leader rallies them with a desperate speech - the GM describes what they promise each other.
+ MISS: Your stomp draws laughter from your enemies, and one of them steps forward to challenge you personally.
+
+4) Ironhide Endurance (RISK +DEX)
+When you twist away from a killing blow meant to end you, roll+DEX.
+ WIN: You dodge entirely and land in a position to strike back at Harm 2.
+ HIT: You take Harm 1 but survive the blow; your enemies see you as wounded prey and press their attack.
+ MISS: The blow catches you square; take Harm 3 and drop whatever you are holding.
+
+5) Ancestral Howl (MAGIC +WIS)
+When you tap into the primal fury of your ancestors before a great fight, roll+WIS.
+ WIN: Your warband fights with renewed savagery - they deal Harm 2 instead of their normal damage until the battle ends.
+ HIT: They gain courage but become reckless; they charge without regard for cover or strategy.
+ MISS: The howl echoes too long; your allies are inspired but so is something in the darkness watching, and it moves closer.
+
+6) Echoes of the Warband (NARRATIVE +CHA)
+When you call upon the spirits of fallen comrades to aid you in a desperate moment, roll+CHA.
+ WIN: Their voices guide your hand; you gain a Clue about how to defeat your current foe that only they would know.
+ HIT: They answer but demand a toll - choose one: surrender a piece of gear, forget one memory, or speak in their voice until scene's end.
+ MISS: The spirits are angered by your summons; they turn on you and whisper accusations of how you failed them in life.
+

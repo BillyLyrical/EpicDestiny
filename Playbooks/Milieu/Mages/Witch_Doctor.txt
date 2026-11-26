@@ -1,0 +1,50 @@
+[II] Witch Doctor | Heart: 2
+Caster: Level II: Divine (Restoration, Curse)
+Signature: Looks(Eccentric) Background(Rural) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Witch Doctor wears many masks - healer and poisoner, priest and politician, believer and cynic. He shakes his rattle of grandmothers' bones and chants over sacred herbs, commanding the tribe's faith while privately wondering if any of it is real. His power grows from their belief, yet he fears what lurks beyond the veil he pretends to control. Every ritual risks drawing attention from entities that cannot be dismissed with clever words or staged omens.
+
+Cantrips:
+- Summon a puff of sacred smoke that obscures vision briefly
+- Make bones rattle and click in eerie patterns without touching them
+- Cause a small wound to bleed or stop bleeding at will
+- Produce the sound of distant drums from an empty space
+- Make herbs taste bitter or sweet as you choose
+- Create the illusion of a flickering candle flame
+
+1) Ritual of Healing (Recovery +WIS)
+When you perform a healing ritual with herbs, chants, or sacred objects on an injured person, roll+WIS.
+ WIN: They recover fully - all Harm is removed.
+ HIT: They heal but the spirits demand payment - they must give up something precious to you, or you take Harm 1 as the cost falls on you.
+ MISS: The ritual attracts a hungry spirit instead of healing energy - the injured person takes Harm 2 and now a restless ghost haunts them.
+
+2) Bone Rattle Divination (Exploration +INT)
+When you shake your rattle of grandmothers' bones to consult the spirits about an uncertain situation, roll+INT.
+ WIN: The ancestors speak clearly - gain 3 Clues about what you seek to know.
+ HIT: You receive a vision but it's twisted by ancestral pettiness - gain 2 Clues but one is deliberately misleading or reveals something embarrassing about your own past.
+ MISS: A wrong spirit answers, one that resents being disturbed - you learn nothing and that spirit now knows where you are; the GM introduces an unwanted spiritual presence into your affairs.
+
+3) Mask of Authority (Social)
+When you don your ceremonial mask and rattle before a group to assert spiritual authority, choose one:
+- Command them to act as you direct for this scene, but they may question you afterward when the mask comes off.
+- Inspire them with visions of glory or doom that make them brave or desperate - they ignore Harm 1 for this encounter but become reckless.
+- Bind them in sacred oath; if they break it, an ancestor will notice and punish them (you decide how).
+
+4) Curse of the Ancestors (Magic +CON)
+When you invoke ancestral wrath against an enemy through ritual words and gestures, roll+CON to endure their power as it passes through you.
+ WIN: The curse takes hold - the target suffers a specific affliction you declare (blindness, madness, or failure at one task). They must overcome it through their own efforts or your aid.
+ HIT: The curse works but the ancestors mark you too - the target suffers your chosen affliction and you gain Harm 1 as ancestral resentment clings to you; they can sense your involvement.
+ MISS: The ancestor's wrath is greater than expected and turns partly on you - the target takes only minor trouble (your choice) while you suffer a lasting curse of your own making that the GM describes.
+
+5) Psychopomp's Journey (Narrative +WIS)
+When you guide a dying person's soul or commune with the dead through trance, roll+WIS.
+ WIN: The journey succeeds - the soul passes peacefully and returns to you with vital knowledge from beyond (gain 2 Clues) or the dead speak directly to answer your question.
+ HIT: You reach them but something clings to you on the way back - gain 1 Clue or the answer, but now a fragment of death follows you; once per session the GM may have it whisper a warning that costs you Harm 1.
+ MISS: The boundary thins too much and what's beyond notices you - no knowledge comes, but something from the other side has taken an interest in crossing over permanently; introduce a new supernatural threat.
+
+6) Cynical Manipulation (Social +INT)
+When you exploit others' superstitions through staged omens, fake prophecies, or manufactured rituals to gain advantage, roll+INT.
+ WIN: They believe completely - achieve your desired outcome and they act on their own initiative to support it without further prompting from you.
+ HIT: The manipulation works but requires ongoing maintenance - achieve your goal for now, but you must perform another ritual or sign within a week or the illusion collapses and they realise what you did.
+ MISS: Someone sees through the trickery - not only does your scheme fail, but word spreads that the Witch Doctor's powers are questionable; lose face with any tribe or group who values spiritual authority.
+

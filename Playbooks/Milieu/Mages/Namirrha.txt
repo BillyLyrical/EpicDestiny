@@ -1,0 +1,50 @@
+[III] Namirrha | Heart: 3
+Caster: Level III: Eldritch (Curse, Pact)
+Signature: Looks(Imposing) Background(Academic) Drive(Revenge) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The sorcerer who learned black magic for petty revenge and found himself elevated to opulent power beyond his wildest dreams. Namirrha commands dark creatures, indulges in lavish displays bought with souls, and reshapes the world through spells of ruin. His vengeance consumes him even as it crowns him - a tragic figure draped in silk and shadow, forever bargaining with powers that smile back.
+
+Cantrips:
+- Summon a wisp of shadow to obscure vision or carry small objects
+- Cause a flame to burn black and cold, revealing hidden writing
+- Make your voice echo as if from great distance or multiple throats
+- Turn water bitter or wine sour with a gesture
+- Bind a minor spirit to an object for one task
+- Create the illusion of decay on any surface touched
+
+1) Dark Eidolon (Magic +INT)
+When you summon or command a creature of darkness to do your bidding, roll+INT.
+ WIN: The creature obeys without question and remains under your control until dismissed.
+ HIT: The creature complies but demands a price - Harm 1 to you, a Clue revealed about it, or it acts on its own agenda once the task is done. Choose one.
+ MISS: The creature turns against you dealing Harm 2, or your summoning attracts a more powerful entity that now claims attention.
+
+2) Opulent Decadence (Social +CHA)
+When you use wealth, influence, or dark magic to indulge in luxury or impress others, roll+CHA.
+ WIN: Your display leaves them in awe; they grant your request or back down from confrontation.
+ HIT: They are impressed but one occurs - choose: a rival takes note and plots against you, your indulgence reveals a Clue about your dark sources, or someone present feels slighted and harbours resentment.
+ MISS: Your display backfires; it exposes the dark cost of your wealth, revealing to observers that your luxury is bought with blood or souls.
+
+3) Revenge Unbound (Thematic +WIS)
+When you channel hatred for an enemy who wronged you into fueling your magic against them, roll+WIS.
+ WIN: Your magic strikes devastatingly; the target suffers Harm 3 and is shaken, hesitating in their actions.
+ HIT: Your magic succeeds dealing Harm 2, but it consumes part of you - take Harm 1 or reveal a personal Clue about your grudge to those nearby.
+ MISS: Your hatred consumes you; your magic spirals out of control dealing Harm 2 to yourself and one ally or bystander chosen by the GM.
+
+4) Sorcerer's Bargain (Narrative +CHA)
+When you negotiate a pact with a dark power, state what you seek and choose your price before rolling+CHA.
+ WIN: You gain exactly what you sought at the agreed price; the power honours its word - for now.
+ HIT: You gain what you wanted but the cost is steepened - take Harm 1, bear a visible mark of the pact, or owe one additional task to the power. Choose one.
+ MISS: The dark power betrays you, twisting your wish into a nightmare; it takes something precious from you and grants only a mockery of what you sought.
+
+5) Black Magic Unleashed (Combat +INT)
+When you cast a spell of destruction, corruption, or control in the heat of conflict, roll+INT.
+ WIN: Your spell works perfectly; choose one - deal Harm 3 to a target, corrupt an object making it useless to enemies, or compel a single enemy to act against their will this scene.
+ HIT: Your spell works but has unintended consequences - deal Harm 2 instead of 3, or your effect draws unwanted attention from a powerful force now aware of you.
+ MISS: Your spell backfires catastrophically; deal Harm 2 to yourself and one ally, or the target is unaffected and gains a Clue about your methods.
+
+6) Architect of Ruin (Exploration +WIS)
+When you use dark magic over an extended period to reshape the world - creating a fortress, ruin, or monument - roll+WIS at the end of your work.
+ WIN: Your creation stands as intended; it provides shelter, defences, or a symbol of power that influences those who see it.
+ HIT: Your creation works but leaves behind a lingering curse affecting all within it, or draws attention from powerful forces who now watch your domain.
+ MISS: Your magic spirals out of control; the landscape is altered chaotically dealing Harm 2 to anyone nearby and leaving a permanent scar on the land.
+

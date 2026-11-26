@@ -1,0 +1,51 @@
+[II] OG Grim Witch | Heart: 2
+Caster: Level II: Primal (Flora, Fauna), Eldritch (Curse, Pact)
+Signature: Looks(Eccentric) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The OG Grim Witch is an ancient force of nature who trades in bargains, curses, and potions that always carry a catch. She speaks to animals and spirits, vanishes into shadows, and reveals truths that unravel everyone involved - herself included. Her power grows through deals made and broken, but every gain exacts its price in fairy tale logic: technically correct, cruelly literal, and impossible to escape once sealed.
+
+Cantrips:
+- Cursed Object: Enchant an item to bring misfortune to its wielder when used.
+- Familiar's Eyes: See through your familiar's eyes wherever it roams.
+- Bewitching Glamour: Alter your appearance to seem more alluring or terrifying.
+- Ward of Thorns: Create a barrier of thorny vines that harms those who pass.
+- Flight of the Crow: Transform into a crow or summon crows to harass foes.
+- Everlasting Ember: Create a magical flame that never goes out and burns through obstacles.
+
+1) Bargain with the Dark (Social +CHA)
+When you offer a deal or pact to someone, roll+CHA.
+ WIN: They accept your terms and must honour them; you gain leverage over their future actions.
+ HIT: They can refuse, but you learn a deep secret about them that could ruin them if revealed.
+ MISS: The bargain binds you as much as them; they discover an obligation you now owe.
+
+2) Hex of Misfortune (Magic +WIS)
+When you curse someone with ill luck, roll+WIS. On a 10+ choose 2, on a 7-9 choose 1:
+- The curse lasts until the next full moon or until they make a costly sacrifice to break it.
+- It spreads to those closest to them, tainting their allies and loved ones equally.
+- You remain undetected as the source; blame falls on someone else entirely.
+On a miss, the curse rebounds: you suffer its effects first while they watch in delight.
+
+3) Whispers of the Forest (Exploration +WIS)
+When you seek guidance from nature spirits or ancient trees, roll+WIS.
+ WIN: The spirits reveal a hidden truth, path, or weakness that will turn the situation.
+ HIT: They answer, but their guidance comes with a price you must pay before following it.
+ MISS: The spirits mock you; they reveal something true about your own fears instead.
+
+4) Cauldron's Boon (Crafting +INT)
+When you brew a potion or elixir under pressure, roll+INT.
+ WIN: You create a potent concoction with exactly the effect you intended.
+ HIT: The potion works, but it has an unintended side effect that will manifest soon.
+ MISS: The ingredients rebel; the potion mutates into something alive and hostile to all present.
+
+5) Enchanting Presence (Social +CHA)
+When you use your charm to sway a crowd or individual, roll+CHA.
+ WIN: They are captivated and do as you ask without question.
+ HIT: They comply, but their loyalty is fleeting; they will turn on you when pressed.
+ MISS: Your glamour slips; they see the rotting truth beneath and recoil in horror at you.
+
+6) Grim Revelation (Magic +INT)
+When you unveil a dark truth or hidden fear to shake someone, roll+INT.
+ WIN: The target is shaken into vulnerability; they yield to your will or flee in terror.
+ HIT: The truth is revealed, but it also exposes something about you that others now know.
+ MISS: You reveal the wrong truth - one that binds you to them or their fate forever.
+

@@ -1,42 +1,40 @@
-[I] Midsummer Revel | Heart: 1 | Size/Cohesion: Swirling Court / Enchanted Step
-Signature: Looks(Striking) Background(Mystic) Drive(Rebellion) Weapon(Martial) Armour(None) Mobility(Foot) Kit(Influence)
+[II] Crowds / Midsummer Revel | Heart: 2 | Size: 3 | Morale: 4
+Population: ~80 fae spirits, sprites, and enchanted dancers gathered around a sacred hill or ring at midnight
+Caster: II: Illusion (Charm, Glamour, Sonic)
+Signature: Looks(Striking) Background(Outsider) Drive(Devotion) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
 
-A wild, enchanted court of dancing fae spirits, pipers, and named leads (such as the Queen of the Hill or Lord of Misrule) who move as a glittering procession through midnight glades and mortal feasts. Because they rely on glamour, music, and shifting fae whim rather than armour or heavy iron, cold iron, harsh daylight, and broken rhythms quickly turn revelry into peril.
+The Midsummer Revel is a wild court of fae spirits who weave hypnotic music and trap mortals in endless revelry. The Queen of the Hill guards the sacred mound with ancient caution, while the Piper of the Revel hungers to lure more wanderers into the dance. Sprites bicker over which mortal makes the best captive, and some secretly covet human trinkets brought into the ring. The court must gather at midnight under moonlight; dawn scatters them back to their slumbering mounds. Cold iron shatters their enchantments, so they bar metal from the revel grounds - a rule mortals often break with tragic results.
 
 1) Hypnotic Midnight Piping (Performance +CHA)
-When you play enchanted pipes and flutes to draw listeners into your rhythm and step, roll+CHA.
- WIN: They fall into the measure; gain a Clue about their intent and guide their movement.
- HIT: The music catches, but choose 1: suffer Harm 1 from a sharp clash, or your Cohesion drops to Fractious.
- MISS: The tune sours; your Cohesion drops to Fractious and the spell snaps.
+When your court plays enchanted music to bewitch a crowd or enemy force within earshot of the ring, roll+CHA.
+ WIN: The target is entranced and steps helplessly into the dance; gain a Clue about their deepest desire.
+ HIT: They are entranced but choose 1: step Morale down as dancers get too wild, take Harm 1 from sudden clash, or an iron-willed foe resists partially.
+ MISS: The music turns sour; take Harm 2 and step Morale down by 1.
 
 2) Vanishing at Dawn (Stealth +DEX)
-When you slip into morning mist, shadows, or a faerie mound to evade pursuit, roll+DEX.
- WIN: You melt away without a trace; leave pursuers behind and gain a Clue about the ground.
- HIT: You slip clear, but choose 1: your Size thins, or you drop a telling trinket.
- MISS: Morning light catches you out; your Cohesion drops to Fractious and you suffer Harm 2.
+When the revel melts into morning mist or behind the ancient hill to escape pursuit, roll+DEX.
+ WIN: The court vanishes completely, leaving only dew-ringed grass and a faint scent of honeysuckle.
+ HIT: You slip away but choose 1: step Size down as a sprite gets left behind, leave a trail of silver glitter, or drop a stolen mortal trinket.
+ MISS: Dawn catches you unawares; take Harm 2 and step Size down by 1.
 
-3) Glamour of Deception (Social +WIS)
-When you weave shifting illusions over paths, faces, or clearings to mislead mortal eyes, roll+WIS.
- WIN: The glamour holds seamless; gain a Clue on what onlookers miss and lead them astray.
- HIT: The trick holds, but choose 1: your Cohesion drops to Fractious, or cold iron tears a gap.
- MISS: The illusion shatters; your Cohesion drops to Fractious and you suffer Harm 2.
+3) Glamour of Deception (Magic +WIS)
+When the revel weaves an illusion to disguise surroundings or fool mortal eyes within the ring's reach, roll+WIS.
+ WIN: The illusion is seamless and breathtaking; gain a Clue about what mortals truly fear.
+ HIT: The glamour holds but choose 1: cold iron exposes a rift, step Morale down to maintain it, or it slips for a brief second.
+ MISS: The glamour shatters into thorns; take Harm 2 and step Morale down by 1.
 
-4) Thorn-Briar Lash (Combat +STR)
-When you lash out with thorned briars, silver-rimmed sickles, and willow bows to drive back intruders, roll+STR.
- WIN: You tangle and cut them back; inflict Harm 2 and force foes to yield ground.
- HIT: You strike hard, but choose 1: suffer Harm 1 in the brambles, or your Size thins.
- MISS: Thorns recoil on your line; your Cohesion drops to Fractious and you suffer Harm 2.
+4) Slip the Century (Exploration +INT)
+When the revel steps across the temporal veil inside the faerie mound to glimpse past or future, roll+INT.
+ WIN: You learn 3 critical facts about events before or after by stepping through time-glimmers.
+ HIT: You learn 1 critical fact but choose 1: step Morale down, time moves too fast outside, or the vision is dizzying and confusing.
+ MISS: You get trapped in a temporal eddy; take Harm 2 and step Morale down by 1.
 
-5) Wild Revelry Endurance (Risk +CON)
-When you dance and push on through bitter cold, long marches, or strange magic without faltering, roll+CON.
- WIN: You keep the dance alive; clear Harm 1 and lock in an Enchanted Step.
- HIT: You endure, but choose 1: suffer Harm 1 from strain, or your Size thins.
- MISS: Exhaustion breaks the rhythm; your Cohesion drops to Fractious and you suffer Harm 2.
+5) Thorn-Briar Lash (Combat +STR)
+When the revel lashes out with thorned briars and razor vines to repel intruders who breach the ring, roll+STR.
+ WIN: You entangle and slice the target; deal Harm 2 and take no harm yourself.
+ HIT: You drive them back but choose 1: take Harm 1 in the tangle, step Size down as vines snap, or the target breaks free quickly.
+ MISS: The briars recoil onto the court; take Harm 2 and step Morale down by 1.
 
-6) Slip the Century (Exploration +INT)
-When you step across a temporal rift or faerie threshold to read shifting moments in time, roll+INT.
- WIN: You glimpse what shifts; gain two Clues about past or coming events and find a clean way through.
- HIT: You catch a glimpse, but choose 1: lose track of time outside, or your Cohesion drops to Fractious.
- MISS: Time eddies pull you off course; your Cohesion drops to Fractious and you suffer Harm 2.
-
+6) Century Dance Trap (Narrative)
+When you have entranced mortal foes within your ring and wish to trap them in endless revelry, step Morale down by 1. They dance until dawn or until someone outside breaks the circle with cold iron or true love's kiss. If broken prematurely, take Harm 2.
 

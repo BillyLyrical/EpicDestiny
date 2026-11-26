@@ -1,0 +1,47 @@
+[II] Wise | Heart: 2
+Caster: Level II: Divine (Restoration, Divination)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Scholarly)
+
+The Sage of Ages is a keeper of knowledge and guide to those who seek understanding. They research the past, teach the young, heal the wounded, and peer into the future through signs and omens. Their wisdom comes at a price - they see too much, know truths others would rather forget, and their physical frailty belies the weight they carry in mind and spirit.
+
+Cantrips:
+- Read ancient or damaged texts clearly
+- Calm a frightened animal with a word
+- Sense if someone nearby is lying
+- Light a candle without match or flame
+- Mend a small tear or break in an object
+- Recall any conversation you have had within the last week
+
+1) The Sage of Ages (Exploration +INT)
+When you recall or research something from history, lore, or ancient records, roll+INT.
+ WIN: You know it fully and it proves useful to your current situation.
+ HIT: You learn it but it is incomplete, outdated, or missing one crucial detail.
+ MISS: What you uncover is false, misleading, or reveals a truth that complicates matters dangerously.
+
+2) The Mentor's Lesson (Social +CHA)
+When you teach someone a skill, craft, or body of knowledge, roll+CHA. On 10+, they master it completely. On 7-9, choose one:
+ - They learn it but will need further practice to be reliable
+ - They grasp the basics but misunderstand one important aspect
+ - You must demonstrate personally, putting yourself at risk
+
+3) The Oracle's Vision (Magic +WIS)
+When you consult the stars, spirits, or signs for guidance about the future, roll+WIS. You may spend a Clue before rolling to gain an additional advantage: the vision comes with one specific actionable detail.
+ WIN: A clear, accurate vision of what lies ahead.
+ HIT: The vision is cryptic but true; interpret it carefully. Or choose to see clearly but suffer Harm 1 from the strain.
+ MISS: The signs show a false future that leads you astray, or reveal something terrible beyond your power to change.
+
+4) The Eye of Insight (Thematic)
+When you observe someone or something intently for a full minute in quiet contemplation, you may ask the GM one question about their true nature, hidden motives, concealed injuries, or secret details. They must answer truthfully and specifically. You can use this once per person or object per session.
+
+5) The Healer's Touch (Recovery +CON)
+When you use herbs, potions, prayer, or magic to heal someone's wounds or ailments, roll+CON.
+ WIN: They are healed completely and owe you a favour.
+ HIT: They recover partially; choose one - they retain Harm 1, or the remedy causes an unpleasant but non-fatal side effect.
+ MISS: The healing backfires; they suffer Harm 1 from complications of your treatment.
+
+6) Counsel in Crisis (Social +WIS)
+When someone is panicked, enraged, or acting irrationally and you attempt to calm them with reason and wisdom, roll+WIS.
+ WIN: They listen, calm down, and act rationally under your guidance.
+ HIT: They hear you but remain agitated; they will follow your advice only if given a concrete incentive or reassurance.
+ MISS: Your words fall on deaf ears or make matters worse - they become more frantic or turn their agitation toward you.
+

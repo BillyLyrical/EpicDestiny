@@ -1,0 +1,43 @@
+[I] Flanders | Heart: 2
+Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(None) Armour(Light) Mobility(Foot) Kit(Influence)
+
+The eternally cheerful neighbour who believes kindness can fix anything, even when the world keeps breaking. Your faith is genuine but your patience has limits; behind the catchphrases and potluck casseroles simmers a righteous fury that terrifies you more than anyone else. You help because it is right, not because it works - though sometimes, against all odds, it does.
+
+Cantrips: Bless a meal so it nourishes twice as much. Make flowers bloom briefly in barren soil. Cause a single tear to fall from an unwept eye. Silence all sound for one heartbeat. Warm cold hands with your own breath. Make a lost item briefly glow.
+
+1) Okily Dokily! (Social +CHA)
+When you offer help or kindness to someone in need, roll+CHA.
+ WIN: They accept gratefully and gain a tangible benefit; they owe you a favour.
+ HIT: They accept but it creates an unintended problem - choose: they become dependent on you, or your help draws unwanted attention from a third party.
+ MISS: Your kindness is misinterpreted as condescension or intrusion; they snap at you and withdraw into sullen silence.
+
+2) The Power of Prayer (Magic +WIS)
+When you seek divine guidance in a moment of crisis, roll+WIS.
+ WIN: You receive a clear sign - the GM tells you one concrete thing that will help right now.
+ HIT: The guidance is ambiguous; the GM gives you a cryptic clue that could mean several things, only one correct.
+ MISS: Your faith is tested harshly - you hear nothing but your own doubts echoing back, and take Harm 1 from spiritual exhaustion.
+
+3) Turn the Other Cheek (Thematic +CON)
+When you choose to forgive rather than retaliate against an insult or injury, roll+CON.
+ WIN: Your forgiveness disarms them; they reveal a secret or change their behaviour toward you for good.
+ HIT: They are momentarily stunned but recover; take -1 ongoing when dealing with them as their hostility simmers beneath the surface.
+ MISS: Your mercy is seen as weakness; they press their advantage and inflict Harm 1 on you, physical or social.
+
+4) Stupid Sexy Flanders (Social +DEX)
+When your earnest sincerity catches someone off guard at an awkward moment, roll+DEX.
+ WIN: They are completely disarmed by your genuineness; gain a Clue about their true feelings or hidden intentions.
+ HIT: They are charmed but conflicted - choose: they act against their better judgment for you, or their interest in you complicates the situation with others present.
+ MISS: Your earnestness comes off as insincere or creepy; they recoil and tell someone else about it within the hour.
+
+5) The Righteous Path (Narrative +STR)
+When you stand firm in your beliefs despite active opposition, roll+STR.
+ WIN: Your conviction inspires at least one other person to join your cause or publicly back down.
+ HIT: You hold your ground but alienate someone; choose who and how they turn against you from now on.
+ MISS: Your stubbornness isolates you completely; everyone present sides with the opposition and mocks your position.
+
+6) Diddly-Darn It! (Risk +CHA)
+When you finally lose your temper after enduring too much, roll+CHA.
+ WIN: Your righteous fury shakes everyone present; they back down or confess their wrongs to your face.
+ HIT: Your outburst is cathartic but leaves you exposed; take Harm 1 as you overreach in your anger and say something regrettable.
+ MISS: Your anger causes real harm - choose who or what you damage, and it cannot be easily undone by apology or repair.
+

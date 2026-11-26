@@ -1,0 +1,41 @@
+[II] Crowds / GTA Cops | Heart: 3 | Size: 4 | Morale: 3
+Population: ~400 officers across precincts, patrol cars, helicopters and dispatch distributed across the city
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Vehicle) Kit(Influence)
+
+The GTA Cops are sprawling badge heavy crowd that wants order on its terms and protection for its own. The Captain craves clean stats and public praise, the street Sergeant wants money and fear, and Internal Affairs Lieutenant wants files closed quietly. Rank and file want overtime safety and not to be the one left behind when sirens wail. The fault line runs between the thin blue line oath and the appetite for graft with dispatch patrol cars helicopters and precinct offices stretching the city.
+
+1) Code Three Pursuit (Risk +DEX)
+When you pursue a suspect in a high speed chase with your crowd present on street or highway, roll+DEX.
+ WIN: You force them off road or into PIT. Suspect is yours and Size steps up by 1 as backup arrives.
+ HIT: You keep up but they head into gang turf or crowded streets. Choose take Harm 1 from collision or lose a patrol car.
+ MISS: They lose you completely and dispatch screams. Morale steps down by 1 and a rival crew gains Clues on your position.
+
+2) Badge or Bullet (Social +CHA)
+When you confront armed suspects with the crowd watching, roll+CHA.
+ WIN: They surrender and you gain Clues about their operation.
+ HIT: They hesitate but might run or fight. Choose step Morale up by 1 for show of force or let one suspect escape with evidence.
+ MISS: The standoff collapses. You take Harm 2 from crossfire and the crowd scatters Size steps down by 1.
+ 
+3) Dirty or Clean (Narrative +INT)
+When you find illegal cash drugs or evidence during a stop, roll+INT.
+ WIN: You decide how it is logged. Gain department trust and step Morale up by 1.
+ HIT: You pocket it for yourself. Gain Clues of black market contacts but Internal Affairs gains a file on you.
+ MISS: You plant it on someone else. The target comes after you later and you take Harm 1 from a botched handoff.
+
+4) Internal Affairs Heat (Social +WIS)
+When you do something shady in front of witnesses with IA present, roll+WIS.
+ WIN: Nobody talks this time. You erase one Clue held by rivals.
+ HIT: Someone saw something. They will want a favour or they will report you. Step Morale down by 1.
+ MISS: IA opens a file on you. Your next screw up could mean jail time and Size steps down by 1 as officers pull back.
+
+5) SWAT Callout (Combat +STR)
+When you raid a gang hideout with SWAT and crowd support, roll+STR.
+ WIN: You hit hard. Arrests made seizures secured and Morale steps up by 1.
+ HIT: You get some of them but hostages are at risk or backup is delayed. Choose take Harm 2 from ambush or lose a squad member.
+ MISS: It is an ambush. Your squad is pinned down outgunned and you take Harm 3. Morale steps down by 1.
+
+6) Thin Blue Line (Narrative)
+When you must choose between protecting the public or your fellow cops in a crisis with both in danger, choose one.
+Stay loyal to the badge: Morale steps up by 1 but you take Harm 1 from public backlash and lose Clues.
+Break the code for profit: Gain Clues of dirty money but step Morale down by 1 as rank and file lose trust.
+

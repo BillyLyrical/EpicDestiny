@@ -1,0 +1,38 @@
+[I] 4 Colour Supers / The Gadgeteer | Heart: 2
+Signature: Looks(Unassuming) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Kit(Technical)
+
+A tech-savvy hero who relies on custom-built gadgets rather than superpowers, proving that ingenuity and preparation can overcome any threat. Meticulous in planning yet perpetually frustrated by the fragility of their own inventions, they carry a gadget for every situation while knowing full well that complexity breeds failure. Underestimated by those who favour brute force or magic, they strike from positions of clever advantage, turning scrap into salvation one jury-rigged device at a time.
+
+1) Jury-Rigged Genius (Crafting +INT)
+When you spend a moment cobbled together a gadget from nearby materials, roll+INT.
+ WIN: You create a device that solves the immediate problem - describe it and its effect.
+ HIT: It works, but choose one: fragile (one use), obvious (draws attention), or flawed (unexpected side effect).
+ MISS: The attempt backfires - your gadget malfunctions, dealing Harm 1 to you or an ally nearby.
+
+2) Always Prepared (Choice)
+When you declare you have the right gadget for the job, describe it and its intended use. Choose one benefit: gain a Clue about how to apply it effectively, or immediately activate it without delay. Then choose one cost: poor condition (one use), slow setup (act first this turn), limited effect, or draws attention.
+
+3) Tactical Misdirection (Stealth +DEX)
+When you use a gadget to distract or deceive your enemies, roll+DEX.
+ WIN: They're completely fooled - you gain the upper hand and can reposition or strike without opposition.
+ HIT: It works briefly - act fast before they catch on, or they'll be onto you in one turn.
+ MISS: They see through it immediately and now focus their attention directly on you.
+
+4) Non-Lethal Takedown (Combat +DEX)
+When you use a gadget to incapacitate an enemy without killing them, roll+DEX.
+ WIN: They're down and out - stunned, trapped, or disarmed at your choice.
+ HIT: Choose one: they resist partially (delayed effect until next turn), your gadget is spent, or you expose yourself in the process.
+ MISS: They turn the tables - your device backfires or they adapt, dealing Harm 1 to you.
+
+5) Gadget Overload (Risk +CON)
+When you activate multiple devices at once in a chaotic burst, roll+CON.
+ WIN: The combined effect is devastating - describe the spectacle and its impact on enemies.
+ HIT: It works, but pick two: one gadget fails, you're left vulnerable for a moment, or collateral damage occurs to nearby objects or allies.
+ MISS: The overload creates a cascading failure - your gadgets explode or short out, dealing Harm 2 to you and creating debris that hinders movement.
+
+6) Reverse Engineer (Exploration +WIS)
+When you study an enemy's tech or weapon to understand it, roll+WIS.
+ WIN: You understand it well enough to exploit a weakness or repurpose it - gain a Clue about its vulnerability.
+ HIT: You glean something useful, but it takes time or risks triggering a failsafe mechanism.
+ MISS: You tamper with something dangerous - the device activates unexpectedly, dealing Harm 1 to you.
+

@@ -1,0 +1,50 @@
+[II] Hermes | Heart: 2
+Caster: Level II: Arcane (Spatial, Runic), Eldritch (Necromancy, Pact)
+Signature: Looks(Eccentric) Background(Trade) Drive(Curiosity) Weapon(Light) Armour(None) Mobility(Augmented) Kit(Subterfuge)
+
+The messenger who cannot be trusted. Hermes moves between worlds, deals with entities at crossroads, and steals secrets from the dead. Every advantage he grants carries a hidden price; every boundary he crosses invites something back. He is indispensable and treacherous in equal measure, weaving verbal snares that bind even gods while leaving his own obligations conveniently ambiguous.
+
+Cantrips:
+- Trickster's Veil: Briefly become invisible or take another's appearance for an instant.
+- Thief's Luck: Gain uncanny ease at stealing, dodging, or escaping once per day.
+- Messenger's Charm: Enchant an object to carry a short message to its intended recipient.
+- Tongue of Babel: Speak and understand any language fluently during one conversation.
+- Hermes' Curse: Inflict minor bad luck - dropped items, missed steps, confused thoughts.
+- Path of Shadows: Step into shadows and emerge nearby elsewhere; short unpredictable jump.
+
+1) Crossroads Bargain (Social +CHA)
+When you strike a deal at a crossroads with a spirit or entity, roll+CHA.
+ WIN: The deal is struck; you gain the boon or service promised.
+ HIT: The deal is struck, but the entity demands a steep price or twists one term.
+ MISS: The entity betrays you, taking more than offered and leaving you cursed or bound to it.
+
+2) Messenger of the Underworld (Magic +WIS)
+When you deliver a message to or from the dead, roll+WIS.
+ WIN: The message is delivered clearly; you gain insight or favour from the spirits.
+ HIT: Delivered, but the spirits demand payment or leave you with a haunting vision.
+ MISS: The message is corrupted and you draw the attention of something malevolent beyond the veil.
+
+3) Thief of Secrets (Stealth +DEX)
+When you steal a secret or hidden knowledge, roll+DEX.
+ WIN: You gain the secret without being detected.
+ HIT: You gain the secret but leave evidence of your theft or attract unwanted attention.
+ MISS: The secret is cursed; its knowledge begins to unravel your mind.
+
+4) Guide of Lost Souls (Exploration +INT)
+When you lead someone through a dangerous or otherworldly place, roll+INT.
+ WIN: You guide them safely and both gain something valuable from the journey.
+ HIT: You guide them safely but must leave something behind or make a sacrifice.
+ MISS: You become lost; the journey takes you somewhere far more dangerous than intended.
+
+5) Cunning Tongue (Social +CHA)
+When you craft words into a binding verbal snare, roll+CHA.
+ WIN: They are bound by your exact words and must act as specified.
+ HIT: Bound, but they can find a loophole within the day if they search carefully.
+ MISS: Your own precise wording binds you instead to an obligation you did not intend.
+
+6) Boundary Walker (Risk +CON)
+When you cross a supernatural boundary or threshold, roll+CON.
+ WIN: You cross safely and gain insight into the nature of the boundary itself.
+ HIT: You cross, but the boundary exacts a toll or leaves its mark on you permanently.
+ MISS: You become trapped between worlds and something from the other side follows you back.
+

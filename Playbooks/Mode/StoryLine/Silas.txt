@@ -1,0 +1,38 @@
+[II] StoryLine / Silas | Heart: 2
+Signature: Looks(Polished) Background(Trade) Drive(Ambition) Weapon(None) Armour(Light) Mobility(Foot) Kit(Influence)
+
+A self-made man who has earned his fortune through grit and enterprise, now straining to be accepted by those born into standing. He hosts grand dinners, dresses in the latest fashion, and speaks with studied refinement - yet beneath the surface lies a rough-hewn soul torn between profit and principle, pride and humility. His money opens doors but never quite earns respect; his generosity is met with suspicion, his moral choices cost him dearly, and his ambition repeatedly outpaces his judgement.
+
+1) Leverage Your Fortune (Social +CHA)
+When you use your wealth or business connections to gain an advantage in a social or commercial situation, roll+CHA.
+ WIN: You succeed and earn genuine respect from those present.
+ HIT: You succeed but choose one: alienate someone who sees through your ambition; sacrifice a piece of your integrity.
+ MISS: Your efforts backfire, exposing you as overreaching and vulgar to those you hoped to impress.
+
+2) Put on Your Finest Front (Performance +WIS)
+When you attempt to fit in with those above your station or put on airs of refinement to impress elite society, roll+WIS.
+ WIN: You are welcomed into their circle but choose one: compromise your values to fit in; be secretly mocked by those you seek to impress.
+ HIT: You are tolerated, but your lack of true refinement is evident to careful observers.
+ MISS: Humiliated and rejected outright, deepening your insecurity about your place among them.
+
+3) Choose Between Profit and Principle (Thematic +INT)
+When faced with a choice between making money and doing what you know is right, roll+INT.
+ WIN: You choose the moral path but suffer either significant financial loss or alienation from profit-driven allies.
+ HIT: You hesitate too long; consequences escalate as both options deteriorate before you decide.
+ MISS: You choose profit over principle; your reputation among those who matter suffers lasting damage.
+
+4) Pride Before the Fall (Risk +CON)
+When your ambition or pride pushes you to take a bold risk that could backfire spectacularly, roll+CON.
+ WIN: You salvage something from the wreckage but choose one: leave yourself with a tarnished reputation; rely on others' help, damaging your pride.
+ HIT: You suffer significant loss and your confidence is shaken for weeks to come.
+ MISS: Utterly ruined by your overreach; your life spirals out of control as debts and enemies close in.
+
+5) Face What You Have Done (Narrative +WIS)
+When you confront the consequences of your actions and genuinely try to make amends, roll+WIS.
+ WIN: You find a path to redemption but must sacrifice something of great personal value or face skepticism from those you wronged.
+ HIT: You take real steps toward making things right, but the road ahead remains uncertain and long.
+ MISS: Your attempts fail; those you wronged reject your overtures and you are left in despair.
+
+6) Find Peace in Honesty (PERMISSION)
+When you let go of social pretension and live simply with integrity rather than pursuing status, you can see through others' airs and affectations. You know what people truly value beneath their posturing, and you may appeal directly to those genuine values when dealing with them - bypassing formalities, rank, or wealth entirely.
+

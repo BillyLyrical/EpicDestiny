@@ -1,0 +1,41 @@
+[I] 4 Colour Supers / The Detective | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Justice) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+The Detective walks the line between genius and madness, a master investigator whose analytical mind notices details others miss. They solve crimes before they happen using logic and deduction rather than brute force, mapping patterns and predicting behaviour with cold precision. But their gift isolates them - they see suspects as puzzles to be solved rather than people, assume everyone is guilty until proven otherwise, and let the truth hurt whoever it hurts. The coldest cases burn brightest for them, but obsession is the one lead they cannot drop, and the perfect theory always meets a messy world.
+
+1) The Devil's in the Details (Exploration +INT)
+When you study a crime scene or person of interest for clues, roll+INT.
+ WIN: Ask the GM three questions from your list about what happened, who is lying, or where this leads.
+ HIT: Ask two questions. One answer reveals something that implicates someone you know.
+ MISS: You fixate on a false trail. Someone takes advantage of your distraction to deal Harm 1 or escape.
+
+2) Cold Read (Social +WIS)
+When you size someone up at a glance, roll+WIS.
+ WIN: You know their deepest fear, secret, or motivation. They do not realise you have figured them out.
+ HIT: You learn one of these things, but they sense your scrutiny and become guarded around you.
+ MISS: You misread them entirely. Their true nature surprises you at a bad moment - Harm 1 from betrayal or ambush.
+
+3) Psychological Warfare (Social +CHA)
+When you manipulate a suspect into confessing or slipping up, roll+CHA.
+ WIN: They reveal critical information willingly, seeing you as their only path to absolution.
+ HIT: They slip up and reveal something important, but they know you are manipulating them - enmity gained.
+ MISS: Your manipulation backfires. They turn the pressure on you, exposing one of your own secrets or dealing Harm 1 through intimidation.
+
+4) Precision Takedown (Combat +DEX)
+When you exploit an enemy's weakness in combat, roll+DEX.
+ WIN: You disable them efficiently - a pressure point strike, disarming move, or perfect feint leaves them helpless.
+ HIT: You get the job done but take Harm 1 in return from their last-ditch struggle.
+ MISS: Your read on their weakness is wrong. They counter and deal you Harm 2 while gaining the upper hand.
+
+5) I've Been Expecting You (Risk +INT)
+When you set a trap based on predicting criminal behaviour, roll+INT.
+ WIN: They walk right into it exactly as you predicted. The target is caught or dealt Harm 3.
+ HIT: They fall for it, but so does someone unexpected - an ally, innocent bystander, or rival also gets caught in the trap.
+ MISS: Your prediction fails. The trap triggers prematurely or not at all, and your position is exposed to whoever you were trying to catch.
+
+6) Memory Palace (Thematic)
+When you need to recall a scene you have witnessed, you can enter your memory palace. Choose one:
+- Reconstruct every detail, gaining 2 Clues about the event.
+- Recall an emotional truth, gaining 1 Clue and motivation insight.
+- Find parallels with past cases, gaining 1 Clue but suffering Harm 1.
+

@@ -1,0 +1,43 @@
+[II] Crowds / Coven | Heart: 2 | Size: 2 | Morale: 4
+Population: 9 covened witches, 3 acolytes, and the High Priestess in a hidden cellar sanctum
+Caster: III: Eldritch (Curse, Pact)
+Signature: Looks(Striking) Background(Outsider) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A secretive cabal of witches and warlocks operating as a single supernatural entity from the shadows. The High Priestess demands ritual purity and patience while the Grand Master pushes for bold action against rivals; acolytes chafe under both, eager to prove themselves with hexes and scrying. Their fault line runs between ambition - sowing discord among powerful enemies - and loyalty to each other when witch-hunters close in. They require darkness for their workings, blood for binding oaths, and silence above all else; any noise or light risks exposure to those who burn covens.
+
+1) Chant of the Damned (MAGIC +CHA)
+When the coven performs a collective ritual chant to commune with dark forces, roll+CHA.
+ WIN: The dark forces grant your request fully and reveal one hidden truth about them; you gain a Clue.
+ HIT: The ritual succeeds but choose 1: step Morale down by 1 as dark whispers breed paranoia among members, or draw the eyes of a witch-hunter who now knows your location.
+ MISS: The ritual goes awry; take Harm 2, lose one Clue you held, and attract a malevolent entity that will pursue you relentlessly.
+
+2) Veil of Shadows (STEALTH +DEX)
+When the coven blends into heavy darkness or conceals their presence through magic, roll+DEX.
+ WIN: The coven vanishes completely from sight; you may act while undetected and gain a Clue about your pursuers' position.
+ HIT: The concealment holds but choose 1: it is fragile and breaks under close investigation, or leave behind an uncanny scent that marks your passage.
+ MISS: The illusion collapses; exposure leaves the coven pinned down, taking Harm 2 and revealing all members to observers.
+
+3) Whispered Hex (RISK +WIS)
+When you utter a subtle curse against an unsuspecting victim in public, roll+WIS.
+ WIN: The target suffers severe misfortune that advances your aims; nobody suspects the coven and you gain a Clue about their vulnerabilities.
+ HIT: The hex takes root but choose 1: the target catches a fleeting glance of you, or the effect lasts only briefly before fading.
+ MISS: The hex backfires onto the nearest covened witch; take Harm 2 and step Morale down by 1 as blame is exchanged.
+
+4) Eyes of the Owl (EXPLORATION +INT)
+When the coven peers into the unseen world through scrying bowls or mirrors, roll+INT.
+ WIN: You learn three critical truths regarding hidden enemies, magical wards, or secret plots; gain two Clues.
+ HIT: You learn one critical truth but choose 1: something dark notices you scrying and will investigate, or the vision is cryptic and requires interpretation.
+ MISS: The scrying mirror shatters into dark energy; take Harm 2 and step Morale down by 1 as nightmarish visions overwhelm the chanters.
+
+5) Blood Oath (NARRATIVE +CON)
+When the coven seals a dark pact with blood or sacrifice to force compliance, roll+CON.
+ WIN: The pact binds all signatories completely; you gain a powerful supernatural guarantee that cannot be broken without consequence.
+ HIT: The pact holds but choose 1: take Harm 1 as blood is drained from the participants, or the bargain demands a future sacrifice that will strain Morale.
+ MISS: The pact is corrupted by foul influences; step Morale down by 2, take Harm 2, and turn the other party into a vengeful adversary.
+
+6) Dark Communion (PERFORMANCE +CHA)
+When the coven performs a dramatic midnight dance or seance to sway a crowd or project a shared dream, roll+CHA.
+ WIN: The audience is spellbound or infected by the shared dream; step Size up by 1 as new acolytes join and gain a Clue about their deepest fears.
+ HIT: The performance succeeds but choose 1: take Harm 1 from exhaustion, or an observer recognises the heresy and will report it to authorities.
+ MISS: The communion turns into a nightmare frenzy; step Morale down by 2, take Harm 2, and spark immediate panic among both audience and coven members.
+

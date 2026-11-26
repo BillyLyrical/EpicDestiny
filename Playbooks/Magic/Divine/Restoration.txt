@@ -1,0 +1,87 @@
+# The Restoration Grimoire
+
+This grimoire contains the accumulated knowledge of battlefield surgeons, temple healers, and wilderness guides who have spent lifetimes studying the art of restoration. Its pages detail techniques for knitting flesh, purging toxins, and drawing wandering spirits back from the brink - practical magic born not in ivory towers but in the mud and blood where men fall. The spells within demand a transactional understanding of healing: vitality flows like water, always moving from source to need, and nothing is restored without something being spent. Curses linger as scars, poisons manifest as foul residues, and even resurrection carries its price in memory, time, or the caster's own life force. Those who wield this grimoire serve as anchors for their communities - the steady hands that stitch wounds under fire, the voices that calm panicked minds, and ultimately the ones who speak to death itself when all else fails.
+
+Cantrips
+- Close a small cut with a touch and whispered prayer.
+- Warm chilled hands by channeling ambient heat into them.
+- Clear fog from eyes or lenses with focused exhalation.
+- Ease a pounding headache by pressing fingers to the temple.
+- Make stale bread taste fresh through minor enchantment.
+- Calm a skittish animal with low, soothing humming.
+
+Tier I
+1) Mend Flesh (I, Restoration/Recovery, WIS)
+When you touch a wounded person in your immediate presence to knit their injuries:
+ WIN: Their physical wounds close, stopping bleeding and restoring them to fighting shape.
+ HIT: They heal, but choose 1: the process is excruciatingly painful, it leaves a prominent scar, or you absorb a portion of their fatigue.
+ MISS: The magic backfires, reopening old wounds on yourself or the target. Mark XP.
+
+2) Purify Blood (I, Restoration/Recovery, WIS)
+When you draw out poison, disease, or venom from a person in your immediate presence:
+ WIN: The toxin or affliction is completely neutralised without lasting harm.
+ HIT: The poison is cleansed, but choose 1: they remain weak and dizzy for hours, it consumes a rare herbal catalyst, or the purge manifests as a foul physical residue.
+ MISS: The affliction spreads rapidly, worsening their condition. Mark XP.
+
+3) Second Wind (I, Restoration/Combat, STR)
+When you channel invigorating energy into an ally in the heat of a skirmish:
+ WIN: They instantly shake off fatigue, shock, or stun, regaining immediate combat readiness.
+ HIT: They recover, but choose 1: the surge of vitality is temporary and wears off after the fight, they act recklessly from the rush, or you step into harm's way to deliver it.
+ MISS: The energy surge misfires, leaving both of you briefly paralysed with muscle spasms. Mark XP.
+
+4) Revitalising Breath (I, Restoration/Exploration, WIS)
+When you sustain yourself and nearby allies against environmental exhaustion:
+ WIN: Everyone in your room or immediate camp is cleansed of hunger, thirst, and fatigue.
+ HIT: They are refreshed, but choose 1: it requires uninterrupted rest to take hold, it consumes double your water supplies, or it leaves a lingering sweet taste that attracts insects.
+ MISS: The magic fails, leaving the group twice as exhausted. Mark XP.
+
+5) Wave of Rejuvenation (I, Restoration/Recovery, WIS)
+When you channel a focused pulse of restorative energy into a single wounded comrade:
+ WIN: Their minor and moderate injuries knit together rapidly, leaving them standing ready to fight once more.
+ HIT: They are healed, but choose 1: the surge leaves them trembling with residual fatigue, it draws on your own vitality leaving you drained, or the sudden healing causes a momentary disorienting flash of light that reveals your position.
+ MISS: The life energy misfires, causing painful bone spur growths or inflamed tissue at the wound sites. Mark XP.
+
+6) Censure Epidemic (I, Restoration/Recovery, WIS)
+When you lay hands on an afflicted person to purge disease or toxin from their body:
+ WIN: The sickness is driven out completely, leaving them clear-headed and fever-free within moments.
+ HIT: They are cleansed, but choose 1: the expelled affliction manifests as a foul-smelling vapour that lingers in the room, they must rest for hours to recover strength, or you temporarily absorb traces of the malady yourself.
+ MISS: The disease resists and burrows deeper, worsening their fever and causing delirium. Mark XP.
+
+Tier II
+7) Restore Mind and Spirit (II, Restoration/Social, WIS)
+When you soothe the trauma, madness, or mental affliction of a prominent leader or small group:
+ WIN: Their clarity of mind is restored, lifting despair, fear, and mental torment.
+ HIT: Mind and spirit are restored, but choose 1: suppressing the trauma buries key memories, they become overly dependent on your guidance, or you glimpse their darkest horrors.
+ MISS: The mental anguish overflows into your own mind, shattering your composure. Mark XP.
+
+8) Breath of the Fallen (II, Restoration/Narrative, WIS)
+When you kneel beside a fallen comrade whose heart has barely stopped and draw their wandering spirit back:
+ WIN: They gasp awake, fully restored to consciousness with no lasting damage from their near-death experience.
+ HIT: They return to life, but choose 1: they remember nothing of the time between falling and waking, an unsettling chill clings to them for days afterwards, or you must spend hours in prayer to stabilise their fragile state.
+ MISS: The spirit returns fractured, leaving them catatonic or babbling incoherently about what they saw below. Mark XP.
+
+9) Field Hospital Miracle (II, Restoration/Combat, WIS)
+When you raise your hands and pour restorative power over the wounded lying scattered across the field:
+ WIN: Dozens of injured soldiers sit up groggily but alive, their wounds closed and bleeding stopped.
+ HIT: The wounded are healed, but choose 1: the effort leaves you collapsed and unable to move for hours, some of the healed complain of phantom aches that never quite fade, or the sudden surge of life energy attracts scavengers and predators from miles away.
+ MISS: The magic overloads, causing several of the most critically wounded to expire instantly as their bodies cannot handle the influx. Mark XP.
+
+10) Regeneration of the Whole (II, Restoration/Recovery, WIS)
+When you focus your will on maimed individuals whose injuries have left them permanently disabled:
+ WIN: Lost fingers regrow, crushed bones reform, and scarred tissue smooths over until they stand whole once more.
+ HIT: The bodies regenerate, but choose 1: the new flesh is slightly paler or textured differently than before, each patient must consume enormous quantities of food to fuel the growth, or the process takes all night with no guarantee it will finish by dawn.
+ MISS: The regeneration goes awry, producing twisted limbs or fused joints that are worse than the original injuries. Mark XP.
+
+Tier III
+11) Fountain of Renewal (III, Restoration/Narrative, WIS)
+When you consecrate a location within your domain as an enduring wellspring of restorative power:
+ WIN: The site becomes a place where wounds heal rapidly and sickness fades; those who rest there emerge renewed for days or weeks to come.
+ HIT: The fountain is established, but choose 1: it requires regular offerings of blood or precious metals to maintain its potency, rival factions learn of it and begin raiding the area, or the land around it grows unnaturally fertile, attracting unwanted settlers.
+ MISS: The consecration fails catastrophically, turning the site into a blighted spot where nothing living can thrive. Mark XP.
+
+12) Universal Resurrection (III, Restoration/Thematic, WIS)
+When you channel the full weight of your divine authority to reverse death itself for those who have fallen under your protection:
+ WIN: The graves open and the departed rise restored - soldiers, civilians, and leaders alike return to walk among the living once more.
+ HIT: Life returns to the dead, but choose 1: some return with gaps in their memory or personality altered by whatever they encountered below, the sudden population surge strains food and shelter supplies beyond breaking point, or you age decades in a single moment as the cost of such power is exacted from your own body.
+ MISS: The boundary between life and death shatters; things emerge from the graves that were never human to begin with. Mark XP.
+

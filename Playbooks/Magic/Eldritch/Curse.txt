@@ -1,0 +1,90 @@
+# The Curse Grimoire
+
+A slim volume bound in cracked black leather that smells faintly of grave soil and dried blood. Its pages are thick, yellowed parchment inscribed with cramped, angular script in iron-gall ink that seems to shift when viewed from certain angles. The grimoire belongs to the tradition of curse-weavers known as the Hexsmiths, a secretive order operating from forgotten crypts beneath ruined cities across the continent. Their magic does not create or destroy but binds - it ties misfortune to flesh, decay to metal, and despair to hope itself through intricate sympathetic links. Each spell requires a transaction: something given must be taken, and the balance is maintained by the caster's own vitality, focus items that shatter upon use, or deliberate personal sacrifice. The Hexsmiths believe all living things carry threads of fate that can be snared, twisted, and cut; their art lies in knowing which thread to pull and accepting the recoil when it snaps back. Practitioners are typically gaunt, pale figures with cold eyes who move through the world leaving trails of subtle wrongness - wilted flowers, rusted hinges, unexplained quarrels among strangers.
+
+Cantrips
+- A coin you toss always lands on its edge.
+- Your shadow briefly detaches and mimics your gestures.
+- You speak in a voice that echoes from elsewhere.
+- A candle flame turns cold blue for one moment.
+- You cause a small object to rust visibly.
+- Your reflection blinks out of sync with you.
+
+Tier I Spells
+
+1) Hex of Misfortune (I, Curse/Combat, WIS)
+When you utter a sinister hex upon a target in the same room:
+ WIN: Their next attack or action fails catastrophically, leaving them exposed to immediate counterattack.
+ HIT: They are hexed, but choose 1: the hex rebounds to give you a minor hindrance, the hex expires after their next action, or it requires a focus item that shatters.
+ MISS: The hex bounces back onto you, making your next action an automatic failure. Mark XP.
+
+2) Wither Touch (I, Curse/Combat, STR)
+When you lay a curdling hand upon a foe or weapon in your immediate presence:
+ WIN: Their flesh or gear weakens and rots, ignoring armour and reducing their physical power.
+ HIT: The wither takes hold, but choose 1: your own arm becomes numb and cold, it leaves a lingering stench, or the rot spreads to a nearby friendly item.
+ MISS: The decaying force flows back into you, crippling your own limb for the scene. Mark XP.
+
+3) Stuttering Tongue (I, Curse/Social, CHA)
+When you place a subtle jinx on a speaker in your immediate presence:
+ WIN: They trip over their words, lose their composure, and fail to persuade or command.
+ HIT: Their speech falters, but choose 1: they suspect magic and look for the caster, your own tongue grows heavy, or the jinx lasts for only a single sentence.
+ MISS: The jinx afflicts you instead, leaving you unable to speak coherently for the scene. Mark XP.
+
+4) Siphon Luck (I, Curse/Exploration, WIS)
+When you bind your fate to a target in the same room to steal their fortune:
+ WIN: You gain an immediate surge of good luck on your next attempt while they suffer sudden misfortune.
+ HIT: You steal their luck, but choose 1: a third party suffers bad luck instead, the stolen fortune expires in moments, or a visible shadowy tether reveals your location.
+ MISS: Their fortune overpowers your hex, transferring your good luck to them. Mark XP.
+
+5) Spiteful Reflex (I, Curse/Combat, INT)
+When you lay a reactive curse upon a foe in the same room:
+ WIN: Whenever they deal damage to an ally nearby, they suffer equal necrotic damage in return.
+ HIT: The curse binds, but choose 1: the feedback damage is halved, maintaining the curse drains your stamina, or it expires after they strike twice.
+ MISS: The curse links you to the enemy instead, causing you to take damage whenever they are hit. Mark XP.
+
+6) Mark of the Pariah (I, Curse/Social, CHA)
+When you brand a target with an unseen curse of ostracisation within earshot:
+ WIN: Everyone nearby who interacts with them feels deep disgust and distrust, turning allies and locals against them.
+ HIT: They are shunned, but choose 1: they quickly figure out you cursed them, fanatical onlookers turn violent toward them, or the mark fades at sundown.
+ MISS: The curse brands your own forehead, making you an outcast to everyone in the area. Mark XP.
+
+Tier II Spells
+
+7) Creeping Agony (II, Curse/Recovery, WIS)
+When you afflict enemies across a skirmish zone with a lingering, painful ailment:
+ WIN: They are wracked with severe pain, preventing them from casting spells, running, or concentrating.
+ HIT: The agony takes hold, but choose 1: you suffer a dull echo of their pain, they can purge it by shedding blood, or it alerts their allies to your position.
+ MISS: The agony surges through your own nerve paths, incapacitating you. Mark XP.
+
+8) Rotting Legion (II, Curse/Combat, WIS)
+When you project an epidemic curse across enemy forces in the field:
+ WIN: Enemy weapons rust, morale shatters, and soldiers bleed from open sores, breaking their battle lines.
+ HIT: The curse spreads, but choose 1: friendly troops in proximity catch the blight, the rot ruins local crops and soil, or you enter a feverish coma.
+ MISS: The epidemic explodes inward, rotting the weapons and flesh of your vanguard. Mark XP.
+
+9) Ancestral Doom (II, Curse/Narrative, INT)
+When you lay a generational curse upon a commander or prominent figure in the region:
+ WIN: The target and their immediate kin are stricken with madness, misfortune, or physical decay that ruins their legacy.
+ HIT: The bloodline is doomed, but choose 1: the curse requires a dark, permanent sacrifice from you, a tragic innocent suffers first, or a holy entity intervenes to challenge you.
+ MISS: The ancestral spirits of the target turn the doom back onto your own lineage. Mark XP.
+
+10) Effigy Tether (II, Curse/Risk, INT)
+When you bind the life force of an enemy squad or commander to a fragile object:
+ WIN: Any damage, condition, or destruction inflicted upon the object is instantly mirrored onto the target.
+ HIT: The tether holds, but choose 1: destroying the object also injures you, the bond breaks if the object is cleansed with holy water, or maintaining it drains your life reserves.
+ MISS: The tether binds to you instead, mirroring all damage taken by your enemies onto your own body. Mark XP.
+
+Tier III Spells
+
+11) Blight of the Ruined Kingdom (III, Curse/Narrative, WIS)
+When you weave a land-spanning curse across your rival's domain or stronghold:
+ WIN: Crops fail, wells turn bitter, weapons break, and hopeless despair hangs over their lands until your terms are met.
+ HIT: The domain is blighted, but choose 1: innocent civilians bear the brunt of the suffering, dark monsters proliferate in the misery, or the curse requires annual blood sacrifices to maintain.
+ MISS: The realm curse backfires, concentrating the full weight of the blight onto your own domain and strongholds. Mark XP.
+
+12) Universal Malevolence (III, Curse/Thematic, INT)
+When you weave a fundamental curse into the heart of your domain:
+ WIN: You curse the very soil and sky of your lands - ensuring that every triumph within them carries a bitter, tragic cost forever.
+ HIT: Reality is cursed, but choose 1: your own identity dissolves into a permanent, suffering spirit of spite, all joy and love vanish alongside victory, or a cosmic champion rises to wage eternal war against you.
+ MISS: The cosmic hex collapses onto your soul, trapping you in an eternity of endless, unmitigated suffering and failure. Mark XP.
+

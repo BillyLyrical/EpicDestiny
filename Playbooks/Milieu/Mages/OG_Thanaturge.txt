@@ -1,0 +1,50 @@
+[II] OG Thanaturge | Heart: 2
+Caster: Level II: Eldritch (Necromancy, Curse)
+Signature: Looks(Striking) Background(Academic) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The OG Thanaturge channels the purple wind of Shyish, drawing power from mortality itself. Where others fear death, you court it - siphoning its energy, binding its denizens, and wearing its chill as a cloak. Each spell cast pulls you closer to the grave; each victory over death leaves you more corpse-like in return. You are both master of mortality and its willing victim, trading your own vitality for power that no living thing should wield.
+
+Cantrips:
+- Wither a plant or food item instantly into dust and decay
+- Make your shadow briefly detach and move independently of you
+- Chill an area until breath becomes visible as pale vapour
+- Cause a wound to bleed black ichor instead of red blood
+- Make bones rattle audibly within the flesh of the living
+- Summon a momentary wisp of grave mist that obscures vision
+
+1) Siphon Vitality (Risk +CON)
+When you draw life force from a dying or recently dead creature to sustain yourself, roll+CON.
+ WIN: You recover Harm 2 worth of damage. The source collapses into an empty husk.
+ HIT: You recover Harm 1 worth of damage, but death energy corrodes you - take Harm 1 as your flesh pales and cools.
+ MISS: The siphon backfires; you take Harm 2 and the creature's spirit latches onto you, whispering its final regrets in your ear.
+
+2) Bind the Departed (Magic +INT)
+When you compel a spirit or soul to serve your will, roll+INT.
+ WIN: The spirit is bound and obeys your commands for the duration of the scene.
+ HIT: The spirit is bound but resists - choose one: it is hostile to all except you, it fades quickly after acting once, or it demands a blood price before obeying.
+ MISS: The spirit binds itself to you instead, haunting your steps and mocking your mortality until you appease it with an offering of life force.
+
+3) Pale Shroud (Magic +WIS)
+When you cloak yourself or an ally in the aura of death, roll+WIS.
+ WIN: You become unnaturally hard to target; attacks must overcome Harm 1 before affecting you.
+ HIT: The shroud is thin and fleeting, lasting only until the next attack lands on you.
+ MISS: The shroud clings too tightly; grave chill seeps into your bones - take Harm 1 as your flesh begins to pale and cool permanently.
+
+4) Perceive Mortality (Exploration +WIS)
+When you gaze into the realm of spirits to see what others cannot, roll+WIS.
+ WIN: You gain clear vision of the spirit world and its inhabitants' intentions. The GM tells you three truths about the situation.
+ HIT: You see glimpses, but the spirits notice you - they turn their attention toward your location and begin gathering at the edges of sight.
+ MISS: A particularly hungry spirit sees you instead; it marks you as prey and will seek to drag you into its realm at the first opportunity.
+
+5) Aura of Despair (Social +CHA)
+When you radiate the inevitability of death to crush a foe's will, roll+CHA.
+ WIN: They are filled with dread and despair, yielding to your demands or fleeing from your presence.
+ HIT: The effect is fleeting; they resist momentarily but their resolve wavers - they hesitate before acting against you.
+ MISS: Your aura overwhelms everyone nearby, including allies; all within earshot feel the weight of mortality pressing down on them, and one ally breaks under the strain.
+
+6) Cheating the Grave (Recovery +INT)
+When you are reduced to zero Heart and face death itself, roll+INT.
+ WIN: You return from the brink with 1 Heart remaining and a grim resolve that steadies your hand against all who would finish you.
+ HIT: You return, but death leaves its mark - choose one: you lose a memory of someone important, spirits that only you can see haunt your waking hours, or your body shows visible signs of decay that no medicine can reverse.
+ MISS: Death claims something from you permanently; the GM chooses what vital aspect of your life slips away forever, and you feel it go as you gasp back into existence.
+

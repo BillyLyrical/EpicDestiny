@@ -1,0 +1,52 @@
+[II] Abjurer | Heart: 3
+Caster: Level II: Arcane (Abjuration)
+Signature: Looks(Eccentric) Background(Academic) Drive(Protection) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Abjurer stands between the world and what lurks beyond it, wielding forbidden knowledge to erect wards, banish entities, and bind forces that would otherwise consume all. Their magic is protective yet corrupting; every shield they raise draws them closer to the abyss they fight. They are scholars of the occult who have read too deeply into texts best left sealed, gaining power at the price of their own soul's integrity. Noble in purpose but stained by method, they inspire both gratitude and unease in those they protect.
+
+Cantrips:
+- Trace a chalk circle that repels small spirits for an hour
+- Speak a word that silences all sound within arm's reach
+- Bind a door shut with spectral chains until you release it
+- Curse a lock to jam, requiring force or skill to open
+- Ward yourself against one surprise attack this day
+- Banish a minor pest or vermin from your immediate vicinity
+
+1) Erect a Ward (MAGIC +INT)
+When you draw on forbidden knowledge to create a protective ward around a person, place, or object, roll+INT.
+ WIN: The ward holds firm against any threat of normal power. You know its one weakness.
+ HIT: The ward forms but bears a flaw the GM names; it may fail under specific conditions.
+ MISS: The ward backfires, trapping you or an ally within it along with the threat.
+
+2) Banish the Intruder (MAGIC +WIS)
+When you perform a ritual to expel a supernatural entity from this plane, roll+WIS. You must offer something of value: blood, a memory, a treasured possession, or a promise yet unfulfilled.
+ WIN: The entity is banished permanently. Your offering is consumed but you retain your wits.
+ HIT: The entity departs but leaves behind a lingering curse or mark on the location.
+ MISS: The ritual fails and the entity turns its full attention to you alone, knowing your name.
+
+3) Bind by Name (SOCIAL +CHA)
+When you attempt to bind a creature or force to your will through oath, contract, or compulsion, roll+CHA. On a 10+, choose two. On a 7-9, choose one.
+ - The binding lasts until the task is complete
+ - The bound cannot harm you directly
+ - You may command it once per day
+ - It must speak truth when questioned
+On a 6-, the creature binds itself to your worst fear instead and acts on it.
+
+4) Curse Them Back (MAGIC +INT)
+When you place a curse on someone who has wronged you or your allies, roll+INT.
+ WIN: The curse takes hold as intended. You feel its weight on your own soul but endure.
+ HIT: Choose one: the curse is weak and may be broken with effort; or it affects an innocent party as well.
+ MISS: The curse rebounds, afflicting you or a chosen ally instead of the target.
+
+5) Pay the Price (RECOVERY +CON)
+When you push your magic beyond its natural limits to achieve something extraordinary, roll+CON.
+ WIN: You succeed and the cost falls on an enemy or empty space nearby.
+ HIT: You succeed but must immediately mark a concrete loss: lose an item, forget a name, take Harm 1, or reveal a secret.
+ MISS: The price claims you fully; the GM describes what you lose permanently from your past or future.
+
+6) The Abyss Knows Me (THEMATIC +WIS)
+When you have paid a price through Pay the Price this session and face a moment of dire need, roll+WIS.
+ WIN: Forbidden knowledge floods your mind; you perceive the true nature of one thing present and may act on that insight immediately.
+ HIT: You gain the insight but it drives something in you mad; describe how your behaviour changes for the rest of the scene.
+ MISS: The abyss sees you clearly now. An entity beyond this world takes notice and will seek contact soon.
+

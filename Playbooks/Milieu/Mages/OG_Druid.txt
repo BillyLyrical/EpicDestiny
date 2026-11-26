@@ -1,0 +1,50 @@
+[II] OG DnD Druid | Heart: 3 baseline (can reach 5 in Wild Shape)
+Caster: Level II: Primal (Flora, Fauna, Elemental)
+Signature: Looks(Eccentric) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The OG DnD Druid is a guardian of the natural world who channels primal magic through shapeshifting, animal communion, and elemental fury. Their deep bond with nature grants them extraordinary power but at a cost - each use of wild magic erodes their humanity, leaving bestial traces that grow more pronounced over time. They balance life and death, creation and decay, embodying the cycle itself while struggling to remain recognisably human.
+
+Cantrips:
+- Entangle: Roots erupt from ground to restrain one target for a round
+- Barkskin: Your skin hardens like bark; reduce next Harm by 1
+- Speak with Animals: Communicate with any beast within earshot
+- Pass without Trace: Move through natural terrain leaving no tracks or scent
+- Plant Growth: Accelerate plant growth in an area for cover or difficult terrain
+- Moonbeam: Beam of pale light deals Harm 1 to undead and fey creatures
+
+1) Wild Shape (Risk +CON)
+When you transform into an animal or primal creature, roll+CON.
+ WIN: The transformation is complete; you gain the creature's abilities and Heart for the duration.
+ HIT: You transform but something is wrong - choose: your form is unstable (roll again to maintain), you retain some human features that make you conspicuous, or you feel the animal's instincts overriding your thoughts.
+ MISS: The transformation goes awry. You take Harm 1 and either remain half-transformed in a painful way or become a creature smaller/weaker than intended.
+
+2) Commune with Nature (Exploration +WIS)
+When you seek guidance from the natural world, roll+WIS.
+ WIN: Nature provides clear insight relevant to your situation; gain a Clue about what lies ahead or how to proceed.
+ HIT: The guidance is cryptic - you receive a vision, omen, or animal sign that may help but requires interpretation.
+ MISS: You hear nature's voice but it carries a warning meant for someone else, or the natural world around you grows restless and hostile.
+
+3) Healing Touch (Recovery +CON)
+When you use your connection to nature to heal a wound or cure an ailment, roll+CON.
+ WIN: The healing is complete; the target recovers fully from their injury or illness.
+ HIT: The healing works but requires a rare herb you must find, or it leaves a visible mark of primal forces on the healed person.
+ MISS: The natural forces reject the healing attempt; the target takes Harm 1 as their body struggles against the unnatural intervention.
+
+4) Call of the Wild (Social +CHA)
+When you summon the aid of animals or natural forces, roll+CHA.
+ WIN: Animals or elemental forces respond fully to your call and act in concert with your intentions.
+ HIT: They help but on their own terms - choose: they demand a sacrifice first, they only assist for a short time, or they create additional chaos while helping.
+ MISS: The wrong creatures answer your call, or the animals you summoned turn hostile toward you and your companions.
+
+5) Elemental Fury (Combat +DEX)
+When you channel raw elemental power to attack your enemies, roll+DEX.
+ WIN: Your elemental assault strikes true; deal Harm 3 to your target with devastating precision.
+ HIT: The attack is powerful but unwieldy - deal Harm 2 to your target and either Harm 1 to an unintended creature nearby or damage the surrounding environment significantly.
+ MISS: The elemental force escapes your control; you take Harm 2 as fire, stone, water, or wind lashes back at you.
+
+6) Ritual of the Land (Magic +WIS)
+When you perform a ritual to bless or protect a natural area, roll+WIS.
+ WIN: The area is sanctified; corruption is repelled and natural forces within it grow stronger for the duration.
+ HIT: The ritual works but requires a sacrifice - choose: you must give up something precious, the protection lasts only briefly, or it attracts the attention of local spirits who now expect payment.
+ MISS: The ritual backfires, awakening something ancient and hungry beneath the land that was better left sleeping.
+

@@ -1,0 +1,43 @@
+[I] Antihero | Heart: 2
+Signature: Looks(Ragged) Background(Outsider) Drive(Justice) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+You wear your cynicism like armour and your code of honour like a wound you refuse to show. You do the right thing grudgingly, at terrible personal cost, while pretending it means nothing. Your allies see only your flaws; they never glimpse the private standard by which you judge yourself - and fail. Every good deed you perform leaves you more exhausted, more isolated, and more convinced that no one will ever understand why you bother.
+
+1) Hidden Code (Thematic +WIS)
+When you act on your hidden code in a morally ambiguous situation, roll+WIS.
+ WIN: You gain clarity; an ally gains a clear opening or position of advantage.
+ HIT: You uphold your code but take Harm 1 or create a complication for yourself.
+ MISS: Your code betrays you; an enemy gains leverage over you and you take Harm 1.
+
+2) Cynical Wit (Social +CHA)
+When you use sarcasm or dark humor in a tense situation, roll+CHA. On a 10+, pick two. On a 7-9, pick one.
+- Defuse the immediate tension
+- Make your target doubt themselves
+- Gain a Clue about their true intentions
+- Cover up something you have done wrong
+- Draw attention away from an ally
+
+3) Reluctant Heroism (Risk +CON)
+When you step up to protect someone despite your instincts, roll+CON.
+ WIN: You shield them and gain a position of advantage over the threat.
+ HIT: You shield them but take Harm 1 or become exposed yourself.
+ MISS: You fail to protect them; they take Harm 2 and you take Harm 1.
+
+4) Dark Past (Exploration +INT)
+When you draw on your troubled history for insight, choose one:
+- Gain a Clue about the situation's deeper truth.
+- Take Harm 1 to gain two Clues.
+- Reveal a painful memory to an ally; they gain a Clue and trust you more.
+
+5) Self-Destructive Tendencies (Recovery +DEX)
+When you indulge in a vice or reckless habit to cope with stress, roll+DEX.
+ WIN: You gain sharp focus and steady nerves for the immediate task.
+ HIT: You cope but create a new problem - lose an item, attract attention, or offend someone nearby.
+ MISS: You lose control; take Harm 1 and your ally must deal with the fallout.
+
+6) The Greater Good (Narrative +WIS)
+When you sacrifice something you value for a greater cause, state what you give up. If it is meaningful to the fiction, gain one:
+- A Clue about how to achieve your goal
+- An ally's unwavering loyalty
+- A position of authority or influence
+

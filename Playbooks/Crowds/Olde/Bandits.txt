@@ -1,0 +1,42 @@
+[II] Crowds / Bandits | Heart: 2 | Size: 2 | Morale: 3
+Population: ~20-40 cutthroats, poachers, and deserters operating from a hidden woodland camp, moving as a pack along trade routes
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+The Sarge dreams of knightly ransoms while the rank-and-file want to split today's haul and drink it away. They ambush caravans, extort villages, and vanish into the woods before the posse forms - but every successful score makes them richer and more hunted. Their camp is a mess of squabbles over loot shares, yet when an axe swings they move as one snarling pack. The Sarge's word is law until someone suggests keeping the gold for themselves.
+
+1) Ambush from the Trees (COMBAT +DEX)
+When your gang springs a coordinated attack on a caravan or patrol from woodland cover, roll+DEX.
+ WIN: You overwhelm them; seize their cargo and choose one: scatter guards in panic, capture a target of value, or withdraw without harm.
+ HIT: You take the cargo but choose one: suffer Harm 1 in the struggle, step Size down by 1 as members fall, or an escaping target alerts pursuers.
+ MISS: They spring a counter-trap; your gang takes Harm 2 and steps Morale down by 1 as panic spreads through the ranks.
+
+2) Bribe or Bluff the Watch (SOCIAL +CHA)
+When you deal with local authorities - bribing, intimidating, or outwitting them to look away, roll+CHA.
+ WIN: They turn a blind eye; gain a Clue about their patrol schedules and they leave you alone for now.
+ HIT: They look away but choose one: spend loot to bribe them properly, promise a dangerous favour, or hand over a scapegoat from your ranks.
+ MISS: The sheriff rallies a posse and puts a price on your heads; step Morale down by 1 as fear of capture grips the camp.
+
+3) Slip Among Sheep (STEALTH +INT)
+When your gang blends into a village, town, or market under cover to scout or set up, roll+INT.
+ WIN: You slip in unnoticed; choose one: gather vital intel on rich targets, turn a local into an informant, or plant a sleeper agent.
+ HIT: You blend in but choose one: draw suspicious glances from the watch, spend loot to keep villagers quiet, or leave behind clues to your identity.
+ MISS: Your cover is blown; the town alarm bells ring and armed locals swarm toward your position.
+
+4) Take a Hostage of Worth (NARRATIVE +WIS)
+When you capture a captive of high value or noble blood for leverage, roll+WIS.
+ WIN: You leverage them cleanly; choose one: demand a rich ransom, recruit them for secret intel, or make a terrifying public example.
+ HIT: You hold them but choose one: rival brigands try to claim the reward, news spreads rapidly drawing attention, or armed rescuers are dispatched.
+ MISS: The captive escapes or dies prematurely; step Morale down by 1 as the gang argues over whose fault it was and face immediate retaliation.
+
+5) Let Your Name Do the Talking (SOCIAL +STR)
+When you invoke your gang's feared notoriety to demand surrender without fighting, roll+STR.
+ WIN: Your name paralyzes them with fear; targets lay down their weapons or flee, leaving all goods behind untouched.
+ HIT: They yield hesitantly but choose one: step Morale down by 1 as some members doubt your reputation, or take Harm 1 from a few brave defenders' last stand.
+ MISS: They call your bluff and laugh; step Size down by 1 as some bandits lose faith in the Sarge's leadership.
+
+6) Plan the Big Score (RISK +INT)
+When you scheme a high-stakes heist that could set the gang up for life or ruin it, roll+INT.
+ WIN: Ask the GM two questions: What is the most vulnerable access point? Who must not find out until too late? Gain a Clue on executing the plan.
+ HIT: Ask one question from above, but the GM demands a costly sacrifice - loot, members, or reputation - required to pull it off.
+ MISS: Your plan rests on bad intel; the GM reveals a deadly trap or rival faction waiting for you at every turn.
+

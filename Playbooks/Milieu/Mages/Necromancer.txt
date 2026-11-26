@@ -1,0 +1,47 @@
+[II] Necromancer | Heart: 2
+Caster: Level II: Domain (Necromancy)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The necromancer treats death not as an end but as a material to be worked, shaped, and commanded. Through ritual and study they animate corpses into servants, draw knowledge from the departed, and steal vitality from the living to sustain themselves. Their power grows with each soul harvested and each grave desecrated, yet their creations remain stubbornly half-alive - loyal but unstable, obedient but hungry. The necromancer walks perpetually between life and death, feared by both for what they have learned and what they intend to become.
+
+Cantrips:
+- Summon a wisp of cold mist that obscures vision briefly
+- Cause a small wound to close or reopen at will
+- Make bones rattle and clatter as if alive
+- Chill an object until it becomes brittle enough to break
+- Speak momentarily in the voice of someone recently deceased
+- Create a brief, flickering candle flame from nothing
+
+1) Arise! (Magic +INT)
+When you perform a ritual to animate a corpse or assemble body parts into an undead minion, roll+INT.
+ WIN: You raise a loyal undead minion that follows your commands precisely. Describe its appearance and one useful ability it retains from life.
+ HIT: You raise an unstable minion with its own agenda. It obeys most of the time but requires constant attention or a steady supply to stay animated - the GM tells you what.
+ MISS: The corpse rises hostile, attacking you or someone nearby. Or it animates briefly then collapses into useless parts within moments.
+
+2) Death's Whisper (Exploration +WIS)
+When you consult a corpse, skull, or spirit board for information from beyond the grave, roll+WIS.
+ WIN: You ask three questions and receive clear, truthful answers.
+ HIT: You ask two questions but receive vague or cryptic answers requiring interpretation. One detail is wrong or misleading.
+ MISS: The dead speak a lie instead of truth. You gain one Clue about their deception but suffer Harm 1 as the spirit's malice touches you.
+
+3) Drain Life (Combat +CHA)
+When you touch a living creature to steal its vitality for yourself, roll+CHA.
+ WIN: The target suffers Harm 2 and you recover from an equal amount of your own injuries.
+ HIT: The target suffers Harm 1 and you recover from one wound. Your hands shake with the stolen energy.
+ MISS: You grasp at their life force but it recoils. The target suffers no harm, and you take Harm 1 as the backlash sears you.
+
+4) Bone Armour (Thematic)
+When you fashion or don armour from bones, your appearance becomes fearsome; any NPC who sees you must acknowledge your connection to death before acting against you. The bone pieces are brittle - if you take Harm 3 or more in a single attack, the armour shatters and you lose this benefit until you refashion it.
+
+5) Soul Harvest (Risk +WIS)
+When you attempt to capture the soul of a dying creature for your own use, roll+WIS.
+ WIN: You bind the soul completely. It becomes available as fuel for your magic or can be bargained with otherworldly beings.
+ HIT: You capture the soul but it retains resistance. Before using it, you must spend time subduing its will, during which it may whisper secrets or temptations to you.
+ MISS: The soul escapes or turns on you. It flees into your possessions or nearby objects, corrupting them - the GM tells you what is affected and how.
+
+6) Death's Door (Narrative +INT)
+When you use necromantic art to fake your own death or cheat the grave, roll+INT.
+ WIN: You fool everyone, including death itself. You may return to life at any moment you choose, and no one suspects the truth.
+ HIT: Most are fooled, but one person knows or strongly suspects. They will watch for signs of your return and may act on their suspicion.
+ MISS: Your ruse fails spectacularly. Someone discovers you're alive immediately, and word spreads quickly - your cover is blown to anyone who cares to know.
+

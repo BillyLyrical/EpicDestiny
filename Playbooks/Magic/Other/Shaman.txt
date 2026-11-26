@@ -1,0 +1,92 @@
+# The Shaman Grimoire
+
+This grimoire records the relational magic of shamanism, where power flows not from mastery but from negotiation with spirits, ancestors, animals, and the land itself. The practitioner walks between the Three Worlds - Upper, Lower, and Middle - bearing a spiritual wound that is both vulnerability and source of strength. Every working carries a toll: vitality, sanity, memory, or lifespan given to heal, guide, and protect the community. The drum serves as horse to the spirit world; without it, no journey can be made. A shaman who uses this power for personal gain becomes a sorcerer, and that path leads to madness and ruin.
+
+## Cantrips
+- Toss sage onto coals and read the smoke's direction.
+- Whistle once on a bone flute to mark your presence.
+- Press bare feet to earth and feel the nearest water.
+- Hum a low note that makes nearby animals pause.
+- Trace a circle in dust to ward off small pests.
+- Sing softly to make a single raindrop fall upward.
+
+## Spells
+
+### Tier I - Minor Magic (Anytime)
+
+1) Read the Smoke (I, Divination/Exploration, WIS)
+When you toss sacred herbs onto a fire and read the rising smoke patterns for immediate guidance:
+ WIN: You interpret the smoke clearly, learning if the path ahead is safe or if spirits linger nearby.
+ HIT: You get a glimpse, but choose 1: the interpretation is cryptic and only makes sense in hindsight, the smoke shows you danger without revealing its form, or the spirits are annoyed at being summoned for such a small matter.
+ MISS: The smoke chokes you and the spirits laugh; you suffer -1 forward to your next perception roll. Mark XP.
+
+2) Spirit Whistle (I, Pact/Social, CHA)
+When you carve a simple bone whistle and blow a single note to call a minor spirit or ancestor to listen:
+ WIN: A small presence arrives that you can feel but not see; it offers advice, a warning, or confirms a suspicion before departing.
+ HIT: The spirit arrives, but choose 1: it speaks only in riddles, it demands a small offering such as a pinch of tobacco, or it is one of your ancestors who has opinions about your life choices.
+ MISS: The wrong spirit answers - a trickster, hungry ghost, or something older that follows you whispering cruel things until properly banished. Mark XP.
+
+3) Earth-Walk (I, Primal/Recovery, CON)
+When you walk barefoot on the earth, feeling its pulse to ground yourself and find water:
+ WIN: You regain 1 point of fatigue or stress and know the direction of the nearest safe water source within a mile.
+ HIT: You regain 1 point, but choose 1: it takes an hour of slow walking to work, the water source you find is brackish or poisoned, or the land is wounded here and you feel its pain as a headache.
+ MISS: The ground beneath you shifts; you stumble and a crack opens - not deep, but something down there is watching you. Mark XP.
+
+4) Power Animal Summoning (I, Fauna/Summoning, WIS)
+When you drum or sing to call a spirit helper in the form of a totemic animal to aid you:
+ WIN: Your power animal appears and grants you +1 ongoing to actions related to its domain for the scene.
+ HIT: Your power animal appears, but choose 1: it is visible only to you, it is distracted and may not stay for the full scene, or it demands payment marked as a story point.
+ MISS: A predator spirit comes instead - something hungry that circles you waiting for weakness. Mark XP.
+
+5) Soul Flight (I, Divination/Risk, WIS)
+When you enter a brief trance through drumming to send your spirit out while your body remains:
+ WIN: Your spirit travels and gathers knowledge or speaks with spirits; you are gone moments in the spirit world but return changed.
+ HIT: You make the journey, but choose 1: you return with a spiritual wound (-1 to next spirit-related roll), you attract something that follows you back, or you cannot remember all of what you learned.
+ MISS: Your spirit wanders and something in the spirit world has seen you; your body lies defenseless. Mark XP.
+
+6) Healing Hands (I, Restoration/Recovery, WIS)
+When you lay your hands on a wounded person, singing a healing song to draw on ancestral power:
+ WIN: The target recovers from their physical wounds or minor ailment and feels spiritually cleansed.
+ HIT: The healing works, but choose 1: it takes a full hour of ritual time, the healing drains you (take 1 fatigue), or the healing is temporary - the wounds return if the target does not rest properly.
+ MISS: The target's condition worsens; their fever spikes and their wounds weep. Mark XP.
+
+### Tier II - Standard Magic (Once per Scene OR Cost)
+
+7) Ask the Ancestors (II, Divination/Social, CHA)
+When you sit at a sacred fire and call upon your ancestors by name to ask for guidance on a difficult decision affecting your group:
+ WIN: An ancestor speaks honestly with clarity, providing practical wisdom that is true.
+ HIT: An ancestor speaks, but choose 1: they answer in a way that forces you to interpret, they scold you for something else entirely before answering, or their advice is self-serving - they want you to honour them more.
+ MISS: No ancestor answers; only silence fills the air as someone else has taken their attention. Mark XP.
+
+8) Spirit-Pact (II, Pact/Crafting, INT)
+When you bind a minor spirit into a fetish object to carry a blessing or protection for your party:
+ WIN: You create a fetish that grants +1 forward to its bearer once per session when invoked; the spirit inside serves willingly.
+ HIT: You create the fetish, but choose 1: the spirit requires occasional feeding with offerings of blood or milk, the fetish has a mind of its own and may act capriciously, or the fetish only works for you rather than others.
+ MISS: The spirit you bound is malevolent; the fetish curses its bearer instead. Mark XP.
+
+9) Journey to the Lower World (II, Divination/Thematic, WIS)
+When you enter a deep trance with psychotropic plants and drumming to descend into the Lower World to retrieve something lost or seek great power for your community:
+ WIN: You descend successfully, face the challenges of the Lower World, and return with what you sought - a soul fragment, spirit ally, or knowledge of a threat. You gain a story point representing a new spiritual bond.
+ HIT: You descend, but choose 2: you return with a spiritual wound that will take days to heal, you lose something in the Lower World such as a memory or skill, something follows you back, the soul you retrieved is damaged and may not fully recover, or the journey takes a full night leaving you exhausted.
+ MISS: You are trapped; your body lies in coma while your spirit cannot find its way back. Mark XP.
+
+10) Totem Transformation (II, Fauna/Magic, CON)
+When you invoke your power animal and allow its spirit to flow through you, temporarily taking on its physical attributes for a skirmish or hunt:
+ WIN: You gain the physical traits of your power animal for one scene - bear's strength (+2 to melee damage), eagle's eyes (perfect vision), wolf's speed (+2 to initiative), or serpent's flexibility (avoid restraints) - and understand its instincts.
+ HIT: The transformation works, but choose 1: it lasts only minutes, you cannot fully control the animal instincts and must act according to the animal's nature, or the transformation leaves you exhausted at -1 for the rest of the session.
+ MISS: The animal spirit overwhelms you; you fully become the beast, losing your human mind and attacking friend and foe alike until subdued. Mark XP.
+
+### Tier III - High Magic (Once per Scene AND Cost)
+
+11) Weather-Singer (III, Weather/Magic, CHA)
+When you stand on a high place and sing to the wind, rain, and clouds to change the weather across your domain:
+ WIN: The weather changes as you will it - storm, clearing, gentle rain, or dead calm - lasting for hours while the sky spirits are pleased with your song.
+ HIT: The weather changes, but choose 1: the change is extreme and much more powerful than intended, it comes slowly over hours rather than minutes, or the spirits demand a sacrifice of yourself or your belongings before it will hold.
+ MISS: A sky spirit is angered; a freak weather event strikes you - sudden downpour, nearby lightning bolt, or wind that knocks you down. Mark XP.
+
+12) The Great Healing (III, Restoration/Magic, WIS)
+When you perform an all-night drumming and dancing ritual to call upon the entire spirit world to heal your domain's land, people, or catastrophic spiritual wound:
+ WIN: The land or people are healed - drought ends, plague lifts, curse breaks, or community sickness cleanses. The spirits are grateful and your name will be sung in their songs for generations.
+ HIT: The healing works, but choose 2: you age a decade, the spirits demand a permanent sacrifice such as losing a power animal connection, the healing takes a week of constant ritual, the healing is imperfect with some scars remaining, or the spirits are so pleased they decide to stay and become more present - which is not always a blessing.
+ MISS: The healing fails catastrophically; the spirits are offended, the land grows sicker, and you are marked as a shaman who failed their people. Mark XP.
+

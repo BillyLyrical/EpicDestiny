@@ -1,0 +1,50 @@
+[II] Goodberry Life | Heart: 3
+Caster: Level II Cleric, Life Domain
+Signature: Looks(Unassuming) Background(Clerical) Drive(Protection) Weapon(Improvised) Armour(Light) Kit(Medical)
+
+The divine gardener tends the wounds of the world with berries, words, and a staff that strikes like a living vine. You nurture allies back from harm's edge while drawing on your own vitality to fuel each act of mending. Your healing is generous but never free; every berry distributed, every word spoken costs you something - energy, focus, or blood. You fuss over scrapes with the same intensity as mortal wounds, and when patience runs out, your gentle staff becomes quite vicious indeed.
+
+Cantrips:
+- Sprout a seed by touching it
+- You tell wound age by smell alone
+- Your staff slowly subtly comes ot your hand
+- Small cuts close with faint green shimmer
+- You know which plants will sicken
+- Blessed food tastes sweeter to all
+
+1) Berry of Sustenance (Recovery +WIS)
+When you create and distribute goodberries to nourish allies in need, roll+WIS.
+ WIN: Each ally takes a berry; they recover Harm 1 and feel renewed strength for the journey ahead.
+ HIT: They recover Harm 1, but one berry is overripe - whoever eats it gains a Clue about their surroundings or suffers a brief stomach ailment (Harm 1).
+ MISS: The berries are meagre; only half receive nourishment. You feel life force drain from your own hands as you try to coax more - take Harm 1.
+
+2) Word of Mending (Recovery +WIS)
+When you speak a word of divine healing to an injured ally within earshot, roll+WIS.
+ WIN: They recover up to Harm 3 and their breathing steadies; they can act again without hesitation or pain.
+ HIT: They recover up to Harm 2, but the effort leaves your voice hoarse - your next speech or spell requires a moment to clear your throat first.
+ MISS: The word falls flat; they feel warmth that fades. You sense what truly ails them (gain a Clue about their condition), but the wound remains untouched.
+
+3) Shillelagh's Strike (Combat +STR)
+When you channel divine energy into your staff and strike at a foe, roll+STR.
+ WIN: Your staff lashes out like a living vine; deal Harm 2 to the target and they stumble back, shaken by the unnatural force.
+ HIT: Deal Harm 1, but the surge crackles through your own arm - take Harm 1 from the backlash as energy rebounds into you.
+ MISS: The energy misfires; your staff splinters or the bolt veers off. You drop your weapon in surprise, or an ally nearby takes Harm 1 from the stray burst.
+
+4) Gardener's Vigil (Risk +CON)
+When you stand between a wounded ally and their threat, taking harm meant for them, roll+CON.
+ WIN: You absorb the blow; they are unharmed and you take only Harm 1 despite what should have struck them both.
+ HIT: They are spared, but you take the full force - Harm 2 or more as appropriate. Your divine resilience stirs; next time you rest, recover an extra Harm.
+ MISS: You misjudge the timing; both you and the ally take harm as if neither had moved to shield the other.
+
+5) Blessing of the Grove (Magic +CHA)
+When you consecrate a space as sacred ground for your allies to recover, roll+CHA.
+ WIN: All nearby allies recover Harm 1 and feel protected; enemies hesitate before entering this hallowed place without good reason.
+ HIT: Allies recover Harm 1, but the blessing draws attention - something in the woods notices this surge of life force (the GM introduces a new threat).
+ MISS: The ground rejects your blessing; instead it stirs old grievances. An ally feels sudden guilt or regret that distracts them until they confess something aloud.
+
+6) Fuss Over Them (Thematic +DEX)
+When you cannot stop tending, patching, and fussing over allies even when they protest or it is tactically unwise, roll+DEX.
+ WIN: Your frantic attention actually helps; one ally recovers Harm 1 and gains renewed focus despite the chaos you create around them.
+ HIT: You manage to help someone (they recover Harm 1), but in your fussing you knock over supplies or trip an ally - enemies notice the distraction.
+ MISS: Your over-attention backfires; you smother an ally who pushes you away in irritation (they must spend their next action shaking you off) and someone takes Harm 1 in the confusion.
+

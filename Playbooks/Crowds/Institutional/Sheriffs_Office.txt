@@ -1,39 +1,42 @@
-[I] Sheriff's Office | Heart: 3 | Size/Cohesion: Solid Deputies / Tight-Lipped Ranks
-Signature: Looks(Imposing) Background(Rural) Drive(Protection) Weapon(Martial) Armour(Light) Mobility(Vehicle) Kit(Influence)
+[II] Crowds / Sheriff's Office | Heart: 3 | Size: 3 | Morale: 3
+Population: ~40 sworn deputies, reserves and armed locals spread across county stations, patrol cruisers and backroad cabins
+Signature: Looks(Ragged) Background(Rural) Drive(Protection) Weapon(Martial) Armour(Standard) Mobility(Vehicle) Kit(Influence)
 
-A tight-knit county sheriff, deputies, and auxiliary locals who keep order and protect their patch through backroads, quiet favours, and small-town silence. Because they rely on jurisdiction, local loyalty, and off-the-books deals rather than heavy firepower or outside backing, state investigators, viral cameras, and hot-headed deputies quickly turn quiet control into a public mess.
+The Sheriff's Office is a tight-knit county machine of sworn deputies, reserve officers and good ol' boys who keep order by favour and threat. The County Sheriff wants quiet control and legacy, the Chief Deputy craves visible authority and cut from speed traps, and the Senior Detective hoards secrets for leverage. Rank-and-file resent nepotism while relying on it, and idealist recruits clash with old guard omerta. Cruisers patrol dusty roads, the jail sits at the centre of town, and backroad cabins serve as unofficial holding cells, making the Crowd present everywhere yet never fully together.
 
 1) The Local Warning (Social +CHA)
-When you pull a troublemaker or outsider aside at the county line for a quiet, unofficial warning, roll+CHA.
- WIN: They back off or fall in line quietly; gain a Clue about local trouble and keep them out of sight.
- HIT: They take the hint, but choose 1: owe a local favour, or your Cohesion drops to Fractious.
- MISS: They push back on the record; your Cohesion drops to Fractious and outside authorities take notice.
+When you give an outsider or troublemaker a quiet unofficial warning at the county line and they can hear you roll+CHA.
+ WIN: They leave your jurisdiction immediately or fall into line. You gain a Clue about their plans and step Morale up by 1.
+ HIT: They take the hint but demand a concession. Choose: they call state authorities later, a deputy loses temper causing Harm 1 to a bystander, or you step Morale down by 1 to keep them quiet.
+ MISS: They challenge your authority on record. Step Morale down by 1 and state troopers arrive to investigate harassment.
 
-2) "We Don't Do That Here" (Risk +CON)
-When state troopers, feds, or outside investigators try to take over a local case or scene, roll+CON.
- WIN: You stonewall them behind local pride and procedure; gain a Clue on their case and lock their hands.
- HIT: You stall them, but choose 1: suffer Harm 1 from a heated clash, or your Cohesion drops to Fractious.
- MISS: Your cover-up cracks; your Cohesion drops to Fractious and outside investigators gain a clear opening.
+2) We Don't Do That Here (Social +CON)
+When state troopers, feds or outside investigators try to take over a local case in your county roll+CON.
+ WIN: You stonewall them with bureaucracy and county pride. They leave empty-handed and you step Size up by 1 as locals rally.
+ HIT: They stay in town. Choose: you feed them fake leads gaining a Clue, a deputy is cornered for questioning stepping Morale down by 1, or you step Size down by 1 to keep witnesses quiet.
+ MISS: State authority uncovers systemic corruption. Step Morale down by 1 and face an immediate grand jury inquiry with Harm 2 risk to the Sheriff.
 
 3) Backroad Justice (Stealth +DEX)
-When you handle a crime or row off the books out of sight on county roads or timberland, roll+DEX.
- WIN: Nothing hits the blotter; gain a Clue from the scene and leave no clean trail behind.
- HIT: The job gets done, but choose 1: suffer Harm 1 in the scuffle, or leave a trace behind.
- MISS: Someone catches the act on camera or witness; your Cohesion drops to Fractious and you suffer Harm 1.
+When you handle a crime or confrontation off the books in county backwoods where no cameras watch roll+DEX.
+ WIN: The problem is dealt with cleanly. No paperwork is generated and you gain a Clue about local secrets.
+ HIT: Situation contained but choose: a deputy takes Harm 1 during rough arrest, you leave a tire track that can be traced, or you step Morale down by 1 to buy off a farmer who saw cruisers.
+ MISS: A civilian records the encounter on phone. Step Morale down by 1 and lose a Clue as video spreads.
 
 4) Deputise the Locals (Narrative +STR)
-When you swear in armed townsfolk, hunters, or family clans to run a search or lock down ground, roll+STR.
- WIN: You raise a broad posse; your Size swells with willing locals and you gain a Clue on the ground.
- HIT: They turn out, but choose 1: your Size thins from rough work, or your Cohesion drops to Fractious.
- MISS: The posse runs wild; your Cohesion drops to Fractious and you suffer Harm 2 from reckless chaos.
+When you call on armed citizens, hunting clubs or family clans to form an impromptu posse for a target roll+STR.
+ WIN: You mobilise a loyal force. Step Size up by 1 and lock down a road with no outside interference.
+ HIT: Posse rallies but choose: trigger-happy locals cause Harm 1 to each other, you step Morale down by 1 to stop friendly fire, or property damage draws complaints stepping Morale down by 1.
+ MISS: Posse turns into uncontrollable vigilante mob. Step Size down by 1 and take Harm 2 from friendly fire.
 
-5) County Roadblock (Exploration +WIS)
-When you seal off highways, back lanes, and choke points with cruisers and deputies to box someone in, roll+WIS.
- WIN: You pinch their route; gain a Clue on their move and force them into your chosen ground.
- HIT: The line holds, but choose 1: your Size thins covering gaps, or traffic piles into a public row.
- MISS: They slip a back lane or ram through; suffer Harm 2 and lose sight of your target.
+5) The Lost Evidence Locker (Exploration +INT)
+When you make blood tests, weapon logs or dash-cam footage vanish from county files roll+INT.
+ WIN: Evidence is gone forever mislabelled or wiped. You gain a Clue about what was removed and step Morale up by 1.
+ HIT: Evidence disappears from main file but choose: the evidence clerk demands silence stepping Morale down by 1, a court clerk requests duplicate costing you a Clue, or internal hesitation steps Morale down by 1.
+ MISS: Outside auditor catches a deputy purging locker. Step Size down by 1 and face evidence tampering charges with Harm 1 to the Senior Detective.
 
-6) The Lost Evidence Locker (Crafting)
-When you quietly misfile, bury, or wipe inconvenient reports, logs, or items inside county custody, gain a Clue on what you hid and shield the department from immediate scrutiny, though your Cohesion drops to Fractious if a clerk or deputy balks.
-
+6) County Roadblock (Risk +WIS)
+When you set up spike strips, cruiser blockades and checkpoints to trap or divert a target roll+WIS.
+ WIN: Target is pinned in jurisdiction with no way out. You gain a Clue about their route and step Morale up by 1.
+ HIT: Blockade holds but choose: a vehicle rams through stepping Size down by 1, local traffic builds into public headache stepping Morale down by 1, or angry commuters demand answers costing you a Clue.
+ MISS: Target escapes via backroad you forgot. Step Size down by 1 and a cruiser is wrecked causing Harm 2 to deputies.
 

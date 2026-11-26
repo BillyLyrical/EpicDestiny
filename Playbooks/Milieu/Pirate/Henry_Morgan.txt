@@ -1,0 +1,38 @@
+[III] Pirate / Henry Morgan | Heart: 3
+Signature: Looks(Imposing) Background(Underworld) Drive(Ambition) Weapon(Martial) Armour(Light) Mobility(Vehicle) Kit(Influence)
+
+The audacious privateer who raids fortified ports, commands unruly crews through rum and reputation, and transforms plunder into political power. Morgan thrives on the tension between infamy and legitimacy - sacking cities while seeking a governor's chair, leading bloodthirsty pirates while courting colonial authorities. His greatest victories breed his worst enemies: success attracts imperial wrath, loyal crews demand ever-greater spoils, and political allies plot to replace him.
+
+1) Letter of Marque (Social +CHA)
+When you invoke your royal commission to justify an audacious raid against a colonial target, roll+CHA.
+ WIN: Colonial authorities tolerate your actions; gain leverage over them for future dealings.
+ HIT: Raid succeeds but choose one: rival privateer claims you overstepped, the crown demands a larger cut of spoils, or your crew grows too bloodthirsty and restless.
+ MISS: Your raid is declared outright piracy; colonial forces mobilize against you and your reputation among respectable society crumbles.
+
+2) Sack the City (Combat +STR)
+When you lead a full assault on a fortified port with your fleet, roll+STR.
+ WIN: Breach the defenses; choose two: double the gold haul, upgrade your crew's weapons, seize political leverage from the governor's mansion, or boost crew morale significantly.
+ HIT: Take the city but reinforcements arrive; fight a bloody retreat or abandon some of the loot behind you.
+ MISS: Assault fails badly; your flagship is crippled and you must withdraw under fire with heavy losses.
+
+3) Rum and Gunpowder (Thematic)
+When you must secure your crew's loyalty before a major action, choose one approach: spend supplies on rum and feasting so they fight with reckless abandon but consume resources rapidly, appeal to their greed by promising greater plunder so they push harder but expect delivery, or invoke your reputation and past victories so they follow out of respect but may question any failure. Each choice shapes how your crew performs and what they demand afterward.
+
+4) The Morgan Maneuver (Risk +INT)
+When you fake a retreat to lure enemy ships into an ambush position, roll+INT.
+ WIN: They take the bait; your ambush grants devastating first strike advantage against them.
+ HIT: Ambush works but your escape route is compromised; fight through the remaining enemies or abandon a ship to break contact.
+ MISS: Enemy sees through the ruse and pursues relentlessly; you must flee at full speed with no tactical advantage gained.
+
+5) Claim the Prize (Social +WIS)
+When you claim a conquered enemy ship as your own prize, roll+WIS.
+ WIN: The surviving crew submits immediately; add the ship to your fleet without issue.
+ HIT: Choose one: the ship is damaged and needs repairs before combat use, the crew is unruly and may desert at first opportunity, or its previous owners will seek vengeance against you.
+ MISS: Claim fails spectacularly; the ship's remaining crew turns on you and you lose control of it entirely.
+
+6) From Pirate to Governor (Narrative +CHA)
+When you leverage your infamy and military success into formal political power, roll+CHA.
+ WIN: A colonial power offers legitimacy - a governorship, royal pardon, or exclusive privateer contract at your terms.
+ HIT: Get the title but choose one: your old crew despises your soft new life, rival nobles plot to assassinate you, or the crown expects you to hunt down former allies.
+ MISS: Political maneuver backfires; you're branded a traitor by both pirates and colonial authorities alike, with no position of safety remaining.
+

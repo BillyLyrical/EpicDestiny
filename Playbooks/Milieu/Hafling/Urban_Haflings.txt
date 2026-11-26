@@ -1,0 +1,38 @@
+[I] Hafling / Urban Halfling | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+Feral hobbits who abandoned pastoral comfort for the city's grime, these halflings survive by being small, fast, and utterly unseen. They maintain hidden burrows in sewer culverts and chimney flues, speak to alley cats and sewer rats, brew dubious potions from street trash, and strike from shadows with knives forged from discarded cutlery.
+
+1) Smoke And Little Shadows (Stealth +DEX)
+When you vanish into a crowd or down an alley, roll+DEX.
+ WIN: You disappear completely; your false clue - dropped hat, misleading footprint, child's giggle from the wrong direction - leads pursuers astray for hours.
+ HIT: You vanish but the false clue is thin; clever pursuers will see through it soon or find you if they're patient.
+ MISS: Your escape draws attention; someone notices you leaving rather than arriving, and now eyes follow your path.
+
+2) Rat-King's Whisper (Social +WIS)
+When you bargain with alley cats, sewer rats, or street crows for gossip, warnings, or small stolen goods, roll+WIS.
+ WIN: The creatures bring you exactly what you need - accurate information, timely warning, or the item itself.
+ HIT: You get useful intelligence but it comes wrapped in riddles, or the creature demands more food than expected before speaking plainly.
+ MISS: The animals misunderstand or betray you; they report your presence to someone else or steal from you instead of delivering what was promised.
+
+3) Pocket Full Of Nowhere (Risk +CHA)
+When you steal something small in plain sight, roll+CHA.
+ WIN: It's yours and they won't notice until it's too late.
+ HIT: You get it but they sense something is missing - just not what; their attention sharpens toward you specifically.
+ MISS: Their hand clamps down on your wrist; time to bite and bolt with nothing but the taste of copper in your mouth.
+
+4) Hobbit-Hole In The Slums (Exploration)
+You have carved a hidden burrow in a forgotten corner of the city - under a tavern, behind a chimney, in a sewer culvert. It is cramped but safe, stocked with scavenged comforts: a tin cup, a frayed blanket, a single candle stub. Only those you trust know how to find it, and even then they must follow your specific signs. Anyone who enters without invitation finds themselves lost in tunnels that lead nowhere good.
+
+5) Gutter Alchemy (Crafting +INT)
+When you brew concoctions from street trash - rotten fruit, rust, rat bones, and whatever else catches your eye - roll+INT.
+ WIN: It works as intended: healing paste, blinding powder, stink bomb, or adhesive that holds anything together temporarily.
+ HIT: It works but with an unpleasant side effect; the paste burns, the powder smells of death, or the bomb attracts every rat in three blocks.
+ MISS: It explodes prematurely, tastes alive when ingested, or transforms into something entirely different - usually a small living thing that scuttles away.
+
+6) Knives In The Dark (Combat +DEX)
+When you ambush someone from hiding with an improvised blade, roll+DEX.
+ WIN: Your first strike deals Harm 3 and leaves them disoriented; if you kill them, nobody finds the body - it simply ceases to exist in places people look.
+ HIT: You deal Harm 2 but they manage a desperate counter-stroke before collapsing; their blood stains your hands and clothes alike.
+ MISS: They twist away, grab your wrist, and now you're both on the ground fighting with teeth and fingernails while others approach.
+

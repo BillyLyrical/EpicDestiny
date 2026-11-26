@@ -1,0 +1,35 @@
+[I] Dwarf / Surly Gnome | Heart: 1
+Signature: Looks(Eccentric) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A Surly Gnome is a small, sour-tempered creature with outsized opinions and an even larger red felt hat. They complain about everything, resist every attempt to change their mind, and yet their curiosity constantly drags them into new situations where they can grumble at fresh targets. Their stubbornness makes them reliable but difficult; their sneaking skills make them useful but untrustworthy.
+
+1) Grumpy (Social +CON)
+When you complain, criticise, or voice your sour opinion about something important to someone else, roll+CON.
+ WIN: You get your point across and gain their respect or sympathy. They take what you say seriously.
+ HIT: You get your point across but choose one: you offend them personally, you reveal a private grievance you should have kept to yourself, or you attract the attention of someone who disapproves.
+ MISS: Your complaint backfires. The person dismisses you as bitter and small-minded, and they gain leverage over you - perhaps a favour owed, a secret exposed, or your position undermined.
+
+2) Stubborn (Risk +STR)
+When you dig in your heels and refuse to yield to pressure, demands, or attempts to change your mind, roll+STR.
+ WIN: You stand firm. They back off or accept your terms without further fuss.
+ HIT: You hold your ground but choose one: you make an enemy who will remember this slight, you hurt someone's pride in a way that breeds resentment, or you miss a genuine opportunity that passes you by.
+ MISS: You crack under the pressure. You give in, compromise your values, or agree to terms you'll regret - and everyone present sees it happen.
+
+3) Sneaky (Stealth +DEX)
+When you slip away unnoticed, eavesdrop on a private conversation, or move through a place without being seen, roll+DEX.
+ WIN: You do it cleanly. No one notices your presence or departure.
+ HIT: You succeed but choose one: someone senses something is amiss and becomes wary, they remember seeing a small figure later when it matters most, or you leave behind a trace - a dropped item, a scuff mark, a disturbed curtain.
+ MISS: You're spotted or caught in the act. Your cover is blown and whoever found you now knows what you were up to.
+
+4) Brawler (Combat)
+You fight with your fists and a dagger. Your unarmed strikes deal Harm 2. In close combat, you may make one attack per turn as an action. If attacked while holding nothing, you may immediately strike back before the attacker resolves their attack - this is your Feck Off reflex. You excel at grappling and shoving; when you grapple or shove someone, they must succeed on a STR save or be knocked prone or dragged where you want them.
+
+5) Powerful Hat (Magic)
+Your red felt cap is more than headwear. Once per scene, when a ranged attack targets you or someone adjacent to you, you can remove your hat and catch it in the brim. The arrow, bolt, spell, or thrown object vanishes into the hat forever. Write down what your hat ate. When you die, everything it has eaten comes spraying back out at once - a final testament to your hoarding nature.
+
+6) Curious (Exploration +WIS)
+When you poke around a new place, examine something intriguing, or follow a thread of mystery that catches your attention, roll+WIS.
+ WIN: You discover something valuable, useful, or revealing about the situation.
+ HIT: You find something worthwhile but choose one: it is dangerous or harmful to handle, it is guarded or trapped in some way, or it carries a curse or haunting that will manifest later.
+ MISS: Your curiosity leads you to something terrible or horrifying - a truth you wish you had never uncovered, or a presence that now knows you are there.
+

@@ -1,0 +1,41 @@
+[I] Ethos / Machismo | Heart: 3
+Signature: Looks(Imposing) Background(Rural) Drive(Protection) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+You are a man who carries the weight of expectation on his shoulders, bound by an ancient code that demands courage, provision, and unyielding presence. Your strength is both your shield and your cage; you must appear invulnerable even as you bleed for those you love. Honor compels you to act, but pride tempts you to overreach. In every crisis, you are called to be the rock - yet rocks can crack under enough pressure.
+
+1) The Provider (Social +WIS)
+When you take responsibility for providing for your family or community in a moment of need, roll+WIS.
+ WIN: You provide what is needed and gain their respect and gratitude. They owe you a favour.
+ HIT: You provide, but it comes at a personal cost. Choose: lose a valuable item, incur debt, or reveal a private weakness.
+ MISS: You fail to provide adequately. Your dependents turn on each other or blame you, and one of them acts rashly.
+
+2) The Protector (Risk +STR)
+When you stand between danger and those you are sworn to protect, roll+STR.
+ WIN: You shield them completely. The threat is repelled or destroyed. They gain your loyalty as a bond.
+ HIT: You protect them, but you take Harm 2. Or they are saved but one of them is injured (Harm 1).
+ MISS: You are overwhelmed. One of those you protect takes Harm 2 and must flee or fight alone.
+
+3) The Code of Honour (Thematic +WIS)
+When you act in accordance with your personal or cultural code of honour, even when it is inconvenient, roll+WIS.
+ WIN: Your actions inspire respect and admiration. You gain a Clue about the true nature of the situation or person involved.
+ HIT: You uphold your code, but it creates tension with others who value pragmatism over principle. They distrust you.
+ MISS: Your rigid adherence to honour blinds you to a real threat or opportunity. Someone exploits your predictability.
+
+4) The Silent Strength (Risk +CON)
+When you endure hardship, pain, or humiliation without showing weakness or complaint, roll+CON.
+ WIN: You gain respect and prove your resilience. You can act as if the hardship did not affect you for the rest of the scene.
+ HIT: You endure, but it takes a toll on your spirit or relationships. Mark a Condition (e.g., Irritable, Distracted) or lose 1 Heart temporarily until you rest.
+ MISS: Your composure cracks visibly. You snap at someone nearby or make a rash decision to escape the discomfort.
+
+5) The Dominant Presence (Social +CHA)
+When you use your physical presence or authority to intimidate or command others in a tense situation, roll+CHA.
+ WIN: They obey without question. You establish control over the immediate situation.
+ HIT: Choose one: they comply but resent you; they agree but add their own condition; they follow but act slowly and cautiously.
+ MISS: Your attempt at dominance backfires. Someone challenges your authority openly, forcing you to either back down or escalate to violence.
+
+6) The Brave Heart (Combat +STR)
+When you face danger or adversity with courage, charging in where others hesitate, roll+STR.
+ WIN: You overcome the challenge and inspire others. Your allies stand firm where they might have fled, holding their ground against the threat.
+ HIT: You succeed, but you take Harm 1 from overextending yourself. Or your bravery puts an ally at risk (they must make a save or take Harm 1).
+ MISS: Your courage becomes recklessness. You charge into a trap or expose your flank, taking Harm 2 and leaving yourself vulnerable.
+

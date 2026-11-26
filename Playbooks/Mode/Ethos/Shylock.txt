@@ -1,0 +1,41 @@
+[II] Shylock | Heart: 2
+Signature: Looks(Polished) Background(Outsider) Drive(Justice) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Influence)
+
+A moneylender and outsider who measures the world in debts owed and bonds broken. You see through the polite fictions of society to the ledgers beneath, where every favour is a loan and every friendship carries interest. Patient and calculating, you endure slights that would make others explode - until the moment you choose to collect. Your justice is exacting, your contracts literal, and your memory for wrongs is perfect. You are both victim of prejudice and perpetrator of it, forever balancing the scales in your own favour.
+
+1) The Bond (Social +INT)
+When you forge a contract or binding agreement with someone, roll+INT.
+ WIN: The terms are clear and heavily favour you; they cannot back out without obvious breach.
+ HIT: The contract holds but contains a loophole or unintended consequence that may be exploited later.
+ MISS: They accept the terms but immediately begin seeking ways to void it, and you learn what those plans are.
+
+2) Pound of Flesh (Risk +CHA)
+When you demand payment or retribution for a specific wrong done to you, roll+CHA.
+ WIN: Your demand is met without question; they pay the full price.
+ HIT: They comply but it strains relationships or draws unwanted attention from powerful parties.
+ MISS: They refuse and escalate; you gain a Clue about their hidden resources or allies.
+
+3) Outsider's Insight (Exploration +WIS)
+When you use your status as an outsider to see through lies or hypocrisy in a situation, roll+WIS.
+ WIN: You perceive the full truth and gain a concrete advantage from this knowledge.
+ HIT: You see the truth but it complicates your position; others notice your awareness.
+ MISS: You glimpse the truth but misinterpret its significance; you gain a Clue that proves misleading.
+
+4) Moneylender's Eye (Thematic +INT)
+When you assess someone's wealth, character, or desperation, roll+INT.
+ WIN: You learn their true financial state, hidden motives, and one vulnerability they would die to keep secret.
+ HIT: You learn something useful about them but it comes at a cost - perhaps revealing your own scrutiny.
+ MISS: You misjudge them; you gain a Clue that is wrong, and they realise you are studying them.
+
+5) The Silent Sufferer (Narrative +CON)
+When you endure humiliation or injustice in silence rather than react immediately, roll+CON.
+ WIN: Your restraint earns respect or creates leverage; the offender underestimates you.
+ HIT: You endure but it takes a toll on your spirit; you gain a Clue about their character from watching them.
+ MISS: The humiliation breaks through; you react and reveal your true feelings to everyone present.
+
+6) Weight of Injustice (Social +WIS)
+When you confront systemic oppression or prejudice directly, roll+WIS.
+ WIN: You expose the injustice clearly and gain allies or leverage from those who witness it.
+ HIT: You make your point but it comes at personal cost or escalates the conflict beyond your control.
+ MISS: Your confrontation backfires; prejudice hardens against you and you lose potential support.
+

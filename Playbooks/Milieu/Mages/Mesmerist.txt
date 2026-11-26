@@ -1,0 +1,47 @@
+[I] Mesmerist | Heart: 2
+Caster: Level I: Illusion (Charm)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Mesmerist probes the fragile boundary between conscious will and subconscious impulse, using hypnotic suggestion and psychic intrusion to bend others' minds to their purpose. They study people obsessively, searching for tells, weaknesses, and repressed desires that can be exploited. Every manipulation carries risk - the more deeply they delve into another's psyche, the greater the chance of psychic backlash or identity confusion. Grand in their claims about mastering the human mind, Mesmerists are often undone by petty psychic headaches, their own repressed anxieties, or the malevolent forces lurking in the depths they've disturbed.
+
+Cantrips:
+- Blink Reflex: Make any creature blink at your signal, breaking concentration momentarily.
+- Forgetfulness: A target forgets one minor detail they learned in the last hour.
+- Weight Shift: An object feels heavier or lighter to its holder for a moment.
+- Drowsy Whispers: One person within earshot becomes briefly drowsy and sluggish.
+- Faint Voice: A speaker's voice sounds fainter, as if from far away, for a few seconds.
+- Misplaced Item: Cause someone to misplace a small personal item temporarily.
+
+1) Hypnotic Gaze (Social +CHA)
+When you lock eyes with a target and attempt to implant a suggestion, roll+CHA.
+ WIN: The suggestion takes root. They obey your command briefly, believing it their own idea.
+ HIT: Choose one: they become aware of the manipulation after; the suggestion is twisted or misinterpreted; their mind fractures slightly causing unintended consequences.
+ MISS: Their subconscious rejects you violently. They gain a Clue about your methods and you take Harm 1 from psychic backlash.
+
+2) Echoes of the Id (Magic +WIS)
+When you delve into a target's subconscious to uncover hidden fears or desires, roll+WIS.
+ WIN: You gain profound insight. Ask the GM two questions about their hidden motivations, traumas, or weaknesses.
+ HIT: Choose one: you experience their fear as your own; they become aware of your intrusion; something malevolent in their mind notices you.
+ MISS: Their subconscious lashes out. You take Harm 1 and they gain a Clue that someone is probing their mind.
+
+3) Shatter the Ego (Combat +INT)
+When you attack a target's sense of self with psychic force, roll+INT.
+ WIN: They are overwhelmed by doubt. They cannot act for a moment and take Harm 2 from psychic shock.
+ HIT: Choose one: they become enraged or erratic; you take Harm 1 as their pain echoes back; their mind fractures creating an unstable persona.
+ MISS: Their ego rebounds against you. You take Harm 2 and they gain confidence, acting more boldly than before.
+
+4) Puppeteer's Strings (Social +CHA)
+When you seize control of a target's actions through hypnotic suggestion, roll+CHA.
+ WIN: You control their movements briefly. They remain unaware of your influence.
+ HIT: Choose one: they resist and the effect ends prematurely; they become aware and may retaliate; lasting damage to their psyche makes them unreliable later.
+ MISS: Your control slips. They act unpredictably for a moment, possibly turning on you or an ally.
+
+5) Repressed Memory (Risk +WIS)
+When you force a buried memory to surface in a target's mind, roll+WIS.
+ WIN: The memory surfaces vividly. You can use it to manipulate or destabilize them as you wish.
+ HIT: Choose one: the memory causes unpredictable behavior; it triggers a traumatic response harming them mentally; something lurking in their subconscious is drawn out.
+ MISS: The memory resurfaces distorted and wrong. They believe a false recollection that makes them hostile toward you.
+
+6) Psychic Parasite (Magic)
+Once per session, you may attach a fragment of your consciousness to a target's mind without rolling. You gain ongoing insight into their thoughts and emotions, but you also experience their feelings as your own. If they die or are destroyed, you take Harm 3 from the psychic rupture. This link persists until you choose to sever it or the GM decides the connection has naturally faded.
+

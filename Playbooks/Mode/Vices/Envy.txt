@@ -1,0 +1,38 @@
+[I] Vices / Envy | Heart: 2
+Signature: Looks(Unassuming, Striking) Background(Trade, Outsider) Drive(Ambition, Revenge) Weapon(Light, Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge, Influence)
+
+A character of Envy measures their worth against everyone in the room, turning sharp observation and bitter comparison into an edge that scales from outshining rivals in a tavern brawl to toppling idols, nobles, and champions. Watching others closely teaches them how to mimic, undercut, and strike where rivals boast, yet constant resentment sours friendships, invites petty sabotage, and leaves them miserable even when they win.
+
+1) Mirror and Undercut (Combat +DEX)
+When you answer a foe's signature move or attack where a stronger opponent leaves an opening, roll+DEX.
+ WIN: You slip their guard, inflict Harm 2, and steal their positional edge.
+ HIT: You land Harm 1, but they read your imitation and catch you off-guard.
+ MISS: Your copycat strike falters; take Harm 2 as they punish your overreach.
+
+2) Needle the Insecure (Social +CHA)
+When you probe someone's pride, status, or secret doubts in conversation to throw them off-balance, roll+CHA.
+ WIN: They lose their composure and yield a confession, concession, or clear opening.
+ HIT: They flinch and cover up, but reveal a Clue about what they fear losing.
+ MISS: Your jab hits too raw and turns the room against you; take Harm 1.
+
+3) Measure the Favourite (Exploration +INT)
+When you size up a rival, champion, or leader to spot their true strengths, gear, or favoured edge, roll+INT.
+ WIN: You gain 2 Clues and identify the exact flaw or habit behind their success.
+ HIT: You gain 1 Clue, but they notice you staring and put up their guard.
+ MISS: You misjudge their real capability; take Harm 1 as their hidden strength surprises you.
+
+4) Outshine at Any Cost (Risk +DEX)
+When you attempt a feat above your station or experience purely to outdo a rival in front of others, roll+DEX.
+ WIN: You pull off the stunt cleanly and eclipse your rival's standing in the scene.
+ HIT: You beat the stunt, but take Harm 1 or make a reckless mess that draws heat.
+ MISS: You crash hard in full view; take Harm 2 and suffer public humiliation.
+
+5) Poisoning the Well (Narrative)
+When you whisper doubts or plant comparison between allies, lovers, or co-conspirators, declare whose trust cracks; they turn wary or quarrel openly, though suspicion may rebound onto your own motives.
+
+6. Refuse to Lag Behind (Recovery +CON)
+When you force yourself through exhaustion or injury rather than let a rival pull ahead of you, roll+CON.
+ WIN: You keep pace at full strength and reduce incoming Harm by 1.
+ HIT: You stay right behind them, but take Harm 1 from sheer strain.
+ MISS: You push past your limit and break; take Harm 2 and fall behind.
+

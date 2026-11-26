@@ -1,0 +1,43 @@
+[II] Crowds / Legion of Demons | Heart: 3 | Size: 3 | Morale: 4
+Population: ~80 horned brutes, hellhounds, and lesser imps under a single Arch-Fiend's command
+Caster: I: Eldritch
+Signature: Looks(Imposing) Background(Outsider) Drive(Devotion) Weapon(Heavy) Armour(Standard) Mobility(Foot)
+
+The Legion is an unholy horde whose sole purpose is to rend flesh, burn order to ash, and drown the world in shrieking madness. The Arch-Fiend commands absolute authority over lesser fiends, but the bloodlust of the rank-and-file constantly threatens to consume even their own leaders in a frenzy of mutual slaughter. Hellhounds patrol ahead while brutes form the crushing centre; the Legion leaves a trail of scorched earth and smoking bones wherever it marches. Its presence alone warps the land, turning soil to ash and water to bitter brine.
+
+1) Savage Rend and Tear (COMBAT +STR)
+When the horde hurls itself into melee with unrelenting ferocity, roll+STR.
+ WIN: You tear through the enemy line; deal Harm 2 to all caught in the charge.
+ HIT: Choose one: take Harm 1 as lesser fiends turn on each other, step Morale down by 1 as frenzy consumes discipline, or destroy valuable loot in the slaughter.
+ MISS: Sacred wards or disciplined pikes hold; take Harm 2 and step Morale down by 1.
+
+2) Hellfire Eruption (MAGIC +CON)
+When the horde vomits brimstone and molten slag across a target, roll+CON.
+ WIN: Fire consumes the target and their cover; deal Harm 2 and the ground becomes scorched wasteland.
+ HIT: Choose one: the flames spread dangerously toward allies, take Harm 1 from heat backlash, or the fire sputters into acrid smoke that blinds everyone.
+ MISS: The hellfire dies to ash; take Harm 2 and step Morale down by 1 as confidence wanes.
+
+3) Terror-Shriek of the Pit (SOCIAL +CHA)
+When the legion unleashes a chorus of unholy screams to break mortal minds, roll+CHA.
+ WIN: The target breaks rank in absolute panic, fleeing or dropping their arms.
+ HIT: Choose one: step Morale down by 1 as the scream disorients your own ranks, the target lashes out blindly at nearest creature, or the panic is short-lived and they regroup quickly.
+ MISS: The enemy's resolve hardens; take Harm 1 from their counter-attack and step Morale down by 1.
+
+4) Melt the Gates (EXPLORATION +INT)
+When the horde uses acidic blood and magma claws to break through fortifications, roll+INT.
+ WIN: You melt or shatter the barrier instantly, creating an unholy breach for your forces.
+ HIT: Choose one: step Size down by 1 as fiends dissolve in the acid, take Harm 1 from collapsing rubble, or alert every defender in the complex to your approach.
+ MISS: The fortification is reinforced with holy wards; take Harm 2 and get repelled violently back into open ground.
+
+5) Feast on Corruption (RECOVERY +WIS)
+When the horde pauses mid-slaughter to consume desecrated remains or feed on chaotic energy, roll+WIS.
+ WIN: The legion gorges on entropy; clear Harm 1 from all members or step Morale up by 1.
+ HIT: Choose one: step Size down by 1 as a brawl over meat breaks out, take Harm 1 from toxic remains, or gain no benefit but attract scavengers to the site.
+ MISS: The energy turns toxic; take Harm 2 and step Size down by 1 as fiends sicken and die.
+
+6) Unholy Blood-Pact (STRATEGY +DEX)
+When the horde uses swift, chaotic movements through shadowy rifts to flank or encircle a target, roll+DEX.
+ WIN: You surround the target completely, cutting off all avenues of escape.
+ HIT: Choose one: step Size down by 1 as a rift snaps shut early trapping some fiends, leave behind a trail of burning sulfur that marks your position, or draw the focus of ranged snipers onto your leads.
+ MISS: The rift collapses on the vanguard; take Harm 2 and get scattered across the field in disarray.
+

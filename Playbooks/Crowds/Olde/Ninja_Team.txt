@@ -1,0 +1,40 @@
+[II] Crowds / Ninja Team | Heart: 2 | Size: 1 | Morale: 5
+Population: 5 masked specialists in one line on a roof; a handler three towns away who sends orders, never help.
+Caster: Level I: Illusion (Glamour), Arcane (Spatial)
+Signature: Looks(Unassuming) Background(Outsider) Drive(Duty) Weapon(Exotic) Armour(None) Mobility(Augmented) Kit(Subterfuge)
+
+They are the most dangerous thing in the province and they have spent three days sweeping its courtyard to earn the right to stand in it. The Eldest wants the mission closed and the five brought home; the Face, who has worn forty names, wants one of them to stick; the Youngest wants to be told they did well, and the whole line moves at the Youngest's speed. Only the Eldest speaks; the handler's word arrives by bird from three towns away and cannot be argued with. That is the fault line: the order was written before anyone looked the target in the eye. Five bodies cannot hold a door, their blades are cached in a privy, and the smoke takes all five or none. Refusing together and remaining five would astonish them.
+
+1) The Household Already Contains Them (STEALTH)
+Given a day to prepare, the team is already inside any house, market, festival, or procession as its scenery: porters, sweepers, a lantern-mender, a monk.
+While one holds a chore in a room, take a Clue about its routine. Their kit is cached, not carried: no armour, no exotic blades. If one is seen in black, the household cries out and none of these faces work again this scene.
+
+2) One Line Across The Tiles (RISK +DEX)
+When the team crosses roofs, water, or a lit courtyard in single file, each moving only as fast as the slowest, roll+DEX.
+ WIN: They reach the impossible place - above the bed, inside the locked wing, past the dogs - and nobody below looks up.
+ HIT: They arrive, but choose: the last in line is left hanging where the watch must pass, or a dropped token becomes a guard's Clue.
+ MISS: A tile gives, a dog wakes, a lantern turns. Harm 1 to the last in line; step Morale down by 1 as the house lights.
+
+3) The Face They Love (SOCIAL +CHA)
+When one of them wears a face the household loves and must answer a question only the real one could answer, roll+CHA.
+ WIN: They are believed and handed what they ask for - keys, the strongbox, the child - and the household defends them against suspicion.
+ HIT: Believed, but choose: the real one is bound where they will be found by dawn, or a servant keeps a Clue.
+ MISS: A name wrong, a scar missing. The household seizes them; the team must break cover now or watch one of their own taken.
+
+4) Five Blades, One Breath (COMBAT +STR)
+When the team drops onto a guarded target together and overpowers them before a shout can leave the room, roll+STR.
+ WIN: The target is held, bound, or dead before the cup touches the floor. The guards outside hear nothing and keep their posts.
+ HIT: It is done, but choose: a servant saw it and must be dealt with, or the body will be found before the team is clear.
+ MISS: The target is armoured or the guard is not alone: Harm 2 to the nearest, no armour to step it down, step Morale down by 1.
+
+5) The Smoke Takes All Or None (MAGIC +WIS)
+When all five form the same sign in sight of one another and call the smoke to swallow them, roll+WIS.
+ WIN: The room holds smoke and five empty spaces. They are on the roof, and no one below can say which way they went.
+ HIT: The smoke takes four. Choose: step Morale down by 1 and leave the fifth, or go back into the room for them.
+ MISS: One sign was late. The smoke clears on all five still standing in it, in full view, with blades already coming.
+
+6) The Handler's Word (NARRATIVE)
+When the handler's order reaches them by messenger, bird, or dead-drop, and names a target they have already looked in the eye.
+- Obey: step Morale up by 1; someone who loved the target lives.
+- Refuse: step Morale down by 1; the clan sends hunters.
+- Fake it: the target lives hidden; one of them must stay behind.

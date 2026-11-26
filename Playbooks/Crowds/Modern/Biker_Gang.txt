@@ -1,0 +1,42 @@
+[II] Crowds / Biker Gang | Heart: 2 | Size: 2 | Morale: 3
+Population: ~30 heavy-leather riders, mechanics, and prospects across two chop-shops and a smoky clubhouse
+Signature: Looks(Imposing) Background(Underworld) Drive(Rebellion) Weapon(Heavy) Armour(Light) Mobility(Vehicle) Kit(Survival)
+
+The Biker Gang is an outlaw brotherhood of chrome and gasoline that controls backroads and urban districts through high-speed intimidation, contraband smuggling, and pack violence. The President demands respect and long-term turf stability; the Sergeant-at-Arms craves mayhem and bloody enforcement; the Treasurer schemes for bigger smuggling profits. Their fault line runs between discipline and ego - every reckless stunt risks police attention or internal fracture. They move in roaring columns that announce their arrival but cannot hide, maintain chop-shops for repairs and contraband frames, and depend on fuel, spare parts, and shortwave radio chatter to coordinate across districts.
+
+1) Hell on Wheels (COMBAT +DEX)
+When you chase or flee on your choppers at high speed, roll+DEX.
+ WIN: You outmaneuver pursuers cleanly, leaving them in the dust with terrifying style.
+ HIT: You make it through, but choose 1: a bike takes mechanical damage, or you draw heavy police attention.
+ MISS: You crash spectacularly or get cornered, leaving bikes wrecked and the gang exposed.
+
+2) Smash and Grab (STEALTH +STR)
+When you hit a target hard and fast before disengaging, roll+STR.
+ WIN: You claim the prize and vanish before authorities respond.
+ HIT: You secure the goods, but choose 1: a witness gets a clear look at your faces, or you leave behind dropped contraband.
+ MISS: The hit stalls, locking you into an extended gunfight as police sirens approach.
+
+3) Ride or Die (SOCIAL +CHA)
+When you call upon the gang for immediate backup, roll+CHA.
+ WIN: The pack arrives in force with engines roaring, bringing exactly the muscle or escape you need.
+ HIT: They show up, but choose 1: someone arrives drunk or late, or someone brings an unwanted personal feud along.
+ MISS: Your call goes unanswered, exposing internal dissent or a trap set by rivals.
+
+4) The Code of the Road (THEMATIC +WIS)
+When you invoke gang law or outlaw justice to settle a dispute, roll+WIS.
+ WIN: Everyone falls in line; your authority is absolute and enemies back down completely.
+ HIT: They comply, but choose 1: a disgruntled member holds a silent grudge, or rivals demand a bloody compromise.
+ MISS: Your authority is openly challenged, sparking an immediate power struggle or brawl.
+
+5) Ghost in the Machine (STEALTH +INT)
+When you disappear into the underground biker network, roll+INT.
+ WIN: You vanish entirely without leaving a paper trail, warrant, or witness.
+ HIT: You hide successfully, but choose 1: federal agents keep asking local contacts questions, or you must stay dormant for days.
+ MISS: Your safehouse network is compromised, leading pursuers right to your hideout.
+
+6) The Patch Means Something (EXPLORATION +CHA)
+When you call in a major favour from an allied gang or criminal faction, roll+CHA.
+ WIN: Old alliances are honoured cleanly, granting you unexpected firepower or resources.
+ HIT: They help, but choose 1: they demand an expensive favour in return, or they send unreliable prospects to assist.
+ MISS: The faction turns on you, treating your patch with contempt and attempting a takeover.
+

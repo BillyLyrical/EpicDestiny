@@ -1,0 +1,41 @@
+[III] Ethos / Nazi | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Influence)
+
+You are a figure of absolute authority driven by rigid ideology and belief in your own superiority. Your methods are ruthless, your will unyielding, your vision of order uncompromising. You seek to dominate and control, crushing dissent and enforcing your ideals at any cost - yet every assertion of power sows the seeds of resentment that will eventually challenge you.
+
+1) Enforce Order (COMBAT +STR)
+When you impose your will through intimidation or force, roll+STR.
+ WIN: They submit completely; you control the situation.
+ HIT: They submit but harbour resentment that will surface later.
+ MISS: They resist and gain an opening to strike back at you.
+
+2) Propaganda Machine (SOCIAL +CHA)
+When you spread your ideology to sway others, roll+CHA.
+ WIN: They are convinced and become loyal followers.
+ HIT: They are swayed but harbour doubts or ulterior motives.
+ MISS: They reject your message and mock it openly.
+
+3) Ruthless Efficiency (RISK +DEX)
+When you take decisive action to eliminate a threat quickly, roll+DEX.
+ WIN: The threat is neutralized cleanly with no collateral damage.
+ HIT: The threat falls but there is unintended consequence or collateral damage.
+ MISS: You fail to eliminate the threat and expose yourself to Harm 2.
+
+4) Scapegoat (SOCIAL +INT)
+When you need to deflect blame for a failure, choose one:
+- Pin it on a subordinate; they take the fall but will remember this.
+- Blame external forces; your reputation holds but enemies grow suspicious.
+- Sacrifice a policy or project; it is scrapped and resources are wasted.
+
+5) Final Solution (NARRATIVE +WIS)
+When you implement a drastic plan to achieve your goals, roll+WIS.
+ WIN: Your plan succeeds, achieving your objective decisively.
+ HIT: It works but at great moral cost that will haunt you later.
+ MISS: The plan backfires, creating lasting devastation beyond your control.
+
+6) Downfall (THEMATIC +CON)
+When you face the accumulated consequences of your actions, roll+CON.
+ WIN: You survive and retain power, but your legacy is tarnished.
+ HIT: Your power is diminished; you must adapt or risk losing everything.
+ MISS: You are overthrown, but your ideology lingers in those who followed you.
+

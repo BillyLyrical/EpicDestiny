@@ -1,0 +1,41 @@
+[II] Barbarian / Berserker | Heart: 4
+Signature: Looks(Imposing) Background(Outsider) Drive(Devotion) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Combat)
+
+A barbarian warrior possessed by divine fury who fights in a trance-like state of bloodlust. Each battle brings glory but costs a piece of their soul until eventually only the war-god remains. They seek worthy opponents to kill, mock death itself, and return from combat changed - sometimes barely recognisable even to themselves.
+
+1) Blood-Song Of The War God (COMBAT +STR)
+When you invoke your battle-trance before striking, roll+STR.
+ WIN: Choose two: ignore Harm 1-2 until combat ends; kill a lesser foe instantly; allies hold their ground against any threat.
+ HIT: Choose one of those three.
+ MISS: The war-god's fury overwhelms you - attack the nearest creature, friend or foe, dealing Harm 2 before regaining control.
+
+2) Feast Of Steel (COMBAT +DEX)
+When you kill a worthy opponent in single combat, roll+DEX.
+ WIN: Their death fuels you - recover from all Harm and claim one of their distinctive traits as your trophy.
+ HIT: You must consume part of them - heart, eyes, or name - or take Harm 1 as madness creeps in.
+ MISS: The kill leaves you hollow. Take Harm 2 and forget something precious about yourself.
+
+3) The Laughing Skull (THEMATIC +CHA)
+When you mock death in its face, roll+CHA.
+ WIN: Death postpones your fate - survive what should have killed you, but owe a debt that will come due later.
+ HIT: You live, but at a cost - lose a memory of peace or take Harm 1 as death leaves its mark.
+ MISS: Death claims someone else instead - a person you love dies in your place, and you know it.
+
+4) Chain-Breaker's Roar (RISK +CON)
+When you shatter bonds holding you - chains, ropes, or enchantments - roll+CON.
+ WIN: The bonds break completely. You stand free and your captor flinches from your glare.
+ HIT: You break free but leave something behind - blood on the chains, a torn piece of flesh, or a fragment of your sanity.
+ MISS: The bonds hold fast. Take Harm 2 as they dig deeper into you, and your captor gains confidence.
+
+5) Berserker's Pilgrimage (NARRATIVE +CON)
+When you enter battle with no plan but slaughter, you automatically kill d6 lesser foes each round. At the fight's end, roll+CON.
+ WIN: The red mist clears cleanly. You stand among the corpses, breathing hard but sane.
+ HIT: You collapse from exhaustion, forgetting what happened during the last hour of combat.
+ MISS: You wake miles away with bloody hands and no weapon, not knowing how you got there.
+
+6) The Hollowing (RECOVERY +WIS)
+When you return from battle unscathed, roll+WIS.
+ WIN: You recognise the cost - your humanity slips but you hold on to what matters.
+ HIT: The war-god claims more of your soul - you lose the ability to feel one emotion forever (choose: joy, sorrow, fear, anger, or love).
+ MISS: The war-god has claimed enough. You become something else entirely - a legendary monster that even veterans fear.
+

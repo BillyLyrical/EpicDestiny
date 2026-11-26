@@ -1,0 +1,35 @@
+[II] Occultist | Heart: 2
+Caster: Level II: Arcane (Pact)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Kit(Esoteric)
+
+The Occultist has struck a bargain with something beyond the veil of ordinary reality. Armed with forbidden tomes and artefacts, they channel eldritch power through their pact, trading autonomy for knowledge that mortals were never meant to possess. Their magic is potent but precarious - every spell cast draws them closer to their patron's grasp while pushing back the boundaries of what they can achieve. They walk a razor's edge between enlightenment and obsession, always reaching further into mysteries that may ultimately consume them.
+
+Cantrips: Eldritch Blast (bolts of otherworldly force), Mage Hand (telekinetic manipulation), Minor Illusion (small sensory deceptions), Prestidigitation (trivial magical effects), Detect Magic (sense arcane auras), Light (create or extinguish light)
+
+1) Pact with the Unseen (Thematic +CHA)
+When you make or renew a pact with an otherworldly entity, roll+CHA.
+ WIN: The entity grants your request and binds itself to honour it; gain a Clue about its true nature.
+ HIT: It grants your request but adds an obligation of its own choosing; the GM names what you must do.
+ MISS: The entity accepts, but at a price that costs you something precious; take Harm 1 as reality warps around the binding.
+
+2) Eldritch Blast (Combat +DEX)
+When you unleash bolts of otherworldly force at a target, roll+DEX.
+ WIN: Your blast strikes true; deal Harm 2 to your target.
+ HIT: Your blast strikes but the recoil jars you; deal Harm 1 and take Harm 1 yourself.
+ MISS: The blast misses and ricochets wildly; someone or something nearby takes Harm 1, chosen by the GM.
+
+3) Forbidden Knowledge (Magic +INT)
+When you consult your arcane secrets to unravel a mystery or cast beyond your known spells, roll+INT.
+ WIN: You learn what you seek or successfully improvise the magic; gain a Clue and achieve your aim.
+ HIT: You glimpse the truth but it costs you; gain a Clue but take Harm 1 as the knowledge burns into your mind.
+ MISS: The secrets reveal something else entirely, unwanted; the GM tells you a disturbing fact about your situation.
+
+4) Third Eye (Exploration +WIS)
+When you open your third eye to perceive beyond the mundane, you see invisible creatures and objects within 30 feet, discern magical auras, and glimpse into the ethereal plane for as long as you maintain concentration. However, while your third eye is open, any psychic attack against you deals Harm 1 greater than normal.
+
+5) Patron's Boon (Magic +INT)
+When you call upon your patron's power in a moment of need, choose one: channel their essence into a spell beyond your current capability (cast as if one level higher); force them to intervene directly against an enemy (they deal Harm 3 to a target within sight); or bind yourself deeper to their service (your next roll is automatic success but you owe the patron a favour of the GM's choosing).
+
+6) Psychic Warding (Recovery +WIS)
+Your mind is fortified against the horrors of the unknown. You are immune to being frightened or charmed by supernatural means, and psychic attacks against you deal Harm 1 less than normal (minimum Harm 1).
+

@@ -1,0 +1,86 @@
+# The Medieval Witchcraft Grimoire
+
+A leather-bound book of dried herbs, iron filings, and blood-written sigils passed between witches of the old coven. Its pages smell of woodsmoke and mandrake root; its spells are bargains struck with forces older than Christendom. Every working demands a price - a drop of blood, a whispered name, a debt to the Old Ones who wait in the dark woods beyond the village boundary.
+
+## Cantrips
+- Snap your fingers to light a candle or lantern without match or flint.
+- Make a cup of water taste like wine for one brief sip.
+- Cause an iron door latch to stick fast or release at will.
+- Make a small object vanish from sight, hidden in plain view.
+- Whisper so that only one chosen person can hear your words.
+- Make herbs sprout and grow quickly within your garden plot.
+
+## Spells
+
+1) Witch's Mark (I, Stealth / Magic, DEX)
+When you press your thumb or a simple token against a surface to leave a hidden sigil:
+ WIN: Your sigil is invisible to mundane sight, lasting until the next dawn. You and your coven always know its location and can sense if it's disturbed.
+ HIT: The mark is visible but only to those who know to look for it, but choose 1: it fades faster than expected (one scene), it leaves a faint residue that suspicious folk might notice, or you must concentrate to maintain the illusion of concealment.
+ MISS: The mark is perfectly visible - a glaring, unnatural symbol. You've just tagged the location for any witch-hunter who passes by. Mark XP.
+
+2) Milk-Curdling Hex (I, Social / Curse, CHA)
+When you mutter a spiteful rhyme under your breath toward a neighbor or rival:
+ WIN: Their milk sours, their butter won't churn, their ale goes flat, or their bread won't rise. A small but maddening domestic curse that lasts a week.
+ HIT: The curse takes hold, but choose 1: it also affects your own produce (bad luck spreads), the target suspects you did it, or the effect is merely unpleasant rather than ruinous.
+ MISS: Your words rebound. Your own hearth suffers the blight instead. Mark XP.
+
+3) Familiar's Whisper (I, Exploration / Social, WIS)
+When you send your familiar - a toad, cat, raven, or mouse - to spy on a location or person:
+ WIN: Your familiar returns with clear, useful information: who was there, what was said, where an object is hidden.
+ HIT: Your familiar returns, but choose 1: the information is fragmented (vague rather than specific), the familiar was spotted and chased, or it returns with something caught in its fur that may be a clue or a danger.
+ MISS: Your familiar does not return, or returns acting strangely - watching you with eyes that don't seem quite its own. Mark XP.
+
+4) Nail-Into-the-Footstep (I, Combat / Curse, INT)
+When you drive an iron nail into a footprint, doll, or personal object belonging to a target:
+ WIN: The target feels sharp, stabbing pain in their foot or corresponding body part. They suffer -1 forward to any physical action until the nail is removed from its anchor.
+ HIT: The pain is real, but choose 1: it lasts only a few moments, the target knows the direction of the curse, or the target can resist with a CON save to ignore the effect.
+ MISS: The curse misfires. You feel the pain yourself as if the nail had been driven into your own flesh. Mark XP.
+
+5) Hag's Slumber (I, Magic / Recovery, WIS)
+When you lay a charm of sleeping herbs - henbane, belladonna, mandrake root - under a person's pillow or threshold:
+ WIN: The target falls into a deep, untroubled sleep. They are difficult to wake for 8 hours and will not remember any dreams.
+ HIT: The target sleeps, but choose 1: the sleep is troubled by nightmares (they wake exhausted), it only works on the willing, or the sleep is so deep they seem near-dead to observers.
+ MISS: The herbs act as a poison. The target falls into a coma-like state and must be saved. Mark XP.
+
+6) Toad's Favor (I, Crafting / Magic, DEX)
+When you brew a potion from gathered midnight herbs and moonlit dew for one person:
+ WIN: Choose one effect - Invisibility (one scene), Love (target is charmed toward one person for an hour), Strength (next physical action at +2), or Truth (target cannot speak falsehood for a scene). The potion lasts one day before spoiling.
+ HIT: The potion works, but choose 1: it has a foul taste (target will resist drinking), it spoils in one scene, or the effect is weaker than intended (only +1, or only momentary).
+ MISS: The potion is a poison. It saps energy from the drinker (-1 ongoing until purged). Mark XP.
+
+7) Cauldron Scrying (II, Divination / Ritual, INT)
+When you brew a broth of herbs, blood, and eye-of-newt and gaze into the simmering pot to glimpse distant events:
+ WIN: You see a clear vision of a distant place or person in the steam and bubbles. You may ask one question and receive an honest answer.
+ HIT: You glimpse something, but choose 1: the vision is symbolic or cryptic, the vision is of the immediate past or future (not the present), or the vision shows you what you fear rather than what you seek.
+ MISS: The vision shows you your own death, and for a moment, you believe it. Take -1 forward to all actions until you shake the dread. Mark XP.
+
+8) Devil's Sign (II, Social / Pact, CHA)
+When you perform a small act of malice or self-harm in exchange for a boon from your infernal patron:
+ WIN: Your patron grants your request - a door unlocked, a purse found, a rival silenced - but the debt is recorded. They will call upon you before the moon wanes.
+ HIT: The boon arrives, but choose 1: it's lesser than you asked for, it comes with an immediate consequence, or you cannot choose when or how you repay the debt.
+ MISS: Your patron is displeased. They demand recompense now, not later. Mark XP.
+
+9) Sickness-Making (II, Curse / Combat, INT)
+When you craft a wax effigy of your target, pierce it with thorns, and consign it to the flame while naming them:
+ WIN: The target is afflicted with a wasting illness. They suffer -1 ongoing to all physical and social rolls until they receive the blessing of a priest or a witch's counter-curse. Even then, the sickness may linger.
+ HIT: The target is afflicted, but choose 1: the sickness is mild (fever, cough, weakness) and lasts only a few days, it requires a component directly from the target (blood, hair, clothing) to work fully, or the sickness is obvious and unnatural - folk will suspect witchcraft.
+ MISS: The flame consumes your own vitality. You suffer the sickness instead. Mark XP.
+
+10) Covens-Circle (II, Thematic / Banishing, CHA)
+When you gather your coven (at least three witches) and dance beneath the moon to raise power for a working:
+ WIN: The coven's combined will can achieve any Tier I spell instantly on multiple targets, or a single powerful effect affecting an entire area. The working is potent and lasting.
+ HIT: The power is raised, but choose 1: one coven member is drained and cannot act for a scene, the working attracts celestial or infernal attention, or the power is fleeting (the spell will fail at dawn).
+ MISS: The circle breaks. Each coven member is marked with a visible sign - a sudden scar, a patch of white hair, a birthmark - that identifies them as witches to those who know. Mark XP.
+
+11) Black Sabbath (III, Pact / Summoning, CHA)
+When you perform a midnight ritual at a crossroads or desecrated church to summon a demon or devil to bargain:
+ WIN: The demon appears. You may make one request - knowledge, power, revenge - but you must name a price. The demon is bound to a bargain made in good faith.
+ HIT: The demon appears, but choose 1: the demon is weak (only a minor imp), the demon is hostile and must be commanded, or the bargain you struck is twisted - you receive what you asked for, but not in the way you expected.
+ MISS: The demon appears, but it has no interest in bargains. It wants your soul, now. Fight, bargain for your life, or run. Mark XP.
+
+12) The Witches' Revenge (III, Curse / Magic, INT)
+When you brew a poison-wind from the bones of a man, the gallows-rope, and the third hair of a hanged woman, and unleash it upon a town or castle:
+ WIN: A plague of madness, blight, and misfortune descends upon the target community. Crops blacken, children sicken, livestock waste, and the people turn on one another with suspicion and violence. The curse lasts until someone correctly names the witch and burns her at the stake - or until a year and a day has passed.
+ HIT: The curse descends, but choose 2: it only affects a specific family or bloodline, the curse is obvious (a red mist hangs over the town), the witch-hunters come within a week, or the curse drains your own vitality - you age ten years overnight.
+ MISS: The curse turns back on you. Your own hearth is struck. Your neighbors know. The bonfire is being built for you. Mark XP.
+

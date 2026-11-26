@@ -1,0 +1,42 @@
+[II] StoryLine / Faust | Heart: 2
+Caster: Level II: Arcane (Pact)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly, Esoteric)
+
+A brilliant but restless scholar who can never be satisfied with mortal knowledge or experience. You make bold bargains with powerful entities, trading pieces of yourself for glimpses of the infinite. Each pact brings greater power and pleasure but exacts a steeper price until only your story remains - a cautionary tale of ambition's cost.
+
+1) Scholar's Ambition (Risk +INT)
+When you pursue forbidden knowledge or power beyond mortal limits, roll+INT.
+ WIN: You gain profound insight or achieve a remarkable feat; the cost is not yet clear.
+ HIT: You succeed but the pursuit consumes you - choose one: neglect relationships, draw unwanted attention, or lose something valuable.
+ MISS: Your ambition leads you down a dangerous path with immediate consequences.
+
+2) Pact with Darkness (Social +CHA)
+When you make a deal with a powerful entity for knowledge or power, roll+CHA.
+ WIN: The deal is struck and you gain immense power; the terms are binding but clear.
+ HIT: The deal is made but there's a catch - choose one: steep price demanded, power comes with curse, or unintended consequences arise.
+ MISS: The entity betrays you and the pact backfires horribly.
+
+3) Temptation's Price (Thematic +WIS)
+When you indulge in pleasures or power granted by your pacts, roll+WIS.
+ WIN: You achieve your desires but the cost becomes clearer to those around you.
+ HIT: You succeed but the indulgence leaves its mark - choose one: harm someone you care about, lose a part of yourself, or draw attention of powerful enemy.
+ MISS: Your indulgence spirals out of control with dire consequences.
+
+4) Descent into Darkness (Narrative +CON)
+When you realize the full cost of your pacts and actions, roll+CON.
+ WIN: You confront the truth and gain a moment of clarity; the damage is done but you understand it.
+ HIT: You face overwhelming consequences - choose one: lose something irreplaceable, be consumed by guilt, or be abandoned by those you love.
+ MISS: The realization breaks you and leaves you in despair.
+
+5) Wandering in Shadows (Exploration +WIS)
+When you seek redemption or escape from your pacts, roll+WIS.
+ WIN: You find a glimmer of hope or chance to atone; the path is dangerous but real.
+ HIT: You take a step toward redemption at high cost - choose one: make great sacrifice, be hunted by enemies, or be haunted by past.
+ MISS: Your attempts fail and you are further ensnared by your pacts.
+
+6) Eternal Bargain (Social +CHA)
+When you face the final consequences of your pacts, roll+CHA.
+ WIN: You confront your fate with dignity; your story becomes a cautionary tale for others.
+ HIT: You meet your end but your legacy is complicated - choose one: inspire others to avoid your mistakes, be remembered with admiration and pity, or become warning of ambition's dangers.
+ MISS: Your legacy is despair and ruin; your name is cursed for generations.
+

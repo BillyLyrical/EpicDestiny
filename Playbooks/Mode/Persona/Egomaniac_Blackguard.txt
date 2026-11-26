@@ -1,0 +1,41 @@
+[I] Egomaniac Blackguard | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Egomaniac Blackguard is a charming, sleazy scoundrel with delusions of grandeur - a smooth-talking con artist and lady-killer whose heart is gold-plated at best. Always looking out for number one, they thrive on manipulation, fast talk, and sheer audacity. Whether posing as a playboy don, gigolo gambino, or pompadoured philanderer, they command attention even when it's for all the wrong reasons. Their grand airs constantly collide with petty reality, creating both comedy and catastrophe in equal measure.
+
+1) Silver-Tongued Devil (Social +CHA)
+When you charm, seduce, or fast-talk your way out of trouble, roll+CHA.
+ WIN: They're completely taken in; you gain the upper hand and they do as you suggest.
+ HIT: They're intrigued but want something in return - name their price before proceeding.
+ MISS: Your words fall flat; they see through your act and turn on someone else with what they've learned.
+
+2) Loan Shark's Bite (Risk +INT)
+When you call in a debt or pressure someone to pay up, roll+INT.
+ WIN: They pay immediately; you gain leverage over them for future use.
+ HIT: They comply but hold a grudge - mark that they'll demand a favour when the time comes.
+ MISS: They refuse and your attempt backfires - they expose your connection to others in the room.
+
+3) Lady Killer (Performance +DEX)
+When you use your charm, style, and good looks to win someone over, roll+DEX.
+ WIN: They're completely smitten; gain their trust or a secret they've never told anyone.
+ HIT: They're interested but will see through your act eventually - you have until the next scene to secure what you want.
+ MISS: Your advances are rejected publicly; you're left embarrassed and they tell everyone who asks.
+
+4) Wiseguy Wisdom (Exploration +WIS)
+When you leverage your street smarts or underworld connections to solve a problem, roll+WIS.
+ WIN: You find exactly what you need; your connections come through without strings attached.
+ HIT: You get what you need but it comes with strings - name the new obligation before proceeding.
+ MISS: Your connections betray you; they feed false information and you're left empty-handed.
+
+5) Sleazeball Schemer (Thematic +INT)
+When you hatch a plan to swindle, con, or manipulate someone, roll+INT.
+ WIN: Your plan works perfectly; gain exactly what you wanted with no one the wiser.
+ HIT: Your plan works but creates a new complication - someone suspicious is now watching your back.
+ MISS: Your scheme falls apart publicly; you're left scrambling and owe everyone an explanation.
+
+6) Grand Gesture (Choice / Trade-Off)
+When you commit to an extravagant, attention-grabbing display of wealth, style, or bravado, choose one:
+- Impress everyone present; they treat you with respect for the rest of the scene.
+- Distract your enemies; they focus on your display while you slip away unnoticed.
+- Prove your worth to a superior; they acknowledge your status and grant you what you ask.
+

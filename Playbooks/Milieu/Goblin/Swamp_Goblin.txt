@@ -1,0 +1,38 @@
+[I] Goblin / Swamp Goblin | Heart: 2
+Signature: Looks(Ragged) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Swamp Goblin is a creature of murky waters and twisted roots, a hunter who wins through preparation rather than strength. They brew potions from primordial ooze, set traps that whisper fears into prey's minds, and bargain with hags whose promises always carry hidden teeth. Every advantage they extract from the swamp demands payment in flesh, memory, or soul - their gifts are never free, only deferred. 
+
+1) Trap de la Lune (Risk +WIS)
+When you set a trap in swamp territory using roots, mud, and bone, roll+WIS.
+ WIN: Your trap snags the target and whispers their deepest fear into their ear. They must face it or flee.
+ HIT: The trap catches them, but something else notices too. A hungry thing stirs in the muck nearby.
+ MISS: The swamp claims your trap instead. It triggers on you, dealing Harm 1 and exposing your position to all within sight.
+
+2) Gumbo Gris-Gris (Crafting +INT)
+When you brew a potion from swamp ingredients - boiled mud, firefly ash, drowned whispers - roll+INT.
+ WIN: You create two doses of potent brew. Choose one effect: heal Harm 2 but grow webbed fingers; become invisible for an hour but attract the Swamp Hag's gaze; or speak to any creature but only in riddles.
+ HIT: One dose works as chosen, but the swamp adds a twist: you glow faintly green, the brew attracts predators, or your skin grows coarse scales for an hour. Pick one.
+ MISS: The potion is alive and dislikes you. It splashes your eyes, dealing Harm 1 and blinding you until washed clean.
+
+3) Bayou Shadow Dance (Stealth +DEX)
+When you melt into the swamp's shadows to ambush prey, roll+DEX.
+ WIN: You strike from nowhere and vanish back into mist before they see your shape. Deal Harm 2 and choose one: steal an item, learn their destination, or leave them convinced it was a ghost.
+ HIT: Your ambush succeeds but the swamp marks you. You gain a temporary mutation - gills, scales, or webbed feet - that lasts until sunset.
+ MISS: You stumble into a crawdad nest. They swarm your ankles dealing Harm 1 and your prey escapes laughing.
+
+4) Crawdad Communion (Social +CHA)
+When you call upon swamp creatures for aid through song, rattle, or offering, roll+CHA.
+ WIN: Three swarms answer - snakes, frogs, or insects. Each swarm deals Harm 1 to enemies or blocks a path completely.
+ HIT: Creatures help but demand payment: a shiny trinket, a drop of your blood, or a promise you may regret keeping.
+ MISS: Something ancient and angry leads them instead. It turns on you, dealing Harm 2 and claiming one item you carry as tribute.
+
+5) Roux of the Forgotten (Recovery)
+When you drink a swamp potion or concoction, choose one cost to pay: forget a minor memory, grow an extra finger that falls off later, or speak only in rhymes until midnight. Then gain one benefit: heal Harm 1, see invisible things for ten minutes, or become immune to fear briefly.
+
+6) Swamp Devil's Deal (Magic +CON)
+When you bargain with a swamp spirit, hag, or drowned soul, roll+CON.
+ WIN: You get what you want and the spirit marks you as its friend. Once this session, when trouble comes, it intervenes on your behalf.
+ HIT: The spirit agrees but demands a sacrifice: something precious you carry, a personal secret revealed to all present, or a favour owed that will be called in at an inconvenient time.
+ MISS: The spirit tricks you. You receive nothing and the swamp claims one of your limbs temporarily - it becomes numb and useless until you offer blood from another part of your body.
+

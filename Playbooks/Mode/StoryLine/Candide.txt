@@ -1,0 +1,41 @@
+[I] StoryLine / Candide | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+The Candide is a philosophical adventurer who has witnessed the world's cruelties yet clings to an almost absurd optimism. Taught that all is for the best in this best of all possible worlds, they have seen enough suffering to know it isn't - but refuse to abandon hope entirely. Their journey from naive innocence through disillusionment to practical wisdom makes them both inspiring and irritating: they rally others with blithe declarations while missing obvious dangers, seek profound wisdom from contradictory sources, and ultimately find meaning not in grand theories but in honest work. They are at once the most hopeful and the most jaded person in any room.
+
+1) The Garden of Innocence (Social +CHA)
+When you face a dire situation and declare it's all for the best, roll+CHA.
+ WIN: Your optimism rallies everyone nearby; choose one ally who may immediately attempt a bold action that would normally intimidate them, rolling as usual.
+ HIT: They're inspired but your blithe attitude offends someone important or reveals an uncomfortable truth about the situation.
+ MISS: Your optimism is so absurd that people lose faith entirely; one ally turns on you or abandons the effort, and you must explain yourself.
+
+2) The Crucible of Suffering (Risk +CON)
+When you endure a blow to your worldview - betrayal, catastrophe, or pointless death - roll+CON.
+ WIN: You absorb the shock and emerge with hard-won clarity; name one specific truth about how things really work that everyone present now understands.
+ HIT: You survive but are changed for the worse; gain Harm 1 and become cynical, distrusting the nearest person or institution without good reason.
+ MISS: The suffering breaks your spirit; you must immediately act out of despair - flee, give up, or lash out at someone innocent.
+
+3) Consult a Philosopher (Thematic)
+When you seek guidance from a sage, scholar, or self-proclaimed wise man, choose one:
+- Ask for practical advice and receive clear, actionable steps but nothing deeper.
+- Ask for wisdom about the nature of things and receive a profound truth that confuses everyone who hears it, including yourself.
+- Ask what will happen next and learn an accurate prediction wrapped in such obscure metaphor that only you can decipher it - and even then, barely.
+
+4) The El Dorado Illusion (Exploration +WIS)
+When you pursue a perfect solution, utopian vision, or ideal outcome, roll+WIS.
+ WIN: You glimpse genuine perfection; name one specific improvement that benefits everyone present - a wound closes, a broken tool mends, or a tense argument ends.
+ HIT: You find what you sought but at an unexpected cost - name one thing lost or compromised in exchange.
+ MISS: The illusion shatters completely; your ideal is revealed as hollow, and everyone watching sees through it too.
+
+5) Cultivate Your Garden (Crafting)
+When you abandon grand schemes for honest, simple work - tending soil, repairing tools, cooking a meal, mending clothes - do one of the following:
+- Restore or create something useful worth up to 10 gold pieces.
+- Heal Harm 2 in yourself or another through rest and care.
+- Gain a Clue about someone's true character by observing them work alongside you.
+
+6) The Final Reflection (Narrative +CHA)
+When you pause to reflect on everything that has happened - the suffering, the wisdom sought, the illusions shattered - roll+CHA.
+ WIN: You achieve genuine peace; describe one lasting change in yourself and everyone present feels its weight.
+ HIT: Your reflection is incomplete; you understand some things but remain tormented by others, and this shows on your face.
+ MISS: The weight of it all crushes you; you must confess a truth you've been hiding or admit to a fault that cannot be undone.
+

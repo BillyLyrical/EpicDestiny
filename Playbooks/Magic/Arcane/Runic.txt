@@ -1,0 +1,82 @@
+# The Runic Grimoire
+
+An ancient tradition of inscribed power, where arcane force is channeled through symbols carved into stone, metal, skin, and earth itself. Runemagic demands precision and pays back in kind - protective wards flare against harm but shatter under strain, offensive sigils surge with elemental fury yet feedback numbs the caster's arm, binding marks lock targets to the spot while risking the etcher's own feet. The tradition escalates from personal glyphs on weapons and doors to sentinel arrays around campsites, seals of authority branded onto documents and creatures, cascading detonations across skirmish zones, monolithic fortifications shielding armies, landscape-scale bindings that chain titanic foes, living matrices drawn across one's own body to absorb spells into strength, realm-spanning networks woven through mountain ranges and national borders, and finally the primordial script itself - the foundational runes upon which written reality was built. Each inscription carries a transactional cost: scorching fingers, draining vitality, structural stress on stone, soil burned out for generations, flesh seared by glowing marks, temporary insanity from absorbed magic, life force consumed to fuel wild surges. The runemancer works with tangible materials and immediate consequences, building power through accumulated inscriptions that grow ever more ambitious until the boundary between symbol and substance dissolves entirely.
+
+## Tier I
+
+1) Glyph of Warding (I, Runic/Crafting, INT)
+When you carve or paint a protective rune onto a door, piece of armour, or weapon in a room:
+ WIN: The rune flares upon impact, completely absorbing or deflecting the first harmful effect.
+ HIT: The rune holds, but choose 1: the force shatters the object it was carved into, the flare leaves you temporarily dazzled, or the inscription wears off immediately after one hit.
+ MISS: The rune ignites prematurely, damaging the item and scorching your fingers. Mark XP.
+
+2) Brand of Power (I, Runic/Combat, STR)
+When you trace a glowing offensive sigil onto your weapon or hands before striking in a room:
+ WIN: The weapon hits with surging elemental or arcane force, shattering mundane defences.
+ HIT: The hit lands true, but choose 1: the rune's feedback numbs your arm, the bright light reveals your position in the dark, or the sigil burns out after the blow.
+ MISS: The sigil backfires, discharging energy into your own arms. Mark XP.
+
+3) Sigil of Stasis (I, Runic/Stealth, INT)
+When you etch a binding mark on the ground beneath an unsuspecting target in a room:
+ WIN: The mark activates when stepped on, locking the target's feet to the spot.
+ HIT: The target is bound, but choose 1: they can still attack at range, the etching takes several uninterrupted minutes to carve, or it makes a faint humming sound that alerts nearby guards.
+ MISS: The rune misfires, locking your own feet to the floor instead. Mark XP.
+
+4) Runic Deciphering (I, Runic/Exploration, WIS)
+When you trace ancient or obscure runic scripts on a wall, tablet, or artefact in a room:
+ WIN: You translate the text perfectly, unlocking its full historical meaning or activation word.
+ HIT: You read the script, but choose 1: the translation is incomplete or cryptic, tracing it triggers a minor ward, or the mental strain leaves you dizzy.
+ MISS: You misread a critical symbol, activating a hidden trap or curse. Mark XP.
+
+5) Sentinel Array (I, Runic/Exploration, INT)
+When you carve an interconnected ring of glyphs around your position or a doorway in a room:
+ WIN: Anyone crossing the threshold without your leave triggers a deafening alarm or a blinding flash.
+ HIT: The perimeter holds, but choose 1: small animals constantly set off false alarms, maintaining the circuit drains your focus, or the glyphs glow bright enough to be seen from afar.
+ MISS: The circuit overloads and shatters the glyphs, setting off a chain explosion around you. Mark XP.
+
+6) Seal of Authority (I, Runic/Social, CHA)
+When you brand an object, creature, or official document with a glowing seal of authority in a room:
+ WIN: The target bears your undeniable mark of ownership, truth, or obedience for the scene.
+ HIT: The mark takes hold, but choose 1: branding leaves a painful scar, cynical onlookers view it as coercive magic, or the brand fades if you take harm.
+ MISS: The brand rebels, imprinting a mark of disgrace onto your own skin. Mark XP.
+
+## Tier II
+
+7) Runic Detonation (II, Runic/Combat, INT)
+When you set multiple volatile sigils across a skirmish zone or corridor:
+ WIN: Enemies stepping into the zone detonate a cascade of force, blasting their ranks apart.
+ HIT: The mines detonate, but choose 1: the blast damages local architecture, allies are caught in the outer blast radius, or the detonation kicks up blinding smoke.
+ MISS: The matrix triggers prematurely while you are setting it, detonating directly at your feet. Mark XP.
+
+8) Monolith of Fortification (II, Runic/Combat, INT)
+When you carve grand runes into a massive stone pillar or wall on the battlefield:
+ WIN: The monolith projects a massive protective aura, shielding friendly units and siege weapons from damage.
+ HIT: The aura projects, but choose 1: the stone suffers severe structural stress and will crack soon, line of sight for ranged attacks is blocked outward, or maintaining the field drains your vitality.
+ MISS: The monolith explodes under the pressure of the energy, showering your forces with stone shrapnel. Mark XP.
+
+9) Inscribe the Earth (II, Runic/Narrative, WIS)
+When you etch sprawling runes across a battlefield or stronghold grounds to bind enemy forces:
+ WIN: The land responds to the script, locking giant beasts, enemy formations, or rogue magic in unbreakable chains.
+ HIT: The binding succeeds, but choose 1: the earth fractures into hazardous fissures, the runes burn out the soil for generations, or it requires a permanent sacrifice of magic items.
+ MISS: The titanic binding snaps, turning the landscape's tectonic wrath back onto your own army. Mark XP.
+
+10) Living Runes (II, Runic/Risk, INT)
+When you draw a complex web of living runes across your own body or armour during battle:
+ WIN: Your physical form absorbs incoming spells and converts them into physical strength or healing.
+ HIT: The matrix functions, but choose 1: the glowing runes burn into your flesh with severe pain, absorbing magic makes you temporarily insane with power, or the runes burn off your armour.
+ MISS: The living runes feed on your own life force, draining your vitality to power a wild magical surge. Mark XP.
+
+## Tier III
+
+11) Monumental World Glyph (III, Runic/Narrative, INT)
+When you carve a realm-spanning rune network across your domain's borders, fortifications, and key locations:
+ WIN: The entire domain is woven into a permanent magical matrix - enforcing peace, repelling invaders, or providing unlimited power to your holdings.
+ HIT: The network establishes, but choose 1: the runes cause widespread magnetic and magical anomalies across the realm, strict taboos must be maintained by all citizens, or a rival faction can hijack a node.
+ MISS: The world glyph ruptures, unleashing a cataclysmic shockwave that shatters mountains and levels cities across your domain. Mark XP.
+
+12) The First Script (III, Runic/Thematic, INT)
+When you speak or etch the foundational primordial runes that underpin your domain's reality:
+ WIN: You rewrite the underlying code of existence within your domain - adding new physical laws, erasing concepts, or inscribing permanent truths into the land and its people.
+ HIT: Reality rewrites itself, but choose 1: the cosmic ink burns away your mortal identity, the ancient gods awake to erase the blasphemous script, or the universe becomes brittle and prone to magical tearing.
+ MISS: The primordial script collapses into illegible chaos, unspooling physical reality within your domain and turning it into meaningless noise. Mark XP.
+

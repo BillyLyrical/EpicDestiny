@@ -1,0 +1,38 @@
+[II] Dwarf / Dwarf Dungeoneer | Heart: 3
+Signature: Looks(Imposing) Background(Rural) Drive(Curiosity) Weapon(Heavy) Armour(Standard) Kit(Survival)
+
+Dwarf Dungeoneers are the ultimate underground specialists, masters of navigating, surviving, and exploiting the deepest places of the world. With a pickaxe in hand and a nose for treasure, they are equal parts explorer, engineer, and survivalist. These stout adventurers thrive in labyrinthine depths where their keen senses, unshakable resolve, and intimate knowledge of stone make them indispensable.
+
+1) Stone Sense (Exploration +WIS)
+When you closely examine a stone structure or terrain, roll+WIS.
+ WIN: You discern its composition, structural weaknesses, and any hidden features within it.
+ HIT: You learn one useful detail about the stone, but examining it takes time or leaves you exposed to nearby threats.
+ MISS: Your probing triggers a collapse or awakens something dormant in the rock itself; take Harm 1.
+
+2) Trapfinder's Instinct (Risk +INT)
+When you search for traps or hidden mechanisms, roll+INT.
+ WIN: You spot every trap and know exactly how to disarm or bypass each one safely.
+ HIT: You find the trap but disarming it is risky - choose: sacrifice a tool, take Harm 1 from a misfire, or leave one mechanism active.
+ MISS: You trigger the trap; take Harm 2 and whatever lies ahead now knows you are there.
+
+3) Tunnel Vision (Crafting +STR)
+When you carve a new path through stone or earth, roll+STR.
+ WIN: You create a stable passage quickly that holds firm against pressure from all sides.
+ HIT: The tunnel is usable but unstable - it may collapse later or leads somewhere unexpected and not of your choosing.
+ MISS: Your digging collapses the area around you or disturbs something ancient buried deep; take Harm 1 and face whatever emerges.
+
+4) Deep Pockets (Permission)
+When rummaging through your pack, you always find a useful tool or item - a wire, wedge, lantern fuel, spare rope, or pick bit. However, producing it costs you: either something else in your pack breaks or spills open, revealing its contents to anyone watching.
+
+5) Earth's Whisper (Thematic +WIS)
+When you press your ear to stone and listen intently, roll+WIS.
+ WIN: The earth tells you about nearby dangers, treasures, passages, or living things within a hundred yards - clear and accurate information.
+ HIT: You hear something useful but it is vague or mixed with false echoes; you learn one true detail and one misleading one.
+ MISS: The whispers fill your mind with paranoia and false leads; take Harm 1 from mental strain and act on incorrect information for a time.
+
+6) Iron Resilience (Recovery +CON)
+When enduring extreme underground conditions - crushing weight, toxic fumes, freezing dark, or days without rest - roll+CON.
+ WIN: You shrug off the hardship entirely and press on as if nothing troubles you.
+ HIT: You endure but are left fatigued; your next physical effort this session requires an additional roll to succeed.
+ MISS: The environment takes its toll; take Harm 2 and you must rest or risk becoming incapacitated by the conditions.
+

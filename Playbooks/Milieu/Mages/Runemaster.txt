@@ -1,0 +1,50 @@
+[II] Runemaster | Heart: 2
+Caster: Level II: Arcane (Runic)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Scholarly, Esoteric)
+
+The Runemaster treats the world as parchment waiting to be written upon. Every surface is a potential canvas for power; every object, a vessel for enchantment. They carry chisels and chalks like weapons, constantly sketching symbols in margins of maps, on walls during idle moments, on their own skin when inspiration strikes. Their obsession with perfect inscription borders on madness - they will spend hours over a single mark, erasing and recarving until the lines are exact. Yet for all their precision, runes possess their own stubborn will; miswritten symbols do not merely fail but achieve something else entirely, often worse than nothing. The Runemaster knows this intimately, having been cursed by their own hand more times than they care to admit. They seek permanence in a world of decay, carving eternal truths into stone and flesh alike - and sometimes the stone fights back.
+
+Cantrips (learn one per level):
+- Mark of Mending: A tiny rune that slowly repairs small tears and cracks in objects over hours.
+- Sigil of Silence: Carved on a door or mouth, it dampens sound within a small area for minutes.
+- Rune of Recall: Etched on an item, it draws your attention when you need to remember something important.
+- Glyph of Grip: A floor rune that makes surfaces temporarily rough and hard to slip on.
+- Token of Truth: When held, this small rune causes the bearer to speak plainly for a short time.
+- Sign of Warding: A door or chest rune that alerts you when someone opens it without permission.
+
+1) Inscribe a Rune (Crafting +INT)
+When you carve a rune onto an object, surface, or person to imbue it with magical power, roll+INT.
+ WIN: The rune takes hold perfectly. Describe the effect; it is permanent as long as the rune remains whole and unmarred.
+ HIT: The rune activates but with a side effect or limitation - choose one that fits the fiction.
+ MISS: You miswrite the rune. It does something else entirely, often worse than nothing. Describe what happens.
+
+2) Read the Marks (Exploration +WIS)
+When you study runes encountered in the world to understand their meaning and purpose, roll+WIS.
+ WIN: You grasp both the meaning and purpose fully, and can exploit it to your advantage immediately.
+ HIT: You understand either the meaning or the purpose, but not both. Use with caution and risk.
+ MISS: You misunderstand the rune or trigger it prematurely. Suffer Harm 1 from its unexpected effects.
+
+3) Bind a Living Rune (Social +CHA)
+When you carve a rune onto a living creature, willing or restrained, roll+CHA.
+ WIN: The flesh accepts the mark. The subject bears the rune's effect as intended without complication.
+ HIT: A complication arises from carving on living tissue - describe it - but the rune holds and functions.
+ MISS: The living surface warps the rune. It affects you instead of the target, or causes Harm 2 to them with magical backlash to you.
+
+4) Runic Resonance (Magic +INT)
+When multiple runes you have inscribed are active simultaneously and you attempt to harmonize their powers into a greater effect, roll+INT.
+ WIN: The runes resonate into a new effect greater than the sum of its parts. Describe it boldly.
+ HIT: The runes mix, creating an effect similar but different from what you intended. Adapt accordingly.
+ MISS: The runes clash violently. The combined effect is opposite or detrimental; take Harm 1 from magical feedback.
+
+5) Break the Circle (Risk +DEX)
+When you make a precise strike to shatter or erase a rune, roll+DEX.
+ WIN: The rune is destroyed cleanly, its power lost forever with no backlash or residual magic.
+ HIT: The rune deactivates but releases stored energy - describe the consequence that follows.
+ MISS: Your strike activates or enhances the rune instead, causing greater trouble than existed before you touched it.
+
+6) Sacrifice the Mark (Magic +WIS)
+When you consume a rune you have inscribed to unleash its full power in one devastating burst, roll+WIS.
+ WIN: The rune explodes with magical force, dealing Harm 3 to all within range. It is gone forever.
+ HIT: A powerful surge of magic erupts, dealing Harm 2 but affecting allies and enemies alike indiscriminately.
+ MISS: The sacrifice is wasted - chaotic magic bursts randomly, dealing Harm 1 to everyone nearby including you.
+

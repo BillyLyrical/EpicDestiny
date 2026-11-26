@@ -1,0 +1,42 @@
+[I] Dandy | Heart: 1
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Dandy understands that appearance is not deception but truth made visible. Through impeccable taste, cutting wit, and unshakeable poise, they shape how the world perceives itself - and in doing so, wield real power over those who care what others think. Their elegance conceals a calculating mind that reads every gesture, judges every choice, and never forgets an insult or a favour.
+
+1) Set The Tone (Social +CHA)
+When you enter a situation and immediately establish yourself as the standard of taste, roll+CHA.
+ WIN: Everyone takes note; gain a Clue about what matters most here, and one person must acknowledge your presence.
+ HIT: You are noticed but choose 1: someone resents it openly; you learn something trivial instead of important; your entrance delays others' plans.
+ MISS: Your attempt falls flat - someone mocks your style publicly with some accuracy, and you gain no information.
+
+2) The Cut Of The Cloth (Thematic)
+When you examine someone's appearance or possessions closely, choose 1:
+- Learn their true social standing regardless of pretensions
+- Identify one item worth stealing or trading
+- Spot a flaw in their presentation they are trying to hide
+This takes a moment of close inspection and cannot be done at range.
+
+3) Barbed Compliment (Performance +INT)
+When you deliver a cutting remark disguised as praise, roll+INT.
+ WIN: Your target is stung and reveals something true about themselves or their situation.
+ HIT: They are offended but choose 1: they reveal less than you wanted; someone else takes offence instead; your target vows to remember this slight.
+ MISS: Your wit misses entirely - your target laughs it off, and everyone present sees through your attempt at cleverness.
+
+4) Read The Room (Exploration +WIS)
+When you assess the social dynamics at play in a gathering, roll+WIS.
+ WIN: You understand who holds power, what alliances exist, and one secret being kept. Gain 2 Clues.
+ HIT: You grasp most of it but choose 1: you miss one important alliance; your observation is noticed by someone wary; you learn the dynamics but not the secrets.
+ MISS: You misread the situation entirely - assume a false alliance or power structure, and must act on that wrong information.
+
+5) Poise Under Fire (Risk +CON)
+When you must maintain your elegance while under physical or social stress, roll+CON.
+ WIN: You appear utterly unaffected; others assume you are in complete control. Gain a Clue about what is really happening beneath the surface.
+ HIT: You mostly keep composure but choose 1: one small detail betrays your stress (trembling hand, flushed face); you must excuse yourself briefly to recover; someone perceptive notices your effort.
+ MISS: Your facade cracks - you fumble, spill, or otherwise lose poise visibly. Everyone sees your strain and doubts your composure.
+
+6) The Dandy's Code (Narrative +CHA)
+When you invoke an unwritten rule of high society to compel someone to act, roll+CHA.
+ WIN: They must comply with your demand, however small. Their pride will not let them refuse.
+ HIT: They comply but choose 1: they do it grudgingly and will seek payback; they fulfil the letter but not spirit of your request; word gets back that you invoked the Code.
+ MISS: They laugh in your face, declaring the rule obsolete or irrelevant. Your reputation suffers - one person present now doubts your standing.
+

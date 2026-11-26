@@ -1,0 +1,42 @@
+[III] Crowds / The Corporation | Heart: 2 | Size: 4 | Morale: 3
+Population: ~400 executives, lawyers, security contractors and middle managers spread across glass towers, regional offices and offshore shells
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(Standard) Mobility(Vehicle) Kit(Influence)
+
+The Corporation is a polished mega-firm that treats human lives as line items behind philanthropic PR. The CEO craves profit and legacy, the Lead General Counsel wants legal invulnerability and prestige, and the Head of Corporate Security wants absolute control through fear. The board publicly preaches community investment while privately demanding crushing of dissent, creating a fault line where middle managers resent unpaid loyalty and executives hoard bonuses. Its logistics strain under armoured convoys, endless NDAs, glass towers and offshore shells that clog corridors and stall decrees.
+
+1) Hostile Takeover (Narrative +INT)
+When you leverage board authority and legal teams to ruin a rival firm or whistle-blower in public view roll+INT.
+ WIN: Rival is buried under lawsuits and bad press. Step Morale up by 1 as the board cheers. Gain a Clue about their hidden assets.
+ HIT: Rival is severely damaged but choose 1: step Size down by 1 as lawyers burn out, leave a paper trail for investigators, or they leak spiteful evidence before collapse.
+ MISS: Their resistance exposes illegal trading. Step Morale down by 1 and take Harm 2 from regulatory raid.
+
+2) Plausible Deniability (Stealth +WIS)
+When you distance the board from an illegal act using shell companies and cutouts while executives watch roll+WIS.
+ WIN: Paper trail evaporates completely. No investigator can link crime to parent firm. Gain a Clue about a usable patsy.
+ HIT: Cover holds but choose 1: step Morale down by 1 as an anxious executive demands reassurance, an investigative reporter gets a partial lead, or you sacrifice a mid-level manager to the press.
+ MISS: Shell cracks or patsy turns state's evidence. Step Morale down by 1 and the board is subpoenaed, costing Size 1 as staff flee.
+
+3) Regulatory Capture (Social +CHA)
+When you bribe, blackmail or lobby officials to look away from corporate crimes in a public hearing roll+CHA.
+ WIN: Law becomes your personal shield. Gain immunity from local enforcement for the scene and step Morale up by 1.
+ HIT: Official complies but choose 1: they demand escalating future favours, you must commit Size 1 to provide enforcers, or a rival tries to counter-bribe them creating a Clue.
+ MISS: Official is already owned by a dangerous rival power. Take Harm 1 from public raid and step Morale down by 1.
+
+4) Human Resources (Risk +STR)
+When you treat a problematic employee, union organiser or witness as an expendable asset to be removed before the workforce roll+STR.
+ WIN: Target is removed without sound. Workforce falls into line and step Morale up by 1.
+ HIT: They are silenced but choose 1: step Size down by 1 in violent eviction, they leave spiteful evidence granting rivals a Clue, or step Morale down by 1 handling internal leaks.
+ MISS: Workforce revolts or unionises against you. Step Morale down by 1 and take Harm 2 from worker strikes.
+
+5) Creative Accounting (Crafting +INT)
+When you hide crimes inside complex spreadsheets or falsify audit data before inspectors arrive roll+INT.
+ WIN: Numbers balance perfectly. Hide any illicit activity and gain a Clue about rival finances.
+ HIT: Falsified records pass inspection but choose 1: the lie needs monthly upkeep costing Size 1, or you must frame a sacrificial auditor taking Harm 1.
+ MISS: Accounting errors cascade. Step Morale down by 1 and internal software exposes fraud to board, giving rivals a Clue.
+
+6) The Brand is Everything (Performance +CHA)
+When you spin a public disaster, toxic spill or scandal into charitable PR in front of cameras and staff roll+CHA.
+ WIN: Public sentiment flips. The crowd applauds your transparency and step Morale up by 1.
+ HIT: Narrative holds overall but choose 1: sceptics dig deeper granting them a Clue, lose Size 1 to publicity backlash, or step Morale down by 1 from internal doubt.
+ MISS: Spin backfires spectacularly. Step Morale down by 1 as video proof goes viral and take Harm 1 from angry onlookers.
+

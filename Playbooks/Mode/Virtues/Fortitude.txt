@@ -1,0 +1,38 @@
+[I] Virtues / Fortitude | Heart: 3
+Signature: Looks(Imposing, Ragged) Background(Military, Rural) Drive(Protection, Duty) Weapon(Martial, Heavy) Armour(Standard, Heavy) Mobility(Foot) Kit(Combat, Survival)
+
+A character of Fortitude faces fear, pain, and overwhelming odds without folding, turning steadfast resolve into leverage that scales from holding a narrow doorway to standing firm before tyrants, sieges, and monstrous threats. Their steady nerve anchors allies and cuts through bluster, yet foolhardy bravado can blind them to sensible retreat while flinching or exhaustion threatens to break their stand when pressure mounts.
+
+1) Stand the Breach (Combat +CON)
+When you plant your feet in close quarters to hold a line or press an attack straight into heavy danger, roll+CON.
+ WIN: You turn back or break their rush, inflict Harm 2, and hold your ground.
+ HIT: You inflict Harm 1 or hold the line, but take Harm 1 from the punishment.
+ MISS: Your stand buckles under the blow; take Harm 2 and get forced back.
+
+2) Plain Word Before Power (Social +CHA)
+When you speak plain truth or refuse to bend before a bully, tyrant, or hostile crowd, roll+CHA.
+ WIN: Your nerve rattles them into backing down, conceding a point, or revealing a Clue.
+ HIT: You hold firm, but they press a sharp cost or learn a Clue about what you value.
+ MISS: Your defiance provokes a harsh strike; take Harm 1 as pressure turns on you.
+
+3) Cut Through the Bluster (Exploration +WIS)
+When you watch a threat, mob, or display to separate real peril from fear-mongering and bluff, roll+WIS.
+ WIN: You gain 2 Clues and spot where the real danger or weak point lies.
+ HIT: You gain 1 Clue, but draw lingering scrutiny from whoever is staging the threat.
+ MISS: You mistake real danger for bluff; take Harm 1 as a genuine strike lands.
+
+4) Step Into the Teeth (Risk +CON)
+When you step deliberately into lethal or terrifying peril to protect companions or hold an objective, roll+CON.
+ WIN: You draw the heat cleanly and open a safe path or strike for others.
+ HIT: You hold them clear, but take Harm 1 or get cut off from easy retreat.
+ MISS: Foolhardiness traps you in the worst of it; take Harm 2 and lose your footing.
+
+5) Anchor the Line (Narrative)
+When you steady frightened companions or hold a position against panic in a crisis, declare who keeps their nerve or stops a rout; morale holds firm, though foolhardy persistence may drag others into a longer fight.
+
+6) Iron Nerve (Recovery +WIS)
+When you force yourself past shock, terror, or punishing strain to keep functioning, roll+WIS.
+ WIN: You clear your head, stay steady in the fight, and reduce incoming Harm by 1.
+ HIT: You keep moving, but take Harm 1 from lingering strain or stiff resolve.
+ MISS: Shock and fatigue catch up at once; take Harm 2 and falter under the weight.
+

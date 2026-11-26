@@ -1,0 +1,47 @@
+[I] Milieu / Mentalist | Heart: 1
+Caster: Level II (Arcane)
+Signature: Looks(Unassuming) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Milieu Mentalist trades in thoughts as currency, buying secrets and selling illusions while paying for control with their own mental stability. They claim mastery over minds yet remain vulnerable to psychic backlash, reading surface thoughts but never the future. Their grandiose ambition to know all collides with the petty reality of being overwhelmed by someone's trivial worries or trivial desires.
+
+Cantrips:
+- Mind Spark: Flash of psychic light to distract or illuminate briefly
+- Telepathic Whisper: Send a brief mental message to one nearby person
+- Minor Levitation: Float a small object a few inches off the ground
+- Mental Block: Shut out distracting thoughts or noise for a moment
+- Empathic Pulse: Sense the dominant emotion in the immediate room
+- Psychic Nudge: Slightly push or pull someone's arm with your mind
+
+1) Read Their Surface Thoughts (Social +INT)
+When you probe someone's mind for their current thoughts or feelings, roll+INT.
+ WIN: Ask three questions from this list: What are they thinking right now? Feeling? Hiding from me? Wanting from me? Afraid of?
+ HIT: Ask one question from the list above.
+ MISS: They sense your intrusion and become wary of you, closing their mind against further attempts for a time.
+
+2) Impose Your Will (Social +CHA)
+When you try to influence someone's actions or emotions through mental pressure, roll+CHA.
+ WIN: They do what you want or feel what you want while you maintain your concentration and attention on them.
+ HIT: The effect lasts only briefly before they resist or snap out of it, confused by the sudden change.
+ MISS: They resist entirely and become suspicious of your motives, possibly confronting you about strange urges they felt.
+
+3) Psionic Blast (Combat +INT)
+When you unleash a focused blast of psychic energy at an enemy, roll+INT.
+ WIN: Deal Harm 2 and choose one: inflict a mental condition (confused, frightened, or enraged), create a brief psychic link to sense their presence, or suffer no backlash yourself.
+ HIT: Deal Harm 1; the GM chooses which effect occurs from the list above.
+ MISS: You miss your target entirely and suffer Harm 1 from psychic backlash as the energy rebounds into your own mind.
+
+4) Mind Shield (Risk +WIS)
+When you erect a barrier of psychic force around yourself or an ally to block mental harm, roll+WIS.
+ WIN: The shield absorbs up to Harm 3 and lasts until you dismiss it or it is struck by damage.
+ HIT: The shield absorbs up to Harm 2 under the same conditions as above.
+ MISS: The shield fails to form properly; you take Harm 1 from the strain of forcing your will into shape.
+
+5) Move It With Your Mind (Magic)
+You can lift and move small objects with your mind as if by invisible hands, provided they are within line of sight and not more than a few pounds in weight. This requires no roll but demands your full attention; you cannot do anything else while maintaining the effect.
+
+6) Touch the Echoes (Exploration +WIS)
+When you touch an object or person to sense its history through psychometric resonance, roll+WIS.
+ WIN: Ask three questions from this list: What is its origin? Purpose? Weakness? History? Potential?
+ HIT: Ask one question from the list above.
+ MISS: You glimpse something disturbing from the past that haunts you momentarily, leaving you shaken and distracted.
+

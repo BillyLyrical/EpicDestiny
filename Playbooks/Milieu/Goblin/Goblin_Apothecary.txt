@@ -1,0 +1,38 @@
+[I] Goblin / Goblin Apothecary | Heart: 2
+Signature: Looks(Eccentric) Background(Rural) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Medical)
+
+A chaotic, reckless figure shaped by a world of madness and danger, the Goblin Apothecary brews potent elixirs from whatever scraps lie at hand - leeches, fungi, ground bones, screaming toads. Every cure is also a poison; every solution breeds its own complication. They push things to the breaking point to see what happens, accepting (or ignoring) the consequences with grim satisfaction.
+
+1) Brew Something Potent (Crafting +INT)
+When you concoct a potion from gathered ingredients, roll+INT.
+ WIN: You create exactly what you intended, potent and stable.
+ HIT: It works but has a chaotic side effect - choose one: it explodes on use dealing Harm 1 to the drinker; it mutates the drinker slightly in a visible way; or it attracts unwanted attention from nearby creatures.
+ MISS: The brew backfires catastrophically. You take Harm 2 from fumes or backlash, and everyone within earshot must roll+CON or suffer Harm 1 from toxic vapours.
+
+2) Leechcraft Treatment (Recovery +WIS)
+When you apply leeches, slugs, or other swamp creatures to treat a wound, roll+WIS.
+ WIN: The treatment heals the wound completely, removing toxins and infection.
+ HIT: It works but the creatures burrow in - the patient is healed but now bears visible scars or the creatures must be painfully removed later, dealing Harm 1 during removal.
+ MISS: The creatures multiply uncontrollably, infesting the patient and spreading to anyone nearby who touches them within the next hour.
+
+3) Mad Alchemist's Experiment (Risk +CHA)
+When you mix random ingredients in a reckless attempt to create something new, roll+CHA.
+ WIN: You stumble onto a miraculous discovery - a potion with a unique powerful effect of your choice that lasts until consumed or destroyed.
+ HIT: You create something useful but unstable or bizarre. Describe its strange property and the cost it imposes on whoever uses it.
+ MISS: The experiment goes horribly wrong, creating either a toxic cloud (Harm 1 to all nearby), a rampaging homunculus that attacks the nearest creature, or opening a small portal that spits out something hostile.
+
+4) The Cauldron Knows (Permission)
+When you consult your cauldron about what to brew next, it shows you a vision of an ingredient or effect available nearby that you could use. You gain 1 Clue about a useful potion component, target, or opportunity in the area. The cauldron's visions are always accurate but often cryptic or disturbing.
+
+5) Elixir of Screaming Toad (Magic +DEX)
+When you distill a potion from the venom or essence of a rare creature, roll+DEX.
+ WIN: The potion is potent and perfect, granting exactly the effect you seek with no side effects.
+ HIT: It works but the creature's spirit is bound to it - it screams and thrashes whenever used, revealing your position to anyone within hearing range.
+ MISS: The venom corrupts the potion, turning it into a deadly poison or chaotic mutagen that affects everyone who touches it, dealing Harm 1 to each.
+
+6) Bonegrinder's Tonic (Crafting +STR)
+When you grind bones, teeth, or claws into powder for your potions, roll+STR.
+ WIN: The powder enhances your brew with a powerful effect of your choice.
+ HIT: It works but the spirits of the ground remains haunt the potion, demanding vengeance from whoever drinks it - they must make amends to one wronged party within 24 hours or suffer Harm 1 daily until they do.
+ MISS: The powder explodes in your face, dealing Harm 2 to you and ruining all nearby ingredients.
+

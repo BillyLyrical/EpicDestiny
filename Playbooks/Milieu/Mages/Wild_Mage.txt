@@ -1,0 +1,46 @@
+[II] Wild Mage | Heart: 2
+Caster: Level II: Arcane (Evocation, Transmutation)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A wild mage channels raw, untamed magic that answers to intuition rather than study. Their spells work - but never quite as expected. They thrive on improvisation and risk, treating every casting as an experiment with unpredictable results. Allies learn to brace for the unexpected; enemies discover that fighting a wild mage means facing chaos itself. Grand magical ambitions constantly collide with petty mishaps, yet through it all the wild mage persists, convinced that mastery lies not in controlling magic but in learning to dance with its caprice.
+
+Cantrips:
+- Make small objects float erratically.
+- Cause harmless sparks to dance from fingertips.
+- Temporarily change the colour of something nearby.
+- Create a brief loud pop or bang.
+- Make an item briefly weightless.
+- Summon a tiny whirlwind that scatters papers.
+
+1) Wild Casting (MAGIC +INT)
+When you cast a spell you have not prepared or do not fully understand, roll+INT.
+ WIN: The spell works as intended. A minor amusing side effect occurs nearby.
+ HIT: The spell works but triggers a wild surge affecting you or one ally within sight.
+ MISS: The spell fails and a wild surge erupts, striking everyone within earshot.
+
+2) Chaos Bolt (COMBAT +DEX)
+When you unleash a bolt of raw magical energy at an enemy, roll+DEX. On a WIN choose two; on a HIT choose one.
+- Deal Harm 3 to the target
+- The bolt bounces to strike another foe for Harm 1
+- Nothing nearby catches fire or explodes
+- Your allies are not caught in the blast
+ MISS: You miss and the bolt strikes something else, dealing Harm 2 to an unintended target.
+
+3) Shield of Chance (RISK +WIS)
+When you create a shield of chaotic energy around yourself or an ally as danger approaches, roll+WIS.
+ WIN: The shield blocks up to 3 harm until dismissed or struck down.
+ HIT: The shield blocks up to 2 harm but the protected person suffers one side effect: glowing brightly, levitating slightly, or changing colour.
+ MISS: The shield fails; you take Harm 1 and gain an inconvenient side effect that lasts the scene.
+
+4) Mage's Luck (THEMATIC +CHA)
+When you defy danger by relying on your peculiar luck rather than skill or preparation, roll+CHA.
+ WIN: You succeed and something fortuitous happens to you immediately.
+ HIT: You succeed but something unfortunate also occurs to balance the scales.
+ MISS: You fail and misfortune strikes you hard; take Harm 1 and lose a piece of gear or equipment.
+
+5) Embrace the Surge (NARRATIVE)
+When a wild surge erupts around you, you may channel it rather than resist. Describe how you work with the chaos instead of against it. The GM decides the specific effect but it must serve your immediate need in some way - protection, offense, escape, or revelation. You cannot use this move again until after the next rest.
+
+6) Arcane Experimentation (CRAFTING)
+When you have time to experiment with magical effects, describe what you attempt and its intended purpose. The GM tells you whether your experiment succeeds, fails, or produces an unexpected result. If it succeeds, note the new effect for future use. If it fails spectacularly, everyone nearby learns something about magic - gain a Clue about arcane workings in this area.
+

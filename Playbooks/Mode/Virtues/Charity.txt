@@ -1,0 +1,37 @@
+[I] Virtues / Charity | Heart: 2
+Signature: Looks(Unassuming, Ragged) Background(Rural, Clerical) Drive(Protection, Devotion) Weapon(Improvised, Light) Armour(None, Light) Mobility(Foot) Kit(Medical, Survival)
+
+A character of Charity gives aid, shelter, food, and mercy without keeping score, turning open-handed generosity into leverage that scales from feeding a street corner to rallying whole towns, outcasts, and beleaguered armies. Their selfless care wins fierce loyalty and opens locked doors, yet giving without guardrails leaves them stripped bare, invites parasites and bullies, and sometimes props up people who deserve to fall.
+
+1) Shield the Defenceless (Combat +CON)
+When you step between an unguarded ally or bystander and an incoming attack in close quarters, roll+CON.
+ WIN: You turn the blow aside, take Harm 0, and put your charge in a safe position.
+ HIT: You absorb the hit for them; take Harm 1 or suffer a knocked-away guard.
+ MISS: The strike breaks through your cover; take Harm 2 as both you and your charge take heat.
+
+2) Timely Alms (Social +CHA)
+When you share food, coin, shelter, or mercy at the exact moment someone needs it most, roll+CHA.
+ WIN: They owe you genuine goodwill and back your play, hand over access, or share a secret.
+ HIT: They accept the help, but ask for more or gain a Clue about what you lack.
+ MISS: Your gift is spurned or used against you; suffer Harm 1 as a sharper operator exploits your softness.
+
+3) Read the Need (Exploration +WIS)
+When you move through a crowd, camp, or settlement looking for who is truly starving, hunted, or desperate, roll+WIS.
+ WIN: You gain 2 Clues and spot who is closest to breaking or holding vital news.
+ HIT: You gain 1 Clue, but draw begging hands or watchful eyes onto yourself.
+ MISS: You misread a desperate front for genuine need; take Harm 1 as a trap springs.
+
+4) Surrender the Last Ration (Risk +CHA)
+When you give away a vital tool, ration, or safeguard or shoulder someone else's burden during a crisis, roll+CHA.
+ WIN: Your sacrifice rallies others cleanly and secures an immediate opening or escape.
+ HIT: The help lands, but you take Harm 1 or lose a useful piece of gear outright.
+ MISS: You strip yourself bare for nothing; take Harm 2 and stand empty-handed in danger.
+
+5) Feeding the Quarter (Narrative)
+When you distribute real provisions, shelter, or relief across a neighbourhood, camp, or faction, declare whose survival odds or loyalties shift; people rally to your side, though scarce supplies run thin and predators circle the newly fed.
+
+6) Shared Bread (Recovery +WIS)
+When you break bread, tend wounds, or share what little you have with companions after hard trouble, roll+WIS.
+ WIN: Fellowship steadies your nerves and reduces incoming Harm by 1.
+ HIT: You patch up and keep moving, but take Harm 1 from hunger or lingering strain.
+ MISS: You give too much of yourself too soon; take Harm 2 and feel hollow at the worst moment.

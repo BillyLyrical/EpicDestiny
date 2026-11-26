@@ -1,0 +1,41 @@
+[II] OG Warlock | Heart: 3
+Caster: Level II: Eldritch (Pact)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+You sold something to gain power, and the thing you sold keeps trying to get back in. Your patron watches from beyond the veil, whispering promises that curdle into demands. You wield eldritch magic not through study or faith but through contract - every spell a clause invoked, every victory a debt accrued. The comedy lies in your grand posturing against entities that view you as an amusing pet; the tragedy in knowing exactly when they'll stop being amused and start collecting.
+
+Cantrips: Eldritch Blast, Hex, Minor Illusion, Mage Hand, Prestidigitation, Thaumaturgy
+
+1) Eldritch Blast (COMBAT +INT)
+When you unleash crackling beams of eldritch energy at a target, roll+INT.
+ WIN: Your blast strikes true and devastating; the target takes Harm 3 and is staggered.
+ HIT: The blast hits but splinters; the target takes Harm 2 and one nearby ally or object also suffers Harm 1.
+ MISS: The energy misfires, latching onto something unintended - an ally, a support beam, your own familiar - which takes Harm 2 while your intended foe watches amused.
+
+2) Pact Boon (MAGIC +WIS)
+When you call upon your patron for aid in a moment of need, choose one:
+- Ask for power now; the GM names what the patron will claim later as payment.
+- Offer something concrete to the patron; gain an advantage on your next roll this scene and learn one unsettling truth about your situation.
+- Refuse the patron's help outright; suffer Harm 1 but break free of their immediate influence until the end of the session.
+
+3) Hex (RISK +CHA)
+When you curse a creature, binding misfortune to them through eldritch art, roll+CHA.
+ WIN: The hex takes hold completely; the target suffers Harm 1 and must roll with disadvantage on their next action this scene.
+ HIT: The hex clings but weakly; the target suffers Harm 1, but they can shake it off by taking a full turn doing nothing else.
+ MISS: The curse rebounds or misfires; you suffer Harm 1 and the target gains a momentary surge of confidence, rolling with advantage on their next action.
+
+4) Misty Step (EXPLORATION +DEX)
+When you teleport through shadow to an unoccupied space you can see within thirty feet, roll+DEX.
+ WIN: You arrive exactly where intended, unseen and unharmed.
+ HIT: You arrive but leave a trail of shimmering residue or make a noise; enemies notice your departure point or destination.
+ MISS: The shadows grab you too long; you emerge disoriented at the wrong location, suffering Harm 1 from the transit.
+
+5) The Patron's Gaze (THEMATIC)
+At any time, you may ask to see through your patron's eyes for a moment. The GM describes what they perceive - alien landscapes, true forms of those around you, or glimpses of futures that might unfold. You gain one Clue about the situation, but afterward you must roll+CON: on 7-9, you retain your sense of self; on 6-, you begin to think and speak with your patron's mannerisms until the end of the scene, confusing allies and unsettling enemies alike.
+
+6) Broken Bargain (NARRATIVE +CON)
+When you attempt to defy, renegotiate, or escape your pact with your patron, roll+CON.
+ WIN: You break free; your powers remain but the patron's direct influence over you ends - though they will remember this betrayal.
+ HIT: The patron concedes a point but tightens other terms; gain one advantage but accept one new restriction named by the GM.
+ MISS: The pact asserts itself violently; you suffer Harm 2 and your patron manifests partially through you, acting against your will for the rest of the scene while you watch helpless from within your own body.
+

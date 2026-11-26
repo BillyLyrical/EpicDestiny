@@ -1,0 +1,38 @@
+[III] Alignment / Chaotic | Heart: 3
+Signature: Looks(Eccentric) Background(Outsider) Drive(Rebellion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+You live by whim and defy every plan that isn't your own. Where others see order, you see a cage waiting to be kicked open. Your solutions are brilliant but absurd, your victories messy but real, and your enemies never know whether you're joking until it's too late. You create chaos not for destruction but because something better always grows from the wreckage - even if it takes longer than expected and hurts more people along the way.
+
+1) Reckless Charge (Risk +DEX)
+When you charge into danger without a plan, roll+DEX.
+ WIN: You act first and seize the advantage - deal Harm 2 to your target or force two enemies to retreat.
+ HIT: You act first but expose yourself - take Harm 1 or let one enemy make a free attack against you.
+ MISS: Your charge goes awry - you stumble into worse trouble and take Harm 2, losing your footing entirely.
+
+2) Defy Authority (Social +CHA)
+When you openly defy a law or authority restricting your freedom, roll+CHA.
+ WIN: Your defiance succeeds and inspires others - at least two NPCs join your cause immediately.
+ HIT: You succeed but draw unwanted attention - name an authority figure who now marks you as their target.
+ MISS: Your defiance fails - you make a powerful enemy who takes immediate action against you, choosing one: arrest, bounty, or public humiliation.
+
+3) Mad Solution (Crafting +INT)
+When you solve a problem with creative ingenuity in an unconventional way, roll+INT.
+ WIN: Your brilliant solution works flawlessly - the problem is solved completely with no side effects.
+ HIT: Your crazy solution works but has a catch - it takes twice as long or creates a minor new complication for everyone nearby.
+ MISS: Your solution backfires - instead of solving the problem, you make it worse in an unexpected way that costs you something valuable.
+
+4) Break Bonds (Narrative)
+When you break away from a group or organization you belong to, name someone who shares your cause and gain a bond with them. When you act on that bond together, roll+Bond instead of any other stat for one move. If you betray that bond later, erase it and the GM chooses one consequence: they become an enemy, reveal a secret about you, or abandon you at a critical moment.
+
+5) Daredevil's Gamble (Performance +CON)
+When you take a risk purely for fun as a spectacle, roll+CON.
+ WIN: You pull it off brilliantly - gain the admiration of onlookers and deal Harm 1 to an enemy through your stunt or create an opening for allies.
+ HIT: You succeed but get hurt - take Harm 1 or make a mess that complicates things for everyone nearby.
+ MISS: Your gamble goes wrong - you suffer Harm 2 and become the laughingstock of everyone watching, losing any respect or advantage.
+
+6) Create Chaos (Magic +WIS)
+When you deliberately create chaos to disrupt something oppressive or predictable, roll+WIS.
+ WIN: Your chaos succeeds - you improve the situation by breaking the old order and gain a Clue about what lies beneath.
+ HIT: You create change but attract opposition - name a faction who now actively works against your efforts.
+ MISS: Your attempt backfires - instead of improving things, you worsen the situation and give your enemies an advantage they exploit immediately.
+

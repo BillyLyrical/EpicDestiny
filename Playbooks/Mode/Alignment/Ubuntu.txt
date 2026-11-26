@@ -1,0 +1,41 @@
+[II] Alignment / Ubuntu | Heart: 2
+Signature: Looks(Polished) Background(Rural) Drive(Protection, Justice) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence, Medical)
+
+You believe that no one stands alone - that humanity is a web of mutual obligation and care. Where others see individuals competing for scraps, you perceive the potential for shared strength. You mediate disputes before they become blood feuds, rally frightened neighbours into coordinated action, and absorb injuries meant for those weaker than yourself. Your grand philosophy constantly collides with petty ingratitude and selfishness, yet you persist because you have seen what happens when people truly work together: miracles that no single person could achieve alone.
+
+1) Read the Room's Heart (Social +WIS)
+When you attune yourself to the unspoken tensions in a gathering, roll+WIS.
+ WIN: You perceive everyone's true needs; choose 2: learn one person's secret fear, identify who will betray whom, sense which compromise will satisfy all, know exactly what each party wants but won't say aloud.
+ HIT: You perceive their needs but the weight of it leaves you shaken (Harm 1) or you can only help one person effectively.
+ MISS: Someone's true feelings surprise everyone, including you; a hidden grudge erupts into open conflict that you failed to foresee.
+
+2) Broker Peace (Social +CHA)
+When you mediate between warring parties and propose terms of reconciliation, roll+CHA.
+ WIN: They accept your terms willingly; both sides owe you a favour they will honour when called upon in the future.
+ HIT: They agree to a temporary truce, but one party already plans how to break it first and gain advantage.
+ MISS: Your mediation exposes the deeper wound between them; one side turns their anger on you personally as scapegoat.
+
+3) Call on the Many (Risk +INT)
+When you coordinate your community's efforts to accomplish something beyond any single person's reach, roll+INT.
+ WIN: Through seamless cooperation they achieve what seemed impossible; this success strengthens communal bonds and trust between participants.
+ HIT: They succeed but at a cost - resources are depleted, someone is overextended, or tensions surface about who contributed most.
+ MISS: The coordination breaks down into blame and finger-pointing; the task fails and mutual trust is damaged for weeks to come.
+
+4) Rally the Community (Performance +STR)
+When you stand before your people and call them to united action in a moment of crisis, roll+STR.
+ WIN: They move as one body toward your stated goal; choose 2: they act with unusual speed, ignore personal grievances temporarily, find courage they didn't know they had, contribute resources freely without complaint.
+ HIT: They respond but with discord - some hesitate, some grumble, and you must keep pushing to maintain fragile momentum.
+ MISS: Your speech reveals the divisions you hoped to heal; factions form openly in response to your words rather than unity.
+
+5) Stand Between Them and Harm (Combat +CON)
+When you physically interpose yourself between danger and those you protect, roll+CON.
+ WIN: You absorb the full force of the threat; everyone else nearby is unharmed by the attack or hazard.
+ HIT: You shield them but take Harm 2 yourself as the blow passes through your guard and strikes you directly.
+ MISS: The danger reaches past you - you take Harm 3 and one person you were protecting takes Harm 1 despite your efforts.
+
+6) Bear Their Burden (Thematic)
+When someone in your community faces ruin, despair, or a weight they cannot carry alone, you may take it onto yourself. Choose one:
+- Assume their debt or obligation as your own; they are free of it entirely and forever grateful.
+- Absorb their injury through touch; they heal completely while you take Harm 2 in their place.
+- Carry their darkest secret to the grave; gain a Clue about it but never reveal it to anyone, ever.
+

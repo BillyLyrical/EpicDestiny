@@ -1,0 +1,86 @@
+# The Arabic Grimoire
+
+A grimoire steeped in the lore of the Arabian Nights, where magic flows through sealed brass lamps, whispered command words, and the patient art of storytelling. Its spells bind jinn to tasks, call forth desert winds, and weave illusions as convincing as heat-shimmer over dunes. Each working demands precision - a misdrawn seal or forgotten word invites consequences from restless spirits who remember ancient grudges. The magic here is transactional: gifts must be offered, riddles endured, and tales told night after night to keep the darkness at bay.
+
+Cantrips
+- Light a small flame that burns without fuel or smoke.
+- Make a coin vanish and reappear behind your ear.
+- Cause a locked door to click open with a whispered word.
+- Fill an empty cup with cool, clear water from the sky.
+- Make your voice carry across a crowded bazaar without shouting.
+- Turn a handful of sand into a brief, glowing map.
+
+Spells
+
+1) Seal of Sulayman (I, Abjuration/Defense, INT)
+When you inscribe the six-pointed star of Solomon upon a ring, door, or vessel:
+ WIN: Spirits, jinn, and lesser supernatural entities cannot cross the threshold, touch the sealed object, or harm the wearer for the scene.
+ HIT: The seal holds, but choose 1: powerful jinn can force their way through by taking harm, the metal heats up rapidly (inflicting 1 harm to the wearer), or the inscription wears away after a single clash.
+ MISS: The seal is drawn improperly. The ward shatters, drawing nearby spirits directly to your location. Mark XP.
+
+2) Ink of the Star-Gazer (I, Divination/Exploration, WIS)
+When you mix saffron, rosewater, and soot under the open night sky to chart the movement of the planets:
+ WIN: Ask the GM two of the following questions about your current quest or destination; they will answer truthfully: What hidden fortune lies along this path? Which adversary moves against us in secret? When is the most auspicious moment to strike?
+ HIT: Ask one question, but reading the celestial spheres strains your vision - take -1 forward to alertness.
+ MISS: The stars are shrouded in dark omens. The GM gives you a misdirected warning, and you take -1 forward on your next action. Mark XP.
+
+3) Whisper of the Open Sesame (I, Transmutation/Exploration, DEX)
+When you speak the secret word of opening before a locked door, sealed cave, or heavy vault:
+ WIN: The barrier, lock, or stone mechanism unlatches and swings wide open silently, ignoring mundane and minor magical locks.
+ HIT: The barrier opens, but choose 1: it makes a loud grinding noise that alerts nearby sentries, the mechanism jams so it cannot be closed again, or it requires a splash of blood or gold to trigger.
+ MISS: The magic backfires, sealing the entrance permanently and trapping whatever is inside. Mark XP.
+
+4) Smoke of the Brass Vessel (I, Summoning/Narrative, CHA)
+When you unseal a brass flask bound with lead to summon a bound jinn for a single task:
+ WIN: A spirit of smoke and flame emerges to perform one non-lethal task - lifting a heavy weight, clearing a blocked path, or answering a question about nearby places.
+ HIT: The jinn obeys, but choose 1: it speaks in riddles and double meanings, it demands a rich gift before returning to the flask, or it remains unbound after completing the task.
+ MISS: The jinn explodes out of the flask enraged by its long imprisonment, attacking your party immediately. Mark XP.
+
+5) Mantle of the Simurgh (I, Restoration/Recovery, CON)
+When you burn a golden feather of the legendary simurgh over an injured or afflicted ally:
+ WIN: The target clears 2 harm, cures all non-magical poisons or afflictions, and feels their vitality completely restored.
+ HIT: The feather heals the target, but choose 1: the ash leaves a glowing golden mark on their skin, the scent of burning sacred plumage draws magical beasts, or the healing causes intense temporary pain (-1 forward to physical actions).
+ MISS: The feather turns to black soot, worsening the affliction and dealing 1 harm. Mark XP.
+
+6) Dust of the Sirocco (I, Weather/Combat, INT)
+When you cast a handful of red desert sand into the air and whistle to rouse the burning wind:
+ WIN: A localized cloud of stinging sand engulfs your immediate enemies, blinding them and dealing 1 harm while granting your party cover for the scene.
+ HIT: The dust rises, but choose 1: the howling winds make verbal communication impossible, the grit gets into your party's eyes (-1 forward to ranged attacks), or the cloud dissipates quickly.
+ MISS: The wind shifts suddenly, turning the choking sand back onto your own squad. Mark XP.
+
+7) Flying Carpet of Baghdad (II, Spatial/Exploration, DEX)
+When you unroll a silk-woven carpet inscribed with geometric talismans and speak the command word to carry your party across significant terrain:
+ WIN: The carpet rises into the air, carrying your entire party over mountains, rivers, or enemy lines for the rest of the scene.
+ HIT: The carpet takes flight, but choose 1: high winds make steering erratic (-1 forward to aerial maneuvers), it can only carry half its usual weight capacity, or the silk begins to unravel after one long trip.
+ MISS: The talismanic threads snap mid-air, dropping the carpet and its passengers from a dangerous height. Mark XP.
+
+8) Mirage of the Lost Oasis (II, Glamour/Stealth, CHA)
+When you shimmer the air with heat and light to project a grand illusion over an entire camp or settlement:
+ WIN: You create a convincing large-scale illusion - a lush oasis, a sprawling fortress, or an approaching army - that fools all observers at a distance.
+ HIT: The mirage manifests, but choose 1: physical contact with the illusion shatters it instantly, a keen-eyed observer notices a flaw if they look closely, or maintaining the illusion requires your absolute focus.
+ MISS: The illusion fractures into bizarre, unnatural colors, exposing your true location to enemies instantly. Mark XP.
+
+9) Gaze of the Ghul (II, Curse/Combat, STR)
+When you invoke the ancient hunger of the desert shape-shifter to strike fear into a group of foes in open combat:
+ WIN: Your features twist into a monstrous visage. Nearby enemies are paralyzed with terror, dropping their weapons or fleeing the scene outright.
+ HIT: The terrifying gaze strikes, but choose 1: you take on a ravenous hunger (-1 forward to peaceful social moves), allies are unnerved by your appearance, or the effect wears off as soon as an enemy takes damage.
+ MISS: The ghul's hunger consumes your own mind. You suffer 2 harm and fall into a feral frenzy. Mark XP.
+
+10) Tale of Scheherazade (II, Charm/Narrative, CHA)
+When you begin an enchanting, unfinished story to captivate multiple listeners - guards, merchants, or minor nobles - over successive nights:
+ WIN: The listeners are entirely enthralled by your tale. They stay their hands, grant safe lodging, and refuse to harm your party for as long as the story continues night after night.
+ HIT: The targets are spellbound, but choose 1: they demand a fresh climax or twist every single night, key allies grow impatient with the delay, or a hostile advisor tries to interrupt the story.
+ MISS: The listeners see through your ploy. They grow furious at the delay and order your immediate arrest or execution. Mark XP.
+
+11) Sorcery of the Ebony Horse (III, Transmutation/Spatial, INT)
+When you turn the mechanical peg of a dark wooden steed to travel between distant kingdoms or hidden magical domains:
+ WIN: The ebony horse leaps into the sky, carrying you across kingdom boundaries or into concealed realms in a fraction of normal travel time.
+ HIT: The steed flies, but choose 1: the mechanism jams upon landing (requiring expensive repairs to fly again), the rapid journey leaves the riders severely exhausted, or it lands several leagues off target.
+ MISS: The internal clockwork snaps mid-flight, sending the steed into a wild tailspin over hostile territory. Mark XP.
+
+12) Wrath of Iram of the Pillars (III, Void/Narrative, WIS)
+When you invoke the divine decree that buried the lost city of stone beneath the sands to consume an enemy stronghold or fortress:
+ WIN: Cataclysmic sand dunes rise and swallow the target whole - walls, troops, and stores alike vanish beneath shifting desert, erasing it from the campaign map.
+ HIT: The sands consume the target, but choose 1: ancient cursed relics from the buried city wash up across the region, your own forces take heavy casualties in the tempest, or the blighted desert expands into neighboring fertile lands.
+ MISS: The desert wrath turns inward. A massive sinkhole opens beneath your feet, threatening to swallow your party into the subterranean deeps. Mark XP.
+

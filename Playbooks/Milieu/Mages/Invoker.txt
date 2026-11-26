@@ -1,0 +1,47 @@
+[II] Invoker | Heart: 2
+Caster: Level II: Divine (Blessing, Holy)
+Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Invoker stands as a mortal conduit for divine will, yet their patron's responses are rarely what they expect. They move through the world performing rituals and pronouncements with solemn gravity, even when the sacred power answers in ways that seem petty, ironic, or inconvenient. Their devotion is genuine but their comprehension of the divine mind remains frustratingly limited - a gap that produces both wonder and exasperation in equal measure.
+
+Cantrips:
+- Produce a small light that flickers like a candle flame
+- Cause water to taste faintly of iron or salt
+- Make an object feel warm or cold to the touch
+- Create a brief sound like distant bells or chanting
+- Cause a surface to briefly shimmer as if wet
+- Make a minor wound stop bleeding immediately
+
+1) Invoke Your Patron's Power (Magic +WIS)
+When you call upon your patron to act through you in a moment of need, roll+WIS.
+ WIN: The power flows exactly as intended - describe the effect.
+ HIT: The power arrives but with an ironic twist or minor cost from this list: it affects one unintended target nearby; it manifests noisily drawing attention; it leaves you exhausted and vulnerable for a moment; your patron mutters audibly in disapproval.
+ MISS: Your patron answers, but not how you expected - they do something else entirely that complicates the situation in an unpredictable way.
+
+2) Stand in Sacred Light (Social +CHA)
+When you project your divine authority to impress, command, or inspire those around you, roll+CHA.
+ WIN: They are moved as intended and act accordingly.
+ HIT: Most respond but one person is unmoved or secretly mocking; they comply outwardly while plotting otherwise.
+ MISS: You come across as pompous and self-important; someone openly questions your authority or your patron's relevance to their concerns.
+
+3) Bear the Sacred Burden (Risk +CON)
+When you take divine power directly into yourself, risking what it does to your mortal frame, roll+CON.
+ WIN: You gain a powerful effect and endure without harm.
+ HIT: You gain the effect but suffer Harm 1 or a temporary affliction such as trembling hands, burning eyes, or involuntary speech in an unfamiliar tongue.
+ MISS: The power overwhelms you - take Harm 2 and bear a lasting mark or change that reminds all who see it of your overreach.
+
+4) Decipher the Sacred Signs (Exploration +INT)
+When you study omens, scriptures, or patterns to understand your patron's will regarding a situation, roll+INT.
+ WIN: You gain clear insight and one Clue about what truly matters here.
+ HIT: You gain a Clue but it is ambiguous or open to misinterpretation; you must choose which reading to trust.
+ MISS: You find a sign that seems meaningful but proves misleading; you waste time or resources pursuing the wrong path while your patron watches with amusement.
+
+5) The Patron's Judgement Falls (Combat)
+When enemies have committed an act your patron considers sacrilege, and you formally invoke divine judgement upon them, no roll is needed. Describe the manifestation of wrath appropriate to your patron's nature. However, divine justice is absolute and often harsher than mortal expectations - the punishment may affect bystanders, create lasting consequences beyond the immediate threat, or establish an obligation that must be fulfilled before further aid comes.
+
+6) Receive the Patron's Boon (Recovery +WIS)
+When you are in dire need and formally petition your patron for aid, roll+WIS.
+ WIN: Your patron grants exactly what you need at this moment.
+ HIT: Aid arrives but with a string attached - an obligation you must fulfil later, or it comes in a form you did not anticipate that requires ingenuity to use.
+ MISS: Your patron sends something that seems like help but proves to be a burden or test; you gain nothing practical and may lose faith momentarily.
+

@@ -1,0 +1,47 @@
+[II] Augustine | Heart: 2
+Caster: Level II: Divine (Blessing, Banishing)
+Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Light) Armour(None) Kit(Scholarly)
+
+Augustine is a philosopher-theologian wrestling with sin and salvation. Once a hedonist and skeptic, he now walks the path of redemption, wielding divine revelation and philosophical insight to guide others and confront the darkness within himself and the world around him. His journey from sinner to sage continues as he seeks truth through faith, reason, and painful self-examination.
+
+Cantrips:
+1) Bless a wound to slow its bleeding
+2) Make water taste of wine for one drinker
+3) Speak in a voice that carries across a crowd
+4) Reveal whether someone speaks truth or lies
+5) Warm cold hands with a touch of sunlight
+6) Calm an agitated animal or child
+
+1) Confessions Of The Soul (Social +CHA)
+When you openly share your past sins or struggles to inspire or guide others, roll+CHA.
+ WIN: Your words resonate deeply; one ally gains clarity and acts decisively while another feels renewed hope.
+ HIT: Your words stir emotions, but someone questions your motives or challenges your authority with a pointed remark.
+ MISS: Your confession backfires; an enemy seizes on your weakness to undermine you publicly.
+
+2) City Of God (Magic +WIS)
+When you invoke divine authority to protect or sanctify a place against evil, roll+WIS.
+ WIN: The area becomes a bastion of peace; all within feel protected and one lurking threat is driven away.
+ HIT: The area is protected, but the act draws unwanted attention from dark forces who now know it exists.
+ MISS: Your invocation fails to hold; evil presses in and everyone present suffers Harm 1 from spiritual dread.
+
+3) The Inner Struggle (Risk +CON)
+When you resist temptation or confront your own darkness during a moment of weakness, roll+CON.
+ WIN: You overcome the temptation completely and gain clarity about what truly matters right now.
+ HIT: You resist, but the struggle leaves you shaken; you must confess this vulnerability to one ally before acting again.
+ MISS: The temptation wins; you act on base desire and immediately regret it as consequences unfold around you.
+
+4) Divine Illumination (Exploration +INT)
+When you meditate or pray for divine insight about a pressing question, the GM reveals one hidden truth or path forward that would otherwise remain unknown to you. You may ask only one question, and must accept whatever answer comes.
+
+5) Theologian's Fire (Performance +INT)
+When you debate or argue a point of philosophy or theology before an audience, roll+INT.
+ WIN: Your logic is unassailable; your opponent is swayed or silenced while the audience nods in agreement.
+ HIT: You make your point effectively, but your opponent raises a valid counterargument that troubles some listeners.
+ MISS: Your argument collapses under scrutiny; you lose face and must retreat to gather your thoughts elsewhere.
+
+6) Grace Abounding (Recovery +WIS)
+When you offer forgiveness or take on the sins of another to help them find redemption, roll+WIS.
+ WIN: They are transformed by your act of grace; their burden lifts and they gain new purpose aligned with yours.
+ HIT: They accept your forgiveness, but their path to redemption remains fraught; they must prove themselves through action.
+ MISS: Your attempt at grace falls flat; the person feels patronised or unworthy, and distance grows between you both.
+

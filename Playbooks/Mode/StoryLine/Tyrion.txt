@@ -1,0 +1,38 @@
+[III] The Imp | Heart: 2
+Signature: Looks(Unassuming) Background(Elite) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+Small in stature but vast in cunning, you survive by being cleverer than everyone around you. Wine steadies your hand when the world grows too large and cruel; wit replaces steel when doors are locked against you. You have been underestimated your entire life and have learned to turn that dismissal into advantage. Your schemes ripple across kingdoms even as you drink alone in some tavern corner, plotting your next move while pretending merely to exist.
+
+1) The Imp's Wit (Social +CHA)
+When you use wit or charm to outmanoeuvre an opponent in conversation, roll+CHA.
+ WIN: Your words cut deep. They yield, reveal a weakness, or turn on someone else. You gain the upper hand and they must react to you.
+ HIT: Success at a cost. Choose: they remember this slight and will seek revenge; your sharp tongue offends an ally present; or you learn their weakness but they know you know.
+ MISS: Your words backfire spectacularly. You offend the wrong person, reveal too much of yourself, or create an enemy where there was none before. They gain leverage over you.
+
+2) Small Man, Big Shadow (Thematic +WIS)
+When you are underestimated or dismissed due to your appearance, size, or status, roll+WIS.
+ WIN: Turn their prejudice into advantage. You discern their true intentions and exploit the opening they have given you. Gain a Clue about what they are really after.
+ HIT: You gain an edge from their dismissal, but it costs you. Choose: your isolation deepens as others see you manipulate; you must act alone from now on in this matter; or you succeed but lose any chance of genuine trust with them.
+ MISS: Their contempt gets to you. Bitterness overwhelms your cleverness and you act rashly - insult them openly, withdraw completely, or drink to forget. They see through your wit to your vulnerability.
+
+3) Three-Headed Scheme (Risk +INT)
+When you manipulate events or people behind the scenes to achieve a political goal, roll+INT.
+ WIN: Your scheme unfolds perfectly. You gain leverage over a faction, person, or institution that will serve your purposes for weeks or months. They believe it was their own idea.
+ HIT: The scheme works but at a price. Choose: an innocent party is sacrificed; you must betray someone you care about to maintain the illusion; or the success creates a new problem you will have to solve later.
+ MISS: Your manipulation unravels publicly. Someone discovers your hand in it and exposes you. You lose face, allies abandon you, and your enemies now know how you operate.
+
+4) Drink and Survive (Recovery +CON)
+When you reach for your wine skin in a moment of stress, pain, or need for courage, roll+CON.
+ WIN: The drink steadies you. Recover Harm 2 and gain sharp clarity - you see the way forward clearly for the first time.
+ HIT: It helps but at a cost. Recover Harm 1, but now you are dependent; next time you face pressure without your wine, take Harm 1 from shaking hands and racing heart.
+ MISS: The drink makes things worse. You become maudlin or aggressive, revealing secrets to the wrong person or picking a fight you cannot win. Take Harm 1 from the hangover that follows.
+
+5) The Trial of the Imp (Narrative +WIS)
+When you are betrayed, put on trial, or forced to publicly defend yourself against accusations, roll+WIS.
+ WIN: You face it with dignity and cunning. Discern the truth about your accusers' motives and turn their case against them. They falter; the crowd sees through them.
+ HIT: You survive the trial but it changes you. Choose: you lose faith in someone you trusted; you become more cynical and less willing to trust again; or you emerge victorious but hollow, knowing what people are capable of.
+ MISS: The trial breaks something in you. Vengeance replaces your wit as your guiding principle. You must act from bitterness now, plotting not just survival but destruction of those who wronged you.
+
+6) What Do You Know? (Exploration)
+When you approach someone with genuine curiosity - asking what they know, think, or feel rather than demanding answers - they must tell you one true thing relevant to the situation before lying or withholding again. This works once per person per day. If they are particularly cunning, their truth may be technically accurate but misleading; the GM decides how useful it is.
+

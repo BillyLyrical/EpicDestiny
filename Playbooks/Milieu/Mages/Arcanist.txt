@@ -1,0 +1,47 @@
+[II] Arcanist | Heart: 2
+Caster: Level II Arcane
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Kit(Scholarly)
+
+You treat magic as a science to be dissected, not a mystery to be worshipped. Your grimoires are stained with ink and tea rings; your notes contain half-formed theories scribbled in the margins of everything you own. You believe every magical effect has an underlying formula waiting to be discovered through patient experimentation - even if your experiments occasionally explode, attract unwanted attention from things that dwell between worlds, or leave you temporarily turned inside out. Your intellectual arrogance is matched only by your social awkwardness; you would rather debate the ontological status of a summoned familiar than make small talk at dinner parties.
+
+Cantrips:
+- Light or extinguish any flame within sight
+- Make objects slightly warmer or cooler for one minute
+- Cause small items to float briefly off surfaces
+- Create illusory sounds like pages turning or quills scratching
+- Make your writing appear in different colours temporarily
+- Temporarily make smooth surfaces slippery or sticky
+
+1) Original Research (Magic +INT)
+When you attempt a magical effect not documented in any grimoire, roll+INT.
+ WIN: The effect manifests as intended. You gain Clues about its underlying principles for future use.
+ HIT: It works but choose one: it takes longer than expected, has an unintended side effect, or consumes more resources than planned.
+ MISS: The magic backfires in a way that reveals a truth about its nature to you, but at Harm 1 or a material cost of your choice.
+
+2) Consult Your Notes (Exploration +INT)
+When you refer to your research before attempting something arcane, choose one: ask the GM a question from the discern realities list, gain Clues about potential outcomes, or identify weaknesses in existing magical effects. You may only use this once per scene.
+
+3) Arcane Bonding (Magic +CHA)
+When you forge an arcane bond with an object or creature, roll+CHA.
+ WIN: It obeys your commands and grants you a benefit of your choice.
+ HIT: Choose one: it has its own agenda, has a flaw that hinders you, or attracts unwanted attention.
+ MISS: The bond forms but the object or creature demands something specific from you within one scene or it turns against you.
+
+4) Endure the Unknown (Risk +CON)
+When subjected to unfamiliar magic, roll+CON.
+ WIN: You shrug off its effects entirely.
+ HIT: Choose one: take Harm 1, suffer a minor complication, or expend arcane resources to resist.
+ MISS: The magic alters your body or mind in a way visible to others, imposing a lasting limitation until reversed by specific means.
+
+5) Improvise with What's At Hand (Risk +DEX)
+When caught unprepared and forced to create an immediate magical solution, roll+DEX.
+ WIN: You produce an effective effect using available materials.
+ HIT: It works but consumes something valuable or creates a mess that draws attention.
+ MISS: Your improvisation fails spectacularly, dealing Harm 1 to yourself or destroying your materials.
+
+6) Prove Your Theory (Thematic +WIS)
+When you attempt to demonstrate a major arcane principle publicly, roll+WIS.
+ WIN: Your theory is proven and you gain powerful new understanding plus Clues about related phenomena.
+ HIT: Partially proven but with embarrassing side effects that undermine your authority.
+ MISS: Disproven in front of witnesses, revealing your ignorance and costing you social standing or resources.
+

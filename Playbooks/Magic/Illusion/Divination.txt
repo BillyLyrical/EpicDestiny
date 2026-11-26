@@ -1,0 +1,86 @@
+# The Divination Grimoire
+
+A weathered volume bound in pale leather, its pages filled with cramped annotations on the art of foresight. The grimoire teaches that reality leaves traces - psychic echoes in stone, ripples in chance, threads of intent visible to those who know how to look. Its magic demands stillness and focus; the diviner must quiet their own mind to perceive what lies beyond the surface. Practitioners speak of a cost: every vision exacts a toll in vitality or sanity, and gazing too long into fate risks being seen by whatever watches from the other side. The book's marginalia warn against scrying during storms, when the veil between now and then grows thin and unstable.
+
+## Cantrips
+- Flicker a candle into brief blue flame to mark a moment of insight.
+- Cause a coin to land on its edge when weighing difficult options.
+- Make your eyes briefly glow silver when seeking hidden truth.
+- Whisper a name and hear it echo once from an unseen source.
+- Trace a sigil in the air that lingers as faint golden light.
+- Toss three pebbles to reveal a simple yes, no, or perhaps.
+
+## Spells
+
+1) Glimpse Intent (I, Divination/Social, WIS)
+When you read the surface thoughts or underlying motives of a person in your immediate presence:
+ WIN: You learn their true intent, current emotional state, or immediate goal.
+ HIT: You get a clear read, but choose 1: they feel an unnatural chill and become guarded, the thought is cryptic or confusing, or you absorb a trace of their distress.
+ MISS: You misinterpret their motives completely, placing false trust or paranoia in them. Mark XP.
+
+2) Dowsing Eye (I, Divination/Exploration, WIS)
+When you search a room or immediate area for hidden objects, secret doors, or magical traces:
+ WIN: You pinpoint the exact location and nature of all hidden or concealed features in the room.
+ HIT: You locate a hidden feature, but choose 1: you miss its trigger mechanism or trap, the vision leaves you briefly dazzled, or it reveals a hazard waiting for you.
+ MISS: The vision misleads you into opening a dangerous trap or overlooking the true prize. Mark XP.
+
+3) Prescient Dodge (I, Divination/Combat, DEX)
+When you peer seconds into the immediate future to evade an incoming attack in a small skirmish:
+ WIN: You move out of harm's way effortlessly, placing yourself in an advantageous position.
+ HIT: You avoid the worst of the strike, but choose 1: you drop an item in your haste, you step into difficult terrain, or the mental strain leaves you disoriented.
+ MISS: You misread the future and dodge directly into the blow. Mark XP.
+
+4) Whisper of Fate (I, Divination/Risk, INT)
+When you consult the threads of chance before taking a risky action in your immediate room or situation:
+ WIN: The GM tells you the safest path forward or the exact hazard waiting ahead.
+ HIT: The GM gives you a useful hint, but choose 1: the vision is vague and requires interpretation, the path forward requires a costly resource, or the insight expires rapidly.
+ MISS: Fate blinds you with conflicting possibilities, causing you to hesitate at a vital moment. Mark XP.
+
+5) Mind Pool Scrying (I, Divination/Exploration, INT)
+When you gaze into a reflective surface to observe a distant person, location, or event within your town or local region:
+ WIN: You view and hear the target location clearly as if you were standing there unseen.
+ HIT: The vision manifests, but choose 1: the image is distorted or murky, a perceptive target notices they are being watched, or maintaining the connection exhausts your focus.
+ MISS: The scrying mirror reflects a terrifying entity that peers back at you through the glass. Mark XP.
+
+6) Aura of Absolute Verity (I, Divination/Social, WIS)
+When you project a truth-enforcing field across a room, council chamber, or town square:
+ WIN: No one in the area can speak a deliberate lie for the duration of the scene.
+ HIT: The zone holds, but choose 1: targets can remain silent or speak in evasive half-truths, the strain drains your vitality, or notable figures realise you are manipulating them.
+ MISS: The magic backfires, convincing everyone that your own words are deceptive and untrustworthy. Mark XP.
+
+7) Tactical Foresight (II, Divination/Combat, INT)
+When you read the flow of battle across an entire skirmish site or town district:
+ WIN: Your allies gain perfect positioning, allowing you to predict enemy reinforcements and ambushes before they happen.
+ HIT: You map out the enemy's plan, but choose 1: the enemy changes tactics unpredictably, communicating the plan to your team takes vital time, or you overlook a single wild card fighter.
+ MISS: Your predictions fail as the enemy pulls off a surprise manoeuvre that catches your team off guard. Mark XP.
+
+8) Omniscient Search (II, Divination/Narrative, INT)
+When you expand your mind across an entire city, army, or scenario map to locate a specific person, item, or secret:
+ WIN: You pinpoint the target's exact location, current condition, and immediate surroundings.
+ HIT: You locate the target, but choose 1: they are heavily guarded or in immediate danger, a rival spellcaster detects your mental probe, or the flood of sensory information leaves you stunned.
+ MISS: Your probe touches a mind of pure malice, overwhelming your thoughts with psychic feedback. Mark XP.
+
+9) Chronicle of Stone (II, Divination/Exploration, WIS)
+When you read the psychic echoes of the past embedded in a city district, ancient ruin, or battlefield:
+ WIN: You witness a crucial historical event in full detail, learning secrets, lost knowledge, or hidden weaknesses.
+ HIT: You view the past event, but choose 1: the memory is fractured and missing key context, the emotional weight of the past haunts you, or it takes hours of deep trance to complete.
+ MISS: You become trapped in a temporal loop of a historic tragedy, suffering severe psychic shock. Mark XP.
+
+10) Prophetic Vision (II, Divination/Risk, INT)
+When you enter a trance to foresee the outcome of an impending war, siege, or major event:
+ WIN: The GM reveals the exact chain of events needed to achieve victory or avert disaster.
+ HIT: You see a path to success, but choose 1: it requires a tragic sacrifice, the vision shows two equally grim possibilities, or acting on the prophecy alters events unpredictably.
+ MISS: You receive a false or corrupted vision that leads your forces directly into a trap. Mark XP.
+
+11) Eye of the Realm (III, Divination/Narrative, INT)
+When you cast your sight over an entire nation or campaign faction to monitor all major movements and hidden plots:
+ WIN: You gain complete awareness of army deployments, political conspiracies, and hidden threats across the kingdom.
+ HIT: The realm's secrets unfold before you, but choose 1: powerful wards hide key figures from your view, the overwhelming volume of information causes severe mental strain, or dark forces notice your gaze and seek to blind you.
+ MISS: The cosmic eye shatters under the weight of the realm's secrets, severing your divination abilities for weeks. Mark XP.
+
+12) Akashic Omniscience (III, Divination/Thematic, WIS)
+When you breach the ultimate barrier of knowledge to ask the universe a fundamental truth about reality, time, or existence:
+ WIN: The GM answers any question truthfully and completely, granting you cosmic clarity and absolute understanding.
+ HIT: Truth is revealed, but choose 1: the answer is so vast it shatters your mortal sanity, the knowledge alters your personality permanently, or revealing this truth unbalances the cosmic order.
+ MISS: You gaze into the void beyond reality, and the void gazes back, consuming your mind and erasing your mortal memories. Mark XP.
+

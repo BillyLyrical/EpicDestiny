@@ -1,0 +1,47 @@
+[II] OG Mentalist | Heart: 2
+Caster: Level II: Illusion (Charm)
+Signature: Looks(Unassuming) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+An OG Mentalist is a master of the invisible war between minds, wielding telepathy, illusion, and psychic force to read thoughts, bend wills, and reshape perception itself. They thrive on mental prowess over brute strength, preferring to know what everyone thinks before they say it - and then making them think something else entirely. But every foray into another's mind leaves an imprint; the more you dominate others' thoughts, the harder it becomes to distinguish your own memories from theirs, your fears from their anxieties. The great irony of the mentalist is that while they can control any number of minds around them, their own identity grows increasingly fragmented - a collage of borrowed thoughts and echoed emotions. They must constantly shield themselves not just from psychic intrusion by others, but from the creeping dissolution of self that comes with prolonged use of their gifts.
+
+Cantrips:
+- Read surface thoughts of one nearby person for a moment
+- Create a brief distracting illusion (smoke, noise, flicker)
+- Calm or agitate one creature's emotions slightly
+- Move a small object a short distance with your mind
+- Sense if someone is lying to you right now
+- Shield your own thoughts from casual probing for a few minutes
+
+1) Mind Probe (Exploration +INT)
+When you use psychic abilities to extract information from a creature's mind, roll+INT.
+ WIN: You gain clear, useful insight into their thoughts or memories.
+ HIT: You learn something valuable but also receive a disturbing image or cryptic warning from their subconscious.
+ MISS: Psychic backlash - you experience the target's deepest trauma instead of learning anything; take Harm 1.
+
+2) Mental Domination (Social +INT)
+When you attempt to control a creature's actions through mental domination, roll+INT.
+ WIN: The creature obeys your commands without question or resistance.
+ HIT: Choose one: they obey but visibly struggle against your will, or the control lasts only until the end of the scene and they remember everything.
+ MISS: The target's mind pushes back - they issue one brief command to you that you must follow immediately.
+
+3) Empathic Sense (Thematic +WIS)
+When you use empathy to read a creature's emotions or intentions, roll+WIS.
+ WIN: You gain clear insight into their emotional state and true intentions.
+ HIT: Your insight is fragmented but you also sense one hidden fear they keep buried deep down.
+ MISS: Emotional overflow - you feel the emotions of everyone nearby simultaneously; take Harm 1 from psychic strain.
+
+4) Psychic Shield (Magic +WIS)
+When you create a protective barrier against mental attacks, you can shield yourself or one ally for the scene. The shield holds until someone achieves a WIN against it or you drop it. While active, you cannot use Empathic Sense or Mind Probe on anyone else.
+
+5) Illusory Reality (Magic +CHA)
+When you create an illusion to deceive or distract, roll+CHA.
+ WIN: Your illusion is flawless and convincing; it persists until dispelled by someone who knows better.
+ HIT: Choose one: the illusion has a noticeable flaw that someone might detect, or it's fragile and breaks under close scrutiny.
+ MISS: Reality drift - your illusion partially becomes real in an unintended way; describe one strange alteration to the environment.
+
+6) Telepathic Link (Social +CHA)
+When you establish a telepathic connection with a creature for silent communication, roll+CHA.
+ WIN: The link is strong and clear; seamless two-way communication without interference.
+ HIT: The link works but is fragile; the target can sense your presence in their mind throughout.
+ MISS: Thought echoes - your thoughts broadcast to everyone nearby, not just your intended target; they all hear you.
+

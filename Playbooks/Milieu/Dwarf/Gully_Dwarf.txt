@@ -1,0 +1,41 @@
+[I] Dwarf / Gully Dwarf | Heart: 1
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+Gully dwarves are small, sturdy folk who dwell in the deep places where sunlight never reaches. They survive on scraps, luck, and an unshakeable pride that belies their size. Their magic is subtle, woven into the stones and roots around them, and their cunning lies not in grand schemes but in knowing when to run, when to fight, and when to simply wait for fortune to turn.
+
+1) Stupid Luck (RISK +CON)
+When you do something obviously foolish that should fail but might just work, roll+CON.
+ WIN: It works in a way no one expected; gain a Clue about how to replicate this luck.
+ HIT: It works but at a cost - take Harm 1 or lose gear worth your weight in copper.
+ MISS: Your plan collapses in humiliation; take Harm 2 and everyone present sees your weakness.
+
+2) Kinship Words (SOCIAL +CHA)
+When you speak to other gully dwarves about shared hardship, triumph, or gossip, roll+CHA.
+ WIN: They rally to your cause; gain a Clue about their hidden knowledge or resources.
+ HIT: They agree but demand something - choose one: a favour owed, share of spoils, or public recognition.
+ MISS: Your words strike a nerve; they turn on you and take Harm 1 worth of action against you.
+
+3) Trash Collector (EXPLORATION +WIS)
+When you scavenge through refuse, rubble, or abandoned places for something useful, roll+WIS.
+ WIN: You find exactly what you need; choose one: shiny and sellable, edible and nutritious, or useful for a specific task. Gain a Clue about its origin.
+ HIT: You find it but also something unwanted - choose one: gross, dangerous, or cursed.
+ MISS: You find nothing of value and attract the attention of whatever guards this place.
+
+4) Gully Pride (COMBAT +STR)
+When you stand up boldly against a larger threat to protect yourself or your kin, roll+STR.
+ WIN: Your defiance works; they back off and give you what you want.
+ HIT: They hesitate but prepare to retaliate later - gain a Clue about their plans.
+ MISS: Your boldness fails; you're knocked aside for Harm 2 and your kin must now face the threat alone.
+
+5) Gully Cunning (STEALTH +DEX)
+When you use tricks, misdirection, or clever escapes to get out of trouble, roll+DEX.
+ WIN: You escape cleanly; choose one: leave no trace, create a distraction, or take someone with you.
+ HIT: You get away but also leave something behind - choose one: gear, a Clue for pursuers, or owe someone a favour.
+ MISS: Your escape attempt backfires; you're caught off-guard for Harm 1 and your pursuers now know exactly where you are.
+
+6) Gully Magic (MAGIC +INT)
+When you channel your innate magic to do something small but significant with your environment, roll+INT.
+ WIN: You do it; choose one: it's subtle, lasting, or harmless to bystanders.
+ HIT: It works but strains you - take Harm 1 or draw unwanted attention from nearby creatures.
+ MISS: The magic backfires; hurt yourself for Harm 2 or create an unintended effect that complicates your situation.
+

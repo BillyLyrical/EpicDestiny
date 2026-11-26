@@ -1,0 +1,41 @@
+[I] Persona / Alcoholic | Heart: 2
+Signature: Looks(Ragged) Background(Military) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Alcoholic faces the world through a haze of drink, finding courage in the bottle but paying for it in clarity and consequence. They are capable of bold action when fortified by their vice, but stumble into regret as surely as they stumble on their feet. Their story is one of rock bottom and redemption, of enablers and alone time, of the morning after always arriving.
+
+1) Bottled Courage (RISK +CON)
+When you take a swig to face something that frightens you, roll+CON.
+ WIN: You confront it boldly; deal Harm 2 or force it back.
+ HIT: You act brave but stumble; deal Harm 1 and take Harm 1 from your own clumsiness.
+ MISS: Your courage evaporates; take Harm 2 and either flee or face it alone, your drink spilled.
+
+2) The Spiral (THEMATIC +CHA)
+When you indulge your vice to forget your troubles, roll+CHA.
+ WIN: You find temporary peace; gain a Clue about what truly matters to you.
+ HIT: Choose one: the escape costs you something precious, or you attract unwanted attention from someone who notices your weakness.
+ MISS: Your indulgence deepens your despair; take Harm 1 and discover something broken, lost, or revealed in your stupor.
+
+3) One Day at a Time (RECOVERY +WIS)
+When you resist the urge to drink despite overwhelming temptation, roll+WIS.
+ WIN: You stay sober and clear-headed; gain a Clue about your situation that others miss.
+ HIT: You resist but pay a price; take Harm 1 from withdrawal or irritability.
+ MISS: The craving wins; you reach for the bottle and must immediately use The Spiral.
+
+4) Liquid Confidence (SOCIAL +CHA)
+When you use your buzz to charm, intimidate, or persuade someone, roll+CHA.
+ WIN: They are swayed by your boldness; gain their favour or extract what you want.
+ HIT: You get your way but they notice your vice; they will remember and it may cost you later.
+ MISS: Your behaviour backfires; you offend them, spill your drink on them, or blurt out a secret.
+
+5) The Morning After (RECOVERY +CON)
+When you wake up after a night of heavy drinking, roll+CON.
+ WIN: You shake off the effects and face the day with determination.
+ HIT: Choose one: take Harm 1 from headache and fatigue, or discover something broken, lost, or revealed from last night.
+ MISS: You are incapacitated; take Harm 2 and find yourself in an unfamiliar place with no memory of how you got there.
+
+6) Rock Bottom (NARRATIVE +INT)
+When you hit your lowest point and consider giving up entirely, roll+INT.
+ WIN: You find a glimmer of hope or reason to keep going; gain a Clue about a path forward.
+ HIT: Someone intervenes - an ally offers help but at a cost, or a rival sees your weakness.
+ MISS: You succumb to despair; take Harm 1 and must use The Spiral before doing anything else.
+

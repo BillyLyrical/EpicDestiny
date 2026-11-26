@@ -1,0 +1,49 @@
+[I] Jane Eyre | Heart: 2
+Signature: Looks(Unassuming) Background(Rural) Drive(Devotion) Weapon(None) Armour(Light) Mobility(Foot) Kit(Scholarly)
+
+Plain in appearance but burning with inner fire, this character speaks blunt truths to powerful people, endures hardship without complaint, and loves with fierce devotion. Their small stature belies a stubborn will that bends authority itself. They seek equality in love and respect through honesty rather than status, creating complications wherever convention expects silence from those beneath them.
+
+Cantrips:
+- A book falls open to exactly the page you need
+- You sense someone's presence in an empty room
+- Your words carry further than they should
+- A cold draft warns you of danger ahead
+- You dream vividly of someone far away
+- Small objects shift when no one watches
+
+1) Plain Truth (Social +WIS)
+When you speak an uncomfortable truth to someone above you in station or power, roll+WIS.
+ WIN: They hear your candour and respect it; they reveal something true about themselves in return.
+ HIT: They feel stung but cannot dismiss you; they answer with a guarded half-truth that hints at more.
+ MISS: You wound their pride deeply; they turn cold, dismiss you from the room, or speak harshly back to everyone present.
+
+2) Endure (Risk +CON)
+When you bear pain, cold, hunger, or exhaustion without complaint while others expect you to break, roll+CON.
+ WIN: You press on steadily; your unflinching composure steadies their nerves and they follow your example.
+ HIT: You keep going but pay a price; take Harm 1 or leave behind something you value to continue moving.
+ MISS: Your body gives out at last; collapse, freeze in place, or succumb to the strain before reaching safety.
+
+3) Study (Exploration +INT)
+When you immerse yourself in a book, text, or puzzle during long isolation or waiting, roll+INT.
+ WIN: You grasp the underlying pattern others missed; gain 2 Clues about what is really going on.
+ HIT: You find something useful but incomplete; gain 1 Clue that points toward a larger mystery still hidden.
+ MISS: You misread the signs entirely; gain 1 false Clue that leads you or your companions astray into danger.
+
+4) Stand Alone (Thematic +WIS)
+When you refuse to compromise your principles despite pressure from authority, convention, or those you love, roll+WIS.
+ WIN: They back off or acknowledge your right to stand firm; the situation shifts in your favour without violence.
+ HIT: You hold your ground but provoke them; they remember this slight and may retaliate when you are weaker.
+ MISS: Your defiance breaks something irreplaceable; you are cast out, dismissed, or left truly alone with no recourse.
+
+5) Devotion (Social +CHA)
+When you throw yourself between someone you care for and a threat greater than yourself, roll+CHA.
+ WIN: You shield them effectively; they pledge themselves to you and will defend you in turn from this day forward.
+ HIT: You help but expose yourself to the danger; take Harm 1 or reveal your feelings more deeply than intended.
+ MISS: Your efforts fail to reach them in time; they suffer the threat, and you blame yourself for not being stronger.
+
+6) Passion (Narrative +CHA)
+When you let your guarded heart open completely to someone, revealing feelings long suppressed, roll+CHA.
+ WIN: Choose 2: they trust you implicitly and follow your lead, reveal a shared secret between you both, experience transcendent joy that steadies you against future fear.
+ HIT: Choose 1 from above.
+ MISS: Your passion overwhelms the moment; they recoil in surprise, misunderstand your intent, or the intimacy turns bitter and regrettable.
+

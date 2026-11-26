@@ -1,0 +1,42 @@
+[II] Crowds / Neighbourhood Watch | Heart: 2 | Size: 3 | Morale: 3
+Population: ~80 nosy neighbours lawnmower dads concerned mothers spread across cul-de-sacs and block WhatsApp groups
+Signature: Looks(Unassuming) Background(Elite) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Vehicle) Kit(Influence)
+
+The Neighbourhood Watch is a suburban homeowners association that pretends to be polite block parties while running curtain twitching patrols and HOA fines. The HOA President craves order and fines, the Block Captain wants street control and gossip dominance, and the Self-Appointed Patrol Leader hungers for direct confrontation. Rank-and-file neighbours obey the loudest voice at the moment but resent being drafted for lawn duty and police baiting. The Crowd fills cul-de-sacs with SUVs and rotweillers, strains under noise complaints and camera angles, and cannot be everywhere at once because members must still mow lawns and attend work.
+
+1) Curtain Twitching (Stealth +INT)
+When you monitor a street using private cameras hidden observers and nosy neighbours to log movements roll+INT.
+ WIN: You log every movement without being spotted. Gain a Clue about the target's routine and step Morale up by 1.
+ HIT: You gather intelligence but choose 1: an observer is spotted, step Size down by 1 to stay unseen, or a neighbour dispute steps Morale down by 1.
+ MISS: An observer is caught trespassing. The Crowd takes Harm 1 and steps Morale down by 1.
+
+2) Cul-de-Sac Blockade (Risk +WIS)
+When you park riding mowers SUVs and lawn furniture across roads to trap a suspect roll+WIS.
+ WIN: The street is sealed. No vehicle or suspect can enter or exit without permission. Gain a Clue about escape routes.
+ HIT: The blockade holds but choose 1: step Size down by 1 managing commuters, a suspect forces through on foot, or step Morale down by 1 with police.
+ MISS: A driver smashes through. The Crowd takes Harm 2, steps Size down by 1 and steps Morale down by 1.
+
+3) Pitchfork Panic (Combat +STR)
+When you rally armed neighbours to corner and intimidate a target the whole Crowd can see roll+STR.
+ WIN: The target is cornered or driven off. Step Morale up by 1 and gain a Clue about their allies.
+ HIT: You subdue the target but choose 1: step Size down by 1 in scuffle, property damage steps Morale down by 1, or police arrive investigating.
+ MISS: The target fights back. The Crowd takes Harm 2, steps Size down by 1 and steps Morale down by 1.
+
+4) HOA Code Enforcement (Narrative +CON)
+When you weaponise property rules noise complaints and bylaws against an uncooperative resident in front of witnesses roll+CON.
+ WIN: The target faces fines public shaming and legal pressure. Step Size up by 1 and gain a Clue about their finances.
+ HIT: Fines apply but choose 1: the target hires a lawyer, step Morale down by 1 managing split votes, or lose a Clue to bribe an inspector.
+ MISS: The court voids your HOA charter. Step Morale down by 1 and step Size down by 1 as members desert.
+
+5) Local Gossip Network (Performance +CHA)
+When you spread malicious rumours about a suspect across messaging groups and street chats where neighbours can hear roll+CHA.
+ WIN: The neighbourhood turns hostile. The target is denied service shunned and monitored. Step Morale up by 1.
+ HIT: Rumour spreads but choose 1: source exposed stepping Size down by 1, a resident defends the target, or wild panic steps Morale down by 1.
+ MISS: The target proves rumour false and sues. The Crowd takes Harm 1 and steps Morale down by 1.
+
+6) Torchlight Lynch Mob (Narrative +STR)
+When you march a mob down the street at night to tear down a target's home or drive them out forever roll+STR.
+ WIN: The target's property is destroyed or abandoned. They flee forever. Step Size up by 1 and gain two Clues about local power.
+ HIT: The mob destroys the target but choose 1: clash with riot police causing Harm 2, take Harm 1 from armed defence, or step Morale down by 1 covering arson.
+ MISS: State police intervene with tear gas. The Crowd takes Harm 3, steps Size down by 1 and steps Morale down by 1.
+

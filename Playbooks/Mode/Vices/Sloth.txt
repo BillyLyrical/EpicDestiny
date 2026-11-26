@@ -1,0 +1,38 @@
+[I] Sloth | Heart: 2
+Signature: Looks(Unassuming, Ragged) Background(Rural, Outsider) Drive(Survival) Weapon(Improvised, Light) Armour(Light, None) Mobility(Foot) Kit(Survival, Subterfuge)
+
+A character of Sloth refuses to dance to frantic urgency, turning deliberate economy of motion and calm detachment into leverage that scales from outlasting hotheads in a barroom to letting empires rot on their own schedule. Spotting effortless shortcuts and conserving strength keeps them sharp when others burn out, yet stubborn inertia misses narrow openings, lets trouble fester, and invites sharp blows when delay runs out of room.
+
+1) Patient Counter (Combat +DEX)
+When you stand still and let an eager foe waste their lunge before stepping in to strike, roll+DEX.
+ WIN: You slip their strike, inflict Harm 2, and put them off-balance without moving far.
+ HIT: You land Harm 1 on the counter, but take a glancing knock as they clip you.
+ MISS: You wait a beat too long; take Harm 2 as their full blow lands.
+
+2) Deadpan Refusal (Social +CHA)
+When you meet hurried pressure or anxious pleading with unhurried calm and flat refusal, roll+CHA.
+ WIN: They lose their urgency and yield ground, time, or a concession to break the silence.
+ HIT: They slow down, but press a sharp demand or gain a Clue about your inertia.
+ MISS: Your refusal grates raw; suffer Harm 1 as impatience snaps into hostility.
+
+3) Stillness Sees All (Exploration +WIS)
+When you hold still and watch a scene while others rush past details, roll+WIS.
+ WIN: You gain 2 Clues and spot a hidden shortcut, trap, or overlooked detail.
+ HIT: You gain 1 Clue, but lose track of shifting positions around you.
+ MISS: You zone out at the wrong moment; take Harm 1 as trouble closes in unseen.
+
+4) Waiting Too Long (Risk +CON)
+When you hold off on acting while a clear threat or deadline closes in, roll+CON.
+ WIN: Your timing pays off cleanly; seize the opening right as danger peaks.
+ HIT: You act late and pull it off, but take Harm 1 or leave a loose end behind.
+ MISS: The window slams shut on you; take Harm 2 as delay costs you dearly.
+
+5) Dragging the Tempo (Narrative)
+When you stall momentum, delay a schedule, or let a plan go stale in a scene, declare whose urgency stalls or frays; hurried rivals lose pace, though rot or rival moves advance elsewhere.
+
+6) Banked Strength (Recovery +CON)
+When you conserve effort or catch deep rest while others burn through theirs, roll+CON.
+ WIN: You stay fresh and sharp, reducing incoming Harm by 1.
+ HIT: You keep your footing, but take Harm 1 from stiff joints or sluggishness.
+ MISS: Heavy torpor catches up with you; take Harm 2 and fall behind the action.
+

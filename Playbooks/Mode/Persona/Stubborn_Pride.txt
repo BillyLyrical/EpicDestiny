@@ -1,0 +1,44 @@
+[II] Persona / Stubborn Pride | Heart: 3
+Signature: Looks(Imposing) Background(Ellite) Drive(Justice) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+The Unyielding Paragon is a figure of indomitable will and fierce pride, driven by an unshakeable need to prove their worth and uphold their personal code at any cost. They refuse to yield, reject help as weakness, and meet every challenge with escalating displays of determination that isolate them even as they demand recognition. Their pride is both armour and cage - it makes them formidable in crisis but blind to when backing down would serve them better. Allies find themselves constantly measuring up to impossible standards; enemies discover a foe who will keep fighting long after reason dictates surrender. The tragedy lies in watching such strength waste itself on proving points that matter only to the Paragon, while the comedy emerges from their inability to accept help or admit error even when both are desperately needed.
+
+1) Prideful Strike (Combat +STR)
+When you attack with the full force of your determination, roll+STR.
+ WIN: Deal Harm 2; target must yield ground or drop what they hold.
+ HIT: Deal Harm 1; target strikes back at you for Harm 1.
+ MISS: You overextend in fury; target deals Harm 2 and gains advantage.
+
+2) Stand Your Ground (Risk +CON)
+When you refuse to yield despite overwhelming odds, roll+CON.
+ WIN: You hold firm; opposition must choose a new approach or back off.
+ HIT: You hold but take Harm 1 from the strain of holding on.
+ MISS: Driven back, you take Harm 2 and your position is compromised.
+
+3) Prove Your Worth (Social +CHA)
+When you take on a challenge to prove your value, roll+CHA. Choose one:
+- Face them in single combat
+- Outwork them at their own task
+- Match their display of wealth or status
+ WIN: You succeed; they acknowledge your worth openly.
+ HIT: You succeed but they find fault with how you did it.
+ MISS: Your attempt fails publicly; they question your standing.
+
+4) Unbreakable Will (Thematic +WIS)
+When someone tries to compel, charm, or control you, roll+WIS.
+ WIN: Their influence breaks against you; they recoil visibly.
+ HIT: You resist but the effort leaves you shaken and exposed.
+ MISS: They gain hold over you; state what they make you do.
+
+5) Fierce Independence (Choice/Trade-Off)
+When help is offered in a moment of need, you may reject it. If you do, choose one:
+- Act alone but faster - take your next action immediately
+- Preserve your dignity - no one sees you struggle
+- Keep the situation private - no witnesses to your difficulty
+
+6) Pride's Price (Recovery +INT)
+When you sacrifice something valuable to uphold your pride, roll+INT.
+ WIN: Your sacrifice commands respect; gain a Clue to their true intentions.
+ HIT: It has impact but costs you dearly - lose a valued item or owe a debt.
+ MISS: The sacrifice means nothing to them; you've only weakened yourself (Harm 1).
+

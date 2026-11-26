@@ -1,0 +1,36 @@
+[I] Crowds / Street Gang | Heart: 2 | Size: 1-2 | Morale: 3
+Population: A dozen OGs and twenty-something newer recruits spread across three blocks, with stash houses in abandoned storefronts and a lookout on every corner.
+Signature: Looks(Ragged) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The gang claims sovereignty over its block through tags, turf wars, and an unbreakable code of silence. OG Rico wants to expand into the next district; OG Maria insists on consolidating what they have before pushing further. The newer recruits resent both for hoarding the good scores. Their logistics are precarious: burner phones die, stash houses get raided, and every member is a potential snitch under enough pressure.
+
+1) Tag the Turf (Narrative)
+When your leads order the gang to mark territory with tags, symbols, or visible presence where rivals or authorities can see it, you establish a standing claim. Marked blocks are fictionally yours - patrols hesitate and rivals think twice before crossing. But every tag is also an invitation for retaliation; step Morale down by 1 if a rival responds within the scene, as the gang must now defend what it has claimed.
+
+2) Hold Tongue (Risk +CON)
+When the gang faces interrogation, torture, or severe pressure to reveal secrets about members, stash houses, or plans, roll+CON.
+ WIN: Nobody talks. The pressure breaks first. Gain a Clue about who is applying the pressure and why.
+ HIT: You hold out but choose 1: one member cracks under stress (step Morale down by 1), someone takes Harm 2 enduring it, or they get a minor piece of info that proves nothing.
+ MISS: Someone talks. The interrogators learn something real - step Size down by 1 as members are picked off or arrested, and the GM names what was revealed.
+
+3) Name Drops (Social +CHA)
+When you leverage the gang's street reputation to intimidate, bargain with, or gain access from someone who knows your name, roll+CHA.
+ WIN: They fold or cooperate out of fear and respect. You get what you came for cleanly.
+ HIT: They hesitate but comply - choose 1: they demand a favour in return, they warn a rival about your move, or one of their people takes a potshot at you as you leave.
+ MISS: They call your bluff or laugh in your face. Step Morale down by 1 as the gang's reputation curdles locally; word spreads that your name means less than advertised.
+
+4) Scrap Weapons (Crafting +DEX)
+When the gang turns everyday urban objects into weapons, traps, or tools on the fly during a crisis, roll+DEX.
+ WIN: You craft something deadly or useful with no complications. It works exactly as needed.
+ HIT: It works but choose 1: it breaks after single use, it draws unwanted police attention when used, or one member takes Harm 1 assembling it.
+ MISS: The item backfires spectacularly. Someone takes Harm 2 and the immediate surroundings are compromised - fire, noise, or debris that exposes your position.
+
+5) Stoke the Beef (Narrative)
+When you deliberately exploit internal rivalries within the gang for tactical advantage, or when an existing beef erupts at a critical moment, you can step Morale down by 1 to gain a specific edge: one faction acts independently and unpredictably, a rival lead takes a bold risk they normally would not, or you sacrifice a member as a scapegoat. If Morale is already 2 or below when this happens, the beef spirals - step Size down by 1 as members defect or turn on each other.
+
+6) Melting Pot (Stealth +DEX)
+When the gang tries to disappear into the urban sprawl using its network of safehouses, lookouts, and knowledge of blind spots, roll+DEX.
+ WIN: You vanish completely without leaving a trace. Pursuers lose you entirely.
+ HIT: You escape immediate capture but choose 1: leave behind evidence (witness, dropped gear, footage), abandon one member who gets caught, or burn a safehouse that cannot be used again.
+ MISS: You walk into a dead end or trap. Step Size down by 1 as pursuers pick off stragglers, and the GM names how they cornered you.
+

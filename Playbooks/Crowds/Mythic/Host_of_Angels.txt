@@ -1,0 +1,43 @@
+[III] Crowds / Host of Angels | Heart: 3 | Size: 3 | Morale: 4
+Population: Roughly ten celestial heralds, seraphim, and sword-bearing archangels who can be reinforced from the higher planes through opened gates.
+Caster: I: Divine (Holy, Banishing)
+Signature: Looks(Imposing) Background(Clerical) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Augmented) Kit(Esoteric)
+
+A radiant army of multi-winged heralds whose presence strikes mortal hearts with terror and divine awe. Led by the Archangel who demands absolute obedience, the Seraph Herald who whispers doubts about mercy, and the Sword of Dawn who hungers for combat - their internal fault line is whether to smite or spare mortals who tremble before them. They fill cathedrals with blinding light, block roads with polished brass armour, and cannot be everywhere at once; when summoned to one crisis, another festers unseen. The Archangel's word overrides the host's mood: if they command smiting, even hesitant seraphim swing their flaming swords.
+
+1) Fear Not (Social +CHA)
+When the host reveals its terrifying, radiant glory to command or disarm a mortal force, roll+CHA.
+ WIN: The target falls to their knees in awe or flees; step Morale up by 1 and gain a Clue about their deepest fear.
+ HIT: The target is frozen or disarmed, but choose one: mortals panic and trample each other (Harm 2), the divine light scorches an ally (Harm 1), or the target shields their eyes and recovers quickly.
+ MISS: Mortal minds reject the glory as alien horror; they attack in terror, dealing Harm 2 to your front ranks and stepping Morale down by 1.
+
+2) Seven Bowls of Wrath (Combat +STR)
+When the entire host unleashes an apocalyptic rain of holy fire upon a battlefield or region, roll+STR.
+ WIN: Heavenly fire sweeps the sector; all enemy units take Harm 3, unholy blights are purged, and step Morale up by 1.
+ HIT: The strike lands but choose one: step Size down by 1 as angels burn out in the energy, take Harm 2 from divine backlash, or scorch allied farmland and structures.
+ MISS: The wrath is deflected; step Size down by 1, step Morale down by 1, and innocent soil takes Harm 3.
+
+3) Ascension Ward (Recovery +WIS)
+When the host raises a massive dome of celestial protection over a city or sanctuary, roll+WIS.
+ WIN: A barrier of star-metal light seals the perimeter; no unholy entity can enter, step Size up by 1 and Morale up by 1.
+ HIT: The ward holds but choose one: take Harm 2 from straining divine tethers, the ward isolates those inside from external aid, or spend a Clue to anchor it against hidden sins within.
+ MISS: Hidden sins within the perimeter collapse the ward; step Size down by 1 and Morale down by 1, and those inside take Harm 2.
+
+4) Gaze of the Cherubim (Exploration +INT)
+When the host uses multi-eyed divine vision to pierce illusions, curses, and hidden motives across a region, roll+INT.
+ WIN: You see past all deception; gain three Clues about hidden evil, true motives, or dark wards affecting the area.
+ HIT: You see the truth but choose one: learn a terrifying truth that tests your faith (step Morale down by 1), the target senses your divine gaze and takes precautions, or spend a Clue to pierce deeper wards.
+ MISS: The corruption is so vile it clouds divine sight; take Harm 2 and step Morale down by 1 as doubt spreads through the host.
+
+5) Trumpet of Judgment (Narrative +DEX)
+When the host sounds a thunderous trumpet blast to shatter enemy morale or break physical barriers across a front, roll+DEX.
+ WIN: The blast shatters enemy lines and structural obstacles; step Morale up by 1 and gain a Clue about their command structure.
+ HIT: The horn blasts through but choose one: the dissonance echoes and crumbles allied cover (step Size down by 1), draw all enemy attacks onto the host, or spend a Clue to focus the blast on a single target.
+ MISS: The trumpet cracks under dark resonance; take Harm 2 and step Morale down by 1 as the sound becomes discordant.
+
+6) Wings of Dawn (Risk +CON)
+When the host swoops across the skies or descends from the heavens to reposition instantly across a region, roll+CON.
+ WIN: The host lands precisely where needed without warning; step Morale up by 1 and gain a Clue about the terrain below.
+ HIT: You reposition quickly but choose one: step Size down by 1 as high winds scatter a herald, leave a trail of blinding light that reveals your position, or draw the eyes of distant archers (they get a free attack).
+ MISS: Dark magic or stormy skies foul your wings; take Harm 2 and get pinned to the ground until the next scene.
+

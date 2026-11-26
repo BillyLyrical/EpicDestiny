@@ -1,0 +1,50 @@
+[III] Lich | Heart: 2
+Caster: Level III: Arcane (Necromancy, Curse)
+Signature: Looks(Imposing) Background(Academic) Drive(Ambition) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+You have cheated death itself, binding your soul to an object and rising as an undead master of arcane power. Centuries of study have made you a font of magical knowledge, but your fragile withered body betrays the truth: you are powerful yet vulnerable, ancient yet petty, immortal yet dependent on a hidden trinket for survival. Your schemes span generations, but you still get frustrated by minor inconveniences and hold grudges that would make mortals weep.
+
+Cantrips:
+- Chill Touch: Inflict Harm 1 with a cold, numbing touch
+- Bone Shard: Fire a shard of bone as a ranged attack dealing Harm 1
+- Spectral Hand: Create an invisible hand to manipulate objects at range
+- Wither: Cause plants or flesh to decay and shrink visibly
+- Phantasmal Whispers: Project eerie voices that unsettle listeners
+- Dust to Dust: Turn small objects into fine powder
+
+1) Command the Dead (Social +WIS)
+When you give orders to your undead servants or raise new ones from corpses, roll+WIS.
+ WIN: They obey perfectly and can execute complex, subtle tasks. You may also command them to act in concert as a single entity for one scene.
+ HIT: They obey but only simple, direct orders. One of them acts on its own initiative - the GM describes what it does.
+ MISS: Your control falters. The undead turn on each other or you; take Harm 1 and they scatter or attack at random.
+
+2) Reconstitute (Recovery +CON)
+When your body is destroyed but your phylactery remains intact, roll+CON to reform.
+ WIN: You reappear at your phylactery fully restored within hours.
+ HIT: You reappear but weakened; take Harm 2 and you cannot use Soul Harvest until you rest a full day.
+ MISS: Your phylactery is damaged; the GM reveals one person who now knows its location or nature, and you take Harm 1 on reforming.
+
+3) Arcane Lore (Exploration +INT)
+When you consult your centuries of accumulated magical and historical knowledge, roll+INT.
+ WIN: You learn something useful and relevant to your situation, plus a Clue about deeper connections.
+ HIT: You learn something useful but also something dangerous or disturbing that changes your understanding.
+ MISS: You recall false information or attract unwanted attention from entities who notice your research.
+
+4) Soul Harvest (Thematic +WIS)
+When you kill a living creature with your magic and choose to consume its soul, roll+WIS.
+ WIN: Choose two: heal Harm 2; gain a Clue about the victim's secrets; permanently learn one of their skills or memories.
+ HIT: Choose one of the above.
+ MISS: The soul resists; you take Harm 1 and a fragment of their final terror haunts you - the GM describes how it manifests.
+
+5) Aura of Dread (Performance +CHA)
+When you unleash your terrifying presence on those who oppose you, roll+CHA.
+ WIN: They flee, freeze, or grovel before you; choose one group to be affected and they cannot act against you for the rest of the scene.
+ HIT: They hesitate, flinch, or cower; pick one - they lose their next action, reveal a secret, or attack each other instead.
+ MISS: They resist your fear and become more determined or enraged; take Harm 1 as their courage manifests physically.
+
+6) Lich's Curse (Magic +CON)
+When you touch someone with your withered hand to afflict them, roll+CON.
+ WIN: You inflict Harm 2 and the target suffers a debilitating curse of your choice until cured.
+ HIT: You inflict Harm 1 and the target suffers a minor curse of your choice until cured.
+ MISS: You inflict no harm and the target is immune to your curse for the rest of the scene; take Harm 1 as your magic recoils.
+

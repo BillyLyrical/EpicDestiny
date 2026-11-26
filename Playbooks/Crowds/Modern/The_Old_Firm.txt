@@ -1,0 +1,42 @@
+[I] Crowds / The Old Firm | Heart: 2 | Size: 2 | Morale: 3
+Population: ~40 made men, enforcers, and street lookouts across three neighbourhood offices and two hidden safehouses
+Signature: Looks(Ragged) Background(Underworld) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+The Old Firm is a seasoned crime family whose aging patriarch, The Old Man, clings to turf through unspoken codes and local goodwill. His lieutenant Sal believes the old ways are dying; he wants modern methods and faster money. The rank-and-file respect tradition but grow restless when jobs stall or elders bicker over protocol. The Firm operates from plain offices above shops, with lookouts on street corners and retired associates in every block. Their neighbourhood entrenchment is both shield and cage - they cannot easily leave, nor can outsiders enter without notice.
+
+1) You'll Pay for That (COMBAT +STR)
+When a blow lands on you or your crew in melee, roll+STR.
+ WIN: Turn the attack into a brutal counter-strike. Deal Harm 2 to the attacker and step Morale up by 1 as the Firm's retaliation settles over everyone present.
+ HIT: Land a vicious counter but choose one: take Harm 1 yourself, or your crew overextends and leaves their flank exposed.
+ MISS: Your counter fails. The attacker deals Harm 2 and gains ground; step Morale down by 1 as doubt spreads through the ranks.
+
+2) Still Got the Touch (SOCIAL +CHA)
+When you press a target with the Firm's long-standing street reputation, roll+CHA.
+ WIN: They fold without question, terrified of the Firm's reach. Gain one Clue about their plans or weaknesses.
+ HIT: They comply but choose one: demand immediate proof of strength, or harbour resentment and plot payback later.
+ MISS: They call your bluff. The Firm's perceived authority crumbles here; step Morale down by 1 as local rivals sense weakness.
+
+3) Old Dogs, New Tricks (CRAFTING +INT)
+When you deploy a vintage gadget or street trick from the Firm's heyday, roll+INT.
+ WIN: It works flawlessly, giving your crew an immediate tactical edge and one Clue about the situation.
+ HIT: It works but choose one: the gear is spent or ruined, or its loud use draws unwanted attention from nearby parties.
+ MISS: The mechanism backfires at a critical moment. Your target gains Harm 1 advantage and step Morale down by 1 as confidence wavers.
+
+4) This Ain't My First Rodeo (EXPLORATION +WIS)
+When you assess a dangerous crime scene or standoff for tactical weaknesses, roll+WIS.
+ WIN: Ask the GM three questions from this list: Where is the cleanest escape route? Who here is hiding something? What is the most immediate threat? Gain one Clue when acting on the answers.
+ HIT: Ask one question from the list above.
+ MISS: You misread the situation. The GM reveals a critical danger you overlooked and step Morale down by 1 as panic begins to form.
+
+5) Quiet Professional (STEALTH +DEX)
+When your crew commits to a quiet, efficient takedown from the shadows, roll+DEX.
+ WIN: Your target is rendered unconscious or restrained silently. Gain one Clue about what they were guarding or planning.
+ HIT: You neutralize the target but choose one: leave behind physical evidence, a bystander catches a glimpse, or you strain yourself and take Harm 1.
+ MISS: The target was waiting for you - it is a setup. They deal Harm 2 to your closest member and step Morale down by 1 as fear spreads.
+
+6) The Firm Looks After Its Own (NARRATIVE +WIS)
+When you call in a deep favour from a loyal underling, retired associate, or neighbourhood shopkeeper, roll+WIS.
+ WIN: They arrive quickly with exactly what you need - backup, a safehouse, or getaway transport. Gain one Clue about local conditions.
+ HIT: They help but choose one: their loyalty is strained and they demand a steep return favour, or they bring local heat with them that must be dealt with later.
+ MISS: Your contact has been compromised or turned against you. They lead your crew into an ambush dealing Harm 2 to the nearest member; step Morale down by 1 as trust erodes.
+

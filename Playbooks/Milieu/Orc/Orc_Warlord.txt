@@ -1,0 +1,38 @@
+[III] Orc / Orc Warlord | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Exotic) Mobility(Ridden) Kit(Combat)
+
+The Orc Warlord is a brutal, ambitious tyrant who rules through fear and conquest. They issue decrees that demand absolute obedience, lead armies into desperate gambits, and lay waste to lands that resist them. Every victory carries a price - broken spirits rebel in secret, the land itself may rise against them, and the ghosts of fallen conquerors whisper demands they cannot refuse.
+
+1) Tyrant's Decree (Social +CHA)
+When you issue a command that demands absolute obedience from your underlings or subjects, roll+CHA.
+ WIN: They fall in line without question, ready to die for your cause. You gain a Clue about their deepest loyalty.
+ HIT: They obey but whisper of rebellion when your back is turned. Choose: one will betray you later, or they demand tangible reward now.
+ MISS: Your authority is challenged openly. A rival defies you, forcing an immediate duel - take Harm 2 or yield ground publicly.
+
+2) General's Gambit (Risk +INT)
+When you lead your forces into a risky battle or bold tactical manoeuvre, roll+INT.
+ WIN: Your tactics are flawless. Your army gains the upper hand and you gain two Clues about enemy weaknesses.
+ HIT: Your tactics work but at high cost. Choose one: heavy losses among your forces, unwanted attention from a powerful third party, or sacrifice of valuable supplies.
+ MISS: Your gambit fails catastrophically. Your army is routed and you are exposed - take Harm 3 as an enemy force closes in.
+
+3) Scourge of the Land (Exploration +STR)
+When you lay waste to a village, stronghold, or territory to break resistance, roll+STR.
+ WIN: The destruction is total. You gain loot, resources, and a Clue about what lies deeper in the region. No survivors remain to rally.
+ HIT: Partial but brutal destruction. Survivors spark a rebellion - choose: they strike at your supply lines, or seek aid from a neighbouring power.
+ MISS: The land itself rises against you. A vengeful spirit or monstrous guardian emerges from the ruins - take Harm 2 and it pursues you.
+
+4) Slavemaster's Whip (Social +WIS)
+When you break the will of a captive to force their obedience, roll+WIS.
+ WIN: The captive submits completely, revealing a secret as they yield. You gain a loyal servant or valuable asset.
+ HIT: The captive yields but their broken spirit turns dangerous - choose: they poison your food supply, or spread false intelligence to your scouts.
+ MISS: The captive resists and inspires others nearby to rise against you. Take Harm 1 from the struggle as an enemy gains confidence.
+
+5) Crown of Skulls (Narrative)
+When you claim a throne, title, or domain through force rather than right, choose one price immediately: your enemies never stop plotting; the former ruler haunts your dreams and decisions; or you must execute a respected figure publicly to cement your rule. Your claim is recognised by those who fear you.
+
+6) Echoes of the Conqueror (Magic +CON)
+When you call upon the spirits of fallen warlords for guidance in crisis, roll+CON.
+ WIN: They grant a clear vision or boon - gain two Clues about your situation and one enemy is shaken by their presence.
+ HIT: Their guidance is cryptic and demanding. Gain one Clue but choose a sacrifice: your voice for an hour, blood from each finger, or a treasured memory.
+ MISS: The spirits curse you with bad luck - take Harm 1 and they haunt your dreams tonight, revealing a truth about yourself you wish to forget.
+

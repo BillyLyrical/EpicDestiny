@@ -1,0 +1,41 @@
+[I] Oscar Wilde | Heart: 2
+Signature: Looks(Eccentric) Background(Elite) Drive(Ambition) Weapon(None) Armour(Light) Mobility(Foot) Kit(Influence)
+
+The Oscar Wilde playbook is for characters who wield wit as both weapon and shield, treating every social encounter as a stage for their brilliance. Cultured, snarky, and unapologetically outrageous, they understand that fashion is what one wears oneself while unfashionable is what others wear. They navigate life through calculated sincerity, dramatic performance, and the maintenance of a flawless facade - even as the world decays around them. Their greatest triumphs risk exposing the artifice beneath, and their wit, while devastating, often reveals more about themselves than their targets.
+
+1) Wilde Wit (Social +CHA)
+When you deliver a cutting remark or biting satire at someone, roll+CHA.
+ WIN: Your wit is devastating; your target is left speechless and reveals something true about themselves in their flustered response.
+ HIT: Your wit lands but choose one: it alienates an important bystander, draws unwanted attention from authority, or your target retaliates with a sharp retort of their own.
+ MISS: Your wit backfires; your target laughs at you instead, and someone nearby seizes the moment to undermine you.
+
+2) Fashion Forward (Social)
+When you use your impeccable style to make an impression, choose one:
+- You gain immediate access to an exclusive gathering or private room.
+- Your outfit distracts a pursuer long enough for you to slip away.
+- You trade a fashionable accessory for a Clue about someone's hidden life.
+
+3) Sincerity is Fatal (Social +CHA)
+When you use calculated sincerity to disarm or manipulate someone, roll+CHA.
+ WIN: Your sincerity disarms them completely; they trust you and share a secret they would never reveal otherwise.
+ HIT: It works but choose one: you reveal too much of yourself in the process, someone notices the artifice behind your words, or your sincerity alienates another observer who values plain truth.
+ MISS: They see through it entirely and feel betrayed by your manipulation; they turn on you or walk away in cold fury.
+
+4) The Importance of Being Earnest (Social +WIS)
+When you navigate a complex social situation with charm and wit, roll+WIS.
+ WIN: Your charm is irresistible; you gain influence over the group and secure a lasting favour owed to you.
+ HIT: Your charm helps but choose one: you make a promise or concession you will regret later, draw suspicion from a shrewd observer, or alienate someone important with an offhand remark.
+ MISS: Your charm backfires; you offend the wrong person and find yourself isolated or in immediate danger within the group.
+
+5) Life Imitates Art (Performance +INT)
+When you turn a situation into a dramatic performance to shape how others perceive it, roll+INT.
+ WIN: Your performance is captivating; everyone present is enthralled and accepts your version of events as truth.
+ HIT: Your performance helps but choose one: it draws unwanted attention from outside observers, alienates someone who values plain truth over artistry, or you must sustain the act at physical cost (Harm 1).
+ MISS: Your drama is seen as frivolous or out of touch; your performance undermines the serious moment and exposes you as insincere.
+
+6) The Picture of Dorian Gray (Thematic +DEX)
+When you maintain your flawless appearance through wit, charm, or style while circumstances decay around you, roll+DEX.
+ WIN: You appear unchanged and vibrant; others age or wear down but you remain perfect in their eyes.
+ HIT: Your facade holds but choose one: a single detail betrays you (a tremor, a moment of weariness), you must maintain it at physical cost (Harm 1), or one perceptive observer begins to suspect the artifice.
+ MISS: The facade cracks visibly; for an instant everyone sees your true age, weariness, or corruption, and they react with shock or revulsion.
+

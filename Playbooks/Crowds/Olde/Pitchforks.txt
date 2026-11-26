@@ -1,39 +1,39 @@
-[I] Pitchforks | Heart: 1 | Size/Cohesion: Swelling Mob / Fractious Fury
+[II] Crowds / Pitchforks | Heart: 2 | Size: 3 | Morale: 3
+Population: ~80 flour-dusted peasants with pitchforks, torches, and scythes gathered in a town square
 Signature: Looks(Ragged) Background(Rural) Drive(Rebellion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
 
-A surging, volatile mob of commoners and farmhands driven by bitter grievance, improvised tools, and sheer numbers against local authority. Because they rely on raw mass, folk grit, and sudden fury rather than discipline or armour, narrow bottlenecks, cavalry charges, and shifting tempers quickly turn their momentum into trouble.
+An enraged mob of oppressed peasants who rise up with improvised farm tools, raw numbers, and collective fury to challenge the feudal order. Their named leads include The Rabble Rouser (who wants blood), The Elder (who seeks justice through law), and The Young Hothead (who dreams of burning everything). Internal fault line: whether to loot for themselves or share supplies with starving neighbours. Logistics: they fill streets but choke at narrow gates; their noise announces them miles away, yet their lack of armour makes them vulnerable to cavalry charges.
 
-1) Torches and Pitchforks (Combat +STR)
-When you surge forward brandishing farm tools, flails, and burning torches against foes, roll+STR.
- WIN: Your wild charge overwhelms them; inflict Harm 2 and set something ablaze or drive foes back.
- HIT: You strike hard, but choose 1: suffer Harm 1 from a counter-blow, or your Size thins.
- MISS: Your surge turns reckless; your Cohesion drops to Fractious and you suffer Harm 1.
+1) Torches And Pitchforks (COMBAT +STR)
+When your lead names a target the whole Crowd can see, roll+STR.
+ WIN: Deal Harm 2 to the target; choose two: set something ablaze, terrify them into fleeing, make a deafening din that draws nearby guards, or avoid incoming harm.
+ HIT: Deal Harm 1 and choose one option above.
+ MISS: Your attack misses or causes friendly casualties; take Harm 1 and the target presses its advantage against you.
 
-2) Improvised Barricade (Crafting +INT)
-When you haul timber, carts, and scrap to throw up hasty cover or block a lane, roll+INT.
- WIN: Your makeshift barrier holds; gain a Clue about the approach and create a solid defensive position.
- HIT: The barrier stands, but choose 1: your Size thins from hard labour, or the barricade buckles under pressure.
- MISS: The wreckage collapses on you; your Cohesion drops to Fractious and you suffer Harm 1.
+2) Mob Mentality (RISK +WIS)
+When you follow the overwhelming momentum of the crowd or its charismatic leader, roll+WIS.
+ WIN: You surge forward as one; step Morale up by 1 and gain a clear opening against your foe.
+ HIT: You follow the mob, but choose one: step Morale down by 1 as panic spreads, destroy something that angers bystanders, or expose yourselves to a hidden threat.
+ MISS: You commit a disastrous blunder; take Harm 2, step Morale down by 1, and the mob scatters in confusion.
 
-3) Folk Reckoning (Exploration +WIS)
-When you read local weather, back lanes, or village lore to find a hidden route or danger, roll+WIS.
- WIN: You spot the real angle; gain a Clue about the area and open a safer path.
- HIT: You find a way, but choose 1: your Size thins along rough ground, or you miss a hidden hazard.
- MISS: Bad lore leads you into trouble; your Cohesion drops to Fractious and foes catch you off guard.
+3) Peasant Wisdom (EXPLORATION +INT)
+When you rely on folk wisdom, local lore, or weather-signs to address a dilemma, roll+INT.
+ WIN: You discern the ideal solution; gain a Clue about the best course of action and step Morale up by 1.
+ HIT: You know what to do, but choose one: the knowledge is outdated, it is incomplete, or acting on it causes controversy that steps Morale down by 1.
+ MISS: Your folk wisdom is completely wrong; a hidden threat emerges and strikes you for Harm 1 from your misjudgement.
 
-4) Mob Surge (Risk +CON)
-When you push a crowded mass through tight streets, gates, or rough ground to reach an objective, roll+CON.
- WIN: You press through the crush; reach the target cleanly and force defenders to yield space.
- HIT: You force a path, but choose 1: suffer Harm 1 from the crush, or your Size thins.
- MISS: The crowd jams or panics; your Cohesion drops to Fractious and you suffer Harm 2.
+4) Peasant Craft (CRAFTING +DEX)
+When you craft or improvise siege gear, barricades, or weapons out of scraps under pressure, roll+DEX.
+ WIN: You construct what you intended and it functions reliably; gain a firm foothold against your foe that they must overcome before advancing.
+ HIT: You build the item, but choose one: it has a structural flaw, it exhausts workers and steps Size down by 1, or it breaks after one use.
+ MISS: You create something useless or dangerous; it collapses or explodes, causing Harm 1 to nearby mob members and stepping Morale down by 1.
 
-5) Bawdy Rally (Social +CHA)
-When you shout coarse jokes, work chants, or shared grievances to stir the crowd's spirit, roll+CHA.
- WIN: Your voice catches fire; your Cohesion rises to Steady Fury and the mob presses forward.
- HIT: They roar with you, but choose 1: your Size swells with unruly stragglers, or nearby authorities take notice.
- MISS: Your words fall flat or spark rows; your Cohesion drops to Fractious and you suffer Harm 1.
+5) Riot And Loot (THEMATIC +CHA)
+When you act as a rioting mob to protest, plunder supplies, or revolt against local lords, roll+CHA.
+ WIN: You succeed cleanly; choose two: avoid harm, seize supplies that step Morale up by 1, frighten a local figure into submission, or open a path for an ally.
+ HIT: You succeed, but choose one option from the list above.
+ MISS: The uprising fails; step Morale down by 2 and suffer Harm 2 as your revolt is crushed for now.
 
-6) Plunder and Torch (Thematic)
-When you ransack stores, smash tax ledgers, or put a hated symbol to the flame, take a Clue about what is hidden there and force nearby guards or officials to react, though your Size swells with stragglers and your Cohesion turns Fractious.
-
+6) Burn The Manor (NARRATIVE)
+When you have rallied at least Size 3 of your Crowd and your lead publicly names a seat of feudal authority to destroy, you may burn it down. The structure is reduced to ash; step Morale up by 1 as all local peasants gain hope. Choose one consequence: the fire spreads to nearby homes (Harm 2 to bystanders), the lord escapes but dispatches heavy military response within days, or your Crowd suffers Harm 2 from defensive fire during the burning.
 

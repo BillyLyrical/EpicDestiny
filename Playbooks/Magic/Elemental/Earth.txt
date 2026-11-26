@@ -1,0 +1,86 @@
+# The Earth Grimoire
+
+This spellbook is bound in cured hide and filled with pages of pressed clay tablets, each inscribed with sigils that hum when the wind blows through them. Its magic draws on the slow, patient intelligence buried beneath all living things - the stone remembers what flesh forgets. Casters who study it learn to speak to the ground itself, to ask it for shelter or strike, and in return they must offer their own weight, their own stillness. The tradition holds that earth magic is not cast but bargained: you do not command the rock, you persuade it to move as one would coax a sleeping giant from its slumber. Those who wield these spells are often found near quarries, mountain passes, or ancient ruins where the old stone still dreams.
+
+## Cantrips
+- Shape a pebble into a smooth, perfect sphere in your palm.
+- Cause a crack in the floor to widen just enough to drop a coin through.
+- Make dust settle instantly across an open book or map.
+- Warm your hands by drawing residual heat from nearby stone.
+- Leave a faint footprint in dry earth that points the way you walked.
+- Tap a wall and hear, for one moment, the heartbeat of the building.
+
+## Spells
+
+1) Stone Shaping (I, Primal/Elemental [Earth], WIS)
+When you place your hands upon a mass of unworked stone or clay within arm's reach and will it to change form:
+ WIN: You sculpt the material into a simple shape - a key, a crude tool, a fist-sized projectile, a handhold on a cliff. The change is permanent. You may also seal a small crack or smooth a rough surface.
+ HIT: The shaping works, but choose 1: it takes longer than expected (the GM will add a cost), the result is brittle and easily broken, or the stone emits a grinding noise that alerts nearby creatures.
+ MISS: The stone resists, cracking violently and sending sharp shards flying. Everyone nearby must Defy Danger or take 1 Harm from flying debris. Mark XP.
+
+2) Earthen Grasp (I, Primal/Elemental [Earth], WIS)
+When you gesture at a patch of earth or stone within 30 feet, causing a hand of rock to erupt and grab a target:
+ WIN: The hand seizes the target, holding them in place. They cannot move until they break free (requires a +STR roll against your spell's hold). You can also use the hand to crush, grapple, or drag.
+ HIT: The hand grabs the target, but choose 1: the grip is weak (they can break free with moderate effort), the hand is visible and obvious, or it crumbles after a single exchange.
+ MISS: The hand erupts under your feet instead, tripping you. You are prone and take 1 Harm. Mark XP.
+
+3) Tremor Sense (I, Primal/Elemental [Earth], WIS)
+When you press your ear to the ground or bare feet to stone, feeling the vibrations of the earth:
+ WIN: You gain a clear mental map of all creatures and structures within 60 feet that are touching the ground - including their size, direction, and approximate number. You can also detect hidden tunnels or shifting earth.
+ HIT: You sense the vibrations, but choose 1: the information is fuzzy (you get general direction but not exact positions), you are momentarily disoriented (-1 ongoing until you steady yourself), or you only sense moving creatures, not stationary ones.
+ MISS: You misinterpret the vibrations - you think you sense a threat when there is none, or you miss a real threat entirely. The GM will feed you false information. Mark XP.
+
+4) Launch Boulder (I, Primal/Elemental [Earth], STR)
+When you tear a chunk of stone from the ground and hurl it at a single target within line of sight:
+ WIN: The boulder strikes for 3 Harm and knocks the target prone. It also creates difficult terrain where it lands, or smashes through a nearby barrier.
+ HIT: The boulder hits for 2 Harm, but choose 1: the boulder is smaller than intended (reduces damage to 1), your aim is off (roll to see what else it hits), or the effort strains you (take 1 Harm from the recoil).
+ MISS: The boulder crumbles to dust mid-flight, leaving you covered in grit. You are momentarily blinded (-1 to next roll). Mark XP.
+
+5) Stone Armor (I, Primal/Elemental [Earth], CON)
+When you coat yourself or an ally within reach in a layer of flexible, rocky hide:
+ WIN: The recipient gains 2 Armor against physical attacks for the scene. The armor does not hinder movement, but makes them noticeably heavier and louder.
+ HIT: The armor forms, but choose 1: it only covers half the body (provides Armor 1), it slows movement (-1 to agility-related rolls), or it crumbles after absorbing one heavy blow.
+ MISS: The stone hardens too much - the target is encased in an immobile shell. They cannot move until they break free (takes a scene of chipping away or a companion's help). Mark XP.
+
+6) Transmute Rock to Mud (I, Primal/Elemental [Earth], WIS)
+When you gesture at a section of stone or earth within 10 feet and turn it into thick, sucking mud:
+ WIN: The area becomes deep, viscous mud. Creatures within must Defy Danger or become stuck (immobilized). The mud also slows movement and can bury small objects. The effect lasts for the scene.
+ HIT: The transmutation works, but choose 1: the mud is shallow (only difficult terrain, not immobilizing), it is limited to a smaller area, or you accidentally turn a structural support into mud, causing collapse.
+ MISS: The spell backfires - the stone becomes solid and impossibly smooth, making it slippery. Everyone in the area must Defy Danger or fall prone. Mark XP.
+
+7) Earth Glide (II, Primal/Elemental [Earth], WIS)
+When you meld your body into unworked earth or stone, moving through it like a fish through water across a battlefield:
+ WIN: You can move through solid earth, rock, or dirt at your normal walking speed for the scene. You can surface at will and reappear behind enemy lines or beneath fortifications. You cannot breathe while submerged, but the earth provides a small pocket of air for several minutes.
+ HIT: You can glide, but choose 1: you move at half speed, you cannot see while submerged (must rely on sense of touch), or you leave a visible trail of disturbed earth behind you.
+ MISS: You become partially merged - your legs sink into the ground up to the knees, trapping you in plain sight. You cannot move until you free yourself (requires a +STR roll). Mark XP.
+
+8) Stone Tell (II, Primal/Elemental [Earth], WIS)
+When you place your hand upon a stone surface and ask it a question about events that have unfolded across the field of conflict:
+ WIN: The stone answers truthfully in a low, rumbling voice. It knows everything that has happened within its vicinity (or that touched it) since it was formed. It can reveal hidden passages, past troop movements, or the location of nearby creatures and supplies.
+ HIT: The stone answers, but choose 1: it speaks in riddles, it only answers one question, or its memory is fuzzy (only gives vague impressions).
+ MISS: The stone is offended by your query and goes silent. Worse, it may alert other earth elements of your presence. Mark XP.
+
+9) Wall of Stone (II, Primal/Elemental [Earth], WIS)
+When you slam your palms on the ground and cause a solid stone wall to rise from the earth across the battlefield:
+ WIN: You create a stone wall up to 20 feet long, 10 feet high, and 3 feet thick. It provides full cover, blocks passage of troops or cavalry, and can bear heavy weight. It lasts until destroyed or dispelled.
+ HIT: The wall rises, but choose 1: it's thinner (2 feet thick, easily breached), it's shorter (only 5 feet high), or it appears in the wrong place (roll to see where).
+ MISS: The wall erupts violently, throwing debris everywhere. Everyone nearby takes 1 Harm from flying rock, and the wall is a jagged, unstable mess that provides only partial cover. Mark XP.
+
+10) Move Earth (II, Primal/Elemental [Earth], WIS)
+When you extend your arms and command the very ground to shift, carve, or reshape on a large scale across the field of battle:
+ WIN: You reshape up to a 50-foot cube of earth or stone - raising ramparts, digging trenches, creating pits for cavalry, or smoothing terrain for your forces. The change is permanent and can alter the battlefield decisively.
+ HIT: The earth moves, but choose 1: it takes longer than expected (the GM will add a complication), the shift is unstable (collapses after a few minutes), or you drain yourself significantly (take -1 ongoing until you rest).
+ MISS: The earth buckles wildly, creating fissures and tremors that cause everyone in the area to Defy Danger or fall into a crack. You are also thrown off balance. Mark XP.
+
+11) Earthquake (III, Primal/Elemental [Earth], WIS)
+When you stomp the ground and channel tectonic fury, unleashing a localized earthquake that shakes an entire domain:
+ WIN: The ground shakes violently in a 100-foot radius. Buildings take damage, creatures fall prone, and the terrain becomes difficult for all combatants. Structures may collapse (the GM will decide). The tremor lasts for several seconds but reshapes the strategic landscape of the engagement.
+ HIT: The quake hits, but choose 1: the area is smaller (50-foot radius), the tremor is brief (only knocks targets off balance, not prone), or you lose control - the quake also affects allies and yourself equally.
+ MISS: The ground rumbles harmlessly - but everyone thinks an earthquake is coming. Panic ensues among troops and civilians alike, and your authority is questioned. Mark XP.
+
+12) Summon Earth Elemental (III, Primal/Elemental [Earth], WIS)
+When you draw a circle in the dust, place a precious stone at its center, and call upon the primordial spirit of the earth to serve as guardian of your domain:
+ WIN: A Greater Earth Elemental rises from the ground - a towering, sentient being of rock and fury. It obeys your commands for the scene, fights with 4 Harm attacks, can reshape terrain at will, and is immune to physical damage from non-magical weapons. It remains until dismissed or banished, serving as an unshakeable bulwark for your stronghold.
+ HIT: The elemental appears, but choose 1: it is bound to a specific task and will not deviate, it is smaller (Lesser Elemental, 3 Harm), or it resents your summons and will twist your orders to cause unintended harm.
+ MISS: The elemental erupts, but it is free-willed and hostile. It attacks the nearest creature (possibly you) with relentless fury. You must Defy Danger to survive, or it will turn your domain into a battlefield of its own making. Mark XP.
+

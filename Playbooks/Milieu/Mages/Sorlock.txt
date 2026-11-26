@@ -1,0 +1,47 @@
+[II] Sorlock | Heart: 2
+Caster: Level II: Divine (Holy, Restoration), Eldritch (Curse, Pact)
+Signature: Looks(Striking) Background(Academic) Drive(Ambition) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Sorlock is a half-elf arcane artist who has fused the grace of divine inspiration with the shadowy power of an eldritch pact, creating something neither church nor coven quite understands. They treat spellcasting as both sacred ritual and destructive performance art, channeling their dual heritage into rapid-fire volleys of incendiary eldritch bolts that they call "my symphony." Grandiose in self-conception yet delightfully unstable in practice, the Sorlock believes they are bridging cosmic forces while everyone around them watches things catch fire. Their magic is brilliant, excessive, and never quite under control - a testament to ambition exceeding vessel.
+
+Cantrips:
+- Eldritch Bolt: Fire a single bolt of arcane energy at a target within line of sight.
+- Hexlight: Create a small floating light that follows your commands for an hour.
+- Minor Illusion: Produce a harmless sound or image no larger than a chair.
+- Prestidigitation: Perform simple tricks like cleaning, warming, or flavouring objects.
+- Mage Hand: Move or manipulate a small object at a distance with an invisible force.
+- Dancing Lights: Create up to four torch-sized lights that move as you direct them.
+
+1) Eldritch Barrage (COMBAT +CHA)
+When you unleash your signature rapid-fire volley of eldritch bolts, treating combat like a concert performance, roll+CHA.
+ WIN: Your barrage tears through foes with artistic precision; deal Harm 3 to each target in the line and ignite the battlefield with arcane flames that dance rather than merely burn.
+ HIT: You hit hard but lose compositional control; deal Harm 2 to your targets and Harm 1 to yourself or an ally caught in the crossfire of your enthusiasm.
+ MISS: The bolts go wild like a botched rehearsal; deal Harm 2 to everyone nearby including yourself, and something valuable catches fire beyond your ability to save.
+
+2) Hexblade's Curse (MAGIC +WIS)
+When you mark a foe with your pact-blessed curse before engaging them in combat, roll+WIS.
+ WIN: The curse binds completely; your next attack against them deals Harm 3 and they cannot retreat or hide from you this scene as eldritch threads tether them to you.
+ HIT: The curse takes hold but at a cost; your next attack deals Harm 2, but the cursed foe can sense your location even when hidden, knowing exactly where their tormentor stands.
+ MISS: The curse rebounds partially into you; deal no bonus damage and take Harm 1 as eldritch energy flows backward, leaving you momentarily marked with dark sigils.
+
+3) Divine Resilience (RECOVERY - conditional)
+When you are reduced to Heart 0 or below, your divine soul flares once per session against the void that gnaws at you. You rise with Heart 2, but the effort leaves you spiritually drained: choose one - you cannot use any other Sorlock moves this scene as your energies wane, or an enemy of the GM's choice gains a Clue about the true nature of your pact and its vulnerabilities.
+
+4) Elven Accuracy (COMBAT +DEX)
+When you take careful aim at a single target with your eldritch bolts, slowing time to find the perfect moment, roll+DEX.
+ WIN: Your shot is flawless; deal Harm 3 to that target and they must drop what they hold or stagger back one space as the bolt finds its mark with impossible precision.
+ HIT: You hit true but slowly; deal Harm 2, but everyone else gets a chance to act before you can fire again as your concentration held too long.
+ MISS: Your concentration shatters; the bolt misses entirely and your hands shake for the rest of the scene, preventing any further careful aiming attempts.
+
+5) Sorcerous Surge (MAGIC +INT)
+When you push beyond normal limits by combining divine and eldritch energies into one unstable spell, roll+INT.
+ WIN: The fusion is stable and spectacular; describe the enhanced effect in grand terms and it happens exactly as intended with no backlash or cost to your body.
+ HIT: It works but strains your mortal frame; achieve the enhanced effect but take Harm 1 and something about you visibly changes (hair colour, eye glow, voice) until the scene ends.
+ MISS: The energies clash violently within you; the spell fails and explodes outward, dealing Harm 2 to everyone within earshot including yourself as both forces reject each other.
+
+6) Pact Negotiation (SOCIAL - choice/trade-off)
+When you need power beyond your own abilities, call on your Hexblade patron in a moment of private communion. Choose one:
+- Ask for a weapon of their choosing; it appears in your hand but you must return it by scene's end or lose something precious to you.
+- Request temporary invulnerability; you cannot be harmed this scene but you also cannot act offensively, standing as a monument rather than a participant.
+- Demand knowledge of an enemy's weakness; the patron reveals one Clue but marks you, making you visible to other supernatural entities nearby who take notice.
+

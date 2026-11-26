@@ -1,0 +1,50 @@
+[II] Dreamweaver | Heart: 2
+Caster: Level I: Illusion
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(None) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Dreamweaver traffics in the liminal space between waking and sleeping, where logic dissolves and desire takes shape. They enter others' dreams through touch, reshape dreamscapes to their whim, and slip suggestions into minds that surface as "original" thoughts. But mastery over the surreal comes at a price: phantasms flicker under scrutiny, nightmares sometimes turn inward, and the more they blur the boundary between worlds, the harder it becomes for them to tell which is real. They are grand architects of illusion who must still physically touch their mark - potent yet peculiarly limited, weaving wonders that crumble like morning mist.
+
+Cantrips (learn 1 per level):
+- Lullaby: Put one creature to sleep with a hummed tune.
+- False Face: Alter your appearance slightly for an hour.
+- Whisper in Ear: Send a brief telepathic message while touching someone.
+- Dream Snippet: Recall one detail from someone's recent dream.
+- Waking Jolt: Snap one sleeping person awake abruptly.
+- Veil of Mist: Create a thin fog that obscures vision for a moment.
+
+1) Enter the Dream (Risk +INT)
+When you touch a sleeping person to enter their dream, roll+INT.
+ WIN: You slip into their dreamscape unseen, appearing as whatever you choose.
+ HIT: You enter, but the dreamer senses an intruder or the landscape is unstable - pick one.
+ MISS: The dream pulls you in too deep; you must face a manifestation of your own fear before you can act.
+
+2) Shape the Dreamscape (Magic +CHA)
+When you reshape reality within a dream to suit your purpose, roll+CHA.
+ WIN: The dreamscape bends perfectly to your will; describe what changes and it happens.
+ HIT: It changes as you want, but one detail is wrong - colours are off, sounds echo strangely, or someone notices the change. Pick one.
+ MISS: The dream rebels against your control; a feature of the landscape turns hostile toward you and takes an action.
+
+3) Plant a Suggestion (Social +WIS)
+When you use a dream to implant an idea in someone's waking mind, roll+WIS.
+ WIN: They act on your suggestion naturally, as if it were their own thought.
+ HIT: They follow the suggestion but feel uneasy about it; they may question why they're doing this later.
+ MISS: The suggestion warps; instead of what you intended, they become fixated on an unrelated obsession that troubles them.
+
+4) Weave Nightmare (Combat +INT)
+When you craft a nightmare to terrify and weaken someone in their sleep, roll+INT.
+ WIN: They wake shaken and pale; they take Harm 1 from psychic dread and are wary of you.
+ HIT: The nightmare works but bleeds into the waking world - shadows seem deeper, sounds more ominous, for everyone nearby.
+ MISS: Your own fears seep into the nightmare; you must confront them before you can leave the dream.
+
+5) Dreamwalk Escape (Exploration +DEX)
+When you flee through the shifting landscape of a dream, roll+DEX.
+ WIN: You slip between the folds of reality and emerge safe; your pursuers lose track of you entirely.
+ HIT: You escape but arrive somewhere unexpected within the dream - describe where and what you find there.
+ MISS: The path behind you collapses; you're cut off from how you got here and must find another way out.
+
+6) Phantasmal Projection (Magic +CHA)
+When you weave a phantasm into the waking world to deceive or distract, roll+CHA.
+ WIN: Your illusion is flawless; it persists until you dismiss it or someone actively tries to disbelieve it.
+ HIT: The phantasm works but flickers at the edges; those who look closely may sense something is wrong.
+ MISS: The phantasm takes on a life of its own, acting in ways that embarrass or inconvenience you before fading.
+

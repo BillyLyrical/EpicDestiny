@@ -1,0 +1,50 @@
+[II] Primalist Shaman | Heart: 3
+Caster: Level II Caster: Primal (Elemental, Fauna)
+Signature: Looks(Eccentric) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Primalist Shaman stands as conduit between the mortal world and ancient primal forces - spirits, elements, beasts, and the living earth itself. Ragged and eccentric, covered in herbs, bones, and strange markings, they channel power far greater than their fragile bodies should withstand. Every ritual risks possession; every transformation threatens to become permanent. They seek balance through connection to powers that are inherently wild and uncontrollable, mediating between humans and entities whose agendas remain mysterious even to the shaman who communes with them.
+
+Cantrips:
+- Kindle a small flame without fuel or match.
+- Cause herbs and leaves to grow rapidly into a poultice.
+- Make bones rattle and speak in whispers.
+- Turn water slightly warm or cold at will.
+- Create the illusion of animal tracks leading away.
+- Bind a wound with living vine that knits flesh together.
+
+1) Spirit Communion (Magic +WIS)
+When you commune with spirits for guidance or aid in a moment of uncertainty, roll+WIS.
+ WIN: The spirits provide clear, useful insight or direct assistance that advances your purpose.
+ HIT: They answer, but their guidance is cryptic or comes with a condition you must accept.
+ MISS: A spirit takes temporary control of your body, acting through you in an unexpected way for the rest of the scene.
+
+2) Primal Channeling (Risk +CON)
+When you channel raw elemental power through your body to affect the world around you, roll+CON.
+ WIN: The elemental force strikes exactly as intended with devastating effect on your target.
+ HIT: Powerful, but it affects a wider area or harms unintended targets including yourself for Harm 1.
+ MISS: Elemental overload - you suffer Harm 2 and the power manifests in an uncontrolled way that creates a new complication.
+
+3) Beast Form (Thematic +DEX)
+When you take on the form of an animal or primal creature to adapt to your situation, roll+DEX.
+ WIN: Complete transformation granting powerful abilities perfectly suited to the task at hand.
+ HIT: Transformation works but is unstable - you must roll again when stressed or it reverts unexpectedly.
+ MISS: Involuntary shapeshifting triggered by strong emotion; you transform into an unsuitable form for the rest of the scene.
+
+4) Ritual of Binding (Crafting +INT)
+When you perform a ritual to bind primal forces into lasting protection or alteration of an area or object, roll+INT.
+ WIN: The binding is complete and strong, lasting until broken by deliberate opposing force.
+ HIT: It works but requires a personal sacrifice - blood, memory, or possession - or has limited duration.
+ MISS: The ritual backfires; the bound force escapes or twists into something unwanted that haunts the area.
+
+5) Nature's Voice (Exploration +WIS)
+When you attune yourself to the natural world to sense hidden truths, track creatures, or communicate with animals and plants, roll+WIS.
+ WIN: Clear perception of what you seek - animals speak plainly, plants reveal secrets, tracks are obvious.
+ HIT: You gain useful information but it comes as cryptic imagery requiring interpretation that may be wrong.
+ MISS: Overwhelmed by the voices of nature - constant whispers, groans, and warnings distract you for the rest of the scene.
+
+6) Spirit Ward (Recovery +CHA)
+When you create a protective ward against malevolent spirits or unnatural forces threatening yourself or others, roll+CHA.
+ WIN: Strong ward that repels what threatens for a significant time without weakening.
+ HIT: Ward works but is fragile - it breaks on the first strong assault or has limited range.
+ MISS: The ward attracts what it was meant to repel, drawing unwanted spiritual attention to your location.
+

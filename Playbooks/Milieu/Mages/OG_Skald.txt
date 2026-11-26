@@ -1,0 +1,50 @@
+[II] OG Skald | Heart: 2
+Caster: Level II: Primal (Flora, Fauna), Illusion (Sonic, Divination)
+Signature: Looks(Eccentric) Background(Rural) Drive(Duty) Weapon(Light) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The OG Skald is a keeper of memory and weaver of fate, wielding song as both weapon and bridge between the mortal world and the Otherworld. Their words carry weight - they can inspire heroes to bold deeds, bind creatures with melody, and summon ancient powers that predate civilisation itself. But the Skald's art is double-edged: every tale told risks twisting into mockery, every spirit called demands payment, and every boundary crossed invites attention from realms where time flows differently and hunger never ends. They stand at the threshold between worlds, singing reality into shape while knowing full well that their own song may one day echo back as something else entirely - a lament they did not compose.
+
+Cantrips:
+- Hum a healing hum that closes minor wounds (Harm 1)
+- Whisper the true name of an object to learn one fact about it
+- Sing a lullaby that calms any creature smaller than yourself
+- Carve a glowing Ogham rune that lights your path briefly
+- Play a melody that makes your voice carry across great distance
+- Chant to make nearby plants grow thick and concealing
+
+1) Sing a Tale of Courage (Social +CHA)
+When you sing or recite a tale to rally an ally facing fear or doubt, roll+CHA.
+ WIN: They act boldly, gaining a clear opening against their foe or obstacle.
+ HIT: They gain courage but become overconfident, exposing themselves to one new threat.
+ MISS: Your words falter; they freeze in dread and you must step into the danger yourself.
+
+2) Read the Ogham Signs (Exploration +INT)
+When you carve sacred symbols to divine the path forward or uncover hidden truth, roll+INT.
+ WIN: You gain a clear vision of what lies ahead and one Clue about it.
+ HIT: The signs reveal something true but cryptic; you get one Clue at the cost of unsettling everyone nearby.
+ MISS: The Ogham shows you a future that terrifies you; you gain no Clue and take Harm 1 from the vision's weight.
+
+3) Weave a Binding Song (Magic +WIS)
+When you sing to calm or charm a hostile creature, roll+WIS.
+ WIN: They are pacified and will not attack while your song continues.
+ HIT: They are calmed but remain wary; if you stop singing they resume their hostility immediately.
+ MISS: Your melody enrages them; they gain momentum against you and the party must deal with heightened aggression.
+
+4) Call the Wild Hunt (Risk +CON)
+When you invoke the spectral riders to pursue your enemies, roll+CON.
+ WIN: The Hunt descends on your foes, driving them back or scattering them in terror.
+ HIT: The Hunt pursues your enemies but also takes notice of you; they flee while a single rider watches you intently.
+ MISS: The Wild Hunt arrives and cannot distinguish friend from foe; everyone present must scatter or face the riders' wrath.
+
+5) Compose a Champion's Ballad (Performance +CHA)
+When you craft a song honouring an ally's great deed, roll+CHA.
+ WIN: Your ballad captures their essence perfectly; they gain lasting renown and one Clue about their own potential.
+ HIT: The tale spreads but twists slightly; they gain renown among some who misunderstand the deed.
+ MISS: Your words curdle into mockery; the ballad becomes a joke that undermines their standing wherever it's sung.
+
+6) Perform the Rite of Passage (Recovery +WIS)
+When you guide an ally through a ritual to overcome a personal trial, roll+WIS.
+ WIN: They emerge transformed and stronger, having shed what burdened them.
+ HIT: The rite works but changes them in an unexpected way; they gain strength but lose something familiar about themselves.
+ MISS: The ritual backfires; the Otherworld's gaze falls on them and they are marked for attention from beyond.
+

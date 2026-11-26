@@ -1,0 +1,42 @@
+[II] Crowds / The Department | Heart: 2 | Size: 3 | Morale: 2
+Population: ~60 retired handlers, archivists, and cutouts scattered across a damp safehouse network
+Signature: Looks(Ragged) Background(Military/Outsider) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A rejected station of sidelined handlers and disgraced field officers operating off the books. The Station Chief demands loyalty through shared spite, while the Lead Analyst hoards secrets for personal leverage. They fear budget liquidation more than death. Logistics are a nightmare; they lack transport and rely on obsolete gear that jams or fails when modern eyes watch. Their behaviour is cynical survival masked as professional duty.
+
+1) Analog Tradecraft (Stealth +INT)
+When you bypass digital surveillance using dead drops, reel-to-reels, or copper wire:
+ WIN: You remain invisible to modern networks; gain a Clue about the target's routine.
+ HIT: The operation stays hidden, but choose 1: spend a Clue to secure the link, it takes double time, or a watcher spots physical movement.
+ MISS: Analog gear fails at a critical second; lose Morale and a high-budget team pins your location.
+
+2) We Know Where The Bodies Are Buried (Social +CHA)
+When you leverage old dirt or buried scandals from forgotten archives against a senior minister:
+ WIN: They back down and grant operational clearance; gain a Clue regarding their weakness.
+ HIT: They grant clearance, but choose 1: they promise to ruin pensions later, spend a Clue burning the lead, or step Morale down dealing with retaliation.
+ MISS: The target proves the file was destroyed years ago; lose Morale and your budget is instantly slashed.
+
+3) Trash-Can Archaeology (Exploration +WIS)
+When you dig through discarded files, rival agency burn-bags, or forgotten cold-war archives:
+ WIN: You uncover a critical unredacted truth the main agency missed; gain a Clue.
+ HIT: You find the lead, but choose 1: spend Size trapped in dusty basements, intelligence is dangerously out of date, or spend a Clue to translate code.
+ MISS: You walk into an active counter-intelligence trap; lose Size and take Harm 2.
+
+4) Cynical Survival (Risk +CON)
+When your unit endures physical hardship, freezing safehouses, or official abandonment without breaking:
+ WIN: Your team hardens resolve; step Morale up and ignore environmental penalties for the scene.
+ HIT: The team pushes through, but choose 1: spend Morale venting bitter resentment, take Harm 1 from exhaustion, or spend Size as a veteran quits.
+ MISS: Hardship breaks unit morale; lose Morale as agents threaten to sell out to the main agency.
+
+5) Out-Guns And Out-Spite (Combat +STR)
+When you engage polished, better-equipped teams using dirty, improvised tactics:
+ WIN: You catch slick operatives off-guard; deal Harm 2 and drive them off.
+ HIT: You win the brawl, but choose 1: spend Size in the violent clash, take Harm 1 from superior firepower, or spend Morale managing injured veterans.
+ MISS: Their high-tech gear overwhelms you; lose Size, step Morale down, and drop your primary objective.
+
+6) The Off-The-Books Favour (Narrative +DEX)
+When you call in a personal favour from a retired spy, criminal contact, or disgraced handler:
+ WIN: Contact provides clean field assets or shelter without questions; step Morale up.
+ HIT: They help, but choose 1: spend a Clue to pay off old debt, they demand a dangerous favour in return, or rival spotters track the meeting.
+ MISS: The contact turns out to be an informant for the main office; lose Morale and your safehouse location is blown.
+

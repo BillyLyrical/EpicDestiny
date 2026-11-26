@@ -1,0 +1,50 @@
+[II] Stoic | Heart: 3
+Caster: Level I: Divine (Blessing)
+Signature: Looks(Unassuming) Background(Academic) Drive(Duty) Weapon(Light) Armour(Standard) Mobility(Foot) Kit(Scholarly)
+
+The Stoic cultivates an inner citadel of reason against the world's chaos. They endure pain without complaint, analyse situations with detached clarity, and project a calm that steadies others in crisis. Their discipline is both strength and cage - they master their emotions so thoroughly that sometimes they cannot tell which feelings are genuine and which have been suppressed into silence.
+
+Cantrips:
+- Still your breath until all nearby noise fades for a moment
+- Focus your gaze until one detail becomes overwhelmingly clear
+- Shut out pain by refusing to acknowledge it, even briefly
+- Stand perfectly balanced, unaffected by wind or tremor
+- Recall any text you have read with perfect fidelity
+- Speak once in a tone that demands immediate silence
+
+1) Dichotomy of Control (Thematic +WIS)
+When overwhelmed by factors beyond your control, focus only on what you can influence. roll+WIS.
+ WIN: You identify exactly what is within your power and act decisively; gain a Clue about the one thing that matters.
+ HIT: You see what is controllable but it is less than you hoped - a small lever in a vast machine.
+ MISS: You fixate on something trivial within your control while the real problem grows unnoticed.
+
+2) Premeditatio Malorum (Risk +CON)
+When rehearsing worst-case scenarios to steel yourself, then facing reality. roll+CON.
+ WIN: Nothing that happens surprises or shakes you; you are prepared for anything and continue unharmed.
+ HIT: You expected worse, so this seems manageable, but your pessimism dampens others' spirits.
+ MISS: Your rehearsal was wrong; the actual outcome is stranger and more unsettling than you imagined - Harm 1.
+
+3) The View from Above (Exploration +INT)
+When stepping back to see a situation from cosmic perspective, as if viewing it from great distance. roll+INT.
+ WIN: Petty conflicts shrink into insignificance; you perceive the larger pattern and gain two Clues about underlying forces at work.
+ HIT: You see the big picture but lose sight of immediate practical details that someone else must handle.
+ MISS: Your detachment becomes absurd; you miss something obvious right in front of you because you are contemplating eternity instead.
+
+4) Amor Fati (Social +CHA)
+When embracing what has happened as necessary and even welcome, rather than resisting it. roll+CHA.
+ WIN: Your acceptance transforms the mood; others begin to see possibility where they saw only loss.
+ HIT: You accept gracefully but your enthusiasm seems forced or ironic to those who know you well.
+ MISS: Your "acceptance" reads as resignation or bitterness; people sense you are not truly at peace with events and grow suspicious.
+
+5) Memento Mori (Combat +DEX)
+When reminding yourself and your opponent of mortality before striking, a blow infused with the knowledge that all things end. roll+DEX.
+ WIN: Your strike carries finality; Harm 3 to the target and they are shaken to their core, hesitating in future encounters.
+ HIT: You land your blow but the reminder unsettles you as much as them - Harm 1 to yourself from the weight of it.
+ MISS: The meditation on death distracts you; you hesitate and take Harm 2 from their counterattack.
+
+6) Inner Citadel (Recovery +WIS)
+When retreating into your inner fortress of reason, building walls against external chaos to restore yourself. roll+WIS.
+ WIN: You emerge renewed, having fortified your mind; all current stress clears and you feel absolute clarity.
+ HIT: The citadel protects you but also isolates you; you are restored but distant from others for the rest of the scene.
+ MISS: Something breaches the walls during your retreat - an intrusive thought or memory that causes Harm 1 of mental strain.
+

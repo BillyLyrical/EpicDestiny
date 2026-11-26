@@ -1,0 +1,41 @@
+[II] Wanderer | Heart: 2
+Signature: Looks(Ragged) Background(Outsider) Drive(Curiosity) Weapon(Light) Armour(None) Mobility(Foot) Kit(Survival)
+
+You are never quite where you should be, always arriving somewhere new while leaving behind the life that might have anchored you. Your travels have made you resourceful and perceptive but also restless; comfort feels like a trap, loyalty like a chain. You carry stories from distant places and a reputation that sometimes precedes you by days - whether deserved or not, you've learned to use it. Somewhere along the road you picked up a companion who chose to follow, and though part of you resents the tether, another part would not know how to walk alone anymore.
+
+1) New Ground (Exploration +WIS)
+When you first step into unfamiliar territory and take time to observe rather than act...
+ WIN: You spot something valuable, hidden, or overlooked that others miss. Gain 1 Clue about the place's secrets.
+ HIT: You discover something useful but also notice a danger or complication lurking nearby.
+ MISS: Your attention is caught by something alarming; you learn of a threat but lose your element of surprise.
+
+2) Road Knowledge (Thematic +INT)
+When you draw on what your travels have taught you to read people, customs, or situations...
+ WIN: You understand the local dynamics and know exactly how to navigate them. Gain 1 Clue about key players or hidden agendas.
+ HIT: You grasp the situation but realise it is more tangled than expected; someone plays a longer game.
+ MISS: Your experience misleads you; this place operates by rules you have not encountered, and you overreach.
+
+3) Solo Work (Risk +DEX)
+When you deliberately cut ties with help and face something alone...
+ WIN: You handle it cleanly without drawing attention or owing anyone anything.
+ HIT: You succeed but take Harm 1 from the strain of doing it yourself.
+ MISS: The isolation costs you; you fail and suffer Harm 2, with no one nearby to assist.
+
+4) Arrive as Savior (Social +CHA)
+When you leverage the reputation that precedes you in new towns...
+ WIN: People welcome you, offer aid freely, and look to you for leadership. You get what you want without asking twice.
+ HIT: They are impressed but also expect something from you; your arrival creates obligations as well as opportunities.
+ MISS: Your reputation does not match reality here; someone calls you out or a local rival challenges your standing.
+
+5) The Story I Tell (Narrative +CON)
+When you reveal or invent details about your past to gain trust...
+ WIN: They believe you completely and open up in return. You learn something they were not sharing with anyone else.
+ HIT: They accept your story but press for more details, binding you to maintain the fiction going forward.
+ MISS: Someone recognises the tale as familiar or false; your cover is punctured and suspicion replaces trust.
+
+6) Shared Burden (Recovery +STR)
+When you lean on your companion's strength during hardship...
+ WIN: They steady you and share the load; both of you recover from Harm 1 without lasting effect.
+ HIT: They help but need something in return - a favour, information, or a promise about where you will go next.
+ MISS: Their support falters at the worst moment; you take Harm 2 and they question whether to keep following you.
+

@@ -1,0 +1,44 @@
+[II] Swamp Druid | Heart: 3
+Caster: Level II: Primal (Flora, Fauna, Weather, Elemental)
+Signature: Looks(Eccentric) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A cold-blooded reptile who has learned to channel the ancient wisdom of wetlands and rivers. You move between worlds - part beast, part sage - drawing on the swamp's patient, rotting intelligence to protect what grows in mud and shadow. Your body remembers scales; your mind remembers spells. Where others see only muck and mosquitoes, you perceive a living network of hunger and renewal that predates civilisation itself.
+
+Cantrips: Summon a cup of clean water from thin air. Make weeds sprout rapidly to trip or entangle. Sense the direction of flowing water within sight. Create a brief fog bank no larger than a room. Command insects to swarm briefly at a target. Still the surface of water so it reflects perfectly.
+
+1) Swamp Sense (Exploration +WIS)
+When you use your attunement to the swamp to track, hide, or navigate, roll+WIS.
+ WIN: You move through like a shadow - gain a Clue about what lies ahead or become completely hidden from pursuers.
+ HIT: Your attunement helps but choose 1: leave traces that can be followed; swamp dangers slow you down; focus on the swamp distracts you from other threats.
+ MISS: The swamp turns against you - take Harm 1 and a new threat emerges from the muck, drawn by your presence.
+
+2) Primal Resilience (Risk +CON)
+When you draw on your primal toughness to endure harm or hardship, roll+CON.
+ WIN: You shrug off the damage - clear 1 Harm and stand firm against further pressure.
+ HIT: You endure but choose 1: exhausted until rest; resilience draws unwanted attention from predators; lose something important in the process.
+ MISS: The harm overwhelms you - take Harm 2 and are left worse off than before, your body failing to recover.
+
+3) Water's Embrace (Magic +INT)
+When you use your understanding of water patterns to aid yourself or allies, roll+INT.
+ WIN: The water obeys - create an advantage, heal Harm 1, or hinder enemies as the fiction demands.
+ HIT: The water helps but choose 1: unstable control causes unintended consequences; effort drains you until rest; manipulation draws unwanted attention from nearby creatures.
+ MISS: The water resists your command - situation worsens and someone nearby takes Harm 1 from the backlash of rushing currents or sudden flooding.
+
+4) Druidic Shapeshifting (Magic +DEX)
+When you transform into a beast through Wild Shape, roll+DEX.
+ WIN: Seamless transformation - gain full benefits of your new form with no drawbacks for as long as needed.
+ HIT: Transformation works but choose 1: shaky control risks unintended animal actions; vulnerable to attacks during the change; form unstable and reverts sooner than expected.
+ MISS: Transformation fails catastrophically - exposed in half-formed state, take Harm 1 and enemies get a free attack on your confused body.
+
+5) Primal Bond (Social +CHA)
+When you call upon swamp or water creatures to aid you, roll+CHA.
+ WIN: The creatures heed your call and assist significantly as the fiction demands - attacking, warning, or carrying messages.
+ HIT: They help but choose 1: their aid is limited or comes with a cost; they attract unwanted attention from larger predators; your bond strains and they may not answer again soon.
+ MISS: The creatures ignore you or turn against you - a new threat emerges that was drawn by your call, now hunting you instead of helping.
+
+6) Nature's Wrath (Combat +WIS)
+When you channel primal forces to unleash a devastating attack on your enemies, roll+WIS.
+ WIN: Your attack is unstoppable - deal Harm 3 and leave enemies reeling, unable to act next round as the land itself convulses around them.
+ HIT: Attack lands but choose 1: effort exhausts you until rest; collateral damage to environment or allies (Harm 1); draws unwanted attention from powerful nearby forces.
+ MISS: Attack backfires - you take Harm 2 and are left vulnerable while the primal energy dissipates uselessly, leaving you open to counterattack.
+

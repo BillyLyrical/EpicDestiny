@@ -1,0 +1,38 @@
+[I] Virtues / Prudence | Heart: 2
+Signature: Looks(Polished, Unassuming) Background(Academic, Trade) Drive(Duty, Survival) Weapon(Light, Improvised) Armour(Light, Standard) Mobility(Foot) Kit(Scholarly, Survival)
+
+A character of Prudence weighs angles, timing, and downstream costs before acting, turning practical foresight into leverage that scales from avoiding tavern ambushes to outmanoeuvring courts, sieges, and shifting alliances. Reading consequences early keeps them a step ahead of traps and bad bargains, yet excessive caution can curdle into scheming control or hesitation, while rashness leaves them exposed when warnings are ignored.
+
+1) Read the Flow (Combat +WIS)
+When you read a close-quarters fight's rhythm to pick a smart angle and dodge a trap, roll+WIS.
+ WIN: You slip into a clean position, strike for Harm 2, and avoid their trap.
+ HIT: You land Harm 1, but give up ground to stay clear of danger.
+ MISS: You misjudge the rhythm; take Harm 2 as you walk into their trap.
+
+2) Measure the Cost (Social +INT)
+When you judge who is bluffing, what a bargain truly costs, or when to hold your tongue, roll+INT.
+ WIN: You spot the catch and force better terms, stay silent cleanly, or take a Clue.
+ HIT: You see the cost, but must pay a sharp price or yield a Clue to keep things moving.
+ MISS: Your read misses the real hook; take Harm 1 as a bad deal bites.
+
+3) Foresight of Signs (Exploration +WIS)
+When you study current signs, habits, or tension to foresee hazards, ambushes, or likely fallout, roll+WIS.
+ WIN: You gain 2 Clues and spot the exact trigger or hidden danger ahead.
+ HIT: You gain 1 Clue, but draw watchful eyes as you linger reading the scene.
+ MISS: A blind spot trips you up; take Harm 1 when an ambush or hazard springs.
+
+4) Calculated Call (Risk +INT)
+When you make a sharp call under pressure with incomplete facts, roll+INT.
+ WIN: Your hunch holds; you seize a clean opening despite the missing facts.
+ HIT: The call works, but take Harm 1 from a snag you could not foresee.
+ MISS: The missing piece costs you dearly; take Harm 2 and get pinned.
+
+5) Lay the Contingency (Narrative)
+When you set up escape routes, fallbacks, or smart conditions before trouble hits a scene, declare what safety valve or exit is ready; you hold a clean fallback, though rivals may spot your prep or force an early trigger.
+
+6) Pivot Cleanly (Recovery +WIS)
+When plans shift or blows land and you adjust without flailing or freezing, roll+WIS.
+ WIN: You shift course cleanly, keep moving, and reduce incoming Harm by 1.
+ HIT: You adapt, but take Harm 1 from stiff strain or over-calculating the pivot.
+ MISS: Hesitation or friction slows you down; take Harm 2 and lose your footing.
+

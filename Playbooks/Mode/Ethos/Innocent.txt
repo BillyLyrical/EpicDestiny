@@ -1,0 +1,41 @@
+[I] Ethos / Innocent | Heart: 1
+Signature: Looks(Unassuming) Background(Rural) Drive(Curiosity) Weapon(None) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Innocent sees the world through eyes untouched by cynicism, finding wonder in simple things and trusting that goodness prevails. This purity makes them vulnerable to deception and harm, yet it also grants them a special kind of wisdom - an intuitive understanding of truth that more experienced folk have lost. They move through danger not with skill or strength but with faith, charm, and the quiet confidence that fortune favours those who keep their hearts open..
+
+1) Pure Heart (Social +CHA)
+When you speak your honest truth or show genuine kindness to someone, roll+CHA.
+ WIN: They are moved; they trust you completely and offer aid or information freely.
+ HIT: They trust you but notice a vulnerability in you that could be exploited later.
+ MISS: Your honesty offends or exposes you; take Harm 1 from their reaction.
+
+2) Childlike Wonder (Exploration +WIS)
+When you approach a new situation with fresh eyes and genuine curiosity, roll+WIS.
+ WIN: You notice something important others miss; gain a Clue about it.
+ HIT: You discover something valuable but also find something dangerous nearby.
+ MISS: Your wonder blinds you to real danger; take Harm 1.
+
+3) Innocent's Luck (Risk +DEX)
+When you trust that fortune favours the pure-hearted in a moment of peril, roll+DEX.
+ WIN: You escape harm entirely and find yourself in a better position than before.
+ HIT: You avoid the worst but still suffer Harm 1 or lose something of value.
+ MISS: Your luck runs out at the worst moment; take Harm 2.
+
+4) Innocent's Charm (Performance +INT)
+When you appeal to someone by seeming harmless and endearing, roll+INT.
+ WIN: They want to help and protect you; they act in your favour willingly.
+ HIT: They help but patronise you or expect something in return later.
+ MISS: They see through your charm and feel manipulated; they turn against you.
+
+5) Innocent's Wisdom (Thematic +CON)
+When you face a hardship with quiet acceptance rather than complaint, roll+CON.
+ WIN: You endure and gain insight into the situation; learn something useful about it.
+ HIT: You endure but the experience changes you - you lose some of your optimism.
+ MISS: The hardship breaks through your composure; take Harm 1 and feel despair.
+
+6) Innocent's Bond (Narrative +WIS)
+When you call on a friend who genuinely cares about you, roll+WIS.
+ WIN: They arrive to help at just the right moment with exactly what you need.
+ HIT: They help but need something from you in return or get themselves into trouble.
+ MISS: They are unavailable or unable to help; your bond is tested and strained.
+

@@ -1,0 +1,40 @@
+[II] Crowds / SWAT Stack | Heart: 3 | Size: 1 | Morale: 4
+Population: 8 operators in one stack; a negotiator, a command post, and an outer cordon of uniformed officers who never enter the room.
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Martial) Armour(Heavy) Mobility(Vehicle) Kit(Technical)
+
+They exist to make a bad night end with everyone still breathing, and they are quietly terrified of being the reason it did not. They have rehearsed it ten thousand times in a range that has never once been somebody's kitchen. The Team Leader wants his eight people back in the van; the Negotiator wants another hour on the phone; the Incident Commander wants it finished before the cameras arrive. Three clocks, one doorway. Only the Team Leader may speak for the stack, and once it is committed it hears nothing but him - not the phone, not the warrant, not the voice behind the door. The armoured van cannot fit down the lane, the kit cannot climb quietly, and every minute they stand still is filmed by someone. A stack that stops on a voice it was not trained to hear would astonish itself.
+
+1) Nobody Contradicts The Plan (EXPLORATION +INT)
+When the team builds the entry plan from drawings, windows, and an informant's word, and no junior operator contradicts the Team Leader, roll+INT.
+ WIN: Take two Clues: who is really inside, and where the plan is wrong. The Team Leader changes the entry to match.
+ HIT: Take one Clue, but the study costs the hour: the commander's deadline arrives, or someone inside notices the watchers and moves.
+ MISS: The plan is wrong and nobody says so: the target left an hour ago. The team commits to an empty flat while the real scene starts elsewhere.
+
+2) Buy Another Minute (SOCIAL +WIS)
+When the stack holds still and lets the negotiator work the phone from the command post, while the commander demands a result, roll+WIS.
+ WIN: Someone walks out with their hands up. The negotiator hands the stack a Clue about who and what is really inside.
+ HIT: Time is bought, but the commander fixes a deadline: the stack goes at that hour whatever the phone says, or step Morale down by 1.
+ MISS: The line goes dead and the commander orders entry now. The stack goes in with no Clues, on someone else's clock.
+
+3) Go Loud (COMBAT +STR)
+When the Team Leader calls it and the whole stack floods the doorway together, shouting over everyone inside, roll+STR.
+ WIN: The room is theirs before anyone inside can move. Everyone is down, hands visible, and nothing is fired.
+ HIT: They take the room, but the shouting drowns everything: choose - a surrender goes unheard and someone takes Harm 2, or the target is already gone.
+ MISS: The doorway jams with bodies and kit: Harm 2 to the first two through, step Morale down by 1, and the building wakes.
+
+4) The Shield Goes First (RISK +CON)
+When the shield operator steps into an opening the rest of the stack needs, and takes what comes so they can pass, roll+CON.
+ WIN: The stack passes through untouched and takes the space beyond. The operator holds the opening until the last of them is past.
+ HIT: Everyone passes, but the operator takes Harm 3, stepped down to Harm 2 by Heavy armour, and the shield is wrecked.
+ MISS: The operator drops in the way: Harm 3 stepped down to Harm 2 by armour. Drag them clear or go round; step Morale down by 1.
+
+5) Somebody Is Filming (SOCIAL +CHA)
+When the team works in view of phones, press, or neighbours at the cordon, and must be seen to be lawful, roll+CHA.
+ WIN: The footage shows discipline. The neighbours back the team's account, the cordon holds, and the commander gets the clean log he wants.
+ HIT: It is ambiguous: choose - a stranger keeps a Clue of the team's mistake, or the crowd grows and the lane is blocked.
+ MISS: The clip is out before the team is back in the van. Step Morale down by 1; the superintendent suspends the operation and names the Team Leader.
+
+6) The Wrong Door (NARRATIVE)
+When the door comes off its hinges on people who have done nothing and the warrant names the wrong flat, the Team Leader chooses what goes in the log.
+- Own it: step Morale up by 1; the operation is stood down.
+- Bury it: step Morale down by 1; a stranger holds the Clue.

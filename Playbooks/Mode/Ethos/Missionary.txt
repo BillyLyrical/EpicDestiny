@@ -1,0 +1,47 @@
+[I] Missionary | Heart: 2
+Caster: Level I: Divine (Blessing, Restoration)
+Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+A zealous Victorian missionary who has traveled to distant lands to spread the Good Word, only to find their faith tested by cultures, sufferings, and truths they never anticipated. They carry a worn Bible, practical clothing, and an earnest conviction that slowly bends toward humility as they encounter the world beyond their parish. Their journey is not one of conquest but of gradual, painful understanding - learning that salvation may come in forms they cannot yet recognise.
+
+Light a candle without flame or wick.
+Make stale bread taste fresh for one meal.
+Cause a small wound to stop bleeding instantly.
+Speak clearly so all within earshot hear you equally.
+Make a single flower bloom out of season.
+Calm an agitated animal with a gentle word.
+
+1) Spread the Good Word (Social +CHA)
+When you preach to those who do not share your faith, roll+CHA.
+ WIN: One converts or pledges to learn more; gain a Clue about their deepest hope.
+ HIT: Choose one - they listen but remain unconvinced, OR gain insight into their beliefs as a Clue, OR earn grudging respect.
+ MISS: Your words offend them; they mock your faith publicly or turn hostile.
+
+2) Faith in Action (Recovery +WIS)
+When you perform charity in the name of your faith, roll+WIS.
+ WIN: Others are inspired to help too; gain a Clue about who has genuine compassion.
+ HIT: Choose one - aid is appreciated but seen as condescending, OR effective but attracts unwanted local attention.
+ MISS: Your charity backfires; you create resentment where there was none before.
+
+3) The Lord's Work (Risk +CON)
+When you face danger or hardship for your mission, roll+CON.
+ WIN: Endure and gain clarity; take Harm 1 but learn the source of danger as a Clue.
+ HIT: Choose one - succeed but shaken and doubting (Harm 2), OR inspire an ally to push forward with you (they take Harm 1).
+ MISS: Hardship breaks your resolve; take Harm 3 and must retreat from this effort.
+
+4) Tested by Suffering (Thematic +CHA)
+When you witness suffering that shakes your beliefs, roll+CHA.
+ WIN: Find strength and speak out; those who hear you must acknowledge what they've seen.
+ HIT: Choose one - find personal strength but cannot help others directly, OR inspire hope in others but carry their weight yourself (Harm 1).
+ MISS: Doubt takes root; you withdraw from your mission, leaving those who needed you without aid.
+
+5) By Any Means Necessary (Risk +WIS)
+When you take extreme measures to further your mission, roll+WIS.
+ WIN: Succeed with minimal unintended consequences; gain a Clue about what this reveals regarding human nature.
+ HIT: Choose one - succeed but offend those who value tradition, OR create an unintended new problem for someone else.
+ MISS: Backfires spectacularly; achieve the opposite and gain a powerful enemy who sees through your righteousness.
+
+6) Humble Servant (Social)
+When you admit your mistakes plainly to those around you, stating what you got wrong and how you intend to make amends...
+You earn their respect and they tell you something true that you needed to hear. Anyone judging you harshly must reconsider their opinion openly.
+

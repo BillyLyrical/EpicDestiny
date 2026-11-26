@@ -1,0 +1,50 @@
+[Tier II] Mage | Heart: 2
+Caster: Level II: Arcane (Evocation, Abjuration, Transmutation)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The mage pursues mastery over arcane forces through relentless experimentation and grand ambition, yet their powerful spellcraft is perpetually undermined by petty failures - falling during rituals, backfiring cantrips, and humiliating defeats in magical duels. They habitually impose magic on mundane situations, create artifacts with unintended properties, and depend on an unreliable familiar for errands. Their dangerous reputation terrifies ordinary folk while inviting rivalry from other mages who seek to prove superiority through combat or social manoeuvring within magical society.
+
+Cantrips:
+- Telekinetically flick a switch or open a door
+- Conjure a small temporary object (coin, key, candle)
+- Create a brief flash of light or puff of smoke
+- Make an object slightly warmer or cooler
+- Produce a short burst of sound or noise
+- Cause minor static electricity to spark
+
+1) Weird Little Cantrips (Magic +INT)
+When you use gratuitous magic to accomplish a mundane task, roll+INT.
+ WIN: It works perfectly; you gain 1 Clue about your surroundings from the magical resonance.
+ HIT: It works but is flawed; choose one: it attracts unwanted attention, it leaves an obvious unnatural trace, or it costs you a small item.
+ MISS: It backfires in a humiliating way; you take Harm 1 and anyone watching sees your magic fail.
+
+2) Magical Duel (Combat +WIS)
+When you engage another mage in magical combat, roll+WIS.
+ WIN: You overcome them; choose one: demand something from them, humiliate them publicly, or force them to reveal a secret.
+ HIT: You match them and earn their respect; choose one: learn a spell technique from them, make an uneasy ally of them, or end the duel in a draw that satisfies both.
+ MISS: They defeat you; they may demand something from you, humiliate you publicly, or expose your weakness to onlookers.
+
+3) Big Ritual Magic (Magic +INT)
+When you perform a ritual to cast a powerful spell with special components and chanting, roll+INT.
+ WIN: The spell works as intended without consuming your valuable component or costing you Harm 1.
+ HIT: Choose one: the spell has its intended effect but costs you Harm 1, it works but consumes your valuable component, or it has an unintended side-effect of your choice.
+ MISS: The ritual fails; choose two: it costs you Harm 1, it causes a dangerous side-effect or opposite effect, it does something humiliating to you, or it makes you fall down.
+
+4) Obnoxious Little Familiar (Social +CHA)
+When you send your familiar on an errand, roll+CHA.
+ WIN: Your familiar actually does it right and returns with success.
+ HIT: Your familiar more or less gets it right; choose one: some aspect doesn't turn out as wanted, it takes longer than expected, or it draws unwanted attention while doing so.
+ MISS: Your familiar screws up the errand badly; you lose whatever item or information you sent for and attract the notice of nearby observers.
+
+5) Wondrous Creations (Crafting +DEX)
+When you create a magic item and unveil your creation for the first time, roll+DEX.
+ WIN: It has exactly the effect you desired with no unintended properties.
+ HIT: It has the desired effect but also an additional unintended magical property that surprises everyone present.
+ MISS: The creation fails catastrophically; it shatters or malfunctions, dealing Harm 1 to anyone nearby including yourself.
+
+6) Magical Awakening (Thematic +WIS)
+When you awaken to your true potential as a mage, roll+WIS.
+ WIN: You gain access to new and powerful spells; choose one: heal Harm 1 to yourself or an ally, remove a debility affecting you, or gain insight that grants 2 Clues about your current situation.
+ HIT: You gain access to new and powerful spells but choose one: you take Harm 1 from the strain, you attract unwanted attention from powerful magical entities, or you lose something valuable to you.
+ MISS: You awaken to something terrible; a harmful magical force manifests around you dealing Harm 2 to everyone nearby including yourself.
+

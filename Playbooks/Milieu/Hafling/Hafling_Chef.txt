@@ -1,0 +1,35 @@
+[I] Hafling / Hobbit Chef | Heart: 2
+Signature: Looks(Unassuming) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+The Hobbit Chef understands that food is power and hospitality is law. Warm and generous on the surface, they blur the line between nourishing someone and consuming them with every meal served. Their kitchen tools are weapons, their larder a trophy case of bones, and their healing comes with a culinary price. To eat with a Hobbit Chef is to accept that every feast might be your last supper - but what a delicious way to go.
+
+1) A Full Belly Fights Better (Risk +CON)
+When you stuff an ally with a hearty meal before battle, roll+CON.
+ WIN: The first Harm they take this fight is reduced by 1 step and they act first.
+ HIT: They gain that protection but move sluggishly until they finish eating.
+ MISS: You over-seasoned it; they spend their first turn retching and take Harm 1.
+
+2) The Last Supper (Thematic +WIS)
+When you cook a meal for a dying creature, roll+WIS.
+ WIN: They depart in peace, leaving behind a useful trinket or revealing one secret to you.
+ HIT: They die content but their last words are cryptic; gain 1 Clue about them.
+ MISS: They linger and keep talking; they won't die until you answer their question.
+
+3) Butter Knife Duelist (Combat)
+When you fight with kitchen tools instead of proper weapons, your rolling pin, cleaver, or frying pan deals Harm 2. Land the killing blow and you may immediately begin preparing a dish from the fallen foe.
+
+4) Just a Taste, For Luck (Social +CHA)
+When you offer a stranger a bite of your food, roll+CHA.
+ WIN: They're charmed or poisoned - you choose which effect takes hold.
+ HIT: They eat it but will want more; they follow you to get seconds.
+ MISS: They spit it out and now distrust all Hobbits within earshot.
+
+5) The Larder of Bones (Crafting)
+You may preserve one body part per kill (teeth, bones, liver). Use it to brew broth healing Harm 1 but making the drinker dream of screams, craft a charm unnerving foes of that species, or toss it to distract something hungrier.
+
+6) This Will Only Hurt a Little (Recovery +INT)
+When you tend to a wound with culinary precision, roll+INT.
+ WIN: The pain is brief, recovery swift, and the scar tasteful; heal Harm 2.
+ HIT: It works but you had to borrow materials; their blood is now part of tonight's stew.
+ MISS: You've mistaken the artery for a very wrong kind of noodle; they take Harm 1 instead of healing.
+

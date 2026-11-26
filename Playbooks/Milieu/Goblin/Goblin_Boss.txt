@@ -1,0 +1,38 @@
+[II] Goblin / Goblin Boss | Heart: 3
+Signature: Looks(Imposing) Background(Underworld) Drive(Ambition) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+The biggest, meanest, smartest of his kind - a goblin who clawed his way to the top through bluster, cunning, and the occasional betrayal. His authority is absolute among his tribe but precarious against the wider world; he compensates with an oversized weapon, crude armour, and a talent for making deals that favour him until they don't. Every command he gives is a gamble on loyalty, every victory a step closer to being overthrown by someone hungrier.
+
+1) Bully's Bluster (Social +CHA)
+When you intimidate a weaker creature into submission with threats, posturing, or violence, roll+CHA.
+ WIN: They cower and obey your commands out of fear.
+ HIT: They comply, but their resentment simmers; they may betray you when you're not looking.
+ MISS: Your bluster backfires; they rally others to defy you openly.
+
+2) Overcompensating Weapon (Combat +STR)
+When you swing your comically oversized weapon at a foe, roll+STR.
+ WIN: You deal Harm 3 and send them flying.
+ HIT: You deal Harm 2 but the weapon's unwieldiness leaves you off-balance or exposed.
+ MISS: The weapon slips from your grasp, becoming a hazard for everyone nearby including yourself.
+
+3) Lead from the Back (Risk +WIS)
+When you send your underlings into danger while staying safely behind, roll+WIS.
+ WIN: Your minions follow orders without question and you avoid harm.
+ HIT: They obey, but their loyalty wavers; they may desert when things get tough.
+ MISS: Your cowardice is exposed and your underlings turn on you in disgust.
+
+4) Scavenger's Hoard (Exploration +DEX)
+When you loot a fallen foe or ransack a treasure trove, roll+DEX.
+ WIN: You find something valuable or useful that your underlings are too scared to steal.
+ HIT: You find something, but it is cursed or attracts unwanted attention.
+ MISS: Your greed triggers a trap or awakens a guardian; take Harm 1 and lose what you found.
+
+5) Boss's Bargain (Social)
+When you strike a deal with someone stronger than yourself, choose one:
+- They give you what you want but learn your deepest secret
+- The terms are fair but you must do something unpleasant for them later
+- You get more than asked for but they will remember this and hold it against you
+
+6) Rally the Rabble (Thematic)
+When your underlings are wavering or about to flee, you can rally them by bellowing insults at their cowardice and promising plunder. They must fight on for one more action before they can retreat, even if it means certain death.
+

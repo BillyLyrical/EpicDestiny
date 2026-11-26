@@ -1,0 +1,41 @@
+[I] Goblin / Dark Goblin | Heart: 1
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Dark Goblin is a knocker from the old tales, a small malevolent presence that haunts mines, cellars, and forgotten places. It does not fight directly but unsets through sound, shadow, and sabotage - tapping on walls to induce dread, mimicking lost voices, corroding tools with its touch. Every prank it plays risks attracting worse attention; the fear it creates can turn back upon itself. This is no lovable trickster but a genuine horror that thrives on making the world feel wrong.
+
+1) Knocker's Curse (Social +CHA)
+When you tap on walls, doors, or objects to unsettle your enemies, roll+CHA.
+ WIN: The sound echoes unnaturally; enemies hesitate, frozen by dread. You gain a Clue about their fear.
+ HIT: They falter, but the tapping draws attention from something worse lurking nearby.
+ MISS: The walls seem to close in on you; take Harm 1 and describe how the architecture betrays you.
+
+2) Shadowstitch Veil (Stealth +DEX)
+When you blend into darkness to become untraceable, roll+DEX.
+ WIN: You vanish completely for a short time, leaving no trace behind.
+ HIT: You escape notice but leave a clue - a dropped tool, faint giggle, or lingering chill.
+ MISS: The shadows cling too tightly; you are trapped in the darkness until someone pulls you free.
+
+3) Rustfang's Bite (Risk +INT)
+When you sabotage a weapon, tool, or armour with your corroding touch, roll+INT.
+ WIN: The item is ruined, becoming useless or dangerous to its owner.
+ HIT: Sabotage works but corrosion spreads uncontrollably, damaging nearby items or structures.
+ MISS: The item resists; its owner becomes aware of you and turns the tables on you.
+
+4) Echoes of the Mine (Magic +WIS)
+When you mimic voices of the dead to lure enemies into danger, roll+WIS.
+ WIN: Your mimicry is flawless; enemies follow the sound into a trap or hazard.
+ HIT: It works but the voices linger, haunting you and your allies afterward.
+ MISS: The voices turn against you, revealing your location or summoning something vengeful.
+
+5) Flickerlight Menace (Social +CHA)
+When you extinguish lights or create eerie flickering shadows to disorient enemies, roll+CHA.
+ WIN: Darkness becomes oppressive; enemies suffer confusion and fear. You gain a Clue about what they see in the dark.
+ HIT: The flickering works but attracts something lurking in the darkness - predator or entity.
+ MISS: The darkness consumes you first; take Harm 1 and describe your blindness.
+
+6) Carrion Prankster's Feast (Risk +DEX)
+When you steal or defile something precious to your enemies, roll+DEX.
+ WIN: Your theft goes unnoticed; you gain the item and sow chaos among your foes.
+ HIT: The prank works but leaves evidence - a mocking note, trail of filth, or lingering stench.
+ MISS: Your enemies catch you in the act and turn their wrath upon you.
+

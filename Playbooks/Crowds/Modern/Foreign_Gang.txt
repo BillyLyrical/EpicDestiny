@@ -1,0 +1,39 @@
+[II] Crowds / Foreign Gang | Heart: 2 | Size: 2 | Morale: 3
+Population: ~30 foreign-born mobsters, enforcers, and bookkeepers across three storefront offices and a warehouse
+Signature: Looks(Exotic) Background(Underworld, Outsider) Drive(Ambition, Revenge) Weapon(Heavy, Exotic) Armour(Light) Mobility(Vehicle) Kit(Subterfuge, Combat)
+
+The Foreign Gang is a network of foreign-born mobsters and enforcers who have transplanted their old-world syndicate onto unfamiliar soil. The Underboss, a cold-eyed veteran from back home, demands absolute loyalty and omerta; his lieutenant craves expansion into every profitable district; the bookkeeper quietly hoards tribute for a rainy day or an escape route. Their fault line runs deep: half the members suspect someone is leaking information to local police or rival crews, and old-country feuds simmer beneath the surface of every meeting. Operating from storefront offices and a warehouse, they move in tailored suits with unfamiliar tattoos and syndicate rings, relying on smuggled weapons and coded ledgers. Their presence confuses authorities but also marks them as targets - they cannot blend in, only intimidate.
+
+1) This Is Our Turf Now (COMBAT +STR)
+When you violently stake a claim on local territory or muscle out a rival crew, roll+STR.
+ WIN: You seize control cleanly. Locals submit and rivals back off; step Size up 1 as new recruits join.
+ HIT: You take ground but choose 1: the cops arrive immediately, or spend Morale down 1 to secure the perimeter.
+ MISS: You overextend. Your forces are scattered or ambushed; step Morale down 1.
+
+2) Nobody Speaks Your Language (STEALTH +INT)
+When you exploit cultural or linguistic barriers to evade suspicion from authorities, roll+INT.
+ WIN: They dismiss you as confused outsiders. You slip away unnoticed.
+ HIT: It works but choose 1: someone takes a closer look later, or a translator is brought in who demands a bribe.
+ MISS: They see right through the act. Police scrutiny increases; step Morale down 1.
+
+3) Not From Around Here (EXPLORATION +WIS)
+When you use unfamiliar foreign tactics or unconventional routes to outmanoeuvre locals, roll+WIS.
+ WIN: Your unorthodox approach gives you the upper hand. You gain a clear tactical opening.
+ HIT: You gain advantage but leave a trace behind or destroy a valuable local asset in the process.
+ MISS: You misjudge local dynamics entirely, walking straight into a trap or police cordon.
+
+4) The Family Way (NARRATIVE +INT)
+When you call in reinforcements or specialized enforcers from back home, roll+INT.
+ WIN: Ruthless, loyal enforcers arrive without issue; step Size up 1.
+ HIT: Enforcers arrive but choose 1: they bring unresolved old-country feuds, or their brutal methods immediately attract police heat.
+ MISS: The contact double-crosses you or sends enforcers who demand leadership of your crowd.
+
+5) Old World Rules (SOCIAL)
+When your lead invokes an old-world syndicate oath or debt before witnesses who recognise the custom, those witnesses must honour it publicly. If any witness refuses or mocks the tradition, step Morale down 1 as the gang's mystique falters.
+
+6) Blood for Blood (RISK +STR)
+When you retaliate with excessive brutality against anyone who slights or attacks the gang, roll+STR.
+ WIN: You send an unmistakable message. No one dares cross you for the rest of the scene; step Morale up 1.
+ HIT: You make a bloody example but choose 1: create a martyr whose family will seek revenge, or leave damning physical evidence.
+ MISS: Your cruelty backfires terribly, uniting local factions against you and causing your own members to question leadership; step Morale down 2.
+

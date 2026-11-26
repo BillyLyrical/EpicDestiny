@@ -1,0 +1,38 @@
+[I] 4 Colour Supers / The Swindler | Heart: 2
+Signature: Looks(Polished) Background(Trade) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge, Influence)
+
+A silver-tongued con artist who ruins lives with fake investments, fraudulent schemes, and long cons. You thrive on chaos but are always one misstep away from disaster. Your greatest weapon is your ability to make the impossible seem inevitable, and your greatest fear is being found out. Every success costs credibility or creates a new obligation; every failure exposes the lie.
+
+1) The Pitch (Social +CHA)
+When you pitch a scheme to a mark or sell them on your story, roll+CHA.
+ WIN: They buy in completely and commit resources or loyalty to your cause.
+ HIT: They're interested but demand proof, collateral, or a test before committing. You gain one Clue about their weakness.
+ MISS: They see through it; they feel cheated or insulted. They take immediate action against you (call authorities, hire muscle).
+
+2) The Long Con (Risk +INT)
+When you lay out the groundwork for an elaborate scheme over time, roll+INT.
+ WIN: The scheme is ready; your mark is positioned perfectly to fall in. You gain two Clues about their habits and vulnerabilities.
+ HIT: It's set, but an unexpected variable enters (a rival grifter, a cautious ally). Choose one: lose a gadget or piece of gear, or the mark becomes suspicious of something specific.
+ MISS: The setup collapses before it begins. Your cover is blown to someone involved in the scheme, who will likely blame you for their wasted time.
+
+3) Smoke and Mirrors (Performance +DEX)
+When you use a trick, gadget (like your loaded dice), or sleight of hand to misdirect attention, roll+DEX.
+ WIN: The deception is flawless; everyone believes what they see or hear. No one questions it.
+ HIT: It works, but you leave a trace (a dropped item, a lingering smell) or someone watches closely, gaining a Clue about your methods.
+ MISS: The trick fails visibly. You're exposed as fiddling with something, and attention turns to you.
+
+4) Forged Reality (Crafting +WIS)
+When you present a forged document, fake credential (like your Babel business card), or counterfeit item as genuine, roll+WIS.
+ WIN: It passes all scrutiny; it's accepted as authentic without question.
+ HIT: It's convincing for now, but it will be discovered within the hour. You gain one Clue about who checks these things and how.
+ MISS: The forgery is spotted immediately. The person holding it feels betrayed or duped by you personally and may demand restitution on the spot.
+
+5) Exit Strategy (Stealth +DEX)
+When you make your getaway from a botched scheme or closing-in pursuers, roll+DEX.
+ WIN: You vanish without a trace; no one knows where you went or how you escaped.
+ HIT: You escape, but you leave something behind (gear, money, an accomplice) or someone spots your face clearly.
+ MISS: They catch up to you. You're cornered and must fight, flee on foot, or surrender. If you fight, expect Harm 2.
+
+6) Judas Clause (Thematic +CHA)
+When a mark signs your contract or agrees to your terms in writing, note it. Later, when you invoke the clause, state what they must do. If it contradicts their nature or immediate survival, roll+CHA: on a 10+, they comply; on a 7-9, they comply but suffer Harm 1 (stress) or lose something valuable to them; on a 6-, they break the clause and take action against you.
+

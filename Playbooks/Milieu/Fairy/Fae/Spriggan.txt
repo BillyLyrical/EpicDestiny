@@ -1,0 +1,41 @@
+[II] Fairy / Spriggan | Heart: 2
+Signature: Looks(Eccentric) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The Carnish Spriggans are ancient guardians of untamed wilds, beings whose forms shift between humanoid grace and writhing tangles of living thorn. Their bark-like skin and vine-cascading hair belie eyes that glow with primal forest energy - the same force they wield to protect, deceive, or curse those who trespass upon their domain. Capricious as the seasons themselves, Spriggans offer gifts that may heal or harm, their generosity always carrying a hidden price.
+
+1) Thorned Veil (Stealth +WIS)
+When you call upon the ancient magic of the Carnish wilds to conceal yourself among brambles and shadows, roll+WIS.
+ WIN: You become one with the undergrowth, invisible to all but those who know your true name.
+ HIT: You hide successfully, but thorns bite at you as the veil forms - take Harm 1.
+ MISS: Your form twists grotesquely; everyone nearby sees you clearly and feels a chill of primal dread.
+
+2) Brambleform (Risk +CON)
+When you shift your body into a tangle of living thorns to face danger, roll+CON.
+ WIN: You become a writhing mass of vines, gaining Superior armour and the ability to grapple with piercing tendrils.
+ HIT: The transformation is incomplete - take Harm 2 as thorns tear at your flesh, but you still gain Light armour.
+ MISS: You become entangled in your own brambles, immobilised until someone cuts you free or you take Harm 3 breaking out.
+
+3) Gift of the Green (Social +CHA)
+When you offer a gift grown from the Carnish wilds to win favour, roll+CHA.
+ WIN: The recipient is enchanted; they grant you a boon or favour and feel genuine gratitude.
+ HIT: The gift works, but carries a hidden curse - the GM tells you what it is when it manifests later.
+ MISS: The gift withers into something grotesque in their hands; they see you as a deceiver and turn hostile.
+
+4) Rooted Resilience (Recovery +STR)
+When you press your feet to the earth and draw strength from below, roll+STR.
+ WIN: You regain up to Harm 3 worth of wounds and feel renewed vitality surge through you.
+ HIT: You heal, but the earth saps your energy - choose one: move at half speed or speak haltingly for the scene.
+ MISS: The earth rebels; roots entangle you and deal Harm 2 as it tries to pull you under forever.
+
+5) Whisper of the Wildwood (Exploration +WIS)
+When you ask the plants and creatures of the Carnish wilds what they know, roll+WIS.
+ WIN: They share their secrets, revealing hidden paths, dangers, or treasures in clear detail.
+ HIT: They answer cryptically - you gain a Clue but must interpret it, and something small becomes hostile.
+ MISS: The wilds turn against you; creatures nearby become hostile and the path ahead grows darker with malice.
+
+6) Curse of the Carnish (Magic +INT)
+When you invoke the ancient curses of your people upon an enemy, roll+INT.
+ WIN: Your target is afflicted - choose one: withering limbs, plague of thorns growing from skin, or voice reduced to whispers.
+ HIT: The curse takes hold but rebounds slightly; you or a nearby ally suffer a minor version at the GM's choice.
+ MISS: The curse spirals out of control, striking an innocent bystander or corrupting the land around you visibly.
+

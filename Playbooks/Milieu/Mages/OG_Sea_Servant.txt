@@ -1,0 +1,50 @@
+[III] OG Sea Servant | Heart: 3
+Caster: Level III: Eldritch (Pact)
+Signature: Looks(Ragged) Background(Outsider) Drive(Devotion) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+You are a servant of It That Lurks In The Depths, bound by pacts to an ancient oceanic horror that views your world as temporary. You channel its power through rituals, invocations, and communion with the drowned. Your patron grants you authority over water, fog, and the creatures that dwell in darkness below the waves - but each gift reshapes you into something less human and more suited to the cold, crushing deep. You are both herald and sacrifice, growing stronger as you grow stranger.
+
+Cantrips:
+- Grasping Tentacle: A spectral limb extends from your hand to strike or restrain.
+- Control Water: Shape water into waves, barriers, or flowing channels.
+- Coldsnap: Freeze moisture in the air into biting ice crystals.
+- Summon Rain: Call a sudden downpour that obscures and drenches.
+- Fog: Fill an area with thick, clinging mist that hides all within it.
+- Mist of Invisibility: Shroud yourself in vapour until you are unseen.
+
+1) Herald's Invocation (Magic +WIS)
+When you speak your patron's name or invoke its power before others, roll+WIS.
+ WIN: The sea itself answers; choose two: waters rise to aid you, deep creatures emerge obedient, air fills with salt and decay that terrifies enemies.
+ HIT: Choose one effect above; your patron notices and expects tribute soon.
+ MISS: Your patron answers but demands immediate sacrifice - Harm 2 to yourself or a nearby creature of your choice.
+
+2) Abyssal Communion (Exploration +WIS)
+When you commune with drowned spirits or creatures of the deep for knowledge, roll+WIS.
+ WIN: They share what they know clearly and completely; gain two Clues.
+ HIT: They reveal one truth but demand a price - Harm 1 to yourself or give up an item.
+ MISS: Something answers that is not what it claims; you gain one Clue but it leads you astray.
+
+3) Grasping Tentacle (Combat +DEX)
+When you summon a spectral tentacle to attack or restrain a foe, roll+DEX.
+ WIN: The tentacle strikes true for Harm 2 and drags the target closer or disarms them.
+ HIT: It grapples them but they may break free with effort; deal Harm 1.
+ MISS: The tentacle lashes out wildly - Harm 1 to you or an ally of your choice.
+
+4) Unleash Twisted Depths (Risk +INT)
+When you transform an area into a nightmarish reflection of the abyss, roll+INT.
+ WIN: Choose two: ground becomes sucking mud, air fills with choking fog, eldritch horrors manifest to attack enemies.
+ HIT: Choose one effect above; the transformation lingers and affects you too - Harm 1.
+ MISS: The twisted depths manifest something that notices you and marks you for later attention.
+
+5) Patron's Gift (Thematic +CON)
+When your patron offers you a physical change to increase your power, roll+CON.
+ WIN: You accept the alteration and gain one permanent benefit from your patron's catalogue; others notice but are not disturbed.
+ HIT: You gain the benefit but suffer Harm 2 as your body rebels; the change is obvious to all who see you.
+ MISS: The transformation takes hold in an unexpected way - you gain a benefit and a drawback of equal weight, both permanent and visible.
+
+6) Summon Servitor of Leviathan (Social +CHA)
+When you call forth a lesser creature of the deep to serve you, roll+CHA.
+ WIN: It obeys your commands perfectly for as long as you require.
+ HIT: It obeys but causes unintended destruction or pursues its own agenda alongside yours.
+ MISS: You summon something, but it considers YOU the servant and expects tribute in return.
+

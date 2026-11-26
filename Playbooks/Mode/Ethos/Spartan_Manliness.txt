@@ -1,0 +1,38 @@
+[Tier II] Iron Legionnaire | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Duty, Ambition) Weapon(Martial) Armour(Heavy) Mobility(Foot) Kit(Combat)
+
+You are a paragon of martial discipline forged in hardship and battle. Your body is a weapon, your mind unbreakable, your spirit tempered by relentless pursuit of honor and glory through combat. You endure pain without complaint, stand firm with allies against any tide, and push through fear to achieve what matters. Yet beneath the stoic exterior lies a desperate need to be remembered - each victory costs something, each act of courage draws greater attention or demands more sacrifice. Your grand pursuit of eternal glory often ends in petty wounds, exhaustion, or being mocked by bards who misunderstand your deeds entirely.
+
+1) Discipline of Steel (Risk +CON)
+When you endure physical hardship or pain without flinching, roll+CON.
+ WIN: You shrug it off; the GM gives you a Clue about its source or weakness.
+ HIT: You endure but take Harm 1 and gain a Clue about what caused it.
+ MISS: Your composure breaks - you whimper aloud and take Harm 2.
+
+2) Shield Wall (Combat +STR)
+When you lock shields with allies to hold the line against an advancing force, roll+STR.
+ WIN: The advance halts; enemies in front take Harm 1 from spear thrusts.
+ HIT: You hold but one ally is exposed - they take Harm 2 unless someone steps up.
+ MISS: The wall buckles; everyone in formation takes Harm 1 and the enemy gains ground.
+
+3) Spartan Resolve (Thematic +WIS)
+When you push through fear or despair to achieve your goal despite knowing the cost, roll+WIS.
+ WIN: You overcome completely; gain a Clue about what truly matters here.
+ HIT: You push through but must make a sacrifice - lose an item, admit a weakness, or take Harm 1.
+ MISS: You freeze momentarily; the nearest enemy takes a free attack against you.
+
+4) Phalanx Formation (Combat +STR)
+When you coordinate a synchronized strike with allies in formation, roll+STR.
+ WIN: The formation strikes as one - all enemies in front take Harm 2 and must retreat or face another volley.
+ HIT: The strike lands but the formation breaks; allies are now scattered.
+ MISS: Coordination fails; one ally stumbles into an enemy's reach (that enemy attacks them).
+
+5) Glory in Battle (Social +CHA)
+When you achieve a decisive victory or remarkable feat before witnesses, roll+CHA.
+ WIN: Allies are inspired and enemies hesitate - they take Harm 1 from shock at your prowess.
+ HIT: Allies cheer but your display draws the attention of a greater threat nearby.
+ MISS: Your boastful display angers someone powerful who now demands to test themselves against you.
+
+6) Echoes of Sparta (Narrative)
+When you perform an act worthy of song - a sacrifice, impossible stand, or moment of perfect martial grace - describe it vividly. The GM tells you how witnesses react and what story begins forming. Choose one: your name is spoken with respect in taverns; enemies hear of you before they see you; or a young warrior adopts your manner as their ideal.
+

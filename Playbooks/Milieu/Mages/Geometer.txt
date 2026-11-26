@@ -1,0 +1,47 @@
+[II] Geometer | Heart: 2
+Caster: Level II: Arcane (Runic)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly, Esoteric)
+
+The Geometer perceives the world as interlocking shapes and seeks to impose perfect order upon it through drawn patterns. They carry chalk, compass, and ruler like holy relics, measuring angles in doorways and tracing spirals in dust. Their magic requires precision - a crooked line means a failed spell or worse. They see flaws everywhere: in architecture, in people's arguments, in the fabric of reality itself. This relentless scrutiny makes them brilliant analysts but difficult companions, as they cannot help but point out imperfections.
+
+Cantrips:
+- Draw a chalk circle that repels small creatures for one minute
+- Instantly measure any distance within sight to the inch
+- Create a temporary straight line of light lasting ten seconds
+- Fold a piece of paper into a shape that reveals a hidden direction
+- Sketch a symbol that makes an object slightly heavier or lighter
+- Trace a spiral in the air that briefly confuses one creature
+
+1) Read The Shape (Exploration +WIS)
+When you study something to understand its underlying structure, roll+WIS.
+ WIN: You perceive its true form and ask the GM three questions from this list: What is its purpose? Where is its weakness? How was it made? What connects it to other things? What will happen to it next?
+ HIT: Ask one question, but you also notice a disturbing flaw or irregularity.
+ MISS: You see only chaos; the GM tells you what pattern you missed and how it affects you.
+
+2) Inscribe The Pattern (Magic +INT)
+When you cast a spell by drawing its geometric form, roll+INT. If interrupted while drawing, take Harm 1 before rolling.
+ WIN: The spell takes effect exactly as intended.
+ HIT: The spell works but the pattern distorts slightly; choose one: it affects an unintended target nearby, it lasts half as long, or it leaves a visible mark that persists for a day.
+ MISS: The geometry collapses; the spell backfires on you with Harm 2 and the GM describes how reality briefly warps wrong.
+
+3) Theorem Of Circles (Magic +INT)
+You have mastered Euclid's principles. Once per scene, when casting any spell involving circles, spheres, or containment, roll+INT instead of using a spell slot. On a 10+, the spell has double its normal range or duration. On a 7-9, it works but you must maintain concentration through all actions until the end of your next turn.
+
+4) Measure The Flaw (Combat +DEX)
+When you identify and strike at a structural weakness in an enemy's position, armour, or formation, roll+DEX.
+ WIN: Deal Harm 3 and they lose their defensive advantage for this encounter.
+ HIT: Deal Harm 2 but your attack exposes you; the nearest enemy may act immediately against you.
+ MISS: You misjudge the angle; take Harm 1 from a ricochet or counter-strike and your position is compromised.
+
+5) Paradox Casting (Risk +CON)
+When you cast a spell that defies geometric logic - creating something from nothing, making two objects occupy one space, dividing by zero - roll+CON.
+ WIN: Reality bends to accommodate the impossibility; describe what happens.
+ HIT: It works but reality protests; choose one: you take Harm 2, an object nearby is destroyed, or a permanent minor distortion appears (a door that opens onto itself, a shadow that moves independently).
+ MISS: The paradox unravels locally; everyone within ten feet takes Harm 3 and the GM describes how space briefly folds wrong.
+
+6) Impose The Form (Narrative +CHA)
+When you declare that something must conform to perfect geometric proportion - a building must be symmetrical, a person's argument must be logical, a situation must resolve in balanced measure - roll+CHA.
+ WIN: Reality adjusts; the thing conforms and all present accept this as natural.
+ HIT: It conforms but at a cost; choose one: someone nearby is displaced or forgotten, an equivalent thing elsewhere becomes disordered, or you must spend a day maintaining the form personally.
+ MISS: The imposition fails violently; the thing resists and asserts its own chaotic nature against you with Harm 2.
+

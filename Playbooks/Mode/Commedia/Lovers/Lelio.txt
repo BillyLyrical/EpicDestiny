@@ -1,13 +1,13 @@
 [I] Lelio | Heart: 2
 Signature: Looks(Striking) Background(Outsider) Drive(Devotion) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
 
-Lelio is a passionate, romantic, and often indecisive lover whose emotional intensity drives both comedy and heartfelt drama. He navigates romance with sincere devotion but constant self-doubt, creating misunderstandings and farcical situations through his tendency to overthink while remaining genuinely moved by love's grand gestures. His dramatic declarations and moments of jealousy make him compelling yet unreliable, always seeking to prove his worthiness as a lover despite circumstances that conspire against him.
+Lelio is a passionate, romantic lover whose emotional intensity drives both comedy and heartfelt drama. He navigates romance with sincere devotion but constant self-doubt, creating misunderstandings through his tendency to overthink while remaining genuinely moved by love's grand gestures. His dramatic declarations and moments of jealousy make him compelling yet unreliable, always seeking to prove his worthiness as a lover despite circumstances that conspire against him.
 
 1) Dramatic Declaration (Social +CHA)
 When you express your love or devotion in an over-the-top heartfelt manner, roll+CHA.
- WIN: Your beloved is deeply moved and reaffirms their love; bystanders are inspired by your passion.
- HIT: Your beloved is overwhelmed and needs time to process; OR your words inadvertently inspire a rival's jealousy.
- MISS: You accidentally declare love to the wrong person or cause a public scandal that embarrasses you both.
+ WIN: Your beloved embraces you publicly and declares their love in return; all bystanders are moved to tears of admiration.
+ HIT: Your beloved is overwhelmed and retreats to compose themselves, leaving you alone with your words hanging in the air.
+ MISS: You declare your love to a stranger or servant instead of your intended, who accepts politely while your true beloved watches in horror.
 
 2) Indecisive Dilemma (Thematic)
 When you hesitate or overthink a decision, especially in matters of love, choose one:
@@ -17,25 +17,25 @@ When you hesitate or overthink a decision, especially in matters of love, choose
 
 3) Emotional Outburst (Performance +CON)
 When you express your feelings in a dramatic over-the-top fashion, roll+CON.
- WIN: Your passion inspires those around you; they rally behind your cause or offer concrete aid.
- HIT: Your outburst draws unwanted attention from authority figures; OR you exhaust yourself and must rest.
- MISS: You spiral into absurdity - collapsing dramatically at the wrong moment while others watch in disbelief.
+ WIN: Your passionate speech rallies everyone present; they pledge concrete aid - money, weapons, or protection for your cause.
+ HIT: Your outburst draws the attention of guards or magistrates who demand you explain yourself before they let you leave.
+ MISS: You collapse dramatically at the worst possible moment, such as during a funeral or important negotiation, and everyone present is appalled.
 
 4) Romantic Duel (Combat +DEX)
 When you challenge a rival for the affections of your beloved, roll+DEX.
- WIN: Your swift wit disarms your rival; they concede or withdraw, and bystanders admire your courage.
- HIT: You draw unwanted attention from powerful figures; OR your rival escapes but vows revenge publicly.
- MISS: Your rival mocks you in front of everyone including your beloved, who looks away in disappointment.
+ WIN: Your rival yields gracefully, conceding defeat to your wit and charm; they withdraw from the contest entirely.
+ HIT: Your rival flees but swears public vengeance, vowing to expose some secret about you before the week is out.
+ MISS: Your rival bests you in words or deeds, mocking you so thoroughly that even your beloved looks away in shame.
 
 5) Idealistic Resolve (Risk +STR)
 When you stand up for your love against opposition, roll+STR.
- WIN: Your determination breaks their resolve; they yield or withdraw, and allies rally behind you.
- HIT: You inadvertently create a new rival or problem; OR you must make a personal sacrifice to see it through.
- MISS: A misunderstanding arises that turns potential allies against you while opposition grows bolder.
+ WIN: Your steadfast courage breaks their resolve; they yield and withdraw, granting you what you demanded for your love.
+ HIT: You secure your goal but must pay a steep personal price - money, honour, or a favour owed to someone dangerous.
+ MISS: In your zeal you offend potential allies who now side with your opponents, leaving you more isolated than before.
 
 6) Tragic Misunderstanding (Narrative +INT)
 When you misinterpret a situation due to romantic idealism, roll+INT.
- WIN: Your innocent reading reveals truth others miss; you gain a Clue or unexpected advantage.
- HIT: You offend someone important by your misreading; OR your actions complicate matters requiring costly resolution.
- MISS: Full-blown farce ensues - you accuse the wrong person of betrayal in front of everyone involved.
+ WIN: Your romantic misreading accidentally uncovers the truth; you gain a Clue that others have missed entirely.
+ HIT: You accuse an innocent party of betrayal, forcing them to prove their innocence while the real culprit slips away.
+ MISS: You publicly declare your beloved unfaithful based on nothing but suspicion, and they leave you in disgust before everyone.
 

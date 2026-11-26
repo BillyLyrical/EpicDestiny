@@ -1,0 +1,86 @@
+# The Norse Grimoire
+
+This grimoire collects the old ways of working magic through rune-carving, oath-binding, and ritual communion with the powers that underlie the world. Its spells are not cast from thin air but drawn forth by precise acts - etching symbols in wood or ash, whispering promises to the gods, sitting out on burial mounds until the dead grow restless enough to answer. Each working demands something in return: an offering of mead or thread, a wound of blood, the risk of attracting attention from forces that do not care whether you live or die. The magic here is transactional and unforgiving; the gods hear oaths but remember slights, the land-spirits protect those who respect them and crush those who do not, and fate itself can be nudged - but never broken. Practitioners of these arts walk between the living world and the unseen realms, trading pieces of themselves for power that is as dangerous to wield as it is to ignore.
+
+[Cantrips]
+- Carve a rune on your blade so it sings when swung.
+- Whisper to dying embers until they flare into guiding light.
+- Bind a red thread around your wrist to steady trembling hands.
+- Scatter cold ash in a circle to keep small creatures out.
+- Hum an old tune that calms restless horses and dogs.
+- Trace a sigil on wood so it does not splinter or warp.
+
+[Spells]
+
+1) Runic Casting of the Vegvísir (I, Runic/Exploration, WIS)
+When you carve the Vegvísir symbol onto a wooden stave to ensure you do not lose your way in storm or darkness:
+ WIN: You and your companions always know the true direction to your goal, ignoring natural hazards or disorienting terrain for the scene.
+ HIT: The stave guides you, but choose 1: the route passes directly through a dangerous beast's territory, the carving drains your focus (-1 forward to alertness), or the stave splits after guiding you to safety.
+ MISS: You misread the runes. The compass leads your party into a deep trap or thick fog. Mark XP.
+
+2) Aegishjalmr / Helm of Awe (I, Intimidation/Combat, CHA)
+When you paint the Helm of Awe symbol in ash or blood between your eyes:
+ WIN: Foes who lock eyes with you are struck with sudden dread. You gain +1 forward to attack them, and minor enemies hesitate or fall back.
+ HIT: The symbol instils fear, but choose 1: the blood running into your eyes partially blinds you (-1 forward to ranged attacks), allies find your visage disturbing (-1 to Social moves with them), or the mark washes away after one clash.
+ MISS: The symbol invites ridicule rather than dread. Foes press the attack with renewed aggression. Mark XP.
+
+3) Aegis of Frigg (I, Abjuration/Defense, WIS)
+When you whisper secret oaths to Frigg to extract a promise of safety for a weapon, shield, or armor:
+ WIN: The chosen item cannot break, rust, or be shattered by magical or physical means for the rest of the scene.
+ HIT: The protection holds, but choose 1: the item becomes uncomfortably heavy (-1 forward to agility), the ward breaks if you attempt to retreat from battle, or Frigg demands a minor offering of thread or mead.
+ MISS: The oath is rejected. The item becomes brittle and breaks on its very next use. Mark XP.
+
+4) Seething of the Seikr (I, Necromancy/Exploration, INT)
+When you perform an útiseta ritual, sitting out on a burial mound to speak with the dead:
+ WIN: The spirit of the mound answers your summons. Ask the GM two questions about the immediate area or situation; they will answer truthfully.
+ HIT: Ask one question, but the cold of the grave settles in your bones - take 1 harm and -1 forward to physical actions.
+ MISS: You rouse an angry draugr instead of a peaceful spirit. It bursts from the mound to attack. Mark XP.
+
+5) Hamfarir / Flight of the Falcon (I, Transmutation/Stealth, DEX)
+When you don a cloak of falcon feathers to project your spirit outside your body in animal form:
+ WIN: You project your consciousness into a falcon, gaining rapid flight, keen sight, and stealth for scouting the immediate area.
+ HIT: Your spirit flies, but choose 1: your physical body remains completely helpless and exposed while you scout, returning to your skin takes time, or a predator targets your spirit-form.
+ MISS: Your spirit gets lost in the currents of the air. You take 1 harm and are disoriented upon returning to your body. Mark XP.
+
+6) Ward of the Nidstang (I, Curse/Risk, STR)
+When you erect a wooden pole crowned with a horse skull to curse a specific enemy in combat:
+ WIN: The land-spirits twist against your foe - they stumble, their weapons slip, and they suffer -1 forward on all actions for the scene.
+ HIT: The curse takes root, but choose 1: the pole draws immediate retaliation from the target's allies, the land-spirits grow restless around your own position, or the pole must remain undisturbed to maintain the effect.
+ MISS: The land-spirits take offense at the insult. The curse rebounds upon you - you suffer -1 forward on all actions for the scene. Mark XP.
+
+7) Berserkagangr / Rage of Odin (II, Evocation/Combat, STR)
+When you bite your shield and howl, inviting the frenzy of the wolf or bear spirits into your body:
+ WIN: You ignore all pain, gain armor +2, and deal +2 harm on all melee attacks for the remainder of the battle.
+ HIT: The frenzy takes hold, but choose 1: you cannot distinguish friend from foe at close range, you cannot use ranged weapons or magic, or you collapse from exhaustion (take 2 harm) when the battle ends.
+ MISS: The rage overwhelms your mind entirely. You attack the nearest ally in a wild frenzy. Mark XP.
+
+8) Threads of Urðr (II, Divination/Narrative, WIS)
+When you go into a seiðr trance to weave the threads of fate and alter an outcome:
+ WIN: Name an event that is about to occur in the battle (e.g., "The enemy banner will fall" or "Our champion will survive the blow"). Fate bends to ensure this outcome takes place naturally.
+ HIT: Fate bends, but choose 1: a different disaster takes its place elsewhere on the field, the Norns demand a heavy sacrifice of blood or gold, or your own fate becomes tied to the target's survival.
+ MISS: You tangle the threads of fate. The GM introduces a sudden, catastrophic shift in destiny against your forces. Mark XP.
+
+9) Frost-Bite of Jotunheim (II, Elemental/Combat, INT)
+When you strike your staff upon the ice and call upon the Frost Giants to freeze your foes:
+ WIN: Rime and ice erupt in a wide blast, dealing 2 harm to a group of enemies and freezing their feet to the ground.
+ HIT: The frost strikes, but choose 1: the icy ground affects your allies' footing as well (-1 forward to melee moves), the bitter cold deals 1 harm to you, or the ice thaws quickly.
+ MISS: The freezing gale sweeps backward, encasing you and your companions in ice. Mark XP.
+
+10) Binding of Fenrir (II, Abjuration/Narrative, DEX)
+When you forge a mystical binding thread out of impossible ingredients to trap a monstrous beast or enemy champion:
+ WIN: The creature is completely bound and immobilized. No physical force can break the binding as long as the sacred conditions are met.
+ HIT: The creature is bound, but choose 1: an ally must place their hand in the beast's mouth as a pledge (risking losing it), the binding degrades if the beast is attacked while bound, or forging the thread destroys a valuable heirloom.
+ MISS: The thread snaps under the beast's strength, infuriating the monster and focusing its wrath entirely on you. Mark XP.
+
+11) Call of the Valkyries (III, Divine/Recovery, CHA)
+When you blow a horn on a bloody battlefield to invoke the choosers of the slain:
+ WIN: Fallen or dying allies across your entire force are immediately restored to 1 harm, clear all debuffs, and gain +1 forward as battle-spirits bolster their vigor.
+ HIT: The Valkyries descend, but choose 1: they claim the soul of a fallen enemy commander in exchange, the battlefield becomes swept in blinding mist, or the restored allies must charge directly into battle without retreating.
+ MISS: The Valkyries deem your cause unworthy, carrying off a wounded ally's spirit to Valhalla prematurely. Mark XP.
+
+12) Twilight of Ragnarök (III, Void/Narrative, INT)
+When you shatter a sacred sun-stone to release the catastrophic forces of the end times:
+ WIN: The fortress or settlement is engulfed in cataclysmic fire, darkness, and earthquake - completely destroying walls, armies, and terrain features within sight.
+ HIT: The destruction occurs, but choose 1: the environmental devastation permanently blights the region, your own forces suffer heavy casualties in the chaos, or a dark entity is permanently released into the world.
+ MISS: The end times turn upon the caster. You and your immediate surroundings are consumed by Surt's fire, destroying everything within sight of you. Mark XP.
+

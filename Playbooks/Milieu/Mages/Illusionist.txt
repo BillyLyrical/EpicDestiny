@@ -1,0 +1,44 @@
+[II] Illusionist | Heart: 2
+Caster: Level II: Illusion (Glamour)
+Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+You traffic in fictions made flesh, bending perception until the line between real and staged dissolves. Your art is not mere trickery but a philosophy: if enough people believe it, does it matter? You maintain elaborate deceptions while secretly fearing exposure, knowing that every glamour you weave could unravel at any moment. Your greatest creation may yet be yourself.
+
+Cantrips:
+- Flicker of false light to obscure your face for an instant
+- Make a coin vanish and reappear in someone's palm
+- Create the sound of footsteps from another direction
+- Project a whisper into one person's ear only
+- Make an object seem heavier or lighter than it is
+- Leave behind a phantom scent: smoke, flowers, ozone
+
+1) Cast a Glamour (MAGIC +INT)
+When you create an illusion affecting sight, sound, or touch for others to perceive, roll+INT.
+ WIN: Your glamour is convincing and stable; describe its effect.
+ HIT: It works but choose one: it flickers under close scrutiny, lasts only briefly, or affects fewer targets than intended.
+ MISS: The glamour forms but reveals an unwanted truth about you to those who perceive it.
+
+2) Keep Up Appearances (SOCIAL +CHA)
+When someone scrutinises your false identity or persona and you must maintain the fiction, choose one: reveal a small genuine detail about yourself to preserve the larger deception; or hold everything together perfectly but that person gains a Clue that something is manufactured.
+
+3) Pierce the Veil (EXPLORATION +WIS)
+When you examine an illusion, disguise, or constructed reality to discern what lies beneath, roll+WIS.
+ WIN: You perceive the underlying truth and identify its source or method.
+ HIT: You glimpse reality behind the fiction but your scrutiny alerts whoever created it.
+ MISS: You see something genuine but disturbing that was hidden even from the illusionist.
+
+4) Misdirect (RISK +DEX)
+When you create a diversion to redirect attention while moving, acting, or escaping unnoticed, roll+DEX.
+ WIN: Clean opening; no one perceives your true action or destination.
+ HIT: They notice something but misinterpret it entirely in your favour.
+ MISS: The diversion backfires, drawing all eyes directly to you and what you do.
+
+5) The Cracks Show (THEMATIC)
+When an illusion you maintain is directly challenged by someone who suspects its artificiality, that person gains a Clue about your methods. You may immediately impose one small new fiction on them: a detail they will remember incorrectly when recounting events to others.
+
+6) Orchestrate the Scheme (NARRATIVE +CHA)
+When you set in motion an elaborate deception involving multiple parties working toward your designed outcome, roll+CHA.
+ WIN: Every element falls into place; your mark walks precisely where you intended.
+ HIT: The scheme succeeds but one ally is compromised or one detail will matter adversely later.
+ MISS: The scheme collapses publicly, exposing not merely your plan but something personal about you.
+

@@ -1,0 +1,46 @@
+[II] OG Alchemist | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+The OG Alchemist is a brilliant, eccentric creator who blends science and magic to brew potions, craft explosives, and concoct transformative elixirs. Constantly experimenting with volatile substances and forbidden knowledge, they pursue perfect transformation while accepting that their work will always produce something unexpected - either brilliant or disastrous. Their lab coat smells of sulfur and ambition; their pockets rattle with vials of possibility.
+
+Cantrips:
+- Splash Harm 1 acid from your flask onto a target
+- Produce a cloud of choking smoke to obscure vision
+- Make a surface slick with oil or sticky with resin
+- Cause a liquid to rapidly boil or freeze solid
+- Ignite a small, persistent flame that resists wind
+- Create a brief flash of light and loud bang
+
+1) Brew Potion (Crafting +INT)
+When you spend time crafting a potion in your lab or workshop, roll+INT.
+ WIN: You create a potent potion with two beneficial effects of your choice.
+ HIT: The potion has one effect but choose one: unintended side effect, consumes rare ingredients, or unstable and may degrade over time.
+ MISS: The potion backfires on the first person who drinks it; Harm 1 to them and the GM decides what strange property it gained instead.
+
+2) Analyze Substance (Exploration +WIS)
+When you examine a substance, creature, or magical effect to understand its composition, roll+WIS.
+ WIN: Ask the GM three questions about its nature, weaknesses, or properties.
+ HIT: Ask one question but your analysis draws unwanted attention or costs you time and materials.
+ MISS: Your analysis is wrong in a dangerous way; Harm 1 from exposure or reaction and you gain a false Clue that misleads you.
+
+3) Alchemical Explosion (Combat +DEX)
+When you create and deploy an alchemical explosive, roll+DEX.
+ WIN: The explosion devastates your target precisely where you intended.
+ HIT: Powerful blast but choose one: collateral damage to nearby allies, puts you at risk of Harm 1, or attracts attention from beyond the immediate area.
+ MISS: The explosion backfires on you; Harm 2 and whatever you meant to destroy is now more agitated or mobile than before.
+
+4) Experimental Elixir (Risk +CON)
+When you drink one of your own untested concoctions to gain an edge, choose one trade-off: accept a permanent minor physical change described by the GM, risk Harm 1 if the elixir fails, or limit yourself to using this once per session. Then describe what you want the elixir to do and it happens as you envision.
+
+5) Transmute Material (Magic +CHA)
+When you have a clear vision of what one substance should become and force your will upon it through alchemical means, roll+CHA. This requires at least ten minutes of focused work with proper tools and ingredients.
+ WIN: The transformation is flawless and permanent.
+ HIT: The transformation works but is unstable, incomplete, or temporary as the GM decides.
+ MISS: The substance transforms into something else entirely; Harm 1 from the reaction and you now have a new problem to solve.
+
+6) Mad Science Push (Thematic +INT)
+When you push beyond safe alchemical practice to create something extraordinary under pressure, roll+INT.
+ WIN: You achieve your ambitious goal with reliable results that impress everyone present.
+ HIT: It works but is flawed or dangerous; choose one: requires constant maintenance, has a limited lifespan, or will eventually attract unwanted scholarly attention.
+ MISS: Catastrophic failure; Harm 2 to you and the GM introduces a new complication related to your overreach that persists beyond this scene.
+

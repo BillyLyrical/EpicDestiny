@@ -1,0 +1,41 @@
+[III] StoryLine / Richard II | Heart: 2
+Signature: Looks(Imposing) Background(Elite) Drive(Ambition) Weapon(Martial) Armour(Standard)
+
+The crowned head who believes in the sacred mystery of kingship more than the practical business of ruling. You speak in grand terms about divine right and the burden of the crown, yet your decisions alienate allies and invite rebellion. Your eloquence can inspire loyalty or lament your fall with heartbreaking clarity, but when steel is drawn you find yourself outmatched by those who understand power as something seized rather than bestowed.
+
+1) The Divine Right (Social +CHA)
+When you invoke your sacred office to command loyalty or settle a dispute among nobles, roll+CHA.
+ WIN: They yield to your authority; the matter is settled in your favour.
+ HIT: They comply but one noble openly questions your judgement; name them.
+ MISS: Your claim is challenged publicly; a rival declares their own right before all present.
+
+2) The Tyrant's Folly (Risk +INT)
+When you seize property, exile a subject, or issue an abrupt decree to assert control, roll+INT.
+ WIN: The decree takes effect and your enemies are shaken.
+ HIT: It works but creates a powerful new enemy who vows revenge; the GM names them.
+ MISS: Your seizure backfires - the target escapes with allies and your treasury is diminished.
+
+3) The Loss of Control (Narrative +WIS)
+When you face armed opposition or are formally deposed, roll+WIS.
+ WIN: You retain dignity and a loyal retinue; you can rally support elsewhere.
+ HIT: You are overthrown but escape with your life as an exile plotting return.
+ MISS: Your crown is taken before witnesses; you are imprisoned or killed at the GM's choice.
+
+4) The Prisoner's Lament (Thematic +CON)
+When held captive or exiled, you may spend a scene in solitary reflection. Choose one:
+- Gain a Clue about your captors' weaknesses or plans.
+- Compose words that will inspire future rebels; grant an ally a Clue for their cause.
+- Accept your fate with grace; when next harmed while captive, reduce Harm by 1.
+
+5) The King's Redemption (Combat +STR)
+When you lead a desperate charge to reclaim your throne or break from imprisonment, roll+STR.
+ WIN: You shatter the opposition and seize back what was yours.
+ HIT: You succeed but take Harm 2; your body bears the cost of ambition.
+ MISS: Your charge fails; you are wounded (Harm 3) and your remaining forces scatter.
+
+6) The Tragic End (Narrative +CHA)
+When you face death or the final reckoning for your reign, roll+CHA.
+ WIN: You die with dignity; your words echo through history and inspire loyalty to your line.
+ HIT: Your end is tragic but meaningful; one enemy is moved to remorse or change their path.
+ MISS: Your death is ignominious - forgotten quickly, remembered as a cautionary tale of hubris.
+

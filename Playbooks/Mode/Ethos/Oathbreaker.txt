@@ -1,0 +1,46 @@
+[III] Oathbreaker | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Ridden) Kit(Influence)
+
+The Oathbreaker is a leader who broke a sacred pledge for what they believed was a deeper truth. They carry the weight of betrayal like armour, knowing that those who once trusted them now watch with suspicion. Yet their tactical brilliance and personal courage inspire fierce loyalty in those who follow. Every decision echoes with the ghost of the oath abandoned; every victory tastes faintly of ash because history will remember the breaking, not the winning. They lead from the front not for glory but to prove, to themselves most of all, that the choice was right.
+
+Cantrips:
+- Your presence steadies nervous troops against panic
+- You sense when a plan contains a fatal flaw
+- Your words carry extra weight in formal settings
+- You read the morale of any group at a glance
+- Small wounds heal faster on you through sheer will
+- You instinctively know the best defensive position
+
+1) Oath Of Betrayal (Thematic +WIS)
+When you break a sworn oath or pledge for what you believe is a deeper loyalty, roll+WIS.
+ WIN: Your path clears; those who matter understand your choice and stand with you.
+ HIT: You find your way, but one former ally now watches you with suspicion and may act against you later.
+ MISS: Word of your betrayal spreads quickly; two people or factions who once trusted you now actively oppose you.
+
+2) Weight Of Command (Risk +CON)
+When you take responsibility for the lives of others in a moment of crisis, roll+CON.
+ WIN: You bear the weight with dignity and make the right call for all involved.
+ HIT: You decide well, but the strain shows; take Harm 1 or one person under your command is left behind.
+ MISS: The pressure breaks you momentarily; someone important to you dies because of your hesitation.
+
+3) Tactical Brilliance (Combat +INT)
+When you plan a battle, ambush, or strategic operation ahead of time, roll+INT.
+ WIN: You outmaneuver your opponents completely; they fight on your terms and lose decisively.
+ HIT: Your plan wins the engagement but at greater cost than expected - take Harm 1 or one key asset is destroyed.
+ MISS: You overreach in your planning; your opponents exploit a flaw you missed and gain decisive advantage.
+
+4) Honor's Shadow (Social +CHA)
+When someone questions your honor or loyalty because of your broken oath, roll+CHA.
+ WIN: They see the deeper truth in your choice and their doubt turns to respect.
+ HIT: They accept your explanation for now, but one person present still doubts you and may spread word.
+ MISS: Your words ring hollow; your reputation suffers and someone who mattered walks away in disgust.
+
+5) Leading From The Front (Combat +STR)
+When you inspire those under your command by facing danger yourself, roll+STR.
+ WIN: Your courage ignites them all; they fight with renewed fury and achieve something remarkable.
+ HIT: They rally behind you, but you expose yourself - take Harm 2 or one key lieutenant falls.
+ MISS: In leading the charge, you are cut down or captured; command passes to someone less capable.
+
+6) Legacy Of Shame (Narrative)
+When you choose to accept the full weight of your broken oath and its consequences, declare what you sacrifice - your reputation with one faction, a cherished relationship, or your claim to future power. In exchange, gain Clue 1 about how to make things right, and when you next face those who judge you most harshly, they must acknowledge the truth of your choice before acting against you.
+

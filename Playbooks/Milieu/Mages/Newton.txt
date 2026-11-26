@@ -1,0 +1,41 @@
+[II] Isaac Newton | Heart: 2
+Caster: Level II: Arcane (Transmutation, Spatial)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Kit(Scholarly)
+
+Sir Isaac Newton pursues the hidden architecture of reality through calculation, alchemy, and scripture. His brilliance borders on obsession; he sees divine mathematics in falling apples and prophetic codes in ancient texts. He transmutates base metals into gold not for wealth but to prove the universe's underlying unity. His gravity manipulations and prismatic revelations expose truths that unprepared minds cannot bear. Newton's tragic flaw is his inability to distinguish between discovering truth and creating it - each experiment risks unraveling reality itself while promising immortality through the Philosopher's Stone.
+
+Cantrips: Split light into seven spectral beams; pull small objects toward your hand with invisible force; transmute a copper coin into silver for one minute; reveal hidden writing when exposed to candlelight; calculate any object's trajectory perfectly for ten seconds; write messages that appear only under moonlight.
+
+1) Alchemical Transmutation (Crafting +DEX)
+When you attempt to transmute one substance into another through alchemical means, roll+DEX.
+ WIN: The transmutation succeeds perfectly; you create the desired substance in full quantity and quality.
+ HIT: You create the substance but it has an unintended property or requires a rare stabilizing ingredient you must now find.
+ MISS: The transmutation fails catastrophically, producing something dangerous that inflicts Harm 1 on you and destroys your materials.
+
+2) Gravity's Grasp (Magic +CHA)
+When you impose your will upon the forces of gravity affecting objects or creatures nearby, roll+CHA.
+ WIN: You control gravity perfectly; lift, crush, or redirect as intended with no unintended effects.
+ HIT: Gravity bends to your will but affects more than intended or becomes unstable, forcing a choice between two targets.
+ MISS: Gravity spirals out of control in the area, inflicting Harm 2 on everyone including you and scattering objects wildly.
+
+3) Light of Revelation (Exploration +INT)
+When you use prismatic light to unveil hidden truths, illusions, or concealed objects, roll+INT.
+ WIN: The light reveals exactly what you seek clearly and completely without drawing attention.
+ HIT: You gain the revelation but it also draws unwanted attention from a nearby observer or blinds you temporarily.
+ MISS: The light reveals something terrible or cursed that marks you with knowledge you cannot unsee; take Harm 1.
+
+4) Philosopher's Pursuit (Thematic)
+When you dedicate yourself to seeking the Philosopher's Stone or ultimate hidden knowledge, choose one:
+- Gain a fragment of transmutation power but attract a dangerous rival who knows what you seek.
+- Receive a prophetic dream about the Stone's location but lose all memory of your current task.
+- Brew an elixir granting temporary enhanced ability but age visibly by several years.
+
+5) Biblical Prophecy (Narrative +WIS)
+When you interpret biblical prophecy to guide your actions in uncertain times, roll+WIS.
+ WIN: The prophecy provides clear, accurate guidance that leads directly to success; you also gain a Clue about future events.
+ HIT: You receive genuine guidance but it is cryptic and open to misinterpretation by others who hear it.
+ MISS: The prophecy misleads you catastrophically; your followers or companions turn against you in disappointment.
+
+6) Calculus of Chaos (Risk)
+When you have spent time calculating the trajectory of events before they unfold, declare one specific moment when your calculation will prove correct and act accordingly without rolling. If the fiction contradicts your declaration, take Harm 2 from the shock of being wrong.
+

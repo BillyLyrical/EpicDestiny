@@ -1,0 +1,90 @@
+# The Necromancy Grimoire
+
+The Art of Unmaking teaches that death is not an end but a transaction. Necromancers do not conquer mortality; they negotiate with it, trading vitality for service, memory for power, flesh for eternity. Each spell demands payment - in blood, in sanity, in the slow erosion of what remains human. The dead rise not from magic alone but from debt incurred, and like all creditors, they remember every unpaid obligation. Practitioners speak of 'the balance' as if it were a living thing that must be fed; those who draw too much without giving back find themselves on the wrong side of the ledger, consumed by what they once commanded.
+
+## Cantrips
+- Chill the air around you with death's cold breath.
+- Make a candle flame turn blue and gutter weakly.
+- Cause a small bone to rattle across the floor.
+- Whisper a name that makes listeners shiver instinctively.
+- Darken a patch of ground so nothing grows there temporarily.
+- Make your voice echo as if from an empty tomb.
+
+## Tier I Spells
+
+1) Animate Dead (I, Necromancy/Combat, INT)
+When you raise a simple skeleton or zombie from a nearby corpse in a room:
+ WIN: The corpse rises to serve you loyally for the scene, obeying simple mental commands.
+ HIT: The corpse rises, but choose 1: it is fragile and slow, it shambles mindlessly into danger, or maintaining it requires continuous concentration.
+ MISS: The corpse rises as a hungry, uncontrollable entity that attacks you immediately. Mark XP.
+
+2) Siphon Vitality (I, Necromancy/Recovery, INT)
+When you drain the life force from a target in your immediate presence:
+ WIN: You sap their strength, inflicting severe damage while mending your own minor injuries.
+ HIT: You drain their vitality, but choose 1: you absorb a trace of their sickness or fatigue, the transfer leaves a dark mark on your skin, or it heals only a fraction of your wounds.
+ MISS: Life force flows in reverse, draining your own vitality into the target instead. Mark XP.
+
+3) Spirit Speak (I, Necromancy/Social, WIS)
+When you commune with a recently departed soul in a room:
+ WIN: The spirit answers your questions truthfully based on what it knew in life.
+ HIT: The spirit speaks, but choose 1: it communicates in cryptic riddles, it demands a favour before answering, or its chilling presence alerts nearby spirits.
+ MISS: A malevolent wraith answers instead, terrorising you and your companions. Mark XP.
+
+4) Corpse Sight (I, Necromancy/Exploration, WIS)
+When you look through the eyes of a dead body or skull in a room:
+ WIN: You gain a clear view of the area surrounding the corpse as if you were standing there.
+ HIT: You see through its eyes, but choose 1: the vision is clouded by death's decay, maintaining the view leaves you blind in your own body, or you experience the corpse's traumatic final moments.
+ MISS: Death's cold horror overwhelms your senses, leaving you stricken with panic. Mark XP.
+
+5) Soul Binding (I, Necromancy/Social, CHA)
+When you bind a spirit or shadow to an item, weapon, or small guard detail in a local area:
+ WIN: The soul becomes bound to your service, acting as a tireless watcher or enhancing the bound object.
+ HIT: The soul is bound, but choose 1: the spirit constantly whispers malevolent thoughts, the binding breaks if exposed to holy symbols, or it requires a sacrifice of blood to seal.
+ MISS: The binding shatters, granting the vengeful spirit physical form to hunt you down. Mark XP.
+
+6) Grave Rot Aura (I, Necromancy/Combat, WIS)
+When you emit a wave of necrotic decay across an immediate area or small chamber:
+ WIN: Living foes in the area wither, suffer muscle decay, and struggle to stand or fight.
+ HIT: The rot spreads, but choose 1: friendly living allies suffer minor decay as well, it rots wooden and leather equipment nearby, or the stench draws unwanted attention.
+ MISS: The rot backfires, blackening your own flesh with severe necrosis. Mark XP.
+
+## Tier II Spells
+
+7) Graveyard Horde (II, Necromancy/Combat, INT)
+When you raise a legion of skeletal warriors across a skirmish zone or town square:
+ WIN: A squad of undead claws out of the earth to overwhelm your foes and hold ground.
+ HIT: The horde rises, but choose 1: they collapse after a brief engagement, they attack anything nearby indiscriminately, or maintaining control drains your physical strength.
+ MISS: The undead rise in an unholy frenzy, turning immediately on you and your allies. Mark XP.
+
+8) Unholy Resurrection (II, Necromancy/Narrative, INT)
+When you restore a corpse as a powerful, intelligent undead thrall across a scenario map:
+ WIN: The target returns to life as a formidable undead servant, retaining its combat skills and memories.
+ HIT: They return, but choose 1: they lose all emotion and empathy, their mind decays over time, or keeping them tethered requires regular sacrifices.
+ MISS: The ritual summons a hollow abomination that hungers only for living flesh. Mark XP.
+
+9) Wave of Mortality (II, Necromancy/Combat, WIS)
+When you unleash a catastrophic surge of necrotic power across an army line or city district:
+ WIN: Living troops collapse in agony, crops rot instantly, and enemy formations break in terror.
+ HIT: The wave strikes, but choose 1: civilian sectors are caught in the death wave, the soil becomes permanently dead to plant life, or the strain leaves you physically emaciated.
+ MISS: Death's current reflects back into your army, slaying your vanguard on the spot. Mark XP.
+
+10) Lich Touch (II, Necromancy/Risk, STR)
+When you channel death magic into your own body to achieve temporary invulnerability:
+ WIN: You become immune to pain, toxins, and physical damage while rending foes with freezing necrotic energy.
+ HIT: You assume the form, but choose 1: part of your physical body permanently turns to bone, the lingering dark aura terrifies your allies, or returning to normal leaves you near death.
+ MISS: The transformation consumes your soul, turning you into a mindless, starving wight. Mark XP.
+
+## Tier III Spells
+
+11) Realm of the Dead (III, Necromancy/Narrative, INT)
+When you blanket an entire nation or campaign realm in a persistent shroud of undeath:
+ WIN: The fallen rise automatically to defend the realm, disease ceases to affect the population, and the kingdom becomes immune to starvation.
+ HIT: The shroud takes hold, but choose 1: living citizens suffer constant lethargy and despair, foreign empires declare a holy crusade against you, or the shroud requires an annual tithe of souls.
+ MISS: The necrotic realm ruptures, turning every living soul in the nation into feral undead instantly. Mark XP.
+
+12) Universal Entropy (III, Necromancy/Thematic, WIS)
+When you extinguish the boundary between life and death across a major domain or rival stronghold:
+ WIN: Life and death merge into a single eternal state of undeath within the region, ending mortality, ageing, and disease there forever.
+ HIT: Reality shifts, but choose 1: all mortal emotion and joy are permanently erased in the area, a primordial god of death claims ownership over all souls within it, or your individual mind is dissolved into the cosmic shroud.
+ MISS: The necrotic surge unspools the thread of life completely within the domain, extinguishing every living and undead mind there into eternal void. Mark XP.
+

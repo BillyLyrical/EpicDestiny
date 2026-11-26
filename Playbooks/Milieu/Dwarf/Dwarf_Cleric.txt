@@ -1,0 +1,42 @@
+[II] Dwarf / Dwarf Cleric | Heart: 4
+Caster: Level II: Divine (Blessing, Restoration)
+Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Esoteric)
+
+The Dwarf Cleric is spiritual bedrock of their people, faith as unyielding as stone and deep as the mines they delve. Warriors, healers, and keepers of ancient traditions, their prayers resonate with earth and divine power alike. Yet beneath steadfast devotion lies a complex relationship with stern gods who demand sacrifice; every prayer is a bargain, every blessing carries weight.
+
+1) Oath Of The Deep Delve (RISK +CON)
+When you swear a binding oath in your ancestors' name to accomplish something difficult, roll+CON.
+ WIN: You gain the strength to do it; no one can make you break it.
+ HIT: You can do it, but the oath demands a price - choose: lose an item of value, take Harm 1, or owe a favour to someone present.
+ MISS: The ancestors accept your oath and immediately call it in; you must fulfil it now or suffer their wrath (take Harm 2 and the GM names what they demand).
+
+2) Hammer Of Judgement (COMBAT +STR)
+When you strike an enemy with your hammer, calling down divine wrath, roll+STR.
+ WIN: Deal Harm 3 to the target; if unworthy, they must flee or fall to one knee.
+ HIT: Deal Harm 2, but the divine fire lingers on your hammer - next time you swing it, choose who it burns: foe or friend.
+ MISS: The judgement strikes true but not at your enemy; take Harm 1 and describe how the wrath missed its mark (perhaps scorching an ally, shattering a door, revealing something hidden).
+
+3) Stoneflesh Benediction (MAGIC +WIS)
+When you lay hands on an ally to harden them against harm, roll+WIS.
+ WIN: They gain Superior Armour until the next rest; they feel the mountain's patience within them.
+ HIT: They gain Standard Armour, but their skin begins turning to stone - at the end of the scene, take Harm 1 as cracks form and flakes fall away.
+ MISS: The blessing takes hold too well; they become encased in living rock. They are safe from harm but cannot move or speak until someone breaks them free (dealing Harm 2 to do so).
+
+4) Ancestral Echoes (EXPLORATION +INT)
+When you meditate among the tombs or old stones to seek guidance, roll+INT.
+ WIN: The dead whisper clearly; gain a Clue about what lies ahead or what someone nearby hides.
+ HIT: You hear them, but their voices overlap and contradict - gain a Clue, but it may be outdated or refer to something else entirely.
+ MISS: Something else answers from the dark places between graves; take Harm 1 and the GM reveals an unwanted truth about your party's past.
+
+5) Forgefire Prayer (CRAFTING +CHA)
+When you pray over a weapon or piece of armour at the forge or altar, roll+CHA.
+ WIN: The item is blessed with divine power - choose one: it deals Harm 1 more, cannot be broken this session, or glows to reveal hidden foes within sight.
+ HIT: The blessing takes but wavers; pick two effects from above, but each lasts only until the next rest.
+ MISS: The divine fire answers too eagerly; the item becomes a conduit for wrath - its wielder must roll+CON or take Harm 1 whenever they use it.
+
+6) The Healing Spring (RECOVERY +DEX)
+When you draw water from a sacred spring and apply it to wounds, roll+DEX.
+ WIN: Restore the wounded person fully; they feel renewed vigour.
+ HIT: Their wounds close, but something is taken in exchange - choose: they forget a recent event, lose a dream that mattered to them, or age visibly by one year.
+ MISS: The water heals the body but not the spirit; their wounds close over something festering within (take Harm 1 later when it emerges) and they become cold and distant toward everyone around them.
+

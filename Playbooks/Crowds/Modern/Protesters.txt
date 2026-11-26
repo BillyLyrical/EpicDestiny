@@ -1,0 +1,42 @@
+[II] Crowds / Protesters | Heart: 2 | Size: 3 | Morale: 3
+Population: Hundreds of marchers, agitators, and bystanders packed shoulder-to-shoulder across city streets
+Signature: Looks(Ragged) Background(Underworld) Drive(Rebellion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Protest is a surging mass who believe their voices matter only when amplified by numbers. They move as one body through city streets, chanting slogans against authorities they feel pressing down on them equally. The Organizer holds the megaphone and directs the route; the Agitator stirs pockets of rage into action; the Watcher keeps eyes open for police infiltration - these three leads constantly jostle over whether the protest remains peaceful or erupts into riot. Their fault line runs between those who want to be heard and those who want to be feared. The Protest fills space noisily and clumsily - it cannot sneak, fit through narrow doors, or avoid drawing attention from every authority within sight. Yet when crushed, it can scatter into underground cells that remember everything; when triumphant, it can become so confident in its power that it begins destroying what it came to protect.
+
+1) Chant and Clamor (Social +CHA)
+When you raise deafening chants to demoralise enemies or drown out orders, roll+CHA.
+ WIN: Opposition cannot coordinate; they hesitate and lose their formation.
+ HIT: Communication breaks down but choose one: heavy tactical police are drawn in, or internal factions argue over the chant's message.
+ MISS: The chanting falters; authorities move in with batons raised.
+
+2) Anonymity in the Swarm (Stealth +DEX)
+When you blend into the surging mass to shed your identity and break line of sight, roll+DEX.
+ WIN: You vanish without a trace; searchers lose you entirely.
+ HIT: You break line of sight but choose one: you drop key equipment in the crush, or someone photographs your face as you slip away.
+ MISS: The crowd's crush pins you against a wall, making you an easy target for arrest.
+
+3) Seal the Thoroughfare (Exploration)
+When you coordinate the Crowd to drag debris and overturned vehicles into a barricade across a major street, choose one:
+- The barricade is quick but flimsy; it holds for minutes against foot traffic only.
+- The barricade is solid but slow; it takes time and exposes builders to batons and spray (Harm 1 to those caught in the open).
+- The barricade uses valuable infrastructure; it blocks pursuit but also cuts off supply routes you may need later.
+
+4) Agent Provocateur (Stealth +INT)
+When you incite a peaceful pocket of the Crowd to commit sudden destruction as distraction, roll+INT.
+ WIN: Chaos erupts exactly where you want it; all official focus shifts away from your true objective.
+ HIT: Destruction erupts but choose one: an organiser spots you pulling strings, or the violence spreads beyond what you can control.
+ MISS: The Crowd turns on you for ruining their peaceful march and hands you over to police.
+
+5) Flashover Riot (Risk +WIS)
+When the protest reaches boiling point and erupts into widespread property destruction, roll+WIS.
+ WIN: Fires, broken glass, and overturned cars paralyse the entire block; authorities retreat.
+ HIT: The district burns but choose one: valuable infrastructure you needed is destroyed, or military-style riot police are deployed.
+ MISS: Sudden violence causes a mass stampede that crushes your own allies and scatters the Crowd.
+
+6) Surge Forward (Combat +STR)
+When you direct the mass of the Crowd to crash through police lines or gates, roll+STR.
+ WIN: The line shatters completely; barriers are trampled and the position is overrun.
+ HIT: You break through but choose one: heavy police resistance scatters some marchers (step Size down by 1), or tear gas splits the Crowd in two.
+ MISS: The police line holds with shields and batons, driving the Crowd back in a bloody crush.
+

@@ -1,0 +1,43 @@
+[II] Crowds / Pilgrim Procession | Heart: 2 | Size: 3 | Morale: 3
+Population: ~80 hollow-eyed penitents, palmers, flagellants, and a roguish pardoner shuffling down mud-choked roads toward some distant shrine.
+Caster: Level II: Divine (Holy, Restoration, Banishing)
+Signature: Looks(Ragged) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A swaying, chanting procession of hollow-eyed penitents, flagellants, palmers, and a roguish pardoner shuffles down mud-choked roads toward some distant holy shrine. The Barefoot Prophet preaches genuine suffering while the Sinful Pardoner sells forged indulgences - half the procession believes, half knows better but follows for safety. Their bare feet bleed on long marches; they attract attention everywhere and must announce themselves through chanting. Driven by hysterical religious fervour, superstition, and desperation, they can heal the sick with saintly bone-dust or burn a village as heretics depending on their mood.
+
+1) Chanting & Swaying (Social +WIS)
+When you march into a settlement chanting folk hymns and displaying saintly relics to influence the populace, roll+WIS.
+ WIN: Populace kneels in awe or dread; choose one - free shelter and food for all, or recruit new penitents stepping Size up by 1.
+ HIT: They yield but choose one - local priest accuses you of heresy, mob demands immediate miracle before passage, or watchmen shadow you suspiciously.
+ MISS: Town gates barred against you as diseased vagrants; step Morale down by 1 and armed guards escort you out at dawn.
+
+2) Bone-Dust & Miracle (Magic +INT)
+When you apply dust scraped from a saint's bone, holy water, or blessed tallow to heal or ward off evil, roll+INT.
+ WIN: Divine grace flows; heal Harm 1-2 to an ally or purge one magical curse or disease cleanly.
+ HIT: Miracle works but choose one - discard the relic as its power dims, target bears eerie permanent mark drawing stares, or nearby unbeliever struck blind for mocking.
+ MISS: Relic's power misfires; those nearest take Harm 1 and the ailment worsens as black veins spread from the wound.
+
+3) Scourge & Penance (Risk +CON)
+When you subject the procession to public flagellation, fasting, or mortification to drive out sin or resist dark magic, roll+CON.
+ WIN: Pain cleanses spirit; step Morale up by 1 and no fear, charm, or unholy spell affects any member for the rest of the scene.
+ HIT: Resolve steels but choose one - suffer Harm 1 from self-inflicted wounds, or a weaker member collapses from exhaustion stepping Size down by 1.
+ MISS: Hysteria takes hold; penance turns murderous as members scourge each other, step Morale down by 1 and those in the crush take Harm 2.
+
+4) Folk Hex & Excommunication (Attack +CHA)
+When you call down heaven's wrath or utter folk curses upon those denying you alms or shelter, roll+CHA.
+ WIN: Superstitious dread grips enemies; they drop weapons and kneel, or flee in panic abandoning whatever they carried.
+ HIT: Curse lands but choose one - random procession member also struck by hex taking Harm 1, or target's allies enraged launch immediate attack.
+ MISS: Curse falls flat or strikes your own procession; step Morale down by 1 as faith wavers and secular authorities move to arrest you for witchcraft.
+
+5) Chaucerian Scrounge (Exploration +INT)
+When you work roads, taverns, and shrine-gates for news, alms, or trade in fake relics and pardons, roll+INT.
+ WIN: Reliquary boxes fill and vital intelligence gathered; gain supplies for all plus one critical secret about the road ahead.
+ HIT: Supplies or news obtained but choose one - angry victim realizes pardon is forged raising alarm, or deliberately misleading gossip fed by rival faction.
+ MISS: Caught selling false salvation or picking pockets; step Size down by 1 as town bailiffs drag off several members for trial.
+
+6) Pillaging the Ungodly (Combat +STR)
+When the procession's mood turns dark and you descend upon a village, manor, or caravan accused of heresy to plunder supplies, roll+STR.
+ WIN: Overrun target in righteous fury; deal Harm 2 to defenders, gain vital supplies for all, step Morale up by 1 from victory.
+ HIT: Overrun them but choose one - take Harm 2 in brutal brawl, set fire to something valuable drawing attention, or a penitent falls stepping Size down by 1.
+ MISS: Defenders repel mob with heavy steel; take Harm 2, step Morale down by 1 as doubt creeps in, survivors rally for counterattack.
+

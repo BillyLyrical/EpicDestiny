@@ -1,0 +1,42 @@
+[III] Crowds / The Church | Heart: 2 | Size: 3 | Morale: 3
+Population: ~100 clergy and guards in the cathedral district, supported by a wider network of confessors.
+Signature: Looks(Imposing) Background(Clerical) Drive(Duty) Weapon(Martial) Armour(Heavy) Mobility(Foot) Kit(Influence)
+
+This sprawling hierarchy operates as a single spiritual machine, driven by High Vicars seeking power and Inquisitors craving purity. The Arch-Confessor hoards secrets while the rank-and-file enforce dogma through fear or faith. A deep fault line exists between pragmatic leaders who keep useful sinners alive for leverage and zealots demanding total purification. Logistically, they require physical cathedrals to anchor their authority; without a sacred threshold, their influence scatters across parishes. They move slowly but weigh heavily on any city they occupy, turning streets into processions and homes into confessionals.
+
+1) Seal of Confession (SOCIAL +INT)
+When you extract and leverage dark secrets revealed under holy confessional vows, roll+INT.
+ WIN: You secure total leverage without revealing your source; gain a Clue regarding their debts or allies.
+ HIT: Extract the secret, but choose 1: spend 1 Size to ensure silence, they demand absolution, or spend 1 Morale handling conflict.
+ MISS: The penitent realises their confession was weaponised; they publicly denounce the chapter, losing 1 Morale and 1 Clue.
+
+2) Anathema & Excommunication (PERFORMANCE +CHA)
+When you brand a target, organisation, or political rival a heretic and cast them out, roll+CHA.
+ WIN: Pious citizens shun the target entirely; they lose social standing and you gain a Clue on their network.
+ HIT: The decree holds, but choose 1: spend 1 Size suppressing debate, bribe guards to enforce it, or the target finds shelter.
+ MISS: The target proves your accusation false; lose 2 Morale as public faith shatters and a schism looms.
+
+3) Sacred Sanctuary (EXPLORATION +WIS)
+When you invoke holy ground to shelter an asset, prisoner, or rogue agent from secular authorities, roll+WIS.
+ WIN: Secular law cannot cross the threshold; the target is safe and you gain a Clue on their pursuers.
+ HIT: The sanctuary holds, but choose 1: spend 1 Size in standoff, spend 1 Morale maintaining supplies, or corruption enters.
+ MISS: Authorities break the holy boundary by force; lose 1 Size, lose 1 Morale, and reputation is tarnished.
+
+4) Inquisitorial Trial (RISK +STR)
+When you subject a suspected dissenter or enemy to aggressive inquisitorial interrogation, roll+STR.
+ WIN: The target breaks completely, signing a full confession and naming all co-conspirators; gain a Clue.
+ HIT: They confess, but choose 1: spend 1 Size during struggle, physical tells anger crowds, or spend 1 Morale managing brutality.
+ MISS: The suspect endures without breaking; the crowd views them as a martyr, dealing Harm 1 to your Heart and losing 1 Morale.
+
+5) Doctrinal Smear (SOCIAL +CHA)
+When you preach a fiery sermon to turn a congregation against an enemy, roll+CHA.
+ WIN: The congregation turns into a righteous mob; move the crowd to action and gain a Clue on their weakness.
+ HIT: The sermon stirs passion, but choose 1: spend 1 Size funding spectacle, skepticism lingers among elites, or lose 1 Size in rioting.
+ MISS: A rival theologian dismantles your sermon; lose 2 Morale and the mob turns its vocal anger on the pulpit.
+
+6) Miracle of the Relic (MAGIC +WIS)
+When you unveil a sacred relic or fake a divine sign to command absolute obedience, roll+WIS.
+ WIN: The faithful are awestruck and submit completely; restore 1 Size and gain a Clue regarding their devotion.
+ HIT: The display convinces the majority, but choose 1: spend 1 Morale enforcing silence, an observer notices the trick, or bribe the artisan.
+ MISS: The trick is exposed in front of the congregation; lose 2 Morale and face immediate riots over blasphemy.
+

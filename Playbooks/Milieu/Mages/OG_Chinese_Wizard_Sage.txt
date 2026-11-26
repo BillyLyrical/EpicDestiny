@@ -1,0 +1,50 @@
+[III] OG Chinese Wizard Sage | Heart: 3
+Caster: Level III: Primal (Elemental, Flora), Divine (Blessing, Banishing)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+You are a sage who has meditated for centuries on mountain peaks and in forgotten temples, pursuing the Tao through elemental mastery and ancestral communion. Your robes may be ragged but your eyes hold starlight; you speak in riddles that occasionally make sense even to yourself. Every attempt to restore balance creates new imbalance - when you heal one wound another opens, when you bring light a deeper shadow forms. You guide mortals toward enlightenment while yourself becoming increasingly strange: perhaps your skin has taken on the texture of bark, or ancestral voices have begun speaking through you without permission. The closer you draw to transcendence, the more you lose your humanity - and yet you cannot stop, for the Tao demands it.
+
+Cantrips:
+- Flame of the Phoenix: Summon a burst of purifying fire that destroys impurities.
+- Mist of the Mountain: Create thick mist to obscure vision and confuse pursuers.
+- Stone Skin: Harden your skin temporarily against physical harm.
+- Whirlwind Step: Move with supernatural speed and grace across any terrain.
+- Water's Embrace: Manipulate water to heal, extinguish, or create barriers.
+- Qi Blast: Release a concentrated burst of life energy at a distant target.
+
+1) Balance of Yin and Yang (Thematic +WIS)
+When you attempt to restore equilibrium to a person, place, or situation torn by opposing forces, roll+WIS.
+ WIN: The imbalance resolves; the target gains clarity, healing, or stability as appropriate.
+ HIT: Balance is restored but something else nearby falls into minor disharmony - the GM describes what shifts.
+ MISS: Your attempt backfires; the imbalance worsens and spreads to you personally, affecting your body or mind.
+
+2) Elemental Mastery (Magic +INT)
+When you command one of the Five Elements to act on your behalf in a moment of crisis, roll+INT.
+ WIN: The element responds perfectly, achieving your intended effect with precision and power.
+ HIT: The element aids you but proves unstable - it achieves your goal while causing an unintended side effect.
+ MISS: The element rebels; it acts against your intention or turns on you, dealing Harm 1.
+
+3) Path to Enlightenment (Social +CHA)
+When you guide someone through a moment of profound personal crisis toward understanding, roll+CHA.
+ WIN: They gain clear insight and take decisive, wise action aligned with their deepest values.
+ HIT: They understand but the truth burdens them; they act wisely yet at personal cost or sacrifice.
+ MISS: The insight overwhelms them; they withdraw into catatonia or make a rash decision to escape the knowledge.
+
+4) Dragon's Breath (Combat +INT)
+When you channel concentrated elemental fury into a devastating attack against a foe, roll+INT.
+ WIN: Your strike is precise and overwhelming, dealing Harm 3 to your target with no collateral damage.
+ HIT: You deal Harm 2 but the blast affects others nearby or leaves you momentarily exposed and vulnerable.
+ MISS: The energy escapes control; you deal no harm to your target but suffer Harm 1 yourself from backlash.
+
+5) Meditative Focus (Recovery +WIS)
+When you take a moment of stillness amid chaos to centre yourself, you may choose one effect without rolling. This cannot be interrupted once begun.
+- Gain heightened awareness: perceive hidden threats, lies, or opportunities in your immediate vicinity.
+- Recover from fatigue: restore your body as if you had rested for hours.
+- Perfect timing: prepare your next action so it lands at the optimal moment.
+
+6) Spirit of the Ancestors (Magic +CHA)
+When you call upon ancestral wisdom or power in a moment when mortal means fail, roll+CHA.
+ WIN: An ancestor manifests clearly and provides direct aid or unambiguous guidance tailored to your need.
+ HIT: They help but their assistance comes with a condition, cryptic message, or personal demand you must honour.
+ MISS: Something else answers your call - not an ancestor, but something older and less benevolent that takes notice of you.
+

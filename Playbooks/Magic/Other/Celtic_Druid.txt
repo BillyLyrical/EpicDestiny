@@ -1,0 +1,84 @@
+# The Celtic Druid Grimoire
+
+A weathered tome bound in cured boar hide, its pages stained with peat smoke and dried blood. Within lie the rites of the Celtic druids - magic drawn from sacrifice, animal spirits, and the thin places where this world bleeds into the Sidhe realm. Each spell demands a price: a life offered at the stone circle, a personal token surrendered to bind a geas, or the druid's own vitality spent to command the primordial beasts. The tradition holds that power flows through transaction - give the old gods what they hunger for, and they will answer with fire from the stars, mist that swallows armies, and the leathery hands of bog corpses rising to drag enemies into eternal mud.
+
+Cantrips:
+- Light a sacred fire that never dims or burns out.
+- Cause a small wound to bleed freely for a moment.
+- Make your voice carry across open ground without effort.
+- Turn fresh water slightly bitter or sweet at will.
+- Bind a loose thread into an unbreakable knot instantly.
+- Sense the direction of the nearest running stream or spring.
+
+1) Sacrifice of the Sacred Grove (I, Ritual/Boon, WIS)
+When you perform a ritual sacrifice at a sacred stone circle or oak grove to invoke the ancient gods for your coven's benefit:
+ WIN: Choose two boons: grant nearby allies immunity to fear and +1 damage until moonset, open a temporary gateway to the Sidhe realm for swift travel, or restore all lost vitality and cure curses affecting your companions.
+ HIT: The spirits accept the offering and you gain one boon, but choose 1: the sacrifice draws unwanted attention from Otherworld entities, the sacred site is left tainted and unusable for a season, or a rival druidic circle learns of your ritual.
+ MISS: The ancient spirits reject the offering and demand payment directly from your own vital force. Mark XP.
+
+2) The Wicker Titan (I, Conjuration/Minion, WIS)
+When you construct a wicker effigy filled with offerings and set it ablaze to animate as a servant of flame:
+ WIN: A towering wicker construct tears free from the earth, blazing with sacred fire. It obeys your commands until the flames burn out, striking fear into all who behold it.
+ HIT: The Wicker Titan rises and fights for you, but choose 1: its movements are erratic and it may strike allies as well as foes, the fire spreads to nearby flammable objects, or the construct crumbles sooner than expected.
+ MISS: The effigy catches fire but does not animate; instead the flames leap toward you in rejection. Mark XP.
+
+3) Decapitated Oracle (The Whispering Head) (I, Necromancy/Scout, WIS)
+When you sever and embalm the head of a slain adversary to preserve its knowledge beyond death:
+ WIN: The head reanimates as an undead oracle that speaks in dry whispers. It retains all living memories and can serve as a scout, lorekeeper, or informant indefinitely.
+ HIT: The head speaks and shares information, but choose 1: its mind is fractured by death and some answers are cryptic or wrong, it harbors malice toward you as its killer, or it must be fed regularly to remain active.
+ MISS: The embalming fails; the head decays rapidly and releases a foul stench that sickens nearby allies. Mark XP.
+
+4) Veil of the Otherworld (Féeth Fíada) (I, Illusion/Concealment, WIS)
+When you call upon the damp cold mist of the bog to shroud yourself and your companions from mortal sight:
+ WIN: A dense unnatural fog rolls in instantly. You and your allies become invisible within it and can pass through physical obstacles as ethereal phantoms for a short time.
+ HIT: The mist conceals you from mortal eyes, but choose 1: spirits and creatures of the dark can track you within it with ease, the fog lingers longer than intended and obscures your own vision, or animals become agitated and alert to your presence.
+ MISS: The mist forms but reveals you instead; it clings to your bodies like a shroud that marks you as targets. Mark XP.
+
+5) Geas of Binding Doom (I, Enchantment/Compulsion, WIS)
+When you speak a sacred oath or curse over a target while holding a piece of their hair, blood, or personal possession:
+ WIN: The target is bound by a magical prohibition or command that they cannot break without suffering. Violating the geas causes their blood to boil, dealing damage until they obey or die.
+ HIT: The geas takes hold, but choose 1: a loophole exists that the target can exploit if clever enough, the binding weakens over time and must be renewed, or the target gains insight into your own vulnerabilities in return.
+ MISS: Your words fall flat; the target laughs at your attempt and you feel their mockery echo in your bones. Mark XP.
+
+6) Augury of Entrails and Stars (I, Divination/Foresight, WIS)
+When you read the night sky or inspect the entrails of a sacrificial beast to peer into the threads of fate:
+ WIN: You receive three clear truths about upcoming danger, hidden secrets, or the precise outcome of a future action. The vision is vivid and actionable.
+ HIT: You glimpse what is to come, but choose 1: the fate revealed carries a heavy cost that cannot be avoided, the vision includes a dark omen that troubles your spirit, or you see only fragments that require interpretation.
+ MISS: The entrails are rotten or the stars are obscured; you perceive nothing but chaos and confusion. Mark XP.
+
+7) Cauldron of the Dark Moon (II, Alchemy/Potion, WIS)
+When you brew a concoction in a bronze cauldron over a fire fed by rowan wood and bone to create powerful elixirs:
+ WIN: You produce two doses of potent draughts chosen from: Potion of Iron Skin (massive damage reduction), Brew of Frenzied Blood (doubled speed and attack force at cost of reason), or Draft of True Death (subtle poison that rots organs over three days).
+ HIT: You brew one dose successfully, but choose 1: the vapors inflict hallucinations on you during preparation, a second unintended potion forms with unknown properties, or the cauldron cracks and must be replaced.
+ MISS: The mixture explodes in your face, scalding you and ruining all ingredients. Mark XP.
+
+8) Shape of the Primordial Beast (II, Transmutation/Shapechange, WIS)
+When you wrap yourself in the hide or skull of a wild animal and invoke its primal spirit to transform:
+ WIN: You become a monstrous giant variant of the beast - wolf, boar, bear, or raven. You gain all physical traits, natural weapons, and senses while retaining your full intellect for an extended period.
+ HIT: The transformation succeeds, but choose 1: the beast's predatory instincts overwhelm you periodically and you must struggle to avoid attacking allies, you cannot speak in this form, or reverting back causes severe fatigue.
+ MISS: The animal spirit rejects you; instead of transforming, you are crushed beneath the weight of the hide as it constricts around your body. Mark XP.
+
+9) Call of the Murderous Flock (II, Conjuration/Swarm, WIS)
+When you let out a guttural shriek to command the dark birds of the sky - ravens and crows - to descend upon your enemies:
+ WIN: A thick cloud of black-feathered predators attacks at your command. They blind enemies with their wings, tear at flesh with beaks and talons, or can carry messages across vast distances within hours.
+ HIT: The flock arrives and harries your foes effectively, but choose 1: they strip the area clean of all meat and small items including yours if unguarded, some birds turn on you in confusion, or the noise attracts unwanted larger predators.
+ MISS: No birds come; instead a single raven lands nearby and caws mockingly at your failure. Mark XP.
+
+10) Blight of the Barren Earth (II, Evocation/Curse, WIS)
+When you strike your staff into the earth and curse the soil in the name of the ancient dark deities:
+ WIN: Crops wither instantly across a wide area, fresh water turns to stagnant mud, and livestock become infertile. The land becomes desolate wasteland until you choose to lift the curse.
+ HIT: The blight takes hold as intended, but choose 1: it spreads unpredictably beyond your target area potentially affecting allies or neutral parties, the cursed land produces strange mutated growths that attract scavengers, or lifting the curse later requires a costly ritual.
+ MISS: The earth rejects your curse; instead fertile shoots sprout rapidly around you in mockery of your intent. Mark XP.
+
+11) Grasp of the Bog Corpse (III, Necromancy/Domain, WIS)
+When you call upon the preserved dead slumbering beneath peat bogs and earth mounds to defend a stronghold or region:
+ WIN: Leathery mud-drenched hands reach up from the ground across the entire domain. Enemies are pulled into the earth, immobilised or suffocated by the rising bog corpses that serve as an unending garrison answering only to you.
+ HIT: The bog corpses rise and entangle targets effectively, but choose 1: the ground remains treacherous mud for everyone including your own forces, some corpses are hostile remnants that attack indiscriminately, or the domain's soil becomes permanently waterlogged and unusable for agriculture.
+ MISS: Something older and hungrier answers your call; it rises from the bog not to serve you but to claim you as its next victim. Mark XP.
+
+12) Celestial Starfire Strike (III, Evocation/Siege, WIS)
+When you channel the cold destructive fire of the night constellations through a megalithic stone or silver rod to strike a fortified position:
+ WIN: A blinding pillar of silvery celestial fire crashes down from the sky onto your chosen location. It incinerates stone walls, wooden palisades, and flesh alike in an area large enough to destroy an entire encampment or breach a castle's defenses.
+ HIT: The starfire strikes with terrifying power as intended, but choose 1: the shockwave leaves you stunned and blind for several moments afterwards making you vulnerable, the heat ignites surrounding forests or structures beyond your target, or the strike attracts the attention of celestial beings who now watch your domain with interest.
+ MISS: The channeling backfires; the starfire arcs upward from the stone and strikes you instead, searing your flesh with cold that burns deeper than any flame. Mark XP.
+

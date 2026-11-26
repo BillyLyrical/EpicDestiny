@@ -1,0 +1,42 @@
+[I] Punks | Heart: 2 | Size: 2 | Morale: 3
+Population: ~25 rowdy teens and runaway recruits across three district hangouts, moving in packs of four to eight at a time
+Signature: Looks(Striking) Background(Underworld) Drive(Rebellion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A rowdy gang of rebellious teenagers armed with improvised weapons and spray paint, driven by an appetite for disruption. The Ringleader pushes for ever-bolder stunts that will make their tag known across the district; the cautious veteran who has seen friends hauled away, insists on protecting the crew first; Spike wants every act to be aesthetically perfect art rather than mere crime. Their fault line runs between notoriety and survival - some crave bigger risks for fame while others just want to stay free. They operate from three rooftop hangouts, moving in packs through alleys, crowds, and rooftops.
+
+1) Improvised Mayhem (COMBAT +STR)
+When you grab whatever is nearby - bottles, chains, traffic cones - to attack an opponent, roll+STR.
+ WIN: Deal Harm 2 and create an environmental hazard like spilled fuel or broken glass.
+ HIT: Deal Harm 1, but the makeshift weapon breaks or backfires, causing Harm 1 to a member caught in it.
+ MISS: The improvised weapon fails completely; the target deals Harm 2 to your nearest member.
+
+2) Too Fast to Catch (STEALTH +DEX)
+When you flee pursuers through narrow alleys, over rooftops, or through dense crowds, roll+DEX.
+ WIN: You escape completely, leaving no trail or witnesses behind.
+ HIT: You escape, but choose 1: drop something valuable, or lead pursuers toward a gang hideout.
+ MISS: You corner yourself in a dead end or walk straight into a police blockade.
+
+3) Back-Alley Network (EXPLORATION +INT)
+When you reach out through your network of runaways and street contacts for information or shelter, roll+INT.
+ WIN: You get exactly the information or hiding spot you need cleanly. Gain 1 Clue.
+ HIT: They help, but choose 1: they demand a risky favour in return, or the intel is incomplete.
+ MISS: Your contact turns out to be an informant and sells you out to police.
+
+4) Mob Mentality (SOCIAL +CHA)
+When you and your gang swarm and overwhelm a target in public where others can see, roll+CHA.
+ WIN: You subdue or humiliate them completely and vanish before authorities arrive. Gain 1 Clue about their connections.
+ HIT: You overwhelm them, but choose 1: someone gets hurt in the chaos (Harm 1 to a member), or damning evidence is left at the scene.
+ MISS: The target stands their ground or draws a lethal weapon, scattering your ranks; step Morale down by 1.
+
+5) Psychological Warfare (PERFORMANCE +CHA)
+When you taunt, mock, or vandalise a target's property to provoke a mistake, roll+CHA.
+ WIN: The target loses their cool, acting recklessly or revealing a critical secret. Gain 1 Clue.
+ HIT: They lash out, but choose 1: they call in overwhelming reinforcements, or they target an innocent bystander.
+ MISS: Your taunt fails to move them, and their cold response shatters your gang's morale; step Morale down by 1.
+
+6) Street Survival (RECOVERY +CON)
+When your gang endures a harsh beating, chemical tear gas, or severe cold without giving up, roll+CON.
+ WIN: You shake off the suffering and step Morale up by 1 as the ordeal bonds you tighter.
+ HIT: You survive the ordeal, but choose 1: step Size down by 1 as wounded members head home, or lose vital supplies.
+ MISS: The hardship breaks your gang's spirit; step Morale down by 1 and one member is left behind with Harm 2.
+

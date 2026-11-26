@@ -1,0 +1,35 @@
+[I] BookHound | Heart: 1
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+A BookHound believes every problem has been solved before, somewhere in the stacks. They carry knowledge like a second skin and treat personal libraries as psychological maps. Their ambition is grand - to understand all minds through what people read - yet their methods are intimate and often socially clumsy, gifting heavy tomes with earnest speeches that leave recipients bewildered or moved.
+
+1) Well-Read (Thematic +INT)
+When you encounter a strange creature, location, or magical effect and consult your mental library, roll+INT.
+ WIN: The GM tells you something useful and interesting about it. You may also ask one follow-up question from this list: What is its hidden weakness? What obscure history surrounds this? Who wrote the definitive text on this?
+ HIT: The GM tells you something interesting, but you must figure out how to make it useful yourself.
+ MISS: You recall a fact that is technically correct but misleading or outdated, leading you astray in a specific way the GM will describe.
+
+2) Peruse the Stacks (Exploration - no roll)
+When you spend time researching in a library, archive, or collection of written works, state your topic and pay one cost: take Harm 1 from fatigue, or give up an item to trade for access. You may ask the GM three questions about your topic; they answer truthfully based on what the texts contained. One question must be asked immediately; the other two can be asked later in the adventure when relevant.
+
+3) The Literary Underground (Social +CHA)
+When you enter a new town or city and seek out its bookstores, sellers, or fellow BookHounds, roll+CHA.
+ WIN: Choose two from this list: You find a cozy safe haven to rest or gather local rumours. A local proprietor owes you a favour or shares your niche passion. You locate a rare or obscure text available for trade. You learn which faction controls the flow of information in town.
+ HIT: Choose one.
+ MISS: You find the bookstore but it is closing down; the proprietor mentions a rival shop across town that might have what you need, but warns you about them specifically.
+
+4) The Searcher's Eye (Risk +WIS)
+When you hunt for a specific obscure book, scroll, or map, roll+WIS.
+ WIN: You pinpoint its exact location and who currently holds it.
+ HIT: You know where it is, but the GM chooses one complication from this list: It is part of a private heavily guarded collection. It is damaged or missing crucial pages. The current owner wants a steep or dangerous favour in exchange.
+ MISS: You find the wrong edition or a forgery that looks authentic; you only realise when someone else points it out, embarrassing you publicly and alerting them to your search.
+
+5) The Right Book at the Right Time (Social +CHA)
+When you gift, lend, or swap a carefully chosen book to an NPC alongside tailored words of advice, describe the book and your pitch, get table agreement that it fits, then roll+CHA.
+ WIN: Choose one from this list: The NPC's outlook shifts permanently in a direction you intended. The NPC considers you a trusted confidant and offers significant aid or loyalty. The NPC takes immediate concrete action based on what they read.
+ HIT: The book affects them, but in an unexpected way; the GM describes a specific change in their behaviour that is not quite what you planned.
+ MISS: They dislike the book or your choice offends them; they mention it to others and you gain a reputation for poor taste among their circle.
+
+6) Shelf Analysis (Thematic - no roll)
+When you inspect someone's personal book collection and chat with them about it, spend ten minutes of their time. You learn one truth about them from this list: what they secretly fear or desire, how to best persuade or deceive them, or what tactical mistake they are likely to make in conflict. However, they now know you have been studying them closely and may be wary of your intentions going forward.
+

@@ -1,0 +1,39 @@
+[III] Barbarian / Epic Barbarian | Heart: 4
+Signature: Looks(Imposing) Background(Outsider) Drive(Ambition) Weapon(Heavy) Armour(Heavy) Mobility(Foot) Kit(Combat)
+
+The Epic Barbarian is a force of nature wrapped in scarred flesh and heavy iron, roaring into battle as if the world itself should tremble. He craves conquest not for gold but for the moment when enemies realise they face something older than their kingdoms - a living monument to ruin who treats death as a personal adversary that keeps trying and failing to collect its due. His power comes from excess: too loud, too bloody, too much of everything.
+
+1) Bloodstorm Fury (COMBAT +STR)
+When you enter battle with a roar that splits the sky, roll+STR. On a 10+, choose 3; on a 7-9, choose 1:
+ WIN: Ignore all enemy armour for this fight
+ WIN: One enemy must flee in terror or stand frozen
+ WIN: Strike first against every enemy currently within reach
+ WIN: Recover from one Harm for each enemy you slay
+
+2) Unbreakable Titan (RISK +CON)
+When you endure a blow that would slay a lesser man, roll+CON.
+ WIN: Laugh as the steel breaks upon your flesh; take no Harm and the foe reels in terror
+ HIT: Take half the Harm (round down); your roar staggers one enemy who must drop their guard or flee
+ MISS: You stagger but do not fall; take the full Harm, however your blood sprays onto a nearby foe who must flee or face you alone
+
+3) King of Ruin (SOCIAL +CHA)
+When you stand victorious atop a mound of corpses and demand tribute from witnesses, roll+CHA.
+ WIN: They give you what you ask; you gain one Clue about their secrets as they tremble before your might
+ HIT: They obey and hand over what you demand; however, one watcher's eyes burn with hidden resentment that will betray you when the moment is right
+ MISS: They refuse or mock your claim; one among them draws steel or calls for guards, forcing you to fight for your tribute or retreat in shame
+
+4) Champion of the Old Ways (MAGIC +INT)
+When you call upon the primal gods who drink blood and eat souls, roll+INT.
+ WIN: The spirits answer fully; your weapon burns with cursed fire that ignores armour, or shadows strike your foes for Harm 2
+ HIT: Gain the spirit's aid as on a WIN; however, choose one cost: take Harm 1 from your own blood, forget one fact about yourself, or an ally takes Harm 3
+ MISS: The spirits hear and laugh; you gain nothing, instead they send a wound that will not heal (Harm 2) or a vision that haunts you until appeased
+
+5) Wrath of the Frozen Wastes (EXPLORATION +WIS)
+When you fight in a place of death and draw power from lingering anguish, roll+WIS.
+ WIN: The dead lend you their strength; your strikes deal Harm 3 instead of normal until dawn, plus one Clue about what died here
+ HIT: Their voices howl as they empower you; your strikes deal Harm 2 until dawn, however take Harm 1 from mental strain and endure one haunting vision
+ MISS: The dead reject you; one corpse rises momentarily to strike you for Harm 2 before collapsing again into dust
+
+6) The Last, The Endless (THEMATIC)
+At the start of any battle, you may declare yourself the last thing your enemies will ever see. If you do: your critical hits dismember or decapitate without roll; when reduced to 0 HP, you rise once more with 1 HP as death itself hesitates. However, after the battle ends, the GM will impose one lasting consequence of cheating death - a wound that never fully heals, an enemy who now knows how to kill you, or a debt to some ancient power that must be repaid in blood.
+

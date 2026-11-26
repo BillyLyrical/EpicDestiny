@@ -1,0 +1,87 @@
+# The Evocation Grimoire
+
+A grimoire of blunt force and roaring flame, compiled from battlefield notes by evokers who favoured decisive destruction over subtlety. Its pages detail the channeling of raw arcane energy into missiles, beams, and explosions - magic meant to shatter fortifications, melt armour, and reduce enemies to ash. The spells within demand precision under pressure; misjudged timing or unstable focus can turn the caster's own power against them. Practitioners of this tradition are known for their willingness to trade collateral damage for overwhelming results.
+
+Cantrips
+- Spark a flame into existence with a snap of your fingers.
+- Create a brief flash of light to blind or signal allies.
+- Generate a small burst of heat to warm hands or scorch paper.
+- Produce a crackling electrical spark that jumps between your fingertips.
+- Emit a sharp, attention-grabbing pop of sound without any source.
+- Cause a minor object to rattle with sudden kinetic energy.
+
+Tier I
+1) Force Missile (I, Evocation/Combat, INT)
+When you manifest a guided dart of pure energy at a target in a room:
+ WIN: The missile strikes unerringly, ignoring cover and mundane armour.
+ HIT: The missile hits, but choose 1: the force impact shatters nearby delicate objects, the bright flash draws attention to you, or the recoil destabilises your footing.
+ MISS: The energy instability causes the missile to detonate prematurely in your face. Mark XP.
+
+2) Searing Arc (I, Evocation/Combat, DEX)
+When you direct a beam of concentrated thermal energy at a foe or barrier in a room:
+ WIN: The beam melts through metal, stone, or flesh, leaving a devastating burn.
+ HIT: It burns the target, but choose 1: the intense heat scorches your own gear, smoke fills the immediate area, or it consumes your magical focus.
+ MISS: The beam reflects off a hard surface, striking an ally or valuable equipment. Mark XP.
+
+3) Kinetic Pulse (I, Evocation/Exploration, STR)
+When you release a shockwave of force to blast open a heavy door or knock back a target in a room:
+ WIN: The force impact shatters the barrier or hurls the target back into an obstacle.
+ HIT: The pulse strikes, but choose 1: deafening noise alerts the surrounding area, structural debris falls nearby, or the blowback knocks you down.
+ MISS: The shockwave recoils into your body, leaving you stunned and breathless. Mark XP.
+
+4) Arcing Discharge (I, Evocation/Crafting, INT)
+When you channel a sudden electrical spark into a mechanism, puddle, or creature in a room:
+ WIN: The electrical arc short-circuits mechanisms, ignites flammables, or shocks a target into dropping their weapon.
+ HIT: The spark jumps, but choose 1: it arcs unpredictably to a nearby metal object, it leaves your hands numb, or the light flickers out rapidly.
+ MISS: The charge surges backwards, shocking you severely and destroying metallic components on your person. Mark XP.
+
+5) Fireball (I, Evocation/Combat, INT)
+When you hurl an exploding orb of flame at a cluster of foes or objects in a room:
+ WIN: The fireball detonates on impact, engulfing the target area in searing flames that consume everything within it.
+ HIT: The blast erupts, but choose 1: friendly units near the perimeter suffer collateral burns, rampant fires break out across nearby combustibles, or thick smoke fills the room and blinds everyone for the scene.
+ MISS: The orb detonates early, engulfing you and your immediate allies in flame. Mark XP.
+
+6) Chain Lightning (I, Evocation/Combat, DEX)
+When you release a bolt of high-voltage energy that leaps between targets in a confined space:
+ WIN: The bolt strikes your primary target and arcs cleanly to multiple secondary foes within the room, frying their gear and bodies.
+ HIT: The bolt leaps, but choose 1: the arc jumps to an unintended neutral or friendly target nearby, the thunderclap deafens everyone in the immediate area, or the surge drains your stamina noticeably.
+ MISS: The electrical arc grounds through your body, paralysing your muscles momentarily. Mark XP.
+
+Tier II
+7) Wall of Force (II, Evocation/Exploration, WIS)
+When you weave an invisible, solid barrier of arcane energy across a corridor, bridge, or open space:
+ WIN: An indestructible wall blocks all physical attacks, projectiles, and passage for the scene.
+ HIT: The barrier forms, but choose 1: it cuts off line of sight and communication for your allies, maintaining it prevents you from moving, or it flickers when struck with heavy force.
+ MISS: The force wall collapses upon creation, releasing a violent kinetic pulse that knocks everyone nearby down. Mark XP.
+
+8) Disintegration Beam (II, Evocation/Combat, INT)
+When you project a ray of matter-dissolving energy at a fortified position, heavy weapon, or armoured foe on the battlefield:
+ WIN: The beam reduces stone, metal, or flesh to fine dust, creating a massive breach or vaporising the threat entirely.
+ HIT: The beam disintegrates its target, but choose 1: intense energy leaks out to injure nearby allies, the ray cuts through unintended structures behind the target, or the effort drains your magical reserves completely.
+ MISS: The beam refracts violently, vaporising your own cover or weapon instead. Mark XP.
+
+9) Orbital Cataclysm (II, Evocation/Narrative, INT)
+When you call down a rain of arcane fireballs and strikes over an enemy encampment or fortified position:
+ WIN: Systematic devastation sweeps the target zone, crushing troops, shattering fortifications, and breaking enemy morale across the entire area.
+ HIT: The bombardment strikes, but choose 1: civilian infrastructure within the zone is completely levelled in the chaos, rampant fires turn into a firestorm that spreads beyond the target area, or the landscape becomes permanently cratered and scarred.
+ MISS: The targeting strays, bringing the devastating barrage down directly onto your own lines or stronghold. Mark XP.
+
+10) Nova Blast (II, Evocation/Risk, STR)
+When you detonate a massive radial shockwave of pure arcane power centred on your own position across the battlefield:
+ WIN: Everything in the surrounding sector is blasted away, pulverised, and flattened while you remain unscathed at the eye of the storm.
+ HIT: The nova erupts, but choose 1: the shockwave destabilises the ground beneath you, the extreme pressure deafens you permanently in one ear, or allies nearby are caught in the blast wave.
+ MISS: The energy implodes instead of exploding, crushing you under hyper-dense kinetic pressure. Mark XP.
+
+Tier III
+11) Annihilation Cascade (III, Evocation/Narrative, INT)
+When you unleash an escalating chain reaction of destructive magic across an enemy domain's military infrastructure:
+ WIN: Fortresses fall, army bases collapse, and the enemy domain's capacity to wage war is systematically destroyed in a single devastating cascade.
+ HIT: The cascade sweeps the realm, but choose 1: the energy chain reaction continues out of control past the intended borders, the sky becomes permanently scarred with arcane storms over the affected region, or the domain's ley lines burn out completely, altering its magical landscape forever.
+ MISS: The chain reaction loops back to your point of origin, obliterating your own domain and army in the process. Mark XP.
+
+12) Total Entropy (III, Evocation/Thematic, INT)
+When you channel raw unmaking energy against an enemy's greatest stronghold or seat of power:
+ WIN: Matter and energy lose cohesion at your command - the target structure unravels into cosmic dust, its defenders and resources reduced to nothing in a single cataclysmic moment.
+ HIT: Reality dissolves around the target, but choose 1: physical laws within the domain become permanently unstable, your own body begins to disintegrate into raw ambient power as you channel the effect, or a void opens at the site that continues to consume surrounding matter over time.
+ MISS: The energy backlash unearths absolute entropy at your location, tearing apart your own position and erasing everything nearby into nothingness. Mark XP.
+

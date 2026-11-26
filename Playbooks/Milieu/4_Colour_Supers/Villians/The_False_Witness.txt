@@ -1,0 +1,41 @@
+[II] 4 Colour Supers / The False Witness | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+A master manipulator who wins by turning order against itself, forging evidence and twisting testimony until the justice system convicts exactly whom they choose. They believe reality is malleable - that truth is whatever can be proven in court or printed in headlines. Their elaborate webs of lies eventually collapse under their own weight, trapping them alongside their victims in a snare of their own making.
+
+1) Forged Proof (Social +CHA)
+When you present forged evidence to implicate someone in a crime, roll+CHA.
+ WIN: Authorities believe your proof completely and act immediately against your target.
+ HIT: They're convinced but demand one more piece of corroboration - give them a lead or risk suspicion falling back on you.
+ MISS: Someone notices a flaw in your evidence and now scrutinises you instead.
+
+2) The Fall Guy (Risk +INT)
+When you frame someone else for a crime you committed, roll+INT.
+ WIN: Your patsy takes the fall cleanly - no questions asked, case closed.
+ HIT: It mostly sticks but one loose end remains - choose: a key witness stays doubtful or you left something incriminating behind.
+ MISS: The scheme backfires - both you and your intended scapegoat are now wanted.
+
+3) Reluctant Witness (Performance +WIS)
+When you manipulate someone through the performance of reluctant, honest testimony, roll+WIS.
+ WIN: They believe your narrative completely and act as you direct.
+ HIT: They'll do what you want but demand something in return - leverage, money, or a promise you may not keep.
+ MISS: They see through your performance and now know your game - they're angry and suspicious of everyone around them.
+
+4) Legal Vise (Thematic +INT)
+When you exploit legal loopholes or corrupt officials to evade justice, choose 1:
+ - Present irrefutable documentation proving your innocence (requires prior preparation).
+ - Bribe a key official with something they value more than the truth.
+ - Exploit a technicality that dismisses the case but leaves you vulnerable to future charges.
+
+5) Poisoned Pen (Crafting +DEX)
+When you create a flawless forged document, roll+DEX. Your forgery gains one Flaw unless you spend time perfecting it:
+ WIN: No Flaws - your document withstands expert scrutiny indefinitely.
+ HIT: One minor Flaw that could be discovered under close examination or by someone with specific expertise.
+ MISS: Two significant Flaws that will likely be noticed, potentially undermining your entire scheme.
+
+6) The Web Tightens (Narrative +CHA)
+When you have spent at least one scene building lies against a target and now spring your trap, roll+CHA.
+ WIN: Your accumulated deceptions collapse around them - they're ruined by their own "actions."
+ HIT: They fall but suspect manipulation - they'll search for the hand behind it all.
+ MISS: The weight of your fabrications crushes you instead - your web becomes a snare for yourself.
+

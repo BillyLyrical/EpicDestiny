@@ -1,0 +1,42 @@
+[I] Crowds / Pack of Wolves | Heart: 2 | Size: 3 | Morale: 3
+Population: ~8-15 adult wolves plus yearlings and pups in the den, moving as one body through brush and shadow
+Signature: Looks(Imposing) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+A feral brotherhood bound by silent coordination and shared hunger. The Alpha pushes for bigger kills and territorial expansion; the Mourning Howler insists on ritual over fallen kin and caution at borders. Yearlings test boundaries, and rival lone wolves circle waiting for weakness. The pack cannot be everywhere at once - while hunters stalk, others must guard the den and pups. They leave scent trails, make noise when feeding, and their presence turns quiet woods into contested ground.
+
+1) Throat-Loom Pounce (COMBAT +STR)
+When the pack leaps simultaneously to drag down a target: roll+STR.
+ WIN: The target is pinned and savaged; deal Harm 2 with no harm to the pack.
+ HIT: You bring the target down, but choose one: take Harm 1 in the threshing frenzy, step Size down by 1 as a wolf is thrown off, or the target thrashes free.
+ MISS: The target repels the surge with brutal force; take Harm 2 and step Morale down by 1.
+
+2) Silent Flanking (STEALTH +DEX)
+When the pack moves through brush or shadow in absolute wordless synchronisation to encircle a target: roll+DEX.
+ WIN: You surround the target without sound, gaining a clear opening for your next action.
+ HIT: You get into position, but choose one: step Size down by 1 as a yearling snaps a twig, leave a clear scent trail, or a keen observer catches a glint of eyes.
+ MISS: The stalk is broken; take Harm 2 and you are caught in the open.
+
+3) Scent of the Quarry (EXPLORATION +INT)
+When the pack reads wind, earth, and scent trails to track prey or secrets: roll+INT.
+ WIN: You learn three facts about the quarry's direction, numbers, or physical state.
+ HIT: You learn one fact, but choose one: step Morale down by 1 as the trail grows cold, pick up a confusing secondary scent, or cross into rival territory.
+ MISS: The scent trail leads directly into an ambush; take Harm 2 and step Morale down by 1.
+
+4) Mourning Howl (PERFORMANCE +WIS)
+When the pack raises a haunting howl to honour fallen kin, intimidate foes, or call across distances: roll+WIS.
+ WIN: Enemies freeze in primal dread or allies take heart; gain a Clue about nearby threats and your next action has clear advantage.
+ HIT: The howl echoes powerfully, but choose one: step Morale down by 1 as sorrow overwhelms a packmate, reveal your exact location, or provoke a territorial response.
+ MISS: The howl is cut short by sudden attack; take Harm 2 and lose the Clue you might have gained.
+
+5) Language of Silences (NARRATIVE +CHA)
+When the pack uses subtle ear-flicks, tail-signals, and eye-contact to coordinate complex tactics without sound: roll+CHA.
+ WIN: The pack executes a flawless manoeuvre that catches everyone off guard; your next action proceeds unopposed.
+ HIT: The manoeuvre succeeds, but choose one: step Morale down by 1 as signals are misread, a target senses the trap forming, or you lose tactical positioning.
+ MISS: The signal fails, causing chaos in the ranks; take Harm 2 and step Morale down by 1.
+
+6) Relentless Pack Pursuit (RISK +DEX)
+When the pack runs a target down across miles of terrain until the quarry collapses from exhaustion: roll+DEX.
+ WIN: The target is completely cornered or exhausted; deal Harm 2 and strip all their defensive options.
+ HIT: You run them down, but choose one: step Size down by 1 from sheer physical exhaustion, take Harm 2 from hazardous terrain, or the target makes a desperate last stand in cover.
+ MISS: The quarry escapes into impassable terrain or sets a deadly trap; step Size down by 1, step Morale down by 1, and take Harm 2.
+

@@ -1,0 +1,50 @@
+[II] Conjurer | Heart: 2
+Caster: Level II: Arcane (Spatial, Transmutation)
+Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+You wield power by calling forth forces beyond your control. Every conjuration is a gamble - you command what you cannot fully master, and the entities or objects you bring into being may have agendas of their own. Your grand ambitions constantly collide with petty reality: the fearsome beast that arrives as a whimpering thing, the perfect weapon that jams at the crucial moment, the trap that catches your ally instead. You maintain an air of effortless authority while secretly bracing for what might go wrong next.
+
+Cantrips:
+- Create a small object from thin air (coin, button, pebble)
+- Make an inanimate object twitch or shudder briefly
+- Swap positions of two small items within arm's reach
+- Cause a faint shimmering illusion to appear over an object
+- Summon a brief puff of smoke or spark at your fingertips
+- Make a locked door click open for just one person
+
+1) Conjure Object (Magic +INT)
+When you create something from thin air through ritual or willpower, roll+INT.
+ WIN: You conjure exactly what you need, stable and useful.
+ HIT: You conjure it but choose one: temporary (lasts until scene's end), flawed in some way, or draws unwanted attention.
+ MISS: The object manifests wrong - the GM describes how it differs from your intent; it may be harmful or attract something worse.
+
+2) Summon Entity (Magic +CHA)
+When you call forth a creature or spirit from another plane, roll+CHA.
+ WIN: The entity arrives, obeys your command, and does not notice you.
+ HIT: It arrives but choose one: it has its own agenda, it's weaker than expected, or it marks you for later attention.
+ MISS: Something else answers the call - the GM describes what emerges and what it wants from you.
+
+3) Animate Artifact (Magic +WIS)
+When you pour life-force into an object to make it move or act, roll+WIS.
+ WIN: The artifact obeys your mental commands perfectly; you're free to do other things while it works.
+ HIT: It moves and acts but you must maintain constant vocal or physical attention on it - you can't do anything else until the task is done.
+ MISS: The artifact animates with its own will and takes off doing something of its own choosing.
+
+4) Lay Trap (Risk +DEX)
+When you set up a magical snare for an intruder or foe, roll+DEX.
+ WIN: The trap is hidden, effective, and triggers exactly as planned.
+ HIT: It works but choose one: obvious to careful inspection, could catch allies too, or setting it up exposed you.
+ MISS: The trap misfires - the GM describes who or what it catches instead.
+
+5) Exchange Places (Magic +INT)
+When you swap the positions of two objects or creatures within sight, roll+INT.
+ WIN: Both arrive safely at their new locations, exactly as intended.
+ HIT: The exchange happens but choose one: something small gets left behind, both parties are disoriented for a moment, or it leaves traces that can be followed.
+ MISS: One or both end up somewhere unexpected - the GM describes where and what they find there.
+
+6) Overreach (Thematic +CHA)
+When you push your conjuring beyond safe limits to achieve something extraordinary, roll+CHA.
+ WIN: You accomplish the impossible feat and nothing goes wrong.
+ HIT: You succeed but choose one: take Harm 1 from strain, a random object nearby animates briefly, or you attract attention of something distant and powerful.
+ MISS: The forces you've unleashed overwhelm you - take Harm 2 and the GM describes what breaks loose.
+

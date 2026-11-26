@@ -1,0 +1,40 @@
+[II] Crowds / Scurvy Hands | Heart: 2 | Size: 2 | Morale: 2
+Population: ~40 toothless hands, three mates, a one-legged cook and a monkey, all aboard one hull; ashore they thin to a dozen.
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Light) Armour(None) Mobility(Vehicle) Kit(Combat)
+
+Forty anonymous hands sign the Articles with a cross and vote on everything, because a vote is the only proof they exist. The Quartermaster keeps the Articles and wants an even split with his cut on top; The Bosun wants the ship worked and settles arguments with a belaying pin; the one-legged Cook sells every rumour for grog. The fault line is ink against pin: they follow whoever fed them last, and they are always one short share from mutiny. Idle, they count as ship's fittings and nobody recalls their faces. Barefoot, they cannot march inland or move quietly, and they cannot sail without water, grog, and a hull somebody else pays for.
+
+1) Call The Vote (SOCIAL +CHA)
+When any hand shouts a grievance the whole crew can hear and calls for a vote under the Articles, roll+CHA.
+ WIN: The crew adopts it as their standing order and steps Morale up by 1; Tallow must obey it or be ignored for the scene.
+ HIT: It carries, but the losing half sulks below: step Size down by 1, or Grist whispers that the speaker wants their shares.
+ MISS: The crew splits into shouting halves. Step Morale down by 1; Tallow ends the vote with a belaying pin, Harm 1 to the loudest.
+
+2) Board In A Rabble (COMBAT +STR)
+When the crew swarms over a rail or through a tavern door onto a foe they plainly outnumber, with their mates watching, roll+STR.
+ WIN: They take the deck. Deal Harm 2 to the defenders; the survivors yield the colours, the keys, and the way below.
+ HIT: They take it, but half stop to loot: choose - Harm 2 from a rallying officer, or the enemy captain escapes clean.
+ MISS: The first man down screams and the mob recoils, jamming the gangway. Harm 1 to the front rank; step Morale down by 1.
+
+3) Send The Monkey (STEALTH +DEX)
+When the crew sends the monkey or the smallest hand through a scuttle, window, or gap no grown sailor fits, roll+DEX.
+ WIN: It returns with the one small thing named aloud - keys, chart, strongbox lid - and a Clue about where it went.
+ HIT: It brings the thing back, plus something shiny it stole: the owner is now hunting the crew through the harbour.
+ MISS: It bolts into the rigging with the prize. Everything stops while forty men chase it; the alarm is raised and the watch arrives.
+
+4) Haul To The Last Verse (PERFORMANCE +CON)
+When the crew strikes up a shanty to haul against a hazard, and no man will stop before the verse ends, roll+CON.
+ WIN: The work is done against the odds, and the crew will not break this scene: they hold station through fire, boarding, or flood.
+ HIT: The verse finishes the job, but nobody stops singing: the hazard worsens, or the haulers take Harm 1 and step Size down by 1.
+ MISS: The verse collapses into coughing and the rope is lost. Harm 1 to the haulers; step Morale down by 1 as they blame the song.
+
+5) Name The Unlucky One (THEMATIC +WIS)
+When the leads let the crew decide who aboard has brought the bad luck - a prisoner, a passenger, a name unspoken - roll+WIS.
+ WIN: Grist finds a loophole: rename the ship, repaint the figurehead, sail at dawn. The crew acts, and the named one is spared.
+ HIT: They act only after the ritual: a goat, a coin under the mast, a day lost. The named one is watched, not harmed.
+ MISS: The crew locks the named one in the hold and will not sail until they are put ashore. Step Morale down by 1.
+
+6) Count The Shares (NARRATIVE)
+When plunder is laid on the capstan, the crew counts shares before the wounded, the repairs, or any promise made to strangers. Until the split is finished, they obey no order to fight.
+Choose one: step Morale up by 1, or step Size up by 1 as paid hands bring their tavern friends aboard. Either way, every man takes his cut of whatever gear is loose, including anything promised to allies, and Grist hands over a Clue naming who has been shorting the split.
+

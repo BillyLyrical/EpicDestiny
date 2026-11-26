@@ -1,0 +1,40 @@
+[II] Trickster | Heart: 2
+Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Trickster lives by wit and guile, turning every situation into a game where they hold the cards. They thrive on chaos, deception, and clever schemes that leave their marks wondering what hit them. Whether fast-talking their way out of trouble or setting up elaborate cons, the Trickster always has another angle, another trick up their sleeve. Their greatest strength is also their weakness: they never know when to stop playing.
+
+1) Silver Tongue (Social +CHA)
+When you fast-talk or deceive someone, roll+CHA.
+ WIN: They believe completely and act as you suggest.
+ HIT: They believe but choose one: they have lingering doubts; they demand something in return; your lie has an unintended consequence.
+ MISS: They see through your deception and react with suspicion or hostility.
+
+2) Mischief and Capers (Social +CHA)
+When you execute a complex scam on someone, roll+CHA. On 10+, choose 3. On 7-9, choose 2.
+ - They lose something or someone valuable to them.
+ - They lose the respect of their peers or superiors.
+ - They never discover it was you who did this.
+ - They owe you a favour or payment for what happened.
+ - You gain a Clue about their secrets or vulnerabilities.
+
+3) Misdirection (Stealth +DEX)
+When you create a distraction or diversion to escape or manipulate, roll+DEX.
+ WIN: Your distraction works perfectly; you slip away unseen or position yourself advantageously.
+ HIT: It works but choose one: it draws unwanted attention elsewhere; you leave something behind; the effect is brief and you must act fast.
+ MISS: Your plan backfires spectacularly and everyone notices you.
+
+4) Prankster's Gambit (Risk +INT)
+When you set up a prank, trap, or clever scheme in advance, roll+INT.
+ WIN: Your scheme triggers exactly as planned; describe the satisfying result.
+ HIT: It works but choose one: it is weaker than intended; your target figures out it was you; it has an unintended side effect.
+ MISS: Your scheme fails and becomes the butt of the joke yourself.
+
+5) Quick Reflexes (Risk +WIS)
+When someone tries to catch, harm, or surprise you, roll+WIS.
+ WIN: You turn their attempt against them; they stumble while you gain the upper hand.
+ HIT: You escape but choose one: you leave something important behind; you take Harm 1 in the process; you draw attention to yourself.
+ MISS: They catch you off guard and seize control of the situation.
+
+6) Tricky (Thematic)
+When you roll and get a miss on one of your own moves, you may declare that your failure creates an opening or advantage for later. The GM describes what this advantage is - surprise, information, or positioning. You can only do this once per scene.
+

@@ -1,0 +1,50 @@
+[II] OG Metalurgist | Heart: 3
+Caster: Level II: Arcane (Transmutation)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+The OG Metalurgist channels the Wind of Metal, Chamon's breath that turns ore to gold and flesh to statue. They transmute matter with alchemical fire and ritual, commanding metal to live, flow, and guard. But each working draws them closer to the metal itself - their skin hardens, their thoughts grow rigid, their blood runs silver. They pursue perfect transformation while becoming an artifact of it, a wizard slowly petrifying into their own masterpiece.
+
+Cantrips:
+- Turn a coin into a small blade or tool
+- Reshape a key to fit any lock
+- Make a dropped object bounce like mercury
+- Harden your skin briefly against a cut
+- Ring a bell without touching it
+- Leave a trail of golden dust marking your path
+
+1) Transmute (MAGIC +INT)
+When you transform one substance into another through alchemical means, roll+INT.
+ WIN: The transformation is flawless and permanent.
+ HIT: It works but the new material is unstable or flawed - brittle, misshapen, or temporary.
+ MISS: The transmutation goes wrong, creating something dangerous that affects you or nearby objects.
+
+2) Chamon's Embrace (RISK +CON)
+When you draw on raw metal power to amplify your magic, accepting the Wind of Metal's influence, roll+CON.
+ WIN: Your spell is greatly amplified and you resist corruption.
+ HIT: Amplified but you undergo a change - metallic skin patch, rigid thoughts, golden eyes, or alchemical scent.
+ MISS: Severe alteration that persists and complicates your life in concrete ways.
+
+3) Animate Metal (MAGIC +CHA)
+When you bring an inanimate metal object to life as servant or guardian, roll+CHA.
+ WIN: It obeys perfectly with intelligence and strength.
+ HIT: It works but is slow, literal-minded, or requires constant attention.
+ MISS: It goes berserk, misinterprets commands catastrophically, or turns on someone nearby.
+
+4) Quicksilver Step (RISK +DEX)
+When you turn your body to liquid metal to slip through spaces or avoid harm, roll+DEX.
+ WIN: You pass through unharmed and reform instantly.
+ HIT: You escape but feel unstable, nauseous, or take a moment to reform.
+ MISS: You lose cohesion, spill out too far, or find yourself trapped in fluid form.
+
+5) Gilded Ward (COMBAT +CON)
+When you raise a protective barrier of enchanted metal around yourself or others, roll+CON.
+ WIN: The ward is strong and lasts through significant assault.
+ HIT: It holds but weakens quickly or saps your energy.
+ MISS: The ward forms but has a fatal flaw - gap, brittleness, or it traps someone inside.
+
+6) Metallomantic Resonance (EXPLORATION +WIS)
+When you attune to metal vibrations to detect hidden objects, creatures, or mechanisms, roll+WIS.
+ WIN: You sense all nearby metal with clarity and precision.
+ HIT: You detect metal but the resonance is overwhelming or attracts unwanted attention.
+ MISS: The vibrations mislead you or reveal something you wished to keep hidden.
+

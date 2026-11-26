@@ -1,0 +1,38 @@
+[III] Pirate / Corsair | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Ambition, Rebellion) Weapon(Martial) Armour(Standard) Mobility(Transport) Kit(Combat, Influence)
+
+A corsair commands the open sea through bold raids and cunning strategy. You lead boarding charges against fortified ships, outmaneuver pursuers across treacherous waters, and build your fleet's power by capturing prizes and securing supply lines. Your ambition drives you to challenge naval authorities and rival captains alike, but maintaining crew loyalty and managing logistics constantly test your resolve.
+
+1) Boarding Action (COMBAT +STR)
+When you lead a charge onto an enemy ship or fortification, roll+STR.
+ WIN: Your crew overwhelms the defenders. Seize a key asset such as cannons, supplies, or a prisoner, and your crew suffers no losses.
+ HIT: You gain the upper hand but choose one: a defender lands a telling blow on you (Harm 2), reinforcements arrive to contest the boarding, or the enemy scuttles something valuable aboard.
+ MISS: The defenders hold firm. Your boarding party takes Harm 3 and must retreat under fire, leaving behind wounded and equipment.
+
+2) Master of the Tides (EXPLORATION +DEX)
+When you outmaneuver an enemy vessel in pursuit or escape, roll+DEX.
+ WIN: You gain the advantage. Force them into a hazard such as reefs or storms, close to boarding range instantly, or lose them entirely if fleeing.
+ HIT: You gain ground but at a cost. Choose one: your sails fray and slow you for the rest of the chase, a crewman is lost overboard, or you burn extra supplies to maintain speed.
+ MISS: The enemy gains position on you. They bring their guns to bear while you are exposed, or you are driven onto dangerous shallow water where grounding threatens.
+
+3) Prize Crew (SOCIAL +CHA)
+When you capture a ship and install a skeleton crew to sail it, roll+CHA.
+ WIN: Your prize crew remains loyal and effective until you next make port. The captured vessel joins your fleet without incident.
+ HIT: Choose one: the new crew is green and less reliable in battle, they are resentful and may mutiny if not treated well, or the ship is damaged and slows your fleet's movements.
+ MISS: The prize crew turns on you or deserts at the first opportunity. You lose the captured vessel entirely and gain enemies who will report your position to rivals.
+
+4) Broadside Barrage (COMBAT +INT)
+When you order a devastating cannon volley against an enemy ship, roll+INT.
+ WIN: Your salvo cripples the target. Choose one effect: their masts are shattered and they drift dead in the water, their guns are silenced for the rest of the engagement, or their hull is breached and they begin sinking.
+ HIT: Your volley hits but choose one complication: you expend double ammunition, their return fire finds its mark (your ship takes Harm 2), or your gun crews are exhausted and cannot fire again this battle.
+ MISS: Your broadside misses entirely. The enemy returns fire with devastating accuracy, inflicting Harm 3 on your ship and crew.
+
+5) Corsair's Gambit (RISK +WIS)
+When you feign weakness to lure an enemy into a trap, roll+WIS.
+ WIN: They take the bait completely. Your ambush positions your forces advantageously while they are exposed and unprepared for the real attack.
+ HIT: They suspect a ruse but cannot confirm it. They advance cautiously or send scouts ahead, giving you time to adjust your plans but reducing the trap's impact.
+ MISS: The enemy sees through your feint entirely. They exploit your apparent weakness by pressing their advantage, forcing you into an engagement on their terms.
+
+6) Fleet Logistics (NARRATIVE)
+When you secure a strategic resource such as a supply port, smuggler's den, or admiral's favour, choose two benefits for your fleet: repair all ship damage sustained recently, boost crew morale and readiness until the next major battle, or acquire reliable intelligence on enemy movements. A rival faction takes notice of your growing power and will act against you soon.
+

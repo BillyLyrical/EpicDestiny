@@ -1,39 +1,42 @@
-[II] Realistic WW2 Platoon | Heart: 4 | Size/Cohesion: Solid Platoon / Disciplined Ranks
-Signature: Looks(Ragged) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+[II] Crowds / Realistic WW2 Platoon | Heart: 3 | Size: 2 | Morale: 3
+Population: ~35 riflemen and support specialists in olive-drab fatigues, moving as squads with steel helmets and heavy webbing
+Signature: Looks(Ragged) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Survival)
 
-A hardened infantry platoon and its sergeant operating as a disciplined military unit through suppression, flanking, field triage, and chain of command. Because they rely on ammunition, supply lines, and rigid formation rather than lone-wolf stealth or wild improvisation, cut supplies, artillery, and broken command quickly turn hard-won ground into a meat grinder.
+A hardened infantry platoon operating under military doctrine, led by Sarge who barks orders through gritted teeth while Private Kowalski quietly hoards extra ammunition and Corporal Weiss argues about the best way to dig in. The fault line runs between those who believe they will survive this campaign and those who have already begun counting their remaining days; both groups follow orders, but only one group believes it matters. They move slowly under heavy packs, require constant resupply of ammunition and rations, and cannot operate effectively at night without signal flares or moonlight. Their presence turns any skirmish into a methodical grind where terrain matters more than courage.
 
-1) Rifle Volley (Combat +DEX)
-When you engage targets with disciplined rifle fire and aimed bursts to drop threats, roll+DEX.
- WIN: Your volleys strike clean; inflict Harm 2 and eliminate a key threat or spotter.
- HIT: You hit home, but choose 1: suffer Harm 1 from return fire, or your Size thins as ammo runs low.
- MISS: Your fire draws heavy return; your Cohesion drops to Fractious and you suffer Harm 2.
+1) Cover and Concealment (Exploration +INT)
+When you advance through hostile terrain using natural features and military movement techniques, roll+INT.
+ WIN: Move completely undetected into position; gain a Clue about enemy dispositions from your vantage point.
+ HIT: Reach cover but choose 1: drop vital supplies along the way, or leave a visible trail for enemy scouts to follow.
+ MISS: Step straight into an enemy kill zone; the squad takes Harm 2 and must scatter under fire.
 
-2) Suppressive Fire (Combat +CON)
-When you lay down heavy machine gun and mortar fire to pin enemies behind cover, roll+CON.
- WIN: Enemies keep their heads down; open a clear lane for allies and gain a Clue on their layout.
- HIT: They stay pinned, but choose 1: suffer Harm 1 from a jammed or overheated gun, or your Size thins.
- MISS: The suppression falters; your Cohesion drops to Fractious and enemies surge forward into a clear position.
+2) Rifleman's Creed (Combat +DEX)
+When you engage an enemy position with disciplined rifle volleys at a specific high-value target, roll+DEX.
+ WIN: Eliminate your chosen target cleanly - officer, gunner, or scout falls without warning the rest.
+ HIT: Deal Harm 2 to the target but choose 1: take returning sniper fire (Harm 1), or exhaust your current magazine.
+ MISS: Your volley misses or ricochets harmlessly, revealing your firing position; enemy opens heavy fire on you.
 
-3) Fire and Flank (Risk +INT)
-When you pin an enemy front while a manoeuvre element slips around to hit their flank, roll+INT.
- WIN: You catch them off balance; inflict Harm 2 and force them to abandon cover or yield ground.
- HIT: The flank bites, but choose 1: suffer Harm 1 under crossfire, or leave the flanking squad exposed.
- MISS: Your elements get split and pinned; your Cohesion drops to Fractious and you suffer Harm 2.
+3) Casualty Management (Recovery +CON)
+When you apply field surgery and triage under combat conditions to save fallen soldiers, roll+CON.
+ WIN: Stabilize the wounded quickly; step Morale up by 1 as men see their comrades saved.
+ HIT: Stabilize them but choose 1: spend medical supplies (note this fictionally), or the medic is exposed to ongoing fire and takes Harm 1.
+ MISS: Medical efforts fail under intense fire; step Morale down by 1 as panic and grief spread through the squad.
 
-4) Recon by Fire (Exploration +WIS)
-When you probe suspicious treelines, ruins, or hedgerows with bursts and flares to flush out hidden foes, roll+WIS.
- WIN: You force their hand; gain a Clue on enemy strength and positions before they strike.
- HIT: You flush them out, but choose 1: suffer Harm 1 from an ambush, or give away your own position.
- MISS: You walk into a killing ground; your Cohesion drops to Fractious and you suffer Harm 2.
+4) Reconnaissance by Fire (Risk +WIS)
+When you fire into suspected enemy hideouts or treelines to force a reaction, roll+WIS.
+ WIN: Reveal all hidden enemy positions without taking harm; gain a Clue about their strength and disposition.
+ HIT: Uncover their positions but choose 1: expend ammunition in heavy fire (note fictionally), or the enemy immediately returns heavy mortar fire on your position.
+ MISS: Your fire reveals nothing, but alerts the entire enemy force to your exact position; they prepare an ambush.
 
-5) Chain of Command (Social +CHA)
-When you rally shaken riflemen, pass clear orders, and steady the line under fire, roll+CHA.
- WIN: Order snaps back into place; your Cohesion rises to Disciplined Ranks and allies gain a clear opening.
- HIT: The line holds, but choose 1: orders get garbled and delay action, or a rank questions command.
- MISS: Command frays under pressure; your Cohesion drops to Fractious and you suffer Harm 1.
+5) Machine Gun Suppressive Fire (Combat +STR)
+When you lay down overlapping fields of heavy machine gun fire to pin an enemy down, roll+STR.
+ WIN: The enemy is completely pinned behind cover, unable to return effective fire for the duration of your advance.
+ HIT: Suppress them but choose 1: your gun crew overheats the barrel (needs time to cool), or the heavy firing consumes a significant ammunition cache.
+ MISS: The gun jams or runs dry instantly; the enemy breaks cover and advances on your position with Harm 2 potential.
 
-6) Field Triage and Dig-In (Recovery)
-When you pull wounded men under cover, patch casualties, and throw up foxholes or sandbags before the next push, clear Harm 1 and set a fortified position, though your Cohesion drops to Fractious if you leave gear or stragglers behind.
-
+6) Fire and Maneuver (Stealth +CHA)
+When you coordinate suppressive base-of-fire elements while an assault element flanks the target, roll+CHA.
+ WIN: The flanking element catches the enemy completely off-guard; deal Harm 3 to their position and secure it.
+ HIT: The flank succeeds but choose 1: step Size down by 1 as flankers take fire during the run, or the maneuver takes far longer than planned.
+ MISS: The flanking element is cut off and pinned down in the open; both elements are divided and vulnerable to counterattack.
 

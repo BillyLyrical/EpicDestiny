@@ -1,0 +1,50 @@
+[II] Astrologer | Heart: 2
+Caster: Level I: Illusion (Divination)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(None) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Astrologer reads fate written in starlight, delivering predictions with theatrical certainty that makes even skeptics lean closer to listen. You memorise celestial events decades ahead, track planetary alignments like a hawk watches prey, and interpret omens in everything from coffee grounds to the flight of crows. Your clients come seeking truth about their futures; you give them what they need to hear wrapped in cosmic grandeur - whether it is accurate or not. The stars speak in riddles, and you are their translator, though sometimes you embellish for effect. When pressed beyond mere reading into actual manipulation of fate itself, the cost rises steeply: stellar power burns through mortal flesh, and the cosmos always collects its due from those who try to bend destiny rather than merely witness it.
+
+Cantrips:
+- Cast a shadow that moves independently of you for brief moments.
+- Make coins or small objects float upward as if pulled by unseen gravity.
+- Cause candles to flare blue when you speak an important truth.
+- Read the future in tea leaves, coffee grounds, or scattered cards.
+- Create the illusion of stars visible even at midday through a lens.
+- Whisper a prediction that echoes in someone's mind for hours after.
+
+1) Read the Stars (Magic +WIS)
+When you consult the stars to predict an outcome or uncover hidden truth about a situation, roll+WIS.
+ WIN: The stars reveal clear vision. Ask the GM three questions about what will happen or what is concealed.
+ HIT: Vision comes but wrapped in riddle. You learn one true thing and one warning of danger ahead.
+ MISS: You misread the signs entirely. State your prediction confidently; it proves false and costs you credibility with those who heard.
+
+2) Force the Stars' Hand (Risk +WIS)
+When you demand an answer from the stars about something they have not yet revealed, roll+WIS.
+ WIN: The stars yield despite their reluctance. Ask one question and receive a direct, unambiguous answer.
+ HIT: Answer comes at a price. You learn what you sought but suffer Harm 1 as stellar energy burns through you.
+ MISS: The stars strike back in anger. Suffer Harm 2 and your prediction is the exact opposite of truth.
+
+3) Chart Their Fate (Social +CHA)
+When you use someone's birth chart to predict their actions or find their weakness, roll+CHA.
+ WIN: You know precisely what they will do next. Gain a Clue about their deepest vulnerability or motivation.
+ HIT: You sense the general direction of their choices but not specifics. They feel watched and grow wary.
+ MISS: Your reading is wrong. They act contrary to your prediction and become openly hostile toward you.
+
+4) Bind by the Signs (Social +CHA)
+When you attempt to influence someone's choices through astrological compulsion tied to their chart, roll+CHA.
+ WIN: They act as you direct for the duration of the scene, convinced it is their own decision.
+ HIT: They are influenced but resist partially. They must choose between following your direction and one strong instinct.
+ MISS: The binding backfires. They do the opposite of what you intended and blame you for manipulating them.
+
+5) Align with Cosmic Current (Risk +INT)
+When you position yourself or your group to take advantage of celestial energies at a specific time or place, choose one:
+- Position for power: Your next action has perfect timing but you expose yourself to observation by all present.
+- Position for insight: You learn a hidden truth about this location but must remain still and vulnerable while the stars speak.
+- Position for escape: You prepare a route out using stellar alignments but abandon your current objective entirely.
+
+6) Channel Stellar Fire (Magic +CON)
+When you draw directly on the power of a celestial body to affect the world beyond mere prediction, roll+CON.
+ WIN: Create a powerful effect appropriate to the star or planet invoked. Describe it and the GM honours its scale.
+ HIT: The effect works but proves unstable. It achieves your goal but produces one unintended consequence of the GM's choice.
+ MISS: The power overwhelms you. Suffer Harm 3 and the effect becomes chaotic, affecting friend and foe alike indiscriminately.
+

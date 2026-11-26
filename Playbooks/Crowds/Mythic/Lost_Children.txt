@@ -1,0 +1,39 @@
+[I] Crowds / Lost Children | Heart: 2 | Size: 3 | Morale: 3
+Population: ~80 feral children scattered across twelve sewer warrens and rooftop hives, with 4-6 active in any given alley
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Lost Children are a feral army of orphaned gutter-rats and sewer-dwelling outcasts who fight small, trade in dark secrets, and navigate every hidden drain in the city. Their Rat-King claims authority over all warrens but must constantly bargain with ambitious warren bosses who hoard scraps and recruits. The pack's fault line runs between those who want to expand their territory and those who just want enough bread to survive another night. They move through the city's underbelly like water, appearing where adults least expect them and vanishing before retaliation can be mustered. Their presence creates a peculiar pressure: adults feel watched by small eyes in the shadows, and no locked door or guarded vault is truly secure against fingers thin enough to slip through keyholes.
+
+1) Swarm the Knees (Combat +STR)
+When the pack surges from shadows to bite, trip, and batter an adult target, roll+STR.
+ WIN: Target falls disarmed; deal Harm 2, take no harm.
+ HIT: You overpower them but choose: take Harm 1 in the struggle, step Size down by 1 as an urchin is tossed aside, or the target breaks free after a moment.
+ MISS: Enemy swats the pack away ruthlessly; take Harm 2 and step Morale down by 1.
+
+2) Slip Through the Grate (Stealth +DEX)
+When the pack uses tiny gaps, drain pipes, or narrow vents to vanish from sight, roll+DEX.
+ WIN: The pack slips away completely, emerging in a safe or advantageous location; gain a Clue about the area beyond.
+ HIT: You slip away but choose: step Size down by 1 as a child gets stuck briefly, drop your scavenged loot, or leave a trail of muddy footprints.
+ MISS: The escape route is blocked or trapped; take Harm 2 and get cornered in a confined space.
+
+3) Whispers in the Drain (Exploration +INT)
+When the pack taps into the sewer network and street ears to gather intelligence, roll+INT.
+ WIN: You learn three critical secrets regarding city movements, hidden guard posts, or high-value targets; gain two Clues.
+ HIT: You learn one secret but choose: spend a Clue to pay off a reclusive outcast, learn only a cryptic fragment, or draw the suspicion of sewer guards.
+ MISS: The information is a deliberate trap laid by rival street gangs; take Harm 1 and step Morale down by 1.
+
+4) Pickpocket Distraction (Social +CHA)
+When an urchin squad creates an annoying, innocent-looking scene to swipe key items from a target, roll+CHA.
+ WIN: You pinch the target's keys, purse, or document cleanly without them noticing; gain a Clue about what you stole.
+ HIT: You pinch the item but choose: the target notices the loss moments later, step Size down by 1 as the pickpocket gets nabbed, or you drop half the coin haul.
+ MISS: The target catches the urchin red-handed; take Harm 1, step Morale down by 1, and face immediate retaliation.
+
+5) Squeeze for Survival (Risk +CON)
+When the pack endures harsh sewer conditions, toxic fumes, or cold isolation, roll+CON.
+ WIN: The pack withstands the hardship without breaking; clear one Harm or step Morale up by 1.
+ HIT: You survive but choose: step Size down by 1 from illness, lose a Clue about the area, or one urchin collapses and must be carried.
+ MISS: The environment proves overwhelming; take Harm 2, step Size down by 1, and contract sewer sickness.
+
+6) Bone-Whistle Network (Narrative)
+When the pack sounds their bone whistles and taps coded messages through pipes, choose one: coordinate all active members within earshot to act in unison this scene, send a coded message to another warren that arrives before session's end, or create echoes that make enemies believe they face more urchins than are actually present.
+

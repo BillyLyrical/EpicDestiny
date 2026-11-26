@@ -1,0 +1,38 @@
+[I] Alignment / Lawful Awful | Heart: 2
+Signature: Looks(Polished) Background(Clerical) Drive(Duty) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+The Lawful Awful is a rigid enforcer who believes order matters more than people. They carry rulebooks like holy texts, cite regulations in arguments, and find comfort in procedure when chaos reigns. Their methods are technically correct but socially disastrous - they win disputes while losing friends, restore structure while breeding resentment. Deep down, they fear the day the rules fail to protect them; their pedantry is armour against a world that makes no sense. They will enforce the letter of the law even when it produces absurd or cruel results, because without the law there is only the void.
+
+1) Bureaucratic Nightmare (Social +INT)
+When you use red tape, paperwork, or procedure to delay or obstruct someone, roll+INT.
+ WIN: Your obstruction works perfectly; they are halted and frustrated while you gain a clear opening.
+ HIT: They are delayed but choose one: they find a workaround, your actions draw unwanted attention, or you create a new problem while solving the old.
+ MISS: Your obstruction backfires; they gain an advantage over you and you look incompetent.
+
+2) Rulebook Thumping (Thematic +CHA)
+When you cite rules, laws, or regulations to justify your actions in an argument, roll+CHA.
+ WIN: Your argument is convincing; you gain the upper hand and a temporary advantage.
+ HIT: You make your point but choose one: your reasoning has a flaw others notice, you alienate potential allies, or your justification draws unwanted scrutiny from above.
+ MISS: Your argument is exposed as self-serving or nonsensical; you lose credibility and they press their advantage.
+
+3) Inflexible Justice (Risk +WIS)
+When you enforce the law without regard for context, mercy, or compassion, roll+WIS.
+ WIN: Your enforcement is effective; you gain control of the situation and the rule is upheld.
+ HIT: The rule is enforced but choose one: your actions create new conflicts, your lack of empathy alienates witnesses, or those in power take notice disapprovingly.
+ MISS: Your enforcement backfires spectacularly; the situation worsens and you are held responsible.
+
+4) Pedantic Correction (Social)
+When you correct someone's mistake or point out their error in excruciating detail, choose one: they hesitate to challenge your authority, you gain a Clue about their knowledge or intentions, or you embarrass them into compliance. However, your nitpicking marks you as petty; the next time you try to lead or command them, they resist automatically unless you roll+CHA and get 10+.
+
+5) Chain of Command (Risk +CON)
+When you invoke hierarchy, rank, or authority to compel compliance through unyielding presence, roll+CON.
+ WIN: Your authority is recognised; others comply and the chain holds firm.
+ HIT: They comply but choose one: resentment festers among them, your authority is quietly questioned behind your back, or your invocation draws unwanted attention from rivals.
+ MISS: Your authority is ignored or openly challenged; you lose face and must either back down or escalate to force.
+
+6) Legalistic Maneuvering (Exploration +INT)
+When you exploit loopholes, technicalities, or fine print to achieve your goals, roll+INT.
+ WIN: Your maneuvering works perfectly; you gain a significant advantage through the letter of the law.
+ HIT: You succeed but choose one: your actions create new problems elsewhere, your maneuvering draws unwanted scrutiny from those who maintain the rules, or your success requires a personal sacrifice or concession.
+ MISS: Your maneuvering backfires; you lose more than you gain and expose yourself to greater liability.
+

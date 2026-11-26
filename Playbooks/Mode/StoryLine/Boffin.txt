@@ -1,0 +1,35 @@
+[II] StoryLine / Boffin | Heart: 2
+Signature: Looks(Unassuming) Background(Trade) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Boffin is a cheerful, generous soul who believes in the fundamental goodness of people even when they prove otherwise. Once a humble garbage collector, now unexpectedly wealthy, he navigates high society with simple wisdom and unwavering optimism. His kindness attracts both genuine friends and opportunistic parasites; his cheerfulness baffles cynics while inspiring those ready to believe. He transforms from a man who collected dust to one who distributes gold, yet remains fundamentally the same good-hearted fellow who sees value in everything and everyone.
+
+1) The Golden Heart (Social +CHA)
+When you offer kindness or generosity to someone who expects nothing from you, roll+CHA.
+ WIN: Your act inspires them to do something meaningful for others in return. You gain a Clue about their true situation.
+ HIT: They accept your help but choose one: they're suspicious of your motives; an opportunist approaches you seeking similar aid; you must sacrifice something personal to make it work.
+ MISS: Your kindness is exploited or misunderstood, and you take Harm 1 from the betrayal. But you learn their genuine need.
+
+2) The Dustman's Wisdom (Exploration +WIS)
+When you apply your humble, practical perspective to a problem that confounds more educated minds, roll+WIS.
+ WIN: You see through the complexity to a simple solution that works. Everyone present recognises its value.
+ HIT: Your insight helps but choose one: it requires letting go of something you value; your unconventional approach earns skepticism from those in authority; solving this creates a new minor problem elsewhere.
+ MISS: Your solution backfires, but you gain a Clue about what actually matters here that no one else saw.
+
+3) The Joyful Spirit (Performance +CHA)
+When the mood is heavy and despair threatens to take hold among your companions, you may lift spirits with your cheerfulness. No roll needed. Everyone within earshot gains renewed energy and hope for this scene. However, one cynical observer notices and makes a note of your presence.
+
+4) The Unexpected Benefactor (Social +INT)
+When you use your wealth or influence to help others in a way that surprises them, roll+INT.
+ WIN: Your resources create lasting positive change. Those helped become loyal allies who will remember this.
+ HIT: You achieve your goal but expose yourself: choose one - your generosity creates envy among those not helped; you must navigate complex social expectations; your resources are stretched thin for future needs.
+ MISS: Your efforts are misdirected or wasted, and someone takes advantage of the situation to gain leverage over you.
+
+5) The Humble Learner (Exploration +WIS)
+When facing a new experience that challenges your understanding, you may embrace it fully without rolling. You gain valuable insight or skill from this experience. In exchange, choose one cost: the experience shakes your beliefs; your enthusiasm leads to a minor social faux pas; you discover an uncomfortable truth about yourself.
+
+6) The Steadfast Friend (Thematic +CON)
+When you stand by a friend in their darkest moment, refusing to abandon them despite the cost, roll+CON.
+ WIN: Your loyalty strengthens your bond and helps your friend overcome their struggle. They gain renewed resolve.
+ HIT: Your support helps but choose one: it puts you in harm's way (take Harm 1); your friend is initially reluctant to accept help; your loyalty creates tension with others who disapprove.
+ MISS: You fail to resolve the situation, and both you and your friend take Harm 1 from the ordeal. But your friend knows they can always count on you.
+

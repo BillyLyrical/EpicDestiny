@@ -1,0 +1,90 @@
+# The Voodoo Grimoire
+
+A weathered volume bound in dark leather, its pages thick with the smell of rum, tobacco smoke, and old earth. Within lie the transactional arts of the loa: every spell demands an offering, every favour carries a price. The houngan who studies this book learns that magic is not free—it flows through bargains struck at crossroads, sealed in jars buried beneath moonlight, paid for in rum, hair, names, and memory. The bokor reads these same pages but sees only leverage; the spirit world becomes a market to be exploited rather than honoured. Either way, the dead listen, the ancestors watch, and nothing is ever truly given without something being taken in return.
+
+Cantrips
+- Light a candle that never burns down without oil or wick.
+- Make a coin appear in your palm from thin air.
+- Cause a door latch to click open at your touch.
+- Summon a brief puff of fragrant incense smoke from empty hands.
+- Make a dropped object float back up to your waiting fingers.
+- Speak so that only one chosen person can hear your words.
+
+Tier I – Minor Magic (Anytime)
+
+1) Read the Dust (I, Divination/Exploration, WIS)
+When you read the patterns of dust, scattered powder, or ashes to divine a creature's recent movements:
+ WIN: You learn the direction and approximate distance of the target, and one detail about their state (fleeing, wounded, carrying something heavy).
+ HIT: You learn the direction but the vision is unclear. Choose 1: you learn only distance, you learn only a single detail, or the reading leaves a temporary blinding afterimage (-1 forward).
+ MISS: The dust swirls into a confusion pattern. You gain a false impression and the target knows someone is tracking them. Mark XP.
+
+2) Small Favors (I, Pact/Social, CHA)
+When you make a direct request of a spirit, ancestor, or loa using a simple offering (rum, coffee, a candle):
+ WIN: The spirit grants your request—a door unlocks, a candle stays lit, a conversation goes in your favor, or a small object moves slightly.
+ HIT: The spirit grants your request but asks for something in return: a coin at the crossroads, a song at midnight, or your left shoe left where the paths meet.
+ MISS: The spirit ignores you, or worse—it takes a liking to you and follows you around until you properly entertain it. Mark XP.
+
+3) Veil of the Ancestor (I, Glamour/Stealth, DEX)
+When you daub ash, charcoal, or graveyard dust on your face or hands to pass unnoticed:
+ WIN: You blend into the background seamlessly. Anyone observing sees nothing unusual, as if their eyes slide right past you. Lasts one scene or until you perform a hostile action.
+ HIT: You pass unnoticed but leave traces—footprints, disturbed dust, or a lingering scent. Observant folk may notice something is off.
+ MISS: The veil twists. You don't just seem anonymous—you seem deeply suspicious and draw immediate attention. Mark XP.
+
+4) Wanga Doll (I, Curse/Crafting, INT)
+When you fashion a wanga doll from available materials and bind it to a nearby target through their personal item or spoken name:
+ WIN: Choose 1 to impose on the target: Pain (ongoing 1 until removed), Paralysis (freeze in place for moments), or Sleep (fall into a deep but not magical slumber). The effect persists until the link is broken or the doll is destroyed.
+ HIT: You impose the effect but choose 1: the doll is fragile and might break, the effect is weak (only one action), or the target feels the connection and knows roughly where you are.
+ MISS: The link reverses. You suffer the effect you intended for the target. Mark XP.
+
+5) Gris-Gris of the Road (I, Blessing/Recovery, WIS)
+When you prepare a small gris-gris charm bag to shield yourself or an ally from imminent danger:
+ WIN: The charm provides +1 forward on the next roll related to avoiding harm. If the bearer would suffer a mishap, the charm absorbs it—then crumbles to dust.
+ HIT: The charm works, but choose 1: it only protects against one specific type of danger (chosen now), it lasts only until the immediate threat passes, or its protection is subtle and may be overcome.
+ MISS: The charm misfires. The bearer attracts the very trouble it was meant to ward against. Mark XP.
+
+6) Call the Loa (I, Pact/Magic, CHA)
+When you make a hasty prayer or offering to call upon a loa's attention in the moment:
+ WIN: The loa answers briefly. They provide one piece of guidance, answer a single question, or perform a minor immediate favor before departing.
+ HIT: The loa answers but choose 1: they demand a significant future offering or promise, their response is cryptic and open to interpretation, or they linger too long and draw unwanted attention.
+ MISS: The wrong spirit answers, or the loa arrives irritated. They may demand recompense or leave a minor curse before departing. Mark XP.
+
+Tier II – Standard Magic (Once per Scene OR Cost)
+
+7) Crossroads Binding (II, Pact/Risk, CHA)
+When you bury a sealed jar, packet, or object at a crossroads to bind a spirit, block magic, or trap a curse affecting an area:
+ WIN: The binding takes hold. One curse, spirit, or magical effect is trapped and contained within the buried object. As long as it remains undisturbed, the effect is neutralized across the affected region.
+ HIT: The binding works but choose 1: the burial site must be at a true crossroads (not merely an intersection), the binding lasts only until the next new moon, or the object leaks minor magic that can be sensed by those nearby.
+ MISS: The binding shatters, releasing the trapped effect in an uncontrolled burst across the area. Everyone present is affected. Mark XP.
+
+8) Evil Eye (II, Curse/Combat, CHA)
+When you fix your gaze upon a group of foes and curse them all with misfortune:
+ WIN: Each target suffers -1 forward on their next roll, and any natural 7-9 they roll becomes a 6- (Miss). The effect lasts until they perform a cleansing ritual or the scene passes.
+ HIT: The targets suffer -1 forward to their next roll, but choose 1: the effect lasts only moments, the targets instinctively know who cursed them and focus on you, or one target is unaffected by the curse.
+ MISS: The evil eye reflects back upon your own side. Your allies suffer the effect instead. Mark XP.
+
+9) Zombi Rising (II, Necromancy/Narrative, INT)
+When you perform a ritual over recently fallen bodies on or near the battlefield to animate them into service:
+ WIN: The zombis rise. They follow simple commands (defend, carry, dig, watch, attack) for one scene. They have no will, no memory, and cannot speak, but they fight without fear of death.
+ HIT: The zombis rise but choose 1: they require constant feeding of salt or rum to maintain animation, they are slow and clumsy (-1 to their actions), or some retain flickers of memory and may behave unpredictably in combat.
+ MISS: The corpses rise but not as servants. They attack the nearest living creatures indiscriminately. You must destroy them or bind them again quickly. Mark XP.
+
+10) Pwen of Communion (II, Pact/Thematic, WIS)
+When you perform a kanzo-style ritual during a campaign to "tie a pwen", binding yourself to a specific spirit or loa for ongoing power:
+ WIN: You gain +1 forward to rolls involving that spirit's domain throughout the campaign. You can invoke the spirit once per session to ask for a boon beyond your normal abilities.
+ HIT: You gain the connection but choose 1: the spirit demands regular offerings (a cost each session), the connection is unstable (the benefit only applies when the GM says the spirit is paying attention), or you lose some of your own will (-1 forward on resisting compulsion).
+ MISS: The spirit finds you unworthy or already claimed by another. It marks you as a rival, and other spirits of that family become hostile toward you. Mark XP.
+
+Tier III – High Magic (Once per Scene AND Cost)
+
+11) Banish the Shadow (III, Banishing/Thematic, INT)
+When you draw a great veve and perform an extended ritual to expel a possessing spirit, curse, or extra-planar entity from an entire stronghold or domain:
+ WIN: The entity is utterly banished. It cannot return to this place or any vessel within the domain for a year and a day. All affected persons are cleansed and protected.
+ HIT: The entity is banished but choose 1: it leaves a parting curse on the domain that will manifest later, it escapes to a nearby location where it may regroup, or the ritual leaves you spiritually drained (take -1 ongoing to magic rolls until you recover).
+ MISS: The ritual seals you in with the entity. You become its new vessel, and it gains control over your body while your consciousness is trapped within. Mark XP.
+
+12) The Great Zombi (III, Necromancy/Magic, INT)
+When you raise a large-scale ritual to command the dead of an entire graveyard or battlefield to rise and serve a single purpose:
+ WIN: The dead rise en masse. They follow your command for one hour (defend the stronghold, attack enemy forces, labor on fortifications, form an unbreakable barrier). Afterward, they return to their rest.
+ HIT: The dead rise but choose 2: the ritual requires a blood sacrifice of significance, some of the dead remember their lives and resist your commands, they are fragile and crumble easily under sustained attack, or the necromantic energy attracts something worse from beyond the grave.
+ MISS: The dead rise but not to serve. They scream in unity, shattering windows and minds within earshot. They attack indiscriminately, friend and foe alike, until all life is extinguished. Mark XP.
+

@@ -1,17 +1,17 @@
 [I] Angelica | Heart: 2
 Signature: Looks(Striking) Background(Elite) Drive(Devotion) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
 
-Angelica is the quintessential romantic heroine of Commedia dell'arte—a passionate, idealistic Innamorata who wears her heart on her sleeve. Her love is pure and all-consuming, driving her to overcome any social, familial, or personal obstacle to be with her beloved. She engages in grand declarations, tearful pleas, and dramatic gestures that reshape the world around her through sheer emotional force. Yet her sincerity often collides with petty reality: misunderstandings flourish, rivals exploit her vulnerability, and authority figures scrutinise her boldness. Her deep bond with her lover inspires extraordinary endurance and intuition, but also jealousy and overreach. Through love, Angelica transcends ordinary limitations, becoming capable of legendary devotion that moves hearts and alters fates—though never without farcical complication or tragicomic irony.
+Angelica is the quintessential romantic heroine of Commedia dell'arte - a passionate, idealistic Innamorata who wears her heart on her sleeve. Her love is pure and all-consuming, driving her to overcome any social, familial, or personal obstacle to be with her beloved. She engages in grand declarations, tearful pleas, and dramatic gestures that reshape the world around her through sheer emotional force. Yet her sincerity often collides with petty reality: misunderstandings flourish, rivals exploit her vulnerability, and authority figures scrutinise her boldness.
 
 1) Grand Declaration of Love (Social +CHA)
-When you make an extravagant, heartfelt declaration of love to your beloved or in their presence, roll+CHA.
- WIN: Your words move all who hear. Choose one: your beloved reaffirms love and moves closer; OR bystanders actively aid your cause against opposition.
+When you make an extravagant, heartfelt declaration of love publicly or in your beloved's presence, roll+CHA.
+ WIN: Your words move everyone present. Choose one: your beloved reaffirms love and moves closer to you; OR bystanders actively aid your cause against opposition.
  HIT: Mixed results. Choose one: your beloved withdraws temporarily to process feelings; OR your declaration draws unwanted attention from a rival or authority figure.
  MISS: Backfires hilariously. You mistake someone for your beloved, cause a public scandal escalating the situation, or insult a powerful patron inadvertently.
 
 2) The Power of Devotion (Risk +CON)
 When you act out of unwavering love for your beloved in physical danger or exhaustion, roll+CON.
- WIN: Your devotion fuels extraordinary endurance. Ignore Harm 1-2 currently suffered and complete one bold action without fatigue.
+ WIN: Your devotion fuels extraordinary endurance. Ignore Harm 2 currently suffered and complete one bold action without fatigue.
  HIT: You push through at a cost. Choose one: suffer Harm 1 from overexertion after acting; OR sacrifice personal comfort or possession to succeed.
  MISS: Disaster strikes. You collapse from exhaustion, suffering Harm 2, while your beloved or ally must rescue you or exploit the opening.
 
@@ -19,7 +19,7 @@ When you act out of unwavering love for your beloved in physical danger or exhau
 When you beg or plead with someone through tears and sincerity, they must choose one: comply immediately but demand a future favour; OR refuse but feel genuine guilt that complicates their stance toward you.
 
 4) The Romantic Gesture (Performance)
-When you perform a grand romantic gesture to prove your love, choose one: your beloved reveals a hidden truth or secret desire; OR bystanders spread tales granting social leverage and a Clue with admirers. The GM then introduces a farcical complication, unwanted rival attention, or authority scrutiny as a result.
+When you perform a grand romantic gesture to prove your love, choose one: your beloved reveals a hidden truth or secret desire; OR bystanders spread tales granting social leverage and a Clue with admirers. Either way, an unwanted rival takes notice and approaches you boldly.
 
 5) The Heart's Resolve (Combat +STR)
 When you stand up for your love in direct physical opposition to an enemy, roll+STR.

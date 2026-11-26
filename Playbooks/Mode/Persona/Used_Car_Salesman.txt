@@ -1,0 +1,35 @@
+[I] Used Car Salesman | Heart: 2
+Signature: Looks(Polished) Background(Trade) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+You sell everything to everyone, including yourself. Your pitch is always bigger than the product, your confidence outpaces your inventory, and you're perpetually one bad deal away from ruin. You flatter superiors, cut side-deals with rivals, and treat allies as potential customers or liabilities. Every interaction becomes a transaction; every success creates an expectation that must be managed.
+
+1) The Pitch (Social +CHA)
+When you pitch an idea, product, or plan to someone who's skeptical, roll+CHA.
+ WIN: They're convinced and commit fully.
+ HIT: They agree but want terms changed, a discount, or proof first.
+ MISS: They see through it and feel insulted; they'll tell others.
+
+2) Always Be Closing (Permission)
+You never accept "no" as final. When someone declines your pitch, offer, or proposal, you may immediately present an alternative angle, price, or framing without rolling. The GM describes how you pivot to keep them engaged.
+
+3) Bait and Switch (Risk +INT)
+When you offer one thing but deliver another, roll+INT.
+ WIN: They accept the substitution without noticing.
+ HIT: They notice but can't prove it or don't care enough to complain - yet.
+ MISS: They discover the switch immediately and feel cheated; they'll seek redress.
+
+4) Manufacture Urgency (Choice/Trade-Off)
+When you need someone to decide quickly, create false scarcity or time pressure. Choose one:
+- Claim it's their "last chance" (they must act now or lose access).
+- Invent a rival buyer or competitor (they must beat them to it).
+- Promise a bonus for immediate commitment (you owe them something extra later).
+
+5) Know Your Mark (Social +WIS)
+When you study someone to understand what they'll buy, believe, or fear, roll+WIS.
+ WIN: You learn their true desire and how to appeal to it.
+ HIT: You learn a surface want but miss their deeper motive.
+ MISS: You misread them entirely; your pitch will backfire.
+
+6) Spin the Loss (Conditional)
+When a deal you made goes bad or something you sold proves defective, you can spin it as a feature, an opportunity, or someone else's fault. The GM describes how you reframe the situation to save face. If pressed for proof or tested, roll+CHA: on 7+, your spin holds; on 6-, it collapses and everyone knows they've been had.
+

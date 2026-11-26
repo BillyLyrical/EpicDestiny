@@ -1,0 +1,38 @@
+[I] Goblin / Sewer Goblin | Heart: 1
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Sewer Goblin is a creature of crumbling cobblestones and flickering gaslights, born from the city's forgotten underbelly. Small, ragged, and perpetually hungry, they thrive in shadows where grander beings fear to tread. Their magic is not spellcraft but alchemy of filth - brewing elixirs from refuse, commanding rats as extensions of their will, and bargaining with spirits that dwell in the gutters. Every gift carries a price, every shadow hides a story, and every victory leaves them marked by the city's ancient hunger.
+
+1) Rats of the Unseen Court (Thematic +CHA)
+When you call upon the city's rats to aid you, roll+CHA.
+ WIN: The rats swarm your enemies, steal what you need, or whisper secrets from the underbelly.
+ HIT: They help but demand payment - a shiny trinket, drop of blood, or promise to spread their filth further.
+ MISS: A Rat King leads them and sees you as a rival; they gnaw at your gear instead.
+
+2) Gutter Alchemy (Crafting +INT)
+When you brew a concoction from the city's filth and refuse, roll+INT.
+ WIN: You create a potent elixir that heals wounds, grants brief invisibility in darkness, or reveals hidden truths.
+ HIT: The concoction works but has an unforeseen side effect - stench, mutation, or compelled speech.
+ MISS: The mixture comes alive and hungers; it devours the drinker's memories instead of their ailments.
+
+3) Shadow of the Gaslight (Stealth +DEX)
+When you blend into the flickering shadows to ambush or escape, roll+DEX.
+ WIN: You vanish completely; your prey sees nothing until too late, or pursuers lose your trail entirely.
+ HIT: You slip away or strike successfully but gain a temporary mutation - glowing eyes, rat's tail, or webbed fingers.
+ MISS: You stumble into deeper darkness where something ancient stirs and notices you.
+
+4) Pickpocket of the Forgotten (Risk +DEX)
+When you steal from someone in the city, roll+DEX.
+ WIN: You take what you want unnoticed and gain a Clue about their deepest fear or secret.
+ HIT: You get what you want but they feel the loss immediately and know it was you.
+ MISS: You steal something unintended - a cursed trinket, piece of their soul, or attention of something worse.
+
+5) Alleyway Communion (Exploration +WIS)
+When you listen to the whispers of the city's alleys and gutters, roll+WIS.
+ WIN: The city reveals a hidden truth - secret passage, forgotten treasure, or location of someone lost.
+ HIT: You learn something useful but must pay a price - a memory, drop of blood, or promise to spread filth.
+ MISS: The city speaks in cacophony of screams and laughter; you take Harm 1 from the psychic assault.
+
+6) Bargain with the Gutter Hag (Social)
+When you strike a deal with a spirit of the city's underbelly, choose your price: surrender a treasured possession for immediate aid; sacrifice an hour of sleep to dream their dreams and gain insight; or offer blood to bind them temporarily. The spirit honours the bargain but remembers you forever.
+

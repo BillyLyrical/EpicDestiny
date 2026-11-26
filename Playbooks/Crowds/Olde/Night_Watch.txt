@@ -1,0 +1,42 @@
+[II] Crowds / Night Watch | Heart: 2 | Size: 3 | Morale: 3
+Population: ~80 guild levies, apprentices, and veterans across three night shifts; only one shift stands at any given hour
+Signature: Looks(Ragged) Background(Trade) Drive(Duty) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A motley assembly of leather-aproned cobblers, flour-dusted bakers, and groggy apprentices pressed into rotation alongside a handful of scarred mercenaries to fulfil their ancient civic obligation. Armed with rusted kettle-helmets, mismatched spears, and creaking tallow lanterns, they stumble through dark muddy streets wishing they were back in bed yet somehow holding the fragile line between communal survival and chaos. The Scarred Mercenary Veteran knows what lurks after curfew and pushes for harsher measures; the Tired Master Baker just wants everyone to survive until dawn with minimal fuss. Inter-guild rivalries simmer during shift changes, and the Town Captain's corrupt magistrates threaten to revoke licences if the wrong nobles are arrested. Their Size 3 presence fills a ward square but thins across three shifts, leaving gaps when apprentices bolt or veterans argue over jurisdiction.
+
+1) Patrol The Dark Alleys (Exploration +WIS)
+When you patrol shuttered shops and cellar grates by tallow lantern light at night, roll+WIS.
+ WIN: Your sharp eye spots trouble before it hatches; ask the GM 2 questions about hidden threats in your ward.
+ HIT: You spot something amiss, but choose 1: a street witness demands payment to speak up, or your squeaky boots tip off the suspects.
+ MISS: You walk right past a spreading chimney fire; Harm 1 to the nearest levy and step Morale down by 1 as panic spreads.
+
+2) The Clock-Out Shuffle (Stealth +DEX)
+When you try to slip back into the guard booth or hand a problem to the incoming shift before your hours end, roll+DEX.
+ WIN: You slip away cleanly; the next shift takes over without complaint and you're free until dawn.
+ HIT: You escape the hazard, but choose 1: a shopkeeper sees you shirk duty, or a levy drops a branded lantern marking your retreat.
+ MISS: The incident spills directly into your path; Harm 1 to whoever's nearest and step Morale down by 1 as the shift argues over whose fault it is.
+
+3) Raise The Fire-Bucket & Whistle (Social +CHA)
+When you blow brass signal whistles and yell for shopkeepers, apprentices, and neighbours to help with a crisis, roll+CHA.
+ WIN: The neighbourhood rallies instantly; citizens rush out with buckets, ladders, and clubs, step Size up by 1 temporarily.
+ HIT: They come to aid, but choose 1: the crowd is disorganized and chaotic, someone's shop gets looted in the confusion, or you draw unwanted attention from town bailiffs.
+ MISS: No one opens their shutters; step Morale down by 1 as your shift realises they're isolated.
+
+4) Lockup Interrogation (Tactical +INT)
+When you question a suspect in the drafty guard booth over stale bread and cold water, roll+INT.
+ WIN: The suspect breaks down and admits their crime or reveals accomplices; gain vital intel as Clues.
+ HIT: They talk, but choose 1: they demand their guildmaster be summoned, offer only partial truths, or accuse a levy member of stealing their coin-purse.
+ MISS: The suspect stonewalls you or a wealthy patron shows up with a magistrate's release order; step Morale down by 1 and the suspect walks free.
+
+5) Seal The Ward Gates (Strategy +CON)
+When you drop heavy portcullises, chain street barriers, and shut down all movement through the quarter, roll+CON.
+ WIN: The district is locked tight; no thieves or beasts escape and step Size up by 1 as more levies take positions.
+ HIT: The ward is sealed, but choose 1: a levy must staff a freezing gatehouse alone, angry merchants demand passage, or a fire breaks out in a blocked alley.
+ MISS: The perimeter fails due to rotten timbers; Harm 2 to those at the gates and step Morale down by 1 as targets escape.
+
+6) Guild-Quarter Brawl (Combat +STR)
+When you use heavy cudgels, wooden boots, and sheer numbers to break up a tavern brawl or subdue rowdy brawlers, roll+STR.
+ WIN: You crack heads, restore order, and drag suspects to the lockup cleanly; Harm 2 non-lethal to the ringleader.
+ HIT: You subdue them, but choose 1: take Harm 1 in the crush, step Morale down by 1 as levies bicker, or anger a local guildmaster.
+ MISS: The brawlers turn their fury on the levy; Harm 2 to your nearest member and step Size down by 1 as terrified apprentices bolt.
+

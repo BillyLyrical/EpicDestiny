@@ -1,0 +1,33 @@
+$WORLD = <INSERT WORLD>
+
+D66PLOT = A six-act plot template table (36 templates total).
+It has 6 narratively ordered act sections (numbered 1-6), each with 6 numbered plot beat templates (numbered 1-6).
+Each template describes a concrete dramatic turn using predefined [UPPERCASE BRACKETED] slots.
+
+Allowed slots (use only these exact names; reuse them naturally across beats):
+- Cast & factions: [HERO], [ALLY], [PATRON], [MARK], [FOE], [SIDE]
+- World & props: [PLACE], [THING], [RIDE]
+- Stakes & friction: [SECRET], [PRICE], [EVENT]
+
+Rules:
+- Order sections chronologically as a 6-act story arc from opening hook to climax and aftermath.
+- Keep each template sharp, vivid, and grounded in $WORLD - no fluff, no waffle, no essay-length beats.
+- When earlier tables (such as Sides, Places, Foes, Things, Rides, Twists, or Events) are provided, favour concrete entries from those tables when instantiating or grounding slots.
+- Do not use 2D Markdown tables. Use plain text only.
+
+Optional context from earlier tables:
+[Paste relevant items from Sides, Places, Foes, Things, Rides, Twists, Events, etc.]
+
+Output format:
+
+===== Plot =====
+
+### 1. [Act 1 - Opening Hook]
+1. [SLOT] ... [SLOT] ...
+...
+6. [SLOT] ... [SLOT] ...
+
+### 2. [Act 2 - Early Trials]
+... (continue through ### 6., 6 items per act)
+
+Generate a D66PLOT plot table for $WORLD.

@@ -1,0 +1,43 @@
+[I] Orc / Orc Thug | Heart: 4
+Signature: Looks(Imposing) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+You are the product of the city's gutters, an orc who learned that power is not given but seized through fear and force. You build your domain brick by bloody brick, extorting tribute from shopkeepers, breaking rivals in back alleys, and commanding a crew held together by nothing more than their terror of you. Every victory tastes hollow because you know the truth: loyalty bought with intimidation rots from within, and one day someone will step forward to take what you have built.
+
+1) Iron Fist in Velvet Glove (Social +CHA)
+When you intimidate someone in public - on the street, in a tavern, before witnesses - roll+CHA.
+ WIN: They back down completely and the crowd silently acknowledges your dominance. You gain leverage over them for this scene.
+ HIT: They yield to your pressure but their fear curdles into resentment. Mark that they will seek revenge or report you when convenient.
+ MISS: Your attempt backfires spectacularly. The crowd turns against you, seeing not a boss but a thug picking on someone smaller. You take Harm 1 from the resulting scuffle or jeers.
+
+2) Back-Alley Brawler (Combat +DEX)
+When you fight dirty in close-quarters combat - biting, gouging, using the environment - roll+DEX.
+ WIN: You gain the upper hand decisively. Deal Harm 2 and your opponent is left reeling, unable to continue fighting effectively.
+ HIT: You land a solid blow dealing Harm 1, but the fight draws unwanted attention from guards, rivals, or passersby who now know what you are doing.
+ MISS: Your dirty tricks fail and your opponent turns the tables. They humiliate you publicly or injure you - take Harm 2 and lose any advantage you had.
+
+3) Coin and Blood (Social +INT)
+When you extort protection money or tribute from a business, roll+INT.
+ WIN: They pay up without complaint and accept your terms. You establish a steady source of income that will continue unless disrupted.
+ HIT: They pay what you demand but secretly plot to undermine you - calling in outside help, bribing officials, or arming themselves against future visits.
+ MISS: They refuse outright, their defiance emboldening neighbouring businesses to resist as well. A turf war begins with you at its centre.
+
+4) Chain of Command (Thematic +STR)
+When you assert authority over your crew or gang members, roll+STR. On a 10+, pick two. On a 7-9, pick one.
+- They fall in line and follow your orders for this scene without question
+- A rival's attempt to poach or undermine them fails
+- You learn who among them is disloyal or plotting against you
+- Your word settles a dispute between them permanently
+On a miss, your authority is openly challenged - someone steps forward to contest your rule and the crew fractures into factions.
+
+5) Rust and Ruin (Crafting +CON)
+When you scavenge scrap metal, broken tools, or urban debris to fashion a weapon or tool, roll+CON.
+ WIN: You create something functional and deadly from the junk. The improvised item serves as a reliable weapon for this encounter.
+ HIT: The item works but is unstable - it may break or backfire at the most critical moment, potentially injuring you as well as your target.
+ MISS: Your attempt produces nothing useful. The scrap remains scrap and in the process you cut yourself or strain something - take Harm 1.
+
+6) Whispers of the Underworld (Exploration +WIS)
+When you gather information through criminal contacts, informants, or underworld networks, roll+WIS.
+ WIN: You learn valuable secrets that give you an edge. Gain a Clue about your target's weaknesses, plans, or vulnerabilities.
+ HIT: You get the information but it comes with strings attached - you owe a favour to whoever provided it or have drawn attention from powerful figures who know you are asking questions.
+ MISS: Your inquiries alert your enemies to what you are doing. They move against you preemptively, striking before you can act on any information.
+

@@ -1,0 +1,84 @@
+# The Classic Grimoire
+
+A well-worn volume of practical spellcraft compiled over decades by itinerant magicians and academy instructors alike. Its pages contain proven formulae across the seven schools - evocation, illusion, abjuration, transmutation, divination, enchantment, and conjuration - each tested in field conditions rather than comfortable study chambers. The grimoire emphasises efficiency: spells that achieve their purpose with minimal components, casting time, or risk of backlash. Marginal notes from previous owners warn of common failures and suggest workarounds for difficult circumstances. This is not theoretical magic; it is the trade knowledge of those who sell their services by the hour and cannot afford to fumble a working.
+
+Cantrips
+Snap your fingers and a small flame ignites on any dry surface.
+Make a coin or pebble hover briefly before dropping back down.
+Produce a sudden puff of coloured smoke to obscure vision momentarily.
+Chill a cup of water until it steams with cold mist.
+Cause an unlocked door to swing shut and latch itself quietly.
+Speak in a voice that carries clearly across a crowded room.
+
+1) Feather Fall (I, Primal/Elemental [Air], WIS)
+When you or an ally within reach begins to fall from a dangerous height:
+ WIN: The air cushions your descent, slowing your fall to a gentle drift. You land safely, no matter the height. You may also gently guide your path to land in a specific spot.
+ HIT: You slow the fall enough to prevent serious injury, but choose 1: you land awkwardly (sprain an ankle, -1 ongoing until treated), you drop something valuable during the descent, or the landing is loud enough to alert nearby enemies.
+ MISS: The spell sputters - you fall at full speed, but for a moment, you feel the air resist. Make a Defy Danger roll to grab a ledge, or take 3 Harm from the impact. Mark XP.
+
+2) Floating Disk (I, Arcane/Spatial, INT)
+When you conjure a shimmering disk of force at waist height:
+ WIN: The disk follows you, supporting up to 100 lbs of cargo. It moves with you at a walking pace and lasts for the scene. It will not float over unstable terrain or narrow gaps.
+ HIT: The disk manifests, but choose 1: it's slower than you, lagging behind, it's slightly translucent and visible to keen eyes, or it hums audibly, making stealth difficult.
+ MISS: The disk appears, but is... grumpy. It has a personality and opinions. It follows you, but complains, tips cargo off, or sometimes wanders off to investigate interesting smells. Mark XP.
+
+3) Mage Hand (I, Arcane/Transmutation, INT)
+When you gesture and create an invisible hand of force:
+ WIN: The hand can manipulate objects up to 5 lbs, at a range of 30 feet, for the scene. It can open doors, pick up objects, pull levers, and perform simple tasks. It cannot attack, but it can pull a lever, retrieve a key, or (with focus) pick a pocket.
+ HIT: The hand functions, but choose 1: it's visible as a shimmering outline, it's clumsy (takes longer to perform tasks), or its range is halved.
+ MISS: The hand appears, but it's mischievous. It will complete the task, but in the most inconvenient or embarrassing way possible (it knocks over a vase, it "accidentally" slaps a noble, it flips off a guard). Mark XP.
+
+4) Comprehend Languages (I, Illusion/Divination, WIS)
+When you touch a text or listen to a speaker and focus your mind on understanding:
+ WIN: You can read any written language or understand any spoken tongue for the scene. You grasp the literal meaning, but not necessarily subtext, sarcasm, or cultural nuance.
+ HIT: You understand the language, but choose 1: you speak with a heavy accent that marks you as foreign, you don't understand idioms or proverbs, or the translation is a few seconds delayed, causing awkward pauses.
+ MISS: You understand the language too well. You become aware of every insult, every lie, every unspoken implication. The truth is uncomfortable. Gain a bit of forbidden knowledge that you'd rather not have - the GM will tell you something you wish you hadn't learned. Mark XP.
+
+5) Expeditious Retreat (I, Arcane/Spatial, DEX)
+When you cast this spell with the express intent of getting the hell out of there:
+ WIN: Your speed doubles for the scene. You sprint faster than any mortal, and you gain +1 ongoing to rolls made to flee, escape, or evade pursuit. You can also ignore difficult terrain for the duration.
+ HIT: You move faster, but choose 1: you can't change direction easily (take -1 to navigate tight spaces), the spell lasts only a few minutes, or it leaves a visible trail of dust and wind behind you.
+ MISS: The spell works - but you trip. You still run faster, but you're off-balance. Take -1 to defensive rolls until you stop running. At least you're moving in the right direction? Mark XP.
+
+6) Magic Missile (I, Arcane/Evocation, INT)
+When you unleash a bolt of pure arcane force at a target you can see:
+ WIN: The missile strikes true, dealing 3 Harm to your target. It cannot be dodged, blocked, or intercepted. You can split the missile into multiple smaller bolts, dealing 1 Harm to up to three targets instead.
+ HIT: The missile hits, dealing 2 Harm, but choose 1: the bolt strikes an unintended target instead (roll to see who), the bolt fizzles but leaves a trail revealing your location, or the magical feedback gives you a splitting headache (-1 ongoing until you rest).
+ MISS: The missile erupts from your fingers wildly, striking a nearby object, bystander, or your own foot for 1 Harm. Mark XP.
+
+7) Fireball (II, Arcane/Evocation, INT)
+When you conjure a bead of flame and hurl it to a point within range:
+ WIN: The bead erupts into a 20-foot radius fireball, dealing 4 Harm to everything in the area. Flammable objects ignite, and the blast leaves a scorched crater. Allies caught in the blast suffer 2 Harm unless they dive for cover.
+ HIT: The fireball detonates, dealing 3 Harm to all in the area. Choose 1: the blast is larger than intended (catching allies or innocents), it ignites something important you didn't want burned, or you singe yourself in the process (1 Harm).
+ MISS: The bead sputters and dies, but the arcane energy backfires, igniting your own clothing and dealing 1 Harm. The smell of burnt hair follows you for the rest of the scene. Mark XP.
+
+8) Invisibility (II, Illusion/Glamour, CHA)
+When you weave a glamour around yourself and your companions to become unseen:
+ WIN: You and up to three allies become invisible for the duration of the scene. You are imperceptible to sight, though sounds, smells, and footprints remain. The spell breaks if any of you attack, cast another spell, or take a hostile action.
+ HIT: Your group becomes invisible, but choose 1: your outlines shimmer briefly when moving fast, your invisibility wavers when anyone speaks, or the spell has a limited duration (GM chooses when it fades).
+ MISS: The glamour fails to take hold, but instead creates subtle distortions around you - you're harder to see, but not invisible. Take +1 to stealth rolls this scene, but enemies know something magical is nearby. Mark XP.
+
+9) Charm Person (II, Illusion/Charm, CHA)
+When you address a gathering of humanoids and weave an enchantment over the entire assembly:
+ WIN: All within earshot view you as a trusted friend and ally for the scene. They will not harm you or your companions and will assist you within reason. When the spell ends, they remember everything and may react poorly to having been manipulated.
+ HIT: The gathering is favourably inclined toward you, but choose 1: they will only help if it doesn't endanger them personally, one among them becomes jealous and possessive of your attention, or their memories of the event become fuzzy when the spell fades.
+ MISS: Several in the group resist the enchantment, realising you attempted to magically influence them all. They become hostile, and word spreads quickly that you are untrustworthy. Mark XP.
+
+10) Identify (II, Illusion/Divination, INT)
+When you hold a magical item or stand within a warded area and speak the words of revelation:
+ WIN: You learn the properties of up to three items or wards simultaneously, including their functions, command words, charges, and whether they are cursed. You also glimpse fragments of their history - the names of creators and significant previous owners.
+ HIT: You learn the primary function of each item or ward, but choose 1: you miss a secondary property on one of them, you don't learn if any are cursed, or the visions give you a splitting headache (-1 ongoing until you rest).
+ MISS: The spell reveals false properties - convincing lies about what the items do or how the wards function. You are certain of information that is wrong, and won't know until you try to use it. Mark XP.
+
+11) Sleep (III, Illusion/Charm, CHA)
+When you whisper a lullaby of arcane exhaustion that rolls across the battlefield like fog:
+ WIN: A wave of soporific magic washes over all within a 50-foot radius. Every creature caught in it - soldiers, beasts, even constructs with rudimentary minds - falls into a deep magical sleep for the scene. They cannot be awakened by normal means. Choose a number of targets equal to twice your level; the weakest fall first.
+ HIT: The sleep effect takes hold over the area, but choose 1: the wave is larger than intended, catching your own troops as well, the sleep is light enough that loud noises or pain may rouse some, or the spell fades after only a few minutes.
+ MISS: The magic rebounds - your own allies within range feel drowsy (-1 ongoing until they shake it off), and the enemy forces become alert and aware of your magical assault. Mark XP.
+
+12) Knock (III, Arcane/Abjuration, INT)
+When you place your hand on a locked portal, gate, or sealed vault and speak the resonant command:
+ WIN: The lock disengages with a sound like thunder. The door, gate, or vault swings open - even if it is magically warded, enchanted, or bound by ancient runes. For a brief moment, all fastenings within earshot release simultaneously. This works on any physical or magical barrier of Domain scale.
+ HIT: The lock opens, but choose 1: the spell is deafeningly loud - everyone for miles hears it, the mechanism is damaged and cannot be relocked, or the magic leaves a residual glow that marks the entrance as having been magically breached.
+ MISS: The spell fails to open the lock, but instead seals it permanently. The door, gate, or vault is now magically locked until dispelled by equal or greater power - possibly forever. Mark XP.
+

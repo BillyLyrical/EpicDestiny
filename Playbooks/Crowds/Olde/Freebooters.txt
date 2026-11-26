@@ -1,0 +1,39 @@
+[II] Crowds / Freebooters | Heart: 2 | Size: 3 | Morale: 3
+Population: ~80 corsairs, oarsmen, and scouts aboard four weathered longships hidden in a secluded cove.
+Signature: Looks(Ragged) Background(Underworld) Drive(Ambition) Weapon(Heavy) Armour(Light) Mobility(Transport) Kit(Subterfuge)
+
+The Freebooters are a company of salt-crusted corsairs who strike coastal settlements from hidden coves, informed by dockside spies and turncoat scouts. Their Salt-Captain hungers for legendary plunder that will buy him a title and a castle; the Chief Helmsman wants only safe passage home with whatever silver they can carry; the Master Scout dreams of mapping every weak point along the coast for future raids. The crew's fault line runs between those who favour swift, clean strikes against wealthy merchants and those who crave the bloody sack of fortified ports, no matter the risk to their longships. They operate from a fleet that must remain hidden in secluded coves between raids, and their success depends entirely on striking before garrison troops can assemble - a window measured in minutes, not hours.
+
+1) Sudden Landfall (Stealth +DEX)
+When you launch your longships onto a beach or riverbank under cover of night, fog, or storm, roll+DEX.
+ WIN: You strike unseen before any alarm sounds; step Morale up by 1 as your crew surges ashore with momentum.
+ HIT: You breach the perimeter, but choose one: a watchman sounds an alarm, one longship grounds (step Size down by 1), or you leave identifying clues behind.
+ MISS: You run aground into a prepared shore battery; take Harm 2, step Morale down by 1, and face immediate naval artillery fire.
+
+2) Snatch & Shackles (Combat +STR)
+When you ambush a high-value target or civilian crowd to secure captives for ransom, roll+STR.
+ WIN: You grab your targets cleanly without prolonged fighting; secure hostages and gain one Clue about the settlement's wealth or defences.
+ HIT: You seize the captives, but choose one: take Harm 1 in the struggle, step Morale down by 1 as crew bicker over prisoners, or leave a witness behind.
+ MISS: The target's bodyguards drive off your raiding squad; take Harm 2, step Size down by 1, and the hostages escape into the town hall.
+
+3) Torch & Scatter (Risk)
+When you set fire to harbour structures, grain stores, or shipyards to cover your getaway, the flames create total chaos: local garrison troops drop everything to fight the blaze, allowing your crew to retreat cleanly while gaining one Clue about what burned. If defenders are already engaged with your boarders, step Morale up by 1 as the fire draws them away from your men.
+
+4) Spycraft & Inside Sabotage (Infiltration +INT)
+When you activate scout networks, spiked cannons, or poisoned wells prepared before the raid, roll+INT.
+ WIN: The town's defences crumble from within; choose two: disable alarm bells, open side postern gates, disarm garrison artillery, or force defenders to flee in panic.
+ HIT: The sabotage succeeds, but choose one: your local spy is captured, spend one Clue about the settlement, or the effect ends at the first cannon volley.
+ MISS: Your informant turns out to be a double agent; you walk straight into an iron trap, step Morale down by 1, and take Harm 2 from crossbow bolts.
+
+5) Brutal Shock-Tactic (Social +CHA)
+When you unleash a savage, noisy assault with boarding axes and blood-yells to shatter local militia resolve, roll+CHA.
+ WIN: The defenders break ranks in terror and flee; deal Harm 2 to the nearest group of defenders and clear the area immediately.
+ HIT: You drive them back, but choose one: take Harm 1 in the melee, step Size down by 1 as defenders hold their ground, or waste time finishing wounded foes.
+ MISS: The defenders hold the line with iron discipline; take Harm 2, step Morale down by 1, and your assault stalls out at the barricade.
+
+6) Feigned Boarding Retreat (Strategy +DEX)
+When you pretend to retreat toward your longships to draw garrison troops into an alley ambush, roll+DEX.
+ WIN: The overconfident defenders fall into the trap; deal Harm 2 to pursuing forces and take no harm yourself.
+ HIT: The ambush springs, but choose one: step Size down by 1 as pursuers press your rear guard, lose one Clue about enemy positions, or your ships face stray arrows.
+ MISS: Pursuers see through the trick and cut off your path to the water; take Harm 2, step Morale down by 1, and your crew is pinned against the shore.
+

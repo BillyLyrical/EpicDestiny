@@ -1,0 +1,42 @@
+[I] Mage Assassin | Heart: 2
+Caster: Level I: Arcane (Evocation)
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Subterfuge, Esoteric)
+
+A pragmatic arcane operative who treats magic like a blade - sharp, controlled, and deadly when necessary. Every spell has a purpose, every problem has a solution: efficient, economical, and if required, fatal. They move through the world solving problems for those who can pay, leaving behind only clean results and the occasional trace of ambition.
+
+Cantrips: A whisper that reaches one ear alone in a crowded room; a lock that opens at your touch with cold iron; a shadow that moves independently for three seconds; a drop of water that tastes like poison but is harmless; a thread of light that leads exactly where you point it; a silence that swallows one sound completely.
+
+1) Surgical Spellcraft (Stealth +INT)
+When you use magic to replicate an assassin's technique - silent movement, poison, or disguise - roll+INT.
+ WIN: The effect is flawless and undetectable.
+ HIT: It works, but choose one: arcane residue remains for others to track; it demands an unsettling component like blood or stolen breath.
+ MISS: The spell takes on a life of its own and you are its next target.
+
+2) Calculated Cantrip (Magic +WIS)
+When you repurpose a minor spell to solve an unexpected problem, roll+WIS. On a WIN, pick two; on a HIT, pick one:
+- The adaptation is elegant and effective
+- No trace of strain remains afterward
+- You learn something useful about the spell's limits
+On a MISS, the spell reacts violently, dealing Harm 1 to you or a nearby target.
+
+3) Arcane Forensics (Exploration +INT)
+When you study a scene to reconstruct events through magical traces, roll+INT.
+ WIN: You learn the full sequence of what happened and gain a Clue about who was involved.
+ HIT: You get fragmented flashes of insight; gain one Clue but it may be misleading.
+ MISS: You inadvertently trigger a dormant spell or curse affecting you directly.
+
+4) Controlled Burn (Combat +DEX)
+When you channel destructive magic with pinpoint accuracy, roll+DEX.
+ WIN: The damage is exact with no collateral harm; your target takes Harm 2 and nothing else is affected.
+ HIT: It is precise but the energy backlash stuns you briefly; your target takes Harm 1 and you are open to a quick attack.
+ MISS: The magic spirals out of control, hitting an unintended target for Harm 2 while your intended mark escapes unharmed.
+
+5) Silent Casting (Magic +CHA)
+When you use magic without sound or gesture, roll+CHA.
+ WIN: No one notices the casting, not even other mages nearby.
+ HIT: It goes unseen but the effort drains your focus; you cannot cast again this scene without a moment of preparation.
+ MISS: The magic rebels, manifesting in a loud, chaotic way that draws everyone's attention to you.
+
+6) Problem-Solver's Fee (Social)
+When a client hires you for a problem that does not require killing, you may solve it with one spell and walk away satisfied. The client is pleased but word of your involvement spreads to people who will remember your name and skills for future opportunities or threats.
+

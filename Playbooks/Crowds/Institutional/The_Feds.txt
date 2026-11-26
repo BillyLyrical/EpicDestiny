@@ -1,0 +1,42 @@
+[III] Crowds / The Feds | Heart: 3 | Size: 3 | Morale: 3
+Population: ~120 agents distributed across field teams analysts black sites and unmarked SUVs
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Martial) Armour(Standard) Mobility(Vehicle) Kit(Technical)
+
+The Feds are a shadowy federal agency operating beyond constitutional oversight to control narratives, detain assets, and erase truths. Dark suits silver pins polarised glasses unmarked SUVs and encrypted earpieces mark the street presence, while analysts in windowless offices draft red tape. The Special Agent in Charge craves institutional supremacy over local law, the Black-Ops Director wants total classification of scandals, and the Senior Analyst feeds false reality by framing innocents. Rank-and-file agents obey leads for protection, but resent the moral cost when unwatched. Logistics strain as encrypted comms jam civilian channels, SUVs block lanes, black sites demand supply runs, and jurisdiction fights spill into public view.
+
+1) Parallel Construction (Stealth INT)
+When you manufacture evidence to justify an illegal field operation while witnesses are present roll+INT.
+ WIN: The frame is airtight; gain a Clue about the target's hidden network and step Morale up by 1.
+ HIT: Evidence holds in court but choose 1: spend time sealing a technical flaw, leave a timing discrepancy for defence to spot, or a clerk stalls filing.
+ MISS: Forgery exposed on record; step Morale down by 1 and step Size down by 1 as agents are subpoenaed.
+
+2) National Security Letter (Social CHA)
+When you invoke classified subpoena power to silence opposition or local police in public roll+CHA.
+ WIN: Targets back down completely and hand over files; gain a Clue about their allies.
+ HIT: They comply but choose 1: they secretly dig elsewhere, a police chief files complaint stepping Morale down by 1, or you must publicly justify order.
+ MISS: They defy gag order publicly; step Size down by 1 and step Morale down by 1 as news spreads.
+
+3) Black Site Interrogation (Risk STR)
+When you disappear a target to an unlisted facility for enhanced questioning with Crowd present roll+STR.
+ WIN: Target breaks completely revealing intelligence and naming co-conspirators.
+ HIT: They give vital information but choose 1: physical struggle inflicts Harm 2 on agents, psychological tells expose methods, or internal moral pushback steps Morale down by 1.
+ MISS: Interrogation goes wrong; prisoner escapes or dies; step Size down by 1 and step Morale down by 1.
+
+4) Asset Forfeiture (Narrative WIS)
+When you seize property accounts or equipment under dubious federal authority with agents on scene roll+WIS.
+ WIN: You take full operational control; step Size up by 1 as local officers are absorbed.
+ HIT: You secure assets but choose 1: target turns desperate, judicial hurdles delay operation, or raid causes Harm 1 to civilians.
+ MISS: A federal judge blocks seizure; step Morale down by 1 and gain a Clue about the judge's patron.
+
+5) Plausible Deniability (Exploration INT)
+When you create bureaucratic cutouts between orders and field actions while being watched roll+INT.
+ WIN: Paper trail goes cold; no investigation can connect agency to operation; gain a Clue about oversight.
+ HIT: Trail is obfuscated but choose 1: destroy lingering digital logs costing time, a mid-level cutout becomes liability stepping Morale down by 1, or erasing archives takes critical time.
+ MISS: Chain of command leaks to top; primary Named Character summoned to testify; step Morale down by 1 and step Size down by 1.
+
+6) Federal Lockdown (Thematic CHA)
+When you declare state of emergency to isolate a city district or facility with Crowd present roll+CHA.
+ WIN: Total operational blackout; communications jammed roads blocked; step Morale up by 1 and gain a Clue about underground network.
+ HIT: Lockdown holds perimeter but choose 1: civilian unrest inflicts Harm 2 on agents, news choppers capture footage stepping Morale down by 1, or armed resistance inflicts Harm 1.
+ MISS: Lockdown collapses into riots and lawsuits; step Size down by 2 and step Morale down by 1 as executive disavows unit.
+

@@ -1,0 +1,35 @@
+[I] Persona / Scoundrel | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A scoundrel lives by their wits and tongue, turning every encounter into an opportunity for profit or advantage. They charm, bluff, and scheme their way through life, always planning three steps ahead while keeping one eye on the exit. Their greatest weapon is knowing what people want before they know it themselves - and selling them that desire at a premium. Unfortunately for everyone around them, scoundrels rarely distinguish between cleverness and luck until it is too late.
+
+1) Silver Tongue (Social +CHA)
+When you use charm, wit, or manipulation to persuade someone, roll+CHA.
+ WIN: They do what you want and think it was their idea.
+ HIT: They do what you want but ask for something in return.
+ MISS: They see through your lies and respond with contempt that will be remembered for years.
+
+2) Cunning Plan (Narrative +INT)
+When you spend time devising a scheme to achieve your goal, roll+INT.
+ WIN: You have a brilliant plan that accounts for every possibility. Choose 1: gain an extra Clue about the target's weaknesses, set up an automatic contingency, or position yourself to exploit their mistakes.
+ HIT: You have a decent plan with one flaw or risk. The GM tells you what it is.
+ MISS: Your plan collapses under its own weight, usually at the worst possible moment.
+
+3) Hidden Dagger (Combat +DEX)
+When you attack someone who is unaware of your presence or intentions, roll+DEX.
+ WIN: Deal Harm 2 and choose 1: remain hidden, take something from them, or create an opportunity for an ally to strike.
+ HIT: Deal Harm 1 but expose yourself to danger.
+ MISS: You miss your mark and alert your target.
+
+4) Knack for Trouble (Risk +WIS)
+When you act fast to get out of a sticky situation, roll+WIS.
+ WIN: You escape unscathed and with style.
+ HIT: You escape but leave something behind or take something unwanted with you.
+ MISS: You are caught red-handed, usually in an undignified position that invites mockery.
+
+5) Angle on Everyone (Thematic)
+You know everyone has a weakness, desire, or secret. When you meet someone new or encounter a situation involving people, the GM tells you one thing about them that could be exploited - their fear, ambition, guilty pleasure, or hidden connection to someone else. You may use this knowledge once per person without rolling.
+
+6) Favour Bank (Social)
+You have done favours for people in positions of power over the years. Once per session, when you need access somewhere or information from someone influential, name who and what you want. The GM tells you the cost - a specific favour to return later, a secret revealed, or an obligation that will come due at an inconvenient time.
+

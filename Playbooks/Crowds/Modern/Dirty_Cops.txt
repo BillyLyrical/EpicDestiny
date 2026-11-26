@@ -1,0 +1,39 @@
+[II] Crowds / Dirty Cops | Heart: 3 | Size: 2 | Morale: 3
+Population: ~25 corrupt officers across patrol cars, the station house, and a few safehouses
+Signature: Looks(Polished) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Standard) Mobility(Vehicle) Kit(Subterfuge)
+
+A compromised police unit operating out of a rundown precinct house, running extortion rackets and protection schemes under the cover of legitimate law enforcement. The Lieutenant runs the operation from his office, collecting cuts and deciding which busts to pursue and which to bury. The Sergeant handles street-level enforcement and keeps the patrol cars rolling, while the Desk Chief manages paperwork, falsified warrants, and contact with Internal Affairs. Their fault line: a handful of rookie officers who still believe in clean policing and might report the unit's corruption if pushed too far. They move in marked cruisers with tinted windows, fill their station house with the noise of radios and typewriters, and cannot operate where cameras or journalists are watching without risking exposure.
+
+1) You're Making a Big Mistake (Social +CHA)
+When you flash your badge or invoke official authority to intimidate someone into compliance: roll+CHA.
+ WIN: They yield completely to the threat of state power, doing exactly as ordered.
+ HIT: They comply under duress but choose one: they harbour intense resentment that will surface later, or they demand to speak to your superior before cooperating fully.
+ MISS: They call your bluff or cite legal protections. Your official credibility takes a hit and they refuse to cooperate; step Morale down by 1 as the unit's nerve wavers.
+
+2) Evidence Disappears (Stealth +INT)
+When you suppress, plant, or tamper with evidence at a crime scene under cover of official procedure: roll+INT.
+ WIN: The crime scene is completely scrubbed or altered; no physical trail leads back to your unit. Gain one Clue about what the original evidence would have shown.
+ HIT: The evidence is suppressed or planted but choose one: a witness notices something suspicious, or a forensics officer flags an anomaly that will be investigated later.
+ MISS: You mess up the scene. The planted or hidden item is exposed, directly implicating your crew in tampering; step Morale down by 1 as panic spreads through the unit.
+
+3) Code 3 Pursuit (Exploration +DEX)
+When you pursue a fleeing target in high-speed squad cars or initiate an official roadblock across city streets: roll+DEX.
+ WIN: You execute a flawless PIT manoeuvre or corner the suspect, taking them into custody cleanly with no public attention.
+ HIT: You stay on their tail but choose one: the pursuit spills into dangerous gang turf, or squad cars suffer collateral damage needing explanation to dispatch.
+ MISS: The target escapes completely, leaving behind a wake of public property destruction; step Size down by 1 as vehicles are written off and officers pulled from patrol duty.
+
+4) Paid Protection (Narrative)
+When you call in illegal favours or protection money from your network of criminal contacts operating under the precinct's watchful eye: Your criminal contacts deliver the requested bribe, intel, or illicit muscle immediately. However, they always demand something in return: a messy favour to be done later, a cut skimmed off the top, or advance warning before any busts on their operations. The debt grows with every call-in, binding your unit tighter to the street syndicates you nominally police.
+
+5) SWAT Callout (Combat +STR)
+When you execute a high-risk raid or breach an armed compound under the guise of official duty, using falsified warrants and heavy firepower: roll+STR.
+ WIN: Your unit breaches and neutralizes the threat, seizing contraband and securing the perimeter cleanly with no civilian casualties.
+ HIT: You breach the location but choose one: step Size down by 1 as officers take injury, or hostages are caught in the chaos, drawing media attention.
+ MISS: You charge into an ambush. Your squad is pinned down by overwhelming firepower; step Morale down by 1 as confidence in your tactical planning crumbles.
+
+6) Blue Wall of Silence (Thematic +CON)
+When you endure media scrutiny or pressure fellow officers to maintain silence during an internal affairs investigation into the precinct's activities: roll+CON.
+ WIN: Precinct solidarity holds firm. All officers stonewall investigators, preventing any loss of Morale and gaining one Clue about what Internal Affairs actually knows.
+ HIT: The precinct covers for you but choose one: an officer's conscience cracks and they may flip later, or Internal Affairs assigns a dedicated investigator.
+ MISS: A rookie or squeamish officer flips under pressure, handing official logs over to Internal Affairs; step Morale down by 1 as trust within the unit fractures.
+

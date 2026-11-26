@@ -1,0 +1,38 @@
+[II] Orc / Orc Hunter | Heart: 3
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The Orc Hunter is no noble protector of the wild or misunderstood outcast. They are a brutal pragmatist shaped by violence and survival, tracking prey through blood-soaked forests where every kill carries a price. Their methods are harsh and unforgiving - traps that maim, trophies that curse, spirits that demand payment in flesh and memory.
+
+1) Bloodhound's Nose (Exploration +WIS)
+When you track a foe through the wilds by scent alone, roll+WIS.
+ WIN: You find your prey and gain the upper hand - they are unaware of you and you choose the ground for the first strike. Gain a Clue about their weakness or destination.
+ HIT: You find your prey but the hunt takes its toll - take Harm 1 or leave behind a trail that others could follow.
+ MISS: Your prey turns the tables - they spot you, know where you are camped, and send something after you tonight.
+
+2) Trapper's Cruelty (Risk +INT)
+When you set a trap for your enemies in the wilds, roll+INT.
+ WIN: The trap works perfectly - it deals Harm 3 to whoever triggers it and holds them fast until you arrive.
+ HIT: The trap works but is unstable - choose: it may trigger prematurely, harm an ally who approaches, or alert nearby foes to your presence.
+ MISS: The trap backfires on you - take Harm 2 and your enemies now know exactly where you are hiding.
+
+3) Beastwhisper's Bargain (Magic +CHA)
+When you call upon the spirits of the wild to aid your hunt, choose what toll you will pay: a scar that never fades, your voice for one day, or a memory of someone you love. The spirits grant their favour - pick one: move through any terrain as if it were flat ground, speak to and command beasts for an hour, or call down a storm that blinds and deafens your foes.
+
+4) Bonecarver's Trophy (Thematic +DEX)
+When you harvest a trophy from a foe you have slain, roll+DEX.
+ WIN: The trophy grants you a lasting boon - choose: it becomes a weapon that deals Harm 2, a charm that protects you once from Harm 3, or an ingredient for a potent brew.
+ HIT: The trophy works but carries the fallen's spirit - they haunt your dreams and demand one thing of you each week.
+ MISS: The trophy is tainted - it attracts a vengeful predator to your camp within three days.
+
+5) Primal Surge (Recovery +CON)
+When you channel raw wild energy to heal yourself or an ally, roll+CON.
+ WIN: You restore them fully - all Harm is healed and they feel stronger than before.
+ HIT: They are healed but the surge causes uncontrolled growth - choose one: vines sprout from their skin, coarse fur covers part of their body, or scales form over a limb. It fades in a week but marks them.
+ MISS: The surge backfires - take Harm 2 yourself and a wild predator is drawn to your location.
+
+6) Echoes of the Pack (Narrative +WIS)
+When you call upon the spirits of fallen packmates, roll+WIS.
+ WIN: They rise to fight beside you for one scene - each deals Harm 1 to enemies who attack you or your allies.
+ HIT: They answer but their presence is fleeting and they demand payment - give them your blood (take Harm 1), your voice (cannot speak until sunset), or a memory of your first hunt.
+ MISS: The spirits are angered by your summons - they turn on you, dragging one ally with them into the afterlife for one night.
+

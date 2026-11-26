@@ -1,0 +1,92 @@
+# The Weather Grimoire
+
+The storm-circles of the northern wastes trade breath for gale and blood for lightning, bargaining with atmospheric forces that predate civilisation itself. Its practitioners - tempest-weavers - maintain that every squall carries a voice, and by learning its language one may command the winds. The book's pages are stained with saltwater and singed at the edges; each spell demands a physical toll, whether in warmth lost, moisture drained, or static charge accumulated until the caster's hair stands rigid like iron wires. The great storm-circle of Ulfrik the Unblinking first compiled these rites during the Long Winter, when they bargained with the sky itself for three days of sun.
+
+## Cantrips
+- Flick a spark from your fingertip to light a candle or fuse.
+- Cool a cup of tea by exhaling frost-laden breath onto it.
+- Make dust motes dance in sunlight, briefly obscuring sight.
+- Cause a small puddle to ripple as if struck by raindrops.
+- Generate a faint breeze that turns the pages of an open book.
+- Make your voice carry farther on an updraft of warm air.
+
+## Spells
+
+### Tier I
+
+1) Gale Push (I, Weather/Combat, STR)
+When you blast a concentrated gust of wind at a target or small group in a room:
+ WIN: They are knocked off balance or thrown back into an obstacle.
+ HIT: The wind hits, but choose 1: you are pushed back by the recoil, fragile objects nearby shatter, or the gust blows away light cover.
+ MISS: The wind swirls out of control, knocking you or an ally off balance. Mark XP.
+
+2) Mist Veil (I, Weather/Stealth, WIS)
+When you summon a thick blanket of fog across a room or immediate campsite:
+ WIN: All line of sight is broken, allowing you and your allies to slip away or hide unseen.
+ HIT: The mist obscures the room, but choose 1: your own allies cannot see either, a cold dampness ruins paper or delicate gear, or it dissipates rapidly.
+ MISS: The mist clears instantly with a sudden gust, leaving you exposed in the open. Mark XP.
+
+3) Static Snap (I, Weather/Exploration, INT)
+When you manipulate local air temperature and humidity in a room:
+ WIN: You accurately predict short-term weather shifts or ignite a small flame with a static spark.
+ HIT: You alter the air, but choose 1: the temperature swing is uncomfortable, it leaves a lingering static shock on metal gear, or the weather prediction is vague.
+ MISS: A sharp electrical discharge shocks your hand, causing a minor injury. Mark XP.
+
+4) Downdraft Snare (I, Weather/Combat, DEX)
+When you direct a descending column of air onto a flying or leaping foe in a room:
+ WIN: They are forced onto the ground, unable to take flight for the scene.
+ HIT: They are grounded, but choose 1: they land safely on their feet, the atmospheric pressure leaves you dizzy, or the wind scatters loose items around.
+ MISS: The gust misses, giving the foe a thermal lift that elevates them instead. Mark XP.
+
+5) Call Lightning (I, Weather/Combat, WIS)
+When you strike down a bolt of lightning into a room or enclosed space:
+ WIN: The target is struck with blinding force, and surrounding foes are dazed by the thunderclap.
+ HIT: The lightning strikes, but choose 1: the strike sets fire to nearby objects, the thunderclap deafens everyone in the room, or you must stay stationary while channeling.
+ MISS: The lightning strikes a metal object near your allies or hits you directly. Mark XP.
+
+6) Freezing Gale (I, Weather/Exploration, STR)
+When you unleash a freezing wind across a room or small enclosed area:
+ WIN: Exposed water freezes solid, and enemies in the open suffer severe cold and movement penalties.
+ HIT: The cold takes hold, but choose 1: your allies also suffer from extreme frostbite risk, visibility drops to zero for everyone, or it consumes your physical warmth.
+ MISS: The freezing gale sweeps back across your position, freezing your equipment solid. Mark XP.
+
+### Tier II
+
+7) Thermal Shroud (II, Weather/Risk, WIS)
+When you alter the ambient temperature of a district or forest sector to extreme heat or bitter cold:
+ WIN: Hostile forces suffer exhaustion and are forced to fall back or shed heavy armour.
+ HIT: The climate shifts, but choose 1: local livestock and flora suffer heavily, the sudden shift triggers wild weather anomalies, or your own team struggles to adapt.
+ MISS: The climate shift spirals out of control, causing a localised flash storm directly over you. Mark XP.
+
+8) Eye of the Tempest (II, Weather/Combat, WIS)
+When you call down a raging storm over a skirmish zone or open field:
+ WIN: Structures are torn apart, ranged attacks become impossible, and entire formations are scattered by gale forces.
+ HIT: The tempest rages, but choose 1: the storm threatens friendly positions as well, torrential rain turns the field to mud, or the storm rages out of your control for hours.
+ MISS: The hurricane collapses inward, forming a tornado centred on your location. Mark XP.
+
+9) Torrential Deluge (II, Weather/Narrative, WIS)
+When you open the heavens to unleash torrential rainfall over a battlefield or siege perimeter:
+ WIN: Rivers overflow, fires are extinguished instantly, and low-lying enemy positions are flooded out.
+ HIT: The flood waters rise, but choose 1: infrastructure and bridges are destroyed, disease spreads through contaminated water, or your own forces are trapped by the rising tide.
+ MISS: The downpour causes a catastrophic mudslide that sweeps away your own encampment. Mark XP.
+
+10) Searing Drought (II, Weather/Risk, INT)
+When you banish rain clouds and raise temperatures across a battlefield or siege perimeter:
+ WIN: Water supplies dry up, crops wither, and enemy troops suffer debilitating heat exhaustion and morale collapse.
+ HIT: The drought takes hold, but choose 1: friendly supplies dry up just as fast, wild bushfires break out across the landscape, or the scorched earth takes years to recover.
+ MISS: The heat wave backfires, causing heatstroke among your own officers and troops. Mark XP.
+
+### Tier III
+
+11) Realm-Spanning Cataclysm (III, Weather/Narrative, WIS)
+When you alter the atmospheric currents over a domain or stronghold's territory:
+ WIN: You dictate seasons and climate for the region - bringing endless summer harvests or trapping an invading force in unending winter.
+ HIT: The climate reshapes, but choose 1: ecological collapse threatens widespread famine, unpredictable super-storms form along the borders, or the atmospheric strain requires daily ritual maintenance.
+ MISS: The jet stream fractures, plunging the domain into a chaotic cycle of extreme natural disasters. Mark XP.
+
+12) Atmospheric Dissolution (III, Weather/Thematic, WIS)
+When you reach into the sky to permanently alter or strip a domain's local atmosphere:
+ WIN: You rewrite the fundamental air of the region - turning it to breathable light, extinguishing all natural fire forever within its borders, or sealing it in eternal twilight.
+ HIT: The sky shifts, but choose 1: surface life is forced underground to survive, the sky tears open to cosmic radiation above the domain, or your physical form dissolves into the local winds.
+ MISS: The atmosphere collapses entirely within the domain's borders, stripping it of air and extinguishing all living respiration there. Mark XP.
+

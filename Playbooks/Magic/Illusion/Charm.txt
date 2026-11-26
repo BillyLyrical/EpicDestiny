@@ -1,0 +1,86 @@
+# The Charm Grimoire
+
+A grimoire of mental arts whose pages teach the weaving of suggestion into thought and fear into instinct. The magic operates on the fabric of emotion itself - calming rage, planting ideas that take root as genuine conviction, or binding multiple minds into shared purpose. Each spell demands a price: charms wear thin under scrutiny, the enthralled demand proof of leadership, and mass influence risks backlash against the caster. Practitioners are courtiers, performers, and manipulators who understand that reality is shaped not by force but by perception.
+
+Cantrips
+- Create a brief pleasant scent that calms those nearby for moments.
+- Make your voice echo slightly larger than normal for a few seconds.
+- Produce the illusion of a small glowing light in your open palm.
+- Cause a person to momentarily forget what they were about to say.
+- Create the sound of distant, soothing music lasting only a brief instant.
+- Make an object appear briefly tarnished or worn to draw less attention.
+
+Spells
+
+1) Soothing Whisper (I, Charm/Social, CHA)
+When you speak calm, quiet words to a hostile or agitated person in your immediate presence:
+ WIN: They drop their weapons or immediate hostility and listen to you calmly for the scene.
+ HIT: They calm down briefly, but choose 1: they demand a concession first, their suspicion lingers, or the effect wears off the moment you leave the room.
+ MISS: The spell fails and triggers immediate anger or paranoia. Mark XP.
+
+2) Suggestive Nudge (I, Charm/Stealth, CHA)
+When you plant a subtle command into the mind of someone within conversation range:
+ WIN: They act on the suggestion, firmly believing it was entirely their own idea.
+ HIT: They follow the suggestion, but choose 1: they require constant reassurance, they execute it clumsily, or they remember feeling unnaturally swayed afterwards.
+ MISS: They spot the mental intrusion immediately and react with deep suspicion. Mark XP.
+
+3) False Friendship (I, Charm/Social, CHA)
+When you lock eyes with a person and project warm, unconditional camaraderie:
+ WIN: They treat you as a trusted old friend, offering aid or sharing secrets appropriate for a peer.
+ HIT: They treat you as a friend, but choose 1: they expect a significant favour in return right now, they blab about your connection to others, or the bond fades as soon as you part ways.
+ MISS: They perceive you as a manipulative fraud and grow deeply distrustful. Mark XP.
+
+4) Dread Veil (I, Charm/Combat, CHA)
+When you project a wave of sudden terror at a small group in the same room or close proximity:
+ WIN: They break rank and flee the area or cower in panic.
+ HIT: They fall back and hesitate, but choose 1: one brave individual holds their ground, they raise the alarm as they run, or they retaliate with panicked ranged attacks.
+ MISS: They see through the fear and launch an immediate, desperate attack. Mark XP.
+
+5) Captivating Performance (I, Charm/Performance, CHA)
+When you perform, speak, or project your presence to enthrall a small group in the same room:
+ WIN: Everyone present is utterly fixated on you, ignoring all surrounding distractions and stealthy actions by your allies until you stop.
+ HIT: The group is enthralled, but choose 1: key individuals remain unaffected, panic breaks out when the effect ends, or you draw the dedicated focus of a dangerous figure in the room.
+ MISS: The performance rings hollow, turning the group mocking or hostile. Mark XP.
+
+6) Sovereign Command (I, Charm/Narrative, CHA)
+When you issue a direct, absolute order to someone of authority within the immediate area:
+ WIN: They execute the command immediately to the best of their ability, regardless of personal cost.
+ HIT: They obey, but choose 1: they interpret the order literally or maliciously, they require a heavy sacrifice from you, or the compulsion breaks the moment the task is completed.
+ MISS: Their willpower rebounds, making them completely immune to your mental influence for the rest of the scenario. Mark XP.
+
+7) Wave of Tranquility (II, Charm/Recovery, WIS)
+When you project an aura of absolute peace across an entire district or chaotic battle site:
+ WIN: All fighting, rioting, and active violence in the area ceases instantly as weapons are lowered.
+ HIT: The peace holds, but choose 1: the underlying tension remains explosive, it only lasts as long as you maintain complete concentration, or it drains your vitality heavily.
+ MISS: The sudden emotional manipulation drives the crowd into a frenzied rage instead. Mark XP.
+
+8) Hive Mind Enthrallment (II, Charm/Narrative, CHA)
+When you bind the minds of an entire squad, patrol, or small unit on the battlefield:
+ WIN: They adopt your cause as their own, obeying tactical commands willingly for the scenario.
+ HIT: They join your cause, but choose 1: internal factions form and quarrel over execution, they demand constant proof of your leadership, or the enchantment breaks if you take severe harm.
+ MISS: The collective consciousness rejects the link, instantly uniting the entire group against you. Mark XP.
+
+9) Mass Paranoia (II, Charm/Risk, CHA)
+When you sow seeds of deep suspicion across a company of soldiers or guard detail:
+ WIN: Trust collapses completely across the target group; alliances shatter and commanders turn on each other.
+ HIT: Paranoia sweeps through them, but choose 1: the suspicion turns against you and your allies as well, it erupts into uncontrollable widespread destruction, or it leaves a power vacuum filled by something worse.
+ MISS: The group unites against the perceived external threat - you. Mark XP.
+
+10) Mantle of Adoration (II, Charm/Thematic, CHA)
+When you assume an aura of overwhelming charisma across a crowd gathered in a town square or market:
+ WIN: The populace revere you as an idol; no one will willingly harm you, and doors open everywhere.
+ HIT: They worship you, but choose 1: fanatical zealots commit atrocities in your name, they demand endless miracles and personal appearances, or rival leaders mark you for immediate assassination.
+ MISS: You are seen as a false prophet, inciting a crusade against you. Mark XP.
+
+11) Edict of the Realm (III, Charm/Narrative, CHA)
+When you rewrite the emotional allegiance and core priorities of an entire stronghold or major estate:
+ WIN: The domain restructures its laws, culture, and operations to serve your stated desire.
+ HIT: The domain reshapes itself, but choose 1: civil war erupts between zealots and immune traditionalists, the sudden shift destabilises the realm's economy, or the effect slowly decays over months into bitter resentment.
+ MISS: A backlash occurs throughout the stronghold, branding you as an existential enemy of the estate. Mark XP.
+
+12) Universal Harmony (III, Charm/Thematic, WIS)
+When you reach into the fabric of mortal emotion to extinguish hostility across an entire city or region:
+ WIN: Violence and malice become conceptually impossible for all living beings within the area; permanent peace is established.
+ HIT: Hostility vanishes throughout the region, but choose 1: all ambition and drive die with it, leaving society stagnant; a dark entity feeding on apathy awakens; or your own individuality dissolves forever into the emotional weave.
+ MISS: The cosmic resonance ruptures, shattering the emotional capacity of mortal beings within the area and plunging them into total madness. Mark XP.
+

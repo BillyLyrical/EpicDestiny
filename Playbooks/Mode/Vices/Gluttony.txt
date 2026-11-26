@@ -1,0 +1,38 @@
+[I] Vices / Gluttony | Heart: 3
+Signature: Looks(Imposing, Eccentric) Background(Trade, Rural) Drive(Curiosity, Survival) Weapon(Heavy, Improvised) Armour(Light, Standard) Mobility(Foot) Kit(Survival, Influence)
+
+A character of Gluttony treats every feast, ruin, windfall, and crisis as something to swallow whole, turning ravenous appetite and bottomless excess into leverage that scales from draining tavern casks to consuming whole harvests, hoards, or moments of power. Their hearty gusto disarms hosts and fuels rugged endurance, yet an inability to stop at enough breeds bloated sluggishness, squandered reserves, and ruinous indulgence when the bill comes due.
+
+1) Crushing Appetite (Combat +STR)
+When you batter through a foe's guard with heavy weight, momentum, and relentless pressure, roll+STR.
+ WIN: You smash through their defence, inflict Harm 2, and shove them where you want them.
+ HIT: You inflict Harm 2, but leave yourself heavy-footed and open to a strike.
+ MISS: Your weight carries you past your mark; take Harm 2 and lose your balance.
+
+2) Round After Round (Social +CHA)
+When you ply a table, crew, or crowd with food, drink, or lavish excess to loosen tongues and win warmth, roll+CHA.
+ WIN: They open up or back your play, handing you a secret, favour, or friendly footing.
+ HIT: They warm to you, but demand another round or a Clue about your own excess.
+ MISS: Someone takes offence or turns rowdy; suffer Harm 1 as goodwill curdles into trouble.
+
+3) Scent the Surplus (Exploration +WIS)
+When you inspect a room, larder, market, or site for signs of waste, decay, overindulgence, or hidden stores, roll+WIS.
+ WIN: You gain 2 Clues and pinpoint a secret cache or wasted resource.
+ HIT: You gain 1 Clue, but draw attention from guards or hosts watching the goods.
+ MISS: You misread the signs and walk into a hazard or spoiled trap; take Harm 1.
+
+4) One More Draught (Risk +CON)
+When you take one more bite, draught, or reckless push past your clear limit in a dangerous spot, roll+CON.
+ WIN: You handle the excess cleanly and claim an immediate edge or opening.
+ HIT: You get the boost, but suffer Harm 1 as excess dulls your edge.
+ MISS: You overdo it badly; take Harm 2 as sickness, stupor, or recklessness drops you.
+
+5) Strip the Table (Narrative)
+When you consume or drain the available food, drink, coin, or energy in a scene or gathering, declare what runs dry or goes quiet; shortages bite immediately, though others resent being left with scraps.
+
+6) Feast and Recover (Recovery +CON)
+When you rest, eat heavily, or soak up raw intake after a hard push, roll+CON.
+ WIN: You recover your footing, clear disorientation, and reduce incoming Harm by 1.
+ HIT: You patch yourself up, but take Harm 1 from sluggishness or overfullness.
+ MISS: Your body rebels against the strain; take Harm 2 and end up slowed or pinned.
+

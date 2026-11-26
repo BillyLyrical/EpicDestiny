@@ -1,0 +1,44 @@
+=====================================
+ADVICE ON DEFINING GENRES
+
+### How to Populate `$WORLD` (World & Genre Seed)
+
+- Dump raw texture, not an encyclopaedia: Free-associate freely. Paste paragraphs of mood, daily life, smells, class friction, weird customs, or rough notes. Specific concrete details ("salt-pork taxes, peat-smoke in unvented halls, rusted iron tolls") beat abstract lore ("a dark feudal empire").
+
+- Include a "Hard No" list: Tell the model what does not exist or what to avoid (e.g., "no high elves, no fireball wizards, no clean tavern heroes" or "no FTL travel, no laser weapons"). Negative boundaries stop default genre clichés cold.
+
+- State the scale and pressure: Clarify whether the game happens in mud-and-coin parishes, orbital slums, or smoky backrooms, and what keeps ordinary people awake at night.
+
+- Steal with the serial numbers filed off: You can mention touchstones or lift ideas from books, films, or history, as long as you tell the model to smartly rename and transform them rather than copying proper nouns or copyrighted names.
+
+### Flavour & Tone Tags
+
+Picking 3 to 5 contrasting or complementary tags gives each Spark table a distinct voice:
+
+- Grounded & Real: Realistic, Authentic, Plausible, Historical, Useful, Gritty, Visceral, Brutal, Plausible and Obvious
+- Dry & Sharp: Deadpan, Cynical, Sarcastic, Ironic, Anonymized, Wise, Farce
+- Weird & Psychological: Uncanny, Grotesque, Jungian, Freudian, Whimsical yet plausible
+- Bold & Stylised: Pulp, Cinematic, Iconic, Classic, Cartoon, Aesthetic
+
+(Example combos: `Deadpan, Cynical, Historical, Plausible` for a gritty period piece; `Pulp, Grotesque, Uncanny, Visceral` for weird adventure; `Deadpan, Farce, Cynical, Useful` for bureaucratic satire.)
+
+### Optional Quick Starter Template for the User
+
+If a user freezes up staring at a blank `$WORLD`, give them this 4-line prompt to free-associate around:
+
+```text
+$WORLD =
+- Pitch & scale: [One messy paragraph on what the world is and who lives in it]
+- Flavour, Tone, Mood
+- Daily friction & texture: [What people work at, fear, trade, or smell every day]
+- Weirdness / tech / magic: [How much exists, how it works, and what it costs]
+- Hard nos & serial-numbers-off influences: [What is forbidden + inspirations smartly renamed]
+
+
+```
+
+=====================================
+
+$WORLD = <INSERT WORLD>
+
+

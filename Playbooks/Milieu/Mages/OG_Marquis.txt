@@ -1,0 +1,42 @@
+[III] OG Marquis | Heart: 4
+Signature: Looks(Imposing) Background(Military, Elite) Drive(Duty, Ambition) Weapon(Martial) Armour(Superior) Mobility(Ridden) Kit(Influence, Combat)
+
+The OG Marquis is a noble warrior-leader who commands respect through martial prowess, strategic brilliance, and aristocratic bearing. They lead from the front yet think like a general, blending personal valour with tactical acumen. Their word carries weight in court and on the battlefield alike, though the burden of command weighs heavily upon them.
+
+1) Rally Your Followers (SOCIAL +CHA)
+When you rally your allies with a speech or command before action, roll+CHA.
+ WIN: Allies gain confidence; they act first in the next conflict and one ally may attempt something bold without penalty.
+ HIT: Allies are inspired but overconfident; they charge ahead, exposing themselves to Harm 1 from enemy attack.
+ MISS: Your words fall flat or provoke mockery; an enemy leader calls you a blustering fool and your allies hesitate, giving the opposition the initiative.
+
+2) Devise a Strategy (RISK +INT)
+When you plan an operation for your forces before engaging, roll+INT. Choose up to 3:
+- Identify enemy weak point (gain Clue about vulnerability)
+- Position forces advantageously (allies start in cover or high ground)
+- Prepare contingencies (one ally may retreat without pursuit if needed)
+- Secure supplies and reinforcements (adequate provisions for 3 days)
+ WIN: Choose all 4.
+ HIT: Choose 2.
+ MISS: Choose 1, but the enemy anticipates your plan; they gain a Clue about your intentions.
+
+3) Challenge to Single Combat (COMBAT +DEX)
+When you challenge an opponent to a duel to settle a dispute or prove your worth, roll+DEX.
+ WIN: You defeat your opponent decisively; the dispute ends in your favour and witnesses are impressed, granting you social leverage.
+ HIT: You win but are wounded; take Harm 2 and your opponent escapes or is carried away, leaving the matter unresolved.
+ MISS: You lose the duel or are forced to yield; take Harm 3 and must honour whatever terms your opponent demands.
+
+4) Invoke Your Station (SOCIAL)
+You may demand audience with any authority figure up to one rank above you, present yourself at any court or council without invitation, and expect basic hospitality from any noble house. When invoking your station, state what you require; the GM determines if it is reasonable for your rank. If unreasonable, they may refuse but must give a face-saving pretext rather than outright rejection.
+
+5) Direct the Battle (COMBAT +WIS)
+When you command your forces during active combat, roll+WIS.
+ WIN: Your orders are executed perfectly; allies coordinate effectively and one enemy unit breaks or flees.
+ HIT: Your tactics work but at a cost; an ally is wounded (Harm 2) while carrying out your order, though the objective is achieved.
+ MISS: Confusion reigns; your orders are misunderstood, causing friendly fire (one ally takes Harm 1) and the enemy exploits the disarray.
+
+6) Make Your Stand (RISK)
+When all seems lost and you must hold a position at any cost, choose one:
+- Hold until death: No retreat; fight until your forces fall.
+- Sacrifice yourself: Take Harm 4; allies may escape or regroup.
+- Invoke lineage oaths: Gain clarity revealing one way out; incur future debt (GM decides).
+

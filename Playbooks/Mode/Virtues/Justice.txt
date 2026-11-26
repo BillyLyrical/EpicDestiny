@@ -1,0 +1,38 @@
+[I] Virtues / Justice | Heart: 3
+Signature: Looks(Polished, Imposing) Background(Military, Clerical) Drive(Justice, Duty) Weapon(Martial, Heavy) Armour(Standard, Heavy) Mobility(Foot) Kit(Influence, Combat)
+
+A character of Justice seeks right order, fair measure, and proper due across every quarrel, turning principle and accountability into leverage that scales from settling tavern debts to judging lords, factions, and tyrants. Their clear-eyed balance steadies disputes and answers wrongdoing, yet unforgiving zealotry can harden into harshness while cowardice or favouritism lets real harm go unpunished.
+
+1) Reckoning Blow (Combat +STR)
+When you strike an aggressor or bully to punish an act of violence or protect the wronged in close quarters, roll+STR.
+ WIN: You land a heavy blow for Harm 2 and drive them back from their victim.
+ HIT: You inflict Harm 2, but leave yourself open to a retaliatory strike.
+ MISS: Your swing overreaches; take Harm 2 and lose your footing.
+
+2) Call to Account (Social +CHA)
+When you confront someone with clear facts to call out hypocrisy, demand restitution, or broker fair terms, roll+CHA.
+ WIN: They yield fair terms, own their fault, or hand over restitution on the spot.
+ HIT: They concede a point, but attach a hard condition or learn a Clue about your standards.
+ MISS: They twist the room against you; take Harm 1 as blame rebounds on you.
+
+3) Spot the Rigged Scale (Exploration +WIS)
+When you inspect a bargain, tally, testimony, or dispute for deceit, double standards, or hidden grievances, roll+WIS.
+ WIN: You gain 2 Clues and pinpoint who is cheating or nursing a grudge.
+ HIT: You gain 1 Clue, but tip off the schemer that their thumb is on the scale.
+ MISS: You misread the balance; take Harm 1 as a hidden trap springs.
+
+4) Stand for the Due (Risk +CON)
+When you hold firm to a fair principle or protect someone's due knowing it provokes powerful foes, roll+CON.
+ WIN: You hold your ground cleanly and force rivals to reckon with your stand.
+ HIT: You keep the principle intact, but take Harm 1 or draw fierce retaliation.
+ MISS: Powerful opposition crushes your stand; take Harm 2 and get cornered.
+
+5) Sworn Compact (Narrative)
+When you lay down clear rules, a truce, or a binding judgement over a scene or gathering, declare what terms now govern conduct there; violators face sharp pushback, though you must hold to the same standard.
+
+6) Right the Wrong (Recovery +CON)
+When you set an immediate wrong straight or make good on a breach to clear your conscience after hard trouble, roll+CON.
+ WIN: Your resolve steadies cleanly, keeping you sharp and reducing incoming Harm by 1.
+ HIT: You mend the breach, but take Harm 1 from lingering strain or hard effort.
+ MISS: The cost hits too hard; take Harm 2 and lose your balance in the fallout.
+

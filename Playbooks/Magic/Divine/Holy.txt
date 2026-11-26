@@ -1,0 +1,92 @@
+# The Holy Grimoire
+
+A grimoire of sanctified rites and luminous workings, bound in pale leather and stamped with the sigil of the Sun God. Its pages detail the channeling of holy radiance for combat, cleansing, and consecration - magic that demands faith, focus, and often a price paid in flesh or relic. The spells within draw upon divine authority to blind foes, purge corruption, ward thresholds, and project an aura of sacred command. Each working carries risk: misdirected light, backlash from the filth expelled, or the attention of profane entities stirred by the ritual. Practitioners must maintain unwavering conviction, for doubt weakens the wards and invites judgment.
+
+## Cantrips
+- Trace a holy sigil that glows faintly for one minute.
+- Warm cold hands with a pocket of gentle radiance.
+- Reveal hidden writing or symbols in dim light.
+- Cause a small wound to stop bleeding instantly.
+- Make a bell ring once without touching it.
+- Illuminate a single page of text in darkness.
+
+## Spells
+
+### Tier I
+
+1) Radiant Spark (I, Holy/Combat, WIS)
+When you channel holy light to blind or strike a small group of foes in a room:
+ WIN: Targets are dazzled or struck with radiant force, leaving them vulnerable to immediate attack.
+ HIT: The light flares, but choose 1: the glare dazzles your allies as well, it consumes a holy symbol or focus, or the light draws distant enemies to your position.
+ MISS: The light flickers out, leaving you momentarily blinded in the dark. Mark XP.
+
+2) Purify Rot (I, Holy/Recovery, WIS)
+When you lay hands upon a corpse, food source, or small item to cleanse rot or corruption:
+ WIN: The target is cleansed completely of all blight, disease, or profane decay.
+ HIT: The rot is removed, but choose 1: you draw the filth into your own body as a temporary debuff, the cleansing leaves a lingering radiant glow that exposes you, or it takes several minutes of uninterrupted prayer.
+ MISS: The corruption surges into you, spreading the rot to your gear or body. Mark XP.
+
+3) Consecrate Threshold (I, Holy/Exploration, WIS)
+When you trace holy symbols upon a doorway, campsite, or small room to bless the space:
+ WIN: Fiends and undead cannot cross the threshold, and allies resting within recover quicker.
+ HIT: The barrier holds, but choose 1: a powerful entity can force its way through with effort, the ward cracks after a single attack, or it requires constant chanting to maintain.
+ MISS: The ritual fails, attracting the attention of corrupt entities nearby. Mark XP.
+
+4) Righteous Smite (I, Holy/Combat, STR)
+When you infuse your weapon with radiant power to strike a corrupt foe:
+ WIN: Your blow lands with searing holy force, ignoring mundane armour and scorching the target.
+ HIT: You strike true, but choose 1: the recoil jostles your grip, your weapon is left smoking and fragile, or you overextend into a dangerous spot.
+ MISS: The holy energy backfires, scorching you instead of your target. Mark XP.
+
+5) Wrathful Radiance (I, Holy/Combat, WIS)
+When you unleash a blinding flash of divine light across a room or corridor:
+ WIN: Corrupt and profane foes are scorched and driven back, while allies feel invigorated.
+ HIT: The wave erupts, but choose 1: collateral radiant damage scorches nearby objects, allies are temporarily blinded, or the flare exhausts your reserves.
+ MISS: The wrathful light strikes indiscriminately, harming allies as well as foes. Mark XP.
+
+6) Sanctify Ground (I, Holy/Exploration, WIS)
+When you cleanse a small chamber, plot of earth, or burial niche of profane blight:
+ WIN: Corruption is burned away from the soil and air, restoring natural purity to the space.
+ HIT: The land is cleansed, but choose 1: the corruption condenses into a desperate physical remnant that attacks, the process leaves the soil barren for a time, or it requires a sacrifice of a valuable holy relic.
+ MISS: The deep-rooted corruption rejects the blessing, surging back to contaminate you. Mark XP.
+
+### Tier II
+
+7) Aura of Sanctity (II, Holy/Social, CHA)
+When you project the overwhelming presence of divine authority to a gathering or local community:
+ WIN: Citizens and warriors fall to their knees in reverence, obeying your moral directives for the scene.
+ HIT: They are awed, but choose 1: cynical leaders resist the presence, fanatic followers demand immediate extreme action, or the aura fades the moment you express doubt.
+ MISS: You are viewed as a blasphemous heretic, inciting righteous anger against you. Mark XP.
+
+8) Pillar of Heavenly Fire (II, Holy/Combat, WIS)
+When you call down a massive beam of radiant energy upon an enemy formation or fortified position:
+ WIN: Profane forces, siege engines, and corrupt structures in the area are incinerated instantly.
+ HIT: The fire strikes, but choose 1: the blaze burns out of control across the district, friendly troops are caught in the perimeter, or the sky remains scarred and stormy for days.
+ MISS: The pillar strays off target, striking your own stronghold or army line. Mark XP.
+
+9) Purge the Great Blight (II, Holy/Recovery, WIS)
+When you cast out an overarching curse, plague, or rot affecting a town or military camp:
+ WIN: Every soul and structure in the region is cured of contagion and cleansed of dark magic.
+ HIT: The blight is purged, but choose 1: those cured are left physically weakened for days, the disease condenses into a plague avatar, or you take on the symptoms of the entire settlement.
+ MISS: The plague mutates under the holy energy, becoming twice as lethal. Mark XP.
+
+10) Refuge of the Sun God (II, Holy/Narrative, WIS)
+When you erect an impenetrable holy dome over a city sector or major military encampment:
+ WIN: No corrupt, demonic, or unholy force can cross the boundary or target those within with magic.
+ HIT: The dome stands, but choose 1: occupants cannot leave without breaking the seal, the brightness prevents sleep and rest inside, or maintaining it drains your life force continuously.
+ MISS: The dome shatters upon creation, releasing a shockwave of holy feedback. Mark XP.
+
+### Tier III
+
+11) Crusade of Consecration (III, Holy/Narrative, CHA)
+When you hallow an entire stronghold, faction territory, or regional domain in divine light:
+ WIN: The realm is cleansed of systemic corruption, undead cannot rise within its borders, and crops flourish.
+ HIT: The realm is blessed, but choose 1: religious schisms erupt over the strict divine laws, shadowy creatures are driven into a frenzied corner, or maintaining the state requires total obedience to the divine code.
+ MISS: The divine judgment finds the entire domain wanting, bringing down holy wrath upon innocent and guilty alike. Mark XP.
+
+12) The Final Judgment (III, Holy/Thematic, WIS)
+When you channel the ultimate purifying light to banish all rot, profane magic, and evil from a domain or region:
+ WIN: All dark entities, corrupt gods, and lingering blights across the territory are permanently dissolved into pure light.
+ HIT: Evil is extinguished throughout the domain, but choose 1: mortal free will is heavily constrained by divine order, your mortal form burns away into an immortal spirit, or a cosmic void opens to replace the lost darkness.
+ MISS: The holy light judges and condemns all life within the region, unmaking it in a flash of blinding radiant fire. Mark XP.
+

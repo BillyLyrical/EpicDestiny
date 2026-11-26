@@ -1,0 +1,44 @@
+[II] Priest | Heart: 2
+Caster: Level II: Divine (Holy, Restoration)
+Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A holy figure who claims divine authority while wrestling with the gap between grand spiritual ambition and petty earthly reality. They heal wounds, hear confessions, banish spirits, and sacrifice themselves for their flock - yet every miracle risks something worse, every prayer may be answered ironically, and their sacred posturing often collapses into embarrassing failure witnessed by all.
+
+Cantrips: Bless an object with holy water; produce healing salve from prayer; make your voice carry with unnatural resonance; create a brief flash of light as if from heaven; sense unholy presence nearby; calm frightened creatures with a gesture.
+
+1) Lay Hands (Recovery +WIS)
+When you tend to someone's wounds or illness with prayer and herbs, roll+WIS.
+ WIN: They recover fully; their body knits together as if by invisible hands.
+ HIT: They heal, but choose one: it takes longer than expected, they must rest in a sacred place, or the healing carries an embarrassing side effect - they sprout a funny horn, change colour, or can speak only one word for the scene.
+ MISS: Your healing backfires - the wound festers, the illness worsens, or something unnatural stirs within them.
+
+2) Hear Confession (Social +CHA)
+When you draw out someone's deepest sin or secret in private communion, roll+CHA.
+ WIN: They reveal their truth and grant you their trust; you gain a Clue about what truly troubles them.
+ HIT: They confess, but choose one: they demand forgiveness you cannot give, they reveal something about themselves that embarrasses you before others, or they make you promise to keep it secret forever.
+ MISS: Their confession offends you deeply, or they lie so convincingly that you believe their fiction as truth.
+
+3) Banish the Unholy (Magic +CON)
+When you confront a spirit, demon, or unholy presence and command it to depart, roll+CON.
+ WIN: The entity shrieks and flees; the possessed person is free and unharmed.
+ HIT: You drive it out, but choose one: it wounds you as it leaves (Harm 2), it takes something precious with it, or it swears to return when you are weak.
+ MISS: Your banishment fails catastrophically - the entity grows stronger, possesses you instead, or unleashes a worse presence from beyond.
+
+4) Martyr's Stand (Risk +CON)
+When you throw yourself between danger and those you protect, roll+CON.
+ WIN: You absorb the full blow; your flock is unharmed and inspired by your sacrifice.
+ HIT: You shield them, but choose one: you suffer Harm 3, you lose something irreplaceable, or your sacrifice goes unnoticed by those you saved.
+ MISS: Your martyrdom dies in vain - you fall, they are still struck, and no one remembers why you gave your life.
+
+5) Speak with Authority (Social +CHA)
+When you invoke the weight of your faith to parley, command, or inspire those who share or respect your religion, roll+CHA.
+ WIN: They yield to your word as if it were divine law itself.
+ HIT: They listen and comply, but choose one: they question your mandate openly, they demand proof of your authority, or their obedience is grudging and temporary.
+ MISS: Your holy posturing rings hollow; they mock you, defy you publicly, or declare you a false prophet to others nearby.
+
+6) Work a Miracle (Magic +WIS)
+When you call upon your deity for power beyond mortal ken - to multiply food, raise the dead, or turn back time itself - roll+WIS.
+ WIN: The miracle manifests in full glory; all who witness it are left speechless with awe.
+ HIT: You achieve your aim, but choose one: you draw unwanted attention from powerful forces, you exhaust yourself completely (Harm 2), or the miracle carries an ironic twist that troubles you deeply.
+ MISS: Your prayer is answered, but not as you hoped - something dark and terrible emerges in place of the blessing you sought.
+

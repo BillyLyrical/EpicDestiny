@@ -1,0 +1,41 @@
+[III] Crowds / Free Company | Heart: 3 | Size: 4 | Morale: 2
+Population: ~400 pikes and shot in one block, 200 more of the Tross strung along sixty wagons, and a borrowed great gun.
+Signature: Looks(Ragged) Background(Military) Drive(Survival) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Combat)
+
+A business that has forgotten what it sells, eleven months in arrears. The Colonel-Proprietor wants his contract renewed and his credit in Hamburg intact; the Old Sergeant wants the pikes fed and whole; the Provost wants the articles kept and a gallows in every square to prove it. The fault line is the arrears: plunder is survival, plunder is a capital crime, and the Colonel's paper calls them disciplined soldiers of a Christian prince. Where the drums are heard they are soldiers; beyond the drumshot they are bandits any man may kill without trial. They issue receipts for what they steal and must honour them. Sixty wagons and the Tross make twelve miles a day, the great gun is borrowed, and half the pikes hold the other confession. They want their pay and their discharge, and fear the peace more than the volley.
+
+1) The Contribution Letter (SOCIAL +CHA)
+When the Colonel's letter names a sum and a day, and the Company is drawn up in view of the town's walls, roll+CHA.
+ WIN: The magistrates pay in coin and quarter and give a Clue: the road the Swedes will march. Morale steps up by 1; no house burns.
+ HIT: Half is paid. Choose: the Provost takes the rest and the town sends word to the Swedes, or Morale steps down by 1.
+ MISS: The town shows a Swedish receipt dated this month. Nothing is left to take, their protectors are three hours out; step Morale down by 1.
+
+2) Borrowed Men At The Muster (SOCIAL +INT)
+When the commissary rides in to count the Company and the Colonel fills the ranks with men borrowed for the day, roll+INT.
+ WIN: He signs for every name. The Colonel's credit holds, a month's pay comes forward, and Morale steps up by 1.
+ HIT: The roll passes, but the borrowed men must be paid: give up the Company's powder, or the commissary keeps a Clue of the fraud.
+ MISS: He counts the same face in three files. The Company is struck from the rolls: no crown will pay it, and Morale steps down by 1.
+
+3) The Forlorn Hope (COMBAT +STR)
+When the Old Sergeant details the forlorn hope from the condemned cart and sends it first into the breach, roll+STR.
+ WIN: The colours go up on the breach. The town's guns are turned down its own street before the defenders reach them.
+ HIT: The breach is held, but the hope is spent: step Size down by 1, and the survivors claim their pardon in writing.
+ MISS: The volley takes the first rank into the ditch. Harm 3 stepped down to Harm 2 by Light armour; step Morale down by 1.
+
+4) Winter Quarters (NARRATIVE)
+When the Company billets itself on a district that has not yet been eaten, and the Colonel forbids free plunder to keep the articles.
+- Feed them: step Morale up by 1; next spring, famine.
+- Keep the articles: step Morale down by 1; the Provost hangs foragers.
+- Spread out: step Size down by 1; no muster until spring.
+
+5) The Provost's Gallows (THEMATIC +WIS)
+When the Provost picks one man from the ranks to hang in the market square, and the whole Company is made to watch, roll+WIS.
+ WIN: The men call it just. The town opens its gates to soldiers rather than bandits, and Morale steps up by 1.
+ HIT: Order holds, but choose: his file deserts with their muskets, step Size down by 1, or the town refuses guides.
+ MISS: He hangs the man the pikes love. The ranks pull the gallows down, the Provost flees, and Morale steps down by 1.
+
+6) The Colonel's Contract (NARRATIVE)
+When a crown's agent offers a contract and the Company is already promised to another, the Colonel may sell the Company's service again.
+- New pay: step Morale up by 1; the old banner turns enemy.
+- Keep faith: the Colonel's credit holds; step Morale down by 1.
+- Sell the train: step Morale up by 1; sieges are impossible.

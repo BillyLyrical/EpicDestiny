@@ -1,0 +1,38 @@
+[I] Gypsy / Tinker | Heart: 2
+Signature: Looks(Eccentric) Background(Trade) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+An itinerant gadgeteer and peddler who wanders between settlements trading in oddities, jury-rigged inventions, and dubious mechanical wonders. The Tinker claims genius but their creations often fail in embarrassing ways; they pitch with boundless confidence while secretly doubting every device they sell. 
+
+1) Jury-Rigged Genius (Crafting +INT)
+When you spend a moment cobbling together a gadget from scrap, roll+INT.
+ WIN: Choose two: surprisingly durable, precisely suited to the task, disposable but effective for one big effect, easily concealed or disguised.
+ HIT: Choose one option above; it has an embarrassing flaw the GM reveals when used.
+ MISS: It works but with a dangerous flaw - Harm 1 to you or an ally when activated.
+
+2) Peddler's Persuasion (Social +CHA)
+When you convince someone to buy, trade for, or accept one of your oddities, roll+CHA.
+ WIN: They take the deal eagerly and owe you a favour they will honour.
+ HIT: They accept but demand an extra concession or are openly skeptical of its true value.
+ MISS: They see through your pitch - they distrust you and want compensation for being misled.
+
+3) "I've Got Just the Thing!" (Thematic)
+Once per session, when in a tight spot, pull out a seemingly perfect tool or trinket from your kit. Describe what it is and how it helps - it works as described. If particularly risky or outlandish, roll Jury-Rigged Genius instead of using this permission.
+
+4) Tinker's Insight (Exploration +WIS)
+When you study a strange device, mechanism, or magical artifact, roll+WIS.
+ WIN: You understand its function and how to replicate, repair, or sabotage it. Gain a Clue about its origin or purpose.
+ HIT: You learn its purpose but your tinkering causes an unintended side effect - loud noise, brief malfunction, or attracts unwanted attention.
+ MISS: You trigger something dangerous - the device is now active, unstable, or hostile toward you.
+
+5) Wanderer's Bargain (Social +CHA)
+When you seek out a contact in a new place to buy from, sell to, or get information, roll+CHA.
+ WIN: They are friendly, well-connected, and willing to deal fairly. Gain a Clue about local goings-on.
+ HIT: They will help but demand a favour, overcharge, or have dangerous ties you must navigate carefully.
+ MISS: Your reputation precedes you - they are hostile or set you up for trouble.
+
+6) "Trust Me, This'll Work!" (Risk +DEX)
+When you deploy one of your contraptions in a critical moment and claim it will do something spectacular beyond its obvious function, roll+DEX.
+ WIN: Your spectacular claim comes true; the GM adds only a minor, amusing complication.
+ HIT: The contraption works as obviously intended, but your spectacular claim fails or backfires slightly.
+ MISS: It malfunctions badly - Harm 2 to you or an ally nearby, and the device is ruined.
+

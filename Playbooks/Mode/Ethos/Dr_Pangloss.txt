@@ -1,0 +1,42 @@
+[I] Dr Pangloss | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+The eternal optimist who sees the best in every situation, no matter how dire. You believe this is the best of all possible worlds and can prove it philosophically, even while standing in ruins. Your cheerfulness inspires some and infuriates others; you rationalize disaster as part of a greater design, finding silver linings where none seem to exist. When reality finally cracks your worldview, everyone will see it happen.
+
+1) Best Of All Possible Worlds (Social +WIS)
+When you rationalize a disaster or tragedy as part of a greater good, roll+WIS.
+ WIN: Your explanation inspires hope; one ally gains clarity on what to do next and acts without hesitation.
+ HIT: They are inspired but skeptical; they act, but demand proof your theory holds before committing fully.
+ MISS: Your optimism reads as callous; the person you tried to comfort turns away from you in disgust.
+
+2) Silver Lining (Exploration +INT)
+When you search for advantage in a dire situation, roll+INT. On a WIN or HIT, choose one:
+- You uncover an opportunity that benefits everyone present.
+- You find an advantage at a specific cost the GM names.
+- You gain a Clue about the situation's deeper nature.
+On a MISS, your search blinds you to real danger; you step into harm (Harm 1) while pursuing your "opportunity."
+
+3) Chain Of Events (Social +CHA)
+When you explain how a random event fits a grand design, roll+CHA.
+ WIN: Your explanation convinces them completely; they act on your interpretation without question.
+ HIT: They are intrigued but unconvinced; they investigate further, which may help or hurt depending on what they find.
+ MISS: Your logic collapses under scrutiny; you lose credibility with everyone listening.
+
+4) Cheerful Demeanor (Thematic +CON)
+When you maintain your cheerful demeanor despite overwhelming odds, roll+CON.
+ WIN: Your optimism is contagious; all allies within earshot resist fear or despair for the rest of the scene.
+ HIT: They are inspired but annoyed by your cheerfulness; they gain courage but one ally snaps at you bitterly.
+ MISS: Your optimism insults them; an ally loses heart and withdraws from the effort entirely.
+
+5) Garden Must Be Cultivated (Recovery)
+When you encourage others to focus on small practical tasks rather than grand problems, choose one:
+- They find solace in the work and their morale improves; they are ready for what comes next.
+- They are distracted from their worries but the underlying issue remains unaddressed.
+- You gain a Clue about their true concerns as they confide while working.
+
+6) Panglossian Paradox (Narrative +WIS)
+When you confront evidence that shatters your worldview, roll+WIS.
+ WIN: You adapt your beliefs without losing optimism; you gain new insight and a Clue about the situation's deeper nature.
+ HIT: You struggle to reconcile the evidence; choose one: cling to your beliefs but speak haltingly for the rest of the scene, or question everything and lose your Cheerful Demeanor benefit until you find clarity.
+ MISS: Your worldview cracks visibly; everyone sees your doubt, and you must admit aloud that perhaps this is not the best of all possible worlds after all.
+

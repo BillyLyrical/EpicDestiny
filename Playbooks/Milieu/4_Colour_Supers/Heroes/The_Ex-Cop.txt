@@ -1,0 +1,40 @@
+[II] The Ex-Cop | Heart: 3
+Signature: Looks(Unassuming) Background(Underworld) Drive(Justice, Revenge) Weapon(Light) Armour(Light) Mobility(Vehicle) Kit(Subterfuge)
+
+A disillusioned former officer who knows the system is broken. They use police training, contacts, and forensic skills to fight corruption from the outside. Jaded but disciplined, they walk the thin blue line between justice and vengeance - always asking whether they're fixing the system or becoming what they hated. Their cynicism is their radar; their old playbook is both weapon and shackle.
+
+1) I Know the Playbook (Risk +WIS)
+When you anticipate police or criminal tactics in a tense situation, roll+WIS.
+ WIN: You predict their next move and counter it completely. They hesitate while you act.
+ HIT: You see through their tactic but they adapt - pick one: gain advantage but they're now wary of you, or neutralise this threat but expect something bolder later.
+ MISS: They anticipated your anticipation. Your counter plays into their hands; they gain a clear tactical edge over you.
+
+2) The Paper Trail (Exploration +INT)
+When you follow bureaucracy, records, or paperwork to uncover corruption, roll+INT.
+ WIN: You find the connection and gain a Clue about who's really pulling strings unnoticed.
+ HIT: You find something useful but pick one: someone higher up now knows you're looking, or the trail leads to a dead end wasting precious time.
+ MISS: Wrong thread entirely. Worse, you've alerted the actual culprit who now takes precautions against you.
+
+3) Backroom Deal (Social +CHA)
+When you leverage old contacts - snitches, dirty cops, informants - for information or favours, roll+CHA.
+ WIN: They comply fully. The favour is noted but won't be called in at a bad moment.
+ HIT: They help but pick one: steep immediate price, they'll call this favour when most inconvenient to you, or their info comes with its own agenda.
+ MISS: They sell you out instead. You learn something about them, but now they're actively working against you.
+
+4) Controlled Chaos (Combat +DEX)
+When you initiate a tactical strike - raid, ambush, or coordinated takedown - roll+DEX.
+ WIN: You control the engagement. Pick two: flanking advantage, minimal collateral damage, secure escape route, psychological intimidation breaks morale.
+ HIT: Upper hand but pick one complication: unexpected witnesses appear, key target escapes wounded, or equipment damaged in confusion.
+ MISS: Chaos controls you. Pick two bad outcomes from above; your team suffers Harm 1 each from disorganisation.
+
+5) Forensic Paranoia (Stealth)
+When you cover your tracks or plant false evidence to mislead investigators, choose one:
+- Thorough work: Even seasoned professionals are completely misled. However, it takes considerable time and during this process you're vulnerable to interruption or attack.
+- Quick and dirty: Done rapidly with minimal exposure. But it leaves a subtle telltale sign - something a careful investigator might notice later if they look closely enough.
+
+6) Punisher Protocol (Combat +STR)
+When you escalate beyond procedure to lethal force against a confirmed threat, roll+STR.
+ WIN: You neutralise the target efficiently and cleanly. No witnesses, no mess, job done.
+ HIT: Threat eliminated but pick one: obvious scene drawing attention, witness saw everything and won't forget your face, or you're left shaken - Harm 1 to yourself.
+ MISS: Ugly and prolonged kill. Screams echo, multiple horrified witnesses, and you realise too late there might have been another way.
+

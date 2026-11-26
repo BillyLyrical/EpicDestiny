@@ -1,0 +1,36 @@
+[II] Persona / Good Roman Catholic | Heart: 2
+Caster: Level I: Divine (Holy, Restoration)
+Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(Light) Armour(Light) Kit(Esoteric)
+
+A devout servant of God who walks among mortals bringing grace, mercy, and divine judgment. They carry the weight of sin on their shoulders while reaching for heaven's light. Their faith is both shield and sword, but doubt lurks in every shadow. Where they go, the sacred intrudes upon the mundane - blessing some, damning others, always demanding more than can be given.
+
+1) Act of Contrition (Thematic +WIS)
+When you kneel in confession before a priest or holy relic, naming your sins aloud, roll+WIS.
+ WIN: Your burden lifts. You gain a Clue to what God requires of you next.
+ HIT: Forgiveness comes, but choose one: perform a public penance; the priest judges you harshly and tells others; feel the weight return already creeping back.
+ MISS: The words stick in your throat. Your sin festers, costing you Harm 1 as guilt gnaws at your spirit.
+
+2) Works of Mercy (Social +CHA)
+When you tend to a stranger's need without expectation of reward, roll+CHA.
+ WIN: You heal their wound or ease their burden completely. They owe you a lasting debt of gratitude.
+ HIT: Your aid helps, but choose one: they misunderstand and blame you for something else; your kindness draws the attention of those who prey on the weak; you must give up something precious to complete the task.
+ MISS: You make things worse. Their condition deteriorates by Harm 1 and they curse your name.
+
+3) Shield of Faith (Combat)
+When danger approaches and you have prayed for protection within the last hour, you may invoke God's shield. The next time you would take Harm in this scene, reduce it by 2. If reduced to zero, you feel a momentary touch of divine warmth that steadies your nerves. This can only be invoked once per day.
+
+4) Holy Intercession (Magic +INT)
+When you pray for a sign or miracle at a critical moment, roll+INT.
+ WIN: God answers clearly. You gain a Clue to the right path forward and the situation shifts in your favour.
+ HIT: An answer comes, but choose one: it arrives too late to prevent some harm; the sign is ambiguous and may be misread by others; answering your prayer draws the attention of rival powers who resent such interference.
+ MISS: Silence. Your faith wavers and you take Harm 1 as doubt strikes like a physical blow.
+
+5) Martyr's Resolve (Risk)
+When you choose to suffer for another's sake, you may trade your pain for their gain. Take Harm 2 yourself and either heal them of all current Harm or grant them a Clue they desperately need. If the Harm would kill you, you fall unconscious but the benefit still transfers to them.
+
+6) Exorcism of Evil (Magic +WIS)
+When you confront a spirit, demon, or possessed creature with holy authority, roll+WIS.
+ WIN: The evil flees or is destroyed. Any possession ends and the afflicted are freed.
+ HIT: You weaken it, but choose one: it lashes out at you for Harm 2 before retreating; it escapes to return stronger later; your exorcism draws other malevolent spirits from nearby shadows.
+ MISS: The spirit laughs at your efforts. It gains strength from your faith and deals you Harm 3 as it mocks God's servant.
+

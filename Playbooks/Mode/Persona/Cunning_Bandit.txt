@@ -1,0 +1,41 @@
+[I] Cunning Bandit | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A street-level survivor who talks bigger than they are, the Cunning Bandit survives by improvising with junk, stealing when no one watches, and spinning every disaster into a story of narrow escape. They're not actually that clever - just lucky enough to keep fumbling forward while maintaining the fiction of masterful cunning. Every triumph plants the seed of the next crisis; their reputation for getting away with everything is both their shield and their snare.
+
+1) Improvised Escape (Risk +DEX)
+When you use whatever junk or trash is at hand to slip out of danger, roll+DEX.
+ WIN: You vanish without a trace; your pursuers argue among themselves about what they saw while you're already three streets away.
+ HIT: You escape but leave behind something incriminating - a dropped item, torn sleeve, or witness who glimpsed your face. The GM names it.
+ MISS: Your escape route collapses or leads straight into worse trouble; take Harm 2 and the GM places you in a new predicament of their choosing.
+
+2) Bluff and Bluster (Social +CHA)
+When you talk your way out of trouble with a bold lie delivered with absolute conviction, roll+CHA.
+ WIN: They're completely convinced. Choose two: they let you go, reveal a useful secret, become an unwitting ally, or hand over something valuable.
+ HIT: They believe you but demand payment later, proof of your claims, or a favour in return - and they'll remember. You owe them now.
+ MISS: They see through your act and are insulted by the audacity; the situation escalates immediately as they move to punish your presumption.
+
+3) Sticky Fingers (Stealth +INT)
+When you steal something valuable amid chaos or distraction, roll+INT.
+ WIN: The item is yours with no one the wiser; you even manage to replace it with a convincing fake or leave them blaming each other.
+ HIT: You get the item but leave a trail - a smudge of grease, bent latch, or guard who noticed your hands moving too fast. Someone will investigate.
+ MISS: Your theft backfires spectacularly; you're caught red-handed or grab the wrong thing entirely (a cursed trinket, someone's medicine, an empty box).
+
+4) Lucky Break (Thematic +WIS)
+When you trip, drop something, or otherwise make a physical mistake at a critical moment, roll+WIS.
+ WIN: Your blunder creates an unexpected advantage - the dropped coin distracts the guard, your stumble puts you out of arrow range, the broken bottle becomes a weapon. Take a Clue about how to exploit it further.
+ HIT: The accident helps but also exposes you; you gain an opening but now someone is watching you more closely than before.
+ MISS: The mistake compounds itself into genuine disaster; take Harm 1 and face a new immediate threat of your own making.
+
+5) Bandit's Gambit (Combat +STR)
+When you risk everything in a bold, audacious move to turn the tide when all else has failed, roll+STR.
+ WIN: Your gamble pays off magnificently; your enemies are left reeling and defeated while you stand triumphant, having done what seemed impossible.
+ HIT: You achieve your goal but at great personal cost - take Harm 3 or lose something precious (gear, reputation, an ally's trust). The GM chooses which.
+ MISS: Your gambit fails spectacularly; not only do you fail to turn the tide, but you make things worse for everyone involved including yourself.
+
+6) Fumble Forward (Narrative +CON)
+When you must spin a failure into some kind of success in front of witnesses who expect competence from you, roll+CON.
+ WIN: Your story is so compelling that even you almost believe it; the witnesses accept your explanation and grant you what you need to continue.
+ HIT: They buy your tale for now but remain suspicious; you gain temporary reprieve but must deliver results soon or face their wrath when they discover the truth.
+ MISS: Your spin collapses under scrutiny; take Harm 1 as someone physically reacts to your deception, and your reputation takes a lasting hit in this circle.
+

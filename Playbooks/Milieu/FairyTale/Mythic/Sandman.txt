@@ -1,0 +1,46 @@
+[III] FairyTale / Sandman | Heart: 3
+Caster: Level III: Arcane (Illusion, Charm, Glamour)
+Signature: Looks(Imposing, Exotic) Background(Outsider) Drive(Duty, Curiosity) Weapon(Exotic) Armour(None) Mobility(Augmented) Kit(Esoteric, Influence)
+
+The Lord of Dreams walks between waking and sleep, ancient and weary yet bound by pacts older than memory. He speaks in stories that become true, opens doors to realms where logic bends, and commands nightmares that gnaw at the hearts of gods. Yet for all his power he is trapped by his own rules: mortals outwit him through literal-mindedness, bargains carry loopholes he cannot foresee, and he remains helpless against anyone who simply refuses to sleep. His authority is absolute within the Dreaming but fragile in the waking world, where a child's stubborn refusal can unravel centuries of careful arrangement.
+
+Cantrips:
+- Sand of Sleep (lull one creature into slumber)
+- Dreamstone (store a single memory or dream fragment)
+- Whisper Through Pillow (send brief message via dream)
+- False Door (create illusory exit that leads nowhere)
+- Nightmare Moth (summon small fear-inducing insect)
+- Bless someone with a good night sleep
+
+1) Enter the Dreaming (Magic +WIS)
+When you step into another's dreams to guide, warn, or manipulate them, roll+WIS.
+ WIN: You shape their dream entirely; they wake changed as you intended.
+ HIT: You influence the dream but it twists slightly; they retain one unexpected insight or fear.
+ MISS: The dream resists; you glimpse their deepest secret but they remember your intrusion and grow wary of sleep itself.
+
+2) Weave the Tale (Narrative +CHA)
+When you tell a story to inspire, deceive, or bind others, choose 1:
+ - They believe your tale as absolute truth for one day.
+ - You learn what they truly desire from their reaction.
+ - Your story manifests partially in reality; objects or events echo its themes.
+ - They feel compelled to act on the tale's moral, against better judgement.
+ - The tale traps a small creature or spirit within its narrative logic.
+
+3) Gate of Horn and Ivory (Exploration +INT)
+When you open passage between waking world and the Dreaming, roll+INT.
+ WIN: Stable portal opens exactly where intended; all who pass arrive safely.
+ HIT: Portal forms but attracts attention from dream-creatures or blurs boundaries temporarily for nearby observers.
+ MISS: The gate leads somewhere unexpected within the Dreaming; you gain a Clue about its nature but must navigate unfamiliar territory to return.
+
+4) The Sandman's Pact (Social)
+When you forge a binding agreement, state its terms clearly. Both parties are bound absolutely by the literal wording. You may include one deliberate ambiguity or loophole that benefits you, but your counterpart may exploit any unintended vagueness. Breaking the pact inflicts Harm 2 on the violator and alerts all other Endless to the breach.
+
+5) Nightmare Incarnate (Risk +CON)
+When you take terrifying form or unleash a nightmare creature against foes, roll+CON.
+ WIN: Your chosen horror strikes; target suffers Harm 3 and flees or freezes in dread.
+ HIT: The nightmare manifests but proves partially autonomous; it harms the target (Harm 2) but may also menace allies or linger beyond your control.
+ MISS: The nightmare turns inward; you suffer Harm 1 and must confront a personal fear before regaining composure.
+
+6) Dreamer's Burden (Thematic)
+When someone exploits the literal wording of your words, refuses to sleep despite your efforts, or treats your grand authority with petty disregard, you may invoke this move once per session. The situation escalates dramatically: their cleverness backfires in an ironic way fitting the circumstances, but you also suffer a corresponding setback that highlights your fundamental limitation. Both parties learn something uncomfortable about the nature of dreams and waking life.
+

@@ -1,0 +1,50 @@
+[I] OG Mad Scientist | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical)
+
+The OG Mad Scientist plays god in a cluttered lab, stitching together corpses, brewing mutagenic serums, and unleashing creations that never quite work as planned. Brilliant but reckless, you pursue knowledge through increasingly desperate experiments on unwilling subjects, always one breakthrough away from either immortality or annihilation. Your genius is undeniable; your judgement is another matter entirely. Every success breeds new horrors, every solution spawns worse problems - yet you cannot stop, because the next experiment might finally be the one that works.
+
+Cantrips:
+- Re-Animator Serum: Bring a dead body back as a strong but mindless zombie for an hour.
+- Tesla Coil Gauntlets: Unleash arcs of electricity that stun enemies or power machinery.
+- Elixir of Unnatural Strength: Drink for superhuman strength, but risk mutation or madness.
+- Homunculus Creation: Brew a small loyal creature from alchemical ingredients for spying.
+- Acid Vial: Carry corrosive acid that melts through almost anything organic.
+- Hypnotic Pendulum: Mesmerize others into obeying simple commands; prolonged use causes brain damage.
+
+1) It's Alive! It's Alive! (Risk +INT)
+When you bring something unnatural to life through experimentation, roll+INT.
+ WIN: Your creation lives and obeys your commands. You gain a loyal servant or tool.
+ HIT: Your creation lives but has its own agenda. Choose one: it turns on an ally, demands tribute, or wanders off into the night seeking sustenance.
+ MISS: The creation is alive and ravenous. It attacks you first; take Harm 2 and describe what it eats.
+
+2) For Science! (Crafting +WIS)
+When you experiment on a living being to enhance or alter them, roll+WIS.
+ WIN: They gain your intended ability. Choose one: superhuman strength for an hour, permanent graft of any two body parts, single-use mind transfer, unnatural nightvision, or acid that melts organic matter.
+ HIT: They gain it but with terrible side effect. Pick the ability above AND one cost: grotesque mutation, attracting authority attention, lab contamination affecting future work, a witness becoming your enemy, or split personality emerging in yourself.
+ MISS: The subject dies and something worse emerges from their corpse; take Harm 1 from shock.
+
+3) Igor, Fetch the Brain! (Social +CHA)
+When you call upon a loyal assistant or creation to aid you in crisis, roll+CHA.
+ WIN: Your assistant arrives just in time and provides exactly what you need.
+ HIT: They arrive but are damaged, confused, or bring unintended consequences. Choose one: they're injured (take Harm 1), misunderstand your request, or bring a threat with them.
+ MISS: No one comes. You realise your assistant has abandoned you or been destroyed; describe what you find instead.
+
+4) The Lab Is My Sanctuary (Narrative)
+When you retreat to your lab to solve a problem away from prying eyes, choose two:
+- You devise a brilliant solution that would impress any peer
+- You work quickly, finishing in minutes rather than hours
+- Your solution requires no unethical actions or sacrifices
+- No one can interrupt or discover what you're doing
+
+5) Unleash the Experiment (Combat +DEX)
+When you release a dangerous creation to deal with a threat, roll+DEX.
+ WIN: It handles the threat efficiently and remains under your control.
+ HIT: It handles the threat but goes rogue or causes collateral damage. Choose one: it kills an ally, destroys valuable property, or escapes into the wider world.
+ MISS: The creation turns on you instead of the threat; take Harm 3 and describe its attack.
+
+6) I've Seen Things Beyond Mortal Comprehension (Magic/Risk +WIS)
+When you confront an eldritch horror or supernatural force directly, roll+WIS.
+ WIN: You understand its nature and gain a concrete advantage against it. Describe what you learn and how it helps.
+ HIT: You learn something useful but are shaken or corrupted. Choose one: take Harm 1 from psychic strain, develop an obsession with the entity, or others notice your changed demeanour.
+ MISS: The entity notices you and marks you for future attention; worse, your understanding of reality is permanently altered in a bad way (describe it).
+

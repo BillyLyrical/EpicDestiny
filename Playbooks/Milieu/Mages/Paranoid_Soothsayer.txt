@@ -1,0 +1,50 @@
+[II] Paranoid Soothsayer | Heart: 2
+Caster: Level I: Illusion (Divination)
+Signature: Looks(Eccentric) Background(Underworld) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+The Paranoid Soothsayer sees the world as a web of hidden agendas, future threats, and concealed truths. Street-wise and precognitive, they read people with unsettling accuracy, prepare for dangers others cannot imagine, and deliver prophetic warnings that blur the line between insight and madness. Their paranoia is not delusion - it is survival honed by glimpses of what lies ahead. They move through districts and settlements exposing plots, intimidating foes with underworld knowledge, and pulling off unlikely feats when visions demand action.
+
+Cantrips:
+- Flicker a warning sign into existence for three seconds
+- Make your voice echo as if from far away
+- Cause a coin to land on its edge briefly
+- Create the illusion of an extra shadow behind you
+- Make written text appear to shift and rearrange
+- Produce a brief chill that makes nearby people shiver
+
+1) Read the Hidden Agenda (Social +INT)
+When you study someone closely to uncover what they are really after, roll+INT.
+ WIN: You learn their true goal and one weakness they would hide from anyone. Ask one further question about their plans.
+ HIT: You learn their true goal but they notice your scrutiny and become guarded against you.
+ MISS: You misread them entirely; the GM reveals what they actually want, which surprises you.
+
+2) Paranoia Breeds Preparedness (Risk +WIS)
+When you have time to set up defenses based on your suspicions about upcoming danger, roll+WIS.
+ WIN: Your preparations are flawless. When the threat arrives, you and nearby allies each gain a Clue about how to counter it.
+ HIT: Your preparations work but attract unwanted attention or cost you something valuable.
+ MISS: You prepared for the wrong threat; the real danger exploits your overconfidence in your setup.
+
+3) Spout Conspiracy Lore (Exploration +INT)
+When you share knowledge about hidden plots, secret organisations, or underground networks, roll+INT.
+ WIN: Your information is accurate and timely. Everyone present gains a Clue about the situation.
+ HIT: Your information is mostly correct but includes one false detail that could mislead if acted upon blindly.
+ MISS: You reveal something true but trivial while missing the significant connection everyone else needs to know.
+
+4) Precognitive Evasion (Combat +DEX)
+When a trap or ambush springs and your precognition warns you at the last instant, roll+DEX.
+ WIN: You dodge completely and identify the source of the attack before anyone else does.
+ HIT: You avoid the worst of it but take Harm 1 and must spend a moment recovering.
+ MISS: Your vision comes too late; you take Harm 2 and are momentarily disoriented by the surprise.
+
+5) Glimpse the Grim Future (Magic +WIS)
+When you tap into the etheric realm to foresee what lies ahead, roll+WIS.
+ WIN: You receive a clear prophetic vision of one likely future outcome. Describe it to your companions as a warning or portent.
+ HIT: The vision is fragmented and symbolic; you must interpret it yourself, but it contains genuine truth.
+ MISS: The vision overwhelms you with dread; you take Harm 1 and see only darkness, though the GM knows what you glimpsed.
+
+6) The Big Reveal (Social +CHA)
+When you expose a shocking truth or hidden agenda to those around you, roll+CHA.
+ WIN: Your revelation lands with devastating impact. One person present must immediately react - flee, confess, attack, or yield.
+ HIT: They believe your exposure but one of them turns their suspicion toward you as well.
+ MISS: Your timing is wrong; the truth emerges when it helps your enemies more than it hurts them.
+

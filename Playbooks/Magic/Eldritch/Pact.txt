@@ -1,0 +1,86 @@
+# The Pact Grimoire
+
+A grimoire of transactional magic where every effect demands payment and every power carries a clause. Practitioners strike bargains with spirits, seal oaths in blood, and enforce contracts through supernatural compulsion. The magic operates on the principle that nothing is free - collateral must be pledged, tithes collected, and defaults punished. Patrons range from minor room-spirits to ancient extra-planar lords who interpret terms with malicious precision. The atmosphere is one of binding consequence: words become law, promises become chains, and broken faith invites retribution beyond mortal comprehension.
+
+Cantrips
+- Seal a document with wax that cannot be broken without notice.
+- Make a coin appear in your palm for an urgent payment.
+- Bind a loose tongue to speak only truth for a moment.
+- Call forth a faint light from a sealed jar of spirits.
+- Write a contract on air that lingers briefly before fading.
+- Taste the obligation hanging over a person like stale smoke.
+
+Spells
+
+1) Minor Token (I, Pact/Social, CHA)
+When you strike a quick bargain or trade a small favour with a local spirit or person in a room:
+ WIN: They fulfill their side of the deal immediately and faithfully.
+ HIT: They agree to the terms, but choose 1: they demand immediate collateral, the favour has a hidden loophole, or fulfilling it takes longer than expected.
+ MISS: The agreement collapses, leaving you indebted to a hostile entity. Mark XP.
+
+2) Blood Sworn (I, Pact/Recovery, WIS)
+When you seal a sacred oath of mutual protection with an ally in a room:
+ WIN: Both of you gain a protective barrier that absorbs incoming harm as long as you stay near each other.
+ HIT: The oath takes hold, but choose 1: suffering damage transfers a portion to the other person, the bond breaks if either of you flees, or it leaves a glowing scar.
+ MISS: The oath twists, turning your mutual trust into a bitter feud. Mark XP.
+
+3) Binder's Chain (I, Pact/Combat, STR)
+When you manifest an ethereal chain to bind a target to an obligation or physical spot in a room:
+ WIN: The foe is tethered to the spot, unable to move away or strike allies.
+ HIT: The chain binds them, but choose 1: you are also anchored to your current position, taking heavy damage shatters the link, or they can drag you toward them.
+ MISS: The chain wraps around your own limbs, pinning you in place instead. Mark XP.
+
+4) Glimpse Obligations (I, Pact/Exploration, INT)
+When you inspect a person, document, or artefact to discern its debts, bargains, or sworn oaths in a room:
+ WIN: You learn their exact commitments, hidden clauses, and how to break or exploit the deal.
+ HIT: You discern the obligation, but choose 1: the knowledge reveals a disturbing secret about yourself, reading it triggers a minor curse, or the information is partially encoded.
+ MISS: The pact notices your intrusion, striking you with a mental shock wave. Mark XP.
+
+5) Collateral Binding (I, Pact/Risk, CHA)
+When you pledge a valuable secret, item, or portion of your health as collateral during a tense negotiation in a room:
+ WIN: You gain an immediate surge of power or assistance, turning the odds in your favour.
+ HIT: You gain the aid, but choose 1: the collateral is locked away until you fulfill a difficult task, the patron demands interest, or the power burns out quickly.
+ MISS: You forfeit your collateral immediately without receiving anything in return. Mark XP.
+
+6) Edict of Terms (I, Pact/Social, CHA)
+When you declare binding rules of conduct across a room:
+ WIN: Anyone who breaks your terms (such as drawing a weapon or speaking a lie) suffers immediate searing pain and paralysis.
+ HIT: The edict applies, but choose 1: the rules apply to your allies as well, powerful foes can resist the pain with effort, or maintaining the edict drains your stamina.
+ MISS: The edict backfires, imposing strict restrictions on you while leaving enemies free to act. Mark XP.
+
+7) Siphon Tithe (II, Pact/Combat, INT)
+When you demand a mandatory toll or tithe of magic or strength from a foe bound by a pact or promise during a skirmish:
+ WIN: You drain their vitality or spell resources, adding them directly to your own reserves.
+ HIT: You collect the tithe, but choose 1: you absorb a portion of their negative ailments, the energy is volatile and must be spent immediately, or it breaks the underlying pact.
+ MISS: The target defaults on the tithe, pulling energy from you instead. Mark XP.
+
+8) Summon Obligated Lord (II, Pact/Narrative, CHA)
+When you invoke an ancient contract to call forth a powerful extra-planar entity onto the battlefield:
+ WIN: The entity arrives instantly, executing your strategic command without question before departing.
+ HIT: The entity manifests, but choose 1: it demands a steep payment in blood or treasure, its presence causes collateral destruction to the area, or it strictly interprets your command to cause mischief.
+ MISS: The entity turns on you, claiming your soul as payment for a broken or defaulted clause. Mark XP.
+
+9) Shared Fate (II, Pact/Combat, WIS)
+When you bind your physical fate to an enemy commander or entire squad on a battlefield:
+ WIN: Any damage, ailment, or condition inflicted upon you or your allies is mirrored tenfold onto the bound foes.
+ HIT: The fates are linked, but choose 1: damage flows both ways equally, maintaining the link immobilises you, or the link breaks if the commander dies.
+ MISS: The link snaps in reverse, causing your allies to suffer every strike directed at the enemy. Mark XP.
+
+10) Enforce Default (II, Pact/Risk, INT)
+When a foe or their forces violate a contract, promise, or divine pact made in your presence on the battlefield:
+ WIN: Absolute retribution strikes the offender - stripping their power, shattering their defences, and executing divine judgment.
+ HIT: Retribution strikes, but choose 1: the backlash causes severe environmental collateral damage, a fraction of the penalty falls on you, or the offender survives in a weakened state.
+ MISS: The breach of contract releases wild, uncontained planar energy that devastates your own position. Mark XP.
+
+11) Kingdom Covenant (III, Pact/Narrative, CHA)
+When you forge a binding accord between your stronghold or faction and ancient extra-planar patrons:
+ WIN: Your domain receives immense prosperity, divine protection, and victory in war guaranteed by celestial or fiendish forces.
+ HIT: The covenant takes hold, but choose 1: every citizen must pay a strict annual tithe of blood or soul, the domain must enforce harsh divine laws, or the contract expires upon your death.
+ MISS: The covenant is flawed upon signing, forfeiting your entire stronghold's sovereignty to the patron realm. Mark XP.
+
+12) The Grand Cosmic Accord (III, Pact/Thematic, CHA)
+When you establish a universal law of balance across your domain - where all power, magic, and life require an equal and fair trade:
+ WIN: You eliminate unearned tyranny and chaos within your borders; every transaction becomes just, every debt honoured.
+ HIT: Reality is bound by the bargain, but choose 1: mortal free will is severely constrained by cosmic contracts, your soul becomes the immortal arbiter bound to enforce the terms forever, or a dark cosmic entity claims the unpaid debts of history.
+ MISS: The accord collapses, nullifying all existing bargains, oaths, and laws within your domain, plunging it into absolute lawless chaos. Mark XP.
+

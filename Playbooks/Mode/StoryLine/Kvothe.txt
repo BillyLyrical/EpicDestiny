@@ -1,0 +1,44 @@
+[II] Mode / Kvothe | Heart: 2
+Caster: Level II Arcane (Runic, Transmutation)
+Signature: Looks(Striking) Background(Academic, Outsider) Drive(Ambition, Curiosity, Revenge) Weapon(Light) Armour(None) Mobility(Foot) Kit(Esoteric, Subterfuge, Influence)
+
+A brilliant but restless performer and student who binds the world through true names and sympathy magic. Kvothe craves recognition while manipulating those around him with wit, music, and carefully constructed illusions. His genius borders on arrogance; his poverty fuels his ambition. He tells stories that blur the line between memory and invention, seeking to be remembered even as he deceives himself about what is real.
+
+Cantrips:
+- Light or snuff a candle with a gesture
+- Make a small object warm or cold to touch
+- Create a faint sound like a whisper or footstep
+- Bind two small items together temporarily
+- Produce a brief flash of light or darkness
+- Make your voice carry farther or seem closer
+
+1) The Name of the Wind (Magic +INT)
+When you speak a true name to command an element or force, roll+INT.
+ WIN: It obeys perfectly for one round; state its action.
+ HIT: It answers but choose: wild and unpredictable effect, Harm 1 to yourself from strain, or it reveals your location to nearby observers.
+ MISS: The name slips away; the force turns briefly against you (Harm 2) or someone nearby learns a true name of their own.
+
+2) A Song for You (Performance +CHA)
+When you play your lute to move an audience's heart, roll+CHA.
+ WIN: They feel exactly what you intend; one person acts on it immediately.
+ HIT: Choose: the effect lasts only moments, your song reveals something personal about you, or it attracts unwanted attention from someone powerful in the room.
+ MISS: Your performance falls flat or angers them; one person leaves in disgust and spreads word of your failure.
+
+3) The Edema Ruh's Guile (Social)
+When pressed for an answer or cornered by circumstances, you can always find a way out through wit, charm, or misdirection. State what you do to escape the immediate pressure and it works... but you must also state one thing you leave behind: a clue about your identity, a promise you cannot keep, or a person who now suspects you of more than they knew before.
+
+4) Flame and Thunder (Risk +CON)
+When desperation or fury drives you to push past your limits in crisis, roll+CON.
+ WIN: You accomplish something extraordinary for one round; state it clearly.
+ HIT: You succeed but choose: Harm 2 to yourself, leave yourself open to a counterattack, or shake everyone nearby with the intensity of your surge.
+ MISS: The surge consumes you; take Harm 3 and collapse or act on impulse against your own interests.
+
+5) The Doors of Stone (Exploration +WIS)
+When you commit to learning something forbidden from a dangerous source, roll+WIS.
+ WIN: You gain the knowledge or power sought; state it specifically.
+ HIT: Choose what you learn but also choose its cost: you are haunted by visions, attract attention from a powerful malevolent force, or the knowledge proves incomplete and misleading.
+ MISS: The source betrays you; you gain nothing and face a new enemy who knows exactly what you sought.
+
+6) Tell Your Story (Narrative)
+When recounting events to others, you may establish one factual detail about what transpired that all listeners accept as true. It must fit with what they already know or have witnessed. If anyone present knows better, they may object and roll+INT; on 10+ your version is exposed as embellishment and you lose credibility with the group.
+

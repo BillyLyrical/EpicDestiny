@@ -1,0 +1,92 @@
+# The Celtic Grimoire
+
+This weathered tome of oak boards and sinew binding contains the old magic of Ireland's first people, passed down through druids and seanchaí since before the coming of the Milesians. Its pages record workings in Ogham script - not mere letters but living grooves that channel the breath of the land itself. The spells herein draw upon the sovereignty of the soil, the war-fury of the Morrígan, the silver craftsmanship of Goibniu, and the ancient pacts made at Tlachtga's fire. To wield them is to bargain with powers older than memory: the sidhe lords who slumber beneath the barrows, the boundary stones that mark sacred ground, and the mist-shrouded Otherworld where time flows differently. Each working demands respect for the old ways - proper words, correct gestures, and an understanding that magic is never free; it is always a transaction with forces that remember everything.
+
+## Cantrips
+- Carve a rune on wood to sense nearby danger or safety.
+- Whisper to summon a brief patch of concealing fog.
+- Brew a quick draught that eases minor pain and fatigue.
+- Trace chalk sigils to bar an unwelcome visitor from entering.
+- Speak in bird-voice to send a short message across fields.
+- Kindle flame with a snap of fingers and a muttered word.
+
+## Spells
+
+### Tier I
+
+1) Ogham of the Sacred Tree (I, Runic/Exploration, WIS)
+When you carve an Ogham inscription onto a wooden stave or stone marker to read the energy of a place:
+ WIN: You gain clear insight into the immediate area. Ask the GM two of the following questions; they will answer truthfully: What ancient magic or curse lingers here? Which direction leads to safety or shelter? What entity claims this land as its domain?
+ HIT: Ask one question, but the carving drains your vitality - take -1 forward to physical actions.
+ MISS: The stave splits in your hand, unleashing a burst of chaotic wild magic that alerts nearby hostile spirits. Mark XP.
+
+2) Mistletoe Blade (I, Transmutation/Combat, DEX)
+When you harvest mistletoe with a golden sickle and rub its berries over a weapon:
+ WIN: The weapon gleams with pale light, dealing +1 harm and bypassing non-magical armor for the rest of the scene.
+ HIT: The weapon is empowered, but choose 1: the coating rubs off after a single strike, the weapon grows heavy in your grip (-1 forward to agility), or the light makes stealth impossible.
+ MISS: The berries rot instantly, corroding your weapon and causing you 1 harm. Mark XP.
+
+3) Cloak of the Mist (I, Glamour/Stealth, DEX)
+When you wrap yourself in a mantle of plaid or wool and whisper a prayer to the fog-spirits:
+ WIN: Swirling mists envelope you and your party, allowing you to pass completely unseen by scouts and beasts while outdoors.
+ HIT: The mist covers you, but choose 1: the fog leaves your group damp and shivering (-1 forward to endurance checks), it slows your movement to a crawl, or a damp odor betrays your location to keen-nosed trackers.
+ MISS: The mist clears abruptly at the worst possible moment, leaving your party exposed in the open. Mark XP.
+
+4) Cauldron of Renewal (I, Restoration/Recovery, CON)
+When you brew sacred herbs in a bronze kettle over a hearth fire while chanting stanzas of rebirth:
+ WIN: Everyone who drinks from the kettle recovers from 2 harm, cures 1 poison or disease, and removes a debuff.
+ HIT: The brew heals, but choose 1: the recipient falls into a deep sleep for an hour, the taste is so foul they take -1 forward to focus, or the potion requires rare ingredients to brew again.
+ MISS: The cauldron boils over into foul sludge, sickening everyone who partook instead. Mark XP.
+
+5) Shape of the Raven (I, Transmutation/Exploration, DEX)
+When you drape a cloak of black feathers over your shoulders to take the form of the Morrígan's bird:
+ WIN: You transform into a raven, gaining flight, aerial stealth, and the ability to travel great distances quickly for the scene.
+ HIT: You take flight, but choose 1: you retain raven cravings and instincts (-1 forward to complex tasks), returning to human shape leaves you naked and disoriented, or hawks and predators target you aggressively.
+ MISS: The transformation stalls halfway, leaving you with useless feathered arms and acute pain (1 harm). Mark XP.
+
+6) Ward of the Boundary Stone (I, Abjuration/Defense, INT)
+When you anoint a standing stone or boundary marker with sacred oils and milk:
+ WIN: Hostile creatures, dark spirits, and enemy raiders cannot cross the boundary line for the remainder of the scene.
+ HIT: The ward holds, but choose 1: powerful foes can force their way through by taking harm, the stone cracks under pressure (breaking after one major clash), or you must maintain an uninterrupted chant.
+ MISS: The stone shatters, sending sharp fragments outward and dealing 1 harm to nearby allies. Mark XP.
+
+### Tier II
+
+7) Cry of the Banshee (II, Evocation/Combat, CHA)
+When you release a piercing, mournful wail echoing the Bean-Sídhe's lament across the battlefield:
+ WIN: All enemies within earshot are struck with terrifying dread - take 2 harm directly (bypassing armor) and flee or freeze in place.
+ HIT: The cry shakes your foes, but choose 1: your own allies are rattled and take -1 forward, your voice is raspy and lost for the rest of the day, or the sound draws every hostile entity in the valley directly to your position.
+ MISS: The screech turns inward, bursting your eardrums and causing you 2 harm. Mark XP.
+
+8) Geas of the High King (II, Curse/Narrative, CHA)
+When you bind an individual with a sacred oath or taboo in the name of the ancient realm:
+ WIN: Name one strict prohibition (e.g., "Do not strike a woman" or "Never eat meat on a Friday"). If the target breaks the geas, they lose all fighting prowess and suffer -2 ongoing to all moves.
+ HIT: The geas binds them, but choose 1: they place a reciprocal geas upon you, the prohibition only lasts for three days, or they immediately know how to break the magic.
+ MISS: The oath refuses to take hold, turning back on you to enforce the very prohibition you tried to speak. Mark XP.
+
+9) Dance of the Torc (II, Blessing/Combat, STR)
+When you clasp a bronze torc around your neck and channel the warlike spirit of the Red Branch:
+ WIN: You gain +1 ongoing to all Combat moves, +1 harm on all attacks, and ignore the effects of pain or exhaustion for the battle.
+ HIT: The martial spirit fills you, but choose 1: you must constantly attack the nearest foe without retreating, the metal burns cold against your skin (take 1 harm when the battle ends), or you cannot use magic while wearing the torc.
+ MISS: The torc constricts around your neck, choking you for 2 harm and leaving you helpless. Mark XP.
+
+10) Fury of the Silver Arm (II, Divine/Combat, STR)
+When you call upon Nuada's legendary resolve to replace weakness with unstoppable force across your warband:
+ WIN: Your party's weapons are infused with silver light. For the rest of the encounter, your group deals double harm against unnatural beasts, fiends, and elite foes.
+ HIT: The silver light flares, but choose 1: the magic burns through your weapons, rendering them brittle after battle, the blinding light exposes your position across miles, or the effort leaves your arm completely numb (-2 forward to physical acts).
+ MISS: The divine light blinds your squad instead of your foes, leaving you vulnerable to an immediate counter-attack. Mark XP.
+
+### Tier III
+
+11) Raising of the Sun Wheel (III, Weather/Narrative, INT)
+When you light a massive fire atop a sacred hill during a solstice or festival night to bless the realm:
+ WIN: The surrounding land is blessed - blights disappear, crops flourish, winter weather recedes, and morale among troops rises (+1 ongoing to faction moves for the chapter).
+ HIT: The land is blessed, but choose 1: the fire requires massive sacrifices of grain and livestock, a rival faction takes the smoke as a declaration of war, or the blessing attracts jealous fairy lords.
+ MISS: The fire flares wildly, scorching the hillside and bringing a terrible drought upon the realm. Mark XP.
+
+12) Awakening of the Sidhe Mound (III, Void/Narrative, CHA)
+When you unseal an ancient megalithic tomb to command the slumbering hosts of the Tuatha Dé Danann:
+ WIN: An ancient court of mythical warriors rises from the earth to alter the fate of a campaign - laying siege to a city, reshaping the landscape, or driving an entire invading army into the sea.
+ HIT: The Tuatha Dé Danann rise, but choose 1: they demand sovereign control over a province of your realm, they take an important companion into the Underworld as hostage, or they remain active and wage war indiscriminately across the continent.
+ MISS: You disturb the mound incorrectly. The ancient lords drag you straight into the earth, trapping you in the fairy realm forever. Mark XP.
+

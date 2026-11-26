@@ -1,0 +1,38 @@
+[I] Alignment / Lawful Stupid | Heart: 2
+Signature: Looks(Imposing) Background(Clerical) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Influence)
+
+You live by the code - oath, law, faith, or honour - and you will not bend it for convenience, mercy, or sense. Where others see spirit, you see letter; where they compromise, you declare crusades. Your devotion is genuine and your conviction unshakeable, which makes you formidable when the situation demands rigidity and disastrous when it demands flexibility. You take yourself with absolute seriousness while the world watches in bemused horror as you cite regulations during sword fights and demand formal duels from bandits.
+
+1) Blind Obedience (Social +CHA)
+When you follow an order literally, ignoring context or intent, roll+CHA.
+ WIN: You execute flawlessly and gain the authority's favour or a concrete reward.
+ HIT: You do exactly what was said but it creates Harm 1 to yourself or an ally through your literal interpretation.
+ MISS: Your obedience backfires spectacularly; you accomplish something real but unwanted, and the authority must now deal with it.
+
+2) Holy Crusade (Thematic +WIS)
+When you publicly declare someone an enemy of the code, roll+WIS.
+ WIN: You rally concrete support - allies join, resources flow, or the target is isolated.
+ HIT: Some rally to your cause but a rival faction also takes notice and moves against you.
+ MISS: Your declaration is mocked or exposed as petty; you gain no support and offend potential allies.
+
+3) Honor Before Reason (Combat +STR)
+When you insist on formal terms for combat - challenge, witnesses, or agreed weapons - roll+STR.
+ WIN: The formality gives you a clear tactical advantage in the fight.
+ HIT: You secure the formal engagement but at an inconvenient time or place of their choosing.
+ MISS: Your insistence on procedure lets them escape, turn allies against you, or dictate worse terms than fighting informally would have brought.
+
+4) By The Book (Exploration +INT)
+When you consult a rulebook, legal code, or sacred text to resolve a dispute or problem, roll+INT.
+ WIN: You find a provision that solves the problem cleanly and binds everyone involved.
+ HIT: You find relevant text but it's ambiguous; you must choose an interpretation that pleases some and angers others.
+ MISS: The text contains a technically correct answer that makes the situation worse or reveals an inconvenient truth about your own position.
+
+5) Judge, Jury, Executioner (Social +CHA)
+When you publicly condemn someone for breaking the code before witnesses, roll+CHA.
+ WIN: They are shamed into compliance, flee, or confess to something larger.
+ HIT: They are shamed but retaliate with a specific threat or action against you personally.
+ MISS: Your judgement is overturned by higher authority or exposed as factually wrong; you must publicly acknowledge your error.
+
+6) Letter Of The Law (Thematic)
+When you invoke a specific law, oath, or code provision, it takes effect literally and absolutely for everyone present. You state what it binds; the GM states how its exact wording plays out in fiction. Both of you must honour the precise terms - no spirit, only letter. This creates a concrete fictional anchor that cannot be bent until formally rescinded or fulfilled.
+

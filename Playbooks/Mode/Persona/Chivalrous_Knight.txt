@@ -1,0 +1,35 @@
+[II] Persona / Chivalrous Knight | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty, Justice) Weapon(Heavy) Armour(Superior) Mobility(Ridden) Kit(Combat, Influence)
+
+The chivalrous knight lives by an unyielding code of honour that elevates every action into a statement. They stand as shield for the vulnerable, challenge injustice publicly, and inspire others through example rather than command. Their rigid principles both protect them from corruption and expose them to humiliation when reality fails to match their ideals. Every deed is measured against the weight of legacy they carry and leave behind.
+
+1) Oath of Protection (Risk +CON)
+When you stand between danger and an innocent, roll+CON.
+ WIN: You absorb the blow; they take no Harm.
+ HIT: They survive but you take Harm 2.
+ MISS: The danger strikes them for Harm 3; your oath is broken before witnesses.
+
+2) Code of Honour (Thematic)
+When pressure forces you to choose between honour and expediency, declare which you serve. If you choose honour, the GM must treat your choice as fact and reveal one Clue about what truly matters here. If you choose expediency, gain immediate advantage but someone present witnesses your compromise.
+
+3) Challenge the Unjust (Social +CHA)
+When you publicly challenge a foe to single combat to settle a dispute, roll+CHA.
+ WIN: They accept on your terms; you gain the upper hand in the duel.
+ HIT: They accept but choose the field or bring harsh-judging witnesses.
+ MISS: They refuse and humiliate you before others present.
+
+4) Inspiring Presence (Narrative +WIS)
+When you rally allies with words of courage or display of valour, roll+WIS.
+ WIN: Choose two: they gain confidence for their next action; they shake off fear or doubt; they hold ground against pressure.
+ HIT: Choose one.
+ MISS: Your words fall flat and your leadership is questioned openly.
+
+5) Noble Steed Charge (Combat +DEX)
+When you charge into combat atop your trained mount, roll+DEX.
+ WIN: Deal Harm 3 to your target; choose whether your steed tramples through or avoids harm.
+ HIT: Deal Harm 2 but your steed takes a hit or you lose control of the charge.
+ MISS: You are unhorsed and take Harm 2 from the fall.
+
+6) Legacy of the Knight (Thematic)
+When you pass on your teachings to inspire another to chivalry, they gain one move or trait from your class that you choose. Their loyalty remains uncertain; if they later betray your code, you learn of it and must decide whether to confront them publicly or privately.
+

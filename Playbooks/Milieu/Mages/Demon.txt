@@ -1,0 +1,44 @@
+[II] Demon | Heart: 3
+Caster: Level II: Eldritch (Pact)
+Signature: Looks(Imposing) Background(Outsider) Drive(Ambition) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A fallen entity from the pits below, you wear a mortal shape but hunger for souls. You make deals that bind, tempt with desires mortals cannot resist, and reveal your true form when words fail. Every power you wield draws you closer to the darkness that birthed you - and further from any hope of redemption.
+
+Cantrips: Flicker into shadow briefly; make eyes glow with inner fire; summon burst of sulphurous smoke; whisper across distance; cause object to burn without flame; appear momentarily as another creature.
+
+1) Make a Deal (Social +CHA)
+When you offer someone something they desire in exchange for service, loyalty, or their soul, roll+CHA.
+ WIN: They accept and are bound until fulfilled. You gain a Clue about their deepest fear.
+ HIT: They accept but choose one: they have a loophole; they demand more later; they tell someone else.
+ MISS: They refuse and act against you, or make the deal with someone else instead.
+
+2) Tempt with Desire (Magic +INT)
+When you use supernatural allure to corrupt someone toward a specific choice, roll+INT.
+ WIN: They fall under your sway and act as intended. You learn what they truly want.
+ HIT: They act as intended but choose one: they have doubts; they demand something in return; their desire grows beyond control.
+ MISS: They resist and become wary of all temptations, or their desire turns to revulsion toward you.
+
+3) Reveal Your True Form (Thematic +CON)
+When you show your demonic nature to terrify, impress, or assert dominance, roll+CON.
+ WIN: Choose one: they flee in terror; they submit to your authority; you take Harm 1 less from the next attack against you.
+ HIT: They are terrified but choose one: they fight back desperately; they call for help; they see through your form to something worse.
+ MISS: Your form reveals a weakness, or someone recognises what you truly are and acts on it.
+
+4) Unleash Hellfire (Combat +WIS)
+When you blast enemies with infernal fire from the pits below, roll+WIS.
+ WIN: Deal Harm 3 to one target and Harm 1 to others nearby. Choose one: it burns away illusions; it leaves them shaken; it reveals hidden creatures.
+ HIT: Deal Harm 2 to one target but choose one: a nearby ally takes Harm 1; you lose control briefly; something valuable is consumed.
+ MISS: The hellfire backfires - you take Harm 2 and an enemy is emboldened to strike first.
+
+5) Feast on Fear (Risk +DEX)
+When you consume the fear of others to restore yourself or gain power, roll+DEX.
+ WIN: Heal Harm 2 and clear one condition. You also learn what frightens them most.
+ HIT: Heal Harm 1 but choose one: the fear makes you reckless; it spreads to nearby allies; you attract unwanted attention from something that feeds on fear too.
+ MISS: The fear overwhelms you - take Harm 1 and act on your own deepest dread for a moment.
+
+6) Rend Soul (Combat +STR)
+When you lock eyes with someone and reach into their soul to grasp, damage, or learn from it, roll+STR.
+ WIN: Deal Harm 2 and learn one secret they desperately hide. You may choose to confuse their sense of right and wrong instead of dealing harm.
+ HIT: Deal Harm 1 but choose one: they learn something about you in return; the connection lingers and they can reach back later; you suffer their pain briefly (take Harm 1).
+ MISS: They resist and their soul recoils - they take no harm but gain insight into your nature that could be used against you.
+

@@ -1,0 +1,50 @@
+[II] OG Shaman | Heart: 3
+Caster: Level II: Primal (Fauna)
+Signature: Looks(Eccentric) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+An OG Shaman channels the raw, untamed power of Ghur's beast spirits, drawing strength from claws, fangs, and fur. They commune with primal forces that whisper in their dreams and hunger in their blood, gaining formidable abilities at the cost of their own humanity. Each spell cast and ritual performed pulls them closer to the wild, manifesting in bestial features, feral instincts, and an ever-growing appetite for the hunt. The line between shaman and beast grows thinner with every use of their art, until they risk becoming nothing more than another predator stalking the shadows.
+
+Cantrips:
+- Beast Claws: Your hands become vicious claws; deal Harm 1 in melee but remain clawed for a short time.
+- Primal Roar: Let out a terrifying roar; nearby enemies must flee or hesitate, giving you an opening.
+- Eagle's Sight: Gain keen eyesight; see great distances and detect hidden details, though bright light may dazzle you.
+- Wolf's Speed: Move with the speed of a wolf; reach your destination swiftly before others can react.
+- Thorn Barrier: Create a wall of thorns that blocks movement and deals Harm 1 to anyone passing through it.
+- Spirit Whispers: Hear animal spirits' voices; gain a Clue about nearby creatures or dangers, but they may chatter incessantly.
+
+1) Primal Communion (Magic +WIS)
+When you commune with the spirits of the wild to seek guidance or insight about a situation, roll+WIS.
+ WIN: The spirits provide clear, useful insight and grant you a Clue about the situation's hidden aspect.
+ HIT: The spirits answer cryptically; you gain a Clue but must perform a small ritual or offer a sacrifice before acting on it.
+ MISS: The spirits grow angry; they curse you with a minor affliction (feral hunger, animal scent, or instinctual behaviour for the scene) and give misleading guidance.
+
+2) Beastform (Thematic +CON)
+When you take on the physical or mental aspects of a specific wild animal to face a challenge, roll+CON.
+ WIN: You gain the animal's key strengths without losing yourself; you act with its prowess but retain your mind throughout.
+ HIT: You gain the strengths, but your mind becomes more bestial; choose one: act on instinct for your next action, or suffer Harm 1 from holding back the beast.
+ MISS: The animal's instincts overwhelm you; you transform fully and must fight or flee as the beast would until the scene ends, possibly turning on allies if they seem weak.
+
+3) Call of the Wild (Combat +CHA)
+When you summon a beast spirit or creature to aid you in combat or a difficult task, roll+CHA.
+ WIN: The beast arrives swiftly and obeys your commands, dealing Harm 2 to its target or accomplishing the task effectively.
+ HIT: The beast arrives but is unruly; it demands a price (food, protection, promise) or attacks a random nearby creature before helping you.
+ MISS: You summon something hungrier than expected; it deals Harm 1 to you and leaves, or stays and watches you warily, attacking you if you show weakness.
+
+4) Rite of the Hunt (Narrative +INT)
+When you perform a ritual to mark a specific target as prey for yourself or your allies, roll+INT.
+ WIN: The target is marked; your next strike against it lands true and deals Harm 2, and you gain a Clue about its weakness or location if unknown.
+ HIT: The target is marked, but the ritual draws attention; another predator now also hunts the target, complicating matters for everyone involved.
+ MISS: You mark the wrong thing; an ally or innocent bystander becomes the prey, and all attacks against them deal Harm 1 more until you correct it with a new ritual.
+
+5) Feral Resilience (Recovery +CON)
+When you draw upon the endurance of the wild to shrug off injury or push through exhaustion, roll+CON.
+ WIN: You recover from Harm 2, or if already at Heart, you regain one step of Heart and feel renewed vitality flowing through you.
+ HIT: You recover from Harm 1, but the effort leaves you exhausted; you must rest before your next major action or suffer Harm 1 from overexertion.
+ MISS: The wild's endurance flows through you too strongly; you heal but grow more feral - gain one bestial feature temporarily (fur, claws, fangs) that may alarm others around you.
+
+6) Totem's Blessing (Social +CHA)
+When you invoke the power of your totem to aid yourself or an ally in a critical moment, roll+CHA.
+ WIN: The totem grants a powerful boon; choose one: target shrugs off the next attack against them completely, their next strike deals Harm 3 regardless of weapon used, or they become immune to fear for the scene.
+ HIT: The totem grants a lesser boon or comes with a cost; choose one: boon lasts only until end of turn, or ally becomes more bestial and aggressive while empowered.
+ MISS: The totem demands a sacrifice; you must give up something valuable (item, memory, comfort) or the ally suffers Harm 1 from the totem's displeasure at your hesitation.
+

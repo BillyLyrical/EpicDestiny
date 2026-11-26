@@ -1,0 +1,47 @@
+[II] OG False Prophet | Heart: 2
+Caster: Level I: Illusion (Charm, Glamour)
+Signature: Looks(Polished) Background(Clerical) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+The OG False Prophet is a charismatic fraud who builds power through manufactured miracles and carefully staged revelations. They perform divine authority with theatrical conviction, knowing full well the mechanisms behind each wonder - hidden salves, concealed flames, rehearsed prophecies that conveniently come to pass. Their greatest talent is not deception itself but making others want to be deceived; they offer salvation wrapped in spectacle, faith packaged as entertainment. The tragedy of their position is simple: every successful miracle makes them more convincing and therefore more vulnerable when eventually exposed. They must perpetually escalate their performances while maintaining the fragile fiction that they channel genuine power rather than merely imitate it.
+
+Cantrips:
+- Produce a convincing flame or light from hidden sources
+- Make water appear in an empty vessel through concealed means
+- Speak with unnatural authority and resonance for brief moments
+- Create the illusion of sacred symbols appearing on surfaces
+- Heal minor wounds with salves, bandages, and showmanship
+- Make objects seem blessed or cursed through careful handling
+
+1) False Revelation (Social +CHA)
+When you claim to receive a divine vision or message to sway others in a critical moment, roll+CHA.
+ WIN: They believe completely and act on your words without question. You gain leverage over their next decision.
+ HIT: They are swayed but one among them demands proof or tests your claim publicly before committing fully.
+ MISS: Your vision is interrupted or contradicted by someone present who claims their own revelation, turning the crowd against you.
+
+2) Miraculous Feat (Magic +INT)
+When you perform a faux-miracle to awe or deceive an audience, choose one and roll+INT: heal a wound with salve and showmanship; produce light, flame, or water through hidden mechanisms; make an object appear sacred or blessed; speak in tongues or prophetic riddles.
+ WIN: The miracle is convincing. No one suspects artifice and you may claim divine favour openly.
+ HIT: It works but requires a costly component, leaves traces, or has an unintended side effect that draws scrutiny.
+ MISS: The trick fails visibly - mechanisms jam, salve spills, lights fizzle - exposing your fraud to at least one observer.
+
+3) Charm the Flock (Performance +WIS)
+When you spend time cultivating followers through sermons, rituals, or personal attention, choose one: gain a devoted follower who will act on your behalf once per session without question; learn a secret or grievance from among your flock that could be used as leverage (gain 1 Clue); strengthen their faith so they resist outside influence for the duration of this scene. Cost: you must maintain the performance - any lapse in your holy demeanour during this time risks exposure. If challenged on doctrine or asked to perform a miracle you cannot, roll+CHA; on a miss, one follower turns sceptic and may spread doubt.
+
+4) Prophetic Vision (Narrative +INT)
+When you deliver a prophecy designed to shape events or justify your actions, roll+INT.
+ WIN: Your prophecy is accepted as genuine. It influences the course of events for at least this scene, and those who hear it act accordingly. You may claim credit when it comes to pass.
+ HIT: The prophecy is believed but comes true in an unexpected way that complicates your position or benefits someone else more than you.
+ MISS: Someone present recognises your prophecy as fabricated or contradicts it with their own knowledge, undermining your authority and alerting others to question your claims.
+
+5) Sacred Rite (Magic +DEX)
+When you perform an elaborate ritual involving sleight of hand, hidden mechanisms, or staged effects, roll+DEX.
+ WIN: The rite succeeds perfectly. Whatever effect you intended - blessing, curse, healing, revelation - manifests convincingly and no one detects the artifice.
+ HIT: The rite works but is interrupted, requires an extra component you must scavenge, or produces a side effect that gives away your method to careful observers.
+ MISS: Your hands are seen, mechanisms fail, or the staging collapses. The ritual becomes a spectacle of fraud and those present realise they have been deceived.
+
+6) Divine Authority (Social +CHA)
+When you are challenged on your authority, faith, or right to lead by followers, rivals, or genuine religious figures, roll+CHA.
+ WIN: Choose two: they yield completely; their challenge becomes proof of your power in the eyes of observers; you learn a secret about them that could be used later (gain 1 Clue); one among them joins your flock out of conviction.
+ HIT: They accept your authority for now but remain hostile and will seek another opportunity to undermine you, or they expose some minor truth about you - a past lie or contradiction - that others present now know.
+ MISS: They expose something significant about you - evidence of fraud, a major contradiction in your teachings, or proof you lack genuine power - and those present turn against you or begin openly questioning your leadership.
+

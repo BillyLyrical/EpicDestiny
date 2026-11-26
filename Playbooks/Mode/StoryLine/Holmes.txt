@@ -1,0 +1,49 @@
+[II] The Consulting Detective | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Kit(Scholarly)
+
+The world's greatest detective sees everything about everyone else while remaining hopelessly blind to his own loneliness. Brilliant, socially abrasive, and theatrically dramatic, he solves mysteries that baffle Scotland Yard but cannot solve the puzzle of human connection - until Watson changes everything. His deductions offend, expose secrets, and attract dangerous attention; his genius isolates him even as it makes him indispensable.
+
+Cantrips:
+- Notice fresh mud on a visitor's boots
+- Identify someone by their handwriting sample
+- Spot a forged document at a glance
+- Detect lying from posture and gesture
+- Recognise poison by its smell
+- Trace a letter to its origin postmark
+
+1) Read the Room's Secrets (Exploration +WIS)
+When you study a person or place for clues, roll+WIS.
+ WIN: Learn two concrete details about their recent activities, emotional state, or hidden agenda.
+ HIT: Learn one detail but they notice your scrutiny and become wary of you.
+ MISS: You misread something crucial; the GM reveals what you got wrong as a new complication.
+
+2) Deduce the Chain of Events (Narrative +INT)
+When you piece together clues to reconstruct what happened, roll+INT.
+ WIN: Reconstruct the full sequence and identify the culprit or key fact. Gain 1 Clue.
+ HIT: You get most of it right but miss one crucial link; state your theory anyway, gaining 1 Clue but creating a false lead.
+ MISS: Your logic is sound but based on wrong premises; you confidently assert something false that others believe.
+
+3) Irritate Into Truth (Social +CHA)
+When you deliberately annoy or provoke someone to get them talking, roll+CHA.
+ WIN: They blurt out information they meant to keep secret. Gain 1 Clue.
+ HIT: They reveal something, but now they're actively hostile and will try to stop you later.
+ MISS: You push too far; they shut down completely or call for help or authority.
+
+4) Brood Until It Clicks (Thematic +WIS)
+When you withdraw alone to think through an intractable problem, roll+WIS.
+ WIN: You find the connection everyone else missed. Gain 1 Clue and describe your insight dramatically.
+ HIT: You make progress but waste valuable time; something changes in the world while you brood.
+ MISS: Your isolation becomes obsession; you fixate on a detail that turns out to be irrelevant.
+
+5) The Dramatic Reveal (Performance +CHA)
+When you confront the culprit before witnesses, roll+CHA.
+ WIN: Present your case so compellingly that everyone present accepts it as truth. The culprit must react visibly.
+ HIT: Your presentation is convincing but one person spots a flaw; they'll investigate further.
+ MISS: You overreach in your theatrics and expose a gap in your evidence; the culprit turns it against you.
+
+6) Depend on Watson (Social +INT)
+When you admit you need help or ask your trusted ally for their perspective, roll+INT.
+ WIN: They see what you missed entirely. Gain 1 Clue and they take a concrete action that advances the situation.
+ HIT: Their input helps but reveals how much you've been relying on them; they call you out on it.
+ MISS: You misjudge their loyalty or capability in this moment; they make a mistake that complicates things.
+

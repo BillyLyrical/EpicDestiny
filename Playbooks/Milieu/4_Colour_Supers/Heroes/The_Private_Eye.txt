@@ -1,0 +1,38 @@
+[I] 4 Colour Supers / The Private Eye | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Justice) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A rumpled investigator who drinks too much whiskey and follows leads into places where daylight doesn't reach. Armed with a .38, a coded ledger of secrets, and contacts ranging from cabbies to corrupt cops, they navigate a city where everyone lies - even the dead. They claim cynicism but keep taking cases anyway, using cheap shots and blackmail to achieve justice that no one else will admit exists.
+
+1) Gut Feeling (Exploration +WIS)
+When you trust your instincts about a person or situation, roll+WIS.
+ WIN: The GM tells you what's really going on beneath the surface.
+ HIT: You sense danger or deception but not the full picture - yet.
+ MISS: Your instinct is wrong; something worse lurks that you missed entirely.
+
+2) The Truth Hurts (Social +CHA)
+When you confront someone with a hard fact they've been hiding, roll+CHA.
+ WIN: They crack - confessing, fleeing, or slipping up in your favour.
+ HIT: They react violently or call in backup before covering it up.
+ MISS: They turn the truth against you, exposing one of your own secrets instead.
+
+3) Shadow Tail (Stealth +DEX)
+When you follow someone unnoticed through the city's underbelly, roll+DEX.
+ WIN: You learn where they're going and something they'd kill to keep hidden.
+ HIT: You're made - choose: lose them or walk into a trap they've set.
+ MISS: They lead you deliberately into an ambush; take Harm 2.
+
+4) Cheap Shot (Combat +STR)
+When you exploit an enemy's momentary weakness, roll+STR.
+ WIN: Deal Harm 3 and gain the upper hand in the fight.
+ HIT: Deal Harm 2 but they hit back harder before falling.
+ MISS: You miss your opening; take Harm 1 from their counter-attack.
+
+5) I Know a Guy (Social)
+When you need leverage on someone powerful, consult your coded Blackmail Book or call in a favour from your network. Choose one:
+- Reveal a secret that will make them hesitate; they yield to your demand.
+- Call in a favour for gear or access; it arrives but you owe them something specific later.
+- Pay off someone to lie; the case proceeds but the truth is now buried deeper.
+
+6) One Last Bullet (Risk)
+When you're outgunned and down to your final shot, take Harm 2 from exhaustion and stress, then make one perfect shot that hits its intended target regardless of range or cover. The aftermath is messy - cops show up, a fire starts, or collateral damage draws attention.
+

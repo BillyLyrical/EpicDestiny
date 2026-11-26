@@ -1,0 +1,38 @@
+[I] False Friend | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge, Influence)
+
+The False Friend is a master of social manipulation who thrives on betrayal and deceit. They appear loyal and trustworthy while secretly undermining those around them, sowing discord and turning allies against each other for their own gain. Their greatest weapon is not a blade but a smile, and their true nature remains hidden until it's too late.
+
+1) Honeyed Words (Social +CHA)
+When you offer comforting or flattering words to gain someone's trust, roll+CHA.
+ WIN: They believe you completely and reveal a personal secret or vulnerability they keep from others.
+ HIT: They believe you, but choose one: they ask for proof of your sincerity; they confide in you about something that puts you on the spot; or someone else overhears and becomes suspicious of you.
+ MISS: They see through your lies, their mask slips, and they begin to question your motives openly.
+
+2) Poisoned Ear (Narrative +INT)
+When you spread rumours or lies about someone within the group, roll+INT.
+ WIN: Your words take root; the group treats your target with open suspicion and excludes them from key decisions.
+ HIT: The rumour spreads, but choose one: the target confronts you directly; someone else in the group becomes suspicious of your motives; or the rumour backfires slightly on you.
+ MISS: Your lies are exposed as coming from you; the group sees you for what you truly are and turns against you.
+
+3) False Alibi (Stealth +DEX)
+When you create a convincing excuse or alibi to cover your tracks, roll+DEX.
+ WIN: Your alibi holds up, and no one suspects you; you gain leverage over those who might have doubted you.
+ HIT: Your alibi works, but choose one: someone asks too many probing questions; you leave behind a small piece of evidence that could incriminate you later; or you accidentally implicate an innocent person in your scheme.
+ MISS: Your alibi falls apart under scrutiny, and your treachery is exposed; the group turns against you, and you must face the consequences immediately.
+
+4) Two-Faced (Performance)
+You can always pretend to support someone while secretly undermining them, provided you maintain your friendly facade in public and don't push them beyond their breaking point. If they confront you directly or catch you in a moment of carelessness, roll+CHA: on a 10+, your mask holds; on a 7-9, it slips momentarily but recovers; on a 6-, your treachery is laid bare to everyone present.
+
+5) Divide and Conquer (Social +WIS)
+When you pit two allies against each other to create conflict, roll+WIS.
+ WIN: The conflict escalates into a public quarrel; both parties turn to you for mediation, giving you leverage over their dispute.
+ HIT: Your scheme works, but choose one: the conflict spirals out of control and you're caught in the crossfire; someone realises what you're doing and turns the group against you; or the conflict resolves too quickly, leaving your plan unfinished.
+ MISS: Your manipulation backfires, and the two allies unite against you; you're exposed as the instigator, and your influence crumbles.
+
+6) Betrayal with a Smile (Risk +DEX)
+When you betray someone at their most vulnerable moment, roll+DEX.
+ WIN: Your betrayal is devastating; your target suffers Harm 2 and is left vulnerable, while you gain a significant advantage over them and learn one secret they kept from everyone else.
+ HIT: Your betrayal works, but choose one: your target survives and vows revenge; someone else witnesses your treachery and turns against you; or you lose something valuable in the process (an ally's trust, a resource, your reputation).
+ MISS: Your betrayal fails, and your target turns the tables on you; you suffer Harm 1, are left exposed and vulnerable, and the group sees you for what you truly are.
+

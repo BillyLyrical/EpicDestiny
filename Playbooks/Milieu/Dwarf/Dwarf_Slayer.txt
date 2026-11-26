@@ -1,0 +1,41 @@
+[II] Dwarf / Dwarf Slayer | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Revenge) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+A dwarf slayer has sworn an oath to die gloriously in battle, atoning for a shame too great to bear. They charge where others retreat, seeking foes worthy enough to end them - trolls, monsters, champions of old. Yet fate mocks their wish: each blow that should kill merely wounds, each enemy they face falls before they do. Their companions grow accustomed to the slayer's reckless advances and iron endurance, knowing full well that this dwarf will not die today either.
+
+1) Oath of the Slayer (THEMATIC +WIS)
+When you swear an oath to seek a glorious death for your shame, roll+WIS.
+ WIN: Your oath binds all who hear it; mark one specific foe or deed as your target. You gain a Clue about their weakness or location.
+ HIT: Your oath is sworn but the target remains obscure; name your shame aloud to the party - they now know what drives you and must honour your pursuit even when it endangers them all.
+ MISS: The oath twists; you swear against a foe who does not yet exist or cannot be reached. Name the shame anyway - it haunts you visibly, and any enemy present learns of it.
+
+2) Deathseeker's Charge (COMBAT +STR)
+When you charge into battle seeking your death rather than victory, roll+STR.
+ WIN: You strike a killing blow on one foe before they can react; Harm 3 to them. Your reckless advance puts you in position to threaten any other enemy present.
+ HIT: You deal Harm 2 to one foe but your charge carries you past the fight - you are now exposed, surrounded, or have trampled an ally's position. The GM chooses which.
+ MISS: Your charge fails to connect; you stumble into harm yourself (Harm 2) and your weapon is knocked from your grasp or broken.
+
+3) Unbreakable Grudge (SOCIAL +INT)
+When you swear a grudge against a living foe, roll+INT.
+ WIN: You mark them as your sworn enemy; they cannot hide from you - you gain a Clue to their whereabouts and one weakness they will exploit in return.
+ HIT: The grudge is sworn but the foe senses it; they take immediate action against you or your companions before fleeing. Name what they do.
+ MISS: Your grudge is heard by the wrong party; an ally or neutral figure takes offence at being associated with your target and turns hostile toward you.
+
+4) Trollslayer's Resilience (RISK +CON)
+When a blow that should kill you strikes true, roll+CON.
+ WIN: You shrug off the wound entirely - it leaves only Harm 1 at most. Your survival stuns your attackers; they hesitate, giving your allies an opening.
+ HIT: The wound is grievous (Harm 3) but not fatal; you remain standing and fighting, though bloodied and slowed. Your foes are unnerved by your endurance.
+ MISS: The blow breaks something vital - Harm 4 and you must drop to one knee or fall prone before rising again. But you live, as always.
+
+5) Doomseeker's Roar (PERFORMANCE +CHA)
+When you let out a mighty battle cry declaring your intent to die gloriously, roll+CHA.
+ WIN: Your roar shakes the hearts of all present; enemies within earshot must flee or face you alone - they cannot fight in numbers against you now. Allies gain courage and may act first this round.
+ HIT: Your roar inspires allies (they may act first) but only some enemies are shaken; those who remain are enraged by your taunt and focus all their attacks on you.
+ MISS: Your cry falls flat or echoes strangely; an enemy laughs at you, gaining confidence, while one ally is so unnerved they stumble back or drop something important.
+
+6) The Glorious Death (NARRATIVE +WIS)
+When you sacrifice yourself to achieve a great victory or save your allies from certain doom, roll+WIS.
+ WIN: Your death comes as you wished - glorious and meaningful. You fall but the threat is ended; your companions are inspired and gain a lasting Clue about honour that will serve them in future trials.
+ HIT: You survive against all odds once more, but at terrible cost to yourself (Harm 4) or your gear (choose one). Your allies see how close you came and are shaken - they now fear for you openly.
+ MISS: Your sacrifice fails; the threat remains and your companions must finish what you started, burdened by guilt. You live on in shame, as always.
+

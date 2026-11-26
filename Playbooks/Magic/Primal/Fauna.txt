@@ -1,0 +1,87 @@
+# The Fauna Grimoire
+
+A weathered tome bound in cured hide, its pages filled with sketches of beasts and the old words that call them forth. Its magic works through communion with the animal world - speaking their thoughts, borrowing their forms, commanding their instincts. The cost is always paid in flesh or favour: animals demand food before they speak, transformations risk losing your mind to feral panic, and great summonings can turn on their caster if not properly directed. Practitioners of this art are often outcasts, living at the edge of civilisation where the wild still holds sway.
+
+Cantrips
+- Whisper to a passing bird for tidings from beyond sight.
+- Make your footsteps silent as a stalking cat's.
+- Summon a handful of moths to obscure a doorway briefly.
+- Borrow the keen scent-tracking ability of a hunting dog.
+- Cause small rodents to scurry and distract nearby guards.
+- Grow temporary fur or feathers for warmth in cold places.
+
+Tier I
+1) Beast Speech (I, Fauna/Social, WIS)
+When you speak with an animal or minor creature in your immediate presence:
+ WIN: You understand their thoughts clearly and they answer your questions truthfully based on their nature.
+ HIT: They communicate with you, but choose 1: their perspective is cryptic or narrow, they demand food or a favour first, or they alert nearby creatures to your presence.
+ MISS: The animal misinterprets your words as a threat and reacts with wild aggression. Mark XP.
+
+2) Swarm Distraction (I, Fauna/Combat, DEX)
+When you call forth a small swarm of insects, rodents, or birds in a room:
+ WIN: The swarm harasses your targets, blinding them and breaking their focus.
+ HIT: The swarm attacks, but choose 1: the creatures scatter quickly, they bite allies in the confusion, or the noise attracts attention to your location.
+ MISS: The swarm turns on you, biting and stinging wildly. Mark XP.
+
+3) Feral Instincts (I, Fauna/Exploration, WIS)
+When you borrow the acute senses or physical traits of a beast:
+ WIN: You gain night vision, heightened scent, or silent movement for the scene.
+ HIT: You gain the trait, but choose 1: your physical appearance takes on animalistic features, human speech becomes difficult, or the heightened senses leave you vulnerable to loud noises or bright lights.
+ MISS: Feral panic overwhelms your mind, forcing you to flee or act purely on impulse. Mark XP.
+
+4) Predator's Stalk (I, Fauna/Stealth, DEX)
+When you emulate the hunting posture and scent-masking of a predator in a small area:
+ WIN: You slip past guards or prey completely undetected.
+ HIT: You remain hidden, but choose 1: you must move at a slow crawl, you leave behind animal tracks, or you drop a piece of gear.
+ MISS: You stumble and break cover, exposing yourself to immediate danger. Mark XP.
+
+5) Beast Shape (I, Fauna/Combat, STR)
+When you transform into a powerful natural predator such as a bear, wolf, or big cat in a fight:
+ WIN: You gain razor claws, thick hide, and massive physical power for the duration of combat.
+ HIT: You transform, but choose 1: your gear is damaged or dropped in the process, animal fury makes tactical decisions difficult, or returning to human form takes several minutes of rest.
+ MISS: The transformation stalls midway, trapping you in a painful, clumsy hybrid state. Mark XP.
+
+6) Dominate Beast (I, Fauna/Narrative, CHA)
+When you lock eyes with a dangerous monster or wild beast nearby and assert your authority:
+ WIN: The creature submits to your authority, obeying your commands for the scene.
+ HIT: It submits, but choose 1: it requires a sacrifice of fresh meat to obey, it refuses to attack its own kind, or the bond breaks the moment you take harm.
+ MISS: The creature's primitive mind rejects your presence, driving it into a rabid fury aimed directly at you. Mark XP.
+
+Tier II
+7) Pack Call (II, Fauna/Exploration, WIS)
+When you summon a pack or flock of local beasts across a town, forest, or region:
+ WIN: The animals arrive swiftly to carry messages, scout terrain, or harass your enemies.
+ HIT: The pack arrives, but choose 1: they require constant direction to stay on task, they cause collateral damage to local property, or they flee at the first sign of fire or heavy magic.
+ MISS: The summoned beasts arrive in a frenzied state, attacking everyone indiscriminately. Mark XP.
+
+8) Pestilence Swarm (II, Fauna/Risk, WIS)
+When you summon a massive cloud of locusts, vermin, or bats across a battlefield or city district:
+ WIN: The swarm blocks vision, strips crops, and severely disrupts enemy formations and supply lines.
+ HIT: The swarm ravages the area, but choose 1: it consumes friendly rations and supplies as well, the cloud strays into civilian sectors, or the decay leaves behind severe disease.
+ MISS: The swarm turns inward, devouring your own military encampment or supplies. Mark XP.
+
+9) Great Stampede (II, Fauna/Narrative, WIS)
+When you rally hundreds of wild animals into a crashing stampede across a battlefield or valley:
+ WIN: Enemy lines, fortifications, and supply camps are trampled flat in a terrifying surge of hooves and claws.
+ HIT: The stampede crushes the target area, but choose 1: the herd cannot be redirected and destroys friendly structures in its path, the chaos alerts enemy reserves, or the beasts scatter completely after the charge.
+ MISS: The stampede veers off course, charging directly through your own battle lines. Mark XP.
+
+10) Behemoth Form (II, Fauna/Combat, STR)
+When you assume the shape of a colossal mythical beast or apex predator in a major battle:
+ WIN: You become a towering monstrosity capable of smashing siege engines, tearing down walls, and crushing ranks of troops.
+ HIT: You assume the form, but choose 1: your rampage causes unintended destruction to surrounding landmarks, the wild mindset makes you ignore your allies' calls, or reverting leaves you physically incapacitated.
+ MISS: The monstrous form overwhelms your mind, causing you to go on an unrestrained rampage against friend and foe alike. Mark XP.
+
+Tier III
+11) Awaken the World-Beasts (III, Fauna/Narrative, WIS)
+When you rouse the legendary alpha monsters and ancient beasts across an entire nation or campaign realm:
+ WIN: The ancient beasts rise to defend the realm, tearing through invading armies and establishing absolute wilderness zones.
+ HIT: The beasts awaken, but choose 1: they refuse to distinguish between friendly and enemy settlements, civilisation collapses into isolated fortified enclaves, or they demand an annual tribute to stay peaceful.
+ MISS: The awakened alpha beasts view all humanoid life as a blight, uniting to hunt down settlements across the nation. Mark XP.
+
+12) Great Primal Return (III, Fauna/Thematic, STR)
+When you reshape the fabric of life across your domain to turn all mortal beings into wild beasts:
+ WIN: Within your lands, society, technology, and war vanish as all thinking creatures embrace pure animal instinct and natural harmony.
+ HIT: All life transforms, but choose 1: apex predators quickly hunt lesser species to near extinction, your own intellect dissolves forever into the collective instinct, or a dark entity feeds on the lost souls.
+ MISS: The mutation misfires, turning all animal and mortal life within your domain into twisted, suffering chimeras. Mark XP.
+

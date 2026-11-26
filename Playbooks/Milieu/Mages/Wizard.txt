@@ -1,0 +1,49 @@
+[II] Wizard | Heart: 2
+Caster: Level I-III: Choose two domains from Arcane, Illusion, Divine, Primal, or Eldritch; plus Cantrips
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly, Esoteric)
+
+You have mastered the workings of magic through years of study and practice. Your spellbook contains carefully prepared incantations across multiple domains, each one a tool for bending reality to your will. But power demands payment: every spell you cast risks drawing attention, causing side effects, or disturbing the fabric of existence itself. You carry a Bane - a personal limitation on all magic you work - that reminds you that even masters are bound by rules they cannot fully comprehend. Your ambition is matched only by your fragility; one wrong word in a chant and the backlash could be fatal.
+
+Cantrips:
+- Light: An item you touch glows with arcane light like a torch until dispelled or it leaves your presence.
+- Unseen Servant: You conjure an invisible construct that carries items you hand it; it has Load 3 and drops everything if damaged or leaving your presence.
+- Prestidigitation: You perform minor tricks: clean, soil, cool, warm, flavor, or change the color of a touched item, or create crude illusions no bigger than yourself.
+- Minor Telekinesis: You telekinetically lift or move an unattended object weighing no more than one pound that you can see.
+- Voice Projection: You throw your voice to sound as if coming from another nearby location of your choice.
+- Darkvision: You see clearly in darkness for as long as you concentrate, like a cat at night.
+
+1) Weave a Spell (Magic +INT)
+When you cast a spell from one of your mastered domains, describe it and roll+INT. On a 10+, the spell works exactly as intended and you gain 2 Power to enhance its effects. On a 7-9, you gain 1 Power but choose one complication: an undesirable side effect occurs, you draw unwelcome attention or put yourself in danger, or the spell disturbs reality around you making further casting difficult until you rest. On a 6-, the spell fails and backfires; describe how it goes wrong and suffer Harm 1 plus whatever consequences the GM deems appropriate given your Bane.
+ WIN: Spell succeeds perfectly; gain 2 Power to enhance effects.
+ HIT: Gain 1 Power but choose one complication from the list above.
+ MISS: Spell fails and backfires; take Harm 1 and describe the disaster.
+
+2) Perform a Ritual (Magic)
+When you devise a magical ritual beyond the scope of your prepared spells, tell the GM what you want to achieve. Ritual effects are almost always possible but come with conditions. The GM will give you one to four requirements: it takes days or weeks, must be performed at a special place or time, requires specific components or sacrifices, needs help from particular individuals, carries danger from magical backlash or intruders, or produces only an unreliable limited effect. If you meet all conditions, the ritual succeeds and achieves your goal.
+ WIN: N/A - permission move; ritual succeeds if conditions are met.
+
+3) Discern Arcane Realities (Exploration +INT)
+When you use arcane knowledge to examine a magical object, creature, phenomenon, or location, roll+INT. On a 10+, ask the GM three questions from the list below. On a 7-9, ask one question. On a 6-, the GM tells you something interesting and useful about it but not what you wanted to know - perhaps a hidden danger or unexpected property that complicates your plans.
+ WIN: Ask three questions from the arcane knowledge list.
+ HIT: Ask one question from the arcane knowledge list.
+ MISS: Learn something true but unwanted; it complicates your situation.
+Questions: What is this and what does it do? How can I use it to my advantage? What danger or drawback does it carry? Who made or controls it and why? What hidden power or function does it possess?
+
+4) Spellbreaker (Risk +DEX)
+When you try to counter a spell as it is being cast or unweave an ongoing magical effect, roll+DEX. On a 10+, your intervention succeeds completely - the spell fizzles out or the enchantment breaks. On a 7-9, you succeed but choose one consequence: the unraveled magic causes collateral damage to nearby objects or people, a weaker version of the spell gets through anyway, or it is only temporarily suppressed and will resume later. On a 6-, your attempt fails spectacularly; the magic surges past your efforts and affects you directly with Harm 2.
+ WIN: Spell countered completely or enchantment broken.
+ HIT: Success but choose one consequence from above.
+ MISS: Magic surges past you; take Harm 2 from its full force.
+
+5) Arcane Recovery (Recovery +WIS)
+When you spend an hour in quiet meditation to recover expended spell slots, roll+WIS. On a 10+, your concentration is perfect and you regain two spell slots of any level you have already used today. On a 7-9, you regain one spell slot but your meditation is interrupted by a vision or memory that troubles you - the GM will tell you what it reveals about an upcoming danger or past mistake. On a 6-, you recover nothing and instead attract unwanted magical attention; something notices your attempt to replenish your power and takes interest in you.
+ WIN: Regain two spell slots of any level used today.
+ HIT: Regain one slot but receive a troubling vision from the GM.
+ MISS: Recover nothing; something magical notices you and takes interest.
+
+6) Empowered Magic (Magic +CHA)
+When you cast a spell and choose to push it beyond its intended scope for greater effect, roll+CHA. On a 10+, your force of will bends reality further than normal - the spell's effects are maximized or its targets doubled - but you must still choose one complication from the Weave a Spell list as the strain shows. On a 7-9, achieve the enhanced effect but choose two complications instead. On a 6-, the spell overloads; it affects unintended targets or backfires spectacularly in a way that embarrasses you publicly while dealing Harm 1 to yourself.
+ WIN: Enhanced effect (maximized or doubled) plus one complication.
+ HIT: Enhanced effect plus two complications from Weave a Spell list.
+ MISS: Spell overloads; public embarrassment and take Harm 1.
+

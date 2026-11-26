@@ -1,0 +1,47 @@
+[II] OG AD&D 5e Fey Mage | Heart: 2
+Caster: Level II: Illusion (Glamour, Charm)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Augmented) Kit(Esoteric)
+
+The Fey Mage is a whimsical enchanter who wields the unpredictable magic of the Feywild. They charm creatures into friendship, teleport with unnatural grace, and make bargains with fey beings whose logic bends reality itself. Their power lies in glamour and illusion - but every enchantment carries a cost, every bargain hides a clause, and every portal leads somewhere slightly wrong. The Fey Mage's art is potent but unreliable, creating complications that grow as they push their magic further.
+
+Cantrips:
+- Dancing Lights: Create floating lights to illuminate or confuse.
+- Minor Illusion: Produce a sound or image to distract.
+- Faerie Fire: Outline a creature in magical light.
+- Phantasmal Force: Create an illusion that hinders the mind.
+- Mirror Image: Create illusory duplicates of yourself.
+- Sense nearby Feywild Portal being used
+
+1) Fey Charm (Social +CHA)
+When you use fey magic to charm or beguile a creature, roll+CHA.
+ WIN: The creature is charmed and sees you as a friendly acquaintance for the duration of the scene.
+ HIT: The charm works, but when it ends the creature realises it was magically influenced and feels betrayed.
+ MISS: The creature resists your magic entirely and becomes suspicious of everyone around them, including your allies.
+
+2) Misty Step (Risk +DEX)
+When you teleport up to thirty feet to an unoccupied space you can see, roll+DEX.
+ WIN: You appear exactly where intended, unseen by anyone who was not watching.
+ HIT: You appear nearby but exposed - one enemy gets a free attack against you before anyone else reacts.
+ MISS: You materialise in the wrong place entirely, separated from your allies or directly in harm's way.
+
+3) Fey Bargain (Thematic +INT)
+When you negotiate with a fey creature for a favour or information, choose one:
+- Ask for something small and immediate; they agree without hidden clauses.
+- Ask for something significant; they agree but there is a catch you must discover later.
+- Ask for the impossible; they laugh, but grant it at a price that will ruin someone.
+
+4) Enchanting Presence (Performance +CHA)
+When you use fey magic to captivate a crowd or individual, they are enthralled and do as you ask for the duration of your performance. When it ends, one person in the audience remembers clearly what happened and can recount it accurately - everyone else recalls only fragments and impressions.
+
+5) Feywild Portal (Magic +INT)
+When you open a portal to the Feywild, roll+INT.
+ WIN: The portal is stable and leads exactly where you intended within the Feywild.
+ HIT: The portal opens but leads somewhere unexpected in the Feywild; one ally must follow you through immediately or be left behind.
+ MISS: The portal collapses as it forms, pulling one nearby creature through with you before closing behind both of you.
+
+6) Fey Revelation (Exploration +WIS)
+When you unveil a hidden truth or secret using fey magic during a moment of heightened emotion or tension, roll+WIS.
+ WIN: The truth is revealed clearly and usefully to everyone present.
+ HIT: The truth emerges but wrapped in cryptic imagery - those who understand the symbolism grasp it, others are confused.
+ MISS: A disturbing vision appears that frightens everyone present; each must spend a Clue or suffer Harm 1 from the shock.
+

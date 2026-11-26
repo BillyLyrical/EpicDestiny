@@ -1,0 +1,41 @@
+[II] StoryLine / Chaucer | Heart: 2
+Signature: Looks(Eccentric) Background(Clerical) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Scholarly)
+
+The courtier-poet who survives by wearing masks and telling tales that reveal uncomfortable truths. You navigate intrigue with wit, adapt your persona to any company, and risk everything when your art takes on a life of its own. Your stories outlive you, but the debts and political fall from favour never quite do.
+
+1) Courtier's Quill (Social +CHA)
+When you navigate court intrigue while secretly pursuing your art, roll+CHA.
+ WIN: Gain a patron's favour; they fund your work or shield you from one enemy.
+ HIT: You keep your position but must dedicate a piece of your art to flatter them publicly.
+ MISS: Your secret is exposed; choose - lose standing with a powerful ally or your art becomes propaganda for their agenda.
+
+2) Pilgrim's Mask (Social +INT)
+When you adopt a new persona to blend in, deceive, or gain advantage, roll+INT.
+ WIN: You become someone else entirely; gain access to secrets or power the real you could not reach.
+ HIT: The mask works but sticks slightly; forget one detail about your true self or someone notices the seams.
+ MISS: The mask consumes you temporarily; act according to its desires for a scene while others see only it.
+
+3) Canterbury Curse (Performance +WIS)
+When you channel the weirdness of the world into your storytelling, roll+WIS.
+ WIN: Your tale takes on literal power; reveal a hidden truth or compel one listener to confess.
+ HIT: The story resonates but twists; expose a secret you wanted kept or create a new problem you must solve.
+ MISS: Your art becomes a curse; it spreads chaos among listeners and they turn against each other with Harm 1.
+
+4) Debt Collector (Risk +DEX)
+When called to account for your debts, misdeeds, or political enemies, roll+DEX.
+ WIN: Escape the reckoning entirely; your creditors are satisfied or distracted by something worse.
+ HIT: Delay payment but incur a new obligation - sacrifice something precious or make a dangerous deal.
+ MISS: The debt is called in; lose standing with allies and face immediate Harm 1 from collectors or rivals.
+
+5) Forgotten Bard (Thematic +CON)
+When cast out of favour and forced to rebuild among common folk, roll+CON.
+ WIN: Find new purpose; discover a hidden truth that changes everything or inspire the outcasts to act.
+ HIT: Make progress but are haunted by your past; rely on someone you distrust or face old enemies again.
+ MISS: Left adrift; unable to move forward and take Harm 1 from exposure, hunger, or despair.
+
+6) Eternal Tale (Narrative +CHA)
+When you leave behind a legacy that will outlive you, roll+CHA.
+ WIN: Your work becomes immortal; it inspires future generations or shapes the world in ways you never imagined.
+ HIT: Legacy is complicated - your art is celebrated but your life forgotten, or it serves both good and evil ends.
+ MISS: Your legacy is erased; the world moves on without remembering you or your tales.
+

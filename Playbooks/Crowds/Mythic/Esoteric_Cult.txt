@@ -1,0 +1,43 @@
+[III] Crowds / Esoteric Cult | Heart: 2 | Size: 3 | Morale: 3
+Population: ~80 hooded initiates, flagellants and mad scholars clustered in subterranean chambers with street cells
+Caster: Level II: Eldritch, Illusion
+Signature: Looks(Imposing) Background(Academic) Drive(Devotion) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The congregation moves as a hooded mass of zealots and scholars chanting unholy mantras to beckon horrors from beyond. The High Priest craves spectacle and sacrifice, the Keeper of the Grimoire hungers for forbidden knowledge, and the Herald of the Void wants rupture at any cost. Rank-and-file flagellants obey the chant but resent the scholars who read while they bleed. Logistics choke on incense fog, narrow stairwells, heavy censers and the need to keep rituals hidden from inquisitors while the cult's noise draws attention it cannot afford.
+
+1) Chant of the Unnamable (Performance +WIS)
+When the congregation chants in alien tongues to warp local space or break enemy resolve where they can be heard roll+WIS.
+ WIN: Enemies reel with horror and nausea, you gain a Clue about a hidden weakness and step Morale up by 1.
+ HIT: Chant holds but choose 1: a zealot snaps causing Harm 1 to Crowd, an ally takes Harm 1 from resonance, or target covers ears and steps Size up by 1.
+ MISS: Forbidden words tear into cultists' own minds, take Harm 2 and step Morale down by 1.
+
+2) Sacrificial Athame Strike (Combat +STR)
+When zealots rush a target with curved daggers to spill blood for the outer gods roll+STR.
+ WIN: You carve the target dealing Harm 2 and gain a Clue about ritual progress, step Size up by 1 as initiates surge.
+ HIT: You strike but choose 1: take Harm 1 in bloody scramble, lose one member stepping Size down by 1, or blood is insufficient stepping Morale down by 1.
+ MISS: Blade turns back onto congregation, take Harm 2 and step Morale down by 1.
+
+3) Read the Star-Charts (Exploration +INT)
+When cult consults forbidden grimoires or alignments to uncover cosmic secrets in a quiet chamber roll+INT.
+ WIN: You learn three terrifying truths about horrors, vulnerabilities or ley lines, gain two Clues.
+ HIT: You learn one truth but choose 1: reader suffers Harm 1 from strain, truth is horrifying stepping Morale down by 1, or watcher notices stepping Size down by 1.
+ MISS: Void gazes back, take Harm 2 and step Morale down by 1.
+
+4) Slip into the Shadows (Stealth +DEX)
+When congregation uses robes, incense fog and distortions to vanish from a watched place roll+DEX.
+ WIN: Cult vanishes leaving acrid smoke, you gain fictional position to act unseen next scene and step Morale up by 1.
+ HIT: You slip away but choose 1: initiate falls behind stepping Size down by 1, leave eldritch slime trail giving enemies a Clue, or drop key ritual component losing one Clue.
+ MISS: Shadows fail, take Harm 2 and get cornered in light, step Morale down by 1.
+
+5) Syphon Sanity (Social +CHA)
+When cult whispers cosmic insignificance to break a negotiator or captive who can hear them roll+CHA.
+ WIN: Target suffers mental break yielding demands or secrets, you gain a Clue and step Morale up by 1.
+ HIT: Resolve crumbles but choose 1: cultist absorbs madness taking Harm 1, target lashes out dealing Harm 1 to Crowd, or effect wears off quickly and target steps Morale up by 1.
+ MISS: Target's faith repels truth shocking speaker, take Harm 2 and step Size down by 1.
+
+6) Flagellant's Bargain (Risk +CON)
+When the Crowd endures pain or loss to keep a ritual going under pressure roll+CON.
+ WIN: Ritual holds, you step Morale up by 1 and gain a Clue about the rite's progress.
+ HIT: Ritual continues but choose 1: take Harm 2 from flagellation, step Size down by 1 as zealots collapse, or step Morale down by 1 from doubt.
+ MISS: Pain breaks discipline, take Harm 2 and step Morale down by 1.
+

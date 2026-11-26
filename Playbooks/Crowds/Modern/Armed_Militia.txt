@@ -1,0 +1,36 @@
+[II] Crowds / Armed Militia | Heart: 3 | Size: 2 | Morale: 3
+Population: ~20 radicalised survivalists and ideologues across three bunker safehouses and a weapons cache
+Signature: Looks(Imposing) Background(Military) Drive(Rebellion) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Subterfuge)
+
+The Armed Militia is a disciplined paramilitary cell of ideological extremists waging subversion against authority through guerilla tactics, covert networks, and bunker safehouses. The Commander pushes for grand gestures and martyrdom that will ignite the masses; the Quartermaster demands sustainable supply lines and cautious target selection; the Propagandist courts civilian sympathy while justifying ever-bolder violence. Their fault line runs between zeal and pragmatism: bold action risks exposure, but caution breeds internal schism. Distributed across districts via shortwave radio and sleeper cells, they cannot be everywhere at once, and their presence always brings noise, scrutiny, and the threat of false-flag escalation.
+
+1) Lock and Load (Combat +DEX)
+When you initiate a coordinated paramilitary assault or ambush, roll+DEX.
+ WIN: You pin down and route the target cleanly. Gain 1 Clue about their remaining strength.
+ HIT: You gain the upper hand, but choose 1: spend 1 Size as members take returning fire, or heavy police reinforcements respond to the gunfire.
+ MISS: The ambush falls apart into chaos, leaving your cell trapped in an enemy kill zone.
+
+2) The Patriot's Lie (Social +CHA)
+When you justify your violence using radical rhetoric to turn a crowd, roll+CHA.
+ WIN: Bystanders hesitate to oppose you and public opinion sways in your favour. Gain 1 Clue about who among them sympathises.
+ HIT: The crowd hesitates, but choose 1: someone records your speech on video for later scrutiny, or a hostile bystander calls the authorities.
+ MISS: Your speech repulses the crowd, provoking immediate outrage and hostile civilian resistance.
+
+3) Booby-Trapped Territory (Stealth +INT)
+When you fortify a bunker or hideout with concealed traps and alarms, roll+INT.
+ WIN: Intruders trigger the traps, walking straight into a deadly kill zone. Gain 1 Clue about their approach pattern.
+ HIT: The traps detonate or sound, but choose 1: the explosion exposes a weakness in your perimeter, or intruders disarm a secondary charge.
+ MISS: Your own trap fails or detonates prematurely, compromising your hideout's location.
+
+4) Guerilla Doctrine (Risk)
+When you use superior terrain knowledge to slip away or launch hit-and-run strikes, choose one: strike hard and risk exposure, or vanish clean but leave the target wounded rather than destroyed. The GM honours your choice as fictionally binding.
+
+5) False-Flag Operation (Subversion +WIS)
+When you stage a violent attack specifically designed to frame another faction, roll+WIS.
+ WIN: Authorities take the bait completely, cracking down on your enemies. Gain 1 Clue about their internal panic.
+ HIT: The framing works, but choose 1: a loose end (witness or dropped evidence) remains, or a media skeptic questions the official narrative.
+ MISS: The deception backfires instantly, exposing your militia as the true perpetrators.
+
+6) The Silent Network (Exploration)
+When you call on hidden sleeper cells for emergency resupply, supplies arrive within hours. If Morale is 3 or higher, they come with no strings attached. If Morale is 2, the contact demands an immediate dangerous favour. If Morale is 1, federal agents trace the shipment halfway to your location.
+

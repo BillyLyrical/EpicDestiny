@@ -1,0 +1,49 @@
+[I] Bumbler | Heart: 2
+Signature: Looks(Unassuming) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Bumbler succeeds through spectacular failure. Their clumsiness, awkwardness, and constant mistakes confound expectations and create openings no one else could find. They want to be competent and respected but are perpetually undermined by their own fumbling nature - yet somehow it always works out in the end, usually in ways that embarrass them even as they save the day.
+
+Cantrips:
+- Stumble into a hidden compartment or secret passage
+- Drop something heavy; it breaks open a locked container
+- Say the wrong word and accidentally trigger a magical effect
+- Trip over nothing and land exactly where you need to be
+- Fumble with a device until it works (or stops working) as needed
+- Accidentally insult someone into revealing information
+
+1) Oops, There I Go Again (Thematic +CHA)
+When you fail at something important in front of others, roll+CHA.
+ WIN: Your failure creates an unexpected advantage - a distraction, useful discovery, or confusion for enemies. The GM tells you what happens.
+ HIT: You gain a Clue about how to turn this mess around, but someone notices your incompetence and remembers it.
+ MISS: Your failure draws the attention of someone dangerous who now wants to deal with you personally.
+
+2) Lucky Break (Risk +DEX)
+When you defy danger through sheer luck rather than skill or preparation, roll+DEX.
+ WIN: You succeed and something good happens too - a shortcut appears, harm is avoided entirely, or you stumble onto something valuable.
+ HIT: You succeed but use up something important or owe someone a favour.
+ MISS: Something goes wrong in an embarrassing way; take Harm 1 and the GM tells you how.
+
+3) Clumsy Charm (Social +CHA)
+When you try to persuade someone by being awkward, honest, or endearing rather than polished, roll+CHA.
+ WIN: They agree to your request and offer help or advice unprompted.
+ HIT: They agree but want something concrete in return first - a favour, evidence, or a condition.
+ MISS: You say the wrong thing at the wrong time; they become suspicious or openly hostile.
+
+4) Butterfingers (Combat +INT)
+When you use an item, tool, or weapon not suited to your skills or training, roll+INT.
+ WIN: You manage it effectively and surprise or impress someone with your unorthodox approach.
+ HIT: It works but you damage or lose the item in the process.
+ MISS: You hurt yourself with it; take Harm 1 and drop whatever you were holding.
+
+5) Unlikely Hero (Social +WIS)
+When you aid or interfere with someone more skilled or experienced than you, roll+WIS.
+ WIN: Your intervention gives them a clear advantage they would not have gotten otherwise.
+ HIT: They benefit but your involvement exposes you to danger or trouble.
+ MISS: You make things worse for them; they blame you and may act against you.
+
+6) That's My Secret (Thematic +CON)
+When you reveal a hidden talent, knowledge, or connection at an inopportune moment, roll+CON.
+ WIN: It proves crucial to the situation and earns genuine respect from those present.
+ HIT: It works but reveals something embarrassing or incriminating about you too.
+ MISS: The timing is so bad it backfires; someone exploits what you revealed against you.
+

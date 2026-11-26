@@ -1,0 +1,41 @@
+[II] Magic User | Heart: 1
+Caster: Level II: Arcane (Evocation, Illusion)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Magic User treats reality as a puzzle to be solved through arcane experimentation. They approach problems not with brute force or social grace but by probing the hidden forces that underlie everything, casting spells with dramatic flair while keeping meticulous notes on what works and what spectacularly backfires. Their grand ambition to command cosmic power constantly collides with the petty reality of misfired bolts, accidental self-hypnosis, and fires that burn their own eyebrows off first.
+
+Cantrips: Light or snuff a flame at will; warm or chill an object slightly; produce a small sound like a knock or whisper; make your voice echo or seem distant; alter the colour of a small object briefly; create a puff of smoke or spark.
+
+1) Bolt of Force (COMBAT +INT)
+When you hurl a bolt of pure magical energy at a target, roll+INT.
+ WIN: You deal Harm 2 to the target and choose one: they are stunned for a moment, knocked back several feet, or drop what they hold.
+ HIT: You deal Harm 1 to the target, but the bolt splashes - everyone within arm's reach takes Harm 1 too.
+ MISS: The bolt veers wildly off course, striking something unintended nearby; deal Harm 1 to that target and create alarm from the unexpected hit.
+
+2) Read the Weave (EXPLORATION +WIS)
+When you attune yourself to detect magical forces around you, roll+WIS.
+ WIN: You perceive all active magic within sight or hearing and may ask the GM one question about its source, nature, or purpose - they answer honestly.
+ HIT: You sense some nearby magic and may ask one question, but the answer comes as a riddle, half-truth, or confusing impression.
+ MISS: Your senses are flooded with false signals; you perceive powerful magic where none exists or miss something obvious right in front of you.
+
+3) Suggestion Woven In (SOCIAL +CHA)
+When you cast a spell to make someone friendly and compliant toward you, roll+CHA.
+ WIN: They become genuinely fond of you and will do anything reasonable for you; you may also make one specific demand they comply with.
+ HIT: They are favourably disposed and will help with something reasonable; you may make one request they seriously consider.
+ MISS: The spell backfires - they become suspicious or hostile toward you, and someone nearby notices your attempt at manipulation.
+
+4) Lull of Oblivion (RISK +INT)
+When you cast a sleep spell over an area, roll+INT.
+ WIN: Up to four creatures in the area fall into deep slumber for an hour or until disturbed; you choose which ones if fewer than four are present.
+ HIT: Up to two creatures fall asleep for a minute or until disturbed, but one other creature nearby (possibly yourself) also dozes off briefly.
+ MISS: The spell affects nothing as intended; instead everyone in the area including you is jolted wide awake and alert, any hidden sleepers revealed.
+
+5) Veil of Unseeing (STEALTH)
+When you want to slip out of sight, you can become invisible for up to one minute or until you attack or cast another spell. While invisible you move silently and may take one action unseen before the effect ends. If discovered while invisible, the observer gets a free roll against you.
+
+6) Cone of Ruin (COMBAT +WIS)
+When you unleash a blast of magical fire in an area, roll+WIS.
+ WIN: Everything in the area takes Harm 3; choose one: the flames spread to adjacent areas, burn for several minutes, or ignite flammable objects.
+ HIT: Everything in the area takes Harm 2, but the heat and smoke affect you too - take Harm 1 and your eyes water painfully.
+ MISS: The blast erupts erratically; deal no damage as intended, but start a fire somewhere unexpected that grows quickly unless tended to.
+

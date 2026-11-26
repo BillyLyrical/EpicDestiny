@@ -1,0 +1,42 @@
+[II] Crowds / The Faculty | Heart: 2 | Size: 3 | Morale: 2
+Population: ~90 tenured staff, archivists and overworked graduate students spread across offices, labs and stacks
+Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Improvised) Armour(Standard) Mobility(Foot) Kit(Scholarly)
+
+The Faculty is an ancient ivory tower department of tenured time-servers, unhinged researchers and cynical heads who wage petty wars over budgets while grinding grad students to bone. The Department Chair craves monopoly on truth and feudal control of grants, the Mad Tenured Fellow wants dangerous breakthroughs at any cost, and the Head Archivist hoards secrets for leverage. Internal fault line runs between tenured arrogance and expendable rank-and-file with grads resenting the squeeze and faculty splitting over credit. Bodies are spread across heavy oak doors, dust-caked stacks and coffee-stained offices so the Crowd cannot be everywhere at once and noise of printers and debate leaks through corridors.
+
+1) Publish or Perish (Social CHA)
+When you launch a vicious peer review campaign against a rival scholar with witnesses present roll+CHA.
+ WIN: Rival's standing is ruined and their funding is cut. You gain a Clue about their private correspondence.
+ HIT: Reputation damaged but choose one: Size steps down by 1 as grads are drafted for rebuttal, Morale steps down by 1 as faculty split in lounge, or rival releases scathing counter critique forcing you to retreat.
+ MISS: Panel finds your own plagiarism. Take Harm 2 and Morale steps down by 1.
+
+2) Voluntary Overtime (Risk CON)
+When you drive desperate graduate students to exhaustion to finish a critical project roll+CON.
+ WIN: Project completes in record time without pay. You gain a Clue about the department's hidden debts.
+ HIT: Work gets done but choose one: Size steps down by 1 as a student collapses, lab gear is ruined and cannot be used, or Morale steps down by 1 handling threats of a student strike.
+ MISS: Students stage wildcat strike locking the department. Size steps down by 1 and Morale steps down by 1.
+
+3) Restricted Archives Access (Exploration INT)
+When you dig through ancient vaults or redacted histories for a solution roll+INT.
+ WIN: You uncover the obscure breakthrough required. Gain a Clue that can be used to blackmail a rival.
+ HIT: You find the answer but choose one: Size steps down by 1 as members become trapped in dusty stacks, a dangerous institutional secret is unleashed causing Harm 1 to those present, or a manuscript is ruined and lost forever.
+ MISS: You disturb something best left forgotten. Take Harm 2 from fallout and Morale steps down by 1.
+
+4) Academic Filibuster (Narrative WIS)
+When you stall an administrative board or committee vote with endless procedural debate roll+WIS.
+ WIN: Opposition gives up from exhaustion and the proposal is buried indefinitely in committee.
+ HIT: You delay the vote but choose one: a powerful donor is alienated and will not speak to you, Morale steps down by 1 keeping tired faculty seated, or Size steps down by 1 as members are pulled away for other duties.
+ MISS: Board chair calls emergency vote while you are distracted. Morale steps down by 1 and the hostile motion passes unanimously.
+
+5) Alumni Shake Down (Performance CHA)
+When you flatter wealthy alumni at a gala or dinner to secure emergency backing roll+CHA.
+ WIN: Alumnus writes a large cheque. You gain a Clue about their family scandal.
+ HIT: They agree to fund you but choose one: they demand an honorary doctorate for their dim child, Morale steps down by 1 enduring tedious speeches, or Size steps down by 1 catering the lavish event.
+ MISS: Alumnus realises mismanagement and pulls pledges. Morale steps down by 1 and you take Harm 1 from public humiliation.
+
+6) Tenured Immunity (Social CON)
+When civil authorities or regents try to fire or discipline a tenured member in public roll+CON.
+ WIN: Ancient charters make the member untouchable. Morale steps up by 1.
+ HIT: You shield the professor but choose one: public backlash creates a media scandal giving you a Clue, Size steps down by 1 using grad students as human shields, or Morale steps down by 1 as junior staff resent the protection.
+ MISS: Board revokes department charter. Size steps down by 1 and Morale steps down by 1.
+

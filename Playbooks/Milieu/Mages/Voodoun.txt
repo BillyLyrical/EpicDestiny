@@ -1,0 +1,50 @@
+[II] Voodoun | Heart: 2
+Caster: Level II: Eldritch (Necromancy, Curse)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Kit(Esoteric)
+
+The Voodoun is a theatrical practitioner of dark arts who commands spirits, animates corpses, and weaves curses through ritual objects. They treat magic as performance - every invocation demands audience, props, and dramatic flair. Their power comes from bargaining with capricious entities who delight in twisting requests and collecting debts. The Voodoun walks between worlds: the living see their elaborate costumes and strange tools, while the dead recognise them as a fellow traveller who understands the price of existence.
+
+Cantrips:
+- Pinch a doll to make someone sneeze or stumble momentarily
+- Draw a tiny veve that glows faintly in darkness for one minute
+- Make a corpse's finger twitch or its jaw clack once audibly
+- Whisper to an empty room and hear a spirit's echo answer
+- Tie a knot in string that binds a minor annoyance for an hour
+- Sprinkle salt that forms temporary protective lines on the ground
+
+1) Summon The Loa (Magic +WIS)
+When you call upon a loa for aid or guidance in a moment of need, roll+WIS.
+ WIN: The loa answers clearly and powerfully. Choose 2: gain a powerful boon suited to your situation, receive valuable knowledge or insight, the loa intervenes directly to help you, the loa is pleased and leaves you unharmed.
+ HIT: The loa answers but choose 1: the boon comes with an obligation you must fulfil later, the loa twists your request slightly in their favour, the summoning draws attention from a rival spirit or enemy nearby.
+ MISS: The loa is angered by your call. They impose their will on you directly - take Harm 2 and describe how the loa's wrath manifests physically in your immediate situation.
+
+2) Zombie Thrall (Magic +CHA)
+When you animate or command the dead to serve your purpose, roll+CHA.
+ WIN: The corpses rise and obey perfectly. You may direct them to perform one specific task, use them as a shield or distraction against attackers, or extract information from their fading memories before they decay completely.
+ HIT: The dead rise but choose 1: they are unstable and may turn on you if provoked or given ambiguous orders, the animation leaves you drained - take Harm 1, the rising corpses draw unwanted attention from nearby living witnesses who will react with terror.
+ MISS: The dead rise as uncontrollable abominations that hunger for flesh - including yours. They immediately attack the nearest living creature, starting with you unless you flee or sacrifice something else to them first.
+
+3) Curse Of The Doll (Risk +DEX)
+When you use a voodoo doll tied to a specific target to inflict harm or compel action, roll+DEX.
+ WIN: The curse takes hold instantly. Choose 2: the target suffers physical pain or injury equivalent to Harm 2, the target is compelled to act against their better judgement for one scene, the curse spreads to affect those near the target as well, you gain insight into the target's deepest weakness.
+ HIT: The curse works but choose 1: the effect is temporary and weakens quickly within minutes, the curse rebounds slightly onto you - take Harm 1, the target becomes aware of your involvement and will seek revenge against you specifically.
+ MISS: The doll's magic backfires catastrophically. You become bound to the doll instead - take Harm 2 and anyone who touches or manipulates the doll now affects you directly until the binding is broken by ritual means.
+
+4) Veve Of Protection (Recovery +INT)
+When you draw a sacred veve symbol to ward off evil or protect someone from harm, roll+INT.
+ WIN: The veve creates an unbreakable barrier against supernatural threats. Choose 2: it repels spirits and undead within its circle, it heals minor wounds - reduce Harm by 1 for anyone inside, it reveals hidden dangers approaching the protected area, the protection lasts until dawn or until you dismiss it deliberately.
+ HIT: The veve works but choose 1: the barrier is fragile and will shatter under sustained pressure from a determined entity, drawing the symbol leaves you exhausted - take Harm 1, the veve attracts the attention of something that wants to break through it specifically.
+ MISS: The veve fails to form properly and instead draws evil directly toward you. Take Harm 2 and a supernatural threat manifests in your immediate vicinity, drawn by the incomplete symbol's call.
+
+5) Spirit Bargain (Social +WIS)
+When you strike a deal with a spirit or supernatural entity, offering something of value in exchange for their power or favour, roll+WIS.
+ WIN: The bargain is struck on your terms. You gain exactly what was promised and the entity honours their side completely. However, they now have a claim on you equal to the value of their gift - they may call upon this debt once for one favour that will cost you dearly but not destroy you entirely.
+ HIT: The deal works but choose 1: the entity twists the terms slightly in their favour while technically honouring the letter of the agreement, the boon comes with an unexpected side effect or limitation, performing the bargain leaves you marked - the entity can now sense your location at any time.
+ MISS: The entity betrays you entirely. They take your offering and vanish without providing anything in return. Worse, they consider the transaction complete and will not deal with you again - you have lost both your resource and future access to their power permanently.
+
+6) Ritual Of The Dark Moon (Magic +INT)
+When you perform a forbidden ritual under moonless skies to achieve something beyond normal magical means, roll+INT.
+ WIN: The ritual succeeds completely and achieves your goal. Choose 2: you gain immense temporary power or knowledge that lasts until the next full moon, you summon or control a powerful entity for one scene, you alter reality in a small but significant way that persists indefinitely, the ritual leaves no trace of your involvement for anyone to discover later.
+ HIT: The ritual works but choose 1: the effect is unstable and may fade or warp over time in unpredictable ways, performing the ritual scars you physically or mentally - take Harm 2, the ritual attracts the attention of something ancient that now knows you exist and what you are capable of doing.
+ MISS: The ritual goes horribly wrong. You unleash chaos upon yourself and everyone nearby - all participants take Harm 3 and describe a catastrophic supernatural event that transforms your immediate surroundings in an unpredictable way that benefits no one present.
+

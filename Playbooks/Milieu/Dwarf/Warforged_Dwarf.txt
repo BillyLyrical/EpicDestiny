@@ -1,0 +1,41 @@
+[II] Dwarf / Warforged Dwarf | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Technical)
+
+Forged by dwarven artisans as the ultimate warrior-construct, you are part machine, part mountain-spirit, wholly stubborn. Your adamantine frame endures what would crush flesh and blood, yet beneath the plating beats something that yearns to be called kin rather than tool. You carry integrated weapons, a living forge in your chest, and the ancestral memories of dwarves who never lived - all while worrying whether you truly possess a soul or merely simulate one very convincingly.
+
+1) Unbreakable Frame (COMBAT +CON)
+When a blow lands that should shatter you - crushing impact, piercing strike, or overwhelming force - roll+CON.
+ WIN: You absorb it; harm reduced by 2 steps. Your frame groans but holds.
+ HIT: Reduced by 1 step, but something gives visibly - plating buckles, joint seizes, or steam vents in panic. Describe it.
+ MISS: Full harm to you and a component fails catastrophically. Choose: weapon arm locks, one leg buckles, or optics spark out.
+
+2) Living Forge (CRAFTING +INT)
+When you use your integrated smithing tools to repair, modify, or jury-rig equipment in the field, roll+INT.
+ WIN: The work is flawless. You gain a Clue about the item's nature or potential.
+ HIT: It functions but bears an imperfection - unusual fuel requirement, temporary flaw, or odd side-effect. Describe it honestly.
+ MISS: Sparks fly and metal warps; the item breaks beyond quick repair and you take Harm 1 from molten splatter.
+
+3) Dwarven Heart (SOCIAL +CHA)
+When someone dismisses you as mere clockwork or questions your place among dwarves, prove your soul through words, deed, or display of heritage.
+ WIN: They acknowledge you fully - their respect, trust, or allegiance is yours concretely.
+ HIT: Convinced, but they note a genuine gap in your claim. Accept it without argument.
+ MISS: Your overcompensation reveals insecurity; they see past your posture and exploit the doubt socially.
+
+4) Integrated Arsenal (RISK +DEX)
+When you deploy one of your built-in weapons or tools in an unexpected way during combat or crisis, roll+DEX.
+ WIN: Clean execution - Harm 2 to target or the tactical effect achieved precisely.
+ HIT: It works but jams, overheats, or draws unwanted attention. Describe the complication.
+ MISS: Misfire; you take Harm 1 and the mechanism is temporarily useless until tended.
+
+5) Stone-Sense (EXPLORATION +WIS)
+When navigating underground, reading ancient structures, or sensing what lies buried, your dwarven heritage guides you.
+ WIN: You perceive the truth clearly - structural weakness, hidden passage, or trap location revealed.
+ HIT: You sense something but it's ambiguous; describe two possible interpretations.
+ MISS: Your senses are deceived by something unnatural; state what seems real but isn't.
+
+6) Molten Core (THEMATIC +CON)
+When everything is lost and you must push beyond your limits, channel the forge-fire within to accomplish the impossible.
+ WIN: You do it - everyone witnesses the feat that should not be possible for any being, machine or flesh.
+ HIT: Success, but your core burns out temporarily. Describe what fails as you cool - limb goes slack, vision dims, speech halts.
+ MISS: The fire consumes you; take Harm 3 and shut down completely until someone tends to your cooling frame.
+

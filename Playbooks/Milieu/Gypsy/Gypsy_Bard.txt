@@ -1,0 +1,41 @@
+[II] Gypsy / Gypsy Bard | Heart: 2
+Signature: Looks(Exotic) Background(Outsider) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A wandering maestro of forgotten spells and loaded dice, whose lute plays the Song of Stolen Luck and whose stories rewrite fate. You know every old-world bardic trick - and a few that were banned for good reason. Your art bends reality through performance, but every triumph is a debt; the house always wins eventually, and Death has become your most devoted fan.
+
+1) The Devil's Ditty (Performance +CHA)
+When you perform a forbidden bardic charm through song or story, roll+CHA.
+ WIN: Your magic takes hold perfectly; the target does as charmed or suggested without suspicion.
+ HIT: It works, but you pay its true cost: lose a cherished memory, your voice for a day, or age visibly by a year.
+ MISS: The charm rebounds on you or summons something from the shadows that now watches and waits.
+
+2) Loaded Dice, Cursed Luck (Risk +INT)
+When you gamble with marked dice, loaded cards, or tarot spreads rigged in your favour, roll+INT.
+ WIN: You win exactly what you need - coin, a secret, or a binding favour from the house.
+ HIT: You win, but the dice demand a rematch at higher stakes before the night ends.
+ MISS: You lose, and the house takes not just your stake but something personal they've noticed about you.
+
+3) The Ballad of Stolen Spells (Magic +WIS)
+When you hear a wizard or sorcerer cast a spell and try to steal its memory through song, roll+WIS.
+ WIN: You learn the spell once; the caster forgets it forever, scratching their head in confusion.
+ HIT: You steal it, but the spell is flawed - random target, delayed effect, or sentient backlash against you.
+ MISS: The caster's magic knows your name now; next time they cast, it seeks you out specifically.
+
+4) The Midnight Revue (Performance +CON)
+When you perform for an otherworldly audience of spirits, fae, or entities beyond the veil, roll+CON.
+ WIN: They pay in enchanted gifts: a singing dagger, cloak of twilight, or bottle of screaming wine.
+ HIT: They pay, but expect an encore in their realm someday - a debt written in starlight.
+ MISS: Refusing to finish earns you a critic; something will attend your next performance and judge harshly.
+
+5) The Ace of Swords (Social +CHA)
+When you bluff your way out of a duel or confrontation with words, wit, or theatrical gesture, roll+CHA.
+ WIN: They believe you completely; you walk away unscathed while they question their own courage.
+ HIT: They hesitate long enough for you to escape, but vow to hunt you for satisfaction later.
+ MISS: Your bluff is seen through; your opponent gains the upper hand and inflicts Harm 1 on you.
+
+6) The Final Encore (Risk +DEX)
+When you cheat death with a last-minute performance, song, or desperate theatrical flourish, roll+DEX.
+ WIN: Death applauds and spares you for now, marking you as an interesting act to watch again.
+ HIT: Death allows it but claims the life of someone nearby instead - choose who pays your debt.
+ MISS: Death sends a reaper to front-row your next show; something will be waiting when you perform again.
+

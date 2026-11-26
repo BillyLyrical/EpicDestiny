@@ -1,0 +1,44 @@
+[I] OG Tibetan Demonologist | Heart: 2
+Caster: Level I: Eldritch (Pact, Curse)
+Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The OG Tibetan Demonologist is a ritual specialist trained in the ancient arts of confronting, binding, and banishing malevolent spirits. Through mandalas, sacred chants, true names, and offerings, they wage war against unseen forces that prey on the living. But every engagement with the spirit world costs something - bound demons demand service, hungry ghosts require feeding, and the line between exorcist and possessed grows thinner with each rite performed. The demonologist must balance growing power against creeping corruption, knowing that the entities they command may one day turn their attention to him.
+
+Cantrips:
+- Protection Amulet: Craft a simple amulet that wards off minor spirits for a short time.
+- Demon Trap: Set a basic trap using sacred symbols to snare small supernatural creatures.
+- Sacred Dagger: Imbue a blade with power to harm incorporeal entities.
+- Ritual Circle: Draw a circle that contains or repels spirits within its boundary.
+- Healing Chant: Mend minor wounds or ailments through focused spiritual song.
+- Sacred Incense: Burn incense that purifies an area and drives away evil presences.
+
+1) The Mandala's Protection (Magic +WIS)
+When you create a sacred mandala to ward off evil spirits, roll+WIS.
+ WIN: The mandala holds firm; spirits within range are kept at bay and cannot enter the protected area.
+ HIT: The mandala works but is fragile - it will break if disturbed or after one spirit successfully presses against it.
+ MISS: The mandala binds something to the area instead of keeping things out - a minor spirit now lingers there, watching you.
+
+2) Speak the True Name (Social +INT)
+When you discover and use a demon's true name to control or banish it, roll+INT. On a success, choose one:
+ WIN: Banish the demon entirely from this location; compel it to answer one question truthfully; bind it temporarily as your servant for the duration of the scene.
+ HIT: Your chosen effect works, but the demon knows you now and will remember - or it retaliates with a minor curse that will manifest later.
+ MISS: The name was wrong or incomplete - the demon laughs and inflicts Harm 1 on you with its mockery, or reveals a secret about you to nearby listeners.
+
+3) The Exorcism Rite (Risk +CON)
+When you perform an exorcism to drive out a possessing spirit, roll+CON.
+ WIN: The spirit is banished without issue; the possessed person is free and unharmed.
+ HIT: The spirit leaves but takes something with it - a memory, a skill, or a piece of personal history from the possessed person.
+ MISS: You take the possession temporarily as you try to expel it elsewhere; at the end of the scene, roll+CON again or suffer Harm 2 and be forced to obey one command from the spirit before regaining control.
+
+4) Spirit Sight (Exploration)
+You can see and hear spirits in your vicinity, including what they want and fear. Spirits can also perceive your intentions clearly - you cannot hide your purpose from them, even if others are fooled. When you first encounter a spirit this way, the GM tells you one thing it desires and one thing that would harm or repel it.
+
+5) Bind a Protector Spirit (Magic +CHA)
+When you summon and bind a demon to serve as your protector or scout, roll+CHA.
+ WIN: The demon serves loyally for the duration of the scene, doing exactly what you command.
+ HIT: The demon serves but has its own agenda - it will interpret your commands in ways that benefit itself, or demand an offering before acting.
+ MISS: You bind something more powerful than expected; it now expects you to serve it and will inflict Harm 1 on you for each command you fail to obey.
+
+6) The Sacred Chant (Recovery +INT)
+When you need spiritual clarity after dealing with entities beyond the natural world, perform a sacred chant. Choose one: heal Harm 1 to yourself or an ally within sight; OR gain a Clue about the spiritual situation at hand. If you choose the Clue, nearby spirits take notice of your chanting and may approach or interfere.
+

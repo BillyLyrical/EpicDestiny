@@ -1,0 +1,86 @@
+# The Slavic Grimoire
+
+This grimoire collects the old Slavic arts passed down through generations of village wise-women, wandering sorcerers, and heroic bogatyrs. Its magic draws power from household spirits like the Domovoy who guard the hearth, from sacred springs and living water, from the fearsome Baba Yaga and her mortar-flight, and from ancient bargains struck with entities such as Father Frost and the immortal Koschei. Spells here require proper offerings - bread and salt for the house-spirits, milk before dawn, warm wool for Morozko - and demand careful etiquette; offend the powers invoked and they turn their attention against you. The book bridges domestic protection and epic adventure, teaching both the humble zagovory incantations that heal wounds and the mighty commands that summon dragon-fire or bend reality itself to your plea.
+
+Cantrips:
+- Snap your fingers and a candle flame springs into being.
+- Speak softly and stale bread becomes fresh once more.
+- Wave your hand and a cooling breeze stirs the air.
+- Whisper a name and lost items drift to your attention.
+- Touch torn cloth and the fibers knit themselves together.
+- Rub your palms and warmth spreads through your cold hands.
+
+Spells:
+
+1) Salt and Bread of the Domovoy (I, Blessing/Social, WIS)
+When you leave fresh rye bread and a pinch of salt behind the stove to honour the house-spirit:
+ WIN: The Domovoy grants its protection to the dwelling. Choose one: allies resting inside clear 1 extra harm, hidden traps or intruders in the house are immediately revealed, or subtle hearth-fires keep everyone warm against any cold.
+ HIT: The spirit accepts the gift, but choose 1: it demands a cup of sweet milk before dawn, it plays minor harmless pranks on your companions, or the ward breaks if anyone curses loudly inside the house.
+ MISS: You offend the hearth-spirit with poor etiquette. Tools break, fires go out, and no one can rest inside the building. Mark XP.
+
+2) Whisper of the Living Water (I, Restoration/Recovery, CON)
+When you sprinkle drops of sacred spring water over a fresh wound while reciting a protective zagovory incantation:
+ WIN: The target's flesh knits together, clearing 1 harm and removing any bleeding or minor physical affliction.
+ HIT: The water heals the wound, but choose 1: the process is excruciatingly painful (-1 forward to focus), the water leaves a prominent silvery scar, or it drains your own stamina (-1 forward to endurance).
+ MISS: The water turns stagnant upon contact, causing the wound to inflame and inflicting 1 harm. Mark XP.
+
+3) Feather of the Zhar-Ptitsa (I, Glamour/Exploration, INT)
+When you unveil a glowing feather of the Firebird to illuminate the absolute dark:
+ WIN: The feather sheds brilliant golden light that pierces all natural and magical darkness across a large area, revealing hidden objects and scaring off mundane predators.
+ HIT: The feather shines bright, but choose 1: the radiant light makes stealth completely impossible for your party, it grows hot enough to scorch your gloves, or it dims to a faint glow after a few minutes.
+ MISS: The feather flares blindingly before turning to useless ash, leaving your party dazzled and vulnerable in the dark. Mark XP.
+
+4) Shroud of the Dead Water (I, Necromancy/Combat, INT)
+When you splash a vial of dead water onto a slain body or broken automaton:
+ WIN: The target's structure or flesh fuses back together into an unyielding, unbroken state, preserving it completely or halting decay and blood loss.
+ HIT: The dead water seals the target, but choose 1: the target remains cold and numb (-1 forward to dexterity moves), it requires living water to fully reanimate, or the vial shatters, wasting the leftover liquid.
+ MISS: The dead water corrodes the target further, turning flesh or material to brittle bone and rust. Mark XP.
+
+5) Mortar Flight of Baba Yaga (I, Spatial/Exploration, DEX)
+When you step into a wooden mortar, grasp a pestle, and sweep away your tracks with a silver broom:
+ WIN: You fly rapidly above treetops and obstacles for the scene, leaving no physical tracks, footprints, or scent behind on the ground.
+ HIT: You take flight, but choose 1: steering the mortar is wild and unwieldy (-1 forward to precise aerial maneuvers), the broom leaves a faint trail of sparks behind, or landing leaves you thoroughly shaken.
+ MISS: The mortar tips mid-flight, tumbling you to the earth for 1 harm and stranding you in hostile terrain. Mark XP.
+
+6) Iron Girdle of the Bogatyr (I, Abjuration/Defense, STR)
+When you clasp a forged iron belt around your waist and invoke the heroic strength of ancient champions:
+ WIN: You gain +1 ongoing to physical feats, ignore the first point of harm from any attack, and cannot be knocked down or moved against your will for the scene.
+ HIT: The girdle grants you hero's strength, but choose 1: the iron grows incredibly heavy (-1 forward to stealth and agility), the spell ends immediately if you retreat from battle, or your armour suffers permanent wear from the strain.
+ MISS: The iron belt constricts tightly around your ribs, dealing 1 harm and winded exhaustion. Mark XP.
+
+7) Apple on the Silver Platter (II, Divination/Exploration, WIS)
+When you roll a golden apple around the rim of a silver dish to peer across vast distances:
+ WIN: The platter displays clear, real-time visual imagery of any distant person, location, or landmark within your province that you name. Ask the GM two questions about what you see; they will answer truthfully.
+ HIT: The vision appears, but choose 1: the image is misty and lacks audio details, a powerful entity at the location senses your scrying, or the apple stops rolling after answering a single question.
+ MISS: The platter shows a terrifying, twisted illusion designed to mislead your party, giving you false confidence. Mark XP.
+
+8) Scales of the Zmey (II, Evocation/Combat, STR)
+When you breathe deeply and spit a torrent of triple-headed dragon-fire across the battlefield:
+ WIN: A wall of green dragon-flame engulfs your foes, dealing 2 harm in a wide area, melting metal shields, and setting fortified structures ablaze.
+ HIT: The dragon-fire strikes, but choose 1: your throat is scorched raw (you cannot speak or cast vocal spells for the rest of the day), the flames spread unchecked toward your allies, or your own armour takes 1 harm from heat.
+ MISS: The fire chokes in your throat, dealing 2 harm to you internally as smoke pours from your nose. Mark XP.
+
+9) Lullaby of the Bayun (II, Charm/Social, CHA)
+When you sing a soft, hypnotic ballad echoing the legendary Cat Bayun sitting upon his iron pole:
+ WIN: All living creatures listening to the song fall into a deep, magical slumber from which they cannot easily be awoken for the rest of the scene.
+ HIT: The sleep takes hold, but choose 1: your own companions fight off drowsiness (-1 forward to alertness), the targets wake up instantly if they take harm, or one sharp-witted target resists the song.
+ MISS: The song turns predatory. The Cat Bayun's malevolent spirit takes over your voice, inflicting 2 harm on your own mind as you collapse. Mark XP.
+
+10) Wrath of Morozko (II, Weather/Narrative, INT)
+When you wrap yourself in heavy furs, strike your staff three times, and ask 'Are you warm, fair maiden?':
+ WIN: Instant, lethal sub-zero temperatures sweep across the battlefield. Enemy siege engines crack into splinters, opposing troops freeze in their tracks, and rivers near the engagement turn to solid ice for crossing.
+ HIT: The deep frost descends, but choose 1: your party's own horses and supplies suffer from the extreme cold, the frost lasts far longer than intended, or Father Frost demands an immediate tribute of warm wool and gold.
+ MISS: Father Frost deems your spirit cold and unworthy, encasing you in a block of magical ice for 3 harm. Mark XP.
+
+11) Needle of Koschei (III, Curse/Narrative, WIS)
+When you hide your vital spirit inside a needle, inside an egg, inside a duck, inside a hare, inside an iron chest buried deep beneath your stronghold:
+ WIN: Your Domain becomes completely immune to destruction or conquest for the rest of the chapter. Any blow that would shatter your walls or slay your liege leaves them at 1 harm instead.
+ HIT: The spirit is bound and protected, but choose 1: if anyone finds the hidden chest they gain total command over your Domain's actions, you feel no pleasure or comfort while severed from your spirit, or your physical body turns pale and corpselike (-2 to Social moves).
+ MISS: The needle breaks during the ritual. Your stronghold takes 3 harm directly and suffers a permanent structural weakness. Mark XP.
+
+12) Command of the Pike's Will (III, Spatial/Narrative, CHA)
+When you utter the ancient magic words 'By the Pike's decree, according to my plea!' over running water at the heart of your territory:
+ WIN: Reality itself bends to grant one massive physical transformation across your Domain - an entire fortress builds itself overnight, a barren valley becomes fertile farmland, or a great river changes course to protect your borders.
+ HIT: The wish comes true, but choose 1: the Pike demands a major quest fulfilled in return, the magic manifests in a chaotic, absurdly literal fashion, or the effect fades permanently at the next full moon.
+ MISS: The magic pike snaps its jaws shut on your hand, consuming your magic and leaving your Domain cursed with catastrophic luck for the season. Mark XP.
+

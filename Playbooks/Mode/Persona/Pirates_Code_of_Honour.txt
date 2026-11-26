@@ -1,0 +1,38 @@
+[II] Persona / Pirates Code of Honour | Heart: 3
+Signature: Looks(Striking) Background(Underworld) Drive(Justice) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Influence)
+
+The Corsair lives by the Pirate's Code, a sacred set of unwritten rules that bind crew and captain alike in mutual loyalty and shared risk. They are equal parts swashbuckling fighter, charismatic leader, and ruthless judge, balancing grand airs with the gritty reality of life on the high seas. Their honour is their currency, and they will parley, plunder, or keelhaul to uphold it.
+
+1) Flourish of Steel (Combat +DEX)
+When you perform a daring or flamboyant act in combat to gain an edge, roll+DEX.
+ WIN: You deal Harm 2 and your opponent is left exposed or disarmed.
+ HIT: You deal Harm 1, but your flourish draws unwanted attention from a third party or leaves you open to a counter-attack (take Harm 1).
+ MISS: Your flourish backfires spectacularly; you take Harm 2 and drop your weapon or stumble into a worse position.
+
+2) Rule by the Code (Social +CHA)
+When you invoke the Pirate's Code to settle a dispute among crew, rivals, or in a port town court, roll+CHA.
+ WIN: Your ruling is accepted as final; order is restored and all parties must abide by it.
+ HIT: They accept your ruling for now, but one party secretly plots revenge or demands a concession (choose: they take an extra share of loot, or they insult you publicly).
+ MISS: Your interpretation is mocked or rejected; the dispute escalates into violence or open mutiny against you.
+
+3) Sentence of the Code (Risk +STR)
+When you force an enemy or traitor to face a deadly challenge as punishment for breaking the Code, roll+STR.
+ WIN: The challenge is decisive; your target falls, and all witnesses are convinced of your justice.
+ HIT: Your target falls, but the method leaves the crew uneasy or fearful (they gain a Clue about your ruthlessness).
+ MISS: The challenge backfires; your target survives or turns it against you, gaining the upper hand in the moment.
+
+4) Feigned Surrender (Stealth +INT)
+When you surrender or feign surrender to an enemy to gain a tactical advantage, roll+INT.
+ WIN: Your ruse succeeds; you gain a significant opening (choose: disarm them, get close for a strike, or learn their plans).
+ HIT: Your ruse works partially, but at a cost (lose some gear/resources, or they capture one of your allies while you escape).
+ MISS: They see through the ruse immediately and take cruel advantage (you or an ally are captured/tortured; take Harm 1).
+
+5) Divide the Booty (Social +WIS)
+When you divide treasure, loot, or prizes among your crew or partners, roll+WIS.
+ WIN: The division is fair and boosts morale; everyone feels valued and loyal to you.
+ HIT: Mostly fair, but one person feels slighted (they demand a specific item or hold a grudge).
+ MISS: Infighting erupts over the spoils; someone steals from another or accuses you of skimming.
+
+6) Right of Salvage (Thematic)
+When you claim abandoned gear, wreckage, or unguarded supplies as salvage under the Code, no one bound by it can dispute your claim without breaking it themselves. You gain the items and a Clue about their previous owner's fate.
+

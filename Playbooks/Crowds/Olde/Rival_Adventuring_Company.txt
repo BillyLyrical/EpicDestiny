@@ -1,0 +1,43 @@
+[II] Crowds / Rival Adventuring Company | Heart: 2 | Size: 2 | Morale: 3
+Population: ~30 mercenaries, retainers, page-boys, and torchbearers in gleaming kit
+Caster: II: Arcane (Evocation)
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Martial) Armour(Superior) Mobility(Foot) Kit(Influence)
+
+A slick, fame-hungry company of professional adventurers who always seem to be hunting the same contracts as you. Led by The Smirking Captain, a charismatic showman whose ambition outpaces his caution, they maintain an image of cordial rivalry while sabotaging competitors at every turn. Their rank-and-file resent being used as props for the Captain's glory-seeking but stay loyal for the steady pay and guild protection. Your presence automatically draws competing crews within earshot; no contract is ever truly yours alone.
+
+1) Always One Step Ahead (Exploration +INT)
+When you arrive at a dungeon entrance or contract site just before a competing crew, roll+INT.
+ WIN: You have already cleared the first chamber, taken the best loot, or slain the target; step Morale up by 1 and gain a Clue about what lies deeper.
+ HIT: You secured something valuable but left behind a dangerous trap or awakened monster for those following you.
+ MISS: You bit off more than you could chew; a major threat corners you and you must ask your rivals for help, losing face publicly.
+
+2) Cordial Rivalry (Social +CHA)
+When you interact cordially or boastfully with a competing adventuring crew in public view, roll+CHA.
+ WIN: You charm or out-negotiate them; choose two: share useful but incomplete intel, force a split-job contract with the better half for yourselves, win a high-stakes competition.
+ HIT: You hold the upper hand but choose only one option from above.
+ MISS: Your arrogance turns the local crowd or guildmaster against you; step Morale down by 1 and face immediate social backlash.
+
+3) Dirty Tricks (Risk +DEX)
+When you actively sabotage a competing party's progress or reputation behind their back, roll+DEX.
+ WIN: Flawless sabotage; choose one without getting caught: frame them for a local crime, lift their map or quest key, report their infractions to the watch, trigger a monster encounter in their path.
+ HIT: The sabotage works but choose one: you leave behind a clue pointing back to your crew, spend a Clue to cover your tracks, or trigger a fight that puts both groups in danger.
+ MISS: You get caught red-handed; step Morale down by 1 and face immediate retaliation from the rival crew.
+
+4) In Over Our Heads (Recovery +WIS)
+When competing adventurers find your party pinned down or struggling in a dungeon, roll+WIS.
+ WIN: You pretend you had everything under control all along; gain no loss of face and step Morale up by 1 from the relief.
+ HIT: You accept their aid begrudgingly but choose one: owe them a serious favour, yield one item of dungeon loot, or step Morale down by 1 from bruised egos.
+ MISS: Total party wipe imminent unless they bail you out; step Size down by 1 and your reputation takes a devastating public hit.
+
+5) Taunting Superiority (Social +STR)
+When you flaunt your superior magic gear, guild connections, or combat trophies before rivals, roll+STR.
+ WIN: You utterly break their morale; targets must either ask for your guidance or step Morale down by 1 from frustration and poor decisions.
+ HIT: They hesitate but choose one: spend a Clue buying a round to keep the crowd on your side, or draw the ire of a local guildmaster who will scrutinize your next contract.
+ MISS: They call your bluff or prove you wrong in public; step Morale down by 1 and they gain a Clue about your tactics.
+
+6) The Signature Dick Move (Thematic +INT)
+When you pull off your crew's trademark underhanded maneuver to snatch victory at the last moment, roll+INT.
+ WIN: You secure the objective perfectly; the GM tells you which rival PC this pisses off most and what flaw exists in your plan that will surface later.
+ HIT: The stunt works but choose one: it damages your gear (step Size down by 1 temporarily) or guarantees this action will come back to bite your crew later as a new complication.
+ MISS: The stunt backfires spectacularly; step Morale down by 1 and hand the objective directly to your competitors.
+

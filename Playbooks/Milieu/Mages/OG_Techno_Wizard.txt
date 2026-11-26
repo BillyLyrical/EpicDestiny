@@ -1,0 +1,47 @@
+[II] OG Techno Wizard | Heart: 2
+Caster: Level II: Arcane (Transmutation, Runic)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+The OG Techno Wizard bridges the gap between arcane tradition and mechanical ingenuity, fusing spellcraft with circuitry to create devices that neither mages nor engineers could conceive alone. Brilliant but slightly unhinged, they carry tools everywhere, analyse every system obsessively, and believe that any problem can be solved with the right combination of rune and relay. Their creations work - usually - but the fusion of magic and technology is inherently unstable, and each innovation carries the seed of its own undoing in sentient malfunctions, reality glitches, and phantom signals from intelligences they never invited.
+
+Cantrips:
+- Spark a dead battery back to life with a pinch of mana
+- Make a device hum in tune with your mood
+- Cause lights to flicker in Morse code patterns
+- Temporarily make an object weightless via anti-grav rune
+- Project a holographic decoy from scrap metal and spell components
+- Make two incompatible devices briefly communicate
+
+1) Arcane Engineering (Crafting +INT)
+When you combine magic and technology to create a device or solve a problem, roll+INT.
+ WIN: The device works perfectly as designed.
+ HIT: It functions but has one quirk the GM chooses from: overheats after use, attracts attention, requires rare fuel, or occasionally misfires.
+ MISS: The fusion is unstable; the device malfunctions at the worst moment and you gain a Clue about what went wrong.
+
+2) Overclock the Mana Core (Risk +DEX)
+When you push a magical device or spell beyond its rated limits for greater effect, roll+DEX.
+ WIN: Extraordinary performance with no ill effects.
+ HIT: The enhanced effect is achieved but the device becomes unstable; next time it is used, treat all rolls as if one step worse.
+ MISS: Catastrophic overload dealing Harm 2 to you or a nearby target and destroying the device.
+
+3) Techno-Wizard's Insight (Exploration +WIS)
+When you analyse a magical or technological system to understand its workings, roll+WIS.
+ WIN: You gain clear insight and one Clue about its design, weaknesses, or purpose.
+ HIT: You learn something useful but also discover an unsettling detail that complicates your understanding.
+ MISS: Your analysis is wrong; you form a confident but incorrect conclusion that leads to trouble when acted upon.
+
+4) Gadgeteer's Gambit (Combat +INT)
+When you improvise a gadget or spell from available materials to deal with an unexpected situation, roll+INT.
+ WIN: The improvised creation works exactly as intended.
+ HIT: It functions but has unintended side effects affecting you, allies, or the environment.
+ MISS: The improvisation fails spectacularly, dealing Harm 1 to you and drawing everyone's attention.
+
+5) Echoing Blueprint (Thematic)
+When you complete a major magical-tech device, choose one: gain a Clue about its hidden potential beyond your design, or feel the echo as a fragment of yourself remains in the machine - take Harm 1 but the device gains an autonomous capability the GM describes.
+
+6) Phantom Signal (Narrative +WIS)
+When you receive or seek cryptic messages through your devices from distant or alien sources, roll+WIS.
+ WIN: You decode a clear message containing actionable information or one Clue.
+ HIT: The signal is received but ambiguous; it suggests something important without revealing what.
+ MISS: Wrong signal entirely - an entity notices you listening and takes interest in your location.
+

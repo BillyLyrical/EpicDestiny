@@ -1,0 +1,50 @@
+[II] Transmuter | Heart: 2
+Caster: Level II: Arcane (Transmutation)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Kit(Technical)
+
+A Transmuter sees all matter as clay waiting to be reshaped. Through study, catalysts, and force of will, they bend substance itself - turning lead into gold, flesh into scale, water into flame. Their magic is not borrowed from spirits or gods but drawn from the fundamental processes of change that underlie reality. Every transformation carries risk: matter resists being remade, and the transmuter's own body may be next to shift. They pursue perfect change through imperfect means, forever experimenting at the edge of catastrophe.
+
+Cantrips:
+- Turn water into wine or back again
+- Make a small object heavier or lighter
+- Change the colour of any surface
+- Create a puff of smoke or spark
+- Mend a broken item temporarily
+- Alter the taste of food or drink
+
+1) Polymorph Self (Magic +INT)
+When you use your magic to transform yourself into another creature form you have studied, roll+INT.
+ WIN: You take the creature's shape fully, retaining your mind. Choose two: use its abilities and senses; revert at will; blend in with others of its kind unnoticed.
+ HIT: You take the shape but choose one only. The GM describes one unsettling physical detail that betrays the transformation to close observers.
+ MISS: The form takes hold but fights back. You gain one ability but suffer Harm 1 and must roll+CON to revert, or remain changed until you rest.
+
+2) Transmutation Master (Crafting +INT)
+When you use your magic to change the properties of an object or substance, roll+INT.
+ WIN: Choose three: permanent; reversible by you; harmless side effects; useful or valuable result; affects larger area than expected.
+ HIT: Choose two only, and the GM describes one minor unintended consequence such as colour change, odd smell, or slight weight shift.
+ MISS: The change happens but wrong. You get one benefit but also suffer Harm 1 or a gear item is ruined by the alchemical backlash.
+
+3) Shapechanger's Study (Thematic +WIS)
+When you spend meaningful time observing and learning from a living creature, seeking to understand its essence, roll+WIS.
+ WIN: Add this form to your repertoire permanently. You may now polymorph into it. Ask the GM one question about how this creature perceives the world.
+ HIT: Add the form but you must keep a physical token such as a feather, scale, or hair from the creature to maintain the ability. Lose it and the form is lost.
+ MISS: The creature notices your scrutiny and reacts with hostility or fear. You learn nothing but create an enemy or alert others nearby.
+
+4) Alchemical Reaction (Combat +DEX)
+When you deal Harm to an enemy with a spell or heal an ally, choosing to trigger an alchemical reaction, roll+DEX.
+ WIN: Deal extra Harm 1 and inflict one effect: burned, frozen, or shocked; poisoned, diseased, or mutated; or exploded, imploded, or disintegrated briefly. Or heal extra Harm 1 and grant: cured and restored; enhanced and empowered; or transformed and improved briefly.
+ HIT: Same as WIN but the reaction also affects you or a nearby ally with a minor version of the effect, your choice which.
+ MISS: The reaction misfires. No benefit to target, and you take Harm 1 from the backfire or your catalyst is consumed and ruined.
+
+5) Violate Nature (Risk +CHA)
+When you attempt to bend the laws of nature themselves to your will through sheer force of conviction, roll+CHA.
+ WIN: Reality bends as you command it for a brief moment. Describe what changes and the GM honours it fully.
+ HIT: It works but violates natural law in an additional way the GM describes - something else shifts, balances out, or pays the price.
+ MISS: Nature pushes back violently. Your attempt fails and creates an alchemical disaster or anomaly that affects everyone nearby, including you.
+
+6) Analyze Composition (Exploration +WIS)
+When you use your magic to analyze and identify a substance, material, or object's composition, roll+WIS.
+ WIN: Ask the GM three questions from this list: What is its composition or structure? Its function or purpose? Its origin or history? Its weakness or flaw? Its potential or opportunity?
+ HIT: Ask one question only. The answer comes but with an odd detail that troubles you - a hint of something deeper or wrong.
+ MISS: You ask one question but the analysis reveals something unexpected about yourself instead, and the GM asks you a question in return.
+

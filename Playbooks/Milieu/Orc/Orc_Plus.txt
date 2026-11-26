@@ -1,0 +1,35 @@
+[II] Orc / Orc Plus | Heart: 4
+Signature: Looks(Imposing) Background(Rural) Drive(Ambition) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Survival)
+
+You are an orc who has embraced mutation as a path to greatness. Each trial, each wound, each moment of desperation forces your body to adapt and grow - stronger, harder, more monstrous. The price is always paid in flesh and sanity: your skin cracks like cooling lava, your hunger becomes insatiable, the voices of dead ancestors never cease their whispering.
+
+1) Embrace the Forge (Risk +STR)
+When you push your body beyond its natural limits through mutation or trial, roll+STR.
+ WIN: You gain a new physical adaptation that helps in this situation - describe it.
+ HIT: Same but it comes with a visible cost or drawback that persists.
+ MISS: The mutation takes hold wrong - it will help later but hinders you now; describe how.
+
+2) Hardened Shell (Recovery)
+When you brace yourself against harm, your skin thickens and bones densify. You take one less Harm from the next attack that would hit you, but your movements become slower until the end of the scene.
+
+3) Voices of the Dead (Magic +WIS)
+When you seek guidance from those who came before, roll+WIS.
+ WIN: The ancestors speak clearly and give you a Clue about what to do or reveal something hidden.
+ HIT: They speak but their advice is cryptic; choose one - act on it blindly or ignore it at your peril.
+ MISS: Their voices overwhelm you; you gain a Clue but must act on it immediately whether you want to or not.
+
+4) Primal Fury (Social +CHA)
+When you let your rage boil over and roar at those around you, roll+CHA.
+ WIN: Allies are emboldened and enemies hesitate; choose one ally who can act again this turn or force one enemy to back off.
+ HIT: Same but your fury is hard to control - you must also threaten someone nearby, friend or foe.
+ MISS: Your rage consumes you; you deal Harm 1 to the nearest creature before regaining composure.
+
+5) Hunger of the Pack (Exploration +DEX)
+When you follow your instincts in unfamiliar territory, roll+DEX.
+ WIN: Your primal senses guide you to what you need - a path, prey, shelter, or danger ahead.
+ HIT: You find it but something else finds you too; mark Harm 1 from the encounter.
+ MISS: Your hunger blinds you; you pursue something that isn't there and waste time while real danger approaches.
+
+6) Become the Monster (Thematic)
+When you are reduced to your last point of Heart or face certain death, you can let go entirely. Your body erupts into its final form - massive, terrifying, powerful beyond reason. You can accomplish anything a creature of your final form could do this scene but at the end, describe what part of yourself was lost forever in the transformation.
+

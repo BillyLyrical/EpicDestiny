@@ -1,0 +1,35 @@
+[I] Ethos / Talmudic Judaism | Heart: 2
+Signature: Looks(Unassuming) Background(Academic) Drive(Justice) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+The Talmid is a student of sacred law who believes that careful study, honest debate, and righteous action can bring divine order to a chaotic world. They carry the weight of ancient wisdom into every situation, seeking not merely to survive but to live according to higher principles - even when those principles demand sacrifice, invite controversy, or prove inconveniently complex in practice.
+
+1) Study Of The Sages (Exploration +INT)
+When you pore over ancient texts or consult a learned elder about a pressing question, roll+INT.
+ WIN: You grasp the deeper meaning and gain a Clue that cuts through confusion.
+ HIT: You understand part of it, but the text reveals an ambiguity - choose whether to act on incomplete knowledge or delay for more study.
+ MISS: In your frustration you misread something crucial and draw a confident but wrong conclusion.
+
+2) Halachic Debate (Social +CHA)
+When you argue the finer points of law, custom, or interpretation before others, roll+CHA.
+ WIN: Your reasoning is unassailable - choose two: they adopt your view, an opponent concedes publicly, you expose a hidden flaw in their position, you gain lasting respect.
+ HIT: You make your case but stir up disagreement - choose one WIN option and the debate continues beyond this moment, drawing more attention.
+ MISS: Your argument collapses under scrutiny; someone points out a contradiction that undermines not just this point but your authority generally.
+
+3) Tzedakah (Thematic +WIS)
+When you give of yourself - money, time, protection, or truth - to those in need, choose one benefit: a Clue about someone's true character revealed through their response; the gratitude of someone who will remember this when it matters; a temporary easing of your own burden as you focus outward. But note what you have given - it is gone, and need never ends.
+
+4) Shabbat Observance (Recovery +CON)
+When you set aside work to observe holy rest or ritual, declare a period of observance lasting until the next scene. During this time you cannot perform ordinary labour, but when you later resume action your first move in that domain succeeds as if rolled 10+. Any interruption to your observance nullifies this benefit and leaves you irritable and distracted.
+
+5) Teshuvah (Narrative +CHA)
+When you acknowledge a wrong and seek to make amends, roll+CHA.
+ WIN: Your contrition is accepted; the relationship is restored and strengthened by the honesty.
+ HIT: They accept your apology but the wound remains visible - choose whether they forgive you privately or publicly, each carrying its own social weight.
+ MISS: In seeking forgiveness you reveal more than intended; the wrong becomes known along with something worse you had hoped to keep hidden.
+
+6) Torah Guidance (Magic +INT)
+When you seek direct guidance from sacred text in a moment of crisis, roll+INT.
+ WIN: The words speak directly to your situation with unmistakable clarity; follow them and you will not be lost.
+ HIT: You receive an answer, but it addresses a question you did not ask or speaks in parable - gain a Clue but the path forward remains yours to discern.
+ MISS: The text offers silence or words so dense they become meaningless; in desperation you impose your own wishful reading and proceed with false confidence.
+

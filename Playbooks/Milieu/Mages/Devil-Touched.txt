@@ -1,0 +1,39 @@
+[II] Devil-Touched | Heart: 4
+Caster: Level II: Divine (Holy, Banishing) / Eldritch (Pact, Curse)
+Signature: Looks(Striking) Background(Clerical) Drive(Devotion) Weapon(Martial) Armour(Heavy) Mobility(Foot) Kit(Esoteric)
+
+A paladin who fights from magical darkness they create themselves, swearing oaths of light while making deals with devils. The Devil-Touched channels holy smiting and eldritch energy in equal measure, a walking contradiction bound to both sacred vow and infernal patron. Every use of power demands payment - either the oath frays or the patron claims due. They are protector and destroyer alike, feared by those they save as much as those they strike down.
+
+1) Eyes of the Abyss (Magic +WIS)
+When you invoke Devil's Sight to see through magical or mundane darkness, roll+WIS.
+ WIN: You see perfectly; your enemies are blinded by the unnatural dark.
+ HIT: Choose one: the darkness whispers, stealing your focus; your allies are also blinded by it; otherworldly entities take notice of you.
+ MISS: The darkness overwhelms you - take Harm 1 and stumble backward.
+
+2) Oathbreaker's Resolve (Risk +WIS)
+When you call upon both your Paladin oath and Warlock pact in desperation, roll+WIS.
+ WIN: Both powers answer - unleash your holy strike and eldritch energy simultaneously.
+ HIT: Choose one: your oath falters until atonement; your patron demands a price; the power exhausts you - Harm 1.
+ MISS: The conflicting powers tear at your soul - take Harm 2 and lose both abilities until reconciliation.
+
+3) Aura of Dread (Social +CHA)
+When you unleash your infernal presence to intimidate or terrify, roll+CHA.
+ WIN: Your aura overwhelms enemies - they flee, freeze, or surrender.
+ HIT: Choose one: allies are also affected by dread; your infernal nature becomes apparent; dread attracts darker forces to you.
+ MISS: Your aura backfires - enemies are emboldened to destroy you.
+
+4) Eldritch Smite (Combat +STR)
+When you channel warlock power into a devastating melee attack, roll+STR.
+ WIN: Your strike is unstoppable - hit with full force plus eldritch energy, knock target prone.
+ HIT: Choose one: the energy damages your weapon; backlash harms you - Harm 1; your patron demands a favour.
+ MISS: Your attack misses wildly, leaving you open to counterattack.
+
+5) Light and Shadow (Recovery)
+You can balance your divine and infernal powers to shield an ally from harm. When you do, you take the Harm yourself instead. Your patron or oath may still demand a price later.
+
+6) Pactbound Sacrifice (Thematic +CHA)
+When you offer something of value to your Warlock patron for aid, roll+CHA.
+ WIN: Your patron grants your request without hesitation.
+ HIT: Choose one: lose something precious permanently; fulfil a dark task later; take an infernal mark of corruption.
+ MISS: Your patron takes what you offered but twists your request into a curse.
+

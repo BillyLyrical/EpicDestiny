@@ -1,0 +1,90 @@
+# The Venom Grimoire
+
+The Grimoire of the World-Snake records the art of venom magic as practised by alchemists, assassins, and plague-doctors across the known realms. Its spells draw upon the ancient wisdom that all life contains its own poison - a truth whispered by serpents in their cold-blooded slumber. Practitioners harvest toxins from glands, distill them into bespoke venoms, and wield them as weapons of precision or instruments of widespread ruin. The tradition holds that venom is not merely destruction but transformation: flesh to stone, water to poison, breath to death itself. Those who master these arts must contend with the constant risk of self-infection, for the World-Snake's corruption flows both ways - from caster to target and back again.
+
+Cantrips
+- A drop of venom sizzles and burns a small hole in cloth or wood.
+- You exhale a puff of irritating smoke that makes eyes water briefly.
+- Your fingertip secretes a numbing agent that dulls minor pain for moments.
+- A tiny snake-like tendril wriggles from your sleeve to distract or startle.
+- You produce a faint, acrid smell that masks other scents nearby.
+- Your voice takes on a subtle hiss that unsettles listeners momentarily.
+
+Tier I Spells
+
+1) Toxic Coating (I, Venom/Combat, DEX)
+When you coat a blade or missile with a quick-acting venom before striking:
+ WIN: Your attack inflicts a burning poison that causes ongoing harm and weakens the foe's counter-strikes.
+ HIT: The weapon bites true, but choose 1: the poison takes time to work, a stray drop burns your own skin for 1 harm, or the coating wears off after this single strike.
+ MISS: You spill the toxin on yourself during the attempt. Mark XP.
+
+2) Serpent's Tongue (I, Venom/Exploration, WIS)
+When you taste the air to detect nearby poisons, venomous beasts, or airborne toxins:
+ WIN: You pinpoint the exact location, potency, and nature of any toxin or venomous creature nearby.
+ HIT: You sense the presence of venom, but choose 1: the foul taste dulls your senses momentarily, you determine the direction but not the exact distance, or you identify one toxin but miss another.
+ MISS: The toxic fumes overpower your palate, numbing your senses completely. Mark XP.
+
+3) Viper's Breath (I, Venom/Stealth, DEX)
+When you exhale a silent, colourless gas into an enclosed space:
+ WIN: The room's occupants fall into a swift, paralytic slumber without making a sound.
+ HIT: The occupants fall asleep, but choose 1: a key target resists and grows suspicious, the gas lingers forcing you to hold your breath as well, or one occupant stirs briefly before succumbing.
+ MISS: A draft blows the gas back into your own face. Mark XP.
+
+4) Extract Malice (I, Venom/Crafting, INT)
+When you quickly prepare a dose of venom from gathered ingredients during an encounter:
+ WIN: You brew a potent vial of bespoke poison ready for immediate use against a specific target or threat.
+ HIT: You brew the toxin, but choose 1: it degrades rapidly within an hour, the brewing process leaks noxious fumes that deal 1 harm to you, or the dose is weaker than intended.
+ MISS: The reagents react violently, destroying your alchemy kit. Mark XP.
+
+5) Venomous Syllables (I, Venom/Social, CHA)
+When you lace your speech with subtle magical toxicity while talking to an opponent:
+ WIN: The target is overcome by intense nausea and panic whenever they attempt to lie to or defy you.
+ HIT: The target suffers the nausea, but choose 1: they realise you are afflicting them with magic, your own vocal cords grow raw and mute for a short time, or the effect wears off after their first failed deception.
+ MISS: The poison bleeds back into your own throat, causing you to choke uncontrollably. Mark XP.
+
+6) Mithridatism (I, Venom/Recovery, CON)
+When you purge or draw out a poison, disease, or toxin from an ally's body:
+ WIN: The toxin is completely neutralised and converted into a sudden burst of physical stamina for the target.
+ HIT: The target is purged, but choose 1: you draw the toxin into your own body taking 1 harm, the process leaves the target bedridden for a scene, or the cure works slowly over several hours.
+ MISS: The toxin mutates inside the host, worsening their condition rapidly. Mark XP.
+
+Tier II Spells
+
+7) Acidic Blood (II, Venom/Risk, CON)
+When you allow your own blood to run with caustic venom while engaged in melee combat:
+ WIN: Any enemy striking you is sprayed with burning acid that deals severe harm and melts their armour or weapons.
+ HIT: The acid spray strikes your attackers, but choose 1: it corrodes your own clothing and gear, it splashes a nearby ally for minor harm, or the effect lasts only until you take your next action.
+ MISS: The acidic rush backfires internally, causing severe internal burns to your organs. Mark XP.
+
+8) Choking Miasma (II, Venom/Magic, CON)
+When you conjure a thick, corrosive cloud of venomous fog over a battlefield or fortification:
+ WIN: Enemy forces choke, panic, and take continuous severe harm while trapped inside the cloud.
+ HIT: The fog spreads, but choose 1: shifting winds push the cloud toward your allies, maintaining the cloud requires you to remain completely stationary, or the fog thins at its edges allowing some escape.
+ MISS: The cloud condenses around you, filling your lungs with corrosive vapours. Mark XP.
+
+9) Blight the Roots (II, Venom/Narrative, WIS)
+When you pour a flask of necro-venom into the foundations or water source of a building or compound:
+ WIN: The structure's supports rot and its supplies spoil, causing it to collapse into ruin within hours.
+ HIT: The blight takes root, but choose 1: occupants notice the decay beginning and evacuate, the corruption spreads beyond the target to adjacent structures, or it weakens rather than destroys the building.
+ MISS: The soil rejects the poison, bouncing the corruption back to rot your personal equipment. Mark XP.
+
+10) Swarm of Fangs (II, Venom/Magic, INT)
+When you summon a writhing tide of venomous serpents and arachnids from the earth onto the battlefield:
+ WIN: The swarm swarms your enemies, inflicting paralytic bites and turning the ground into a lethal hazard zone.
+ HIT: The swarm arrives, but choose 1: they bite indiscriminately targeting anyone close by, they disperse after a single turn, or some of the creatures are merely venomous rather than deadly.
+ MISS: The swarm views you as their primary prey and turns upon you instantly. Mark XP.
+
+Tier III Spells
+
+11) Gorgon's Touch (III, Venom/Risk, STR)
+When you channel an ancient, calcifying neurotoxin through your bare touch against a key target during a siege or domain operation:
+ WIN: The target's flesh, blood, and organs permanently transform into solid stone, removing them from the conflict entirely.
+ HIT: The petrification begins, but choose 1: the spread is slow giving the target time to strike back, your own arm partially calcifies dealing 2 harm, or the effect can be reversed by powerful healing magic within a day.
+ MISS: The calcifying toxin surges backward, locking your own joints in rigid stone. Mark XP.
+
+12) World-Snake's Corruption (III, Venom/Magic, CON)
+When you perform an epic ritual to unleash a primordial bio-toxin into the atmosphere of a region or stronghold:
+ WIN: The area's ecosystem becomes permanently venomous, mutating wildlife, fouling waters, and bringing local civilizations to ruin.
+ HIT: The corruption spreads across the domain, but choose 1: the toxin mutates your body into an abhorrent serpent creature, a legendary entity of purity awakens to hunt you down, or the effect takes years to fully manifest rather than being immediate.
+ MISS: The primordial venom dissolves your physical body and soul into an inert pool of sludge. Mark XP.
+

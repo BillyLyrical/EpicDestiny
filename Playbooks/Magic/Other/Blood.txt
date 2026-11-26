@@ -1,0 +1,86 @@
+# The Blood Grimoire
+
+Blood is the currency of life and the medium through which fate is written. This grimoire collects the rites of the Sanguine Path, a tradition practised by those who understand that every wound tells a story and every drop carries memory. Its magic operates on transaction: harm exchanged for healing, vitality spent for power, the self diminished to elevate another or strike down an enemy. The blood mage tracks through scent, binds agreements with shared cuts, animates the fallen, and draws upon ancestral lines to glimpse truths hidden from ordinary sight. At its height, this art can blight settlements with pestilence or drain the vital force of entire strongholds, but such power demands sacrifice measured in flesh and spirit alike. The tradition is followed by solitary practitioners, battlefield surgeons, and dark alchemists who refine magical essences into elixirs; all share the conviction that life flows in cycles of giving and taking, and that those willing to spill blood can command its current.
+
+# Cantrips
+- You taste the air and detect fresh blood within arm's reach.
+- A cut on your palm seals a minor agreement between two parties.
+- Your weapon gleams red for a moment as if freshly sharpened.
+- You smear blood over your eyes to see in near darkness briefly.
+- A drop of your blood mends a small tear or superficial scratch.
+- You trace a sigil in spilled blood that lingers for one minute.
+
+# Spells
+
+1) Sanguine Scent (I, Blood/Exploration, WIS)
+When you taste or smell a drop of fresh blood to track its source:
+ WIN: You gain clear direction and distance to the target, ignoring physical concealment or mundane disguise.
+ HIT: You sense the general direction, but choose 1: the trail leads through dangerous terrain, the sensory link temporarily disorients you, or you must follow it immediately without delay.
+ MISS: The blood overwhelms your senses with vivid horrors. Mark XP.
+
+2) Vitality Transfusion (I, Blood/Recovery, CON)
+When you spill your own blood to mend an ally's wounds:
+ WIN: You take 1 harm, and your ally recovers 2 harm or clears a severe condition.
+ HIT: The transfer works, but choose 1: you suffer 2 harm instead of 1, your ally gains a temporary crimson mark that draws hostile attention, or the healing leaves them weak and unsteady for a moment.
+ MISS: You suffer 2 harm and the transfer fails entirely. Mark XP.
+
+3) Crimson Edge (I, Blood/Combat, STR)
+When you coat your weapon in fresh blood before striking:
+ WIN: Your attack deals extra severe harm and ignores mundane armour.
+ HIT: You hit hard, but choose 1: your weapon becomes slick, forcing you to drop it, you take 1 harm from the sacrificial cut, or the blade shatters after the strike.
+ MISS: You harm yourself in the attempt without empowering the blade. Mark XP.
+
+4) Haemoglobin Shadow (I, Blood/Stealth, DEX)
+When you smear fresh blood over your eyes and skin to step into shadows:
+ WIN: You become completely invisible to normal sight for as long as you hold your breath.
+ HIT: You blend effectively, but choose 1: you leave behind a trail of red footprints, the effect ends immediately after a single action, or you cannot speak while concealed.
+ MISS: The blood smells intensely metallic, alerting nearby foes to your exact position. Mark XP.
+
+5) Vein Puppetry (I, Blood/Combat, INT)
+When you attempt to physically manipulate a bleeding enemy by controlling their blood flow:
+ WIN: The target acts as your physical puppet for one action, swinging at an ally or dropping a vital item.
+ HIT: You force the target to move or drop an item, but choose 1: you suffer psychic strain, the target breaks free immediately after, or your own hands tremble uncontrollably for a moment.
+ MISS: The target resists and feedback tears violently at your own veins. Mark XP.
+
+6) Blood Oath (I, Blood/Social, CHA)
+When you seal an agreement with an NPC by cutting palms and shaking hands:
+ WIN: The target is bound to keep their word; if they attempt to break it, they suffer immediate agony and physical exposure.
+ HIT: The agreement holds, but choose 1: the target demands an additional clause, you suffer 1 harm from the binding ritual, or the oath binds you equally to its terms.
+ MISS: The target feigns agreement, using the blood bond to track or hex you instead. Mark XP.
+
+7) Alchemical Sanguination (II, Blood/Crafting, INT)
+When you extract and refine the blood of a defeated magical creature into an elixir for your party's use:
+ WIN: You distill a potent draught that reproduces one of the creature's special traits for everyone who drinks it during the scene.
+ HIT: You craft the elixir, but choose 1: it requires immediate consumption before spoiling, it carries a dangerous physical side-effect, or only half your party can drink enough to benefit.
+ MISS: The blood boils away into toxic fumes, poisoning your immediate workspace and wasting all materials. Mark XP.
+
+8) Puppeteer the Slain (II, Blood/Magic, CON)
+When you offer a portion of your vital force to animate a fresh group of corpses on the battlefield:
+ WIN: A small squad of blood-animated corpses rises to fight under your command until the scene ends.
+ HIT: The corpses rise, but choose 1: they act recklessly and attack everything in reach, you suffer 2 harm during the casting, or they crumble after a single exchange of blows.
+ MISS: The blood animates something far worse that turns upon you immediately. Mark XP.
+
+9) Ancestral Memory (II, Blood/Narrative, WIS)
+When you drink a drop of ancient or royal blood to commune with its lineage for strategic insight:
+ WIN: The GM reveals a crucial secret, true motivation, or historical weakness regarding the bloodline that your party can exploit.
+ HIT: You receive a vivid vision of the past, but choose 1: the vision is cryptic and disturbing, you take 1 harm from psychic strain, or the spirits demand a future favour in return.
+ MISS: The ancient spirits within the blood attempt to overwhelm your consciousness. Mark XP.
+
+10) Boiling Tempest (II, Blood/Risk, CON)
+When you burst your own veins open to trigger a violent wave of scalding blood across the field around you:
+ WIN: All nearby enemies are thrown back, blinded, and suffer heavy harm.
+ HIT: You blast your enemies back, but choose 1: you take 2 harm, your allies in the area are also struck by the spray, or you collapse exhausted after the release.
+ MISS: You drain your own vitality without generating enough force to harm your foes. Mark XP.
+
+11) Red Pestilence (III, Blood/Risk, CON)
+When you perform a dark ritual using a sacrificial victim to taint a settlement's water or blood supply:
+ WIN: A devastating blood sickness spreads through the target settlement, weakening guards and causing widespread panic that cripples their operations.
+ HIT: The plague takes hold, but choose 1: the sickness spreads to surrounding areas uncontrollably, a clear cure is left behind for rivals to exploit, or your own agents must quarantine themselves from contact.
+ MISS: The curse rebounds, afflicting you and your party with the plague. Mark XP.
+
+12) Exsanguinate World-Vein (III, Blood/Magic, CON)
+When you perform an epic ritual to drain the vital magical ley lines feeding a rival stronghold or faction's domain:
+ WIN: You permanently siphon the region's magical nexus, granting yourself and your allies godlike vitality while blighting the enemy's territory into barren waste.
+ HIT: The realm bleeds and power flows to you, but choose 1: the land permanently turns into a dead wasteland that no one can inhabit, a cosmic entity awakes to punish the transgression, or the drained faction's leader gains desperate, unhinged power in response.
+ MISS: The ley line backfires catastrophically, tearing your physical body apart and shattering local reality around you. Mark XP.
+

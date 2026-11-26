@@ -1,0 +1,42 @@
+[II] Crowds / City Hall | Heart: 2 | Size: 3 | Morale: 3
+Population: ~200 clerks, inspectors, council aides, and union crews distributed across municipal wards
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Heavy) Armour(Light) Mobility(Vehicle) Kit(Influence)
+
+The Municipal Machine is a corrupt city administration of grifters and bureaucrats manipulating policy for enrichment. Named leads like the Mayor or City Manager drive ambition while rank-and-file clerks fear exposure. The internal fault line lies between public service rhetoric and private greed, often fracturing when scandals break. Logistics require access to archives, council chambers, and union crews; without these, the Crowd scatters into isolated offices unable to act as one.
+
+1) The Public Servant's Smile (SOCIAL +CHA)
+When you spin a public crisis during a press conference or hearing:
+WIN: Media prints narrative as gospel; step Morale up by 1.
+HIT: Narrative holds but reporters remain skeptical or spend Clue on airtime.
+MISS: Hot mic catches real comments; step Morale down by 2.
+
+2) Rezone Reality (NARRATIVE +WIS)
+When you rewrite municipal ordinances to eliminate a problem legally:
+WIN: Target area legally cleared; gain Clue on zoning loopholes.
+HIT: Zoning passes but locals return angrier or step Size down by 1.
+MISS: Laws backfire; lose Morale and face judicial injunction.
+
+3) Red Tape Noose (EXPLORATION +INT)
+When you drown opposition in municipal bureaucracy and regulatory delays:
+WIN: Operation halted indefinitely by permits, hearings, and lost filings.
+HIT: Stalled but choose: loophole sealed, shortcut found, or manage protests (Morale -1).
+MISS: Paperwork backfires; court injunction exposes regulatory scheme.
+
+4) Taxpayer-Funded Vengeance (COMBAT +STR)
+When you weaponise city departments against an enemy in a raid:
+WIN: Target audited, evicted, arrested in swift municipal enforcement action.
+HIT: Raid inflicts Harm 2 but choose: step Size down by 1, admin backlash (Morale -1), or media backlash (Harm 1).
+MISS: Forces turn on you; deal Harm 2 to self, step Morale down by 1.
+
+5) File Under 'MISSING' (STEALTH +DEX)
+When you make inconvenient evidence vanish into the city archives:
+WIN: Files disappear completely into administrative abyss; no investigator can trace them.
+HIT: Records vanish but choose: bribe archivist (gain Clue), clerk files request next day, or keep staff silent (Morale -1).
+MISS: Evidence resurfaces with prosecutor; lose Morale and step Size down by 1.
+
+6) The Permanent Committee (RISK +CON)
+When you stall an urgent crisis by assigning it to a sub-committee:
+WIN: Issue dies in committee while you collect per diems; gain Clue.
+HIT: Delay works but choose: members demand kickbacks (gain Clue), public frustration builds (Morale -1), or maintain quorum (Size -1).
+MISS: Outrage explodes; step Morale down by 2, committee disbanded by court order.
+

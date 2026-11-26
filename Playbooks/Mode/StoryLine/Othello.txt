@@ -1,0 +1,41 @@
+[II] Othello | Heart: 3
+Signature: Looks(Imposing) Background(Military, Outsider) Drive(Duty, Protection) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat, Influence)
+
+A noble warrior from beyond the known world, respected for martial prowess yet perpetually insecure about his place among those he serves. His great strength is trust - he gives it freely and deeply - which makes him vulnerable to those who would poison that gift. When jealousy takes root, it grows with terrifying speed, turning love into obsession and loyalty into suspicion until the man he was becomes a stranger even to himself.
+
+1) The Moor's Triumph (Social +CHA)
+When you achieve a great victory or earn public trust through bold action, roll+CHA.
+ WIN: Your triumph inspires fierce loyalty. One ally gains lasting advantage in their next bold action, and an enemy hesitates to oppose you openly.
+ HIT: You inspire loyalty but also envy. Choose one: an ally becomes devoted but reckless, or an enemy begins plotting against you from the shadows.
+ MISS: Your success breeds open resentment. Someone close to you schemes against you, and you gain a Clue about their growing discontent.
+
+2) Trust the Wrong Man (Exploration +INT)
+When you rely on someone close to advise you about another person's loyalty or intentions, roll+INT.
+ WIN: You discern truth beneath the words. The advisor's motives become clear, and you gain a Clue about what they truly want from you.
+ HIT: The advice rings true but carries hidden bias. You learn something accurate yet incomplete, and the advisor gains leverage over your judgement.
+ MISS: You are deceived. The advisor feeds you a convincing lie that seems like wisdom, and you accept it as truth without question.
+
+3) Green-Eyed Monster (Risk +WIS)
+When suspicion drives you to test or probe someone you love or trust, roll+WIS.
+ WIN: Your probing reveals genuine faithfulness. Their loyalty is confirmed beyond doubt, and your bond strengthens against future suspicion.
+ HIT: You find something ambiguous - a glance, a word, a moment of silence. It may mean nothing, but the seed of doubt takes root in you.
+ MISS: Your testing pushes them away. They withdraw or lie to protect themselves, giving you exactly what you feared to see.
+
+4) The Token of Betrayal (Social +CHA)
+When you confront someone with supposed proof of their infidelity or treachery, roll+CHA.
+ WIN: Your accusation strikes true - they are guilty. They confess or flee in shame, and justice is served in this moment.
+ HIT: You seem convincing, but the proof is flawed. They deny it plausibly, yet doubt lingers between you both like a wound that will not close.
+ MISS: The proof crumbles before their eyes. Your accuser realises with horror what you have done - and to whom.
+
+5) Murder Most Foul (Combat +STR)
+When passion overrides reason and you strike the one you love or trust most, roll+STR.
+ WIN: Your blow is decisive. They fall, and for a moment your rage finds its object and ceases. You deal Harm 3.
+ HIT: You wound them grievously but do not finish it. They live to see what you have become, and so must you. You deal Harm 2.
+ MISS: In your fury you miss or are stayed. The one you meant to destroy turns on you with betrayal in their eyes - or worse, pity.
+
+6) I Am Not What I Am (Narrative +CON)
+When the truth is revealed to you, too late to undo what has been done, roll+CON.
+ WIN: You bear the knowledge and make it meaningful. Your final words or act restore some measure of honour to what was lost.
+ HIT: The truth breaks something in you that will never mend. You survive but carry the weight forever - a monument to your own ruin. Take Harm 1.
+ MISS: You cannot endure it. In despair you take your own life or surrender entirely, leaving others to pick up the pieces of what you destroyed.
+

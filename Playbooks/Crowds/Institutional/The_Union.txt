@@ -1,0 +1,42 @@
+[II] Crowds / The Union | Heart: 3 | Size: 3 | Morale: 2
+Population: ~80-120 foundry workers, pit miners, apprentice technicians and dockside heavies clustered around a central trade hall with cells in factories and docks
+Signature: Looks(Ragged) Background(Trade) Drive(Rebellion) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Technical)
+
+The Union is a hard-bitten industrial trade union of dockers, pit technicians and factory shop stewards bound by shop-floor solidarity and a side-racket of extortion. The Chief Shop Steward wants total control of the hall and its slush fund, the District Convener pushes for wider political strikes, and the Pit Boss demands immediate pay and safety wins for his men. Radical socialists clash with conservative craft unionists over dues, discipline and who gets the cut, while the Crowd fills yards with noise, smoke, thermos steam and barricades that block roads and choke supply lines.
+
+1) Wildcat Walkout (Social CHA)
+When you blow the whistle and call a wildcat stoppage at a site where your members are present and management can hear. Roll+CHA.
+ WIN: Production halts completely, management sends a rep to negotiate and you gain a Clue about their pressure points.
+ HIT: The strike takes hold but choose 1: step Morale down as workers go hungry, scab labour slips through a side gate, or internal argument steps Morale down.
+ MISS: The walkout fizzles, management fires ringleaders, step Size down and step Morale down.
+
+2) Picket Line Enforcement (Combat STR)
+When you deploy enforcers with steel pipes and coshes to crush scabs or private security at a visible line. Roll+STR.
+ WIN: Scabs are beaten off, the line holds tight and Morale steps up.
+ HIT: You smash the scab crew but choose 1: step Size down from injuries, police intervene with batons, or an arrested steward is taken away.
+ MISS: Thugs break the line by force, you take Harm 2 and step Morale down and scabs breach the gates.
+
+3) Technician's Sabotage (Exploration INT)
+When your master technicians rig machinery, power grids or engines to fail while on site. Roll+INT.
+ WIN: The plant breaks down as natural wear, repairs will take weeks and you gain a Clue about its weak points.
+ HIT: Equipment is disabled but choose 1: an inspector notices suspicious wiring, the sabotage risks premature failure, or a technician takes Harm 1.
+ MISS: Sabotage blows early in an operative's face, step Size down, take Harm 2 and the plant locks down.
+
+4) The Union Shakedown (Risk CON)
+When you press a site manager or contractor for unofficial peace payments with stewards present. Roll+CON.
+ WIN: They pay up to avoid stoppages and you gain a Clue about their accounts.
+ HIT: Money is handed over but choose 1: they hire investigators, an accountant must be bought off, or squeamish stewards step Morale down.
+ MISS: The owner records the attempt and calls police, step Morale down and face extortion charges.
+
+5) Shop Floor Omertà (Stealth WIS)
+When police or company investigators question members about an incident you want buried. Roll+WIS.
+ WIN: No one saw anything, the inquiry stalls and Morale steps up.
+ HIT: Silence holds but choose 1: a suspended worker needs compensation, an apprentice is cornered for questioning, or step Size down to reassign a witness.
+ MISS: A weak member cuts a deal, step Morale down twice and a rival lead gains leverage.
+
+6) General Strike (Narrative STR)
+When you call a multi-industry shutdown across the district with your hall as base. Roll+STR.
+ WIN: Power transport and manufacturing halt, authorities submit and you gain two Clues about city vulnerabilities.
+ HIT: The city freezes but choose 1: step Size down in clashes with troops, take Harm 2 from shortages, or essential services fail for members.
+ MISS: Martial law is declared, union halls are raided, step Size down twice and step Morale down.
+

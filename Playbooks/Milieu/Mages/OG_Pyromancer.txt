@@ -1,0 +1,50 @@
+[II] OG Pyromancer | Heart: 2
+Caster: Level II: Primal (Elemental)
+Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A Pyromancer channels the raw power of Aqshy, the Wind of Fire, drawing upon elemental spirits and ancestral flames to wield destruction and revelation. Their magic is passionate and volatile - each spell risks losing control to the flames themselves. Over time, prolonged communion with fire transforms them physically: their hair may catch flame, their eyes smolder like embers, their skin cracks and chars. They seek mastery over an inherently chaotic force, growing more powerful while becoming less human. The tragedy is clear - every surge of power brings them closer to burning out entirely or being consumed by what they command.
+
+Cantrips:
+- Ignite a small flame with a snap of your fingers
+- Warm cold hands or objects instantly
+- Light candles, lamps, or campfires without matches
+- Create a brief flash of light to dazzle onlookers
+- Make dying embers glow bright for warmth and cheer
+- Extinguish a small flame by blowing on it
+
+1) The Flames' Whisper (Magic +WIS)
+When you commune with the elemental spirits of fire to learn a secret or truth, roll+WIS.
+ WIN: The flames reveal what you seek clearly and completely.
+ HIT: The flames speak, but their message is cryptic or comes at a cost - Harm 1 from burns or a lingering dread that clings to you.
+ MISS: The flames grow angry and lash out; take Harm 2 and the spirits demand attention before they'll answer again.
+
+2) Burning Sigil (Magic +INT)
+When you mark a creature or object with a fiery rune, roll+INT.
+ WIN: Choose one: deal Harm 2 to the target as it burns, enhance their abilities for this scene, or set them ablaze so they ignite flammable objects on contact.
+ HIT: The sigil works but scars the target permanently or draws unwanted attention from nearby creatures who sense the magic.
+ MISS: The rune misfires; you take Harm 1 and the target is unaffected or gains a minor benefit instead.
+
+3) Pyromantic Surge (Risk +CON)
+When you channel too much of Aqshy's power in a single moment to amplify your spell, roll+CON.
+ WIN: Your spell is dramatically amplified - deal Harm 3 instead of its normal effect or extend its range and duration significantly.
+ HIT: The spell amplifies but you suffer backlash - take Harm 1 and one physical change manifests or worsens (flaming hair, smoldering eyes, charred skin).
+ MISS: The power overwhelms you; take Harm 2 and something nearby catches fire that wasn't meant to burn.
+
+4) Cinderpath (Exploration +DEX)
+When you walk through fire to reach a distant place or evade pursuit, roll+DEX.
+ WIN: You emerge unscathed exactly where you intended, leaving no trace of your passage.
+ HIT: You arrive but the flames leave you singed - take Harm 1 and you're disoriented for a moment.
+ MISS: The fire claims part of you; take Harm 2 and your body begins to ash over - you feel lighter, more brittle.
+
+5) Heart of the Inferno (Recovery +CHA)
+When you draw upon the inner fire within your soul to resist harm, roll+CHA.
+ WIN: You absorb the damage as fiery energy and can release it in a burst dealing Harm 2 to one nearby target.
+ HIT: You absorb the damage but the energy burns you from within - take Harm 1 yourself when you release it.
+ MISS: The inner fire consumes you; take Harm 2 and your skin cracks like burning coal until you rest.
+
+6) Blazing Servant (Magic +INT)
+When you summon a small fire elemental to serve you, roll+INT.
+ WIN: The elemental appears and performs the task or attacks as commanded for this scene.
+ HIT: It serves but is mischievous - it causes an accidental fire or minor destruction while working.
+ MISS: The elemental arrives but has its own agenda; it may help, hinder, or simply watch with amusement.
+

@@ -1,0 +1,50 @@
+[II] OG Vampire | Heart: 3
+Caster: Level II: Eldritch (Necromancy, Curse)
+Signature: Looks(Striking) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Influence)
+
+You are ancient, proud, and diminished. Centuries of life have given you power over mortals but also bound you to the Hunger, the night, and the petty social hierarchies of your kind. You stalk the shadows with dignity, yet you must drink from throats you despise. Your legacy depends on creating childe who may one day betray you; your immortality is a curse wrapped in velvet gloves.
+
+Cantrips:
+- Blood Sight: Track living things by scent or heartbeat through walls and darkness.
+- Mist Form: Turn into a cloud of mist to slip through cracks and escape grasp.
+- Heightened Senses: Hear whispers across rooms, see in near-darkness, smell fear.
+- Animalism: Command rats, bats, or dogs to scout or carry small objects.
+- Obfuscate: Make yourself seem forgettable; people look past you as if you are furniture.
+- Potence Touch: Infuse a blow with supernatural force for one devastating strike.
+
+1) The Hunger (Risk +STR)
+When you feed on someone to sate your thirst, roll+STR.
+ WIN: You drink deeply and gain renewed vigour; they remember nothing but a faint chill.
+ HIT: Choose 1: They see your face clearly; you take too much and leave them dying; the Hunger still gnaws at you.
+ MISS: The beast takes over - you frenzy, dealing Harm 2 to them and anyone nearby who tries to stop you.
+
+2) Predator's Gaze (Social +CHA)
+When you fix your gaze on someone and command their attention or obedience, roll+CHA.
+ WIN: They do as you say without question for a moment.
+ HIT: Choose 1: Their compliance is brittle; they remember the compulsion later with dread; you must maintain eye contact.
+ MISS: They resist and see through your facade - they know what you are, or at least sense something wrong.
+
+3) Cloak of Shadows (Stealth +DEX)
+When you step into darkness to hide or stalk unseen, roll+DEX.
+ WIN: You vanish completely; no one can perceive you without magic.
+ HIT: Choose 1: You are hidden but cannot move far; a faint outline remains visible; bright light will expose you instantly.
+ MISS: The shadows seem to reject you - you emerge in plain sight, exposed and vulnerable.
+
+4) The Embrace (Magic +CHA)
+When you turn someone into a vampire by sharing your blood, roll+CHA.
+ WIN: They rise as your loyal childe, bound to you in body and spirit.
+ HIT: Choose 1: They retain their free will and may one day betray you; they are weak and need your protection; the transformation is physically grotesque.
+ MISS: The blood rejects them or corrupts them - they become a feral creature, not a vampire at all, and it hunts indiscriminately.
+
+5) Beast Within (Combat +STR)
+When you let the ancient beast within you surge forth in battle, roll+STR.
+ WIN: You move with terrifying speed and strength; deal Harm 3 to your target.
+ HIT: Choose 1: You deal Harm 2 but lose control of what you do next; you gain the power but take Harm 1 as your body strains; you must feed immediately after.
+ MISS: The beast overwhelms you - you attack the nearest living thing, friend or foe alike, dealing Harm 2 to them.
+
+6) Blood Bond (Social +WIS)
+When you let someone drink from you or bind them through shared blood, roll+WIS.
+ WIN: They become bound to your will; they will do anything to please you and avoid displeasing you.
+ HIT: Choose 1: The bond is fragile and can be broken by strong emotion; they are bound but resentful; the bond weakens over time without renewal.
+ MISS: The blood creates a strange connection - they begin to share your sensations, including the Hunger, and it drives them mad with craving.
+

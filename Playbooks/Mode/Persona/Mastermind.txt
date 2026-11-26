@@ -1,0 +1,44 @@
+[II] Mastermind | Heart: 2
+Caster: Level I: Arcane (Runic)
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Mastermind operates from the shadows, weaving intricate schemes that turn enemies against each other and allies into unwitting pawns. They believe every situation can be controlled through sufficient planning, yet their greatest vulnerability is the assumption that reality will bend to their designs. Their genius lies not in force but in foresight - or so they tell themselves when the backup plans begin failing too.
+
+Cantrips:
+Encode a message readable only by intended recipient
+Create sudden distraction with noise or flash of light
+Make small object appear different than it truly is
+Send brief mental nudge to person within sight
+Conceal item in plain view from casual observers
+Cause simple lock to click open once
+
+1) The Plan (Exploration +INT)
+When you study a situation and devise your plan, roll+INT.
+ WIN: You have a brilliant plan. Name one specific advantage it gives you that the GM must honour.
+ HIT: Your plan is sound but flawed. The GM names one vulnerability an enemy could exploit.
+ MISS: Your plan has two flaws. The GM names both, and one enemy learns of your intentions.
+
+2) Contingency (Risk +WIS)
+When your plan goes wrong or you face unexpected complication, roll+WIS.
+ WIN: You reveal a contingency that turns the situation to your advantage. Name how.
+ HIT: You improvise a response but must abandon one part of your original plan. The GM names which.
+ MISS: You have no answer for this. Take Harm 1 and the GM makes a hard move against you.
+
+3) The Master Stroke (Narrative +CHA)
+When you execute the climactic moment of your scheme, roll+CHA.
+ WIN: Your stroke succeeds perfectly. Choose one: no unwanted attention; no allies harmed; no power exhausted; no new enemies angered.
+ HIT: It succeeds but with a cost. Choose one from above to fail.
+ MISS: It fails catastrophically. The GM chooses two from above that go wrong, plus an enemy gains leverage over you.
+
+4) The Ruse (Social +DEX)
+When you deceive someone with a clever lie or trick, roll+DEX.
+ WIN: They fall for it completely and act as you intend.
+ HIT: They believe your ruse but harbour doubts that may surface later; the GM notes when.
+ MISS: They see through your deception and react badly, gaining one Clue about your true intentions.
+
+5) The Scheme (Thematic)
+When you sacrifice immediate benefit to advance your long-term scheme, gain a Clue about how current events connect to larger patterns at play. When you abandon the scheme for personal gain, lose that Clue and an enemy learns of your change in plans.
+
+6) Reputation (Thematic)
+When you reveal yourself as the mastermind behind a notorious scheme or deed, one faction gains respect and fear of you while another becomes determined to unmask or destroy you. The GM names both factions and their immediate reactions.
+

@@ -1,0 +1,41 @@
+[I] 4 Colour Supers / The Brute | Heart: 4
+Signature: Looks(Imposing) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Combat)
+
+You're a very big and very strong thug. Not a flying, laser-eyed marvel superhero - just a man who can punch through walls and throw cars like they're made of cardboard. Your fists are your philosophy: if it moves, break it; if it doesn't move, break it harder. You wear your scars like medals and your prison tattoos like a resume. Doors open for you because people know what happens when they say no - but even brutes have limits, and sometimes the world is bigger than your fists.
+
+1) Unstoppable Force (RISK +STR)
+When you charge through obstacles or enemies in a straight line - whether wielding a torn-off door as a battering ram or just using your own massive body - roll+STR.
+ WIN: You smash through everything in your path, dealing Harm 2 to anyone hit and clearing the way completely.
+ HIT: You get through but take Harm 1 from the impact; debris and wreckage slow your advance.
+ MISS: You crash into something unyielding and take Harm 2; everyone nearby sees you stumble and groan like a wounded animal.
+
+2) Pain Don't Hurt (RECOVERY +CON)
+When you ignore injury to keep fighting or working, shrugging off wounds that would drop lesser men, roll+CON.
+ WIN: Your wounds mean nothing; press on as if unhurt, your body running on pure stubbornness.
+ HIT: You power through but your body protests; mark that you're limping, bleeding, or shaking - it'll catch up with you.
+ MISS: The pain overwhelms you at last; take Harm 1 and drop whatever you're holding or doing as your knees buckle.
+
+3) Grapple & Grin (COMBAT +STR)
+When you seize someone in your massive grip to crush, throw, or terrify them - rusty knuckles digging into their flesh - roll+STR.
+ WIN: They're immobilized at your mercy, too frightened or pinned to resist; show off your prison tattoos as they tremble.
+ HIT: They're trapped but struggling; they might break free if you let up for a moment to gloat.
+ MISS: They slip free and lash out in desperation; take Harm 1 from their frantic flailing as they scramble away.
+
+4) Intimidation Display (SOCIAL +CHA)
+When you flex, roar, or otherwise show off your size and strength to scare someone into submission, roll+CHA.
+ WIN: They back down or flee, convinced you'll crush them without effort; your reputation does the work for you.
+ HIT: They hesitate but stay cautious; they're waiting for an opening or backup, eyeing you warily.
+ MISS: They call your bluff and attack first; take Harm 1 from their surprise strike as they realise you're just a big man, not invincible.
+
+5) Human Weapon (CRAFTING +DEX)
+When you improvise a weapon from your surroundings - swinging a sack of bricks, hurling broken bottles and loose chairs like ammo - roll+DEX.
+ WIN: You wield it devastatingly, dealing Harm 2 to your target with terrifying accuracy.
+ HIT: It works but breaks after one use; you've expended your improvised weapon in the swing.
+ MISS: It backfires spectacularly; take Harm 1 as the object slips or shatters, and your target gets a free shot at you.
+
+6) Know When To Quit (THEMATIC +WIS)
+When the fight turns against you and you must decide whether to press on or retreat - because even brutes have limits - roll+WIS.
+ WIN: You make the right call; either rally for one last desperate stand that works or slip away unharmed into the shadows.
+ HIT: Your choice has consequences; if you stay, take Harm 1 as they regroup, if you leave, your enemies will be back and angrier.
+ MISS: You misread everything; if you stayed, you're overwhelmed (take Harm 2), if you left, you abandoned everyone to their fate and your reputation takes the hit.
+

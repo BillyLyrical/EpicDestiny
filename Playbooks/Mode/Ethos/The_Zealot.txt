@@ -1,0 +1,47 @@
+[II] The Zealot | Heart: 2
+Caster: Level I: Domain (Divine)
+Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Influence)
+
+The Zealot manufactures belief through spectacle, rhetoric, and ruthless demands for devotion. They stage miracles, invoke divine judgement, and compel obedience - knowing full well that faith must be performed to be real. Each act of manufactured conviction carries escalating costs: followers sacrifice themselves, enemies mock or rebel, and the zealot's own body and perspective bear the strain of maintaining absolute certainty in a world built on theatrical fakery.
+
+Cantrips
+- Produce a convincing glow from your hands or holy symbols
+- Make your voice echo as if spoken by many throats at once
+- Cause a small object to float briefly before dropping
+- Create the sound of distant chanting or bells
+- Make tears flow from anyone's eyes within sight
+- Temporarily blind someone with a flash of light
+
+1) Staged Miracle (Performance +CHA)
+When you perform a public act of staged holiness or sway a crowd through fervent rhetoric, roll+CHA.
+ WIN: They believe completely; gain a Clue about their deepest fears or loyalties.
+ HIT: They believe, but one sharp-eyed observer suspects the performance and watches you closely.
+ MISS: The deception unravels publicly; take Harm 1 from the backlash of scorned faith.
+
+2) Demand Devotion (Social)
+When you demand absolute loyalty from a follower who obeys at great personal cost, they gain insight into your true intentions and you gain leverage over them - but they will never forget what you made them sacrifice.
+
+3) Invoke Dread (Social +CHA)
+When you confront an enemy with symbols of faith or invoke divine judgement against them, roll+CHA.
+ WIN: They freeze in superstitious terror; they cannot act against you until the scene ends.
+ HIT: They hesitate and flinch; their next action against you deals Harm 1 less.
+ MISS: Their mockery emboldens them; they gain momentum and strike first with Harm 2.
+
+4) Unnatural Command (Risk +WIS)
+When you force someone to obey through means beyond mortal authority, roll+WIS.
+ WIN: They do exactly as commanded without question.
+ HIT: They obey, but the strain shows; they take Harm 2 and remember it bitterly.
+ MISS: The command warps them; they act on a twisted interpretation that harms your plans.
+
+5) Fanatical Resolve (Risk +CON)
+When you refuse to yield despite overwhelming odds, roll+CON.
+ WIN: You hold your ground and inspire an ally; they can act immediately after you.
+ HIT: You hold your ground but take Harm 2 from the strain of defiance.
+ MISS: Your body gives out before your faith; collapse and take Harm 3.
+
+6) Heretical Truth (Exploration +INT)
+When you uncover a hidden doctrinal secret, roll+INT.
+ WIN: You learn the truth and how to exploit it; gain a Clue about factional weaknesses.
+ HIT: You learn the truth, but your standing is compromised; one ally now distrusts you.
+ MISS: The truth corrupts your perspective; you become obsessed with a detail that distracts from the real threat.
+

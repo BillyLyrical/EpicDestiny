@@ -1,0 +1,84 @@
+# The Dresden Grimoire
+
+This grimoire collects the incantations, foci-work, and thaumaturgic arts practised by the Chicago wardsmen of the Order of Saint George. Magic here is not whispered abstractions but shouted commands backed by silver rings, blasting rods, and chalk circles. Spells demand a price - feedback burns, focus rings shatter, and the Nevernever always watches for an opening to slip through. The book covers evocation of fire and kinetic force, divination through candles and compasses, glamour veils against human eyes, alchemical potions brewed from emotion and liquor, and the dangerous art of summoning from beyond the grave. It warns of the Fifth Law, the hunger of the Sidhe, and the weight of soulfire that can burn away both enemy and caster alike.
+
+Cantrips
+- Light a match that burns cold and blue without smoke.
+- Make a coin spin endlessly on the edge of a table.
+- Cause a door to stick shut for just a moment.
+- Warm your hands with a pocket-sized spark of heat.
+- Make a dropped glass shatter into harmless soft pieces.
+- Briefly make your voice echo as if from far away.
+
+1) Fuego! / Beam of Raw Pyrofuego (I, Evocation/Combat, INT)
+When you channel raw elemental heat through a blasting rod and shout the incantation of fire at a target in the room:
+ WIN: A lance of roaring white flame incinerates your target, dealing 2 harm and setting flammable surroundings ablaze.
+ HIT: The fire strikes true, but choose 1: the force of the blast knocks you backward, the fire spreads out of control to collateral targets, or your blasting rod burns white-hot (take -1 forward to Evocation).
+ MISS: The elemental fire backfires into your focus ring, inflicting 1 harm and exhausting your magical reserves. Mark XP.
+
+2) Forzare! / Kinetic Strike (I, Evocation/Combat, STR)
+When you release stored kinetic energy from a force ring or staff in a concentrated blunt blast at a nearby target:
+ WIN: An invisible wall of kinetic force slams into your target, dealing 1 harm and throwing them or a heavy object backward.
+ HIT: The strike connects, but choose 1: the blow lacks punch (target is knocked down but takes no damage), the feedback stuns your arm (-1 forward to DEX), or it shatters fragile items in the room.
+ MISS: The kinetic energy dissipates wildly, knocking you off your feet and leaving you exposed. Mark XP.
+
+3) Little Blue Candle Tracking (I, Divination/Exploration, WIS)
+When you burn a scented candle and suspend a silver compass over a map to locate a missing person nearby:
+ WIN: The needle points true and the candle flame tilts toward the target. Ask the GM two of the following questions; they will answer truthfully: How far away and in what direction are they? Are they currently in immediate danger? What supernatural forces surround them?
+ HIT: Ask one question, but thaumaturgy requires a strong link - the GM demands a fresh sample of the target's hair, blood, or personal item.
+ MISS: The tracking link snaps violently. The candle explodes, scorching your face for 1 harm. Mark XP.
+
+4) Veil of the Sidhe (II, Glamour/Stealth, DEX)
+When you bend light and muffle sound around your body and immediate companions to walk unseen through an area:
+ WIN: You and your companions become completely invisible and silent to mundane human senses for the scene.
+ HIT: The veil holds, but choose 1: moving faster than a slow walk causes the veil to ripple, technology (like security cameras) registers a glitch, or supernatural senses can still smell or feel your presence.
+ MISS: The veil drops abruptly right in front of hostile sentries. Mark XP.
+
+5) Defensive Shield of Force / Infriga! (II, Abjuration/Defense, CON)
+When you raise your silver bracelet or staff to project a dome of compressed kinetic energy over your position and nearby allies:
+ WIN: The barrier completely stops all incoming physical projectiles, gunfire, and minor magical blasts for the scene.
+ HIT: The shield holds, but choose 1: absorbing heavy attacks causes dangerous thermal feedback (take 1 harm from heat or cold), maintaining it requires your absolute focus (you cannot move or cast), or the shield shatters after one massive hit.
+ MISS: The shield fails to manifest in time, leaving you to take the full force of the incoming attack. Mark XP.
+
+6) Potion of the Flighty Spirit (I, Transmutation/Exploration, INT)
+When you hand a drinker an alchemical potion brewed from emotions, physical ingredients, and a splash of hard liquor:
+ WIN: The drinker gains an unnatural physical edge (e.g., eagle-eyed vision, cat-like reflexes, or blending into shadows) for the rest of the scene.
+ HIT: The potion works, but choose 1: the crash after it wears off inflicts 1 harm, the recipe required an embarrassing emotional component, or the effect lasts only a few key moments.
+ MISS: The alchemical balance is wrong. The drinker suffers violent nausea and takes -1 ongoing for the scene. Mark XP.
+
+7) Tracking through the Nevernever (II, Spatial/Exploration, WIS)
+When you use a warden's sword or chalk to slice open a portal into the spirit world to bypass mortal distance for your party:
+ WIN: You and your companions step into the Nevernever and emerge near your destination in the mortal world, cutting hours of travel down to minutes.
+ HIT: The portal opens, but choose 1: the area of the Nevernever you step into is extremely hazardous (like a goblin bog or Fae court), a hostile spirit slips through the rift before it closes, or the exit portal drops you slightly off-target.
+ MISS: You open a tear directly into a domain of aggressive Sidhe or Nevernever predators, who swarm the rift. Mark XP.
+
+8) Dark Necromancy of Sue (II, Necromancy/Summoning, INT)
+When you play a rhythmic drumbeat to animate a massive prehistoric fossilized skeleton for battlefield support:
+ WIN: A titanic undead beast rises under your total control, crushing enemy lines and smashing fortifications for the scene.
+ HIT: The beast animates, but choose 1: it requires a continuous uninterrupted drumbeat (if the music stops, the spell ends), it breaks the Fifth Law of Magic (drawing Wardens to hunt you), or its sheer size causes massive collateral destruction.
+ MISS: The necromantic energy breaks free, sending the ancient fossil on a rampage against friend and foe alike. Mark XP.
+
+9) Infusion of Soulfire (I, Divine/Combat, CHA)
+When you channel a spark of Creation itself to forge your spellwork with divine substance before casting:
+ WIN: Your spell is infused with silver-white light - it deals +2 harm, bypasses all supernatural resistances, and permanently burns away demonic or fallen entities.
+ HIT: Soulfire empowers the spell, but choose 1: it burns away a piece of your own soul force (take 1 harm directly), you fall into physical exhaustion after casting, or it draws the attention of cosmic forces.
+ MISS: The divine energy burns out your spell matrix, dealing 2 harm to you and leaving you unable to cast magic for the rest of the scene. Mark XP.
+
+10) Calling the Wild Hunt (III, Pact/Narrative, CHA)
+When you don a mask of wood and bone on a cold autumn night to lead the immortal hunters across the region:
+ WIN: You take command of the Wild Hunt. Hundreds of airborne specters and feral predators sweep across the city, overwhelming any target or army you direct them toward.
+ HIT: You lead the Hunt, but choose 1: you must constantly fight for dominance against the Hunt's bloodlust (-1 to all self-control checks), the slaughter leaves innocent bystanders in danger, or the Erlking demands a duel for leadership afterward.
+ MISS: The Wild Hunt rejects your leadership. You become the prey, hunted through the night sky. Mark XP.
+
+11) Mantle of the Winter Knight (I, Blessing/Combat, STR)
+When you surrender to the primal instinct of the Unseelie Court to tap into absolute icy savagery for yourself:
+ WIN: You ignore pain, gain +2 harm on physical strikes, move with terrifying supernatural speed, and channel killing frost for the scene.
+ HIT: The mantle empowers you, but choose 1: the Winter instinct urges you toward brutal cruelty (-2 to peaceful Social moves), taking off-guard iron damage deals double harm, or the Winter Queen demands an immediate dark favour.
+ MISS: The Winter impulse overwhelms your humanity entirely, causing you to lash out at your closest companions. Mark XP.
+
+12) Curse of the Bloodline Death (III, Curse/Narrative, INT)
+When you sacrifice a powerful mortal or supernatural target on an ancient altar to wipe out their lineage across the region:
+ WIN: A searing wave of dark death magic travels down the victim's bloodline, instantly slaying or destroying every relative and offspring tied to that faction.
+ HIT: The bloodline curse strikes, but choose 1: the feedback tears open a dimensional rift, your own soul is permanently stained by dark magic (violating the First Law), or a powerful survivor of the bloodline escapes with burning vengeance.
+ MISS: The curse turns backward along the sympathetic link, killing the caster and striking down your own allies instead. Mark XP.
+

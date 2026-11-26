@@ -1,0 +1,38 @@
+[I] StoryLine / Steerpike | Heart: 1
+Signature: Looks(Unassuming) Background(Outsider) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A kitchen boy with eyes fixed on the throne room. You climb by reading people, exploiting their weaknesses, and never letting them see your hand. Your ambition is a hunger that grows as you feed it; every victory reveals higher steps to take. But those you manipulate remember, and the castle's old stones absorb secrets until they burst out at inconvenient moments.
+
+1) The Kitchen Boy's Ambition (Thematic +DEX)
+When you seize an opportunity to escape your lowly station through cunning action, roll+DEX.
+ WIN: You slip past notice into a position of greater importance. Gain 1 Clue about the power structure above you.
+ HIT: You advance, but someone notices your ambition. Choose: take Harm 1 from their disapproval, or they mark you for future scrutiny.
+ MISS: Your attempt is discovered as pretension. You are demoted or mocked publicly and lose any current advantage in the hierarchy.
+
+2) The Web of Lies (Social +CHA)
+When you manipulate others through deception to achieve your goals, roll+CHA.
+ WIN: They believe completely. Choose one: they act exactly as you want, reveal a secret to you, or turn on someone else you name.
+ HIT: They believe but with suspicion. Choose: they act as you want but watch for betrayal, or they reveal a half-truth that helps yet exposes themselves.
+ MISS: Your lie unravels. The person confronts you and demands an explanation in front of others.
+
+3) Exploit the Chaos (Risk)
+When tragedy or disorder strikes around you, exploit it by choosing what to sacrifice for advancement. Choose one:
+- Sacrifice your reputation: gain immediate authority but become a target for rivals.
+- Sacrifice an ally: they take Harm 1 and turn against you later, but you secure your position now.
+- Sacrifice the truth: reveal a convincing lie that calms everyone temporarily, but it will unravel eventually.
+
+4) The Puppeteer's Strings (Social +WIS)
+When you orchestrate events or people to serve your agenda from behind the scenes, roll+WIS.
+ WIN: Your plan unfolds as intended, but reveal one weakness of yours to the GM for later use.
+ HIT: Your plan mostly works, but one person begins suspecting manipulation. They gain 1 Clue about your true intentions.
+ MISS: Your orchestration collapses. The people you manipulated turn on each other or on you, creating a crisis you must immediately address.
+
+5) The Fall from Grace (Thematic +CON)
+When you are exposed or betrayed by those you manipulated, roll+CON.
+ WIN: You face the fallout with cunning and survive. Gain 1 Clue about your betrayer's next move.
+ HIT: You survive but at a cost. Choose: lose all authority in this situation, or take Harm 1 from maintaining composure.
+ MISS: The exposure breaks you. You are stripped of your position and must flee or face immediate consequences.
+
+6) Final Desperation (Narrative +CHA)
+When all else fails and you face your end in desperation or defiance, make one last dramatic gesture that will be remembered. Describe your final act of defiance, manipulation, or revelation. The GM determines its impact on witnesses - fear, awe, pity, or contempt - and whether it changes the outcome. Your legacy is sealed.
+

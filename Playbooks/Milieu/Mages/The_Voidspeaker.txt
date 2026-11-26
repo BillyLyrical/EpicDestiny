@@ -1,0 +1,44 @@
+[II] The Voidspeaker | Heart: 3
+Caster: Level II: Eldritch (Void)
+Signature: Looks(Striking) Background(Outsider) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Augmented) Kit(Esoteric)
+
+You met The Thing That Lurks In The Darkness and it let you live, changed. Now shadows answer your call, coalescing into blades and bindings at your command. You can step sideways through the veil between worlds, becoming insubstantial as smoke, and when you kill in darkness you drink the life from your victims to mend your own wounds. But the Thing watches, waiting for you to overreach; every boon it grants carries a price, and sunlight remains your enemy, dissolving your creations into nothing. You are both wielder and servant of the void, growing stronger with each communion while losing something of yourself that may never return.
+
+Cantrips:
+- Create a small area of magical darkness no larger than your hand
+- Make an object briefly insubstantial so it passes through another object
+- Whisper a message that only one chosen person can hear
+- Cause shadows to momentarily take the shape of familiar forms
+- Chill the air around you until frost forms on nearby surfaces
+- Sense when something unseen is near, even if hidden
+
+1) Summon The Shadows (COMBAT +CON)
+When you call forth tendrils of darkness to ensnare or harm your enemies, roll+CON.
+ WIN: The shadows obey fully. Choose two: deal Harm 2 to a target; immobilize an enemy until they act; terrify witnesses so they hesitate before acting against you; the shadows linger as cover for you and allies.
+ HIT: The shadows answer but choose one: the effect is weaker (Harm 1 or only slows); the shadows affect an unintended target nearby; you feel drained, taking Harm 1.
+ MISS: The shadows turn hungry. They lash out at you for Harm 2 and something in them notices your presence.
+
+2) Knife In The Dark (CRAFTING)
+When you reach into darkness and pull forth a piece of it, you shape a blade made of shadow energy. Describe its form. Your shadow blade is an Exotic weapon with range hand that ignores armour. It cannot exist in direct sunlight; if exposed, it dissolves instantly. You may hold one such blade at a time.
+
+3) Cross The Veil (RISK +DEX)
+When you step partially into the land of shadows to become insubstantial, roll+DEX.
+ WIN: You pass through solid objects and mundane weapons miss you entirely. Magic and energy still affect you. Attacking or casting ends this state. When it ends, nothing follows you back.
+ HIT: You become shadowy but when the effect ends, something small from the land of shadows seeps out with you - describe a minor affliction or mark that persists until addressed.
+ MISS: You step too far in. Something larger notices and begins following; you must leave the shadow state immediately or be pulled deeper.
+
+4) Eyes Of The Abyss (EXPLORATION +WIS)
+When you peer into darkness to uncover hidden truths, roll+WIS.
+ WIN: You see clearly through any veil of shadows. Choose two: spot a hidden enemy or trap; learn one secret about your surroundings; gain a Clue about what lurks nearby; unsettle those watching so they reveal themselves.
+ HIT: You glimpse something useful but the knowledge costs you - take Harm 1 as your mind strains, or draw the attention of something dark that now knows you saw it.
+ MISS: Your senses fail. You overlook a real threat present in the scene; when others notice it, they react with alarm or hostility toward you for missing it.
+
+5) Hungering Darkness (COMBAT)
+When you deal melee damage to a living sentient being while standing in darkness or wielding your shadow blade, the wound is deeper and more grievous (+1 Harm) and you feel renewed strength, healing 2 points of your own wounds. If this attack kills them, heal an additional amount equal to their remaining Harm up to 5. Those who witness this feeding recoil in horror.
+
+6) Whispers Of The Void (MAGIC +CHA)
+When you commune with The Thing That Lurks In The Darkness for guidance or power, roll+CHA.
+ WIN: The Thing answers clearly. Choose two: gain a powerful boon appropriate to your need; learn a hidden truth about your situation; inspire terror in those who witness your communion; act on its guidance with full confidence.
+ HIT: The Thing answers but twists your request slightly in its favour, or the boon comes with a terrible cost you must accept immediately.
+ MISS: The Thing betrays you. It reveals something dreadful to everyone present about you or your companions, and marks you for future attention.
+

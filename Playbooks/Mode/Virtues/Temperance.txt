@@ -1,0 +1,38 @@
+[I] Temperance | Heart: 2
+Signature: Looks(Polished, Unassuming) Background(Trade, Academic) Drive(Duty, Survival) Weapon(Light, Improvised) Armour(Light, Standard) Mobility(Foot) Kit(Survival, Scholarly)
+
+A character of Temperance governs appetite, pace, and impulse through measured balance, turning self-restraint and knowing when to stop into leverage that scales from pacing a tense duel to rationing supplies, calming feuds, and holding lines against reckless escalation. Their steady hand avoids burnouts and rash bargains, yet measured caution can read as timid hesitation in sudden crises or hold back bold breakthroughs when a leap is needed.
+
+1) Measured Pace (Combat +DEX)
+When you pace a close-quarters fight carefully to conserve stamina and avoid overextending, roll+DEX.
+ WIN: You land a clean strike for Harm 2 and keep your footing balanced for the next exchange.
+ HIT: You inflict Harm 1, but yield ground to stay out of a heavy swing.
+ MISS: You hold back a fraction too long; take Harm 2 as pressure closes you in.
+
+2) Even Measure (Social +WIS)
+When you speak with calm, measured restraint to keep a negotiation steady and block rash promises, roll+WIS.
+ WIN: Tempers cool and they accept practical, bounded terms or reveal a Clue about their real limit.
+ HIT: The talk stays civil, but they press a tight condition or learn a Clue about your caution.
+ MISS: Your restraint gets read as weakness or stall tactics; take Harm 1 as friction spikes.
+
+3) Spot the Imbalance (Exploration +INT)
+When you examine a crew, stockpile, or gathering for excess, lopsided strain, or looming burnout, roll+INT.
+ WIN: You gain 2 Clues and pinpoint the exact pressure point about to snap or run dry.
+ HIT: You gain 1 Clue, but tip off someone relying on the imbalance that you see the crack.
+ MISS: You miss where the real strain sits; take Harm 1 as something gives way unexpectedly.
+
+4) Hold the Reins (Risk +WIS)
+When you force yourself to hold back or ration effort while every instinct urges charging in or going all-in, roll+WIS.
+ WIN: You keep your head, spot a safer angle, and claim a clean opening without overcommitting.
+ HIT: You stay in check, but take Harm 1 from sheer restraint or miss a fast window.
+ MISS: The pent-up urge breaks loose badly; take Harm 2 and get dragged into trouble.
+
+5) Rationed Truce (Narrative)
+When you impose measured limits, rationed shares, or a cooling-off pause on a heated scene or dispute, declare what excess stops or is rationed; immediate flare-ups subside, though hotheads push back against the leash.
+
+6) Steady Recovery (Recovery +CON)
+When you rest deliberately and avoid pushing past your limits after hard exertion, roll+CON.
+ WIN: You recover your poise, clear disorientation, and reduce incoming Harm by 1.
+ HIT: You steady yourself, but take Harm 1 from lingering stiffness or slow recovery.
+ MISS: The backlash catches up to you; take Harm 2 and lose momentum.
+

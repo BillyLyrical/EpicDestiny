@@ -1,0 +1,92 @@
+# The Sonic Grimoire
+
+A grimoire of acoustic sorcery, its pages hum faintly when opened, as if still vibrating from the last incantation spoken within them. This tradition manipulates vibration and frequency to shape reality - shattering stone with precise tones, silencing entire districts, or projecting a single voice across armies. Practitioners must master pitch, resonance, and timing; a misplaced note can backfire catastrophically. The magic demands physical exertion of the vocal cords and ears alike, leaving casters hoarse and ringing after prolonged use. Guilds of sonic mages guard their techniques jealously, trading frequencies like currency in underground markets where rare resonant crystals change hands for fortunes.
+
+## Cantrips
+- Hum a tone that makes nearby glass vibrate audibly.
+- Project your voice to sound as if coming from another room.
+- Create a brief pop of sound to startle or distract.
+- Muffle the noise of your footsteps for a few seconds.
+- Sing a note sharp enough to crack a small stone.
+- Emit a low rumble that can be felt but not heard.
+
+## Spells
+
+### Tier I
+
+1) Throw Voice (I, Sonic/Stealth, DEX)
+When you project your spoken voice or a specific sound to an unoccupied spot in a room:
+ WIN: The sound originates precisely where intended, completely fooling anyone present.
+ HIT: The sound lands, but choose 1: a sharp observer notices the unnatural direction, the sound is slightly distorted, or it attracts unwanted attention directly to you afterwards.
+ MISS: The sound echoes wildly, revealing your exact position. Mark XP.
+
+2) Fracturing Pulse (I, Sonic/Crafting, INT)
+When you direct a sharp frequency at a brittle object, lock, or glass container in your immediate presence:
+ WIN: The object shatters or snaps cleanly without damaging surrounding items.
+ HIT: The object breaks, but choose 1: the sharp crack makes a loud noise that alerts nearby guards, shrapnel causes collateral damage, or it takes several attempts to find the resonant frequency.
+ MISS: The frequency rebounds, cracking a piece of your own gear or ringing painfully in your ears. Mark XP.
+
+3) Melodic Cadence (I, Sonic/Social, CHA)
+When you speak or sing in harmonic frequencies to convey a hidden message directly to a target across a room:
+ WIN: They understand your exact intent clearly, while bystanders hear only pleasant background noise.
+ HIT: The message gets through, but choose 1: an attentive listener picks up on the hidden rhythm, the target misinterprets a vital detail, or you must keep repeating the refrain.
+ MISS: The melody stumbles, making your intent obvious to everyone in the room. Mark XP.
+
+4) Muffling Sphere (I, Sonic/Stealth, WIS)
+When you create a zone of dampened acoustics around yourself and your allies in a room:
+ WIN: All movement, speech, and actions within the zone produce zero sound.
+ HIT: The zone suppresses sound, but choose 1: sound from outside cannot enter either, the sphere flickers if anyone moves quickly, or it leaves a faint hum in the air.
+ MISS: The vibration collapses into an abrupt, loud popping sound. Mark XP.
+
+5) Concussive Wave (I, Sonic/Combat, STR)
+When you unleash a focused burst of pressurized sound at a single target or small group within arm's reach:
+ WIN: The target is thrown backward, knocked off their feet, and dazed.
+ HIT: The force strikes true, but choose 1: the blast makes enough noise to alert others nearby, fragile items in your immediate vicinity shatter, or the effort leaves you momentarily winded.
+ MISS: The shockwave recoils into you, knocking you flat and leaving your ears ringing. Mark XP.
+
+6) Siren Song (I, Sonic/Performance, CHA)
+When you project a mesmerizing acoustic melody directly at individuals in the room:
+ WIN: They lower their guard and stand transfixed for as long as you maintain the performance.
+ HIT: The targets are mesmerised, but choose 1: disciplined individuals resist the effect after a moment, breaking eye contact ends the spell for that target, or the strain on your voice limits how long you can hold it.
+ MISS: The performance turns into a harsh shriek, driving those nearby into an immediate defensive fury. Mark XP.
+
+### Tier II
+
+7) Echo Location (II, Sonic/Exploration, WIS)
+When you emit a subtle vibration to map out hidden spaces or listen through walls in an environment:
+ WIN: You gain a clear mental map of all chambers, passages, and unseen individuals within the area.
+ HIT: You discern the layout, but choose 1: dense materials blur key details, the pulse alerts creatures with sensitive hearing, or it takes several minutes of focus to filter the noise.
+ MISS: The vibration sets off acoustic traps or draws aggressive subterranean creatures. Mark XP.
+
+8) Shatter Fortress (II, Sonic/Combat, INT)
+When you strike the resonant frequency of a barrier, door, or fortified position in your area of operation:
+ WIN: Stone, metal, and wooden defences crumble into rubble, opening a clear breach for your forces.
+ HIT: The fortification breaks, but choose 1: the collapsing debris partially blocks your own path forward, the deafening roar disorients nearby allies, or the structural stress spreads to adjacent walls.
+ MISS: The vibration amplifies without breaking the target, causing catastrophic collapse directly under you. Mark XP.
+
+9) Vox Imperatoria (II, Sonic/Narrative, CHA)
+When you project your voice across a battlefield or large open area as an omnipresent broadcast:
+ WIN: Every soul in the area hears your voice clearly above all other noise, and your commands carry crushing authority.
+ HIT: Your voice carries across the region, but choose 1: the roar causes panic among untrained civilians nearby, enemy casters pinpoint your exact coordinates, or the acoustic distortion makes your voice sound terrifying rather than persuasive.
+ MISS: Your voice shatters into violent feedback, deafening you and all troops in close proximity. Mark XP.
+
+10) Void of Silence (II, Sonic/Risk, WIS)
+When you strip all sound from a specific zone such as a large room or enclosed courtyard:
+ WIN: Absolute silence falls; spellcasting verbal components fail within the area, speech becomes impossible, and panic sets in among organized units.
+ HIT: The silence takes hold, but choose 1: your own side is equally hindered by the lack of communication, sight-based signals become hyper-effective for the enemy, or maintaining the vacuum causes physical pain to those inside.
+ MISS: Sound returns all at once in a thunderous sonic boom that devastates the immediate area. Mark XP.
+
+### Tier III
+
+11) Anthem of the Realm (III, Sonic/Narrative, CHA)
+When you send a harmonic tone vibrating through the bedrock of an entire domain or faction territory:
+ WIN: Structures align, messages reverberate in every home within the region, and the entire population feels the emotional intent of your song.
+ HIT: The song sweeps through the realm, but choose 1: geological fault lines shift causing minor tremors, ancient subterranean beasts stir from slumber, or the harmonic resonance leaves stone defences fragile for weeks.
+ MISS: The planetary frequency ruptures, bringing down towers and fortresses across the kingdom. Mark XP.
+
+12) The Creation Chord (III, Sonic/Thematic, INT)
+When you speak or play a fundamental vibrational frequency that reshapes the landscape of an entire domain:
+ WIN: Matter reorganises at your command - unmaking mountain ranges, turning solid earth to liquid, or reshaping planar boundaries within the region.
+ HIT: Reality rewrites itself to your tune, but choose 1: the chord tears open dimensional rifts at the edges of the domain, your own physical form begins to dissolve into pure sound, or the cosmic noise attracts entities from outside space.
+ MISS: You hit a catastrophic dissonance, shattering the physical law of density and causing matter across the world to lose cohesion. Mark XP.
+

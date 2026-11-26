@@ -1,0 +1,44 @@
+[Tier III] Arch Mage | Heart: 2
+Caster: Level III: Arcane (Abjuration, Evocation)
+Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+You are the Arch Mage in your tower, a geopolitical player who treats nations as pawns and knowledge as a weapon. Your desire is absolute leverage over every faction that matters, achieved not through open war but through arcane sanctions, whispered secrets, and unbreakable oaths. You habitually manipulate rulers into furthering your agenda, withhold vital information to exploit supplicants, and entangle enemies in bureaucratic sorcery. The contradiction lies in your grand ambition clashing with the petty reality of red tape, embargoes, and the constant risk that your meddling will be exposed. You exploit everyone - disgraced nobles become your cat's-paws, rivals are economically strangled, and distant powers are scryed upon until they know they are watched. Your presence complicates every situation by adding layers of intrigue, oaths, and hidden agendas. Over time, you may reshape kingdoms from behind your desk, but the tragicomedy is that your greatest weapon is often a well-timed legal technicality or an embargo on enchanted goods.
+
+Cantrips:
+- Seal documents with unbreakable arcane wax.
+- Summon a quill that writes in invisible ink.
+- Create a brief illusion of a towering figure behind you.
+- Cause a rival's tea to taste of ash for an hour.
+- Teleport a single letter between your tower and any city.
+- Make a minor object appear ancient and valuable.
+
+1) The Puppeteer's Gambit (Social +INT)
+When you manipulate a faction or ruler into furthering your agenda, roll+INT.
+ WIN: They act exactly as you intend, unaware of your hand. Gain a Clue about their inner workings.
+ HIT: They comply but demand a concession or suspect your involvement; choose one.
+ MISS: Your meddling is exposed; they turn on you with lethal intent and alert their allies.
+
+2) Arcane Sanctions (Social +CHA)
+When you wield your tower's arcane supremacy to economically strangle a rival, roll+CHA.
+ WIN: Their coffers bleed dry; they must kneel or collapse within days.
+ HIT: They suffer but find an ugly workaround - smuggling, dark pacts, or allying with your enemies.
+ MISS: They retaliate with their own embargo; your tower's luxuries vanish overnight and prices triple.
+
+3) The Scholar's Cruelty (Thematic)
+When you withhold vital knowledge to exploit a supplicant, they must choose one:
+- Swear an unbreakable oath on terms you define.
+- Pay in something irreplaceable like a memory or heir.
+- Walk away ignorant; they will seek revenge when able.
+
+4) The Tower's Whisper (Exploration +WIS)
+When you scry upon a distant power's secrets, roll+WIS.
+ WIN: You uncover a truth so damning it could topple them; gain two Clues.
+ HIT: You learn something useful but leave traces; they know they have been watched and will guard against you.
+ MISS: Your prying eyes gaze upon something that gazes back; take Harm 1 and lose one Clue you hold.
+
+5) The Bureaucracy of Sorcery (Social)
+When you entangle an enemy in arcane legalities or diplomatic red tape, they are Delayed, Hindered, or Forced to Parley - your choice. If they commit an unforgivable breach of protocol, publicize it and gain a Clue about their weakness.
+
+6) The Exile's Revenge (Thematic)
+When you offer sanctuary to a disgraced noble, general, or rogue wizard, they become your cat's-paw. Tell them one Lie and one Truth about their enemies. No matter how they fare, their struggle benefits you; gain a Clue when they act.
+

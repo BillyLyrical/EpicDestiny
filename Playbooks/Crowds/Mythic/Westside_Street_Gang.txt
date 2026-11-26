@@ -1,0 +1,42 @@
+[I] Crowds / Westside Street Gang | Heart: 2 | Size: 3 | Morale: 3
+Population: ~80 dancers, corner boys, and street youths across three city blocks in matching satin jackets
+Signature: Looks(Striking) Background(Underworld) Drive(Territorial Pride) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Westside Street Gang settles disputes with synchronized dance, finger-snapping rhythm, and polished switchblades. Their Ringleader craves theatrical glory while the corner boys want quiet turf control; this tension simmers beneath every performance. The gang's reputation as entertainers lets them gather openly until blades flash - a mask that slips when routines falter or police arrive mid-number.
+
+1) Dance of Defiance (PERFORMANCE +DEX)
+When the gang performs a synchronized aggressive routine to intimidate rivals or impress onlookers, roll+DEX.
+ WIN: You dazzle and cow everyone present; they yield ground or back off entirely.
+ HIT: The routine impresses but choose 1: dancers get out of sync and step Morale down by 1, you exhaust yourselves for Harm 1, or the beat police arrive to watch closely.
+ MISS: You trip up mid-routine; become a laughingstock as rivals close in and step Morale down by 1.
+
+2) Street Rumble (COMBAT +STR)
+When the gang engages in an alleyway showdown using switchblades and chains, roll+STR.
+ WIN: You dominate with flair and drive off the enemy; they flee wounded.
+ HIT: You hold the line but choose 1: step Size down by 1 as members take hits, suffer Harm 2 yourself, or cause collateral damage that angers locals.
+ MISS: The gang gets overwhelmed and scattered; take Harm 3 and step Morale down by 1.
+
+3) Street Serenade (SOCIAL +CHA)
+When a gang member sings to sway an individual's heart or charm an authority figure, roll+CHA.
+ WIN: The target is deeply moved and yields to your request or opens a door for you.
+ HIT: The song touches them but choose 1: they demand a favour in return, step Morale down by 1 as rivals heckle the final note, or reveal too much about your plans.
+ MISS: The performance falls flat or offends; take Harm 1 from sudden hostility and lose their goodwill entirely.
+
+4) Snap Judgment (EXPLORATION +WIS)
+When the gang uses street-honed instincts to navigate back-alleys or spot incoming danger, roll+WIS.
+ WIN: You spot every threat, ambush, and hidden escape route in the area; gain 2 Clues.
+ HIT: You spot the danger but choose 1: step Morale down by 1 to bypass it, learn only 1 route, or leave behind a signature gang marker that draws attention.
+ MISS: You walk straight into an ambush or dead-end alley; take Harm 2 and step Morale down by 1.
+
+5) Turf Wall (RISK +CON)
+When the gang stands firm to defend their home block or protect an innocent from intruders, roll+CON.
+ WIN: You hold the block securely, repelling the threat entirely; step Morale up by 1.
+ HIT: You defend the block but choose 1: take Harm 2, step Size down by 1 as members absorb the assault, or damage the block's infrastructure.
+ MISS: The defense breaks down; lose control of the block, take Harm 3, and step Morale down by 1.
+
+6) Street Smart Intel (NARRATIVE +INT)
+When the gang gathers intelligence through corner boys, local gossip, or street-level observation, roll+INT.
+ WIN: You get exact lowdown on rival plans, police movements, or hidden loot; gain 3 Clues.
+ HIT: You get useful intel but choose 1: step Morale down by 1 to pay off a snitch, the information is slightly outdated, or you reveal your interest to rivals.
+ MISS: The snitch feeds you false intel; take Harm 1 and fall into a trap that steps Morale down by 1.
+

@@ -1,0 +1,38 @@
+[II] Barbarian / Conan | Heart: 4
+Signature: Looks(Imposing) Background(Outsider) Drive(Ambition) Weapon(Heavy) Armour(None) Mobility(Foot) Kit(Combat)
+
+Conan is a primeval force of savagery and instinct, driven by lust for gold, women, and glory while despising the gilded cages of civilization. He roars into battle like a beast, seizes power with bloody hands, and breaks free from any chain that dares bind him. Yet every throne he claims costs him something of his wild freedom - he is both conqueror and fugitive, forever choosing between the weight of power and the lightness of the open road.
+
+1) By Crom's Fury (COMBAT +STR)
+When you enter battle with a roar and charge into the fray, roll+STR.
+ WIN: Choose two: strike down one foe instantly; terrify others so they falter or flee; take no harm this round.
+ HIT: Choose one of the above.
+ MISS: Your rage leaves you open - take Harm 2 but deal double damage to your first target.
+
+2) King for a Day (SOCIAL +CHA)
+When you seize power in a lawless land or claim authority over frightened people, roll+CHA.
+ WIN: They accept you as ruler - gain their loyalty and resources for now.
+ HIT: They obey but whisper of rebellion; choose one: outside threats stir or internal dissent grows.
+ MISS: Your rule collapses quickly - take Harm 1 from a betrayal and lose whatever you gained.
+
+3) The Lament of Lost Civilizations (EXPLORATION +WIS)
+When you stand amid ancient ruins or examine forgotten artefacts, roll+WIS.
+ WIN: The past reveals a secret to you - gain a Clue about treasure, hidden foes, or lost lore.
+ HIT: You learn something vital but awaken something else; an ancient threat stirs and takes notice of you.
+ MISS: The ghosts of the past torment you - take Harm 1 and lose track of your current goal.
+
+4) Steel Against Sorcery (RISK +CON)
+When you defy a wizard's curse or stand firm against magical trickery, roll+CON.
+ WIN: Your primal will shatters their magic - the spell fails completely.
+ HIT: You resist but they mark you; the wizard now knows your name and location.
+ MISS: The magic takes hold - take Harm 2 and suffer one lasting effect of the curse or enchantment.
+
+5) Wolves at My Heels (STEALTH +DEX)
+When you are hunted by kings, demons, or other powerful pursuers, roll+DEX.
+ WIN: Choose two: ambush your hunters; steal their advantage or supplies; vanish into the wild completely.
+ HIT: Choose one of the above.
+ MISS: You escape but leave behind blood trails and stolen goods that will draw worse attention.
+
+6) The Price of Freedom (THEMATIC)
+When you achieve a major goal - winning a throne, claiming great treasure, or defeating a legendary enemy - choose one. Keep your prize and gain its lasting benefits, but attract the attention of greater powers who will come for it. Or abandon your prize to return to the wilds, losing the advantage but shedding all current pursuers and obligations.
+

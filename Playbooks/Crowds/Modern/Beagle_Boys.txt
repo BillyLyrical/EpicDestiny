@@ -1,0 +1,42 @@
+[I] Crowds / Beagle Boys | Heart: 2 | Size: 1 | Morale: 3
+Population: A ragged crew of 4-8 cousins and hangers-on in mismatched suits
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Beagle Boys are a ragged crew of cousins and hangers-on who survive on petty crime, mutual betrayal, and an unshakeable belief that they're one big score away from respectability. Cousin Brute wants to lead with force; Sly Sam schemes in the shadows; Old Man Beagle clings to outdated plans from his glory days. The fault line runs through every job: loyalty to the crew versus individual ambition. Any Beagle Boy can claim leadership in a crisis, but only if the others are too busy arguing or running - a rule that creates both opportunity and chaos. They're small enough to slip through alleys but too many for true stealth, leaving evidence everywhere and panicking noisily when cornered.
+
+1) Heist Gone Wrong (RISK +INT)
+When you try to salvage value from a criminal job that's already gone sideways, roll+INT.
+ WIN: You escape with something useful - pick 1: a valuable item, leverage over someone involved, or a clean exit route.
+ HIT: You get something but pay a price - pick 1: take Harm 1, leave evidence tying you to the job, or owe a favour for help escaping.
+ MISS: The job collapses entirely. You're caught, injured, or left with nothing but a story.
+
+2) Family First (NARRATIVE +CHA)
+When you put the crew's needs ahead of your own in a moment of crisis, roll+CHA.
+ WIN: Your sacrifice pays off. The crew gains a clear advantage and your standing with them rises.
+ HIT: The crew benefits but you suffer - pick 1: take Harm 1, lose something important to you, or attract unwanted attention from enemies.
+ MISS: Your sacrifice backfires. The crew questions your judgement or loyalty, stepping Morale down by 1.
+
+3) Scrappy Improvisation (RISK +DEX)
+When you jury-rig an escape or solution from scraps and spare parts under pressure, roll+DEX.
+ WIN: Your quick thinking works. You create a clear advantage or escape unscathed.
+ HIT: It works but at a cost - pick 1: break or lose something important, draw unwanted attention, or leave a mess that will come back to haunt you.
+ MISS: Your improvisation makes things worse. You're in an even stickier situation and take Harm 1 from the attempt.
+
+4) Dog-Eat-Dog World (SOCIAL +INT)
+When you set up a betrayal or double-cross to gain an edge, roll+INT.
+ WIN: Your betrayal goes off without a hitch. You gain a significant advantage and they don't see it coming.
+ HIT: It works but - pick 1: they find out and vow revenge, you lose the trust of someone who mattered to you, or you gain a new enemy in the process.
+ MISS: Your betrayal backfires spectacularly. You're left worse off than before and step Morale down by 1 as the crew sees your treachery.
+
+5) Down but Not Out (RECOVERY +CON)
+When the crew is exhausted, beaten, or at its limit but refuses to give up, roll+CON.
+ WIN: You find a hidden reserve of strength. Clear 1 Harm from any member and the crew pushes forward with renewed drive.
+ HIT: You push through but - pick 1: someone exhausts themselves (they're spent until they rest), you leave something important behind, or attract attention from someone who sees your potential.
+ MISS: The pressure breaks you. Someone collapses and the crew's situation worsens dramatically, stepping Morale down by 1.
+
+6) The Beagle Boys' Code (SOCIAL +CHA)
+When you appeal to the unwritten code of the criminal underworld to call in a favour or demand respect, roll+CHA.
+ WIN: They honour the code. You get what you asked for and your reputation grows.
+ HIT: They comply but - pick 1: they demand something in return, they resent you and will seek payback, or they only help halfway leaving you to handle the rest.
+ MISS: They laugh in your face. Your reputation takes a hit and step Morale down by 1 as the crew's standing crumbles.
+

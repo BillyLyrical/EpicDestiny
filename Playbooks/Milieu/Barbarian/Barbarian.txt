@@ -1,0 +1,41 @@
+[II] Barbarian / Barbarian | Heart: 3
+Signature: Looks(Imposing) Background(Outsider) Drive(Ambition) Weapon(Heavy) Armour(Light) Mobility(Ridden) Kit(Combat)
+
+A noble savage from distant lands who speaks in verse and follows a rigid code of honour, yet fights with primal rage that often harms friends as much as foes. Grand ambition constantly collides with petty reality - seeking glory through conquest while creating chaos wherever they tread. Their leadership inspires warriors but their recklessness invites disaster; every victory carries the seed of overreach.
+
+1) Unleash Primal Fury (COMBAT +STR)
+When you fight with rage and abandon, roll+STR.
+ WIN: You deal Harm 3 and choose one: knock them down, push them back, or frighten nearby foes into fleeing.
+ HIT: You deal Harm 2 but choose one: take Harm 1 from your own momentum, lose your balance, or make enough noise to draw reinforcements.
+ MISS: Your rage blinds you - you miss entirely and take Harm 2 from overextending yourself.
+
+2) Rally the Warriors (SOCIAL +CHA)
+When you lead or inspire warriors in battle, roll+CHA.
+ WIN: They follow your orders with renewed vigour and strike first this round.
+ HIT: They follow but choose one: hesitate for a moment, complain loudly about the risk, or demand extra spoils afterward.
+ MISS: Your leadership falters - they disobey or desert you at the worst possible moment.
+
+3) Endure the Wild (RISK +CON)
+When you endure harsh conditions or scarce resources, roll+CON.
+ WIN: You suffer no ill effects and gain a useful insight about your surroundings.
+ HIT: You survive but choose one: take Harm 1 from exposure, lose some supplies to the elements, or attract unwanted attention with your struggle.
+ MISS: The wild claims its due - you take Harm 2 and face a serious setback.
+
+4) Track Your Prey (EXPLORATION +WIS)
+When you track or hunt prey through difficult terrain, roll+WIS.
+ WIN: You find them and catch them completely off guard.
+ HIT: You find them but choose one: they are aware of your approach, they have backup nearby, or they have set a trap for pursuers.
+ MISS: You lose the trail entirely - or worse, become the hunted yourself.
+
+5) Plunder in Chaos (THEMATIC +DEX)
+When you plunder or loot something of value during confusion, roll+DEX.
+ WIN: You find something valuable and hidden that others missed entirely.
+ HIT: You find something useful but obvious - someone else is already eyeing it covetously.
+ MISS: In the chaos you grab something worthless or dangerous instead of what you wanted.
+
+6) Seize the Tide (NARRATIVE +INT)
+When you seize or create an opportunity that changes the course of events, roll+INT.
+ WIN: You act at the perfect moment and gain a decisive advantage over your opponents.
+ HIT: You act well but choose one: the advantage is temporary, it has an unpleasant side effect, or it draws unwanted attention from powerful figures.
+ MISS: You misjudge the moment entirely and cause a disaster that worsens everyone's situation.
+

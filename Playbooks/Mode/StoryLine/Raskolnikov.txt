@@ -1,0 +1,43 @@
+[II] Raskolnikov | Heart: 1
+Signature: Looks(Unassuming) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+A brilliant but physically fragile former student who has constructed a grand theory justifying murder for "extraordinary" men. You believe yourself above ordinary moral law, yet your guilt will manifest in fever, paranoia, and social collapse until you either confess or break entirely. Your crime is not the act itself but the delusion that made it seem necessary - and the long, humiliating reckoning that follows.
+
+1) The Theory of Extraordinary Men (Thematic +INT)
+When you justify a terrible act by appealing to your own exceptional nature, roll+INT.
+ WIN: You believe yourself completely; state one grand truth about human nature that justifies it. This becomes "The Theory" in the fiction.
+ HIT: You mostly believe it, but someone nearby notices the strain in your voice or eyes. They gain a Clue about your inner conflict.
+ MISS: The theory collapses under its own weight. You still do the act, but now you know it is meaningless - and everyone around you can tell by your face.
+
+2) The Act Itself (Risk +CON)
+When you commit the terrible deed you have theorised about, roll+CON.
+ WIN: You complete it cleanly. Take Harm 1 from shock but otherwise succeed fully.
+ HIT: You complete it, but something goes wrong in execution - an extra victim, a witness, or damning evidence left behind. Choose one.
+ MISS: The act overwhelms your fragile body and mind. You faint, flee in panic, or botch it catastrophically. Take Harm 2 and the GM describes how reality exceeds your theory.
+
+3) Guilt Eats You Alive (Narrative +WIS)
+When guilt manifests physically or socially - a fever, a slip of the tongue, an inability to sleep - roll+WIS.
+ WIN: You suppress it long enough to function. Take Harm 1 from exhaustion but maintain your cover.
+ HIT: You suppress it visibly, but at a cost. Choose: you alienate someone who cares about you through coldness; or you become paranoid and accuse an innocent person; or you have a public breakdown that draws attention.
+ MISS: The guilt breaks through completely. You confess to someone (not necessarily the authorities), reveal your secret in a fit, or do something self-destructive that exposes you.
+
+4) The Cat-and-Mouse Game (Social +INT)
+When an investigator or rival tries to psychologically unnerve you into revealing yourself, roll+INT.
+ WIN: You read their strategy and turn it back on them. They waste time pursuing a false lead of your planting.
+ HIT: You hold your ground but they gain something - a Clue about your character, or they force you into a position where you must lie dangerously close to the truth.
+ MISS: Their psychological pressure cracks you open. You reveal more than intended, perhaps even volunteering information in a desperate attempt to end the interrogation.
+
+5) Breaking Point (Thematic +WIS)
+When you can no longer bear the weight of your secret and decide to confess or be caught, roll+WIS.
+ WIN: Your confession is complete and genuine. You gain one moment of true clarity about yourself and your crime - state it. Those present must acknowledge its truth.
+ HIT: You confess but it is messy - partial, contradictory, or timed badly. The authorities get what they need but you lose any chance at dignity or understanding from others.
+ MISS: You try to confess but break down incoherently. They hear your words but interpret them as madness rather than truth. Your suffering is real but meaningless to those who witness it.
+
+6) Siberian Winter (Recovery +CON)
+When you endure the long punishment of exile, hard labour, or spiritual desolation seeking redemption, roll+CON.
+ WIN: You find something worth living for in the suffering - a person, a purpose, or peace. Describe it concretely.
+ HIT: You survive and grow stronger, but at a cost. Choose: you lose your former identity entirely; or you become bitter about those who did not share your fate; or redemption comes too late to matter to anyone else.
+ MISS: The suffering hollows you out. You endure physically but spiritually die - becoming one of the faceless convicts you once despised as "ordinary."
+
+Your Guilt is Visible: No matter how well you conceal your crime, those who spend significant time with you eventually notice something wrong. Once per session, when someone close to you confronts you about your changed nature (not the specific crime), roll+WIS: on 10+ you deflect them; on 7-9 they believe you but gain a Clue about your guilt; on miss they press further and you must confess or drive them away permanently.
+

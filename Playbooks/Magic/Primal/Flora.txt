@@ -1,0 +1,87 @@
+# The Flora Grimoire
+
+The Verdant Codex records the old pacts between mortals and the growing world. Its pages smell of damp soil and crushed leaves, stained with sap that never quite dries. The magic within does not command nature but negotiates with it; every spell is a transaction, drawing on the slow, patient hunger of roots and spores. Practitioners speak of ancient spirits sleeping in timber and stone, roused by blood or breath to act as proxies against steel and fire. The cost is rarely coin - more often it is exhaustion, exposure, or the risk that the growth will not stop when desired. Those who wield these arts walk a fine line between gardener and weed, for the same force that entangles an enemy can strangle its master if the balance tips.
+
+Cantrips
+- Summon a quick-growing vine to trip an unwary enemy in close combat.
+- Make a single seed burst forth as a sharp, tangled bramble.
+- Apply a poultice of crushed leaves to close a shallow wound.
+- Release a sudden cloud of bright, distracting pollen into the air.
+- Temporarily harden your skin like rough bark to resist a strike.
+- Place your hand on soil to sense the strength of nearby roots.
+
+Tier I
+1) Entangling Vines (I, Flora/Combat, WIS)
+When you sprout rapid plant growth around a foe in a room or small skirmish:
+ WIN: Thorny vines pin them in place, preventing movement and rendering them vulnerable.
+ HIT: They are entangled, but choose 1: they can still use ranged attacks, the vines wither after a single moment, or you step into an exposed position to maintain the growth.
+ MISS: The vines whip wildly out of control, tangling your own limbs instead. Mark XP.
+
+2) Thorn Lash (I, Flora/Combat, DEX)
+When you strike with a barbed, flexible tendril at an enemy in close proximity:
+ WIN: You strike true, tearing through armour and pulling the target off balance.
+ HIT: The tendril strikes, but choose 1: it snaps upon impact, the target drags you towards them, or the barbs get caught in heavy gear.
+ MISS: The tendril recoils violently, striking an ally or cutting your hand. Mark XP.
+
+3) Pathfinder's Touch (I, Flora/Exploration, WIS)
+When you urge undergrowth to clear a path or conceal your tracks in a small area:
+ WIN: The foliage parts smoothly for your movement and immediately snaps shut behind you, hiding your trail completely.
+ HIT: The trail opens, but choose 1: sharp brambles cause minor cuts, the cleared path remains visible to keen trackers, or it takes several minutes to force the growth open.
+ MISS: The undergrowth closes in tightly, trapping you in a dense web of brush. Mark XP.
+
+4) Extractor's Sap (I, Flora/Crafting, INT)
+When you harvest sap, spores, or leaves from nearby plants to brew a quick poison or remedy:
+ WIN: You create a potent dose of toxin or a natural healing salve ready for immediate use.
+ HIT: You extract the concoction, but choose 1: the mixture is volatile and degrades by the end of the scene, it requires a rare catalyst from your kit, or the fumes leave you dizzy.
+ MISS: You harvest a toxic strain by mistake, poisoning yourself upon contact. Mark XP.
+
+5) Choking Wall (I, Flora/Exploration, WIS)
+When you summon a dense barricade of poisonous brambles across a doorway, corridor, or small breach:
+ WIN: An impenetrable wall of razor-sharp thorns and toxic spores blocks all passage and line of sight.
+ HIT: The wall rises, but choose 1: toxic fumes blow back towards your allies, it leaves small gaps agile foes can squeeze through, or maintaining it drains your stamina heavily.
+ MISS: The wall erupts erratically, cutting off your own retreat in the room. Mark XP.
+
+6) Ruinous Overgrowth (I, Flora/Narrative, STR)
+When you cause massive roots to swell and tear through a single structure, doorway, or small area:
+ WIN: Foundations crack, stone walls collapse, and artificial structures are reclaimed by living growth.
+ HIT: The structure collapses, but choose 1: the falling debris threatens friendly troops, the roots spread wildly into neighbouring rooms, or the effort leaves you exhausted.
+ MISS: The roots buckle without breaking the structure, sending tremors that knock you flat. Mark XP.
+
+Tier II
+7) Verdant Mantle (II, Flora/Stealth, DEX)
+When you weave surrounding foliage into living camouflage for a squad or group in a wild environment:
+ WIN: Your team becomes completely invisible to sight and scent as long as you remain still.
+ HIT: The camouflage holds, but choose 1: rustling leaves betray your location if anyone moves, it dissolves the moment anyone attacks, or sharp nettles irritate your team's skin.
+ MISS: The plants wither away suddenly, leaving your entire group exposed in the open. Mark XP.
+
+8) Awaken Treant Guard (II, Flora/Combat, WIS)
+When you rouse ancient trees into towering guardians across a skirmish line or fortified position:
+ WIN: Massive living timber beasts march forward, smashing enemy lines and absorbing siege fire.
+ HIT: The ancient trees awaken, but choose 1: they act with slow, indiscriminate aggression, they collapse into firewood after one major assault, or maintaining control requires your total concentration.
+ MISS: The ancient spirits reject your command, turning their wrath upon you for disturbing their rest. Mark XP.
+
+9) Spore Storm (II, Flora/Risk, INT)
+When you release a cloud of paralytic or hallucination-inducing spores over a troop formation or battlefield area:
+ WIN: Enemy forces fall into fits of paralysis or violent hallucinations, shattering their rank and file.
+ HIT: The spores spread, but choose 1: shifts in the wind blow the cloud into friendly lines, the spores cause permanent ecological damage to the soil, or the effect wears off rapidly.
+ MISS: The spore cloud ignites or backfires, filling your own lungs with toxic dust. Mark XP.
+
+10) Sylvan Dominance (II, Flora/Narrative, WIS)
+When you command the plant life of tactical terrain or skirmish ground to bend to your strategic will:
+ WIN: Trees shift to block enemy supply lines, roots trip marching units, and secret pathways open for your forces.
+ HIT: The terrain reshapes, but choose 1: the landscape becomes permanently treacherous to all travellers, the shifting earth sets off landslides, or the magic burns out the local soil for years.
+ MISS: The wild vegetation rebels, entombing your own vanguard in thick brush. Mark XP.
+
+Tier III
+11) Primeval Barrier (III, Flora/Narrative, WIS)
+When you raise a realm-spanning wall of living ironwood and thorny canopy across an entire domain's border or stronghold perimeter:
+ WIN: The domain is completely enclosed by an impassable green fortress, repelling invading armies and airborne threats.
+ HIT: The barrier forms, but choose 1: trade and contact with the outside world are completely severed, dark subterranean beasts thrive beneath the canopy, or the barrier requires annual blood sacrifices to stay alive.
+ MISS: The primeval growth spreads inward instead, consuming the domain's farmlands and cities in wild jungle. Mark XP.
+
+12) Global Reclamation (III, Flora/Thematic, WIS)
+When you invoke the primordial spirit of the earth to blanket an entire domain or regional landscape in vibrant, untamed wilderness:
+ WIN: Cities dissolve into soil, ancient forests cover all land, and artificial structures crumble as nature reclaims the area.
+ HIT: Reality is reclaimed, but choose 1: all mortal civilisation is set back to primitive survival, your own form turns permanently to wood and stone, or aggressive apex beasts proliferate across the region.
+ MISS: The global eruption of plant life leeches all oxygen and nutrients from the atmosphere, suffocating all animal life in the domain. Mark XP.
+

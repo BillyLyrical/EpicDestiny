@@ -1,0 +1,41 @@
+[I] Goblin / Night Goblin | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+Night Goblins are the sneaky, mushroom-obsessed denizens of the darkest caves and deepest tunnels. Their lives are a chaotic blend of superstition, violence, and hallucinogenic fungi. With wide glowing eyes, tattered robes, and an insatiable appetite for mischief, they terrify the underground with shrill cackles echoing through darkness. Masters of ambush and sabotage, their crude weapons and toxic mushrooms make them threats far beyond their size.
+
+1) Shroom-Induced Frenzy (RISK +CON)
+When you consume a handful of hallucinogenic mushrooms before facing danger, roll+CON.
+ WIN: You enter a frenzied state; your attacks deal Harm 2 until the scene ends.
+ HIT: You gain the frenzy but see visions that distract you; choose one: an enemy gains advantage on their next attack against you, or you must cackle loudly, revealing your position to all nearby foes.
+ MISS: The shrooms are too potent; you collapse into a gibbering heap, twitching and babbling about glowing worms while enemies close in.
+
+2) Sneaky Stabba (COMBAT +DEX)
+When you ambush a foe from the shadows with a surprise strike, roll+DEX.
+ WIN: Your attack is devastating; deal Harm 2 and your foe must drop what they hold or flee one space away from you.
+ HIT: You strike true but your triumphant cackling gives you away; deal Harm 1 and all nearby enemies now know exactly where you are hiding.
+ MISS: You trip over your own feet, stabbing the air with a mighty whoop that echoes uselessly. Take Harm 1 as your weapon clatters away into darkness.
+
+3) Fungus Farm (CRAFTING +WIS)
+When you cultivate a patch of toxic or magical mushrooms in a dark corner, roll+WIS.
+ WIN: The fungi grow quickly and yield potent effects; gain one Clue about their properties (poison, healing, or hallucination).
+ HIT: The mushrooms grow but are unstable; gain the Clue but they attract unwanted attention from something skulking nearby that now approaches cautiously.
+ MISS: The fungi mutate into something dangerous that turns on you; take Harm 1 and lose any materials used in cultivation.
+
+4) Squig Herder (RISK +CHA)
+When you unleash a squig, a ravenous bouncing ball of teeth, on your enemies, roll+CHA.
+ WIN: The squig wreaks havoc; it deals Harm 2 to one enemy and causes others to hesitate or flee in panic.
+ HIT: The squig attacks but is hard to control; deal Harm 1 to an enemy but it may turn on you or an ally next scene when least expected.
+ MISS: The squig escapes your control entirely, bouncing off into the darkness with a satisfied gurgle. It will return later, hungrier than before.
+
+5) Cave Echoes (PERFORMANCE +CHA)
+When you use the acoustics of caves to amplify your voice and intimidate foes, roll+CHA.
+ WIN: Your voice booms through tunnels like thunder; enemies must yield ground or reveal what they fear most aloud for all to hear.
+ HIT: The echoes are effective but draw unwanted attention from deeper in the darkness where older things listen intently.
+ MISS: The sound disturbs something ancient and terrible that turns its attention toward you with slow, deliberate curiosity.
+
+6) Poisoned Blade (COMBAT +INT)
+When you coat your weapon in toxic mushroom juice before striking, roll+INT.
+ WIN: The poison is potent; your next attack deals Harm 2 and causes a debilitating effect - choose one: foe drops their weapon or stumbles back two spaces.
+ HIT: The poison works but is unstable; deal Harm 1 with the chosen effect but it may affect you or an ally later this scene in unpredictable ways.
+ MISS: The poison is inert or backfires spectacularly; take Harm 1 from handling it and your weapon is ruined, dripping useless slime onto the ground.
+

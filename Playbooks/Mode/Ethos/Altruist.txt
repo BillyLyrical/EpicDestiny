@@ -1,0 +1,38 @@
+[I] Ethos / Altruist | Heart: 2
+Signature: Looks(Unassuming) Background(Clerical) Drive(Protection) Weapon(None) Armour(Light) Mobility(Foot) Kit(Medical, Influence)
+
+You give until it hurts - and then you keep giving. Your compassion is genuine but relentless, turning every encounter into an opportunity to help, heal, or sacrifice yourself for someone else's benefit. People trust you instinctively, yet your selflessness creates debts they cannot repay and burdens you cannot escape. You see everyone's pain as your responsibility, which means you never stop carrying weight that isn't yours. The tragedy is simple: the more you give, the less there is of you left to give - but stopping feels like betrayal.
+
+1) Selfless Sacrifice (RISK +CON)
+When an ally within reach faces harm and you throw yourself in their path, roll+CON.
+ WIN: They are unharmed; you take Harm 2 instead.
+ HIT: You take Harm 3 and they still suffer Harm 1.
+ MISS: You take Harm 4 and fail to protect them - they take the full damage as well.
+
+2) Healing Touch (MAGIC +WIS)
+When you lay hands on someone wounded or afflicted to ease their suffering, roll+WIS.
+ WIN: Their wounds close and ailment fades; they recover fully.
+ HIT: They recover but you feel their pain wash over you - take Harm 1.
+ MISS: You absorb their condition entirely; they are well but now you suffer what plagued them.
+
+3) Empathic Insight (SOCIAL +INT)
+When you genuinely try to understand someone's hidden feelings or true needs, roll+INT. Choose 2 on a WIN, 1 on a HIT:
+ - Learn a secret they keep from everyone
+ - Know exactly what would comfort or help them
+ - See clearly if they are lying to you
+ - Understand the fear driving their actions
+ - Realise how they truly view you
+On a MISS, they sense your probing and feel exposed or resentful; they withdraw or become hostile.
+
+4) Peacemaker's Word (SOCIAL +CHA)
+When you mediate between conflicting parties with sincere fairness, roll+CHA.
+ WIN: They reach a lasting agreement and both respect your judgement.
+ HIT: Agreement is reached but one party feels slighted or resentful towards you.
+ MISS: Your interference escalates the conflict; both sides blame you for stirring things up.
+
+5) Shared Burden (RISK +WIS)
+When someone carries a suffering, debt, or obligation they cannot bear alone and you choose to take it as your own, state what burden you accept and from whom. The GM describes how it manifests in your life - physically, socially, or spiritually. In exchange, that person owes you their loyalty and will never abandon you. You may not pass this burden on again without breaking the bond.
+
+6) Martyr's Light (MAGIC)
+When you fall to 0 Heart or face certain death while protecting others, your sacrifice ignites something beyond mortal endurance. All allies within sight are filled with desperate clarity and resolve; each may take one additional action before you die. You do not recover from this state without outside aid - someone must save you, or your story ends here.
+

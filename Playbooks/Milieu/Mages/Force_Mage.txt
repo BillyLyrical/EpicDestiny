@@ -1,0 +1,44 @@
+[II] Force Mage | Heart: 2
+Caster: Level II: Arcane (Evocation)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Force Mage treats magic as applied physics, channeling the fundamental forces that underlie all matter - gravity, electromagnetism, the strong and weak nuclear bonds. Armed with a rod or staff that extends their will into the world, they calculate trajectories, measure pressures, and impose order through precise application of raw power. Their ambition is grand: to comprehend reality's architecture so thoroughly that nothing can resist them. Yet force, once unleashed, obeys no one - least of all its caster. The Force Mage walks a tightrope between intellectual mastery and chaotic destruction, forever balancing precision against the petty, unpredictable consequences of bending nature itself.
+
+Cantrips:
+- Make an object weightless for a moment
+- Cause metal objects to cling together magnetically
+- Create a brief spark or static discharge
+- Nudge a small object without touching it
+- Make something feel heavier or lighter
+- Generate a faint hum or vibration in the air
+
+1) Channel Force (COMBAT +INT)
+When you unleash a blast of pure force at an enemy or obstacle, roll+INT.
+ WIN: You deal Harm 2 and choose one: push them back, stun them briefly, or break something nearby.
+ HIT: You deal Harm 1 and the GM chooses one effect from above.
+ MISS: Your blast misses; the force strikes something else and causes trouble for you.
+
+2) Ward Against Harm (MAGIC +INT)
+When you create a shield of force around yourself or an ally, roll+INT.
+ WIN: The shield blocks up to 3 harm until you dismiss it or it is struck down.
+ HIT: The shield blocks up to 2 harm but has a flaw; the GM tells you what.
+ MISS: The shield fails and the force rebounds, dealing Harm 1 to whoever it was meant to protect.
+
+3) Precise Manipulation (RISK +DEX)
+When you use force magic for fine control - lifting, nudging, or restraining with precision - roll+DEX.
+ WIN: You achieve perfect control over the object or creature.
+ HIT: You succeed but something small is damaged or displaced unintentionally.
+ MISS: You lose control; the target is hurled, crushed, or otherwise harmed by your force.
+
+4) Field of Force (MAGIC +WIS)
+When you create a zone of force to block passage or contain something, roll+WIS.
+ WIN: The field is stable and strong; you decide what can pass through it.
+ HIT: The field forms but has an instability; the GM tells you its flaw.
+ MISS: The field collapses or inverts, trapping someone inside or letting everything through at once.
+
+5) Fundamental Mastery (PERMISSION)
+Choose one fundamental force as your speciality: gravity, electromagnetism, strong nuclear, or weak nuclear. Your magic manifests through this force, and you gain a unique ability tied to it that the GM and you agree upon during character creation. This defines your magical signature throughout play.
+
+6) Rod as Extension (THEMATIC)
+Your rod or staff is an extension of yourself. When holding it, choose one benefit: cast touch-range spells at 10 feet distance, or maintain concentration-based effects without needing to concentrate. The rod must be within reach for this to function; if disarmed or separated from your focus, you lose this advantage until you retrieve it.
+

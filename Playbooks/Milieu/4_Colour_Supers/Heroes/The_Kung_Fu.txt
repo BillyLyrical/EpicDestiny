@@ -1,0 +1,41 @@
+[I] 4 Colour Supers / The Kung Fu | Heart: 2
+Signature: Looks(Exotic) Background(Outsider) Drive(Duty) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Combat)
+
+A disciplined foreigner who brings martial grace to a city that does not understand it. You fight with precision, creativity, and unwavering focus - turning ladders into spears, teapots into shields, and pain into power. Your code demands respect for all enemies, but this city tests every vow you hold dear.
+
+1) Flow Like Water (COMBAT +DEX)
+When you evade or redirect an attack with martial grace, roll+DEX.
+ WIN: You turn their force against them - they stumble and overextend, leaving themselves open to your next strike.
+ HIT: You avoid harm but leave an opening elsewhere; choose who exploits it: you, your foe, or a bystander.
+ MISS: Your evasion fails; take Harm 2 as their attack connects fully.
+
+2) The Student's Humility (SOCIAL +WIS)
+When you seek wisdom from an unexpected source - child, enemy, street vendor - roll+WIS.
+ WIN: You gain insight into your foe, the city, or yourself; take a Clue about what truly matters here.
+ HIT: The truth comes with personal cost - pride wounded, time lost, or a hard choice forced on you.
+ MISS: You learn nothing useful and offend your source; they remember this slight against you.
+
+3) One Inch Punch (COMBAT +STR)
+When you strike with precision over power at a pressure point or weak spot, roll+STR.
+ WIN: Your target staggers, disarms themselves, or loses their wind - choose one immediate effect.
+ HIT: You hit your mark but expose yourself to their counterattack; they strike back before you recover.
+ MISS: Your precision fails; take Harm 1 as you overreach and miss entirely.
+
+4) No Weapons, Only Tools (RISK +INT)
+When you improvise a weapon from the environment - ladder, rope, teapot - roll+INT.
+ WIN: You find the perfect object and wield it masterfully; your foe must deal with this unexpected threat.
+ HIT: It works but breaks or draws unwanted attention; choose which complication occurs first.
+ MISS: Your improvised weapon fails catastrophically; take Harm 1 from its recoil or collapse.
+
+5) The Dragon's Stare (SOCIAL +CHA)
+When you challenge a foe with silent intensity, holding their gaze without speaking, roll+CHA.
+ WIN: They hesitate, rethink their actions, or reveal their intentions to you - choose one effect.
+ HIT: They resist but you still learn something useful about them; take a Clue about their character.
+ MISS: Your stare breaks first; they mock you openly and gain confidence against you.
+
+6) Wounded Snake Strikes Fastest (RECOVERY +CON)
+When you turn an injury into tactical advantage, fighting through pain with sharpened focus, roll+CON.
+ WIN: Your pain sharpens your senses; inflict Harm 2 on your target as they underestimate your condition.
+ HIT: The adrenaline fades fast; collapse to one knee after this burst, vulnerable until you rise again.
+ MISS: The injury overwhelms you; take Harm 2 and fall prone, open to finishing blows from any direction.
+

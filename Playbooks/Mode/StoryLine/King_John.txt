@@ -1,0 +1,35 @@
+[III] StoryLine / King John | Heart: 3
+Signature: Looks(Imposing) Background(Elite) Drive(Ambition) Weapon(Martial) Armour(Heavy) Mobility(Ridden) Kit(Influence)
+
+The insecure sovereign whose claim rests on blood and betrayal rather than divine right. You rule through cunning schemes, ruthless pragmatism, and the constant alienation of those who might support you. Your grand ambitions collide with petty betrayals; you crave legitimacy yet achieve it only through illegitimate means. Each victory sows the seeds of your downfall as allies become enemies and enemies gain leverage over your precarious throne.
+
+1) Assert Your Claim (Social +CHA)
+When you declare your right to rule or challenge another's authority in public, roll+CHA.
+ WIN: They acknowledge your claim; choose one - a rival plots against you in secret, or you must swear an oath that binds your future actions.
+ HIT: They grudgingly accept but demand a concession; name what they take.
+ MISS: Your claim is mocked openly; a new challenger steps forward to contest you.
+
+2) Weave a Scheme (Narrative +INT)
+When you manipulate events behind the scenes to achieve a political end, roll+INT.
+ WIN: Your scheme succeeds as planned; choose one - an ally learns of your methods and grows wary, or you must sacrifice something valuable to maintain the deception.
+ HIT: It works but creates an unexpected complication; name what goes wrong.
+ MISS: Someone uncovers your plot; they gain leverage over you.
+
+3) Command Obedience (Social)
+When a subject or subordinate defies your orders, you may compel them to obey by naming the consequence of refusal. They must either comply or face that consequence immediately. If they refuse and the consequence is not carried out within the scene, your authority in this matter is broken.
+
+4) Act Ruthlessly (Combat +STR)
+When you commit a brutal act to secure your position, roll+STR.
+ WIN: The act achieves its purpose; those who witness it are shaken but you stand exposed and vulnerable to retaliation.
+ HIT: It works but costs you more than expected; take Harm 1 or lose something of value.
+ MISS: Your brutality backfires; the target escapes or a bystander intervenes, and you've made a powerful enemy.
+
+5) Betray an Ally (Thematic)
+When you sacrifice an ally's interests for your own gain, state what you take from them and what you give in return (if anything). The ally remembers this; they may call on you later or turn against you when it suits them.
+
+6) Face Your End (Thematic +CON)
+When all your schemes fail and you confront the consequences of your reign, roll+CON.
+ WIN: You find a moment of clarity or redemption; choose one - make a final sacrifice that changes history, or die with your legacy intact but diminished.
+ HIT: You face your end with dignity but at great cost to those around you.
+ MISS: Your downfall is swift and ignominious; your name is remembered in shame.
+

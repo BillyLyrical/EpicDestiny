@@ -1,0 +1,40 @@
+[II] Fleshsmith | Heart: 3
+Caster: Level II: Arcane (Transmutation), Eldritch (Necromancy)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical, Medical)
+
+The Fleshsmith is a grotesque artisan who believes life can be improved through graft, fusion, and relentless experimentation with flesh, bone, and other materials. Their workshop smells of copper and formaldehyde; their tools are stained and sharp. They see no boundary between healing and mutilation - both are merely different applications of the same art. Every enhancement demands a sacrifice in flesh, every creation carries the seed of its own decay. The Fleshsmith knows this but presses on anyway, driven by an insatiable curiosity about what living matter can become when pushed beyond its natural limits. They collect specimens like others collect stamps, and their most prized possession is always themselves - the ultimate test subject for their ever-evolving craft.
+
+1) Harvest the Living (Risk +WIS)
+When you harvest flesh, organs, or essence from a living or recently deceased creature, roll+WIS.
+ WIN: You gain valuable materials and a Clue about the creature's nature - its strengths, weaknesses, or origin. The GM describes what you have obtained.
+ HIT: You get the materials but attract attention or anger something. Choose one: scavengers arrive, a spirit is disturbed, or you take Harm 1 from the harvest.
+ MISS: The harvest goes wrong - the creature fights back effectively, or you damage the materials beyond use. Take Harm 2 and lose what you were harvesting.
+
+2) Graft and Mend (Crafting +INT)
+When you graft flesh, bone, or other materials onto a living being to enhance or heal them, roll+INT.
+ WIN: The graft succeeds perfectly. Describe the enhancement and its benefit to the subject.
+ HIT: The graft works but has a flaw. Choose one: constant pain for the subject, attracts unwanted attention, unstable at critical moments, or causes gradual mutation over time.
+ MISS: The graft fails catastrophically - the materials reject each other or fuse wrong. The subject takes Harm 2 and gains a permanent grotesque deformity that hinders them.
+
+3) Fleshcrafted Horror (Magic +CON)
+When you create a fleshcrafted abomination, choose its power level and accept the corresponding cost:
+- Minor (Heart 1): Obedient but weak; can perform simple tasks or fight small foes. No ongoing cost.
+- Major (Heart 2): Powerful with unique ability such as venom, regeneration, or flight. Requires feeding every day or it turns on you.
+- Greater (Heart 3): Terrifying and nearly unstoppable. Has its own desires and will betray you when the time is right.
+The GM determines the specific form and abilities based on materials used in the fiction.
+
+4) Symbiotic Bond (Social +CHA)
+When you graft a piece of yourself onto another being to form a psychic or physical link, roll+CHA.
+ WIN: Strong bond formed. You can share senses, emotions, or briefly control their actions once per scene. They feel your presence constantly as a weight on their mind.
+ HIT: Imperfect bond. Choose one: they resist your influence and you must convince them each time, the bond causes you both Harm 1 when stressed, or it attracts a malevolent force that notices the link.
+ MISS: The bond fuses wrong - you and the subject share pain and confusion permanently until severed by ritual. Both take Harm 2 now.
+
+5) Fleshwarper's Resilience (Recovery +CON)
+You can graft salvaged flesh or materials onto yourself to heal wounds or gain temporary enhancements. Each self-graft must use specific materials described in the fiction - bone splinters for armour, muscle fibre for strength, nerve clusters for reflexes. When you do this: poor materials heal Harm 1, good materials heal Harm 2, exceptional materials heal Harm 3. Your body changes permanently with each graft - describe one new grotesque feature or alteration that appears. If you graft more than twice in a day, your humanity erodes; take a permanent flaw chosen by the GM such as madness, bestial urges, or aversion to sunlight.
+
+6) Ritual of the Fleshforge (Magic +INT)
+When you perform a major ritual to transform or enhance a living being beyond normal grafting, roll+INT.
+ WIN: The transformation succeeds magnificently. Describe the new form and its powerful abilities in detail.
+ HIT: It works but at great cost. Choose one: the subject loses their memory and identity, gains an insatiable hunger that cannot be satisfied, becomes dependent on your continued rituals to survive, or attracts a powerful entity that claims ownership of them.
+ MISS: The ritual spirals out of control - flesh merges and grows beyond all intention. Everyone within sight takes Harm 2, and something new and hungry is born that knows no master.
+

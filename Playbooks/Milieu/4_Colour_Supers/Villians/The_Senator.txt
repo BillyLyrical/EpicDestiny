@@ -1,0 +1,37 @@
+[III] 4 Colour Supers / The Senator | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Vehicle) Kit(Influence)
+
+The Senator is a Machiavellian schemer who wields power not through force but through influence, deception, and systemic corruption. They project dignity and public service while operating from behind layers of intermediaries and plausible deniability. Their desire for control and legacy drives them to manipulate everyone around them - allies, enemies, and the public alike. Yet their elaborate schemes are perpetually threatened by exposure, the ambitions of their underlings, and the unpredictable nature of human agency.
+
+1) Backroom Deal (SOCIAL +CHA)
+When you leverage political favours or blackmail to get what you want from someone who owes you or fears exposure, roll+CHA.
+ WIN: They comply without suspicion or resistance.
+ HIT: They obey, but demand something in return or leave behind loose ends that could be traced back to you.
+ MISS: The deal sours; they expose your leverage publicly or turn it against you, and someone else learns of the arrangement.
+
+2) Poisonous Rhetoric (PERFORMANCE +INT)
+When you address a crowd, committee, or gathering to sway opinion against an enemy, roll+INT. On a 10+, pick two. On a 7-9, pick one.
+ - The audience turns hostile toward your target.
+ - Your target is forced to respond publicly, putting them on the defensive.
+ - You gain a Clue about your target's vulnerabilities from their reaction.
+ - A journalist or influential figure takes note of your speech favourably.
+On a 6-, your rhetoric backfires; the audience turns sceptical toward you instead, and your enemy gains the moral high ground.
+
+3) Plausible Deniability (THEMATIC +WIS)
+When a scandal or crime threatens to expose you, choose how to distance yourself:
+ - Blame an underling; they take the fall but may seek revenge later.
+ - Claim ignorance; you seem naive, losing credibility with insiders.
+ - Frame a rival; they're implicated, but now target you personally.
+
+4) Legal Immunity (THEMATIC +CON)
+You may invoke your political office or connections once per session to halt legal proceedings against yourself or an ally. The authorities must release them, drop charges, or delay action until after the current crisis passes. However, this draws public attention to your influence over the law, and rivals will note that you're protected beyond normal means.
+
+5) Puppetmaster's Strings (SOCIAL +WIS)
+When you manipulate someone into doing your dirty work without realising they're being used, roll+WIS.
+ WIN: They act exactly as you wish, believing it to be their own idea; they don't realise they're being manipulated.
+ HIT: They do the job, but suspect something is off - or they botch a detail that draws attention to the scheme.
+ MISS: Your puppet cuts their strings; they reveal your manipulation publicly or turn on you with what they've learned.
+
+6) The Fourth Estate (NARRATIVE +INT)
+When you have already seeded information, planted sources, or arranged media coverage in advance of a crisis, and that crisis arrives, the narrative breaks as you planned: headlines favour your position, key facts are highlighted or buried, and public opinion shifts in your direction. If you haven't prepared ahead, this Move doesn't apply - you must react to the news cycle rather than shape it.
+

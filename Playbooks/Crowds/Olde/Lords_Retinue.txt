@@ -1,0 +1,42 @@
+[II] Crowds / Lord's Retinue | Heart: 2 | Size: 3 | Morale: 3
+Population: ~100 feudal defense company: grim household veterans and nervous local levies under one banner
+Signature: Looks(Ragged) Background(Military, Rural) Drive(Duty, Protection) Weapon(Heavy, Martial) Armour(Standard) Mobility(Foot) Kit(Survival, Combat)
+
+A hastily raised border defense company led by a battle-weary Old Captain who has survived three decades of campaign mud. The grim core of professional household men-at-arms holds together a fragile outer ring of farmers and artisans clutching spears they barely know how to use. When the Old Captain speaks on tactics, even panicking levies must listen - his word overrides the mood of the hundred. But rain rusts their mail, turns bowstrings limp, and the local lord's payment is always late; the banner proclaims martial prowess while reality is fragile discipline patched together with hard cheese and horn signals.
+
+1) Lock The Kite-Shields (COMBAT +STR)
+When you form your shield-wall to repel a cavalry charge, roll+STR.
+ WIN: Your wall stands unbroken; choose 2: turn horses back, deal Harm 2 to pressing riders, or step Morale up by 1.
+ HIT: The wall holds, but choose 1: take Harm 1 in the crushing press, step Size down by 1 as green levies panic and drop back, or break several spears.
+ MISS: The line is shattered; take Harm 2, step Morale down by 1, and riders pour through the gap.
+
+2) Old Captain's Eye (EXPLORATION +WIS)
+When the Old Captain reads terrain or raider movements to set an ambush or spot a trap, roll+WIS.
+ WIN: Gain Clues on 2 tactical advantages: choke-point location, weak enemy element, hidden raider approach, or weather benefit.
+ HIT: You get your tactical insight, but choose 1: levies take too long to position, or you give away your position to enemy scouts.
+ MISS: The Old Captain's faulty intel leads you astray; raiders slip past your position entirely while you wait in vain.
+
+3) Feudal Requisition (SOCIAL +CHA)
+When you demand rations, draft horses, or shelter from locals under the lord's banner, roll+CHA.
+ WIN: They yield to feudal authority; gain supplies cleanly and the GM names a local who owes your company a favour.
+ HIT: You get supplies, but choose 1: step Morale down by 1 as peasants mutter, take Harm 1 from an angry pitchfork, or leave bitter locals spreading rumours.
+ MISS: The local bailiff refuses, citing church sanctuary; you face an embarrassing standoff and must either back down or escalate to violence.
+
+4) Archer Volley (RISK +DEX)
+When your ranged men unleash a cloud of arrows into oncoming raiders, roll+DEX.
+ WIN: Arrows rain with deadly precision; deal Harm 2 and force the enemy to falter or retreat.
+ HIT: The volley hits, but choose 1: archers reload slowly as enemies close, friendly outguards take Harm 1 from crossfire, or you waste shafts as raiders scatter.
+ MISS: The volley falls short; raiders use the smoke to charge and take Harm 1 from your exposed archers before they can reload.
+
+5) The Veteran's Stiffening (NARRATIVE +CON)
+When green levies begin to panic under fire or heavy casualties, roll+CON.
+ WIN: Veterans bark orders and hold the line; step Morale up by 1 as discipline returns.
+ HIT: Morale holds, but choose 1: step Size down by 1 as cowards desert under cover of smoke, or the Old Captain takes Harm 1 protecting a panicked boy.
+ MISS: Panic spreads like wildfire; levies break ranks and flee, stepping Size down by 2 and Morale down by 1.
+
+6) Counter-Raid Skirmish (COMBAT +STR)
+When you launch a sudden attack against raiders encumbered with stolen cattle or loot, roll+STR.
+ WIN: You catch them off-guard; recover stolen goods and deal Harm 2 to the raiding party.
+ HIT: You defeat the raiders, but choose 1: take Harm 1 in the melee, or raiders slaughter stolen livestock before fleeing.
+ MISS: The raiders turn and surround your lead squad; take Harm 2 and step Morale down by 1 as men see their comrades fall.
+

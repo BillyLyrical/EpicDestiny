@@ -1,0 +1,42 @@
+[II] Crowds / The Yakuza | Heart: 2 | Size: 3 | Morale: 3
+Population: A clan of tattooed enforcers, sharp-suited executives, and street-level thugs operating from offices, tea houses, and construction sites across the city.
+Signature: Looks(Imposing) Background(Underworld) Drive(Duty, Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence, Subterfuge)
+
+The Yakuza clan operates through a rigid hierarchy of oyabun (bosses), kojika (lieutenants), and chimpira (street thugs), all bound by the code of jingi—honour, loyalty, and duty. They control vice districts, run legitimate fronts like construction firms and waste disposal companies to launder money, and enforce their will through ritualised violence and unbreakable oaths. Their intricate irezumi tattoos mark them as clan members, but also make them identifiable targets for anti-gang laws and rival syndicates. Internal tensions simmer between older traditionalists who value ceremony and younger chimpira eager for flashy violence or drug trade profits. The clan's greatest strength is its network of favours and debts; its greatest weakness is the paranoia that leads to purges when trust breaks down.
+
+1) An Offer You Can't Refuse (Social +CHA)
+When you extort, blackmail, or threaten someone with consequences they fear more than your demand, roll+CHA.
+ WIN: They comply and gain a grudge or obligation to the clan (gain 1 Clue about their weakness).
+ HIT: They comply but resent it; expect betrayal or an unexpected demand in return later.
+ MISS: They call your bluff, and your reputation takes a hit (step Morale down 1 or lose 1 Clue).
+
+2) Silent as the Grave (Stealth +DEX)
+When you move unseen through the city's underworld, leaving no trace of your presence, roll+DEX.
+ WIN: You vanish into the shadows, arriving exactly where needed without being seen.
+ HIT: You escape or arrive, but leave behind a clue (a dropped card, smudge of ink) that could lead to you.
+ MISS: You're cornered or spotted; violence is the only way out now (take Harm 1 or step Morale down 1).
+
+3) Honor Among Thieves (Social +INT)
+When you call in a favour from a fellow criminal or rival clan, invoking past debts or shared obligations, roll+INT.
+ WIN: They owe you and act without hesitation, providing aid or information (gain 1 Clue).
+ HIT: They help, but demand something in return—now or later (create a new debt/obligation).
+ MISS: They betray you, turning the situation to their advantage or informing authorities.
+
+4) The Blade Knows No Master (Combat +STR)
+When you draw your tanto (dagger) in a fight, striking with terrifying precision and intent to kill or maim, roll+STR.
+ WIN: You strike true; deal Harm 2 and instil fear (step Morale of enemies down 1).
+ HIT: You deal Harm 1, but your opponent gets a solid hit in or disarms you.
+ MISS: You've made a fatal miscalculation—prepare for blood (take Harm 2 or lose the tanto).
+
+5) Whispers in the Dark (Exploration +WIS)
+When you gather information from the criminal underworld, tapping into your network of informants and contacts, roll+WIS.
+ WIN: You learn a valuable secret or weakness (gain 2 Clues).
+ HIT: You get the info (1 Clue), but it comes with strings attached or unwanted attention.
+ MISS: You've been fed lies, and they lead you into a trap (lose 1 Clue or step Morale down 1).
+
+6) The Debt Must Be Paid (Social +CHA)
+When you invoke giri (duty) to demand loyalty, obedience, or repayment from a subordinate or debtor, roll+CHA.
+ WIN: They submit, bound by honour or fear; the debt is settled or loyalty secured.
+ HIT: They obey, but their loyalty is frayed—they'll look for a way out later (step Morale down 1).
+ MISS: They reject your authority, and now you owe them (create a new obligation to them).
+

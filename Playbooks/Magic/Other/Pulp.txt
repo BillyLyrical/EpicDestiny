@@ -1,0 +1,84 @@
+# The Pulp Grimoire
+
+The Grimoire of the Sunken Continents draws upon forgotten arts preserved by immortal queens and red-planet warlords. Its magic operates through ancient artifacts, alchemical draughts, and rituals that tap into the primal forces beneath the earth. Each working demands a price - blood sacrifice to ancestral spirits, rare catalysts for elixirs, or the caster's own vitality consumed by revolving flames. The traditions within speak of Stygian hypnotism, witch-doctor divination through bone-casting and dark water scrying, and the lotus sleep that claims unwary intruders in jungle ruins. Practitioners invoke the low-gravity savagery of Barsoomian fighters, drape themselves in primordial pelts to channel ape-god stealth, and speak in extinct tongues to command warbands of cultists. The grimoire's most potent workings summon mummy-lords from their sarcophagi, unleash radium-powered destruction through ancient Martian technology, and ultimately call forth the cataclysmic doom that swallowed Lemuria itself - a power reserved for those who dare reshape entire domains.
+
+Cantrips
+- Produce a pinch of black lotus resin from seemingly empty air.
+- Cast animal bones that always land showing the same favourable omen.
+- Make your voice echo as if spoken by many throats at once.
+- Ignite a small flame that burns cold and leaves no ash behind.
+- Cause a bronze coin to transform into a tiny serpent briefly.
+- Speak one word in an extinct tongue that makes listeners pause.
+
+1) Hypnotism of the Serpent Eye (I, Charm/Social, CHA)
+When you sway rhythmically and lock eyes with a target to project the mesmerizing will of Stygia:
+ WIN: The target is completely hypnotized, standing frozen or obeying simple, direct commands for as long as you maintain eye contact.
+ HIT: The hypnosis takes hold, but choose 1: the target breaks free if they take any damage, they can only follow one single action before snapping out of it, or onlookers recognize you are exerting mind control.
+ MISS: The target's willpower snaps back, blinding you with a surge of mental feedback. Take -1 forward. Mark XP.
+
+2) Blood-Sight of the Witch-Doctor (I, Divination/Exploration, WIS)
+When you cast bones, read blood patterns, or peer into a bowl of dark water in the tradition of hidden Africa:
+ WIN: Ask the GM two of the following questions about the immediate ruins, jungle, or wilderness; they will answer truthfully: What ancient apex predator or horror stalks this area? Where is the hidden entrance to the Lost City? What curse protects the treasure within?
+ HIT: Ask one question, but the ancestral spirits demand a swift sacrifice of blood - take 1 harm to clear the vision.
+ MISS: The dark gods mock your query, filling your mind with terrifying visions that grant you -1 forward to alertness. Mark XP.
+
+3) Resin of the Lotus Sleep (I, Abjuration/Stealth, DEX)
+When you burn a pinch of black lotus resin to fill an enclosed room or camp with sweet, heavy smoke:
+ WIN: All guards, beasts, or mortals in the area drift into a deep, dreamless slumber for the duration of the scene.
+ HIT: The target falls asleep, but choose 1: the sweet smoke leaves a lingering, unmistakable scent, the sleep only lasts a few minutes, or a strong-willed target gets to make a saving check before falling under.
+ MISS: A sudden breeze blows the lotus fumes back into your face, putting you to sleep instead. Mark XP.
+
+4) Elixir of the White Goddess (I, Restoration/Recovery, CON)
+When you administer an ancient alchemical draught preserved by an immortal queen:
+ WIN: The drinker clears all harm and sheds one disease, venom, or physical debuff, feeling youth and vigor restored for the moment.
+ HIT: The elixir heals the target, but choose 1: the draught causes violent, body-racking fever for several minutes, it leaves the drinker addicted to the rare herb, or it requires a rare catalyst to brew ever again.
+ MISS: The ancient formula has decayed into pure poison, dealing 2 harm to the drinker directly. Mark XP.
+
+5) Girdle of Barsoomian Strength (I, Blessing/Combat, STR)
+When you invoke the low-gravity leaps and raw savagery of a red-planet warlord:
+ WIN: You surge with unnatural power for a brief moment, striking with bone-shattering force (+1 harm on your next melee attack) and leaping over obstacles that would stop any other man.
+ HIT: The martial vigor fills you, but choose 1: your leap leaves you exposed in mid-air to ranged fire, your brutal strike ruins your weapon's edge, or the exertion leaves you exhausted when battle ends.
+ MISS: You misjudge your leap or blow, stumbling badly and taking 1 harm from a severe strain. Mark XP.
+
+6) Shroud of the Ape-God (I, Glamour/Stealth, DEX)
+When you drape yourself in primordial pelts and utter the guttural hunting calls of the Great Apes:
+ WIN: You gain the climbing agility and absolute stealth of a primeval beast for this moment, slipping past guards or scaling walls unseen as if born to the canopy.
+ HIT: You take on ape-like grace, but choose 1: civilized speech becomes difficult (-1 forward to Social moves), beast instincts urge you to fight rather than flee, or scent-trackers can still follow your musky trail.
+ MISS: You rouse the anger of a nearby predator, bringing an unseen hunter down upon your party. Mark XP.
+
+7) Voice of the Lost City (II, Narrative/Social, CHA)
+When you speak in the forgotten, sonorous tongue of an extinct pre-cataclysmic empire before a gathered host:
+ WIN: The entire warband recognizes your authority as absolute, halting their advance and pledging obedience for the duration of the skirmish.
+ HIT: They bow to your authority, but choose 1: they demand you perform a dangerous miracle to prove your godhood, rival priests immediately plot your assassination, or the reverence turns into clingy fanatical zeal.
+ MISS: You mispronounce a sacred syllable. The warband takes it as high blasphemy and attacks with fanatic fury. Mark XP.
+
+8) Ray of the Radium Pistol (II, Evocation/Combat, INT)
+When you focus ancient Martian technology or Atlantean crystal power into a blinding beam of destruction:
+ WIN: A searing ray of emerald light tears across the field, incinerating multiple targets in its path and dealing 3 harm to all caught within its reach.
+ HIT: The beam strikes true, but choose 1: the crystal core overheats (you cannot fire it again this scene), the flash blinds everyone in the area for a moment, or the blast ignites surrounding structures.
+ MISS: The radium cell ruptures, dealing 2 harm to you and nearby allies in a burst of searing heat and radiation. Mark XP.
+
+9) Awakening of the Mummy-Lord (II, Necromancy/Summoning, INT)
+When you read aloud from a forbidden papyrus scroll to rouse ancient kings from their sarcophagi:
+ WIN: A cadre of preserved undead warlords steps forth from the tombs, obeying your commands to fight foes and break down heavy doors for the rest of the encounter.
+ HIT: The mummies rise, but choose 1: they require constant vocal direction (you cannot take other actions), they decay back to dust after taking a single blow each, or they leave a lingering mummy-rot curse on the battlefield.
+ MISS: The ancient kings awaken with their own dark will intact, turning their withered hands upon you and your allies first. Mark XP.
+
+10) Wrath of the Serpent Ring (II, Curse/Combat, STR)
+When you cast the heavy bronze ring of Set onto the floor to transform it into giant striking vipers:
+ WIN: Multiple massive, armored serpents manifest across the field, crushing and poisoning your enemies, dealing 2 harm per turn to all they bite and paralyzing anything caught in their coils.
+ HIT: The serpents strike, but choose 1: they snap at allies if enemies get too close, they revert to rings after three turns, or maintaining their shape drains your own blood (take 1 harm).
+ MISS: The bronze ring turns into a viper in your hand, biting you deeply for 2 harm and lethal poison. Mark XP.
+
+11) Flame of Ayesha / She-Who-Must-Be-Obeyed (III, Divine/Narrative, WIS)
+When you step into the revolving pillar of eternal fire to bathe in immortal life and power:
+ WIN: The flame spreads across your entire domain, granting total immunity to physical damage, disease, and aging for all within its borders for the rest of the chapter, striking absolute awe into all who gaze upon it.
+ HIT: The fire grants immortality, but choose 1: your heart grows cold and detached (-2 to empathy and social checks), a tragic flaw or taboo is bound to your life, or the flames consume a beloved item or memory.
+ MISS: The revolving fire burns away your vitality instead of renewing it - take 3 harm and suffer a permanent physical scar. Mark XP.
+
+12) Cataclysm of Lemuria (III, Void/Narrative, INT)
+When you strike an ancient obsidian monolith to unleash the sunken continent's doom upon a fortified position:
+ WIN: Tremors, volcanic eruptions, and massive tidal waves swallow the entire mountain stronghold or coastal city, reshaping the campaign map forever and ending all resistance within its borders.
+ HIT: The cataclysm strikes, but choose 1: the seismic shockwaves collapse the caverns beneath your own party, ancient eldritch horrors are freed from the earth, or the land becomes an uninhabitable wasteland.
+ MISS: The earth splits directly beneath your feet, dragging you and your immediate surroundings into the burning abyss. Mark XP.
+

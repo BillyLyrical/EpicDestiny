@@ -1,7 +1,7 @@
 [I] Cinzio | Heart: 2
-Signature: Looks(Striking) Background(Trade) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+Signature: Looks(Striking) Background(Elite) Drive(Devotion) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
 
-Cinzio is the quintessential romantic hero of Commedia dell'arte, a passionate Innamorato who wears his heart on his sleeve and lives as if perpetually starring in a grand love story. He pursues his beloved through extravagant gestures, poetic declarations, and dramatic confrontations with rivals and authority figures alike. His idealism makes him sincere but naive, capable of both inspiring devotion and creating public farce through his rose-tinted misreadings of reality. Cinzio's greatest strength - his all-consuming romantic passion - is also his fatal flaw, as he would rather suffer nobly than compromise his vision of perfect love.
+Cinzio is the quintessential romantic hero of Commedia dell'arte, a passionate Innamorato who wears his heart on his sleeve and lives as if perpetually starring in a grand love story. He pursues his beloved through extravagant gestures, poetic declarations, and dramatic confrontations with rivals and authority figures alike. His idealism makes him sincere but naive, capable of both inspiring devotion and creating public farce through his rose-tinted misreadings of reality.
 
 1) Grand Gesture (Social +CHA)
 When you perform an extravagant romantic gesture to win or keep your beloved, roll+CHA.
@@ -23,8 +23,8 @@ When you confront a rival suitor for your beloved's affection, roll+DEX.
 
 4) Rose-Tinted Vision (Thematic)
 When romantic idealism clouds your judgement about a situation involving your beloved, choose one:
-- Misread their intentions favourably and gain a Clue about what they truly want, but act on false assumptions for the rest of the scene.
-- Assume the worst about a rival or obstacle and take Harm 1 from your own agitation, but gain leverage to confront them aggressively.
+- Assume their kindness is love; gain a Clue but misread signals all scene.
+- Assume malice from rivals; take Harm 1 but confront them boldly.
 
 5) Defy Authority (Risk +CON)
 When you stand up to parents, patrons, or powers-that-be who oppose your romance, roll+CON.

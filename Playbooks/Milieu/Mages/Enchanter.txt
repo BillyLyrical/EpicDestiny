@@ -1,0 +1,50 @@
+[II] Enchanter | Heart: 2
+Caster: Level II: Illusion (Charm, Glamour)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Enchanter shapes reality through suggestion, illusion, and subtle magic. They do not blast enemies with fire or crush them with force; they make people believe, feel, and remember what the Enchanter desires. Their power is real but fragile, dependent on others' willingness to accept fiction as truth. When their enchantments fail, the irony is cruel: caught in their own webs, charming themselves into trouble, creating beautiful fictions that crumble under scrutiny. They are artists of the mind who must never be seen working - and yet always risk exposure through hubris or the stubborn resistance of genuine emotion.
+
+Cantrips:
+- Make a coin vanish and reappear in someone's palm
+- Cause a candle flame to turn blue for one minute
+- Make your voice echo as if from far away
+- Create the scent of roses or smoke at will
+- Make an object appear heavier or lighter than it is
+- Cause a small wound to close with a silver scar
+
+1) Weave Enchantment (Magic +INT)
+When you imbue an object or person with a lasting magical property, roll+INT.
+ WIN: The enchantment is permanent and exactly as intended.
+ HIT: It works but has one flaw - harmless, reversible, or slightly wrong.
+ MISS: The enchantment takes on its own purpose, working against you ironically.
+
+2) Cast Glamour (Performance +CHA)
+When you create an illusion to fool the senses, roll+CHA.
+ WIN: A convincing, detailed illusion lasting until dismissed or seen through.
+ HIT: A simple, vague illusion - someone clever might notice it is not real.
+ MISS: The illusion becomes hostile or reveals something true about you that you would rather hide.
+
+3) Charm Person (Social +CHA)
+When you use magic to influence someone's emotions or attitudes, roll+CHA.
+ WIN: They do what you want or feel what you want while you maintain concentration.
+ HIT: It works for a few moments, then they resist or snap out of it suspiciously.
+ MISS: They become fixated on you in an unwanted way - obsessive, hostile, or both.
+
+4) Plant Suggestion (Social +WIS)
+When you plant a subtle idea or command in someone's mind, roll+WIS.
+ WIN: They act on it as their own idea and do not remember your influence.
+ HIT: They act but might recall your involvement later, with resentment.
+ MISS: The suggestion backfires - they do the opposite or share it with others first.
+
+5) Lull to Sleep (Magic +INT)
+When you put someone or something to sleep magically, roll+INT.
+ WIN: Up to three targets of your choice within sight fall into deep slumber.
+ HIT: One target of your choice sleeps; the rest stir uneasily.
+ MISS: You fall asleep instead, or the wrong thing in the room dozes off.
+
+6) Rewrite Memory (Narrative +WIS)
+When you alter someone's memories through magic, roll+WIS.
+ WIN: Choose two: erase a memory, implant one, restore one - without harming them.
+ HIT: Choose one alteration; they feel confused but recover.
+ MISS: Their mind rebels - they forget something vital or remember something false and terrible.
+

@@ -1,0 +1,47 @@
+[II] OG Bard | Heart: 2
+Caster: Level II: Illusion (Charm, Sonic, Glamour)
+Signature: Looks(Striking) Background(Trade) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+The OG Bard is a performer who believes words and music can shape reality as surely as swords or spells. They carry their instrument like a weapon, their wit sharper than any blade, and an unshakeable conviction that every situation - even death itself - is just another story waiting to be told well. They charm strangers into friendship, mock enemies into mistakes, and inspire allies to feats beyond reason. But the Bard's greatest gift is also their curse: they cannot tell where performance ends and truth begins. Their life has become a series of acts, each more desperate than the last, in search of an audience that will finally hear them - and a story worth dying for.
+
+Cantrips
+- Startle nearby creatures with a sudden burst of loud music.
+- Make your voice carry clearly across great distances for one minute.
+- Create a brief, harmless illusion of light or colour in the air.
+- Cause a small object to float gently upward for a few seconds.
+- Make an instrument play itself briefly when you are not touching it.
+- Produce a soothing melody that calms one frightened animal or person.
+
+1) Inspire Courage (PERFORMANCE +CHA)
+When you sing or play to rally your allies before or during danger, roll+CHA.
+ WIN: Your allies surge forward bold and fearless; they act first this round and shrug off Harm 1 from their next attack.
+ HIT: They're inspired but reckless, charging ahead without caution or plan.
+ MISS: Your performance falls flat; one ally loses heart and freezes at a critical moment while others press on alone.
+
+2) Cutting Words (COMBAT +INT)
+When you mock or taunt an enemy to distract them in combat, roll+INT.
+ WIN: The enemy falters - they miss their next attack entirely.
+ HIT: They're distracted but notice your words; they become wary of you specifically and will target you next time.
+ MISS: Your insult backfires; the enemy is enraged and strikes you with Harm 1 more damage than normal.
+
+3) Bardic Lore (EXPLORATION)
+You know a little about everything. When asked or when it matters, state what you recall about history, people, places, or magic. The GM must tell you something true and useful but may add one misleading detail or ominous warning. You gain one Clue.
+
+4) Enthralling Performance (SOCIAL +WIS)
+When you perform to captivate an audience of any size, roll+WIS.
+ WIN: They're completely enthralled; they do as your performance suggests for the scene and remember it fondly afterward.
+ HIT: They're captivated but one person becomes suspicious or restless, watching you with narrowed eyes.
+ MISS: The performance backfires; someone in the audience feels mocked or manipulated and turns openly hostile toward you.
+
+5) Countercharm (MAGIC +INT)
+When you use song or magic to break an enchantment, fear, or illusion affecting yourself or an ally, roll+INT.
+ WIN: The effect is completely broken; the target shakes it off entirely.
+ HIT: It's weakened - the target can resist it but not fully escape yet; they must try again later.
+ MISS: Your countercharm fails and briefly intensifies the original effect; Harm 1 to the affected person from confusion or panic.
+
+6) Storybound (NARRATIVE +CHA)
+When you declare that your current situation follows a familiar story pattern - hero's journey, tragic romance, comic misunderstanding - roll+CHA.
+ WIN: The fiction bends to match your declared trope; describe how and gain one Clue about what comes next in the story.
+ HIT: It works but introduces an unexpected twist from the story archetype; the GM names it and you must adapt.
+ MISS: You're wrong about the pattern; the situation takes on its own darker narrative logic against you, and someone gains leverage over you through your misreading.
+

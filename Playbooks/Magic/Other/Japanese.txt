@@ -1,0 +1,86 @@
+# The Japanese Grimoire
+
+A grimoire steeped in the folk magic of the Eastern courts, where paper talismans ward off restless spirits, salt circles bind minor yōkai, and folded cranes carry whispered messages across ruined woodlands. Its pages record transactions with the unseen world - offerings of rice to forest birds for omens, shiny trinkets traded for secrets, ceremonial sake poured to lull great monsters into stupor. The tradition demands constant vigilance; wards burn down quickly, disguises shatter at a touch, and fox-spirit curses can turn back on their caster. Yet when performed correctly - the sacred dance, the polished bronze mirror held aloft, the blade swung through gathering clouds - it channels divine radiance itself, purging blight from entire domains and restoring hope where darkness had settled.
+
+Cantrips
+- Flick your wrist to conjure a small paper crane that flutters away.
+- Whisper an old rhyme and a nearby bird chirps back once.
+- Scatter salt in a circle; minor spirits pause at its edge.
+- Place a leaf on your tongue; it tastes of distant mountains.
+- Snap your fingers and a brief spark ignites, then fades.
+- Hum a Shinto chant; the air grows momentarily still and warm.
+
+Spells
+
+1) Ofuda Ward of Sacred Salt (I, Abjuration/Defense, WIS)
+When you affix a blessed paper talisman (ofuda) and scatter white salt upon a lintel or gate:
+ WIN: Minor yōkai, vengeful spirits, and impish gaki cannot cross the barrier or interact with anything inside for the scene.
+ HIT: The ward holds, but choose 1: a powerful entity can tear through by taking harm, the paper flickers and burns down quickly, or the ward requires keeping a steady Shinto chant alive.
+ MISS: The talisman peels away in a cold breeze, inviting nearby restless spirits straight into your sanctum. Mark XP.
+
+2) Whisper of the Mud-Sparrow (I, Divination/Exploration, WIS)
+When you offer a grain of rice and whisper an old rhyme to a passing bird or forest creature:
+ WIN: The creature chirps a secret about the immediate woods or ruin. Ask the GM two of the following questions; they will answer truthfully: What illusion or trickery lies ahead? Where is the nearest clean spring or safe resting place? What entity guards the path forward?
+ HIT: Ask one question, but the animal demands a shiny trinket or extra food before it will share what it knows.
+ MISS: The creature leads you astray with false signs, guiding your group toward a hidden trap or hornet nest. Mark XP.
+
+3) Transformation of the Tanuki Leaves (I, Glamour/Stealth, DEX)
+When you place a broad oak leaf upon your forehead and perform a quick somersault:
+ WIN: You disguise yourself or a small object as a mundane item (such as a tea kettle, stone lantern, or wooden chest) for the duration of the scene.
+ HIT: The disguise takes hold, but choose 1: your tail accidentally pokes out if you move quickly, taking damage shatters the illusion instantly, or you smell distinctly of wild woods (-1 forward to stealth).
+ MISS: The leaf fails to bind. You turn into a hilarious, half-shifted creature, attracting immediate laughter or hostility. Mark XP.
+
+4) Incantation of the Paper Shikigami (II, Summoning/Exploration, INT)
+When you breathe life into a folded paper crane or warrior and release it into the air:
+ WIN: The paper construct flies ahead to scout enemy positions, deliver a message across the field, or perform a delicate task, returning to report everything it witnessed.
+ HIT: The shikigami obeys, but choose 1: water or flame destroys it instantly, it can only carry out one extremely simple instruction, or it leaves a trail of faint incense smoke behind.
+ MISS: A wild gust tears the paper to shreds, severing your connection and inflicting a sudden migraine (-1 forward to focus). Mark XP.
+
+5) Sake of the Eight-Headed Serpent (II, Charm/Combat, CHA)
+When you pour a bowl of rare, intoxicating Yamata-no-Orochi sake for a powerful monster or guard:
+ WIN: The target drinks deeply and falls into a heavy, drunken stupor, lowering their defenses and dropping their guard for the scene.
+ HIT: The target drinks, but choose 1: they become rowdy and unpredictable before falling asleep, they demand your party join in the feast, or the potion's effect wears off at the first sign of aggression.
+ MISS: The monster rejects the drink, taking the offering as a sign of weakness and striking immediately. Mark XP.
+
+6) Mantle of the Heavenly Maiden (I, Transmutation/Stealth, DEX)
+When you drape a woven feather-robe (hagoromo) across your shoulders:
+ WIN: You float gracefully above the ground, moving silently over water, mud, or snow without leaving footprints or making a sound.
+ HIT: You glide smoothly, but choose 1: strong winds knock you off balance, you cannot carry heavy armor or companions, or the robe begins to shed feathers if you take sudden damage.
+ MISS: The robe catches on a branch and tears, dropping you awkwardly to the ground for 1 harm. Mark XP.
+
+7) Breath of the Yuki-Onna (II, Evocation/Combat, INT)
+When you exhale a freezing gale of pale blue mist across the battlefield:
+ WIN: A wall of sub-zero frost engulfs your foes in an area, dealing 2 harm to each, freezing their feet to the earth, and extinguishing open fires.
+ HIT: The icy breath strikes, but choose 1: the frost coats your own allies' weapons (-1 forward to physical moves), the intense cold deals 1 harm to you, or the ice thaws after a single turn.
+ MISS: The freezing mist blows backward into your own lungs, leaving you shivering and helpless for 2 harm. Mark XP.
+
+8) Mirror of Yata (II, Abjuration/Defense, WIS)
+When you hold up a polished bronze mirror to reflect malice back upon its source:
+ WIN: Any magical attack, curse, or gaze effect targeted at you or your allies in the area is completely absorbed and reflected straight back at the caster.
+ HIT: The reflection works, but choose 1: the mirror cracks under the strain (it cannot be used again this scene), the reflected attack hits a random nearby target, or the blast knocks the mirror from your hands.
+ MISS: The mirror shatters upon impact, exposing your party to the full force of the incoming spell. Mark XP.
+
+9) Strike of the Kusanagi (II, Divine/Combat, STR)
+When you draw a blade named after the Gathering Clouds and swing it through the air:
+ WIN: A razor-sharp gale of wind cleaves from your sword in an arc, dealing 3 harm to targets at range and cutting through thick foliage, barriers, or armor.
+ HIT: The wind-blade strikes, but choose 1: the force of the swing disarms you, the shockwave damages surrounding structures, or the strike leaves you breathless (-1 forward to physical checks).
+ MISS: The blade cuts wild, swinging into your own footing or striking a companion for 1 harm. Mark XP.
+
+10) Night Parade of a Hundred Demons (II, Necromancy/Narrative, CHA)
+When you parade down a dark road at midnight while chanting the Hyakki Yagyō incantation:
+ WIN: A chaotic procession of ghost-lanterns, umbrella-monsters, and wild yōkai sweeps through the area, terrifying enemy forces on the field and causing widespread pandemonium among their ranks.
+ HIT: The parade marches, but choose 1: the demons attack anyone not hiding behind a ward, the chaos leaves the entire town blighted for days, or a powerful oni demands a massive toll to disperse the host.
+ MISS: The demon parade sweeps you up in its procession, carrying your party into the spirit realm against your will. Mark XP.
+
+11) Malice of the Nine-Tailed Fox (III, Curse/Narrative, CHA)
+When you channel the ancient deceit of the Kitsune Tamamo-no-Mae to weave a web of ruin:
+ WIN: You cast an insidious curse upon a noble house or settlement - leaders fall ill, trust dissolves into paranoia, and faction moves suffer -2 ongoing for the chapter.
+ HIT: The curse settles, but choose 1: a wise monk or onmyōji identifies your hand in the magic, a secondary target suffers collateral misfortune, or your own ears/tail reveal your deceit under stress.
+ MISS: The fox spirit's malice turns back on you, striking you with fever and granting enemies insight into your plans. Mark XP.
+
+12) Opening of the Heavenly Rock Cave (III, Divine/Narrative, WIS)
+When you perform a sacred, ecstatic dance to summon the radiance of Amaterasu back into the world:
+ WIN: Absolute divine light floods the domain - all dark curses within its borders dissolve instantly, undead hosts turn to ash, blights clear from the land, and hope is restored across the stronghold.
+ HIT: The sun returns, but choose 1: the blinding light permanently alters the landscape, the high gods demand an immediate grand shrine built in tribute, or the caster is left physically blind for three days.
+ MISS: The celestial doors slam shut permanently. Deep darkness settles over the land, empowering hostile spirits across the realm. Mark XP.
+

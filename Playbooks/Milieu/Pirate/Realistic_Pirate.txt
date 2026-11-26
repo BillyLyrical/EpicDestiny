@@ -1,0 +1,41 @@
+[II] Pirate / Realistic Pirate | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Martial) Armour(Light) Mobility(Vehicle) Kit(Combat)
+
+A salt-crusted survivor of the Age of Sail who lives by cutlass, powder, and the Articles. You plunder not for glory but because the sea offers no other honest trade. Your ship is your law, your crew your family and threat in equal measure. Fortune favours the bold - until it doesn't.
+
+1) Blood on the Deck (COMBAT +STR)
+When you strike down a foe in melee combat, roll+STR.
+ WIN: Choose two: take no harm from their counterattack; terrify nearby foes into hesitating or fleeing; loot something useful from them; gain momentary advantage - push them overboard, disarm them, or knock them prone.
+ HIT: Choose one of the above. Your foe's last blow grazes you for Harm 1.
+ MISS: You strike true but their counterattack lands hard. Take Harm 2 and they drop a weapon on your foot, slowing you.
+
+2) Sea-Dog's Instincts (EXPLORATION +INT)
+When you assess a ship, port, or crew for weakness, roll+INT.
+ WIN: Ask the GM three questions: Where is the best place to strike? Who here will betray their own? What valuable cargo or secret are they hiding? How can I turn the environment to my advantage?
+ HIT: Ask one question. You also notice a detail that troubles you - something hidden even from them.
+ MISS: You spot a weakness but it's bait. The GM reveals what trap lies behind it and you must react now.
+
+3) No Quarter Given (SOCIAL +CHA)
+When you demand surrender from a defeated foe, roll+CHA.
+ WIN: They yield. Choose their fate: ransom, recruitment to your crew, or execution. Your word is final.
+ HIT: They yield but with a cost - they'll betray you later when opportunity arises, or their allies swear vengeance that will reach you eventually.
+ MISS: They refuse and make one last desperate stand. You must fight them again or accept Harm 1 from their final blow.
+
+4) Devil's Luck (RISK +WIS)
+When you push your luck in a desperate gamble, roll+WIS.
+ WIN: Fortune favours you. The situation resolves in your favour with no cost - the dice always roll your way this time.
+ HIT: You succeed but at a price: lose supplies, anger the crew, or mark yourself with a lasting scar that reminds everyone of the risk.
+ MISS: Catastrophe strikes. Your ship takes damage, enemies close in fast, or the sea itself turns against you - the GM describes how fortune abandons you completely.
+
+5) The Articles Bind Us (SOCIAL +INT)
+When you invoke the pirate code to settle a dispute aboard your ship, roll+INT.
+ WIN: The crew backs your claim. Your word is law for now and the matter ends with no hard feelings.
+ HIT: They agree but demand concessions - extra shares of loot, first pick of plunder, or a future favour owed to them personally.
+ MISS: The Articles are interpreted against you. Someone produces an obscure clause that undermines your position and weakens your authority before the crew.
+
+6) Black Powder Vengeance (COMBAT +DEX)
+When you unleash a devastating broadside or sabotage enemy works, roll+DEX.
+ WIN: Your attack cripples the enemy - masts splinter, decks flood, or guns explode. They lose their ability to fight back effectively this scene.
+ HIT: It works but return fire hits hard. Your ship takes damage or allies are caught in the blast for Harm 1 each.
+ MISS: The powder misfires or your aim is off. You waste precious shot and the enemy seizes the moment to press their advantage against you.
+

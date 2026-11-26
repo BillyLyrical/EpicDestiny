@@ -1,0 +1,41 @@
+[I] Gypsy / Fantasy Gypsy | Heart: 2
+Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+You read fate in cards, bones, and the flight of birds. Your caravan moves where fortune leads, trading trinkets for secrets and singing songs that carry more weight than anyone realises. You know what's coming to everyone - except perhaps yourself.
+
+1) Read Their Fortune (Social +WIS)
+When you tell someone's fortune from cards, bones, or tea leaves. roll+WIS.
+ WIN: They learn their fate clearly; they gain a Clue about what's coming to them.
+ HIT: They learn it but misinterpret one detail; the GM tells you how they'll misunderstand.
+ MISS: The vision overwhelms you - Harm 1 from shock, and they leave without understanding anything.
+
+2) Strike Camp (Exploration +DEX)
+When you pack up camp or caravan to move on quickly. roll+DEX.
+ WIN: Everyone and everything is loaded and moving within the hour; no one notices what's left behind.
+ HIT: You're moving, but someone forgot something important - choose: a person, gear, or a secret you meant to take with you.
+ MISS: Something follows you from the old camp - Harm 1 to whoever it catches first, and the GM tells you what it is.
+
+3) Trade Trinkets for Truth (Social +CHA)
+When you barter trinkets, charms, or curiosities in exchange for information. roll+CHA.
+ WIN: You get exactly the truth you want; they're happy with their shiny new possession.
+ HIT: You learn the truth but it comes wrapped in a lie - the GM tells you which is which after you've heard both.
+ MISS: They take your trinket and vanish; you learn nothing and the GM tells you which of your remaining items is now missing too.
+
+4) Read the Signs (Thematic +INT)
+When you examine omens in the environment - bird flight, weather, patterns on walls. roll+INT.
+ WIN: You gain a Clue about what's happening or will happen nearby; it's accurate and timely.
+ HIT: You gain a Clue but it's ambiguous - the GM gives you two possible interpretations, one true.
+ MISS: The omen is real but you misread its direction entirely; Harm 1 from acting on wrong information.
+
+5) Sing the Old Songs (Performance +CHA)
+When you sing or play to lift spirits, calm tensions, or work a crowd. roll+CHA.
+ WIN: Everyone present feels exactly what you intend - joy, courage, peace, whatever you choose.
+ HIT: Most feel it, but one person reacts opposite; the GM tells you who and how.
+ MISS: The song stirs up old memories no one wanted to face; Harm 1 to whoever breaks down first.
+
+6) Bend the Thread (Risk +CON)
+When you trade something precious of your own - a memory, possession, or year of life - to alter what's coming. roll+CON.
+ WIN: You shift events as intended; the future bends around your will and sacrifice.
+ HIT: You change what's coming, but something else takes its place - the GM tells you what new trouble arrives instead.
+ MISS: Fate snaps back harder than before; Harm 2 to you and the situation worsens in a way that confirms everyone's worst fears.
+

@@ -1,0 +1,41 @@
+[I] OG Sage | Heart: 2
+Caster: Level I: Arcane (Runic)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Kit(Scholarly)
+
+The OG Sage is a keeper of ancient secrets who wields subtle magic and boundless knowledge to outwit foes and unravel mysteries. Not a flashy spellcaster, the Sage relies on wit, preparation, and practical magical tricks to survive in a dangerous world where magic is rare and often misunderstood. Their pursuit of hidden truths draws them into occult complications that blur the line between wisdom and madness.
+
+Cantrips: Candlelight (floating flame), Mage Hand (invisible manipulation), Whispering Wind (private message), Minor Illusion (small harmless image), Prestidigitation (tiny magical effect), Mending (repair small break)
+
+1) Arcane Knowledge (Exploration +INT)
+When you consult your knowledge of ancient lore or magical theory to understand a situation, roll+INT.
+ WIN: You recall precise, actionable information that reveals a clear path forward.
+ HIT: You learn something useful, but it exposes you to a new danger or obligation.
+ MISS: Your research leads you astray; you act on false information and waste time.
+
+2) Wizardly Trick (Magic)
+You know six minor magical tricks. When the situation calls for one, describe how you perform it through gesture, word, or small ritual. The GM cannot deny a reasonable use of your tricks, but each has clear limits: they affect only small objects, last briefly, and produce no dramatic spectacle.
+
+3) Cunning Preparation (Risk +WIS)
+When you spend time preparing for a specific challenge, gathering materials and planning contingencies, roll+WIS.
+ WIN: You gain a decisive advantage - a useful item, hidden path, or key insight that changes the situation in your favour.
+ HIT: Your preparation helps, but it requires a sacrifice of resources or attracts unwanted attention.
+ MISS: Your preparations are disrupted or prove useless; you face the challenge unprepared and exposed.
+
+4) Ritualist (Magic +INT)
+When you perform a ritual to achieve a magical effect beyond your ordinary tricks, roll+INT.
+ WIN: The ritual works as intended, producing its full effect.
+ HIT: The ritual succeeds but demands an unusual ingredient, takes longer than expected, or produces an unintended side effect that complicates matters.
+ MISS: The ritual fails catastrophically; you suffer Harm 1 and the magical energies released create a new problem for everyone present.
+
+5) Subtle Influence (Social +CHA)
+When you use your knowledge or a magical trick to manipulate someone's perception or decision, roll+CHA.
+ WIN: They do exactly as you wish, believing it their own idea.
+ HIT: They comply, but demand a favour in return or become suspicious of your methods.
+ MISS: They see through your manipulation and turn against you, revealing your scheme to others nearby.
+
+6) Arcane Resilience (Recovery +CON)
+When you endure a magical effect or supernatural force that threatens your body or mind, roll+CON.
+ WIN: You resist its effects entirely and gain a Clue about its nature.
+ HIT: You endure it but suffer Harm 1; the experience leaves you shaken but wiser.
+ MISS: The phenomenon overwhelms you; you suffer Harm 2 and must flee or be overcome.
+

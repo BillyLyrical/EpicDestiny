@@ -1,0 +1,44 @@
+[II] Stage Magician | Heart: 2
+Caster: Level I: Illusion (Glamour)
+Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Stage Magician lives by the principle that reality is negotiable. They create wonder through wires and mirrors, reading audiences like open books while keeping their own methods locked away in velvet-lined boxes. Their art demands constant reinvention - yesterday's miracle becomes today's parlor trick. They crave genuine belief from those they deceive, a tragic hunger for truth from people who have just watched them manufacture falsehoods. When the curtain falls and the applause ends, they are left alone with their apparatus, wondering if anyone truly saw magic or merely clever hands moving too fast to follow.
+
+Cantrips: Produce a small flame in your palm; make a coin vanish and reappear elsewhere; bend a metal spoon through sheer will (or so it appears); create a puff of coloured smoke that obscures vision momentarily; make a playing card float through the air before landing face-up; whisper directly into someone's ear from across the room.
+
+1) Misdirection (Social +CHA)
+When you draw attention away from what is really happening, roll+CHA.
+ WIN: You control exactly where eyes go and what gets noticed for as long as you need.
+ HIT: You divert attention successfully, but a detail you overlooked becomes obvious to one person who notices it.
+ MISS: Everyone notices the wrong thing - including you - and something important slips past all of you.
+
+2) Sleight of Hand (Stealth +DEX)
+When you manipulate objects with your hands in plain sight, roll+DEX.
+ WIN: The object moves exactly as intended; no one perceives how it got there or where it went.
+ HIT: You accomplish the manipulation, but leave a physical trace - a smudge, bent wire, or extra coin someone might examine later.
+ MISS: Your fingers fumble visibly; the trick fails and you drop, reveal, or damage what you were handling.
+
+3) Cold Reading (Social +WIS)
+When you read someone's thoughts, emotions, or secrets without genuine magic, roll+WIS.
+ WIN: You learn exactly what you need to know about them and can act on it immediately with confidence.
+ HIT: You gain a real insight into their mind, but also pick up something false or misleading that seems equally true.
+ MISS: You misread them entirely, projecting your own assumptions onto their expression and acting accordingly.
+
+4) The Grand Illusion (Magic +INT)
+When you create a spectacular illusion for an audience using your apparatus and skill, roll+INT.
+ WIN: The illusion is flawless; everyone believes it completely and experiences genuine wonder.
+ HIT: It works on most people, but one sharp-eyed observer begins to suspect the method behind the effect.
+ MISS: The illusion collapses or backfires, revealing wires, mirrors, or gimmicks to at least some of your audience.
+
+5) Escape Artist (Risk +CON)
+When you free yourself from restraints, traps, or seemingly impossible situations through practice and nerve, roll+CON.
+ WIN: You escape cleanly and quickly, leaving no trace of struggle and retaining your composure throughout.
+ HIT: You get free, but the effort costs you - take Harm 1 or your equipment is damaged in the process.
+ MISS: You are not merely trapped; you have made the situation worse and now face Harm 2 from the escape attempt itself.
+
+6) The Final Bow (Performance +CHA)
+When you make a dramatic entrance or exit that must impress, awe, or silence critics, roll+CHA.
+ WIN: The moment is perfect; you command genuine awe and your reputation grows in that instant.
+ HIT: You impress most people present, but one important observer sees through the performance entirely.
+ MISS: Your theatrics fall flat or become embarrassing - you receive laughter instead of awe from those who matter.
+

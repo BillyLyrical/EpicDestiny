@@ -1,0 +1,44 @@
+[II] Dresden | Heart: 3
+Caster: Level II: Arcane (Evocation, Abjuration), Divine (Holy)
+Signature: Looks(Ragged) Background(Underworld) Drive(Justice) Weapon(Improvised) Armour(None) Mobility(Vehicle) Kit(Esoteric)
+
+A wizard who operates out of a rundown office building in the heart of Chicago's supernatural underworld. You solve crimes that don't officially exist, using blunt-force magic and hard-boiled detective work to protect people from things they'd rather not know about. Your power is raw and dangerous, often costing you more than it saves - but someone has to do it.
+
+Cantrips: Fuego (small flame), Ventus Servitus (wind gust), Forzare (telekinetic push), Infriga (cold blast), Hexus (tech disruption), Veil of Shadows (invisibility)
+
+1) Fuego! (MAGIC +INT)
+When you unleash raw fire magic in a desperate moment, roll+INT.
+ WIN: The flames erupt exactly as intended, engulfing your target or clearing the path completely.
+ HIT: The fire erupts but spreads beyond your control; choose who gets burned besides your target.
+ MISS: The fire spirals wildly, consuming everything nearby including you (Harm 2).
+
+2) Detective's Instinct (EXPLORATION +WIS)
+When you follow a trail of clues to uncover a hidden truth, roll+WIS.
+ WIN: You discover the crucial fact that changes everything; gain 1 Clue about the situation.
+ HIT: You find a clue but it leads to an unexpected complication or enemy attention.
+ MISS: The trail ends abruptly at something worse than what you were looking for.
+
+3) Shield Bracelet (COMBAT +CON)
+When you activate your shield bracelet against a sudden attack, roll+CON.
+ WIN: The shield holds firm, deflecting the blow entirely; you're unharmed and steady.
+ HIT: The shield holds but cracks under the strain; take Harm 1 from the impact.
+ MISS: The shield shatters; take the full force of the attack (Harm 2).
+
+4) Soulfire (MAGIC +CHA)
+When you channel Soulfire to enhance your magic beyond normal limits, roll+CHA.
+ WIN: Your spell blazes with holy fire, achieving extraordinary results against supernatural foes.
+ HIT: The Soulfire enhances your spell but drains you; take Harm 1 and the GM gains a Clue about your weakened state.
+ MISS: The Soulfire overwhelms you; your spell backfires catastrophically (Harm 2).
+
+5) Hexus Field (RISK +INT)
+When you deliberately disrupt technology with your magical presence, roll+INT.
+ WIN: Electronics fail exactly as intended without collateral damage to anything else.
+ HIT: The technology is disrupted but causes unintended consequences; the GM chooses one minor malfunction affecting an ally or bystander.
+ MISS: The disruption spirals out of control, creating a dangerous situation for everyone nearby (Harm 1 to all within range).
+
+6) Bargain with the Fae (SOCIAL +CHA)
+When you strike a deal with a faerie or other supernatural entity, roll+CHA.
+ WIN: The deal is struck on your terms; you gain what you bargained for without hidden costs.
+ HIT: The deal is struck but the terms are twisted; the entity gains leverage over you later (GM notes this).
+ MISS: The deal backfires; the entity turns on you and demands more than you can give immediately.
+

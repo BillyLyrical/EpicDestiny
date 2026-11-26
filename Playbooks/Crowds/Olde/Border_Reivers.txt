@@ -1,0 +1,42 @@
+[II] Crowds / Border Reivers | Heart: 2 | Size: 3 | Morale: 3
+Population: ~80 steel-bonneted rode-riders, moss-troopers, and kinfolk across three peel-towers and their hidden glens
+Signature: Looks(Ragged) Background(Rural) Drive(Revenge) Weapon(Martial) Armour(Light) Mobility(Ridden) Kit(Survival)
+
+A ruthless clan of border raiders bound by blood, centuries-old surnames, and endless feuds. The Riding Bailiff organises raids with cold ambition; the Grey Steel-Bonnet, elder chieftain, values tradition over plunder; a young kinsperson harbours a personal grudge that threatens to ignite war beyond the clan's control. When operating within sight of their own peel-tower or across the border line into English territory, the clan counts as Size 1 higher for blocking passage and intimidating foes - but this home advantage always draws Warden attention.
+
+1) Moonlight Raid (Stealth +DEX)
+When you ride light horses through dark bogs and midnight passes to lift livestock or raid a settlement, roll+DEX.
+ WIN: You strike unseen and drive off the prize; step Morale up by 1 as the clan shares in the success.
+ HIT: You drive off the livestock, but choose 1: alarm horns are blown and pursuers ride out; step Size down by 1 as horses bog down in peat; or leave behind a dropped item revealing your surname.
+ MISS: You ride straight into an ambush; take Harm 2, step Morale down by 1, and Warden men give chase.
+
+2) Blood Feud & Name-Oath (Combat +STR)
+When you clash in close melee with a rival surname clan or Warden posse to settle an old score, roll+STR.
+ WIN: You break their line with horse and steel; deal Harm 2 and step Morale up by 1 as the clan roars its approval.
+ HIT: You drive them back, but choose 1: take Harm 1 in the fierce melee; step Size down by 1 as cattle are lost to the fray; or ignite a fresh deadly vendetta with a neighbouring clan.
+ MISS: Your raid is repulsed with brutal losses; take Harm 2, step Morale down by 1, and a key kinsperson is taken prisoner.
+
+3) Peel-Tower Defense (Thematic +CON)
+When you barricade yourselves inside a thick stone peel-tower to withstand a siege or posse assault, roll+CON.
+ WIN: Your stone walls and iron yett hold firm; deal Harm 2 to attackers and force them to retreat in disarray.
+ HIT: You hold the tower, but choose 1: take Harm 1 from fiery arrows; step Size down by 1 as outer barns burn; or run dangerously low on water and food.
+ MISS: The iron yett is breached or the tower is smoked out; take Harm 2, step Morale down by 1, and the tower falls to attackers.
+
+4) Trodd & Tracking (Exploration +WIS)
+When you follow a hot trodd with hound and burning turf-spear to track down stolen cattle or fleeing raiders, roll+WIS.
+ WIN: You locate the stolen herd and catch the thieves off-guard; step Morale up by 1 as the clan celebrates its keen eyesight.
+ HIT: You find the trail, but choose 1: the track leads into treacherous bogland where horses sink; the thieves have fortified their position with spears and yetts; or you cross illegally into Warden territory.
+ MISS: The trail vanishes in bad weather or leads into a lethal dead-end trap; step Morale down by 1 as frustration boils over among riders.
+
+5) March Law Negotiation (Social +CHA)
+When you meet at a Warden Day or border truce-gate to negotiate ransoms, marriages, or land rights with rivals and officials, roll+CHA.
+ WIN: Your sharp tongue and implicit threat of violence win the day; step Morale up by 1 as your clan's honour is restored in full measure.
+ HIT: The treaty holds, but choose 1: pay blood-money that steps Size down by 1; agree to a risky inter-clan marriage alliance; or draw suspicion from the Warden who notes your presence.
+ MISS: Talks break down into tavern brawl or deadly betrayal; step Morale down by 1 and face immediate steel from those you sought to bargain with.
+
+6) Bog-Rider Escape (Risk +INT)
+When you flee through treacherous moss-country where heavy armours and strange horses drown, using secret paths known only to your clan, roll+INT.
+ WIN: You pick your way through hidden moss-paths safely, leaving pursuers stuck in the mud; step Morale up by 1 as the clan laughs at their floundering foes.
+ HIT: You escape the pursuit, but choose 1: step Size down by 1 as cattle break away into the bog; lose a horse to deep mud and quicksand; or leave behind wounded kinfolk who cannot keep pace.
+ MISS: Your lead horse sinks into a deep peat-hole; take Harm 2 and pursuers corner you against the rising tide of the Solway Firth.
+

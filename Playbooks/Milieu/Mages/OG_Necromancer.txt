@@ -1,0 +1,50 @@
+[II] OG Necromancer | Heart: 3
+Caster: Level II: Eldritch (Necromancy)
+Signature: Looks(Ragged) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The OG Necromancer treats death as a resource to be managed, bargained with, and ultimately cheated. They collect bones like curiosities, consult corpses for advice, and maintain an uneasy household of the recently deceased who grumble about working conditions. Their grand ambition - to conquer mortality itself - constantly collides with petty realities: finding fresh enough remains, spirits that misinterpret orders literally, and the creeping decay that follows them wherever they go. They are lonely among the living because they prefer the company of those who cannot argue back.
+
+Cantrips:
+- Summon a spectral hand to fetch small objects or scratch at enemies.
+- Cause a corpse's jaw to flap open and shut menacingly.
+- Make bones rattle in unison, creating eerie music or signals.
+- Chill an area until breath becomes visible and fingers stiffen.
+- Briefly animate a severed head so it can speak one last sentence.
+- Darken the eyes of any creature within sight, making them seem hollow.
+
+1) Raise The Dead (Magic +INT)
+When you gather remains and pour your will into reanimating them, roll+INT.
+ WIN: You raise a loyal undead servant that obeys your commands for one day. It retains its former skills but moves stiffly and speaks in a raspy whisper.
+ HIT: The undead rises but is flawed - choose: it decays visibly each hour, it misinterprets one order literally, or it clings to a single memory that distracts it.
+ MISS: Something else rises from the remains - not what you intended. It regards you with ancient hunger and you must flee, bargain, or fight.
+
+2) Soul Bargain (Social +CHA)
+When you offer to spare a life in exchange for future servitude, roll+CHA.
+ WIN: They agree and are bound by oath until the debt is paid. You may call upon them once when needed.
+ HIT: They agree but resent you deeply. When you call upon them, they demand something unexpected first - a favour, a secret revealed, or a personal item of yours.
+ MISS: They refuse and know your weakness now. They will exploit it later, and you feel the weight of their malice settle on you like cold ash.
+
+3) Touch Of Decay (Combat +DEX)
+When you lay your hand upon a living creature to drain its vitality, roll+DEX.
+ WIN: You siphon life force, healing yourself by 2 Harm or inflicting 2 Harm on them. Their skin greys and wrinkles momentarily.
+ HIT: You drain some life - heal 1 Harm or inflict 1 Harm - but the decay lingers on your own hand for an hour, making it clumsy and cold.
+ MISS: The vitality flows both ways; you age visibly for a moment while they surge with renewed energy. They gain advantage on their next action against you.
+
+4) Whispers From Beyond (Exploration +WIS)
+When you commune with the dead to learn what they saw or know, roll+WIS.
+ WIN: The spirits reveal one clear, useful truth about your situation - a hidden path, a traitor's name, or the location of what you seek. You gain 1 Clue.
+ HIT: They answer, but cryptically. You receive a riddle, fragmentary vision, or half-remembered fact that requires interpretation. You may spend an hour pondering to extract meaning.
+ MISS: The dead speak, but not to you - their voices overlap in a cacophony of unfinished business. You hear nothing useful and feel their collective sorrow press against your mind.
+
+5) Bone Armour (Recovery +CON)
+When you summon a protective shell of bones around yourself, roll+CON.
+ WIN: A lattice of white bone encases your body, reducing all incoming Harm by 1 for the rest of the scene. It is heavy but sturdy.
+ HIT: The armour forms but is brittle - it reduces Harm by 1 only once; after that, it shatters into useless fragments that clatter to the ground.
+ MISS: The bones grow too eagerly, embedding themselves in your flesh. You gain the armour's protection but suffer 1 Harm as they dig in, and removing them later will be painful.
+
+6) Necrotic Surge (Risk +STR)
+When you channel raw death-energy into a single devastating act, roll+STR.
+ WIN: You unleash a wave of necrotic force that inflicts 3 Harm on all enemies within reach. The air smells of grave-dirt and old bones crack audibly.
+ HIT: The surge is powerful but uncontrolled - it inflicts 2 Harm on enemies but also 1 Harm to you or an ally caught in the blast radius. Your nose bleeds black fluid.
+ MISS: The death-energy rebounds entirely onto you. You suffer 3 Harm and your body begins to decay at the edges; fingers blacken, hair falls out in clumps. Recovery will take days of rest.
+

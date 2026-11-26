@@ -1,0 +1,41 @@
+[I] Ethos / Cynic | Heart: 2
+Signature: Looks(Ragged) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Cynic lives by Diogenes' creed: strip away pretence, mock authority, and find truth in what others discard. They embrace hardship as proof of freedom, speak uncomfortable truths without apology, and use deliberate absurdity to expose the hollow rituals binding society. Their philosophy is weaponised wit - every interaction becomes an opportunity to test reality against convention.
+
+1) Spot The Pretense (Social +WIS)
+When you scrutinise someone's claims or a situation for its hidden truth, roll+WIS.
+ WIN: You identify the core deception and can name it precisely to anyone present.
+ HIT: You see through the pretense but revealing it will offend someone specific - choose who learns.
+ MISS: You fixate on a minor inconsistency while missing the larger truth; you gain Harm 1 from frustration.
+
+2) Live In A Tub (Risk +CON)
+When you deliberately embrace hardship or deprivation to prove a point, roll+CON.
+ WIN: Your endurance visibly shakes those watching; one person abandons their pretensions of comfort.
+ HIT: You endure but at physical cost - take Harm 1, yet your example still stings observers.
+ MISS: The hardship breaks you; take Harm 2 and your point is lost in your suffering.
+
+3) Ask For Light At Noon (Performance +CHA)
+When you use deliberate absurdity to expose what everyone accepts without question, roll+CHA.
+ WIN: Your act reveals the underlying truth so clearly that someone present changes their position or admits error.
+ HIT: The absurdity lands but confuses as much as it clarifies; one person grasps the point while another takes offence.
+ MISS: You look merely foolish; your audience laughs at you rather than with insight, and you gain Harm 1 from embarrassment.
+
+4) Say The Uncomfortable Thing (Thematic +INT)
+When you voice the truth everyone is avoiding, roll+INT.
+ WIN: Your words force immediate reckoning; someone must act on or admit what they've been dodging.
+ HIT: The truth is spoken but wrapped in such bluntness that it provokes defensiveness - one person hears it, another bristles.
+ MISS: You say the wrong uncomfortable thing at the wrong moment; your words ignite conflict where none existed and you gain Harm 1.
+
+5) Find Value In Trash (Exploration +INT)
+When you search among discarded or overlooked things for genuine worth, roll+INT.
+ WIN: You discover something of real value - a useful item, forgotten knowledge, or person others dismissed.
+ HIT: You find potential but it requires work to realise; you gain a Clue about how to make use of it.
+ MISS: You invest time in worthless junk; your hands are full and your attention wasted while opportunity passes.
+
+6) Mock The Powerful (Social +CHA)
+When you publicly ridicule someone's authority or status, roll+CHA.
+ WIN: Your mockery undermines their standing; they lose face before witnesses and must respond to you rather than ignore you.
+ HIT: They feel the sting but recover their composure; however, they now mark you as a threat to watch.
+ MISS: Your attempt at mockery falls flat or backfires; they turn your words against you and gain leverage over you.
+

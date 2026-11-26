@@ -1,0 +1,50 @@
+[II] Ged | Heart: 2
+Caster: Level II: Arcane (Runic, Transmutation)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A master of true-name magic who understands that every word spoken has weight and consequence. Ged walks the thin line between power and balance, knowing that to name a thing is to hold it in your hands - but also to invite its shadow back at you. His magic is precise, ancient, and always carries a price.
+
+Cantrips:
+- Shape water briefly into waves, walls, or living forms
+- Summon pale light from the Far Shore to reveal hidden truths
+- Cloak yourself in shadow for a moment of concealment
+- Command earth to rise and grip an enemy's feet
+- Speak with the voice of the sea to calm nearby waters
+- Open a small doorway between two close places
+
+1) Speak The True Name (Magic +INT)
+When you learn or speak the true name of a person, creature, or object, roll+INT.
+ WIN: You gain power over it; command it once or force it to reveal itself fully.
+ HIT: You learn the name but it resists - take Harm 1 or it demands something in return before obeying.
+ MISS: The name becomes aware of you and seeks you out with malice, hunting for its own advantage.
+
+2) Face Your Shadow (Thematic +WIS)
+When you confront your shadow or the darkness within yourself directly, roll+WIS.
+ WIN: You bind your shadow temporarily; gain insight into a hidden truth or an enemy's weakness.
+ HIT: You hold it at bay but it exacts a toll - lose something precious to you or take Harm 2.
+ MISS: Your shadow overwhelms you; it acts through you to cause harm to those around you, and they see it.
+
+3) Command The Wind (Performance +CHA)
+When you call upon the wind with ritual words to aid your journey or strike at foes, roll+CHA.
+ WIN: The wind obeys - carry yourself swiftly across any distance or scatter enemies dealing Harm 2.
+ HIT: The wind answers but is wild - it damages allies' gear or blows something important away in its rush.
+ MISS: The wind turns against everyone; a sudden storm forms that endangers all present, each taking Harm 1.
+
+4) Weave The Binding (Magic +INT)
+When you bind a creature, force, or spell to your will with words of power, roll+INT.
+ WIN: The binding holds firm; it serves you loyally until you release it or the scene ends.
+ HIT: It binds but resists - it may break free later or act contrary to your wishes once during its service.
+ MISS: The binding fails and rebounds; the creature or force turns on you immediately, dealing Harm 3.
+
+5) Unweave The Spell (Risk +CHA)
+When you attempt to unmake or dispel a magical effect through precise counter-words, roll+CHA.
+ WIN: The magic is undone cleanly without consequence to anyone nearby.
+ HIT: It's undone but releases stored energy - take Harm 1 or something fragile nearby shatters from the burst.
+ MISS: The magic resists and rebounds; it grows stronger than before or creates something worse in its place.
+
+6) Restore Balance (Narrative +WIS)
+When you call upon the Equilibrium to right a wrong or restore natural order, roll+WIS.
+ WIN: Harmony is restored; gain one Clue about what truly caused the imbalance and how to prevent recurrence.
+ HIT: Balance returns but at a cost - someone present must sacrifice something they value or lose an advantage.
+ MISS: The balance is disrupted further; chaos increases in the area and everyone suffers Harm 1 from the strain.
+

@@ -1,0 +1,47 @@
+[II] Saint | Heart: 2
+Caster: Level II: Divine (Holy, Banishing)
+Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A herald of the gods walking among mortals, bearing divine authority in fragile flesh. You demand miracles and endure suffering as proof of faith, preaching truth to crowds and casting out unholy things. Your power comes not from yourself but from capricious deities who may answer, ignore, or punish your pleas - yet you press on, certain that sacrifice will eventually compel their attention.
+
+Cantrips:
+- Light a candle that never burns out
+- Make water taste like wine or blood
+- Cause a wound to close with golden thread
+- Speak in tongues for one sentence
+- Make your voice echo as if from great distance
+- Turn dust into ash or ash into dust
+
+1) Demand Divine Aid (Magic +WIS)
+When you make sacrifice and pray for your deity's intervention, roll+WIS.
+ WIN: Hold 3 boons. Spend each for: target takes Harm 2; GM answers one question truthfully; cast any Cleric spell of level II or less; ally gains advantage on next move.
+ HIT: Hold 1 boon. Your deity also demands a future favour you must name.
+ MISS: Your deity ignores you until you achieve a significant goal they specify.
+
+2) Embrace Suffering (Risk +CON)
+When you endure pain or hardship publicly for your faith, roll+CON.
+ WIN: Choose two: inspire allies to fight on; gain Clue about enemy weakness; Harm 1 to attacker who caused suffering; mark yourself as blessed (+1 to next social move with believers).
+ HIT: Choose one above. You also take Harm 1 from the ordeal.
+ MISS: Your suffering is witnessed but dismissed as self-inflicted or theatrical. Take Harm 2.
+
+3) Preach the Word (Social +CHA)
+When you address an audience and proclaim divine truth, roll+CHA.
+ WIN: Choose two: unbelievers convert and join your cause; gain donation worth one valuable item; rally listeners into armed company; silence opposition for scene's duration.
+ HIT: Choose one above. One listener publicly challenges your doctrine or authority.
+ MISS: Audience turns hostile. They seize control of the situation and you must flee, submit, or fight.
+
+4) Work a Miracle (Magic +INT)
+When you attempt something impossible through faith alone, roll+INT.
+ WIN: You achieve it. Choose one: impress a powerful figure; learn vital knowledge; prevent Harm 3 to an ally.
+ HIT: You achieve it but choose one cost: side effect that complicates matters; requires sacrifice of valuable item or person; attracts unwanted attention from rival faction or entity.
+ MISS: Miracle fails spectacularly, revealing your power as false or borrowed. Take Harm 1 and lose credibility with believers present.
+
+5) Cast Out Evil (Combat +WIS)
+When you perform exorcism on possessed person or unholy place, roll+WIS.
+ WIN: Entity is banished permanently. Host or location is cleansed. You gain Clue about entity's origin.
+ HIT: Entity is banished but curses host or location before departing - choose one lasting affliction.
+ MISS: Entity resists and retaliates. It takes control of you or another nearby person for the scene.
+
+6) Bear God's Mark (Thematic)
+When you have endured significant trials in service to your deity, you may declare yourself transformed. Choose one mutation with its penalty: wings (vulnerable to fire); razor halo (cannot remove, draws constant attention); sanctified flesh (immune to disease but burns in sunlight); golden eyes (see spirits but cannot sleep). This transformation is permanent and visible to all.
+

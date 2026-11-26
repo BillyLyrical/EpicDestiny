@@ -1,0 +1,86 @@
+# The Egyptian Grimoire
+
+A grimoire bound in crocodile hide and sealed with wax impressed by a scarab stamp. Its pages are papyrus sheets inscribed with ink made from soot and gum arabic, each spell accompanied by rubbings of funerary stelae and diagrams of the Duat's chambers. The magic within operates on transactional principles: true names must be spoken correctly, sacred materials consecrated through ritual, and offerings balanced against divine favour. Practitioners draw power from the solar cycle, the weighing of hearts before Ma'at, and the patronage of specific gods - Wadjet for sight, Ra for light, Anubis for binding, Sekhmet for wrath, Seth for chaos, and Thoth himself for measure and record. The costs are real: mispronounced syllables invite hostility, failed rituals consume rare oils or leave limbs stiff as mummified flesh, and hubris in invoking plagues risks the caster's own life. This is not abstract spellcasting but a craft of ochre marks, linen wrappings, clay figurines, and solemn utterances that bend the fabric of existence through precise, costly exchange with forces older than pharaohs.
+
+## Cantrips
+- Trace a protective circle in dust to ward off small insects for an hour.
+- Speak a word of binding to temporarily knot loose ropes together.
+- Whisper to a clay pot and hear it rattle as if alive.
+- Draw the Eye of Horus on your palm to spot hidden traps nearby.
+- Hum a hymn that makes candles burn brighter without consuming more wax.
+- Press a dried lotus petal against paper to leave a faint golden imprint.
+
+## Spells
+
+1) Eye of Wadjet (I, Egyptian/Exploration, WIS)
+When you trace the sacred eye upon your forehead with consecrated ochre:
+ WIN: You see through all illusions, invisible spirits, and magical disguises for the scene.
+ HIT: Your vision clears, but choose 1: the divine glare leaves your eyes burning and sensitive to light, you catch the eye of a hostile spirit, or the ochre smears into your tear ducts causing stinging discomfort.
+ MISS: The sacred mark flares with blinding heat, clouding your sight entirely. Mark XP.
+
+2) Utterance of the Ren (I, Egyptian/Social, INT)
+When you whisper a person's true, secret name to bend their willpower:
+ WIN: The target cannot lie to you and obeys a single direct command without hesitation.
+ HIT: The target obeys, but choose 1: they realise you possess their true name, the strain leaves you mute for a short time, or your voice cracks audibly revealing nervousness.
+ MISS: You mispronounce the secret syllables, causing the target to grow instantly hostile. Mark XP.
+
+3) Clay Ushabti (I, Egyptian/Crafting, INT)
+When you carve and breathe life into a small clay figurine to perform a mundane task:
+ WIN: The figurine springs to life and carries out a simple chore or errand flawlessly before crumbling.
+ HIT: The ushabti carries out the task, but choose 1: it works clumsily damaging minor items nearby, it crumbles before finishing the full job, or it speaks in a grating voice complaining about its duties.
+ MISS: The figurine animates with a rebellious spirit, destroying your materials and fleeing. Mark XP.
+
+4) Solar Ward of Ra (I, Egyptian/Combat, STR)
+When you raise a sun-symbol amulet to channel a searing beam of solar light at a foe:
+ WIN: A brilliant ray of light burns the target, dealing severe harm and blinding them momentarily.
+ HIT: The beam strikes true, but choose 1: the heat scorches your hands for 1 harm, the flash reveals your exact position to all enemies, or the amulet grows too hot to hold requiring you to drop it.
+ MISS: The light reflects back into your own eyes, leaving you helpless in darkness. Mark XP.
+
+5) Linen Wrappings of Anubis (I, Egyptian/Recovery, CON)
+When you bind an ally's wounds with sanctified linen bandages soaked in sacred oils:
+ WIN: The target clears 2 harm and their flesh knits together rapidly, leaving only faint silvery scars.
+ HIT: The target heals, but choose 1: the mummification process leaves their limbs stiff and sluggish for a scene, you consume all your rare oils, or the bandages adhere painfully to unhealed skin requiring careful removal later.
+ MISS: The sacred oils curdle, causing the target's flesh to rot rapidly at the wound sites. Mark XP.
+
+6) Scales of Ma'at (I, Egyptian/Narrative, WIS)
+When you weigh a target's heart against the feather of truth during an interrogation:
+ WIN: You learn whether the target's soul is weighed down by guilt, deceit, or a specific dark secret.
+ HIT: The scales reveal the truth, but choose 1: the target senses your divine intrusion and becomes wary, a spectral shadow of Ammit threatens to strike you, or the feather trembles making the reading ambiguous without further scrutiny.
+ MISS: The scales tip wildly, blinding your spiritual judgement with false innocence. Mark XP.
+
+7) Hieroglyphic Sealing (II, Egyptian/Stealth, DEX)
+When you paint protective funerary glyphs upon a doorway, chest, or passageway:
+ WIN: The entrance remains utterly invisible and impassable to anyone who does not know the secret sign.
+ HIT: The seal holds, but choose 1: any attempt to force it alerts you with a loud spiritual crack, the glyphs glow faintly in the dark betraying their presence, or the paint requires rare mineral pigments that stain your fingers permanently.
+ MISS: The glyphs bleed away into dust, leaving the portal wide open and exposed. Mark XP.
+
+8) Wrath of Sekhmet (II, Egyptian/Risk, CON)
+When you invite the scorching desert fever of the Lioness Goddess into your own veins:
+ WIN: You enter a terrifying battle trance, dealing extra harm and ignoring all physical pain for the scene.
+ HIT: The rage takes hold, but choose 1: you suffer 1 harm from the internal heat, you cannot distinguish friend from foe while striking, or your eyes glow with unnatural fire frightening allies as much as enemies.
+ MISS: The lioness spirit overwhelms your sanity, driving you into a mindless collapse. Mark XP.
+
+9) Sandstorm of Seth (II, Egyptian/Magic, CON)
+When you slam your staff into the earth to conjure a howling desert tempest across the field:
+ WIN: A roaring wall of sand blinds, strips, and halts enemy formations across the entire area.
+ HIT: The storm rages, but choose 1: the biting sands harm your allies as well as your foes, you must maintain an unbroken chant to keep the winds blowing, or the tempest scatters valuable supplies along with debris.
+ MISS: The tempest turns on you, burying you and your gear under heavy dunes. Mark XP.
+
+10) Descent into the Duat (III, Egyptian/Exploration, WIS)
+When you step into a shadow or tomb to walk through the underworld and emerge elsewhere within your domain's reach:
+ WIN: You and your companions travel through the underworld, bypassing all physical obstacles to emerge safely at your target destination.
+ HIT: You emerge at the destination, but choose 1: a hungry shade from the Duat follows you out, the journey leaves everyone shaken and fatigued, or you must leave behind an offering of personal value to pay the ferryman's toll.
+ MISS: You lose your way in the dark underworld, emerging in a dangerous forgotten tomb far from your intended location. Mark XP.
+
+11) Pharaoh's Sepulchral Curse (III, Egyptian/Risk, CHA)
+When you pronounce a solemn funerary curse upon a rival faction, stronghold, or invading force that desecrates your sanctuary:
+ WIN: Sickness, swarms of locusts, and failing crops plague the targets until they make full restitution or withdraw.
+ HIT: The curse takes root, but choose 1: a key villain remains mysteriously immune, the divine wrath causes collateral damage to innocent locals, or you must periodically renew the curse through costly rituals lest it fade.
+ MISS: The gods reject your hubris, striking you down with the very plague you sought to invoke. Mark XP.
+
+12) The Sun Bark's Rebirth (III, Egyptian/Magic, WIS)
+When you lead a grand ritual at dawn to invoke Ra's solar bark and cleanse a corrupted domain or stronghold:
+ WIN: Golden divine radiance floods the area, burning away all necrotic corruption, evil spirits, and eternal night permanently.
+ HIT: The sun bark dawns in majesty, but choose 1: the intense light turns surrounding lands into a scorching desert requiring irrigation to restore fertility, your physical body is consumed leaving only your immortal Ka spirit behind, or the ritual demands the sacrifice of a sacred animal of great value.
+ MISS: Apophis swallows the sun bark during your ritual, plunging the domain into absolute darkness for an age. Mark XP.
+

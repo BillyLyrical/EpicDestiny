@@ -1,0 +1,43 @@
+[II] Crowds / Adventuring Fellowship | Heart: 3 | Size: 3 | Morale: 3
+Population: ~12-20 adventurers, retainers, and specialists travelling together in a caravan or camp
+Caster: Level II: Arcane (Evocation), Divine (Blessing)
+Signature: Looks(Imposing) Background(Underworld) Drive(Glory) Weapon(Martial) Armour(Heavy) Mobility(Foot) Kit(Survival)
+
+A tightly knit strike-team of quintessential fantasy adventurers - Fighter, Thief, Cleric, and Wizard - who pool their contrasting archetypal abilities to conquer dungeons, slay horrors, and divide plunder. The Champion seeks glory in open combat; the Shadow covets forgotten hoards; the Devout answers a higher calling; the Arch-Mage hungers for forbidden knowledge. Their fault line runs between those who press on for greater renown and those who want to rest, consolidate gains, or retreat when danger mounts. They travel as a caravan needing safe places to restock, their Size making them noticeable - they cannot sneak past major settlements unnoticed, and disputes over loot distribution constantly threaten their unity.
+
+1) Delve into Peril (Exploration +WIS)
+When the party enters an uncharted dungeon, ruin, or perilous underground space, roll+WIS.
+ WIN: The party navigates safely, finding a valuable passage or avoiding major hazards. Gain 1 Clue about what lies deeper.
+ HIT: The party finds its way but encounters something unexpected. Choose 1: a trap triggers (take Harm 1), they awaken something sleeping, or they find a rival group already there.
+ MISS: The dungeon claims them. Take Harm 2 and the space turns against them - collapsing tunnels, flooding, or creatures emerging from the walls.
+
+2) Arcane and Iron Synergy (Combat +DEX)
+When a caster works in concert with fighters or thieves to overcome a specific obstacle or foe, roll+DEX.
+ WIN: Perfect coordination. The magic enhances the martial effort completely - bypass defenses entirely or deal devastating combined effect.
+ HIT: The combination works but at a cost. Choose 1: the spell consumes rare components (describe what is lost), the caster is exhausted and cannot act again this scene, or collateral damage injures an ally (take Harm 1).
+ MISS: Magic and steel clash. The spell misfires or arrives too late; take Harm 2 and step Morale down by 1 as confidence wavers.
+
+3) Divide the Spoils (Social +WIS)
+When the party divides loot, gold, or magical relics among its members, roll+WIS.
+ WIN: Everyone receives their fair share and morale soars. Step Morale up by 1.
+ HIT: Everyone gets their share but friction remains. Choose 1: someone demands a bigger cut later, someone hides a secret stash (gain 1 Clue about it), or someone claims a cursed item unknowingly.
+ MISS: Squabbling erupts over the wealth. Step Morale down by 2 and one member takes Harm 1 in the scuffle or flees with their share.
+
+4) Split the Party (Risk +DEX)
+When the party divides into subgroups to cover more ground or accomplish multiple goals at once, roll+DEX.
+ WIN: Each subgroup accomplishes its task cleanly and regroups safely. Gain 1 Clue from each group's findings.
+ HIT: The tasks are accomplished but complications arise. Choose 1: a subgroup gets cornered by foes, someone gets lost in the labyrinth, or a team triggers an alarm that draws attention to all of them.
+ MISS: Everyone suffers for the division. Take Harm 2 split across the party and step Morale down by 1 as trust fractures.
+
+5) Breach the Fortified Lair (Combat +STR)
+When the party launches an all-out assault against a dungeon boss or fortified monster lair, roll+STR.
+ WIN: The party breaches the defenses and overwhelms the foe. Deal Harm 3 to the target and gain control of its stronghold.
+ HIT: The party breaks inside but pays a price. Choose 1: step Size down by 1 as retainers fall, take Harm 2 from defensive traps, or the boss escapes deeper into its lair with a wound.
+ MISS: The boss counter-ambushes the strike-team. Take Harm 3 and step Morale down by 1; the party is trapped in the chamber with no easy exit.
+
+6) Campfire Stories and Songs (Social +CHA)
+When the party engages in banter, songs, or stories during downtime to bond or entertain, roll+CHA.
+ WIN: The company is amused and bonded. Step Morale up by 1 and form a stronger connection with an ally or NPC present.
+ HIT: Everyone is entertained but something slips out. Choose 1: offend a companion's pride, reveal a dangerous secret to the wrong ears, or draw unwanted attention from nearby creatures or factions.
+ MISS: The banter ignites old grudges or annoys everyone. Step Morale down by 1 and one member withdraws in sullen silence for the rest of the downtime.
+

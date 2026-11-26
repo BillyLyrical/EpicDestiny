@@ -1,0 +1,38 @@
+[I] StoryLine / Barnaby Rudge | Heart: 1
+Signature: Looks(Eccentric) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+A simple-minded young man of genuine goodness, easily led but capable of unexpected courage when those he loves are threatened. His earnest devotion and plain-spoken faith draw people in, yet his childlike trust makes him a convenient pawn for more cunning minds. He carries a pet raven named Grip who speaks in obscure verse that sometimes contains genuine wisdom.
+
+1) Speak Your Simple Truth (Social +CHA)
+When you speak plainly about what you see or believe, without trying to impress or deceive anyone, roll+CHA.
+ WIN: They accept your words at face value; gain a Clue about their true feelings.
+ HIT: They accept your words but notice how simple-minded you sound; they treat you as harmless and forgettable.
+ MISS: Your plain speaking offends them deeply; they mock you openly and turn away in disgust.
+
+2) Trust the Hand That Leads (Risk +WIS)
+When you follow someone else's plan or guidance into uncertain territory, roll+WIS.
+ WIN: Their leadership proves sound; you reach your goal safely and learn something useful from watching them work.
+ HIT: You arrive, but their plan had a flaw only they noticed; take Harm 1 from an unexpected source.
+ MISS: They led you astray deliberately or through incompetence; you are in worse danger than before and they blame you for it.
+
+3) Grip Speaks (Thematic)
+Your pet raven, Grip, may croak out a verse at any time during play. The GM must provide one genuine insight about the current situation wrapped in obscure poetic language that only makes sense after the fact. You may choose to act on it or ignore it; either way, the verse is delivered and cannot be recalled.
+
+4) Step Forward Anyway (Combat +CON)
+When you face someone stronger or more dangerous because they threaten those you care about, roll+CON.
+ WIN: Your unexpected courage staggers them; deal Harm 2 and they hesitate, giving others time to act.
+ HIT: You land a blow that surprises everyone including yourself (Harm 1), but your body gives out from the effort; take Harm 2.
+ MISS: They crush you easily (Harm 3) and mock your attempt as pathetic before moving on to their real target.
+
+5) Swept Along (Narrative +DEX)
+When chaos erupts around you - a riot, stampede, or sudden upheaval beyond anyone's control, roll+DEX.
+ WIN: You find yourself in exactly the right place at the right moment; gain a Clue about what is really happening beneath the confusion.
+ HIT: You survive and end up somewhere useful, but lose something precious to you in the scramble.
+ MISS: The crowd carries you somewhere terrible; describe where you wake up hours later, disoriented and alone.
+
+6) Devote Yourself (Social +WIS)
+When you pledge your loyalty or service to someone, roll+WIS.
+ WIN: They accept you genuinely and treat you as part of their inner circle; they will defend you when needed.
+ HIT: They accept you but see you as a useful tool rather than an equal; they will use you when convenient.
+ MISS: Your devotion seems pathetic to them; they reject you harshly and make sure others know how foolish you are.
+

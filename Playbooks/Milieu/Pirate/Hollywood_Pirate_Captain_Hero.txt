@@ -1,0 +1,41 @@
+[II] Pirate / Hollywood Pirate Captain Hero | Heart: 3
+Signature: Looks(Striking) Background(Underworld) Drive(Ambition) Weapon(Martial) Armour(Light) Mobility(Transport) Kit(Influence)
+
+A swashbuckling pirate captain who lives for the grand gesture, building a legend through reckless audacity and theatrical bravado. They declare bold plans that are really desperate gambles, challenge foes to glorious duels while secretly fearing defeat, and rally followers with promises they may never keep. Their reputation precedes them - whether deserved or not - and each triumph costs something real: a prized possession, a loyal crewmember's trust, or the truth about how close they came to ruin.
+
+1) Cunning Plan (Risk +INT)
+When you declare a bold strategy in the heat of battle, roll+INT.
+ WIN: Your plan works flawlessly. Enemies are caught off guard and your allies rally to the attack.
+ HIT: It works but pick one: reinforcements arrive, you lose a prized possession or take Harm 1, or collateral damage destroys something valuable nearby.
+ MISS: The foe sees through it. They gain the upper hand and your allies look to you for an explanation.
+
+2) Duel of Legends (Combat +STR)
+When you challenge a worthy foe to single combat, roll+STR.
+ WIN: You fight with unmatched skill. Describe your glorious victory in detail as the foe falls.
+ HIT: You win but at a cost: your weapon breaks, you take Harm 2, or the fight draws in outside forces who now want a piece of the action.
+ MISS: The foe proves deadlier than expected. They gain the upper hand and you must yield ground or call for help.
+
+3) Follow Me You Dogs (Social +CHA)
+When you rally your crew to charge into certain danger, roll+CHA.
+ WIN: They roar in approval and fight with furious loyalty against any odds.
+ HIT: They follow but demand a reward afterward: extra shares of loot, a night of revelry at your expense, or a binding promise of future plunder.
+ MISS: One crewmember openly questions your judgement. The others hesitate and you must convince them another way or face mutiny.
+
+4) Swashbuckler's Flourish (Performance +DEX)
+When you perform an impossible acrobatic stunt in combat, roll+DEX.
+ WIN: You pull it off flawlessly - swinging from rigging, leaping across decks, or disarming foes with style.
+ HIT: You succeed but leave yourself open: take Harm 1, lose your footing and drop something important, or give an enemy a clear shot at you.
+ MISS: You fail spectacularly. Take Harm 2 and land in a position that makes escape difficult while enemies close in.
+
+5) I Have a Reputation (Social)
+When you invoke your infamous name, choose one:
+- Back them down now; they plot revenge later.
+- Win their alliance; owe them a costly favour soon.
+- Draw enemy fire to yourself; allies slip away safe.
+
+6) Last-Second Escape (Risk +DEX)
+When you make a daring getaway against all odds, roll+DEX.
+ WIN: You slip away unscathed, leaving pursuers grasping at empty air behind you.
+ HIT: You escape but lose something valuable: your ship's sail is torn, a crewmate is left behind to face the consequences, or you're forced to abandon most of your loot.
+ MISS: Your pursuers cut off your retreat. You must fight your way out or surrender what you came for.
+

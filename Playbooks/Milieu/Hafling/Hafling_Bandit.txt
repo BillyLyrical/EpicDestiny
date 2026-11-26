@@ -1,0 +1,35 @@
+[I] Hafling / Hafling Bandit | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Rebellion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+You are a small shadow in the tall grass of society, stealing from the fat to feed the lean-or yourself, when hunger strikes. Your hospitality is a snare, your jokes carry knives, and your debts are paid in blood or baroque favours. You thrive on the irony that the rich fear you while the poor adore you, unaware that your generosity has always had a price.
+
+1) A Thief's Welcome (Stealth +CHA)
+When you invite a stranger into your home or safehouse, roll+CHA.
+ WIN: They are charmed by your hospitality; take one item of value and learn one secret they keep close.
+ HIT: You take the item, but choose: they notice their boots are missing, or they sense knives under the table.
+ MISS: They were never a guest; they draw a weapon or call for help immediately.
+
+2) Pocket Full of Justice (Thematic +WIS)
+When you relieve a wealthy target and give the spoils to the desperate nearby, roll+WIS.
+ WIN: The recipients swear loyalty; they will lie, hide you, or die for you. Guards are distracted by public outrage.
+ HIT: You gain their loyalty, but the target recognises your face and vows personal vengeance.
+ MISS: The "needy" were agents of the target; bounty hunters arrive within the hour.
+
+3) The Grinning Warning (Risk +INT)
+When you leave a mocking token or rhyme on a victim you have robbed, roll+INT.
+ WIN: Your legend spreads; next time you confront this faction, their hesitation lets you land a heavier blow, dealing Harm 2.
+ HIT: They send hunters, but their fear makes them sloppy; you gain a Clue about their weak point.
+ MISS: You did not rob them; they let you take the bait. The trap springs now, dealing you Harm 2.
+
+4) Hobbit's Bargain (Social)
+When you trade a favour with someone desperate, name your price-a lock of hair, their firstborn's name, or a night of labour. They will agree if the price is personal and small. If they fail to pay, you may publicly shame them or seize one item of theirs as collateral.
+
+5) The Fox's Laughter (Performance +DEX)
+When you escape certain doom with a trick or taunt, roll+DEX. On a 10+, pick two: vanish into the crowd, leave them arguing amongst themselves, slap one pursuer with your glove dealing Harm 1. On a 7-9, pick one. On a miss, they catch up and you must fight or flee without your trick.
+
+6) Feast of the Unwanted (Recovery +CON)
+When you share a stolen meal with companions, roll+CON.
+ WIN: Everyone at the table recovers one Harm; the food is strangely filling and the ale never runs dry.
+ HIT: You recover one Harm, but someone recognises the silverware. Choose: flee now, or fight while distracted by their accusation.
+ MISS: The food was poisoned by you, and you do not remember why. Everyone takes Harm 1.
+

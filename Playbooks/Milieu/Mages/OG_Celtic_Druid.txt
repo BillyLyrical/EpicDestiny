@@ -1,0 +1,50 @@
+[II] OG Old School Celtic Druid | Heart: 2
+Caster: Level II: Primal (Fauna), Eldritch (Necromancy)
+Signature: Looks(Eccentric) Background(Rural) Drive(Duty) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The OG Old School Celtic Druid is a keeper of ancient, grim secrets who draws power from blood sacrifice, animal spirits, and the primal forces of nature. These eerie figures perform rituals within stone circles, animate wicker constructs to do their bidding, and harvest enemy heads to create undead aides. They brew potions from herbs and bones, read omens in the stars and entrails, and command wolves, ravens, bears, and boars as allies. Their magic is terrifying and effective but demands constant payment - memories, years of life, or something more precious still. The spirits they commune with are hungry and patient, always waiting for their due.
+
+Cantrips:
+- Locate nearby herbs hidden in the undergrowth
+- Read the night sky to foresee a coming death
+- Ask a raven for the nearest bloody battlefield
+- Keep a sacrifice still for the knife
+- Make a harvested enemy head briefly open its eyes
+- Cause fallen foes' bones to briefly rattle
+
+1) Ritual of the Wicker Man (Magic +WIS)
+When you perform a ritual sacrifice within a stone circle, roll+WIS.
+ WIN: The spirits grant your request fully. Choose one: summon a wicker man minion, gain a clear vision of the future, or curse an enemy with misfortune leading to their death.
+ HIT: You get what you want but the spirits demand payment. They take something precious from you - a memory, a year of your life, or they mark you for later attention.
+ MISS: The ritual attracts the wrong entity. A hungry spirit emerges that wasn't invited and it wants more than you can give.
+
+2) Augury of the Stars (Exploration +INT)
+When you read the stars or cast bones to divine the future, roll+INT.
+ WIN: You receive a detailed, actionable vision of what will happen. The GM tells you exactly how events will unfold and gives you one Clue about how to influence them.
+ HIT: The vision is cryptic but true. You glimpse fragments that make sense only in hindsight, and the effort leaves you exhausted (Harm 1).
+ MISS: You see something terrible that cannot be changed - a death or disaster already set in motion. The knowledge haunts you.
+
+3) Call of the Wild (Risk +CHA)
+When you summon animal spirits to aid you, roll+CHA.
+ WIN: Powerful animal allies appear and obey your commands completely. Choose one: raven scouts for you, wolf fights alongside you, or bear protects you from Harm.
+ HIT: The animals come but have their own agenda. They help you while pursuing something else - perhaps hunting a rival pack member or seeking a mate nearby.
+ MISS: You summon something unexpected and hostile. A creature emerges that wasn't called and it sees you as prey.
+
+4) Potion of Dark Power (Crafting +CON)
+When you brew a magical potion from herbs, bones, and other ingredients, roll+CON.
+ WIN: The potion works perfectly with an additional beneficial effect beyond its intended purpose.
+ HIT: The potion works but has a side effect. It heals but causes nausea, grants strength but makes you irritable, or reveals truth but at the cost of pleasant illusions.
+ MISS: The potion transforms into something else entirely - perhaps a living thing that crawls away, or it explodes in your face dealing Harm 2 to you.
+
+5) Animate the Straw Men (Thematic +DEX)
+When you weave and animate straw or wicker constructs to serve you, roll+DEX.
+ WIN: Your constructs rise strong and durable, capable of fighting, carrying loads, or performing tasks as you command.
+ HIT: The constructs are fragile and require constant attention. They break easily in combat and must be repaired with spare straw after each use.
+ MISS: The constructs animate but turn on you or attract predators who see them as easy prey. You must deal with the chaos they create.
+
+6) Head Taker's Aide (Combat +STR)
+When you decapitate an enemy and prepare their head for ritual use, roll+STR.
+ WIN: The head becomes a loyal undead aide that retains its former knowledge and abilities. It can speak, spy, or fight as you command.
+ HIT: The head is mindless but obedient. It follows simple commands but cannot think independently or provide information it didn't already know.
+ MISS: The head becomes hostile or reveals an embarrassing secret about itself before dying. Either way, your ritual fails and the enemy's allies notice what you've done.
+

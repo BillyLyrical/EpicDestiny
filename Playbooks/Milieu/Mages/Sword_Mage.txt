@@ -1,0 +1,51 @@
+[II] Sword Mage | Heart: 3
+Caster: Level II: Arcane (Evocation, Runic), Primal (Elemental)
+Signature: Looks(Striking) Background(Academic) Drive(Ambition) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Sword Mage treats combat as art, blending martial skill with arcane power in dramatic displays of force and elegance. They channel magic through their blade, turning each strike into a spell and each spell into a weapon. Their style draws from ancient traditions where swordsmanship and sorcery were one discipline - the path of the warrior-scholar who proves their mastery not just by killing but by how beautifully they do it.
+
+Cantrips:
+- Spark: Create a small flame or light on your fingertip.
+- Gust: Blow away dust, papers, or small objects with a puff of air.
+- Chill: Make something briefly cold to the touch.
+- Hum: Cause an object to vibrate and make a low sound.
+- Gleam: Make something shine brightly for a moment.
+- Ward: Create a brief shimmering barrier that stops small projectiles.
+
+1) Blade of Arcane Might (COMBAT +INT)
+When you channel magic into your blade to strike, roll+INT.
+ WIN: Your attack strikes with arcane force. Deal Harm 3 and choose one: the target is staggered, their weapon clatters away, or a nearby enemy must dodge or take Harm 1.
+ HIT: You deal Harm 2 but the magical surge leaves your blade humming and unstable - next time you strike, roll+INT again or it backfires with Harm 1 to you.
+ MISS: The magic overwhelms you. Take Harm 2 and your sword is momentarily inert as arcane energy dissipates in a useless flash of light that illuminates nothing important.
+
+2) Elemental Flourish (MAGIC +WIS)
+When you infuse your blade with elemental force, roll+WIS.
+ WIN: Your next attack deals Harm 3 plus one effect: the target is burned and must tend to it, frozen in place until they act, or shocked into revealing themselves.
+ HIT: The infusion works but is unstable. Deal Harm 2 and choose: allies within reach take Harm 1, the environment is damaged (GM describes how), or you're left exhausted (take Harm 1).
+ MISS: The element spirals out of control. Take Harm 2 and describe a dramatic but useless elemental display that draws unwanted attention from everyone nearby.
+
+3) Arcane Parry (COMBAT +DEX)
+When you use magic to deflect an incoming attack, roll+DEX.
+ WIN: You parry the strike and redirect it with elegant precision. The attacker takes Harm 2 or must drop their weapon.
+ HIT: You deflect the blow but are pushed back. Take Harm 1 and choose: you're off-balance (next attack against you is easier) or your magical reserves are drained (can't cast until you rest).
+ MISS: Your parry fails spectacularly - you spin, flourish, and end up facing the wrong way, bowing gracefully to no one in particular. Take Harm 3 and your sword is knocked from your hand.
+
+4) Mystic Step (RISK +INT)
+When you use magic to teleport or move with supernatural speed, roll+INT.
+ WIN: You appear exactly where you want, gaining the upper hand. Choose one: attack first, get behind an enemy, reach safety, or position yourself to aid an ally.
+ HIT: You arrive but leave a magical residue that marks your location, or you're disoriented for a moment (GM chooses). Take Harm 1 from the strain.
+ MISS: Your teleportation goes awry. You end up somewhere unexpected and dangerous - perhaps in mid-air, or inside a wall, or facing an enemy who was just behind you. Take Harm 2.
+
+5) Sword Sigil (THEMATIC)
+When you inscribe a magical rune on your blade or an enemy, choose one effect:
+- Your next attack deals +1 Harm (up to Harm 4) but the sigil fades after use.
+- You can track anyone who touches the marked object for the rest of the scene.
+- The sigil explodes when struck, dealing Harm 2 to the attacker and anyone nearby.
+You may inscribe one sigil per scene.
+
+6) Dragon's Wrath (MAGIC +CHA)
+When you summon draconic energy into your sword for a devastating strike, roll+CHA.
+ WIN: Your blade becomes a conduit of dragon-fire. Deal Harm 4 and all enemies within sight must make eye contact or flee in terror.
+ HIT: The power is overwhelming. Deal Harm 3 but choose: allies take Harm 1 from the blast, you're left scorched (take Harm 2), or the dragon's spirit lingers, demanding a tribute later.
+ MISS: The dragon's spirit turns on you - or rather, it appears briefly, sneezes in your face, and vanishes. Take Harm 4 and your sword is fused to your hand until it cools.
+

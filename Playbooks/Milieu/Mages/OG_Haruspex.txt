@@ -1,0 +1,50 @@
+[II] OG Haruspex | Heart: 3
+Caster: Level II: Primal (Flora, Fauna)
+Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+You are the bridge between your tribe and the unseen world. You read entrails, cast bones, and listen to the wind for omens that guide your people through danger and decay. The spirits speak through you, but they always demand payment - in blood, memory, or something stranger still. Your rituals bring wisdom and power, yet every communion accelerates the cycle of rot and renewal that governs all living things.
+
+Cantrips:
+- Cause a bone to rattle and point toward danger
+- Make a wound fester slightly or knit together partially
+- Summon a brief chill that makes nearby creatures uneasy
+- Read one clear omen in ash, water, or bird flight
+- Command a small animal to approach or flee
+- Speak briefly through the mouth of a familiar creature
+
+1) Read the Omens (Exploration +WIS)
+When you examine entrails, cast bones, or study signs in the environment to divine what comes next, roll+WIS.
+ WIN: You gain a clear vision of what will happen and one Clue about how to influence it.
+ HIT: The spirits show you something true but unsettling - gain one Clue, but choose: the vision is cryptic, it reveals a personal fear made manifest, or an enemy spirit watches you watch.
+ MISS: You see too much. Gain Harm 1 and one Clue about your own death or betrayal by someone close to you.
+
+2) Spirit Bargain (Social +CHA)
+When you negotiate with a spirit for aid, knowledge, or favour, roll+CHA.
+ WIN: The spirit agrees to your terms and delivers exactly what was promised.
+ HIT: The spirit agrees but adds a condition - choose one: they demand a future sacrifice, their help arrives delayed by one scene, or they attach themselves to an ally as a familiar with strong opinions.
+ MISS: The spirit takes offence. They claim something of yours (a memory, a possession, or your name) and leave you owing them a debt that will come due soon.
+
+3) Blood Divination (Magic +CON)
+When you cut yourself or sacrifice blood to force the spirits into speaking plainly, roll+CON.
+ WIN: You learn one hard truth about any person, place, or situation within sight.
+ HIT: The truth comes, but your body protests - take Harm 1 and gain one Clue.
+ MISS: Your blood calls something hungry. A minor spirit arrives uninvited and begins feeding on your vitality - take Harm 2 unless someone distracts or drives it away.
+
+4) Call of the Wild (Combat +WIS)
+When you summon beasts or nature spirits to fight beside you, roll+WIS.
+ WIN: The creatures arrive and fight fiercely for one full scene, following your commands.
+ HIT: They arrive but are wild - choose one: they attack indiscriminately at first, they leave after defeating the nearest threat regardless of your wishes, or they demand a living sacrifice before engaging properly.
+ MISS: You call something older than the beasts you intended. It arrives, regards you with ancient hunger, and takes Harm 3 from the nearest creature (friend or foe) as its toll for answering.
+
+5) Withering Gaze (Risk +CHA)
+When you focus your will to accelerate decay in a target - flesh, wood, stone, or magic - roll+CHA.
+ WIN: The target withers and fails - a weapon breaks, a wound festers dealing Harm 2, or an enchantment unravels completely.
+ HIT: Decay spreads beyond your control - the target suffers as above, but something nearby also begins to rot; describe what decays next.
+ MISS: Your own vitality drains into the decay. Take Harm 3 and the target withers slightly but not enough to matter.
+
+6) Cycle's Renewal (Recovery +CON)
+When you perform a ritual to restore life, heal wounds, or rejuvenate barren land, roll+CON.
+ WIN: The target is fully restored - wounds close, death recedes for one day, or the land blooms with new growth.
+ HIT: Restoration comes at a cost - choose one: another living thing nearby ages visibly, the healed person forgets one memory, or you must consume something bitter and strange to complete the ritual.
+ MISS: The cycle turns wrong. Instead of renewal, accelerated growth occurs - tumours form on wounds, vegetation chokes the area, or the "healed" person becomes feverish and delirious dealing Harm 1 to themselves.
+

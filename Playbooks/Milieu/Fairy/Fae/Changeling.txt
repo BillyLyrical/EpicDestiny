@@ -1,0 +1,39 @@
+[II] Fairy / Changeling | Heart: 2
+Caster: Level II: Illusion (Glamour)
+Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A changeling walks between the mundane world and the magical Dreaming, wielding glamour to shape perception and reality. You speak in riddles, perform constantly, and maintain your fae nature against the crushing weight of banality. Your desire is to reclaim your place among the fae courts, but court politics are petty and your own identity may be more fragile than you admit - perhaps you're not truly fae at all, just a changed mortal playing at magic.
+
+1) Glamour (Magic +INT)
+When you weave glamour to create an illusion or charm someone, roll+INT.
+ WIN: The effect is perfect and lasts as long as you will it.
+ HIT: It works but choose one: it fades quickly, it has a strange side-effect, or it costs you more effort than expected.
+ MISS: Your glamour twists into something unintended and harmful to you or your allies.
+
+2) Fae Mien (Social +CHA)
+When you reveal your true fae form to someone, roll+CHA.
+ WIN: They are awed or terrified; you gain a clear advantage in the situation.
+ HIT: They react strongly but choose one: they flee in panic, they demand an explanation, or they attract unwanted attention from others nearby.
+ MISS: Your mien reveals something embarrassing or vulnerable about yourself that they notice and remember.
+
+3) Banality (Risk +CON)
+When you endure the crushing weight of the mundane world, roll+CON.
+ WIN: You shrug off banality entirely; your magic remains potent.
+ HIT: You resist but choose one: you take Harm 1 from the strain, your magic flickers weakly for a time, or you must spend effort to restore yourself.
+ MISS: Banality overwhelms you momentarily; you forget something important about your fae nature or lose track of a magical detail.
+
+4) Riddlespeak (Performance)
+You can always confuse, charm, or misdirect someone by speaking in riddles, metaphors, or poetic language. No roll needed. However, if the target is particularly literal-minded or hostile to magic, they may see through it - and you'll know when that happens because they'll react with flat disbelief rather than engagement.
+
+5) The Dreaming (Exploration +WIS)
+When you enter the Dreaming to seek knowledge, escape, or find a fae path, roll+WIS.
+ WIN: You find exactly what you need and return safely with clear insight.
+ HIT: You find something useful but choose one: it takes longer than expected, you encounter an unexpected fae creature along the way, or you emerge feeling disoriented and vulnerable to banality.
+ MISS: The Dreaming shifts around you; you lose your way and must rely on others or take a risky shortcut back to waking life.
+
+6) Kith Legacy (Social +CHA)
+When you invoke your kith's heritage or claim standing among the fae courts, roll+CHA.
+ WIN: Your legacy is recognised; you gain respect, authority, or a tangible benefit from those present.
+ HIT: They acknowledge your claim but choose one: they expect something in return, they reveal an embarrassing detail about your lineage, or someone else with a competing claim takes notice.
+ MISS: Your assertion of legacy backfires; you expose yourself as pretentious or deluded, and others mock or dismiss you openly.
+

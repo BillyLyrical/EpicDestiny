@@ -1,0 +1,47 @@
+[II] OG Electric Wizard | Heart: 2
+Caster: Level II: Arcane (Evocation)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+You are a scholar of currents who has become a living conduit for the storm. Where others study lightning from safe distance, you channel it through your own body, veins glowing with blue light as sparks crackle across your skin when agitated. Your mastery grows with each discharge, but so does the static clinging to everything around you - metal objects drift toward you, compasses spin wildly, and small storms gather overhead even indoors. You seek to understand the fundamental electrical forces binding reality together, yet each spell risks short-circuiting not just machinery but your own carefully maintained composure. The storm answers your calls faithfully; it simply does not always do what you intended.
+
+Cantrips:
+- Spark of Insight: +1 to Discern Realities or Spout Lore about energy, storms, or machinery
+- Static Cling: Cause objects to stick together or to surfaces using static electricity
+- Lightning Lure: Summon a small bolt to retrieve a distant metal or conductive object
+- Shocking Grasp: Touch an enemy for Harm 1 and brief stun
+- Thunderclap: Create a deafening clap of thunder to disorient nearby enemies
+- Static Discharge: Release built-up static for Harm 1 to all enemies within close range
+
+1) Stormcaller's Gambit (Magic +WIS)
+When you summon or shape weather to aid your crew in a critical moment, roll+WIS.
+ WIN: The storm does exactly what you need - cover, disruption, or empowerment as intended.
+ HIT: It works but is wild; choose one: it harms an unintended target for Harm 1, draws unwanted attention from nearby factions, or exhausts you leaving you twitchy and overreactive.
+ MISS: The storm turns against everyone including you; all within range take Harm 2 and the weather worsens beyond your control.
+
+2) Chain Lightning (Combat +DEX)
+When you unleash a bolt of lightning that arcs between multiple targets, roll+DEX.
+ WIN: The lightning strikes all intended targets for Harm 3 each, leaving them stunned and disoriented.
+ HIT: It hits but arcs unpredictably; choose one: it strikes an unintended target for Harm 2, drains your reserves causing you to take Harm 1, or deals only Harm 2 to primary targets.
+ MISS: The bolt misfires entirely, striking yourself or a nearby ally for Harm 3 and leaving everyone else unharmed.
+
+3) Static Veil (Stealth +INT)
+You can cloak yourself or one ally in a crackling shield of static electricity. It deflects the next attack aimed at them or obscures their presence from sight, but it emits a loud, attention-grabbing hum that anyone within earshot hears immediately and identifies as magical.
+
+4) Thunderous Command (Social +CHA)
+When you amplify your words or presence with crackling electrical energy to intimidate foes or rally allies, roll+CHA.
+ WIN: Your display achieves its full effect - fear strikes enemies or inspiration rallies allies exactly as intended.
+ HIT: It works but is overwhelming; choose one: it draws unwanted attention from distant observers, exhausts you causing your voice to crackle for the rest of the scene, or frightens allies slightly along with foes.
+ MISS: The display backfires spectacularly; your words emerge as unintelligible static and everyone nearby takes Harm 1 from the sudden discharge.
+
+5) Arc Surge (Recovery +WIS)
+When you redirect electrical energy to heal or empower an ally in need, roll+WIS.
+ WIN: They regain their footing fully - reduce their Harm by 2 or grant them a clear tactical advantage as appropriate.
+ HIT: It helps but is unstable; choose one: they take Harm 1 from the surge's instability, the effect lasts only momentarily, or it empowers them but leaves them twitchy and jumpy.
+ MISS: The surge backfires, harming your ally for Harm 2 instead of helping them and leaving you both drained.
+
+6) Overcharge (Risk +STR)
+When you force more electrical power through yourself than should be possible to achieve something extraordinary, roll+STR.
+ WIN: You accomplish the feat with devastating effect - destroy a massive object or incapacitate a powerful foe as appropriate.
+ HIT: It works but at great cost; choose one: you take Harm 3 from the strain, lose control of your powers temporarily causing random sparks and surges, or draw the attention of a greater threat nearby.
+ MISS: Catastrophic overload affects everyone within range for Harm 2, including you, and all machinery and magical devices in the area short-circuit and fail.
+

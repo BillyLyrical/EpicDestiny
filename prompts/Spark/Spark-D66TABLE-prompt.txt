@@ -1,0 +1,109 @@
+
+
+$WORLD = <INSERT WORLD>
+
+D66TABLE = A d66 spark table (roll two d6s: first die 1-6 picks the section, second die 1-6 picks the item).
+It has 6 themed sections (numbered 1-6), each with 6 items (numbered 1-6), for 36 items total.
+
+Rules:
+- Keep items lean, vivid, generic and grounded in $WORLD. No fluff, no purple prose, no backstory essays.
+- Format each item as: [Short Label] - [concise, evocative detail or hook].
+- Do not present as a 2D Markdown table. Use a flat list with section headings.
+- Use plain text only.
+
+Output format:
+
+===== [Table Name] =====
+
+### 1. [Section Name]
+
+1. [Label] - [Detail]
+2. [Label] - [Detail]
+3. [Label] - [Detail]
+4. [Label] - [Detail]
+5. [Label] - [Detail]
+6. [Label] - [Detail]
+
+### 2. [Section Name]
+... (continue through ### 6.)
+
+
+============================================
+GENERATE APPROPRIATE TABLES
+
+
+===== Roles =====
+
+Generate a D66TABLE spark table of "Roles" (character types, professions, archetypes, and social roles
+) grounded in $WORLD.
+
+===== Ties =====
+
+Generate a D66TABLE spark table of "Ties" (relationships, debts, loyalties, rivalries, and personal bonds) grounded in $WORLD.
+
+===== Needs =====
+
+Generate a D66TABLE spark table of "Needs" (drives, duties, ambitions, urgencies, and personal agendas)
+ grounded in $WORLD.
+
+===== Things =====
+
+Generate a D66TABLE spark table of "Things" (tools, weapons, relics, contraband, documents, and MacGuffins) grounded in $WORLD.
+
+===== Places =====
+
+Generate a D66TABLE spark table of "Places" (locations, strongholds, hideouts, landmarks, and work sites) grounded in $WORLD.
+
+===== Planets =====
+
+Generate a D66TABLE spark table of "Planets" (planets, moons, asteroids, nebulae, and space stations) grounded in $WORLD.
+
+===== Foes =====
+
+Generate a D66TABLE spark table of "Foes" (concrete physical opponents, hazards, beasts, and hostile groups) grounded in $WORLD.
+
+===== Sides =====
+
+Generate a D66TABLE spark table of "Sides" (factions, gangs, guilds, houses, cults, and power blocs) grounded in $WORLD.
+
+===== Twists =====
+
+Generate a D66TABLE spark table of "Twists" (sudden reversals, betrayals, hidden costs, and complications) grounded in $WORLD.
+
+===== Rides =====
+
+Generate a D66TABLE spark table of "Rides" (mounts, beasts, boats, vehicles, and transport) grounded in $WORLD.
+
+===== Ships =====
+
+Generate a D66TABLE spark table of "Ships" (spacecraft, vessels, hulls, and Void-craft) grounded in $WORLD.
+
+===== Folk =====
+
+Generate a D66TABLE spark table of "Folk" (distinct peoples, cultures, outcasts, and communities) grounded in $WORLD.
+
+===== Magic =====
+
+Generate a D66TABLE spark table of "Magic" (folk charms, rites, curses, magic artifacts, blessings, and supernatural costs) grounded in $WORLD.
+
+===== Politics =====
+
+Generate a D66TABLE spark table of "Politics" (ideologies, laws, factions, movements, and public disputes) grounded in $WORLD.
+
+===== Vibes =====
+
+Generate a D66TABLE spark table of "Vibes" (telling sensory details, materials, weather, and atmosphere) grounded in $WORLD.
+
+===== Events =====
+
+Generate a D66TABLE spark table of "Events" (crises, disasters, rumours, decrees, and public happenings) grounded in $WORLD.
+
+===== Extras =====
+
+Generate a D66TABLE spark table of "Extras" (colourful bit-part players, background extras, civilians and local characters) grounded in $WORLD.
+
+===== Mysteries =====
+
+Generate a D66TABLE spark table of "Mysteries" (conspiracies, secrects, plots and other mysteries) grounded in $WORLD.
+
+

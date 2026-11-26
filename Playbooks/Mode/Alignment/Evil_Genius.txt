@@ -1,0 +1,40 @@
+[II] Alignment / Evil Genius | Heart: 2
+Signature: Looks(Polished) Background(Academic) Drive(Ambition) Weapon(Improvised) Armour(Light) Kit(Influence)
+
+You are a brilliant strategist who views people as pieces on a board to be moved, sacrificed, and exploited. Your intellect is your weapon; you never fight directly but orchestrate events from behind the scenes. Every interaction is a calculation, every relationship a potential lever. You crave control above all else - not merely power over others, but mastery over fate itself through foresight and manipulation. Yet for all your planning, you remain vulnerable to the one variable you cannot calculate: human irrationality.
+
+1) Pull The Strings (Social +CHA)
+When you manipulate someone into acting according to your will without their knowledge, roll+CHA.
+ WIN: They do exactly what you want, believing it is their own idea. No one suspects your involvement.
+ HIT: They act as you wish but begin to suspect manipulation. Choose: they demand something in return or reveal a detail of your plan to someone else.
+ MISS: They see through your manipulation and turn it against you, using your words to justify opposing action.
+
+2) Three Steps Ahead (Risk +INT)
+When you take a risky action based on careful calculation, roll+INT. On a success choose one:
+ WIN: Your plan works flawlessly with no complications.
+ - Gain a Clue about an enemy's weakness or next move.
+ - Position yourself to act first in the coming conflict.
+ HIT: Your plan works but creates an unforeseen complication. Choose your cost: an ally becomes suspicious of your methods, or you reveal part of your larger scheme to observers.
+ MISS: Your calculation is wrong; the risk backfires and puts you at a disadvantage while exposing your intentions.
+
+3) Exploit The Crack (Social +WIS)
+When you use someone's secret or weakness against them, roll+WIS.
+ WIN: They are completely under your control for the scene, doing whatever you command.
+ HIT: They resist but you gain a significant advantage; however they now know you hold leverage over them and will seek to neutralise it later.
+ MISS: In trying to exploit their weakness you expose your own vulnerability, giving them leverage over you instead.
+
+4) The Perfect Lie (Thematic)
+When you create an elaborate deception involving multiple people or events, the lie holds under scrutiny for one scene. If anyone investigates thoroughly after that time, they uncover the truth and gain a Clue about your involvement. You may spend a Clue to extend the deception by another scene.
+
+5) Contingency (Narrative +INT)
+When your carefully laid plan fails or is disrupted, you may roll+INT to activate your backup scheme.
+ WIN: Your contingency negates the failure entirely; things proceed as originally planned.
+ HIT: The backup works but at a cost - choose: lose an ally's trust, sacrifice a valuable resource, or alert a rival to your activities.
+ MISS: Even your contingency fails, leaving you worse off than if you had not planned ahead.
+
+6) Checkmate (Risk +WIS)
+When you bring your ultimate long-term plan to fruition, roll+WIS.
+ WIN: Your scheme succeeds beyond expectations; you achieve your goal and gain lasting advantage over all involved.
+ HIT: You succeed but at great cost - choose: a key ally is destroyed or betrayed, you become the target of a powerful new enemy, or your victory leaves you isolated and vulnerable to future schemes.
+ MISS: Your grand plan collapses at the final moment; everyone involved learns the truth about your manipulations and turns against you.
+

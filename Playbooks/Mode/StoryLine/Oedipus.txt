@@ -1,0 +1,41 @@
+[II] Oedipus Rex | Heart: 2
+Signature: Looks(Imposing) Background(Academic) Drive(Justice) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+A brilliant solver of crises whose relentless pursuit of truth becomes his undoing. You rise by answering riddles and saving cities, yet each victory plants seeds for greater ruin. Your virtues - intelligence, determination, sense of justice - twist into hubris as you curse enemies unknowingly, dismiss warnings, and dig ever deeper until the foundation cracks beneath you. The comedy lies in your absolute certainty; the tragedy in being right about everything except yourself.
+
+1) The Savior's Solution (Risk +INT)
+When you use your intellect to solve a crisis facing your people or organisation, roll+INT.
+ WIN: You solve it brilliantly and gain public acclaim plus one Clue about underlying causes.
+ HIT: You succeed but choose one: create a new problem, alienate someone important, or uncover unsettling truth.
+ MISS: Your solution backfires; the situation worsens and you lose face publicly.
+
+2) Curse the Unknown (Social +WIS)
+When you publicly declare judgment on an unseen enemy or force responsible for suffering, roll+WIS.
+ WIN: Your words galvanise others to action and reveal one Clue about the true culprit.
+ HIT: You inspire action but choose one: your curse boomerangs slightly, you overreach in blame, or someone takes offence.
+ MISS: Your declaration is premature; you misidentify the enemy and create a new adversary.
+
+3) The Unwelcome Truth (Thematic +CHA)
+When a revelation strikes at your identity or self-image, roll+CHA.
+ WIN: You face it with courage, maintain composure, and gain one Clue about what comes next.
+ HIT: You struggle; choose one: lash out at helpers, retreat into denial, or take Harm 1 from guilt.
+ MISS: The revelation paralyzes you; you freeze while others act without you.
+
+4) Bear the Blame (Recovery +CON)
+When you accept responsibility for others' failures to restore order or protect someone, roll+CON.
+ WIN: You bear the weight with dignity and your sacrifice restores trust.
+ HIT: You face overwhelming consequences; choose one: lose something irreplaceable, be consumed by guilt, or be abandoned by loved ones.
+ MISS: The realization breaks you; take Harm 2 and withdraw from all social contact.
+
+5) Wander in Search (Exploration +WIS)
+When you seek redemption or answers while cast out or alone, roll+WIS.
+ WIN: You find a glimmer of hope or path to atonement plus one Clue about your fate.
+ HIT: Progress comes at cost; choose one: make great sacrifice, be hunted by enemies, or be haunted by past deeds.
+ MISS: Your attempts fail and you become further ensnared by circumstances beyond your control.
+
+6) Speak the Warning (Narrative +CHA)
+When you tell your story as caution to others facing similar fate, roll+CHA.
+ WIN: You face your fate with dignity; listeners gain one Clue about avoiding your mistakes.
+ HIT: Your legacy is complicated; choose one: inspire avoidance of errors, be remembered with admiration and pity, or warn of hubris' dangers.
+ MISS: Your story becomes twisted; listeners misunderstand and your name gains infamy rather than wisdom.
+

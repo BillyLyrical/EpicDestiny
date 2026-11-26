@@ -1,0 +1,35 @@
+[II] Orc / Orc | Heart: 4
+Signature: Looks(Imposing) Background(Rural) Drive(Duty) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Crafting)
+
+The Orc is a creature of raw power and deep-seated tradition, driven by an insatiable desire to prove their worth through blood and bone. They move through the world with a brutal honesty that often offends those who prefer subtlety, yet they possess a fierce loyalty to their clan that can inspire awe or terror in equal measure. Their greatest strength lies in their ability to channel primal rage into focused action, but this same fury can blind them to danger or lead them to overreach.
+
+1) Primal Rage (Combat +STR)
+When you unleash your primal fury in combat, roll+STR.
+ WIN: You deal Harm 3 and choose two: frighten your enemy, create an opportunity for an ally, or take something from your enemy.
+ HIT: You deal Harm 2 and choose one.
+ MISS: Your rage blinds you; you deal Harm 3 to your target but leave yourself open (Harm 1 from a bystander or a new enemy seizes the moment).
+
+2) Bloodthirsty Healing (Recovery)
+When you finish off a foe, you can gorge on their blood to mend your wounds. You heal Harm 2, but choose one: your weapon breaks, you attract scavengers, or you feel a momentary connection to the dead (Harm 1 from psychic backlash).
+
+3) Tribal Honour (Social +CHA)
+When you invoke your clan's traditions or values to sway others, roll+CHA.
+ WIN: They are impressed and agree to your terms.
+ HIT: They agree, but one person in the group holds a grudge or tries to trick you later.
+ MISS: You offend their sensibilities; they reject you outright and one takes hostile action (Harm 1 or social complication).
+
+4) Orcish Craft (Crafting +INT)
+When you craft a weapon or armour from scavenged materials, roll+INT.
+ WIN: You create a sturdy item that deals Harm 2 and choose one edge: it never jams, glows in the dark, or frightens small creatures.
+ HIT: It deals Harm 1 and choose one drawback: it's heavy, breaks after three uses, or attracts attention.
+ MISS: You waste your materials; the item shatters on first use or malfunctions at a critical moment.
+
+5) Orcish Lore (Exploration +WIS)
+When you recall or share a piece of lore or history from your people, roll+WIS.
+ WIN: You uncover a crucial fact that gives you an advantage in the current situation; you gain 1 Clue.
+ HIT: You learn something relevant, but it also reveals a danger or complication you hadn't considered; you gain 1 Clue but take Harm 1.
+ MISS: Your recollection is flawed; the information misleads you, causing Harm 1 or a social complication.
+
+6) Pack Bond (Social)
+When you are with another orc who has bled beside you, you can call upon their aid without asking. They will act to support you or defend you as if it were their own life at stake. However, this bond also means they expect the same from you; if you fail them, they will hold it against you forever.
+

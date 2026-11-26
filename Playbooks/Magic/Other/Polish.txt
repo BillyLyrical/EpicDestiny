@@ -1,0 +1,92 @@
+# The Polish Grimoire
+
+A grimoire of Polish folk sorcery passed down through szeptanki - whisperers who bargain with spirits, read omens in wax and flame, and call upon the old powers of field, forest, and hearth. Its pages record transactions with the Poludnica's noon-heat, the Strzyga's grave-flight, ancestral feasts at midnight, and pacts sealed in silver ink. Each working demands a price: smoke that betrays stealth, heat that blinds the caster, spirits who linger past dawn. The magic here is not gentle; it trades harm for healing, knowledge for dread, and power for pieces of one's own vitality.
+
+## Cantrips
+- Kindle a candle that burns without flame, smoke, or wax consumption.
+- Make coarse salt taste like summer honey on the tongue.
+- Cause a dropped coin to roll back toward your waiting hand.
+- Warm cold hands instantly by rubbing them together once slowly.
+- Summon a single perfect drop of water onto your fingertip.
+- Silence a barking dog or crowing rooster for ten heartbeats.
+
+## Spells
+
+### Tier I
+
+1) Szeptanka / Whispered Blessing (I, Restoration/Recovery, WIS)
+When you whisper ancient, hushed prayers over a wound or fever while burning dry hemp:
+ WIN: The target clears 1 harm, removes a minor physical debuff, and breathes easier as the ailment leaves their body.
+ HIT: The whisper works, but choose 1: the illness transfers to you as a mild cough (-1 forward to endurance), the smoke fills the room (ruining stealth), or the healing takes several hours of constant murmuring.
+ MISS: The whisper draws out cold malice instead of healing, causing the target's wound to fester for 1 harm. Mark XP.
+
+2) Fern Flower's Glimmer (I, Divination/Exploration, INT)
+When you light a candle bathed in Midsummer dew to seek hidden gold or secret paths:
+ WIN: A faint gold ember points directly toward hidden treasures, secret doors, or concealed traps in the immediate area.
+ HIT: The ember guides you, but choose 1: it flickers out quickly (giving only a single clue), it draws the eyes of watching forest spirits, or it burns through your candle in seconds.
+ MISS: The ember leads you astray into a thorn patch or bog-hole. Mark XP.
+
+3) Pouring of the Wax (I, Divination/Exploration, WIS)
+When you pour melted beeswax through the keyhole of a brass key into cold water to read the shadows:
+ WIN: The shape of the hardened wax reveals a secret about your immediate future. Ask the GM one of the following questions; they will answer truthfully: "What foe plans to betray us next?" "What protection do we need for the path ahead?" or "Where is the nearest safe haven?"
+ HIT: The wax reveals an answer, but the shape is distorted - the GM gives a cryptically vague answer that requires interpretation.
+ MISS: The wax hardens into a grotesque face. You take -1 forward from a looming sense of dread. Mark XP.
+
+4) Salt on the Hearthstone (I, Abjuration/Defense, CON)
+When you trace a ring of coarse salt and fireplace ash around yourself or a single doorway:
+ WIN: Unnatural beasts, specters, and malicious spirits cannot cross the ring to reach you for the rest of the scene.
+ HIT: The ring holds, but choose 1: physical enemies can step across unhindered, a sudden draft threatens to scatter the salt, or maintaining the ward requires keeping a fire lit nearby.
+ MISS: The ash turns to grease, inviting a wandering spirit directly toward you. Mark XP.
+
+5) Dance of the Poludnica (I, Evocation/Combat, STR)
+When you invoke the scorching Heat of Noontime against a single nearby foe:
+ WIN: The target is struck by intense sunstroke and dizziness, taking 2 harm and dropping whatever they are holding.
+ HIT: The noon-heat strikes, but choose 1: your own eyes burn with heat shimmer (-1 forward to ranged actions), the effect only lasts a few moments, or a nearby ally also suffers mild heat exhaustion.
+ MISS: The heat washes back over you, inflicting 1 harm and leaving you staggering from sunstroke. Mark XP.
+
+6) Shroud of the Strzyga (I, Transmutation/Stealth, DEX)
+When you drape yourself in a grave-shroud to slip through the night as an owl-like hunter:
+ WIN: You gain silent flight, night vision, and +1 ongoing to stealth checks while hunting or stalking in darkness.
+ HIT: You take form, but choose 1: your heart beats with predatory hunger (-1 forward to peaceful social actions), you leave a faint scent of grave-soil behind, or reverting to human form leaves you shivering.
+ MISS: The shroud clings tightly to your throat, choking you for 1 harm and leaving you fully visible. Mark XP.
+
+### Tier II
+
+7) Rite of Dziady (II, Necromancy/Narrative, CHA)
+When you set out bread, honey, and vodka at a crossroads or camp perimeter to call the ancestral spirits into the fray:
+ WIN: Ancestral phantoms sweep through the field, dealing 1 harm to all enemy combatants in range and granting your troops +1 forward on their next attack roll.
+ HIT: The spirits manifest, but choose 1: an uninvited vengeful spirit slips in with them, they demand a personal heirloom as tribute before departing, or they linger past dawn to haunt the area.
+ MISS: You insult the ancestors. The spirits turn hostile, extinguishing all lights and dealing 2 harm to your party. Mark XP.
+
+8) Ring of the Rarog (II, Elemental/Combat, INT)
+When you whirl a blazing torch in a circle to manifest the fiery spirit-falcon:
+ WIN: A bird of pure flame leaps from the torch, swooping over foes to deal 2 harm in an area and setting flammable structures alight.
+ HIT: The fiery falcon strikes, but choose 1: the flames spread out of control, your torch burns out completely, or the bright light blinds everyone nearby for a moment.
+ MISS: The fire falcon turns back on you, consuming your torch and dealing 2 harm to your hands. Mark XP.
+
+9) Lure of the Rusalka (II, Charm/Social, CHA)
+When you sing a melancholy song by the water's edge or campfire to bewitch nearby enemies:
+ WIN: All enemy combatants within earshot are hypnotised, halting their advance and lowering their weapons for the rest of the scene.
+ HIT: The song takes hold, but choose 1: any target who takes damage snaps out of it immediately, one enchanted foe drags you toward the water with them, or onlookers realise you are casting an enchantment.
+ MISS: The song attracts a real water-nymph, who attempts to drag you beneath the surface instead. Mark XP.
+
+10) Drowning of Marzanna (II, Weather/Narrative, WIS)
+When you build an effigy of winter from straw and rags, set it ablaze, and cast it into a nearby stream:
+ WIN: A sudden warm wind sweeps across the field, melting ice, clearing fog, and giving your troops +1 forward on movement and ranged attacks as visibility improves.
+ HIT: Spring arrives, but choose 1: sudden snowmelt causes flash flooding in low ground, the winter spirit demands a heavy sacrifice before fully leaving, or the effect takes three days of bitter cold to settle completely.
+ MISS: Marzanna rejects the sacrifice. A sudden killer frost sweeps across the field, ruining supplies and dealing 1 harm to exposed troops. Mark XP.
+
+### Tier III
+
+11) Pact of Twardowski (III, Pact/Risk, INT)
+When you sign your name upon a rooster's feather in silver ink to trade a favour with a shadow-demon:
+ WIN: The demon performs a massive undertaking instantly: raising a fortified wall around your stronghold, clearing a mountain pass for troop movement, or exposing an enemy faction's hidden supply depots across the region.
+ HIT: The task is completed, but choose 1: the demon leaves a subtle flaw in the work, it demands an immediate secondary bargain, or it tracks you down whenever you visit a town or tavern.
+ MISS: The demon claims its payment ahead of schedule, inflicting 3 harm on you and dragging away a piece of your vitality. Mark XP.
+
+12) Dominion of the Serpent King (III, Summoning/Narrative, CHA)
+When you place a golden crown upon a stone altar to summon the King of Snakes and his slithering host:
+ WIN: Millions of serpents erupt from the earth across the province, swarming enemy fortresses, ruining supply lines, and driving out hostiles across the campaign map.
+ HIT: The host rises, but choose 1: the snakes do not distinguish between friend and foe in the countryside, the Serpent King demands a priceless crown to keep his pact, or the land remains infested for years.
+ MISS: The Serpent King takes offense at your summon. He bites the caster, inflicting severe poison and leaving you at death's door. Mark XP.
+

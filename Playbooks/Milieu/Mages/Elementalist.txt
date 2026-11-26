@@ -1,0 +1,50 @@
+[II] Elementalist | Heart: 2
+Caster: Level II: Primal (Elemental)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Elementalist commands primal forces that predate civilisation itself - fire, water, earth, and air bend to their will through study, ritual, and sheer force of personality. They understand these powers are not tools but living entities with their own desires; every act of elemental magic is a negotiation with forces older than memory. The price of wielding such power is never trivial: nature always collects its due, whether in environmental disruption, personal exhaustion, or the attention of jealous spirits who resent mortal presumption.
+
+Cantrips:
+- Spark: Create a small flame or light source at will
+- Gust: Generate a brief burst of wind to move objects or cool yourself
+- Pebble: Summon a small stone to throw, use as a tool, or examine
+- Droplet: Condense moisture into a drinkable amount of water
+- Warmth: Radiate gentle heat to comfort others or dry wet items
+- Chill: Produce a cooling effect to preserve food or soothe burns
+
+1) Shape the Primal Forces (Magic +WIS)
+When you call on elemental spirits to perform a task for you, describe what you wish and roll+WIS.
+ WIN: Choose two - effect as envisioned; no nature's price; full control over result.
+ HIT: Choose one.
+ MISS: The elements act with their own will. Choose one - the effect happens but backwards; you pay a steep nature's price immediately; you lose control and the effect continues beyond your intent.
+
+2) Unleash Elemental Fury (Combat +WIS)
+When you unleash a devastating blast of elemental energy at multiple foes, roll+WIS.
+ WIN: Deal Harm 3 to all enemies in range and choose one - create lasting environmental effect; destroy something valuable to them; impress an important observer.
+ HIT: Deal Harm 2 to all enemies but the blast is unstable. Choose one - it hits an ally for Harm 1; it damages your surroundings; you take Harm 1 from backlash.
+ MISS: The fury escapes your control. You deal no harm to enemies and take Harm 2 yourself as the energy recoils.
+
+3) Bind an Elemental Spirit (Social +CHA)
+When you attempt to form a bond with an elemental creature or spirit, roll+CHA.
+ WIN: You gain their loyalty and telepathic communication. They obey your reasonable commands for one day.
+ HIT: They agree but have a flaw - greedy, short-tempered, easily distracted, or pursuing their own agenda alongside yours.
+ MISS: The spirit rejects you or binds itself to someone else present. You've made an enemy of the elemental realm.
+
+4) Assume Elemental Form (Risk +CON)
+When you change your physical form to match one of the four elements - air, earth, fire, or water - roll+CON.
+ WIN: You gain all benefits and drawbacks of that element for as long as you maintain concentration.
+ HIT: The shift is painful and unstable. Take Harm 1 and choose one drawback that affects you more severely than normal.
+ MISS: The transformation goes wrong. Take Harm 2 and choose one - you're stuck in this form for a day; you gain two drawbacks instead of one; your form flickers between elements uncontrollably.
+
+5) Harmonise Contrary Elements (Magic +INT)
+When you combine two different elements in harmony to achieve an unusual effect, roll+INT.
+ WIN: You fuse the elements perfectly and achieve your desired effect with no drawback.
+ HIT: You achieve the effect but it comes with a complication or lasting side-effect that will manifest later.
+ MISS: The elements clash violently. Choose one - both are consumed without producing results; an explosion deals Harm 1 to everyone nearby including you; a new unstable substance forms that may cause trouble later.
+
+6) Commune with Elemental Wisdom (Exploration +INT)
+When you spend time attuned to an element, meditating on its nature and flow, roll+INT.
+ WIN: You gain clear insight - a practical application of that element's properties, a weakness in your enemies' defences, or knowledge of how the environment can be exploited.
+ HIT: Your insight is vague or comes as a riddle that may take time to decipher.
+ MISS: The element reveals its indifference to your plight. You gain no useful insight and take Harm 1 from exposure as time passes.
+

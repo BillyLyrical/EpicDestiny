@@ -1,0 +1,41 @@
+[II] OG Summoner | Heart: 2
+Caster: Level II: Arcane (Abjuration, Evocation), Eldritch (Pact, Void)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The OG Summoner commands beings greater than themselves through ritual, wit, and leverage. You crave the thrill of binding what cannot be owned, proving your authority over forces that answer to no one else. Your circles and pacts are works of art - precise, elegant, and perpetually on the verge of failure. You treat every summons as a negotiation with death itself, maintaining scholarly detachment while your hands tremble. Others see your summoned creatures; you see only the contract between them.
+
+Cantrips:
+- Call a wisp of light to illuminate briefly
+- Summon a puff of wind to snuff candles or stir papers
+- Bind a minor spirit to carry a whispered message nearby
+- Conjure an illusory sound - footsteps, voices, or clatter
+- Draw forth a trickle of water from empty air into a vessel
+- Command a small creature for moments of service
+
+1) Call Forth the Bound (Magic +INT)
+When you summon a creature to aid you in battle or task, roll+INT.
+ WIN: The creature appears and obeys your commands for the scene.
+ HIT: It appears but is unruly - choose one: it demands a price before acting; it acts on its own initiative first; it attracts unwanted attention from nearby entities.
+ MISS: Something else answers your call, or the creature arrives wounded and hostile. You take Harm 1 from the backlash.
+
+2) The Summoner's Circle (Crafting)
+When you have prepared a ritual circle in advance with chalk, salt, or blood, any summoned creature within it cannot leave without your permission. If you fail to maintain focus on the circle during intense action, the binding weakens and the creature may test its limits by attempting to cross the boundary.
+
+3) Bargain with the Beyond (Social +CHA)
+When you negotiate terms with a summoned being before or during its service, roll+CHA.
+ WIN: The creature agrees to your terms fully and acts in good faith throughout.
+ HIT: It agrees but interprets one term literally in an inconvenient way - choose which term it twists.
+ MISS: The creature rejects your offer entirely and may depart or turn hostile. You lose the opportunity to summon it again this session.
+
+4) Channel Through Another (Thematic)
+When you channel a summoned creature's power through yourself rather than commanding it directly, you gain one of its abilities for the scene but also take on one of its traits or weaknesses. Choose both at the moment of channeling - the ability and trait must be thematically linked to that specific creature.
+
+5) Dismiss the Unruly (Risk +WIS)
+When a summoned creature turns against you or oversteps its bounds, roll+WIS to banish it back to its plane.
+ WIN: The creature is banished instantly without further harm to anyone present.
+ HIT: It is banished but leaves behind a curse, lingering effect, or physical remnant that troubles you later.
+ MISS: The banishment fails and the creature strikes first - you take Harm 2 before it eventually departs on its own terms.
+
+6) The Echoing Pact (Narrative)
+When you have summoned a being before in this campaign and call upon it again, you may skip the initial summoning ritual entirely. However, each time you reuse an old pact, a piece of your essence remains with that entity - after three reuses of any single pact, that creature gains permanent knowledge of your location and weaknesses.
+

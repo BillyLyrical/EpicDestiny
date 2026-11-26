@@ -1,0 +1,39 @@
+[I] Dwarf / Town Dwarf | Heart: 2
+Signature: Looks(Polished) Background(Outsider) Drive(Ambition) Weapon(Improvised) Armour(Light) Kit(Technical)
+
+A proud expatriate who traded mountain halls for city streets, the Town Dwarf is a master craftsman and shrewd merchant trying to maintain dignity in a world that feels alien. Wealthy yet uncomfortable, respected yet defensive, they carry ancestral grudges just beneath their polished exterior while yearning for acceptance they cannot quite achieve.
+
+1) The Craftsman's Pride (CRAFTING +INT)
+When you create or repair something in front of others, roll+INT.
+ WIN: Your work is flawless; they admire it and offer a generous commission or favour.
+ HIT: Your skill impresses, but your gruff manner or sharp tongue offends one observer.
+ MISS: Your repressed frustrations sabotage the piece; it breaks visibly, drawing mockery from onlookers.
+
+2) The Weight of the Sky (RISK +CON)
+When you spend too long under open sky, roll+CON.
+ WIN: You steel yourself and push through the discomfort without complaint or retreat.
+ HIT: You manage, but your irritability grows; you snap at someone nearby for no good reason.
+ MISS: The vastness overwhelms you; you flee to the nearest enclosed space, taking Harm 1 from exposure.
+
+3) The Merchant's Eye (SOCIAL +WIS)
+When you assess an item's value or negotiate a deal, roll+WIS. On a WIN, choose two; on a HIT, choose one:
+- You spot its true worth and strike a favourable bargain
+- Your bluntness creates tension but closes the deal anyway
+- You learn a useful detail about the seller's hidden situation
+- The item has concealed value or history you uncover
+
+4) The Grudgekeeper's Tongue (NARRATIVE +CHA)
+When you interact with an elf, goblin, or other ancestral foe, roll+CHA.
+ WIN: You keep your composure and manage civility; they underestimate your capabilities entirely.
+ HIT: You bite your tongue but your disdain shows; tensions rise and they grow wary of you.
+ MISS: Your repressed animosity boils over; you start a feud that draws everyone's attention nearby.
+
+5) The Hearthfire's Comfort (THEMATIC)
+When you set up camp or make an unfamiliar place livable, you carve out a dwarven-style sanctuary. Your companions feel grounded and at ease. However, your insistence on doing things the proper way annoys someone who wanted it done differently; they must either accept your arrangement or voice their complaint openly to the group.
+
+6) The Alehouse Confession (PERFORMANCE +CHA)
+When you share a drink and story with someone, roll+CHA.
+ WIN: You forge a strong bond; they open up in return, revealing something valuable to you.
+ HIT: The drink loosens your tongue; you reveal something personal you would rather keep hidden.
+ MISS: The ale brings out your worst traits; you end up in a drunken brawl, taking Harm 1 and losing face.
+

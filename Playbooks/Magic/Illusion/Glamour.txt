@@ -1,0 +1,92 @@
+# The Glamour Grimoire
+
+A slim volume bound in pale leather that seems to shift hue depending on the angle of light. Its pages contain not ink but faint silver traceries that rearrange themselves when read, each spell a carefully notated formula for bending perception. Practitioners of this art - often called glamourists or weavers - work by layering false sensory data over reality: misdirected light, phantom sounds, constructed identities. The magic demands constant attention; an abandoned illusion collapses into obvious artifice. Costs are paid in focus and presence rather than components, though some practitioners carry polished mirrors or lenses as foci to anchor their work. The tradition favours those who understand the value of appearance over substance - spies, courtiers, forgers, and entertainers among them.
+
+## Cantrips
+- Create a brief flash of coloured light at arm's reach.
+- Make an object appear slightly larger or smaller than it is.
+- Produce the sound of footsteps from an empty corridor.
+- Alter your hair colour temporarily with a touch.
+- Cause a surface to ripple like water for a moment.
+- Make a small item seem heavier or lighter when lifted.
+
+## Spells
+
+### Tier I
+
+1) Flickering Mirror (I, Glamour/Combat, DEX)
+When you project duplicate visual images of yourself to evade an attack in a room or small skirmish:
+ WIN: Attacks pass harmlessly through your duplicates, allowing you to reposition freely.
+ HIT: You evade the blow, but choose 1: the illusory duplicates shatter upon contact, your real location is briefly exposed, or you drop an item in the confusion.
+ MISS: The illusion misdirects you instead, leaving you vulnerable. Mark XP.
+
+2) Auditory Phantom (I, Glamour/Stealth, INT)
+When you project fake sounds (footsteps, whispers, breaking glass) within a room or small area:
+ WIN: Targets in the area are completely misled and move to investigate the source of the noise.
+ HIT: They are distracted, but choose 1: only a single target moves to investigate, they raise an alarm while investigating, or the sound wears off before they reach it.
+ MISS: The sound originates from your exact position instead. Mark XP.
+
+3) Shifting Mask (I, Glamour/Stealth, CHA)
+When you alter your features, voice, and clothing to blend into a small group or bypass a guard:
+ WIN: Your new disguise is convincing and flawless to physical inspection.
+ HIT: The disguise holds, but choose 1: a key detail is slightly wrong, it requires constant focus to maintain, or an acquaintance of your alter-ego recognises you.
+ MISS: The disguise glitches visually at a critical moment. Mark XP.
+
+4) Veil of Unnoticed Things (I, Glamour/Exploration, WIS)
+When you weave an illusion over a door, chest, or small passage to make it blend into its surroundings:
+ WIN: Passers-by ignore the object completely, treating it as empty wall or ordinary terrain.
+ HIT: It remains hidden, but choose 1: active searching reveals it easily, the magic leaves a faint shimmering residue, or it only works from certain angles.
+ MISS: The illusion highlights the object instead, drawing immediate eyes to it. Mark XP.
+
+5) Phantasmal Host (I, Glamour/Combat, CHA)
+When you conjure the illusion of two or three armed figures in a corridor or small room to intimidate or distract:
+ WIN: Your targets react as if confronted by genuine reinforcements and hesitate or back away.
+ HIT: They are unnerved, but choose 1: one figure appears slightly translucent under scrutiny, the phantoms make no sound when they move, or the illusion lasts only a few moments.
+ MISS: The figures flicker into obvious unreality, revealing your position. Mark XP.
+
+6) Masquerade Persona (I, Glamour/Social, CHA)
+When you adopt the appearance and manner of a specific person for a brief encounter with one or two individuals:
+ WIN: Your targets accept you as genuine throughout the interaction without suspicion.
+ HIT: The deception holds, but choose 1: they ask a question that requires knowledge your persona would have, you must maintain perfect posture and speech patterns, or someone familiar with the real person is nearby.
+ MISS: A crucial detail - a scar, accent, or gesture - betrays you as an impostor. Mark XP.
+
+### Tier II
+
+7) Mirage Terrain (II, Glamour/Exploration, INT)
+When you transform the appearance of a landscape, road, or settlement square to look like entirely different terrain:
+ WIN: Travellers and local forces navigate according to the false landscape, falling into pathing traps or bypassing the area.
+ HIT: The landscape alters, but choose 1: physical contact with obstacles feels unnatural, weather effects pierce the illusion, or it drains your focus heavily.
+ MISS: The illusion distorts violently, disorienting you and your allies instead. Mark XP.
+
+8) Phantom Siege (II, Glamour/Narrative, INT)
+When you project a massive illusion - such as a dragon, falling meteor, or invading fleet - over a battlefield or town square to break enemy morale:
+ WIN: Panic spreads through the target forces, forcing immediate surrender or chaotic retreat.
+ HIT: The terrifying vision takes hold, but choose 1: widespread fires and riots break out in the panic, defending forces attack recklessly, or a rival spellcaster pinpoints your location.
+ MISS: The illusion fails to impress, emboldening enemy morale instead. Mark XP.
+
+9) Veil of the Hidden Citadel (II, Glamour/Stealth, WIS)
+When you cloak an entire building, compound, or fortified position in sensory invisibility:
+ WIN: Outside observers see only empty land or ordinary structures, completely unaware of what lies within.
+ HIT: The area stays hidden, but choose 1: noise or smell leaks out from the perimeter, anyone entering the zone immediately breaks through the veil, or the spell collapses if you take harm.
+ MISS: The magic ruptures, creating a beacon of light that reveals the exact location to all scouts. Mark XP.
+
+10) Labyrinth of Mirrors (II, Glamour/Risk, CHA)
+When you saturate a courtyard, hall, or enclosed area with disorienting visual and auditory phantoms:
+ WIN: Enemy forces lose all sense of direction, turning in circles and attacking their own shadows.
+ HIT: They are trapped in the maze, but choose 1: your allies also struggle to navigate, the chaos spills into non-combatant areas, or it wears off rapidly.
+ MISS: You become caught in your own disorienting phantasm, losing sight of your objectives. Mark XP.
+
+### Tier III
+
+11) Sky-Loom Legend (III, Glamour/Narrative, CHA)
+When you rewrite the visual and sensory sky, geography, or landmarks across an entire domain or stronghold's territory:
+ WIN: The populace accepts the altered reality as fact, reshaping their culture, omens, and strategic plans around it.
+ HIT: The realm falls under the delusion, but choose 1: religious schisms erupt over the sign, immune traditionalists form an underground resistance, or the weave requires monthly sacrifices to sustain.
+ MISS: The nation recognises the cosmic manipulation, branding you an arch-deceiver and hunting you down. Mark XP.
+
+12) World Phantasmagoria (III, Glamour/Thematic, INT)
+When you overlay a secondary sensory layer across an entire estate or manor - altering day to night, changing architecture, or making death appear as sleep:
+ WIN: All within the domain perceive the world exactly as you dictate, their reality completely remade.
+ HIT: Reality shifts globally within the bounds, but choose 1: reality begins to fray at the edges into cosmic horror, your senses permanently merge with the global illusion, or an ancient celestial entity awakens to tear down the lie.
+ MISS: The illusion collapses inward, erasing your true form from existence. Mark XP.
+

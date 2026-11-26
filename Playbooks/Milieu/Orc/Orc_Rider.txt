@@ -1,0 +1,41 @@
+[III] Orc / Orc Rider | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Survival) Weapon(Heavy) Armour(Standard) Mobility(Ridden) Kit(Combat)
+
+The Orc Rider is not a noble knight but a brutal predator who has bound themselves to a great beast of the wild. Their power grows through an escalating bloodbond - each triumph deepens the connection between rider and steed, but also increases what the beast demands in return.
+
+1) Thundering Charge (COMBAT +STR)
+When you lead a mounted charge into battle, roll+STR.
+ WIN: You crash through enemy lines, dealing Harm 3 to all in your path and scattering them in panic.
+ HIT: Your charge breaks their formation but your steed is spooked; it bolts past the nearest creature of the GM's choice.
+ MISS: Your charge falters at the last moment; you are thrown from your steed and take Harm 2.
+
+2) Beast and Blade (COMBAT +DEX)
+When you fight in unison with your steed, roll+DEX.
+ WIN: You and your steed move as one, dealing Harm 3 to your target while avoiding all attacks until your next turn.
+ HIT: Your coordination succeeds but the beast's instincts flare; it bites or tramples a nearby creature of the GM's choice.
+ MISS: The bond falters; your steed bucks you off and takes Harm 1 from its own wild thrashing.
+
+3) Bloodbond of the Wild (THEMATIC +WIS)
+When you call upon the primal bond between you and your steed, roll+WIS.
+ WIN: Your steed responds with unwavering loyalty; it gains a temporary boon of increased strength or speed until the fight ends.
+ HIT: The bond answers but demands a toll - give up your voice for an hour, a memory of importance, or let your steed drink from your wound.
+ MISS: The bond breaks momentarily; your steed turns on you and deals Harm 2 before regaining itself.
+
+4) Carrion Feaster's Bond (RISK +CON)
+When you allow your steed to feast on the fallen mid-battle, roll+CON.
+ WIN: Your steed is invigorated, dealing Harm 1 more damage until the fight ends and ignoring all fatigue.
+ HIT: The bloodlust becomes uncontrollable; your steed may attack allies or refuse commands until it has fed again.
+ MISS: Scavengers and rival predators are drawn to the feast; a new threat emerges from the shadows to claim what you've killed.
+
+5) Savage Stampede (RISK +STR)
+When you drive your steed into a frenzied stampede through enemy ranks, roll+STR.
+ WIN: You trample foes in your path, dealing Harm 4 to all caught and leaving them scattered and broken.
+ HIT: The stampede works but your steed is exhausted; it must rest or be led away before the next engagement.
+ MISS: The stampede goes out of control; your steed carries you into danger or tramples your own allies, dealing Harm 2 to one of them.
+
+6) Bloodmarked Steed (MAGIC +WIS)
+When you mark your steed with the blood of a powerful foe, roll+WIS.
+ WIN: The mark grants your steed a permanent boon - increased strength, speed, or ferocity as appropriate to the foe slain.
+ HIT: The mark works but binds the fallen foe's spirit to your steed; it haunts the beast and demands vengeance on its kin.
+ MISS: The mark curses your steed; it becomes wild and uncontrollable, fleeing into the wilderness or turning on you with Harm 3.
+

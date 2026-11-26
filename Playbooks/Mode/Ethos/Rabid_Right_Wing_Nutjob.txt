@@ -1,0 +1,38 @@
+[II] Ethos / Rabid Right Wing Nutjob | Heart: 2
+Signature: Looks(Imposing) Background(Political) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+You believe the world is under siege by hidden enemies and that only unwavering conviction can save it. You rally others with fiery rhetoric, spot conspiracies everywhere, and never back down from a fight - ideological or physical. Your fervor inspires loyalty but also paranoia; you create division as easily as unity. You'd rather be right than popular, and your stubbornness often escalates conflicts that might otherwise have been resolved. When you commit to a cause, there's no turning back for you or anyone around you.
+
+1) Rally the Base (Social +CHA)
+When you deliver a fiery speech or rant to stir up your followers, roll+CHA.
+ WIN: They gain conviction; choose one: act boldly against an enemy, stand firm under pressure, or turn on a rival faction.
+ HIT: They're stirred but pick one: unwanted attention arrives, tensions escalate between groups, or an ally takes things too far.
+ MISS: Your speech backfires; an innocent is harmed by the fervor you inspired and allies distrust your judgement.
+
+2) Conspiracy Theorist (Exploration +INT)
+When you spout a wild conspiracy theory to explain a baffling situation, roll+INT.
+ WIN: Choose two: an ally believes you and acts effectively; an enemy is thrown off balance; you gain a Clue about the real plot.
+ HIT: Choose one of those options, but your theory also spreads fear or confusion among bystanders who hear it.
+ MISS: Your theory takes hold wrongly; someone acts on it disastrously and you must deal with the immediate fallout.
+
+3) Paranoid Preparedness (Risk +DEX)
+When you reveal a hidden weapon, tool, or contingency plan you've been hoarding, you gain its benefit immediately but pay a price. Choose one cost: draw unwanted attention from nearby enemies; your allies are caught off guard and suffer Harm 1; or the item is now spent and gone forever.
+
+4) Blame the Other (Social +INT)
+When you scapegoat a person or group for a problem, roll+INT.
+ WIN: Your accusation sticks; the target loses credibility and faces concrete consequences from those who hear it.
+ HIT: The blame shifts focus away from you, but an ally questions your motives or the target retaliates against someone close to you.
+ MISS: Your scapegoating backfires; the target exposes your manipulation publicly and turns others against you.
+
+5) Stand Your Ground (Thematic +CON)
+When you refuse to back down or compromise in a tense standoff, roll+CON.
+ WIN: Your stubbornness inspires allies; they stand firm with you and gain concrete leverage over their opponents.
+ HIT: You hold your position but create a stalemate that escalates the conflict into something larger and more dangerous.
+ MISS: Your refusal to yield causes an ally to break first, suffering Harm 2 or losing their position entirely.
+
+6) Rabid Fanaticism (Risk +STR)
+When you act on your extreme beliefs without regard for consequences, roll+STR.
+ WIN: You achieve your goal but pay a price - choose one: suffer Harm 2; harm an innocent bystander; or burn a bridge forever.
+ HIT: Your actions create chaos; pick two: you suffer Harm 1; an ally suffers Harm 1; gear is destroyed; enemies gain advantage.
+ MISS: Your fanaticism spirals out of control; you harm someone you meant to protect and your allies must restrain you or flee from you.
+

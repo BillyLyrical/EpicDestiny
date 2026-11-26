@@ -1,0 +1,44 @@
+[II] FairyTale / Circe | Heart: 2
+Caster: Level II: Primal (Flora, Fauna)
+Signature: Looks(Striking) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+Circe is a sorceress who bends living things to her will through potions, enchantments, and bargains. She transforms creatures into beasts, poisons enemies with herbal concoctions, and draws binding circles that trap even powerful beings. Her magic comes from nature itself - herbs, roots, and the life force of the world - but she wields it with cunning and cruelty. Every transformation she forces carries a price, every bargain she strikes binds her as much as her counterpart. She is both healer and poisoner, creator of beauty and maker of monsters, forever caught between the power she commands and the costs exacted by those greater than herself.
+
+Cantrips:
+- make herbs grow rapidly into usable bundles in seconds.
+- cause a small creature to fall asleep instantly with a word.
+- make your voice echo as if from far away or very close.
+- turn water in a cup into wine, tea, or bitter broth.
+- make a lock of hair grow into a tiny snake that slithers away.
+- cause flowers to bloom or wither at your touch.
+
+1) Brew of Transformation (Magic +INT)
+When you craft a potion to transform a living creature, roll+INT.
+ WIN: The target takes the form you choose; it lasts until you end it or they break free by force.
+ HIT: The transformation works but is imperfect - the GM describes one unsettling flaw or side effect.
+ MISS: The target becomes something monstrous and uncontrollable; it attacks the nearest creature, possibly you.
+
+2) Enchanting Gaze (Social +CHA)
+When you lock eyes with someone to beguile them into doing what you want, roll+CHA.
+ WIN: They obey your command for a short time, acting as if it were their own idea.
+ HIT: They obey but notice something is wrong; they will try to resist or break free later.
+ MISS: Your gaze slips - they see too much of you, and turn on you with renewed hostility.
+
+3) Herbalist's Bane (Crafting +WIS)
+When you prepare a poison or elixir from herbs, roll+WIS. On a 10+, choose two; on a 7-9, choose one: the drinker heals Harm 2, the target takes Harm 2, the creature is slowed and confused, you learn a Clue about them, or it leaves a traceable residue. On a 6-, the concoction backfires - it harms you (Harm 1) or attracts something unwanted to your location.
+
+4) Circle of Binding (Magic +INT)
+When you have prepared a magical circle and draw a creature into it, roll+INT.
+ WIN: The circle holds firm; the creature cannot leave until you release it or destroy the circle.
+ HIT: The circle holds but only briefly - the GM tells you when it will fail or what condition breaks it.
+ MISS: The circle shatters; the creature bursts free enraged and focused solely on you.
+
+5) Siren's Call (Performance)
+You can always sing, speak, or whistle to draw living creatures toward you or away from something else. Animals, beasts, and even people will pause and listen. If you want them to actually move or act - not just pay attention - that requires a different approach or Move.
+
+6) Witch's Bargain (Social +CHA)
+When you offer a deal or exchange with a creature of power, roll+CHA.
+ WIN: The deal is struck; both parties are bound by its terms and must honour them.
+ HIT: The deal is struck but there is a hidden cost - the GM reveals it when it matters most.
+ MISS: The deal backfires; you are left at the creature's mercy, owing something you cannot easily pay.
+

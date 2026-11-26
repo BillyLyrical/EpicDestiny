@@ -1,0 +1,47 @@
+[Tier] Hip Liberal Vicar | Heart: 2
+Caster: Level I: Divine (Blessing)
+Signature: Looks(Unassuming) Background(Clerical) Drive(Justice) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+A progressive spiritual leader who blends ancient faith with modern social conscience. You preach equality, challenge unjust authority, and offer radical hospitality to all - especially those society has discarded. Your words carry weight beyond mere speech; they stir hearts, expose truths, and sometimes bend reality itself toward compassion. But your gentle methods draw the ire of entrenched powers, and your boundless empathy risks consuming you.
+
+Cantrips:
+- Speak in tongues briefly to confuse or comfort
+- Make water taste like fine wine (or mud)
+- Cause a small light to appear in your palm
+- Heal a minor cut with a touch and prayer
+- Make an object slightly warmer or cooler
+- Whisper so only one person can hear, across any distance
+
+1) Preach the Good Word (Performance +CHA)
+When you deliver a passionate sermon about justice, equality, or compassion to a gathered crowd, roll+CHA.
+ WIN: Choose 3. Your words inspire hope; an ally acts bravely without fear. An enemy hesitates and questions their cause. Someone reveals a personal truth or secret. A small miracle occurs - the GM describes it. You gain a Clue about the crowd's hidden concerns.
+ HIT: Choose 1, but your fervour exhausts you (Harm 1).
+ MISS: Your words fall flat or provoke mockery; an enemy seizes the moment to rally opposition against you.
+
+2) Turn the Other Cheek (Social +WIS)
+When you forgive someone who has wronged you or your allies, offering genuine mercy instead of retaliation, roll+WIS.
+ WIN: They must choose: genuinely change their ways toward you and yours, or reveal their true nature and intentions to everyone present.
+ HIT: They hesitate and soften, but demand something in return - name it now.
+ MISS: Your mercy is seen as weakness; they strike again immediately (Harm 2) or expose a secret about you to undermine your standing.
+
+3) Radical Hospitality (Narrative)
+When you open your home, camp, or sanctuary to strangers and the needy, you may choose one: provide them shelter and food at no cost to yourself, or ask each guest what burden they carry - they must answer truthfully, granting you a Clue about each.
+
+4) Challenge the Status Quo (Risk +INT)
+When you publicly confront an unjust authority or system with clever argumentation and moral reasoning, roll+INT.
+ WIN: Choose 2. You gain an ally within the system who will aid you later. The authority must make one concession now. Your defiance inspires others to join your cause. You learn a weakness in their position (Clue).
+ HIT: Choose 1, but you make a powerful enemy who will remember this.
+ MISS: The system retaliates against those most vulnerable; name who suffers and how.
+
+5) Stand With the Oppressed (Thematic +CON)
+When you place yourself physically between the downtrodden and their oppressors, roll+CON.
+ WIN: Your presence empowers them; they act with courage and gain an opening to strike back or escape. The oppressor falters.
+ HIT: They are inspired but draw unwanted attention from greater powers - the GM introduces a new threat.
+ MISS: You take the blow meant for them (Harm 3) and your sacrifice is witnessed by those who will exploit it.
+
+6) Heal Through Understanding (Recovery +CON)
+When you listen deeply to someone's pain or trauma, truly hearing their story without judgement, roll+CON.
+ WIN: Choose 2. They recover from Harm 1-2. They share a useful secret or truth with you. Their despair lifts; they find purpose again. You understand the root cause of their suffering (Clue).
+ HIT: Choose 1, but you absorb some of their pain yourself (Harm 1).
+ MISS: Your empathy overwhelms you; you take on their full burden (Harm 2) and they lash out at you in confusion.
+

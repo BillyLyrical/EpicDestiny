@@ -1,0 +1,38 @@
+[III] Macbeth | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Combat)
+
+A warrior-thane whose valour earns him praise but cannot satisfy the hunger awakened by prophecy. Each step toward the throne isolates him further, until the crown becomes a cage of his own making and the blood he spills drowns out all reason. His tragedy is not that fate doomed him, but that he chose each bloody path himself while convincing himself it was necessity.
+
+1) The Prophecy's Spark (Narrative +WIS)
+When you encounter an omen or prophecy speaking to your deepest desire, roll+WIS.
+ WIN: You see the path clearly and gain a Clue about achieving it; one ally notices your growing ambition.
+ HIT: The vision tempts but confuses; take Harm 1 from feverish excitement and learn one way the prophecy could be twisted against you.
+ MISS: The omen consumes you; declare what you will sacrifice for it, and someone nearby witnesses your resolve.
+
+2) The Regicide's Hand (Risk +DEX)
+When you strike at a trusted figure to claim what should be yours, roll+DEX.
+ WIN: Your target falls without alarm; you gain their position and one of their secrets.
+ HIT: The deed is done but someone saw or will discover it; take Harm 1 from shock and mark that an enemy now hunts you.
+ MISS: Your strike wounds only; your target lives to name you, and you must flee or kill them before witnesses arrive.
+
+3) The Crown's Weight (Social Permission)
+When you wear the crown or hold sovereign power, declare one person present must obey your direct order or face public disgrace. They may resist only if defiance serves a cause greater than their own safety - in which case they reveal that cause to you. Your authority is absolute but fragile; those who obey remember the weight of it.
+
+4) Blood on the Hands (Thematic +CON)
+When guilt or consequences of your deeds press upon you in waking hours, roll+CON.
+ WIN: You steel yourself and push forward; gain a Clue about how others might be similarly corrupted.
+ HIT: The guilt manifests physically; take Harm 1 and confess to one person or commit another act to quiet the voices.
+ MISS: Hallucinations overwhelm you; see faces in shadows, hear accusations, and attack something - real or imagined - before regaining composure.
+
+5) The Tyrant's Paranoia (Exploration +INT)
+When you scheme to eliminate perceived threats before they strike, roll+INT.
+ WIN: You identify genuine danger among false ones; neutralize it and gain a Clue about remaining plots.
+ HIT: Your schemes succeed but create new enemies; one innocent dies by your order, and their kin swear vengeance.
+ MISS: Paranoia blinds you to real threats while fixating on phantoms; waste resources on empty targets and leave yourself exposed.
+
+6) Tomorrow and Tomorrow (Combat +STR)
+When all is lost and you face your final reckoning, roll+STR.
+ WIN: You die standing, striking down or mortally wounding your killer; your death inspires fear or legend in witnesses.
+ HIT: You fall but not without cost; deal Harm 3 to your enemy as they strike you down, leaving them wounded and shaken.
+ MISS: Your end comes swiftly and ignominiously; killed before delivering a final blow, remembered only as cautionary tale of ambition's folly.
+

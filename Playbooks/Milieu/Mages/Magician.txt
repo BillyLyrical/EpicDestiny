@@ -1,0 +1,51 @@
+[II] Milieu Magician | Heart: 2
+Caster: Level II: Arcane (Evocation, Illusion)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Milieu Magician blends genuine arcane talent with theatrical presentation, understanding that magic demands both skill and spectacle. They maintain collections of tomes, artifacts, and familiar creatures while following prophecies they half-believe. Their hubris often leads to spectacular backfires - dangerous yet undignified failures that reveal the gap between their self-image as masters of cosmic forces and their actual precarious relationship with the power they wield.
+
+Cantrips:
+- Produce or extinguish a small flame with a gesture
+- Make an object appear heavier or lighter than it is
+- Cause a brief, loud noise from nowhere in particular
+- Temporarily make yourself invisible to one person's sight
+- Heal a minor wound on yourself or another instantly
+- Speak in a voice that echoes as if from far away
+
+1) Grand Gesture (Magic +INT)
+When you improvise a dramatic magical feat beyond your prepared spells, roll+INT.
+ WIN: Your magic manifests exactly as intended, stunning all who witness it. You gain a Clue about the situation's arcane nature.
+ HIT: The magic works but with an unexpected twist - choose one: it attracts unwanted attention from powerful entities, it costs you Harm 1 from backlash, or it leaves a lingering magical residue that could be traced by enemies.
+ MISS: Your grand gesture backfires spectacularly. You take Harm 2 and your audience sees through the performance - they now openly doubt your abilities.
+
+2) Consult the Tomes (Exploration +INT)
+When you research arcane knowledge in libraries, grimoires, or ancient texts, roll+INT.
+ WIN: Choose two: learn a relevant secret, discover a weakness in an enemy's magic, find a path forward through confusion, gain a Clue about hidden forces at work.
+ HIT: Choose one of the above, but also choose one: you attract the attention of a rival scholar who will pursue you, you uncover something disturbing that haunts your dreams, or your research takes longer than expected and you miss an opportunity elsewhere.
+ MISS: You learn something false that leads you astray, or an ancient guardian of the knowledge awakens and demands a toll - Harm 1 or a personal item of value to you.
+
+3) Sigil of Authority (Thematic)
+When you invoke your magical artifact to assert power over a situation, choose one:
+- Command respect from those who see it; they hesitate before opposing you.
+- Channel its stored energy for an immediate advantage in the current task.
+- Shield yourself or an ally from Harm 1 with its protective enchantment.
+The artifact draws attention from those who covet such power; one of them makes their interest known to you through words, gestures, or a gift left where you will find it.
+
+4) Familiar's Counsel (Social +CHA)
+When your magical ally speaks through you or acts on your behalf in a social situation, roll+CHA.
+ WIN: Your familiar's presence convinces, intimidates, or charms as intended. The target does what you want and gains respect for your power.
+ HIT: They do what you want but your familiar reveals too much of itself - it now has its own agenda in the situation that may conflict with yours later.
+ MISS: Your familiar betrays you at a critical moment, revealing a secret or turning on those around you. You take Harm 1 from its backlash and must deal with the social consequences immediately.
+
+5) Weave the Illusion (Magic +WIS)
+When you create a powerful illusion or enchantment to deceive multiple people simultaneously, roll+WIS.
+ WIN: The illusion is flawless; everyone believes it completely. You gain a Clue about how they perceive reality and can exploit that understanding later.
+ HIT: The illusion holds but one sharp-eyed observer suspects something is wrong - they begin investigating while the others remain fooled.
+ MISS: The illusion collapses or warps into something grotesque. Everyone present takes Harm 1 from the psychic shock, and word of your failure spreads among those who value magical skill.
+
+6) The Stars Align (Narrative +WIS)
+When a moment arrives that matches an old prophecy or destiny you've foreseen, roll+WIS.
+ WIN: You act in perfect harmony with fate; the situation resolves in your favour and you gain insight into what comes next - choose one Clue about future events unfolding around you.
+ HIT: Fate works through you but demands a price - choose one: sacrifice something precious to you, accept an obligation to someone or something greater than yourself, or endure Harm 2 as destiny takes its toll on your mortal body.
+ MISS: You misread the signs; what seemed like destiny was merely coincidence. You waste your effort and expose yourself to danger you could have avoided - take Harm 1 and lose any advantage you thought you had secured.
+

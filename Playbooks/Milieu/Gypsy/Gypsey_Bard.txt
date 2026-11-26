@@ -1,0 +1,39 @@
+[II] Gypsy Bard | Heart: 2
+Caster: Level II: Illusion (Charm, Sonic)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+A wandering maestro of forbidden charms and loaded dice who steals spells by ear and bluffs fate itself. Every triumph is a debt incurred; luck is currency borrowed from creditors who always collect. They perform for mortals and monsters alike, owing favours to Death while claiming mastery over fortune. Their grand ballads mask a simple truth: they are perpetually behind on payments to forces that do not forgive.
+
+1) The Devil's Ditty (Performance +CHA)
+When you perform a forbidden bardic charm, roll+CHA.
+ WIN: The magic works perfectly with no cost.
+ HIT: It works but you pay the true price: lose a memory, your voice for a day, or a year of life.
+ MISS: The cost is doubled and taken from something precious; if in a church, shadows sing along mockingly.
+
+2) Loaded Dice (Risk +INT)
+When you gamble with marked dice or tarot cards against a supernatural opponent, roll+INT.
+ WIN: You win exactly what you need - coin, secrets, or a favour.
+ HIT: You win but the dice demand a rematch at higher stakes within a week.
+ MISS: You lose and owe your creditor; if you cheated Death, He collects His winnings from someone you love.
+
+3) Ballad of Stolen Spells (Magic +WIS)
+When you hear a wizard cast a spell and try to steal its memory, roll+WIS.
+ WIN: You can now cast it once; the wizard forgets it forever.
+ HIT: The spell is flawed - random target, delayed effect, or sentient backlash against you.
+ MISS: If from a sorcerer, their magic learns your name and seeks you out at night.
+
+4) Midnight Revue (Permission)
+When you perform for an otherworldly audience, they must pay in enchanted gifts: a singing dagger, cloak of twilight, or bottle of screaming wine. But if you refuse their invitation to return to their realm, a critic will attend your next mortal performance and score it publicly - a bad review brings Harm 1 from embarrassment and lost reputation.
+
+5) Ace of Swords (Social +CHA)
+When you bluff your way out of a duel with theatrical bravado, roll+CHA.
+ WIN: They believe you; you walk away unscathed and they question their own courage.
+ HIT: They hesitate long enough for escape but will hunt you for satisfaction.
+ MISS: Do this three times to the same foe and they become your permanent nemesis.
+
+6) Final Encore (Risk +DEX)
+When you cheat death with a last-minute performance as blades close in, roll+DEX.
+ WIN: Death applauds and spares you for now.
+ HIT: Death allows it but claims the life of someone nearby instead - choose who.
+ MISS: He sends a reaper to front-row your next show; the debt compounds until paid.
+

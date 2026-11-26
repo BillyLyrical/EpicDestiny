@@ -1,0 +1,35 @@
+[I] Gypsy / Gypsy Rogue | Heart: 2
+Signature: Looks(Exotic) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A theatrical con artist who turns every theft, escape, and promise into performance. They live by charm and sleight of hand, selling fortunes and fake magic while pocketing silver with a wink. Their grand illusions mask petty schemes, and their elaborate oaths are as hollow as the trinkets they hawk - until the universe calls them to account.
+
+1) The Pickpocket's Serenade (Stealth +CHA)
+When you flirt or distract someone while stealing from them, roll+CHA.
+ WIN: You take something valuable without notice; they remember your charm fondly.
+ HIT: You get the item but they suspect something is missing and will search later.
+ MISS: They catch your hand and demand an explanation for your sudden "affection."
+
+2) Fortunes Told, Coins Folded (Social +INT)
+When you sell a fake prophecy or magic trinket to mark them down, roll+INT.
+ WIN: They believe utterly; the "prophecy" comes true by coincidence and they praise you.
+ HIT: It works for now but they'll want proof soon - or their money back.
+ MISS: Your scam reveals a real omen about you that they notice and remember.
+
+3) The Vanishing Act (Risk +DEX)
+When you escape a tight spot with theatrical flair, roll+DEX.
+ WIN: You're gone; leave behind a dramatic token like a scarf or rose for them to find.
+ HIT: You slip away but drop something of yours - not everything, just enough to trace.
+ MISS: You trip into an even worse situation, like the guard barracks or a rival's den.
+
+4) The Gypsy's Guarantee (Social)
+When you swear an elaborate oath you don't intend to keep, choose one: they trust you completely for now; or they demand collateral - your "sacred" ring, a vow to return by moonrise, or their own token as guarantee. If called upon later and you fail to honour it, they expose you publicly.
+
+5) The Loaded Dice (Performance +CHA)
+When you cheat at games of chance with sleight of hand and showmanship, roll+CHA.
+ WIN: You win big and they blame their own bad luck; no suspicion falls on you.
+ HIT: You win but someone notices your skill - and isn't happy about it.
+ MISS: The dice predict your doom somehow; skulls keep appearing or the game turns violent against you.
+
+6) The Grand Illusion (Magic)
+When you perform a magic trick, declare it real for a moment. A smoke bomb summons fog; your fake amulet glows briefly; the bribed guard believes he's a chicken until struck. If anyone tests the illusion or time passes, it fails and they realise the truth - often with Harm 1 from their sudden disappointment.
+

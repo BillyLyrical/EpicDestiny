@@ -1,0 +1,40 @@
+[I] Crowds / Minions | Heart: 2 | Size: 3 | Morale: 3
+Population: ~80 masked thugs, enforcers, and wheelmen across three waterfront warehouses and a string of burner phones
+Signature: Looks(Imposing) Background(Underworld) Drive(Survival) Weapon(Martial) Armour(Light) Mobility(Vehicle) Kit(Subterfuge)
+
+Minions are hired muscle for whoever pays the most. Matching jumpsuits, balaclava masks, cheap earpieces - they look like one body because that's what they're supposed to be: a tool wielded by someone else. The Loyal Lieutenant keeps discipline and collects payroll; the Enforcer breaks mutiny with a steel pipe; the Wheelman knows every escape route in the city. But expendability breeds resentment. Half the crew skims from the take, and everyone wonders why they should die so the boss can walk away clean. They fill warehouses and alleyways alike, loud and visible, leaving tire marks and broken bones in their wake.
+
+1) The Fall Guy (RISK +CON)
+When goons intercept a strike meant for the boss or an ally:
+ WIN: Target escapes unharmed; gain 1 Clue about pursuer's methods.
+ HIT: Deflection works but choose: step Size down 1 as pawn is captured, take Harm 1, or pawn cracks under interrogation later.
+ MISS: Pawn breaks instantly; step Morale down 1, target still  HIT.
+
+2) Swarm the Door (COMBAT +STR)
+When the crew overruns a fortified position with raw numbers and violence:
+ WIN: Position breached, defenders pinned or routed; gain 1 Clue about what's inside.
+ HIT: Breach succeeds but choose: take Harm 1 in melee, step Size down 1 as goons fall, or defenders break free momentarily.
+ MISS: Defenders turn the tide; take Harm 2, step Morale down 1.
+
+3) Burner Phone Network (EXPLORATION +INT)
+When you need underworld intel through your web of disposable contacts and earpieces:
+You can always find someone who knows something. Gain 1 Clue per scene from the network. If pressed more than once per session, step Morale down 1 as paranoid contacts feed back bad info or sell you out to rivals.
+
+4) The Loyal Lieutenant (SOCIAL +CHA)
+When a named lieutenant coordinates the crew under pressure to execute a complex plan:
+ WIN: Plan executes with ruthless efficiency; gain 1 Clue about enemy's next move.
+ HIT: Operation succeeds but choose: draw unwanted police attention, bribe witnesses at cost, or rival lieutenant questions authority (step Morale down 1).
+ MISS: Ambition overrides loyalty; step Morale down 1, take Harm 2, plan fails.
+
+5) Clean Getaway (NARRATIVE +DEX)
+When the crew initiates a pre-planned escape using getaway drivers and decoy vans across the city grid:
+ WIN: Entire syndicate vanishes without trace; clear all police heat on you.
+ HIT: Escape works but choose: step Size down 1 in pursuit, take Harm 2 as vehicles crash, or leave behind high-value loot.
+ MISS: Every route blocked; step Size down 2, primary lieutenant captured.
+
+6) The Fanatic's Charge (PERFORMANCE +CHA)
+When goons throw themselves into extreme danger to inspire fear or incite mob zeal:
+ WIN: Reckless display terrifies onlookers and inspires crew; step Size up 1 as bystanders join or enemies flee.
+ HIT: Display works but choose: take Harm 1 from exposure, step Size down 1 as fanatics perish pointlessly, or collateral damage draws federal heat.
+ MISS: Fanatic dies without effect; take Harm 2, step Morale down 1.
+

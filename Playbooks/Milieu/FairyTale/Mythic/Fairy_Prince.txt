@@ -1,0 +1,47 @@
+[II] FairyTale / Fairy Prince | Heart: 2
+Caster: Level II: Illusion (Glamour, Charm), Primal (Flora, Fauna)
+Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Fairy Prince is a creature of glamour and contract, descended from fey nobility but bound by its petty rules. You charm mortals into friendship, teleport through mist, and open doors to other worlds - but every enchantment carries a debt, every bargain hides a catch. Your presence warps reality in small ways: flowers bloom out of season near you, your shadow flickers with fey music, and your promises become binding magic whether you intend them to or not. You are graceful, mischievous, and dangerously literal - a prince who can enchant an army but cannot break a contract he signed.
+
+Cantrips:
+- Dancing Lights: Create small floating lights to illuminate or confuse.
+- Minor Illusion: Create a sound or image to distract or deceive.
+- Faerie Fire: Outline a creature in magical light for easier targeting.
+- Sleep: Cause creatures in an area to fall into magical slumber.
+- Invisibility: Become invisible for a short time.
+- Suggestion: Plant a magical suggestion in a creature's mind.
+
+1) Fey Charm (Social +CHA)
+When you use your fey magic to charm or beguile a creature, roll+CHA.
+ WIN: The creature is charmed and sees you as a trusted friend for an hour.
+ HIT: They are charmed but will realise the influence once it ends and hold a grudge against you.
+ MISS: They see through your glamour entirely, know you are fey, and become wary of all your words.
+
+2) Fey Bargain (Social +INT)
+When you negotiate with any creature for a favour or information, roll+INT.
+ WIN: They agree to your terms without hidden clauses or future obligations.
+ HIT: They agree but there is a catch - the GM names one small price you must pay later.
+ MISS: The bargain binds you instead of them; you owe them a favour they will call in at their own time.
+
+3) Misty Step (Risk +DEX)
+When you teleport up to 30 feet to an unoccupied space you can see, roll+DEX.
+ WIN: You appear exactly where intended, unseen and unharmed.
+ HIT: You appear nearby but not quite right - in a cramped spot or partially exposed to view.
+ MISS: You arrive somewhere else entirely; the GM places you within line of sight of your target.
+
+4) Enchanting Presence (Performance +CHA)
+When you use your fey magic to captivate a crowd or individual, roll+CHA.
+ WIN: They are enthralled and do as you ask for the duration of the scene.
+ HIT: They comply but their loyalty is fleeting; one sharp word from another may turn them against you.
+ MISS: Your enchantment backfires - they become hostile and one among them takes charge against you.
+
+5) Feywild Portal (Magic +INT)
+When you open a portal to the Feywild, roll+INT.
+ WIN: The portal is stable and leads exactly where intended for as long as needed.
+ HIT: The portal works but is unstable; it may close at any moment or flicker unpredictably.
+ MISS: The portal opens to a random location in the Feywild, and something small follows through after you.
+
+6) Fey Revelation (Exploration)
+You may spend a Clue to unveil one hidden truth or secret using your fey magic. The GM tells you the truth clearly and usefully. If you want to know more than one thing, each additional truth costs another Clue and comes with a cryptic warning or disturbing image that haunts you for the rest of the session.
+

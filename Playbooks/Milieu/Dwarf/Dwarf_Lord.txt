@@ -1,0 +1,39 @@
+[III] Dwarf / Dwarf Lord | Heart: 4
+Signature: Looks(Imposing) Background(Elite) Drive(Ambition) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Influence)
+
+Dwarf Lords rule from thrones hewn from living rock, their authority as ancient and stubborn as the mountains themselves. They command with thunderous voices and unblinking gazes, forging weapons, monuments, and laws meant to outlast empires. Yet beneath the iron crown and adamantine plate lies a labyrinth of insecurities - the constant dread that they are unworthy heirs to an impossible legacy. 
+
+1) The Crown of Stone and Iron (Social +CHA)
+When you invoke the authority of your station to command obedience or settle a dispute, roll+CHA.
+ WIN: Your command is absolute; even enemies hesitate to defy you.
+ HIT: Authority acknowledged but stirs resentment or hidden defiance from one party.
+ MISS: Doubt about your right to rule surfaces and someone openly calls it out.
+
+2) Forge of Legacy (Crafting +WIS)
+When you create something meant to endure - a weapon, monument, law, or institution - roll+WIS. On a hit choose two; on a miss choose one:
+- It stands as a masterpiece symbolizing your power and vision
+- It carries a flaw reflecting your inner turmoil that others notice
+- It inspires loyalty but demands ongoing maintenance or tribute
+- It becomes a target for those who envy what you've built
+
+3) Grudge Eternal (Risk +CON)
+When you swear vengeance against a foe and pursue them relentlessly, roll+CON.
+ WIN: Your resolve hardens; you gain an opening against them and they know it.
+ HIT: You close in on them but must sacrifice something dear to maintain focus.
+ MISS: The grudge twists into obsession; you lose sight of everything else and take Harm 1 from exhaustion.
+
+4) Halls of Memory (Exploration +INT)
+When you draw upon ancestral wisdom before making a fateful decision or facing unfamiliar danger, consult the echoes of those who came before. They grant you one Clue about what lies ahead and warn you of one hidden cost, but their voices conflict and you must choose which path to follow.
+
+5) Unyielding Shield (Combat +STR)
+When you stand firm against overwhelming odds to hold a position or protect others, roll+STR.
+ WIN: You hold the line unbreakable; attackers falter and one flees or yields.
+ HIT: You withstand but the strain leaves you battered; take Harm 2.
+ MISS: Your defiance cracks; forced to retreat and someone you protected falls (they take Harm 3).
+
+6) Blood Oath (Social +WIS)
+When you bind yourself or others with a sacred vow, the oath holds but demands a price. Choose one:
+- You gain unwavering loyalty from those who swear it, but they may call on you at any time
+- The oath grants you leverage over a rival faction, but breaking it means public shame and loss of authority
+- Your people are inspired to extraordinary effort, but when the work is done they will demand rest or reward
+

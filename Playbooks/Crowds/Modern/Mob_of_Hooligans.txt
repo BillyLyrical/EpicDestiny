@@ -1,0 +1,39 @@
+[I] Crowds / Mob of Hooligans | Heart: 2 | Size: 2 | Morale: 3
+Population: Around 30 firm regulars in matching scarves, plus a dozen or so casuals who show up on match day.
+Signature: Looks(Ragged) Background(Underworld) Drive(Rebellion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A tight-knit mob of British football supporters who express their passion through territorial brawls, intimidation, and raw street chaos. Led by 'Sarge', a scarred veteran who remembers every fight since the seventies, and his deputy 'Lads' who handles recruitment and pub logistics. The firm claims loyalty to the club but actually fights for territory, pride, and the thrill of the scrap itself. Internal tension simmers between Sarge's desire for legendary status and Lads' preference for quick wins that keep members coming back. They operate from a single pub on match days, moving as one mass through familiar streets where every alleyway is known. The Old Bill watches them but rarely intervenes unless someone gets seriously hurt or a shop window breaks.
+
+1) Kick-Off (COMBAT +STR)
+When your lead names a target and the firm surges forward to start the fight, roll+STR.
+ WIN: You land first, taking down an opponent; the mob swarms with momentum.
+ HIT: You land a good hit but they strike back or stabilise their line.
+ MISS: Your opening blow is weak; the opponent takes advantage and your mob hesitates.
+
+2) Turf War (EXPLORATION +WIS)
+When you fight on familiar ground, using alleys and shortcuts to outmanoeuvre opponents, roll+WIS.
+ WIN: You know every route; you ambush or escape cleanly.
+ HIT: You hold your ground but the opponent spots a weakness in your perimeter.
+ MISS: You misjudge an alleyway; the opponent takes control of the territory.
+
+3) Banter (SOCIAL +CHA)
+When you wind up opponents with chants, jeers, or insults to escalate a dispute, roll+CHA.
+ WIN: You get deep under their skin; they lose their cool and act rashly.
+ HIT: You get a rise out of them but they keep enough composure to demand satisfaction.
+ MISS: Your banter backfires; the mob loses nerve (step Morale down by 1).
+
+4) Escape (RISK +DEX)
+When you need to make a quick getaway from danger or the Old Bill, roll+DEX.
+ WIN: You slip away through backstreets; they lose your trail completely.
+ HIT: You break away but leave behind gear or one of your mates.
+ MISS: You get cornered; key members are apprehended by the Old Bill.
+
+5) Brawl (COMBAT +CON)
+When you engage in a chaotic, multi-sided street brawl, roll+CON.
+ WIN: You take down multiple opponents and come out on top.
+ HIT: You hold your own but the mob takes a physical pounding; those caught in it suffer Harm 1.
+ MISS: You get overwhelmed; the opponent leaves your mob shattered (step Size down by 1).
+
+6) Hooligan's Luck (THEMATIC)
+When you act recklessly in service of the firm's reputation, you find one lucky break: an improvised weapon within reach, a weak spot in rival defences, or a momentary distraction from the Old Bill. Use it once per scene when things go wrong.
+

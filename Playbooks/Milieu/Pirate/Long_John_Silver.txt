@@ -1,0 +1,41 @@
+[II] Pirate / Long John Silver | Heart: 2
+Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The cunning fox who smiles while he plots. You appear genial, trustworthy, and slightly diminished - a cook with a parrot and a wooden leg who everyone underestimates. But you're the one running things from behind the scenes, turning greed into loyalty and loyalty into betrayal at precisely the right moment. Your advice is always kind but never free; your mercy is calculated; your tales of treasure are half-true enough to drive men mad with ambition.
+
+1) "Aye, Lad, Trust Me..." (Social +CHA)
+When you offer someone wise or wicked advice with a smile and genuine-seeming concern, roll+CHA.
+ WIN: They take your words to heart and commit to acting on them; they reveal what matters most to them in return.
+ HIT: They listen but ask what you want before deciding; their hesitation gives others time to intervene.
+ MISS: They see through the kindness and publicly turn your advice against you, mocking your motives.
+
+2) The Parrot's Whisper (Stealth +INT)
+When you send your familiar to spy, steal, or deliver a message where eyes are unwanted, roll+INT.
+ WIN: It returns with a secret or stolen item; gain one Clue about their plans or vulnerabilities.
+ HIT: It succeeds but leaves behind a clue or takes something you'll miss; they're now on guard.
+ MISS: It's spotted and caught; whoever found it confronts you directly, demanding explanation.
+
+3) Silver-Tongued Mutiny (Narrative +WIS)
+When you stir up discontent among a crew, gang, or group against their leader, roll+WIS.
+ WIN: They rally to your side for now; the old leader is isolated and loses authority in that moment.
+ HIT: They demand proof of better leadership - a bold act, shared enemy, or gold shown openly.
+ MISS: The discontent backfires; they turn on you as the troublemaker and demand punishment for stirring unrest.
+
+4) The Peg-Leg Gambit (Risk +DEX)
+When you use your apparent weakness to lull foes into underestimating you before striking, roll+DEX.
+ WIN: They take the bait completely; exploit their arrogance to land a decisive blow (Harm 2) or escape unharmed.
+ HIT: They fall for it but someone else notices your game; gain advantage while one wary observer adjusts.
+ MISS: Your feigned frailty is exposed as deliberate; they attack with renewed caution, dealing Harm 1 before you can react.
+
+5) Treasure's Shadow (Performance +CHA)
+When you spin a tale of hidden gold or fortune to stir greed, fear, or ambition in others, roll+CHA.
+ WIN: They're consumed by the vision; choose what they'll sacrifice to pursue it (their guard, their savings, or their loyalty).
+ HIT: They believe you but the lie takes on a life of its own - they act with reckless enthusiasm that creates new complications.
+ MISS: The tale unravels before them; they mock your story and spread doubt about everything you say from now on.
+
+6) "Alive, For Now." (Thematic +CON)
+When you spare a foe who should have died, keeping them breathing for future use, roll+CON.
+ WIN: Mark them as your Ace in the Hole - they owe you, fear you, or both; they'll remember this debt when it matters.
+ HIT: They survive but so does their grudge; they'll seek another chance when you're vulnerable and unprepared.
+ MISS: Your mercy costs you; they rally others against you using your kindness as proof of weakness (Harm 1 from their renewed aggression).
+

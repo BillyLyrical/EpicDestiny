@@ -1,0 +1,41 @@
+[III] StoryLine / Julius | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Influence)
+
+The Dictator who reshapes empires through ambition, political acumen, and the weight of public acclaim. You inspire loyalty and envy in equal measure, reading the ambitions of those around you while pursuing your own vision of greatness. Every triumph draws new eyes to your rise - allies who will follow, rivals who will plot, and friends who may betray when the moment seems right. Your legacy outlives your body, whether through the institutions you build or the civil wars your death ignites.
+
+1) The Triumphant Return (Social +CHA)
+When you return from a great victory or achieve public acclaim that increases your authority, roll+CHA.
+ WIN: You solidify your power. Choose one: gain the loyalty of a key faction; learn a secret ambition of an important figure; force a rival to publicly acknowledge your superiority.
+ HIT: Your triumph is celebrated but creates envy. Choose one: a powerful figure plots against you in secret; you must make a humiliating display of humility; your success draws unwanted attention from distant powers.
+ MISS: Your victory backfires. A rival claims credit, or your triumph reveals a weakness. You gain an enemy who understands how to undermine you.
+
+2) Refuse the Crown (Social +WIS)
+When offered ultimate authority, a symbol of power, or public acclamation that would elevate you above your peers, roll+WIS.
+ WIN: You navigate the moment with political skill. Choose one: accept without appearing ambitious; refuse while keeping the offer alive for later; turn the gesture into a binding obligation from the giver.
+ HIT: Your response is noted but creates tension. Choose one: those who fear you see through your act; you must sacrifice something personal to maintain appearances; the moment passes and the opportunity fades.
+ MISS: Your ambition is exposed. The offer becomes public knowledge, and those around you begin to plot against what they now perceive as tyranny.
+
+3) Read the Senate (Exploration +INT)
+When you assess the loyalties, ambitions, and hidden agendas of those in your circle or among your rivals, roll+INT.
+ WIN: You discern the truth. Choose one: identify who plots against you; learn what will satisfy a key figure's ambition; discover a faction that can be turned to your side.
+ HIT: You gain insight but at a cost. Choose one: your scrutiny is noticed and breeds resentment; you learn too much about someone, creating an awkward obligation; the knowledge isolates you from those around you.
+ MISS: You misread the situation entirely. Someone you trusted reveals their true ambition at the worst possible moment, and you must react without understanding their full plan.
+
+4) The Ides Approach (Risk +CON)
+When you sense conspiracy forming against you or face a moment of potential betrayal by those close to you, roll+CON.
+ WIN: You perceive the danger clearly. Choose one: take precautions that neutralize the threat; confront the conspirators directly; withdraw and wait for a better moment.
+ HIT: You are aware but cannot fully stop it. Choose one: you survive but lose trusted allies in the process; the conspiracy is delayed, not defeated; you must make a personal sacrifice to endure.
+ MISS: The betrayal catches you off guard. You are struck by those you trusted most and take Harm 3. Your fall begins before you understand what has happened.
+
+5) Fall with Dignity (Thematic +CHA)
+When betrayed, overthrown, or facing your end at the hands of others, roll+CHA.
+ WIN: You meet your fate with grace that inspires. Choose one: your death galvanizes your supporters to continue; you force your betrayers to acknowledge what they have done; your final words become legend.
+ HIT: Your fall is tragic but meaningful. Choose one: your end sparks reflection or change in others; your legacy survives, though diminished; you die knowing the truth about those who betrayed you.
+ MISS: Your death is ignoble and forgotten. You die alone, your final words unheard, and your cause dissolves into infighting among those who claimed to follow you.
+
+6) Legacy of Rome (Narrative +WIS)
+When your actions - in life or death - shape the future beyond your control, roll+WIS.
+ WIN: Your legacy transforms the world. Choose one: your vision is realized through others' hands; your name becomes synonymous with a new era of law and order; those who opposed you are forced to adopt your reforms.
+ HIT: Your legacy is complex and contested. Choose one: your memory justifies both liberation and tyranny; factions fight endlessly over what you truly wanted; you are remembered, but as a flawed figure whose mistakes echo forward.
+ MISS: Your legacy is twisted or forgotten. Your name becomes a byword for betrayal, and the institutions you built collapse into civil war within a generation.
+

@@ -1,0 +1,52 @@
+[III] OG Magister | Heart: 2
+Caster: Level III: Arcane (Evocation, Abjuration)
+Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A Master Wizard who has spent decades channeling the Winds of Magic, wielding spells with surety and finesse while their body and mind slowly warp from prolonged exposure. They prefer researching in their tower or politicking with fellow Magisters over adventuring, but when forced into action they bring devastating arcane power - at a growing personal cost. Their eccentricities mark them as both formidable and fragile, a scholar whose pursuit of knowledge exacts an escalating toll on their sanity and form.
+
+Cantrips:
+- Light or extinguish any flame with a gesture.
+- Make an object slightly warmer or cooler to touch.
+- Cause a faint hum or chime from nearby metal.
+- Briefly make your eyes glow with arcane light.
+- Suspend a small object in mid-air for seconds.
+- Leave shimmering motes trailing behind you as you walk.
+
+1) Channel the Winds (Magic +INT)
+When you channel raw power of your chosen Wind to cast a spell, roll+INT.
+ WIN: Your spell takes effect with devastating precision.
+ HIT: The spell works but choose one: it draws unwanted attention from rivals or daemons; you suffer physical or mental strain (-1 ongoing until rest); the effects are unpredictable, causing collateral damage.
+ MISS: The Winds recoil - your spell backfires, dealing Harm 2 to yourself and alerting nearby magical entities to your presence.
+
+2) Magister's Authority (Social +CHA)
+When you leverage your status as a Master Wizard to influence a powerful figure, roll+CHA.
+ WIN: They respect your authority and comply with your demands.
+ HIT: They comply but demand a concession or test your resolve in return.
+ MISS: You draw the ire of a rival Magister who begins plotting against you.
+
+3) Eccentricities of Power (Thematic +WIS)
+When you channel magic in stress or desperation, roll+WIS. On any result, the spell works but you manifest an eccentricity - your hair turns blue, you speak in rhymes, your shadow moves independently. The GM describes it.
+ WIN: The eccentricity grants you an advantage such as distraction or insight.
+ HIT: The eccentricity is pronounced and may have unintended consequences.
+ MISS: The eccentricity becomes permanent or attracts unwanted attention from those who study magical mutations.
+
+4) A Scholar's Insight (Exploration +INT)
+When you consult your vast arcane knowledge to uncover a hidden truth, roll+INT. On a 10+, choose 3. On a 7-9, choose 1:
+ - You foresee a hidden danger or opportunity.
+ - You gain a fleeting vision of a distant place.
+ - You sense the presence and nature of nearby magic.
+ - You learn a secret about someone present.
+ - You resist the corrupting influence of Chaos for now.
+
+5) The Winds' Whispers (Magic +WIS)
+When you meditate on the Winds of Magic to gain guidance, roll+WIS.
+ WIN: The Winds grant you clear insight into a pressing problem and a boon such as energy or prophetic vision.
+ HIT: The Winds' whispers are cryptic or misleading - you must interpret them carefully.
+ MISS: You hear the Winds but it is not wisdom - a daemon's voice slips through, planting doubt or fear in your mind.
+
+6) A Wizard's Duel (Combat +CHA)
+When you engage in magical combat with a rival wizard, roll+CHA.
+ WIN: You gain the upper hand and force your opponent to yield or flee.
+ HIT: You win but choose one: the duel draws unwanted attention; backlash causes physical strain (-1 ongoing until rest); unpredictable effects cause collateral damage.
+ MISS: Your rival gains advantage and the duel escalates beyond either of your control, threatening bystanders.
+

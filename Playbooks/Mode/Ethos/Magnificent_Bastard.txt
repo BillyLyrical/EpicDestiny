@@ -1,0 +1,46 @@
+[II] Magnificent Bastard | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Magnificent Bastard is a master manipulator who treats every situation as a game to be won through wit rather than force. Brilliant, charismatic, and utterly ruthless beneath their polished exterior, they orchestrate events from behind the scenes while maintaining the illusion that everyone acts freely. They enjoy the art of making others' choices serve their own designs, always planning three steps ahead with contingencies for every contingency. Their greatest weakness is their need to be right - and admired for it.
+
+Cantrips:
+- A coin always lands as you wish when flipped for decisions
+- Your handwriting can mimic anyone's after seeing a sample
+- You can make any drink taste like something else to one person
+- A locked door opens for you once per day without tools
+- Your voice carries perfectly in any room, no matter the noise
+- Small objects appear at your hand when needed (pen, match, key)
+
+1) Silver Tongue (Social +CHA)
+When you manipulate someone through charm, wit, or deception to do what you want, roll+CHA.
+ WIN: They do exactly as you suggest, believing it is their own idea. You gain a Clue about their true loyalties.
+ HIT: They agree, but demand a favour in return or begin watching you more closely. Choose one.
+ MISS: They see through your manipulation and turn on you or someone near you with what they have learned.
+
+2) The Grand Scheme (Narrative +INT)
+When you set a long-term plan into motion that will unfold over time, roll+INT.
+ WIN: Your scheme takes shape perfectly. Everyone involved begins moving as you predicted. Gain 2 Clues about how it will play out.
+ HIT: Your scheme works, but one element goes awry in an unexpected way. The GM tells you what.
+ MISS: Your plan backfires spectacularly, exposing your hand to those you meant to deceive. They now act against you with full knowledge of your intentions.
+
+3) Contingency Plan (Thematic)
+When a scheme or situation collapses around you, you may reveal a hidden backup plan or resource prepared in advance. State what it is and how it helps. The GM must accept it as real, but it costs you something: either a Clue you have gathered, the loyalty of an ally who helped prepare it, or Harm 1 from the strain of activating it under pressure.
+
+4) Read the Room (Exploration +WIS)
+When you assess the social dynamics, hidden agendas, and leverage points in any gathering or situation, roll+WIS.
+ WIN: You identify everyone's true desires and fears. Gain a Clue about the most effective way to manipulate each person present.
+ HIT: You understand the dynamics but one person remains opaque to you - their motives are genuinely unknown even to themselves. The GM tells you who.
+ MISS: You misread the situation entirely, assuming leverage where none exists. Someone takes offence at your approach and becomes hostile.
+
+5) Magnificent Gesture (Performance)
+When you make a bold, theatrical move designed to shift attention or change the mood of everyone present, choose one:
+- Distract them all with something spectacular, gaining time to act unseen
+- Inspire allies to greater effort, but they will expect more from you going forward
+- Intimidate enemies into hesitation, but they will remember this slight and seek revenge
+
+6) The Perfect Exit (Risk +DEX)
+When you make a dramatic escape or retreat under pressure, roll+DEX.
+ WIN: You slip away unscathed, leaving your pursuers baffled. They are left arguing about what happened while you vanish into the night.
+ HIT: You escape, but leave behind something important - an item, a person, or vital information. The GM tells you what.
+ MISS: Your exit is anything but perfect. You are caught in the open, exposed to Harm 2 and the mockery of those who watched you fail.
+

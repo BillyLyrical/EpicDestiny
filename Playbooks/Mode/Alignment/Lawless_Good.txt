@@ -1,0 +1,41 @@
+[II] Alignment / Lawless Good | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Rebellion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+The Lawless Good operates outside society's rules not from malice but from a fierce, almost pathological compassion that cannot abide injustice. They break laws, shatter conventions, and burn down institutions - all in the name of protecting those who cannot protect themselves. But their fire burns unpredictably; their need to liberate sometimes overrides others' wishes, and their moral code, though unwritten, is as rigid as any law they defy. Beneath the noble cause lies a darker truth: they derive unconscious pleasure from chaos, and their empathy borders on obsession. They are rebels who cannot stop rebelling, even when peace has been achieved.
+
+1) Rebel's Resolve (Social +CHA)
+When you defy unjust laws or authority to protect the innocent, roll+CHA.
+ WIN: Your defiance inspires others; the authority figure hesitates or yields. You gain a Clue about their weakness.
+ HIT: You succeed in protecting them, but your actions create a new enemy or complication that pursues you.
+ MISS: Your rebellion is crushed. The authority figure seizes control and turns it against you and those you tried to save.
+
+2) Wild Justice (Combat +STR)
+When you deliver retribution outside the bounds of law, roll+STR.
+ WIN: Your justice is swift and true; your target falls. But the violence leaves a trail that cannot be hidden.
+ HIT: You strike your target down, but collateral damage is significant - an innocent is harmed or key evidence destroyed.
+ MISS: Your actions spiral out of control. You become the villain in this story, and everyone present knows it.
+
+3) Unbound Compassion (Thematic)
+When you act on raw empathy to help others regardless of the rules, choose one:
+- Help them now; disrupt the established order irreversibly.
+- Heal and uplift them profoundly, but alienate those who cling to order.
+- Save their lives at your own expense; take Harm 1.
+
+4) Freedom's Fire (Social +INT)
+When you ignite a spark of rebellion in the oppressed, roll+INT.
+ WIN: The fire spreads; others rise up alongside you. But the flames are hard to control - they may burn beyond what you intended.
+ HIT: The spark catches, but it risks being snuffed out or turning destructive. You must choose who to protect as tensions escalate.
+ MISS: The fire burns you instead. Your efforts leave you scarred and disillusioned, and those you tried to inspire turn on each other.
+
+5) Instinctual Heroism (Risk +DEX)
+When you act on instinct to save others in a moment of danger, roll+DEX.
+ WIN: Your actions are swift and effective; everyone is saved. But your recklessness leaves you exposed and vulnerable.
+ HIT: You succeed in saving them, but your boldness creates new dangers - perhaps alerting enemies or causing an accident.
+ MISS: Your instincts lead you astray. You make things worse for everyone involved, including yourself.
+
+6) Heart of the Outlaw (Narrative +CON)
+When you embrace your role as an outsider to challenge injustice, roll+CON.
+ WIN: Your outsider status gives you clarity and strength; you see through pretensions of those in power. But it isolates you further from everyone else.
+ HIT: You make progress against the injustice, but the weight of isolation grows heavier. Someone close to you begins to distance themselves.
+ MISS: Your alienation becomes too much to bear. You retreat into despair or lash out at those who might have helped you.
+

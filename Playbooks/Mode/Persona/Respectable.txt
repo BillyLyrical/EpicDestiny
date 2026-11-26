@@ -1,0 +1,41 @@
+[II] Persona / Respectable | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Duty) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+A gentleman who navigates the world through honour, reputation, and formal ritual rather than force or cunning alone. He stakes his word as collateral, issues challenges by the book, and believes that proper conduct can bend even fate itself to his purposes.
+
+1) Issue a Formal Challenge (Combat +STR)
+When you challenge someone to settle matters by formal means - duel, contest of skill, or public reckoning - roll+STR.
+ WIN: They accept on your terms; you gain the advantage of setting the stage.
+ HIT: They accept but impose one condition that favours them.
+ MISS: They refuse or counter-challenge, forcing you to reveal a personal vulnerability before witnesses.
+
+2) Bind Them with Your Word (Social +WIS)
+When you make a solemn promise or oath, staking your reputation as collateral, roll+WIS.
+ WIN: They trust you completely; the agreement holds firm against any pressure.
+ HIT: They agree but demand a tangible token or witness to secure it.
+ MISS: They doubt your word and either walk away or set a trap within the terms.
+
+3) Appeal to Their Better Nature (Performance +INT)
+When you invoke shared education, culture, or principles to persuade someone, roll+INT.
+ WIN: They are moved by your reasoning and act as you suggest without reservation.
+ HIT: They consider your point but ask for proof or time to reflect.
+ MISS: Your appeal strikes them as pretentious; they dismiss you openly and may spread word of your affectation.
+
+4) Rally the Faithful (Social +CHA)
+When you inspire a group to follow your lead in a moment of crisis or decision, roll+CHA.
+ WIN: They commit fully, acting with courage and unity under your direction.
+ HIT: They follow but look to you for constant guidance and reassurance.
+ MISS: Doubt spreads through the group; at least one person openly questions your judgement or abandons their post.
+
+5) Keep Discretion (Stealth +DEX)
+When you conceal information, motives, or actions from those who might notice, roll+DEX.
+ WIN: Your secret remains hidden; no suspicion is aroused.
+ HIT: You hide it well enough, but leave traces that a careful observer could follow.
+ MISS: The truth slips out - either through your own slip or someone else's discovery.
+
+6) Embrace Destiny (Thematic +CON)
+When you face a moment of fate - a choice that will define your path forward - roll+CON.
+ WIN: You meet destiny with resolve; the outcome favours your purpose.
+ HIT: You endure, but at a personal cost that lingers.
+ MISS: Fate overwhelms you; you suffer Harm 2 and lose something precious to you.
+

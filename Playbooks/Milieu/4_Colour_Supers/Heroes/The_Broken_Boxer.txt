@@ -1,0 +1,41 @@
+[I] 4 Colour Supers / The Broken Boxer | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Combat)
+
+A washed-up fighter with a shattered reputation, using their combat skills to protect others instead of entertaining crowds. Their body carries the map of every fight they have ever lost - and won. They know how to take a punch, read an opponent's tells, and find one more round when everything says quit. The ring taught them discipline; the streets taught them why it matters.
+
+1) I've Taken Worse (COMBAT +CON)
+When you stand defiantly after taking a serious hit, roll+CON.
+ WIN: You shake it off and land a solid blow back for Harm 2.
+ HIT: You stay standing but choose one: an old injury flares up (Harm 1 to yourself) or you leave yourself open to a free strike from your opponent.
+ MISS: The hit staggers you badly; your opponent lands another strike for Harm 2 before you recover.
+
+2) The Crowd's Still Watching (PERFORMANCE +CHA)
+When you fight with flair to inspire allies or intimidate foes, roll+CHA.
+ WIN: Choose two: a foe hesitates and backs down; an ally gains the opening they need to strike; you seize control of the scene's tempo.
+ HIT: Choose one.
+ MISS: Your performance falls flat; your opponent mocks you and presses their advantage immediately.
+
+3) Counterpunch (COMBAT +STR)
+When you deliberately take a hit to set up a devastating counter, roll+STR.
+ WIN: Your counter lands true for Harm 3.
+ HIT: You deal Harm 2 but still absorb the full force of their attack (Harm 1).
+ MISS: You misjudge the timing; they land their blow for Harm 2 and you are left exposed.
+
+4) Old Scars, New Lessons (EXPLORATION +WIS)
+When you study an opponent in combat to find their weakness, roll+WIS.
+ WIN: Ask two questions: What is their tell or physical weakness? How do they react under pressure? What is their next move likely to be? You gain a Clue for each answer.
+ HIT: Ask one question and gain that Clue.
+ MISS: You misread them entirely; they exploit your assumption against you immediately.
+
+5) Not Today (RISK +DEX)
+When you intercept an attack meant for someone else, roll+DEX.
+ WIN: You block or redirect it completely; neither you nor your ally takes harm.
+ HIT: You take the brunt but reduce the damage to Harm 1 for yourself.
+ MISS: You absorb the full attack meant for them, taking serious harm (at least Harm 2).
+
+6) The Last Round (RISK +CON)
+When you push beyond your body's limits in a desperate moment, roll+CON. Your old wounds ache and protest.
+ WIN: You find a second wind - one of those old injuries temporarily knits shut and you fight on strong.
+ HIT: You suffer Harm 1 from the strain but stay in the fight.
+ MISS: Your body gives out; you collapse after landing one final strike (Harm 2).
+

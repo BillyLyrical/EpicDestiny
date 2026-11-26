@@ -1,0 +1,48 @@
+[II] Occult | Heart: 2
+Caster: Level II: Arcane (Runic), Eldritch (Pact)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Occult is a scholar of the unseen, armed with vast knowledge of rituals, artifacts, and entities beyond mortal comprehension. They seek to understand and manipulate supernatural forces through cunning, manipulation, and an extensive network of contacts. Their grand ambitions constantly collide with petty reality: rituals attract unwanted attention, artifacts break at critical moments, and pacts create debts that compound like interest. They appear composed and knowledgeable while internally wrestling with the instability of the powers they command.
+
+Cantrips:
+- Summon a small flame or puff of smoke to distract or signal
+- Cause an object to rattle or tremble briefly
+- Make your voice echo unnaturally for emphasis
+- Create a momentary chill that makes nearby people shiver
+- Produce a faint, eerie light from your fingertips
+- Cause a door or window to creak open slightly
+
+1) Know the Signs (Exploration +INT)
+When you consult your occult books or sense an unseen presence, roll+INT.
+ WIN: Learn three useful facts about it.
+ HIT: Learn one useful fact but attract unwanted attention from something nearby.
+ MISS: Misread the signs entirely; a hidden threat reveals itself to everyone present.
+
+2) Working the Rite (Magic +WIS)
+When you perform an occult ritual to achieve a supernatural effect, roll+WIS. On a 10+, it works as intended and you choose one benefit from your grimoire. On a 7-9 or miss, it works but choose complications:
+ WIN: Choose one complication.
+ HIT: Choose two complications.
+ MISS: The GM chooses one complication and something breaks or is harmed.
+Complications: the ritual is loud and draws attention; it requires a costly sacrifice you must provide now; an unstable side effect manifests nearby; something ancient stirs in response; you feel the weight of years settle on you.
+
+3) Dark Arts (Magic +INT)
+When you use dark arts to harm or control someone, roll+INT. On a 10+, deal Harm 2 or choose one effect. On a 7-9, deal Harm 1 or choose one effect but suffer Harm 1 yourself. On a miss, your target resists and gains an advantage against you.
+Effects: make them do what you want briefly; make them feel what you want briefly; make them see what you want briefly; make them forget something important momentarily; bind their movement with unseen force briefly.
+
+4) Wield the Relic (Thematic)
+When you activate an occult artifact, it works but demands a price. Choose one:
+- It shatters after use, lost forever
+- It draws the attention of something that covets it
+- It exacts a toll from your body (Harm 1)
+- It binds you to its origin or maker
+- It works imperfectly, achieving only half its potential
+
+5) Strike a Deal (Narrative +CHA)
+When you make a pact with an occult entity, roll+CHA.
+ WIN: They grant what you seek; you owe them a favour they may call in later.
+ HIT: They grant it but you owe a debt they will collect harshly and creatively.
+ MISS: They trick you; you now owe them something vital - your soul, a memory, or years of your life.
+
+6) More Things in Heaven and Earth (Thematic)
+When you face something beyond mortal understanding, you may call on your network of occult contacts for aid before acting. Describe who you contact and what they provide - information, a tool, a warning, or direct intervention. They will help, but expect payment later. This knowledge or assistance persists until the encounter ends.
+

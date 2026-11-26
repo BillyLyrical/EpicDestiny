@@ -1,0 +1,40 @@
+[I] Crafty | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical)
+
+A master of making do with what is available, turning scraps into solutions and obstacles into opportunities through wit rather than force. Their creations work - usually - but nothing they make lasts forever or functions without some quirk, compromise, or unintended consequence. They see the world as a collection of parts waiting to be rearranged, people included, and trust their own cleverness above all else.
+
+Cantrips: Mend (temporarily repair broken object); Spark (create small flame or electrical spark); Grease (make surface slippery for ten minutes); Whistle (produce piercing sound at will); Pocket (shrink one small object to fit in pocket); Signal (send simple coded message over short distance)
+
+1) Improvise Contraption (CRAFTING +INT)
+When you fashion a tool or device from whatever is at hand, roll+INT.
+ WIN: It works perfectly and lasts as long as you need it.
+ HIT: It works but choose one: unreliable, noisy, single-use.
+ MISS: It fails or backfires on you in an embarrassing way.
+
+2) Pull a Fast One (SOCIAL +CHA)
+When you deceive someone with your words or actions, roll+CHA.
+ WIN: They fall for your trick completely and do what you want.
+ HIT: They fall for it but choose one: suspect something, have backup ready, demand payment first.
+ MISS: They see through your trick or turn the tables on you.
+
+3) Slip the Noose (STEALTH +DEX)
+When you try to get out of a tight spot or sticky situation, roll+DEX.
+ WIN: You escape unscathed and unnoticed.
+ HIT: You escape but choose one: leave something behind, make noise, take Harm 1.
+ MISS: You get caught or trapped worse than before.
+
+4) Lay Out the Scheme (NARRATIVE +WIS)
+When you have time to plan a clever approach to your goal, roll+WIS.
+ WIN: Your scheme works flawlessly and you gain a clear advantage - describe it.
+ HIT: It works but choose one: risky, costly in resources, or time-consuming.
+ MISS: The scheme fails or goes horribly wrong, exposing your intentions.
+
+5) Break It Properly (COMBAT +STR)
+When you damage or destroy something with skill and the right tools, roll+STR.
+ WIN: You do it quietly and thoroughly.
+ HIT: You break it but choose one: spend materials, make noise, take Harm 1 from recoil or debris.
+ MISS: You fail to break it or cause collateral damage to something else important.
+
+6) Grand Invention (CRAFTING - non-rolled)
+When you spend time creating something original rather than just fixing or breaking things, describe your invention and its special property. The GM then assigns it one flaw from this list: loud, fragile, requires constant attention, attracts unwanted notice, works only in specific conditions. Your invention functions as described until the flaw proves decisive.
+

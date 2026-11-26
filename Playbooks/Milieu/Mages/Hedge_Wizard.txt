@@ -1,0 +1,44 @@
+[II] Hedge Wizard | Heart: 2
+Caster: Level I: Primal (Flora), Arcane (Transmutation)
+Signature: Looks(Eccentric) Background(Rural) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly, Esoteric)
+
+The Hedge Wizard is a self-taught spellcaster who weaves magic from folk wisdom, found objects, and whatever scraps of knowledge they can scavenge. They are not bound by formal traditions or expensive components - their power comes from ingenuity, observation of the natural world, and a willingness to experiment with unpredictable results. Their spells work, but rarely exactly as planned; every casting carries the risk of wild magic surging in unexpected directions.
+
+Cantrips: Light a fire with a snap of your fingers. Make a small object vanish into thin air. Cause a plant to grow rapidly for a moment. Produce a puff of coloured smoke. Make an unpleasant smell disappear. Cause a lock to stick or jam.
+
+1) Improvised Spellcasting (Magic +INT)
+When you cast a spell using whatever materials are at hand - herbs, scraps of parchment, found objects - roll+INT.
+ WIN: The spell works as intended.
+ HIT: The spell works, but choose one: it has an unintended side effect affecting you or a nearby ally; it consumes something important to you; it draws unwanted attention from someone who notices magic being done.
+ MISS: Wild magic surges - the GM describes an unpredictable magical effect that affects everyone in the area including you.
+
+2) Read the Signs (Exploration +WIS)
+When you observe natural omens - bird flight, plant growth, weather patterns, animal behaviour - to gain insight into a situation or predict events, roll+WIS.
+ WIN: You gain a Clue about what's really going on and how it will unfold.
+ HIT: You gain the Clue, but it comes wrapped in riddle or metaphor that may be misinterpreted; state your interpretation.
+ MISS: The signs mislead you; you act on false wisdom and create a new problem based on your misunderstanding.
+
+3) Push the Current (Risk +CHA)
+When you pour extra force of will into your magic, attempting to amplify a spell's effect or achieve something beyond your current ability, roll+CHA.
+ WIN: The spell is amplified dramatically - greater range, potency, or duration as the GM describes.
+ HIT: The spell is amplified, but wild magic surges around it. Choose one: you take Harm 1; an ally takes Harm 1; a random magical effect occurs nearby.
+ MISS: Wild magic consumes you momentarily. You take Harm 2 and the GM describes a chaotic magical effect that disrupts everyone including your intended target.
+
+4) Fey Bargain (Social +DEX)
+When you bargain or negotiate with fey creatures, spirits, or other supernatural entities using quick wit and folk customs, roll+DEX.
+ WIN: You strike a fair deal; they honour the terms as stated.
+ HIT: They agree, but take advantage of a literal interpretation - they do exactly what was said in a way you didn't intend. State what they exploit.
+ MISS: The entity twists the bargain entirely. You owe them a favour that will come due at an inconvenient time; state what they'll demand and when.
+
+5) Patchwork Grimoire (Crafting +INT)
+When you encounter a new spell or magical effect, you may attempt to learn it by copying notes, observing the casting, or piecing together fragments of knowledge. Roll+INT.
+ WIN: You add the spell to your repertoire, though it's rough around the edges.
+ HIT: You learn the spell, but it's unstable - the next time you cast it, it automatically has an unintended side effect even on a 10+.
+ MISS: You mislearn the spell entirely; when you try to cast it later, it produces a different effect than intended.
+
+6) Ward and Charm (Magic +WIS)
+When you create a makeshift charm, talisman, or ward from natural materials to protect yourself or an ally against a specific danger, roll+WIS.
+ WIN: The charm provides reliable protection against the stated danger for as long as it's carried.
+ HIT: The charm works, but it's fragile - if the bearer takes any Harm while carrying it, the charm breaks and ceases to function.
+ MISS: The charm backfires; instead of protecting against the danger, it attracts it or makes the bearer more vulnerable to it.
+

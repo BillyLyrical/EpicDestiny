@@ -1,0 +1,44 @@
+[II] Mystic | Heart: 2
+Caster: Level II (Eldritch, Illusion)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Kit(Esoteric)
+
+The mystic stands between the world of the living and the hidden realms beyond. Through seances, rituals, and communion with spirits, they grasp truths that ordinary folk cannot perceive - and occasionally invite forces better left undisturbed. Whether genuine practitioner or skilled charlatan, the mystic deals in omens, prophecies, and the thin places where reality frays. Their art carries perpetual risk: every contact with the otherworld demands a price, and fate itself resists being bent.
+
+Cantrips: Make a candle flame whisper backwards; cause coins to float briefly before dropping; make your shadow move independently for an instant; produce the smell of ozone or old books at will; cause a mirror to show another room momentarily; make written words crawl across paper like insects.
+
+1) Conduct a Seance (Magic +WIS)
+When you conduct a seance to contact the spirits of the dead, roll+WIS.
+ WIN: You establish genuine connection and learn what you seek from beyond the grave.
+ HIT: The spirit speaks but its message is distorted by time or malice - gain 1 Clue that may be misleading.
+ MISS: A hostile entity answers instead; it knows your name and wants something from you.
+
+2) Perform an Occult Ritual (Magic +INT)
+When you perform a ritual to invoke power beyond ordinary spellcasting, roll+INT.
+ WIN: The ritual succeeds exactly as intended, manifesting the desired effect fully.
+ HIT: It works but demands a price - choose: Harm 1 to yourself, or the effect fades soon.
+ MISS: The ritual backfires; an unintended entity or force manifests in your place.
+
+3) Astral Projection (Exploration +DEX)
+When you project your consciousness out of your body into the astral plane, roll+DEX.
+ WIN: You travel safely to where you intend, observing freely without risk.
+ HIT: Your projection is unstable; you arrive but something there notices and follows you back.
+ MISS: You become trapped between worlds; your body lies comatose while you drift lost.
+
+4) The Charlatan's Performance (Performance +CHA)
+When you perform mystical powers or knowledge you do not genuinely possess, roll+CHA.
+ WIN: Everyone is convinced; they trust, admire, and act on what you have shown them.
+ HIT: Most are fooled but one sharp observer suspects the truth - name them.
+ MISS: Your performance collapses into farce; everyone sees through it and mocks you openly.
+
+5) Consult the Hidden Network (Social +INT)
+When you seek aid from secret societies, bound spirits, or otherworldly contacts, roll+INT.
+ WIN: They provide what you need without strings attached.
+ HIT: You get assistance but owe a favour that will be called in at an inconvenient time.
+ MISS: Your contact betrays you to their rivals; word of your needs spreads beyond your control.
+
+6) Defy the Course of Fate (Narrative +CHA)
+When you attempt to alter or overturn destiny itself for someone or something, roll+CHA.
+ WIN: Fate bends to your will; the predicted outcome is replaced by one you choose.
+ HIT: You change fate but it rebounds elsewhere - a different misfortune strikes someone connected.
+ MISS: Fate asserts itself more strongly; the original doom arrives amplified and sooner than expected.
+

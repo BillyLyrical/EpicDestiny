@@ -1,0 +1,35 @@
+[I] StoryLine / Matilda | Heart: 1
+Signature: Looks(Unassuming) Background(Outsider) Drive(Justice) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+You were born too clever for your own good in a world that prefers people simple and obedient. Your parents see only a nuisance; adults dismiss you as a child who reads too much. But you have begun to notice things no one else does - the hidden cruelties, the small kindnesses, the patterns of power that run through every room. And lately, objects move when you stare at them long enough. You are learning that being small and overlooked is not a weakness but a position from which to strike. Your intelligence is your weapon, your books your refuge, and your growing power something you must learn to wield without destroying yourself or those you care about.
+
+1) Read Between the Lines (Exploration +INT)
+When you study a person, situation, or text to find what lies beneath the surface, roll+INT.
+ WIN: You see the truth clearly and gain 1 Clue about their hidden motives or weaknesses.
+ HIT: You learn something important but draw unwanted attention to your scrutiny.
+ MISS: You misread entirely; the subject notices you watching and becomes wary of you.
+
+2) Small Hands, Big Weight (Risk +WIS)
+When you push objects or people with your mind beyond what anyone expects from a child, roll+WIS.
+ WIN: The object moves exactly as you intend, surprising everyone present.
+ HIT: You succeed but feel drained; take Harm 1 or the effect wavers at the last moment.
+ MISS: Your control slips; the object strikes something unintended, causing Harm 1 to a nearby person or thing.
+
+3) Stand Up (Social +CHA)
+When you confront an authority figure who has wronged someone weaker than themselves, roll+CHA.
+ WIN: They back down visibly; others watching take heart and find courage too.
+ HIT: You make your point but they remember; you have made a lasting enemy.
+ MISS: They retaliate immediately against you or the person you defended; Harm 1 to one of you.
+
+4) The Bookworm's Refuge (Recovery)
+When you retreat into a book or quiet place after stress, choose one: gain clarity on one pressing problem and mark it as understood, or recover from Harm 1. Time passes and others notice your absence.
+
+5) Protect the Kind (Thematic)
+When you decide to use your gifts to help someone vulnerable, choose one: spend time and attention on them so they gain confidence but you are unavailable elsewhere; use telekinesis subtly so they are helped without knowing how but you take Harm 1 from the effort; or confront their problem directly for immediate relief but others now know about your powers.
+
+6) The Underdog's Victory (Combat +DEX)
+When you face your greatest challenge head-on using everything you have, roll+DEX.
+ WIN: You achieve decisive victory; the threat is broken and cannot easily return.
+ HIT: You win but at personal cost; take Harm 2 or suffer a lasting consequence of your choice.
+ MISS: Your efforts fail and you must retreat; the enemy gains a clear advantage over you.
+

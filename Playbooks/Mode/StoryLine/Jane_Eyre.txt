@@ -1,0 +1,35 @@
+[I] Jane Eyre | Heart: 1
+Signature: Looks(Unassuming) Background(Rural) Drive(Devotion) Weapon(None) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+A plain, small woman of fierce inner authority who endures hardship without complaint and speaks truth to those far above her station. She craves passionate attachment yet demands absolute moral integrity, withdrawing when compromised and returning only on terms of equality. Her honesty exposes secrets and shatters comfortable illusions; her departure leaves devastation in its wake.
+
+1) The Orphan's Resilience (Risk +CON)
+When you bear suffering or injustice without complaint or breaking down, roll+CON.
+ WIN: You emerge unbroken with a Clue about your situation; one person nearby is moved to stand beside you.
+ HIT: You endure but take Harm 1; choose whether to reveal your pain or keep it hidden, each carrying social cost.
+ MISS: Your composure cracks - you lash out at someone nearby or withdraw completely, losing the trust of those watching.
+
+2) The Thornfield Mystery (Exploration +INT)
+When you investigate a secret that others accept or ignore, roll+INT.
+ WIN: You uncover the hidden truth and gain leverage over whoever concealed it.
+ HIT: You learn part of the truth but expose yourself to suspicion; someone now watches you carefully.
+ MISS: The mystery deepens around you - you have been misled, and your deceiver knows you are searching.
+
+3) The Outcast's Integrity (Social +WIS)
+When you declare a moral principle that will alienate those who benefit from its opposite, roll+WIS.
+ WIN: Your stand is unshakeable; one person joins you in agreement and the truth becomes known to all present.
+ HIT: You hold your ground but are cast out - you must leave or be dismissed.
+ MISS: Your principle wavers under pressure; you compromise and everyone notices, including yourself.
+
+4) The Moorland Refuge (Recovery)
+When you withdraw to solitude after a crisis, choose one: accept help from an unexpected source (gaining support but owing a debt they may call in later), or remain entirely alone (keeping independence but taking Harm 1 from exposure). Either way, gain one Clue about your next step.
+
+5) The Return to Thornfield (Social +CHA)
+When you return to a person or place you abandoned, roll+CHA.
+ WIN: Your return is welcomed; old wounds begin to heal and you reclaim your position with greater authority than before.
+ HIT: You are received but on changed terms - something has been lost, and both parties know it.
+ MISS: The past reasserts itself; you find yourself in the same vulnerable position as when you left, or worse.
+
+6) The Union of Equals (Narrative)
+When you have proven your worth to someone who underestimated you and they acknowledge it, declare a bond of equals. Both parties must accept terms honouring both independence and commitment. If either party later violates these terms, the other may invoke this Move again to dissolve or renegotiate the bond with full knowledge of what was broken.
+

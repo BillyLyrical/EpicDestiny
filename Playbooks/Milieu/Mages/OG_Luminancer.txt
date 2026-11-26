@@ -1,0 +1,50 @@
+[II] OG Luminancer | Heart: 2
+Caster: Level II: Divine (Holy, Restoration, Banishing), Arcane (Evocation)
+Signature: Looks(Striking) Background(Clerical) Drive(Devotion) Weapon(Light) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The OG Luminancer channels the Wind of Hysh, drawing pure radiant energy into the world. Over time their proximity to this light warps them - eyes glow, halos form, whispers of luminous spirits haunt their thoughts. They seek to illuminate truth and banish corruption, yet the more they channel Hysh, the stranger and less human they become. Their magic brings clarity but also blinding glare; protection that flickers at critical moments; purification that attracts new dangers from beyond.
+
+Cantrips:
+- Radiant Beam: Fire a beam of pure light dealing Harm 2 to one target, revealing any illusions within range.
+- Blinding Flash: Unleash a burst that stuns all nearby enemies for a moment as they shield their eyes.
+- Lightwall: Create a wall of light blocking movement and dealing Harm 1 to anyone passing through.
+- Illuminated Path: Create a path of guiding light through darkness or difficult terrain lasting until dawn.
+- Purifying Light: Banish minor corruption or disease, restoring one ally from Harm 1.
+- Luminous Chains: Bind a foe with chains of pure light that restrain them unless they break free with effort.
+
+1) Radiant Insight (Magic +WIS)
+When you meditate on the purity of Light to seek guidance or reveal hidden truth, roll+WIS.
+ WIN: The light reveals a clear, useful truth about your situation. You gain a Clue.
+ HIT: The light reveals a truth, but it is cryptic; you must perform a small ritual or offer something personal before the meaning becomes clear.
+ MISS: The light blinds you momentarily; take Harm 1 and the GM tells you one thing that is definitely not true about your situation.
+
+2) Aegis of Light (Combat +CON)
+When you create a protective barrier of pure light around yourself or an ally, roll+CON.
+ WIN: The barrier blocks all harm for a short time, steady and unbroken.
+ HIT: The barrier blocks harm but flickers; the next attack against it will penetrate unless you take a moment to reinforce it with words or gesture.
+ MISS: The barrier forms but shatters immediately under pressure; whoever it protected takes Harm 2 from the backlash of collapsing light.
+
+3) Blinding Radiance (Combat +CHA)
+When you unleash a burst of blinding light to disorient enemies in an area, roll+CHA.
+ WIN: All enemies in the area are stunned or blinded; they cannot act until the light fades.
+ HIT: The light is effective against enemies, but it also affects your allies - choose one ally who must shield their eyes and lose their next action.
+ MISS: The light is overwhelming to everyone present including you; all nearby creatures take Harm 1 from the glare and are disoriented.
+
+4) Rite of Illumination (Magic +INT)
+When you perform a ritual to banish darkness, corruption, or an unnatural presence, roll+INT.
+ WIN: The darkness is banished; the area fills with pure light and any corrupted creatures within flee or take Harm 2.
+ HIT: The darkness is banished, but the sudden influx of light attracts something dangerous from beyond - the GM introduces a new threat drawn to the radiance.
+ MISS: The ritual backfires; instead of banishing the darkness, you draw it closer and stronger. Take Harm 1 and the corruption spreads slightly.
+
+5) Lightweaver's Touch (Stealth +DEX)
+When you manipulate light to create an illusion or conceal yourself from view, roll+DEX.
+ WIN: The illusion or concealment is flawless; no one can tell what is real and what is not.
+ HIT: It works, but it is fragile - the first person who touches something in the area or looks very closely will notice the flicker of unreality.
+ MISS: The light bends wrong; instead of concealing you, it makes you glow brightly and distinctly visible to everyone nearby.
+
+6) Luminous Step (Risk +INT)
+When you step through beams of light to traverse great distances or reach an otherwise inaccessible place, roll+INT.
+ WIN: You arrive exactly where you intended, unharmed and composed.
+ HIT: You arrive, but the journey leaves a mark - choose one: your skin glows faintly for hours, your hair turns white at the tips, or you hear whispers of light spirits that will not stop.
+ MISS: The light carries you somewhere else entirely; describe where you end up and take Harm 1 from the disorientation.
+

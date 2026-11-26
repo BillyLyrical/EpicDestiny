@@ -1,0 +1,50 @@
+[II] Maledict | Heart: 2
+Caster: Level II: Eldritch (Curse, Pact)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Improvised) Armour(None) Kit(Esoteric)
+
+The Maledict works small, intimate magic with vast ambition. They curse through dolls and fetishes, bind creatures in blood pacts, and harvest the fear of others to fuel their art. Their power creeps like rot - slow, certain, and always exacting a price from caster as well as target. Grand in posture but vulnerable in flesh, they prove that the most terrible magic need not be loud; it only needs time to take root.
+
+Cantrips:
+- Shadow's Grasp: tendrils of darkness snare one target for a few moments
+- Witchlight: conjure sickly flame illuminating only what you choose to reveal
+- Bone Chime: create charm that chimes faintly when danger approaches, heard by you alone
+- Carrion Call: guttural cry draws scavengers who obey simple commands briefly
+- Veil of Misfortune: curse causing target to fumble and suffer minor mishaps for a scene
+- Fetish Ward: small totem repels evil or misfortune; crumbles after one scene
+
+1) Cursed Effigy (Crafting +INT)
+When you fashion a doll, fetish, or effigy representing a specific person or thing, roll+INT.
+ WIN: The connection is perfect and absolute; harm done to the object transfers fully to your target.
+ HIT: It works, but the link is unstable - either it may backlash onto you later, or your target becomes aware of your malice.
+ MISS: The effigy binds to something else entirely, or the magic rebounds, marking you with Harm 1 and a visible sign of the curse's rejection.
+
+2) Whisper of the Void (Stealth +DEX)
+When you call upon the darkness to cloak your presence, roll+DEX.
+ WIN: You become one with the shadows - invisible and silent as long as you remain still.
+ HIT: The darkness conceals you, but it hungers; before night's end you must feed it blood or fear or it will take from you instead.
+ MISS: The void accepts your offering greedily; you suffer Harm 1 from shadow-bite and find yourself momentarily displaced into deeper dark.
+
+3) Blood Pact (Social +CHA)
+When you seal a binding agreement with a creature using your own blood, roll+CHA.
+ WIN: The pact is absolute; the creature must fulfil its terms or suffer dire, escalating consequences beyond mere annoyance.
+ HIT: The pact holds, but the creature's compliance carries a hidden cost or twist that will emerge at an inconvenient moment.
+ MISS: The pact binds you instead of them, or they gain genuine leverage over your future actions - choose which.
+
+4) Wailing Night (Magic +CHA)
+When you unleash a chorus of spectral screams to terrify those around you, roll+CHA.
+ WIN: Your enemies are paralysed with fear; they flee, cower, or drop what they hold in panic.
+ HIT: They are shaken and hesitate, but some may retaliate in desperate, reckless fury.
+ MISS: The wailing draws something far worse to your location - the GM describes it arriving at the scene's end.
+
+5) Fell Bargain (Social +WIS)
+When you offer a cursed gift that grants power or boon with a terrible hidden price, roll+WIS.
+ WIN: They accept; the gift works as promised and the curse takes root unseen, manifesting only when conditions are ripe.
+ HIT: The gift functions but the curse manifests immediately, and they know precisely who is to blame - you.
+ MISS: They reject it outright, or the curse rebounds to mark you instead with a visible affliction that persists until cured.
+
+6) Rot and Ruin (Magic +WIS)
+When you channel decay to wither a creature or object before you, roll+WIS.
+ WIN: The target is consumed by rot; living creatures suffer Harm 3, objects crumble or break apart entirely.
+ HIT: The rot spreads as intended but also affects something nearby you did not mean to touch - describe what else decays.
+ MISS: The decay turns inward momentarily; you suffer Harm 2 as your own flesh withers and renews in painful spasms.
+

@@ -1,0 +1,39 @@
+[I] Fairy / Cottingley Fairy | Heart: 1
+Caster: Level I: Illusion (Glamour)
+Signature: Looks(Striking) Background(Outsider) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Esoteric)
+
+Cottingley Fairies are not the whimsical sprites of children's tales but fragile, melancholic beings born from the intersection of belief and disillusionment. With gossamer wings and Art Deco elegance, they embody the bittersweet longing of a bygone era, their beauty masking a deeper emptiness. They weave illusions of nostalgia to captivate others while themselves fading like old photographs, perpetually caught between preserving wonder and facing the hollow reality beneath.
+
+1) Glamour of the Forgotten (PERFORMANCE +CHA)
+When you weave an illusion of whimsy or nostalgia to captivate others, roll+CHA.
+ WIN: The illusion is achingly beautiful; all who witness it are drawn into bittersweet reverie and grant your request.
+ HIT: It's convincing but cracks of melancholy show through; they're moved but notice something hollow, granting your request with suspicion.
+ MISS: The illusion shatters, revealing the hollow artifice beneath; those present feel cheated and one turns on you or exposes your deception to others nearby.
+
+2) Fragile Wings of Belief (RISK +DEX)
+When you take flight to escape scrutiny or danger, roll+DEX.
+ WIN: You soar gracefully away, leaving onlookers questioning what they saw; no pursuit follows.
+ HIT: You escape but your wings fray visibly; you're grounded until someone mends them and all who saw know how fragile you are.
+ MISS: You plummet, your fragility exposed to all; take Harm 2 and those present see you as broken rather than magical.
+
+3) Whispers of the Parlor (EXPLORATION +WIS)
+When you listen to the secrets of a place steeped in memory, roll+WIS.
+ WIN: The walls and objects reveal hidden truths or forgotten sorrows; gain 2 Clues about what happened here.
+ HIT: They speak but their words are tinged with regret or demand a price; gain 1 Clue but must leave an offering or accept a burden.
+ MISS: The past overwhelms you, leaving you haunted; take Harm 1 and for the rest of the scene you hear whispers that distract you from present dangers.
+
+4) Trick of the Silvered Glass (MAGIC +INT)
+When you use mirrors or reflections to deceive or mislead, roll+INT.
+ WIN: The reflection becomes a perfect illusion, trapping or distracting your target as you wish.
+ HIT: It works but the reflection reveals something unsettling about you; your target is distracted but notices your true form briefly.
+ MISS: The glass shatters and the shards turn against you; take Harm 1 from cuts and your deception is obvious to all present.
+
+5) Clockwork Heart (CRAFTING +CON)
+When you mend something broken or breathe life into the lifeless, roll+CON.
+ WIN: It works flawlessly, restored as if new; it functions perfectly for as long as needed.
+ HIT: It functions but only temporarily before breaking again; it lasts until the end of the scene or until subjected to stress.
+ MISS: The act drains you, leaving you hollow; take Harm 1 and the object not only remains broken but seems to decay further, as if your attempt hastened its decline.
+
+6) Fading Photograph (NARRATIVE)
+You can step into any photograph or memory to hide or escape. When you do, gain 1 Clue from what you see in the image, but the photograph fades slightly each time. If it's already damaged or faded, you may become trapped within it until someone else enters after you.
+

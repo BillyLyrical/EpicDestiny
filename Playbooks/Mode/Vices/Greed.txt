@@ -1,0 +1,38 @@
+[I] Vices / Greed | Heart: 2
+Signature: Looks(Unassuming, Eccentric) Background(Trade, Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A character of Greed treats every person, ruin, crisis, and bargain as a ledger waiting to be balanced in their favour, turning street-level scavenging or sharp dealing into grand schemes to corner markets, hoard relics, and extract value from collapse. Their sharp eye for hidden worth and leverage brings swift windfalls, yet an insatiable hunger breeds paranoia, burns allies, and turns every windfall into a trap when they refuse to let go.
+
+1) Snatch and Cut (Combat +DEX)
+When you fight dirty in close quarters to seize a key position, weapon, or prize from a foe, roll+DEX.
+ WIN: You take the prize or position cleanly and strike for Harm 2.
+ HIT: You secure the prize or position, but take Harm 1 as you leave your guard open.
+ MISS: Your grab fails and leaves you exposed; take Harm 2 and lose ground in the fight.
+
+2) Price of Desire (Social +CHA)
+When you bargain, bribe, or press a claim by targeting what someone covets most, roll+CHA.
+ WIN: They accept your terms or hand over what you demand to keep their prize safe.
+ HIT: They strike a deal, but demand a steep future favour or a Clue about your own weakness.
+ MISS: They turn on you or walk away loudly; suffer Harm 1 as your reputation takes a hit.
+
+3) Appraise the Ruin (Exploration +INT)
+When you inspect a room, corpse, market, or wreckage for hidden value, secret stashes, or manufactured scarcity, roll+INT.
+ WIN: You gain 2 Clues and spot a concealed prize or profitable angle others miss.
+ HIT: You gain 1 Clue, but tip off rivals or scavengers that something valuable lies nearby.
+ MISS: You trigger a trap, collapse, or ambush while digging; take Harm 1 and lose the lead.
+
+4. Overloaded Haul (Risk +STR)
+When you try to carry off more loot, leverage, or hostages than is safe while danger closes in, roll+STR.
+ WIN: You haul the lot clear and hold firm position without dropping a thing.
+ HIT: You keep the prize, but must shed gear, lose mobility, or take Harm 1 under the weight.
+ MISS: The burden drags you down; take Harm 2 and drop what you tried to hoard.
+
+5. Cornering the Market (Narrative)
+When you buy up scarce goods, debts, or favours in a settlement or faction, declare how prices or loyalties bend to your grip; bargains there now run through you, though rivals soon scheme to break your monopoly.
+
+6. Clutched to the Bone (Recovery +CON)
+When you endure gruelling pain, exhaustion, or ruin while clinging to a prized possession or promise of payout, roll+CON.
+ WIN: You push through the ordeal and reduce incoming Harm by 1 without letting go.
+ HIT: You stay standing, but take Harm 1 as the strain batters you and frays your temper.
+ MISS: Your grip gives out or your body fails; take Harm 2 and lose hold of your prize.
+

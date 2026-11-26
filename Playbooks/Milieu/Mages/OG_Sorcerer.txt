@@ -1,0 +1,47 @@
+[II] OG Sorcerer | Heart: 2
+Caster: Level III (Domain: Arcane)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(None) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The OG Sorcerer channels raw, innate magical power that flows through them like a restless current. Unlike wizards who study and prepare, sorcerers improvise their magic on the fly, drawing from an internal wellspring of arcane energy that is as unpredictable as it is potent. Their spells often carry wild, chaotic elements - surging beyond intention or backfiring in creative ways. The more they push their power, the less stable it becomes, but at its peak a sorcerer can reshape reality itself through sheer force of will and magical talent.
+
+Cantrips:
+- Arcane Bolt: Fire a bolt of magical energy at a target, dealing Harm 1.
+- Mage Hand: Manipulate objects at a distance with invisible telekinetic force.
+- Light: Create a steady glow from your fingertip or an object you touch.
+- Minor Illusion: Create a fleeting sensory trick lasting only seconds.
+- Prestidigitation: Perform small magical tricks like cleaning, warming, or flavouring.
+- Shield Ward: Instantly conjure a brief protective barrier that absorbs one hit of Harm 1.
+
+1) Arcane Surge (COMBAT +INT)
+When you unleash a burst of raw magical energy at a target or area, roll+INT.
+ WIN: The surge strikes exactly as intended, dealing Harm 3 to your target.
+ HIT: The surge works but is unstable; pick one: it deals Harm 2 instead, affects an unintended nearby target, or leaves you with Harm 1 backlash.
+ MISS: Wild magic erupts - describe a specific chaotic effect that impacts you and at least one other creature present in the area.
+
+2) Spellshape Savant (MAGIC +WIS)
+When you improvise a spell on the fly to solve an immediate problem, roll+WIS.
+ WIN: The spell works exactly as you envision it, achieving your intended result.
+ HIT: The spell works but with a complication; pick one: it is less effective, has a temporary side effect on you, or attracts unwanted attention.
+ MISS: Your improvised magic backfires - describe how the spell goes wrong in a way that creates a new immediate problem for you to deal with.
+
+3) Chaotic Empowerment (SOCIAL +CHA)
+When you channel chaotic magic to empower yourself or an ally before a challenge, roll+CHA.
+ WIN: The empowerment is strong and stable; the empowered character gains a clear advantage in their next action against their opponent.
+ HIT: The empowerment works but unpredictably; pick one: it fades after one use, comes with a strange physical side effect, or draws attention from a nearby foe.
+ MISS: The chaotic energy overwhelms you - you take Harm 1 and the empowered character must act on impulse for their next action without thinking.
+
+4) Arcane Bargain (THEMATIC)
+When you make a deal with a magical entity for power or knowledge, state what you want and what you are willing to give up. The entity accepts if the trade is fair by its own alien logic; otherwise it proposes different terms. You may accept, counter, or walk away empty-handed.
+
+5) Eldritch Intuition (EXPLORATION +WIS)
+When you rely on your innate magical senses to detect danger or hidden magic in an area, roll+WIS.
+ WIN: You gain clear insight into the magical forces at play and earn a Clue about their source or purpose.
+ HIT: You sense magic nearby but details are unclear; pick one: its presence without type, its location without strength, or its nature without position.
+ MISS: Your intuition misleads you - you become convinced of a specific magical threat that is not actually there, wasting time on a phantom danger.
+
+6) Spellstorm (RISK +INT)
+When you unleash multiple spells at once in a chaotic burst of combined magic, roll+INT.
+ WIN: The spells fire off powerfully and under your control; describe the impressive combined magical effect on your surroundings.
+ HIT: The spells go off but wildly; pick one: they affect friend and foe alike, you lose control of one target, or the magic leaves you drained with Harm 1.
+ MISS: The spellstorm collapses inward - you take Harm 2 and describe how the magical backlash disrupts your immediate surroundings in a damaging way.
+

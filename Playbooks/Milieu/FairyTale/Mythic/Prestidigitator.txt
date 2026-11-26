@@ -1,0 +1,54 @@
+[I] FairyTale / Prestidigitator | Heart: 2
+Caster: Level I: Illusion (Glamour)
+Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Prestidigitator is a master of minor magic wielded with major flair. Their power lies not in raw force but in clever application - sleight of hand, misdirection, and illusions that exploit the gap between appearance and reality. They carry themselves as grand magicians while performing parlor tricks, convinced their small-scale art conceals vast potential. Their greatest weakness is taking themselves too seriously; their greatest strength is making others take their deceptions seriously.
+
+Cantrips:
+- Create or extinguish a small flame
+- Make objects appear dirty or clean
+- Produce harmless sounds from your hands
+- Chill, warm, or flavor food and drink
+- Create simple illusions of light and color
+- Make minor objects float briefly
+
+1) Misdirection (Social +CHA)
+When you create a distraction to shift attention away from what truly matters, roll+CHA.
+ WIN: Everyone's focus snaps to your display; the real action passes unnoticed. Gain 1 Clue about their reaction.
+ HIT: They notice the distraction but remain suspicious of something else. Choose: they're distracted for only a moment, or they spot one detail you wanted hidden.
+ MISS: Your attempt backfires - they ignore your display entirely and focus on exactly what you meant to conceal.
+
+2) Sleight of Hand (Stealth +DEX)
+When you manipulate objects with dexterity and subtle magic, roll+DEX. Choose 1:
+- Pick a pocket or palm an object without detection
+- Swap two items while someone watches
+- Make a small object appear from nowhere
+- Conceal something in plain sight
+- Manipulate a lock or mechanism with magical assistance
+On a WIN you succeed cleanly. On a HIT you succeed but leave one trace: a smudge, a sound, or their lingering suspicion. On a MISS they catch you at it and know exactly what you did.
+
+3) Illusory Glamour (Magic +INT)
+When you weave an illusion to deceive the senses, roll+INT.
+ WIN: Your illusion is convincing; those who perceive it accept it as real until proven otherwise. It lasts as long as needed for your purpose.
+ HIT: The illusion works but has one flaw - a flicker, wrong detail, or logical inconsistency that sharp-eyed observers might notice.
+ MISS: The illusion collapses or manifests incorrectly, revealing itself as fake and drawing attention to you as its source.
+
+4) The Grand Reveal (Performance)
+When you put on your best show for an audience, choose how to dazzle them:
+- Impress with wonder and delight (they're charmed by you)
+- Intimidate with apparent power (they underestimate your actual strength)
+- Confuse with complexity (they can't tell what's real in the display)
+Your performance must be witnessed to work. If no one watches, it achieves nothing.
+
+5) Escape Artist (Risk +DEX)
+When you use magic and agility to slip free from restraints or a tight spot, roll+DEX.
+ WIN: You vanish from their grasp entirely, leaving them grasping at empty air.
+ HIT: You escape but leave something behind - an item, a clue, or your dignity as they watch you scramble away.
+ MISS: You fail to escape and make the situation worse; your captors now take greater precautions against you.
+
+6) Trickster's Gambit (Thematic +INT)
+When you set up a magical trap, prank, or elaborate scheme designed to fool someone, roll+INT.
+ WIN: Your trap springs perfectly; they fall for it completely and suffer the consequence you intended.
+ HIT: They take the bait but something goes slightly wrong - perhaps the trap affects you too, or they escape with minor harm.
+ MISS: Your scheme backfires spectacularly; they see through it and turn your own trick against you.
+

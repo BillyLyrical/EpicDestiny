@@ -1,0 +1,35 @@
+[I] Hafling / Halfling | Heart: 1
+Signature: Looks(Unassuming) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+Small, overlooked, and underestimated by the Big Folk, halflings survive through cunning, charm, good food, and a streak of luck that can swing either way. They slip where others cannot, befriend those who should distrust them, and find value in curiosities no one else notices. Their adventures are punctuated by meals, mischief, and the quiet confidence of folk who know they will outlast anyone bigger than themselves.
+
+1) Sneak Past (Stealth +DEX)
+When you use your small size to slip by unnoticed or hide from someone bigger than you, roll+DEX.
+ WIN: You are invisible and silent; no one notices you at all.
+ HIT: Most people miss you, but pick one: someone spots you briefly, someone follows you, or you leave a trace behind.
+ MISS: You are caught or cornered by whoever was watching.
+
+2) Win Them Over (Social +CHA)
+When you charm or befriend someone with halfling warmth and good humour, roll+CHA.
+ WIN: They like you and will do anything reasonable to help you.
+ HIT: They like you, but pick one: they ask for something in return, they need proof of your word, or they have a hidden agenda.
+ MISS: They dislike you or take advantage of your trust.
+
+3) Poke Around (Exploration +INT)
+When you investigate or explore something new that catches your curiosity, roll+INT.
+ WIN: You discover something useful and valuable to the party.
+ HIT: You find something useful, but pick one: it is dangerous, it is guarded, or it carries a curse.
+ MISS: You discover nothing of value or something terrible stirs.
+
+4) Push Your Luck (Thematic)
+Once per scene, when facing certain failure or taking a bold risk, declare you push your luck. You succeed at the immediate task. The GM chooses one bad consequence that strikes later in the session. For the rest of this scene, anyone not already hostile treats you as a friend until proven otherwise.
+
+5) Home Cooking (Crafting +CON)
+When you cook a meal for yourself or others at camp, roll+CON.
+ WIN: Everyone who eats heals Harm 2; they are energised and can act first in what comes next.
+ HIT: Everyone who eats heals Harm 1 but suffers a minor side effect the GM chooses (indigestion, drowsiness, etc.).
+ MISS: The food is spoiled; everyone who eats takes Harm 1 and suffers a major side effect the GM chooses.
+
+6) Overlooked (Social)
+When outnumbered or facing foes bigger than yourself, they underestimate you. You may hide from, escape from, or sneak past them without rolling; describe how your small size and their disregard let you slip away unnoticed. If the GM decides the situation is dire enough that even this should fail, roll+DEX: on a 7+, you still get away but leave something behind or alert them to your presence.
+

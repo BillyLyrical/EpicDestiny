@@ -1,0 +1,41 @@
+[I] Persona / Whore | Heart: 3
+Signature: Looks(Striking) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+You've sold yourself so many times you've forgotten what you're really worth. Cynical, street-smart, and jaded, you navigate the world with a sharp mind and a guarded heart. You know everyone has a price, including you, and you're not afraid to name it or pay it. Beneath your hardened exterior lies a complex individual shaped by experience, always surviving, always bargaining, always watching for the next betrayal.
+
+1) Sell Yourself (Social +CHA)
+When you use your charm, wit, or body to manipulate someone in a social situation, roll+CHA.
+ WIN: They are captivated; they do what you ask or reveal what you want to know. You gain a Clue about their deepest desire or fear.
+ HIT: They are intrigued but suspicious. Choose: they demand something personal and intimate in return, or they see through your act and react with cold hostility.
+ MISS: Your manipulation backfires. You attract the attention of someone dangerous who wants more than you bargained for; they pursue you relentlessly.
+
+2) Cynic's Eye (Thematic +WIS)
+When you use your understanding of human nature to predict someone's actions or see through their pretensions, roll+WIS.
+ WIN: You anticipate their move and know exactly how to counter it. Gain a Clue about their true motive.
+ HIT: You predict their move, but choose: you assume the worst of them and miss a chance for genuine alliance, or revealing your insight exposes your own cynical intentions.
+ MISS: Your insight fails; they surprise you with an act of unexpected kindness or bravery that throws off all your calculations.
+
+3) Price of Everything (Risk +INT)
+When you negotiate a deal, exchange, or bargain under pressure, roll+INT.
+ WIN: You get what you want, and the other party feels satisfied; no hard feelings.
+ HIT: You get what you want, but choose: they demand a costly future favour, or they feel cheated and hold a grudge for later.
+ MISS: The deal falls apart. You are left empty-handed, and the other party takes something of sentimental value from you as compensation.
+
+4) Cut Your Losses (Risk +DEX)
+When you rely on your instincts to escape a dangerous situation or flee from trouble, roll+DEX.
+ WIN: You escape unscathed, leaving your pursuers behind.
+ HIT: You escape, but choose: you leave something valuable behind, or you draw attention to yourself in the process.
+ MISS: Your escape fails; the danger catches up with you and inflicts Harm 2 on you.
+
+5) Hardened Heart (Recovery +CON)
+When you push through physical or emotional pain to achieve your goal or keep functioning, roll+CON.
+ WIN: You endure fully; the pain does not slow you down, and you gain momentum in your task.
+ HIT: You endure, but choose: you suffer Harm 1 from the strain, or you alienate an ally with your grim intensity.
+ MISS: The pain overwhelms you; your emotional withdrawal makes you physically vulnerable, inflicting Harm 2 on you.
+
+6) Sell a Lie (Thematic +INT)
+When you fabricate a story, alibi, or identity to cover your tracks or deceive a group, roll+INT.
+ WIN: They believe it completely; the deception holds up under scrutiny. You gain a Clue about how easily people are fooled.
+ HIT: They believe it for now, but choose: someone keeps a wary eye on you, or the lie requires further maintenance that will be difficult.
+ MISS: The lie unravels quickly; they discover the truth and react with betrayal or anger, turning on you immediately.
+

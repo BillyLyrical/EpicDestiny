@@ -1,0 +1,50 @@
+[Tier II] Taoist | Heart: 3
+Caster: Level I: Primal (Flora, Fauna)
+Signature: Looks(Unassuming) Background(Clerical) Drive(Duty) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Taoist walks the path of harmony between opposing forces. Trained in martial arts and spiritual discipline, they channel inner energy (Qi) to move with fluid grace in combat while maintaining calm awareness of the world around them. They seek balance not through force but through understanding the natural flow of things - when to strike, when to yield, when to accept what cannot be changed. Their power grows from stillness and acceptance rather than ambition or rage.
+
+Cantrips:
+- Calm a frightened animal or child with a gesture
+- Sense the direction of water sources within sight
+- Make a small plant grow briefly for medicinal use
+- Still your breathing to appear dead for moments
+- Feel vibrations through solid ground beneath you
+- Purify a cup of tainted water by holding it
+
+1) Flow Like Water (COMBAT +DEX)
+When you dodge, weave, or reposition yourself in combat without forcing the movement, roll+DEX.
+ WIN: You evade all attacks and land where you choose, gaining a clear opening against one foe.
+ HIT: You avoid harm but must choose: land in a cramped spot, leave an ally exposed, or drop something you carry.
+ MISS: You stumble into danger; take Harm 1 and your attacker gains the advantage.
+
+2) Qi Strike (COMBAT +STR)
+When you channel your inner energy into a single devastating blow, roll+STR.
+ WIN: Deal Harm 3 and choose one: daze the target for a moment, send them stumbling back, or feel renewed yourself.
+ HIT: Deal Harm 2 but the exertion leaves you winded; take Harm 1 to yourself.
+ MISS: Your Qi falters mid-strike; deal no harm and your attacker strikes back at you.
+
+3) Empty Mind, Full Awareness (EXPLORATION +INT)
+When you quiet your thoughts to perceive hidden dangers or truths in your surroundings, roll+INT.
+ WIN: You gain clear insight into the situation - detect traps, sense lies, or foresee an enemy's next move.
+ HIT: You gain partial insight but become distracted; take Harm 1 from a surprise source while focused inward.
+ MISS: You misinterpret what you perceive and make a dangerous mistake based on false clarity.
+
+4) Harmony with Nature (MAGIC +WIS)
+When you call upon the elements or spirits of nature for aid in a moment of need, roll+WIS.
+ WIN: The natural world answers your request - wind carries you, roots trip foes, animals guide you.
+ HIT: Nature helps but demands something in return; choose to lose an item, attract unwanted attention, or suffer Harm 1.
+ MISS: The forces you summoned turn against you or demand a heavy price beyond your ability to pay.
+
+5) Wu Wei: Effortless Action (SOCIAL +CHA)
+When you act without forcing or striving, allowing events to unfold naturally toward your goal, roll+CHA.
+ WIN: Your actions align perfectly with the flow of events; you achieve your aim without conflict or resistance.
+ HIT: You succeed but must choose: draw unwanted attention, sacrifice something important, or accept a delayed outcome.
+ MISS: Your inaction leads to chaos; someone else seizes control and things go badly for you.
+
+6) Eternal Cycle (THEMATIC +CON)
+When you accept death, loss, or failure as part of the natural cycle rather than fighting it, roll+CON.
+ WIN: You find peace and gain a profound boon - a vision, spiritual ally's aid, or surge of Qi that heals Harm 2.
+ HIT: You find peace but lose something important; choose to forget a memory, abandon a possession, or become detached from others.
+ MISS: Your resistance to the cycle causes imbalance; take Harm 2 and create a new problem for yourself or allies.
+

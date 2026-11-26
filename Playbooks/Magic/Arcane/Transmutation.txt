@@ -1,0 +1,86 @@
+# The Transmutation Grimoire
+
+A grimoire of practical transmutation magic focused on altering the physical properties of matter. Its spells manipulate hardness, density, and substance to reshape objects, fortify allies, and weaken foes through direct material transformation rather than elemental force or illusion.
+
+[Cantrips]
+- Turn a coin into a small stone, then back again.
+- Make a dropped glass vial land softly on the floor.
+- Briefly soften a wooden door handle to grip it better.
+- Cause a rusted lock to crumble at your touch.
+- Make a heavy sack feel light for a moment.
+- Turn a handful of dirt into smooth pebbles.
+
+[Spells]
+
+1) Soften Shape (I, Transmutation/Crafting, INT)
+When you touch a non-magical object in a room to alter its physical hardness or texture:
+ WIN: The material turns soft as clay or rigid as steel at your command, allowing easy reshaping or breaking.
+ HIT: The material alters, but choose 1: it reverts back in moments, the process emits a sharp heat that burns your hands, or it leaves structural flaws.
+ MISS: The material turns hyper-brittle, shattering instantly in your hands. Mark XP.
+
+2) Buoyant Step (I, Transmutation/Exploration, DEX)
+When you decrease your body's density to glide through the air or land safely in a room:
+ WIN: You fall slowly as a feather or leap across massive gaps effortlessly.
+ HIT: You float gently, but choose 1: updrafts blow you off course, landing takes several extra moments, or you drop a carried item.
+ MISS: Your density spikes unexpectedly, causing you to drop like lead. Mark XP.
+
+3) Brittle Edge (I, Transmutation/Combat, STR)
+When you strike a foe's weapon or armour to alter its physical density in a skirmish:
+ WIN: Their equipment becomes fragile as glass, shattering upon the next strike.
+ HIT: The equipment weakens, but choose 1: your own weapon takes wear, the change is only partial, or the recoil knocks you off balance.
+ MISS: The density alteration backfires, reinforcing the enemy's gear instead. Mark XP.
+
+4) Pliant Form (I, Transmutation/Stealth, DEX)
+When you temporarily alter your body's physical state to slip through tight spaces or bonds:
+ WIN: You squeeze through impossibly narrow gaps or slip ropes and shackles cleanly.
+ HIT: You pass through, but choose 1: the process leaves your limbs numb and sluggish, you leave behind gear that cannot transform, or it takes painful exertion.
+ MISS: Your body hardens midway through, trapping you tightly in the barrier. Mark XP.
+
+5) Transmute Matter (I, Transmutation/Crafting, INT)
+When you touch an inanimate object to convert its substance into another material:
+ WIN: The object transforms completely - wood becomes iron, stone becomes glass, leather becomes silk.
+ HIT: The conversion succeeds, but choose 1: the result is crude and unfinished, it reverts after a short time, or toxic fumes are released during the change.
+ MISS: The transmutation destabilises, causing the object to explode into jagged fragments. Mark XP.
+
+6) Mass Levitation (I, Transmutation/Exploration, INT)
+When you alter gravitational pull on a small object or your own body in a room:
+ WIN: The target floats weightlessly under your precise control.
+ HIT: It levitates, but choose 1: steering is clumsy and slow, strong air currents push it around, or maintaining focus strains your muscles.
+ MISS: The gravity shift snaps violently, smashing the target down onto the ground. Mark XP.
+
+7) Petro-Flesh Shift (II, Transmutation/Combat, STR)
+When you force the flesh of a foe in a skirmish zone to harden into solid stone or bronze:
+ WIN: Their limbs turn to rigid stone, immobilising them completely.
+ HIT: The petrification takes hold, but choose 1: only a single limb is encased, they retain full strength to break free with effort, or your own skin hardens painfully.
+ MISS: The shift reflects onto you, encasing your own legs in heavy stone. Mark XP.
+
+8) Structural Liquefaction (II, Transmutation/Narrative, STR)
+When you alter the density of a door, gate, or wall segment during a skirmish:
+ WIN: Stone and iron turn to running sludge, causing the barrier to collapse in seconds.
+ HIT: The structure collapses, but choose 1: the mud wave engulfs nearby friendly positions, the collapse creates a blinding dusty cloud, or the process leaves you physically drained.
+ MISS: The density shift recoils into the ground beneath you, turning your own footing into a sinking quagmire. Mark XP.
+
+9) Gravitational Inversion (II, Transmutation/Combat, DEX)
+When you reverse gravity on a cluster of foes in the skirmish zone:
+ WIN: Hostile troops and debris fall upward into the sky, shattering their formation.
+ HIT: Gravity flips for them, but choose 1: your own forces are also caught in the upward pull, loose supplies float away, or returning gravity causes chaotic crash landings.
+ MISS: The gravitational warp collapses inward, crushing everyone nearby under hyper-density. Mark XP.
+
+10) Titan-Iron Skin (II, Transmutation/Recovery, STR)
+When you transmute an ally's skin and muscle into living adamantine during combat:
+ WIN: They become immune to mundane weapons, fire, and falling damage while retaining full mobility.
+ HIT: Their skin hardens, but choose 1: their movement speed is halved by the immense weight, they cannot swim or cross bridges safely, or the transformation wears off abruptly.
+ MISS: The skin hardens too deeply, calcifying their organs and turning them into a lifeless statue. Mark XP.
+
+11) Transmutation of the Realm (III, Transmutation/Narrative, INT)
+When you rewrite the physical substance of your stronghold's foundations and resources:
+ WIN: Barren rock turns to fertile soil, rivers become liquid fuel, or common stone veins transmute into precious metals across your domain.
+ HIT: The realm transmutes, but choose 1: economic collapse occurs due to hyper-inflation of precious materials, environmental anomalies poison local wildlife, or maintaining the state requires daily focus.
+ MISS: The transmutation decays into toxic sludge, blighting your farmlands and waters. Mark XP.
+
+12) Universal Transmutation (III, Transmutation/Thematic, INT)
+When you fundamentally alter the atomic state of matter across your domain:
+ WIN: You dictate the physical nature of all matter within your territory - turning iron to glass, water to air, or stone to living flesh as you command.
+ HIT: Reality transmutes throughout your domain, but choose 1: physical chemistry breaks down, rendering technology and biology unstable; your own form dissolves into raw elements; or cosmic entities arrive to fix the tear.
+ MISS: The transmutation cascades out of control, unmaking the bonds of matter and dissolving your domain into a sea of liquid mud. Mark XP.
+

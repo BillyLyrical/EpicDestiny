@@ -1,0 +1,41 @@
+[I] Dwarf / Dwarf | Heart: 3
+Signature: Looks(Imposing) Background(Rural) Drive(Duty) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Crafting)
+
+A dwarf is stout, stubborn, and skilled with tools, shaped by life underground among stone and forge-fire. They endure pain that would fell others, stand firm against pressure, and speak their minds in blunt, gruff fashion that earns respect or resentment depending on who is listening. Their hands create lasting works of craft, and their eyes read the truth in stone itself.
+
+1) Stout (Risk +CON)
+When you endure harm or pain that would break others, roll+CON.
+ WIN: You shrug it off completely and continue as if nothing happened.
+ HIT: You shrug it off but choose one: lose stamina for the rest of the scene, anger someone nearby who sees your suffering, or face a hard choice about whether to keep going.
+ MISS: The harm breaks through; take Harm 2 and deal with its consequences before doing anything else.
+
+2) Shaper (Crafting +INT)
+Choose your field of expertise when taking this class: stonecraft, blacksmithing, gems and jewellery, brewing, or engineering. When crafting or repairing within your field using proper tools and materials, roll+INT.
+ WIN: You create fine quality work that anyone examining will recognise as masterful; describe a special feature that marks it as dwarf-made.
+ HIT: You complete it but choose one: it takes longer than expected, costs more than budgeted, or has a flaw or quirk.
+ MISS: You fail to make it or ruin the materials in the attempt.
+
+3) Unbreakable (Risk +CON)
+When you brace yourself on solid ground to hold your position against force or advance, roll+CON.
+ WIN: You stand firm and halt any advance through or around you; foes must find another way.
+ HIT: You stand firm but choose one: you must go alone in holding the line, leave yourself open to danger from behind, or damage something important nearby in your bracing.
+ MISS: The pressure overcomes your stance; you are forced back or knocked down and take Harm 1.
+
+4) Gruff (Social +CHA)
+When you use your blunt, gruff dwarven manner to intimidate someone or get what you want from them, roll+CHA.
+ WIN: They respect your directness and do as you ask without further argument.
+ HIT: They comply but choose one: resent you privately, mock your beard behind your back, or plot against you later when you are not watching.
+ MISS: They are offended or defiant; your manner backfires and they refuse outright or turn hostile.
+
+5) Stone Sense (Exploration +WIS)
+When you examine stone structures, terrain, or underground features to understand them, roll+WIS.
+ WIN: You learn three useful facts about it; the GM tells you what they are.
+ HIT: You learn one useful fact about its construction, age, purpose, or weaknesses.
+ MISS: You misread the stone and get into trouble; the GM describes how your error puts you at risk.
+
+6) Sworn Enemy (Combat +STR)
+When taking this class, choose creatures against whom you have sworn deathly vengeance - orcs, elves, giants, dragons, fiends, oathbreakers, or deep things - and explain why. When you attack such a creature in combat, roll+STR.
+ WIN: You deal Harm 2 and scar or diminish them in some lasting way; describe how the wound marks them forever.
+ HIT: You deal Harm 1 but mark them as your personal enemy; they now recognise you specifically and will remember this encounter.
+ MISS: They strike back first; take Harm 1 and they gain the advantage over you in the fight.
+

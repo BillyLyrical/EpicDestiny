@@ -1,0 +1,53 @@
+[II] OG Hindi Mystic | Heart: 2
+Caster: Level II: Divine (Blessing, Restoration)
+Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The OG Hindi Mystic pursues enlightenment through ancient practices of meditation, mantra, and ritual, seeking to impose spiritual order on a chaotic world. They move with deliberate slowness, interpret omens in everything from bird flight to spilled tea leaves, and speak in riddles that often baffle even themselves. Their grand cosmic visions frequently collide with petty physical needs - hunger, cold, the urgency of combat - creating moments of both profound insight and comic embarrassment. Yet when properly focused, their connection to the eternal can heal wounds, banish spirits, and reveal truths hidden from ordinary perception.
+
+Cantrips:
+- Calm one agitated person with a whispered mantra.
+- Produce a small flame in your palm that does not burn you.
+- Sense the presence of spirits within sight.
+- Create a brief flash of light to distract or blind.
+- Heal Harm 1 with focused energy and gathered herbs.
+- Speak briefly in a voice carrying unnatural authority.
+
+1) Sit in Meditation (Exploration +WIS)
+When you sit in meditation to seek guidance or understand a situation, roll+WIS.
+ WIN: You receive clear insight into what must be done; gain 2 Clues.
+ HIT: The vision is cryptic but real; gain 1 Clue and the GM reveals an unsettling detail about your path.
+ MISS: Hours pass in trance while danger approaches; you emerge with no insight, and everyone nearby is unnerved by your vacant stare.
+
+2) Perform a Sacred Rite (Magic +CHA)
+When you perform a ritual through sacred words and gestures, roll+CHA. On a 10+, choose two; on a 7-9, choose one:
+ - Heal someone of Harm 3; they bear a permanent visible mark.
+ - Banish one spirit for this scene; it returns stronger when you leave.
+ - Create a barrier blocking entry to all who approach.
+ - Reveal every illusion nearby as shimmering falsehoods.
+ - Bind a creature's movement until it speaks its true name.
+On a miss, the ritual backfires: your voice fails for the rest of the scene, or you attract unwanted spiritual attention.
+
+3) Read the Threads of Karma (Thematic +INT)
+When you study a person or situation to understand their karmic weight, choose one:
+ - Learn what they most fear losing; gain 1 Clue about their weakness.
+ - See what debt they owe that will come due soon; the GM reveals an approaching consequence for them.
+ - Understand how your current path ripples forward; foresee one likely outcome of your present course.
+
+4) Chant a Mantra of Endurance (Recovery +CON)
+When you chant a protective mantra to withstand harm or hardship, roll+CON.
+ WIN: You take no Harm from the next attack or danger this scene.
+ HIT: You reduce the Harm by 2, but your voice cracks and everyone within earshot hears your effort.
+ MISS: The mantra rebounds on you; you take Harm 1 and are momentarily deafened to all sound except a high ringing tone.
+
+5) Commune with the Eternal (Magic +WIS)
+When you attempt to contact a divine presence or ancestral spirit for aid, roll+WIS.
+ WIN: They answer clearly and grant one boon of your choice this scene - healing, protection, knowledge, or strength.
+ HIT: They answer but in riddles; gain 1 Clue that requires interpretation before it becomes useful.
+ MISS: Something else answers - not what you called. The GM describes its nature and what it wants from you; it will not leave until satisfied.
+
+6) Invoke Sacred Flame (Combat +INT)
+When you invoke sacred flame to cleanse or destroy corruption, roll+INT.
+ WIN: Deal Harm 3 to the target; if undead or spirit, deal Harm 4 instead.
+ HIT: Deal Harm 2; the flames also singe nearby allies for Harm 1 each.
+ MISS: The fire takes on a life of its own; deal Harm 1 to everyone including yourself as it burns what it will.
+

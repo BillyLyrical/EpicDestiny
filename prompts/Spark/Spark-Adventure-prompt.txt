@@ -1,0 +1,67 @@
+
+================================
+PROPOSE
+
+$WORLD = [Insert setting, era/tech level, and tone].
+
+Propose 10 distinct RPG adventure concepts grounded in $WORLD.
+Each proposal should have:
+- A short title
+- A 1-2 sentence hook describing the core situation, friction, and player choices
+- The primary mode of play (e.g. investigation, infiltration, wilderness travel, defence, social intrigue, pursuit)
+
+Avoid repetitive variations of the same premise or generic dungeon-bashing. Keep it crisp and playable.
+
+
+================================
+CREATE
+
+$WORLD = <INSERT WORLD>
+
+ADVENTURE_CONCEPT = <INSERT ADVENTURE>.
+
+ADVENTURE6 = A six-stage RPG mission engine based on ADVENTURE_CONCEPT (36 premises total).
+Generate 6 numbered stages in mission order, each with 6 numbered premises (1-6):
+1. Foundation - Hook, investigation, initial challenge.
+2. Obstacle - Guardian, barrier, first test.
+3. Complication - Dilemma, puzzle, faction pressure, or personal stake.
+4. Reversal - Setback, shift in pressure, or rising stakes.
+5. Climax - Confrontation, showdown, or decisive action.
+6. Resolution - Aftermath, revelation, cost, or new hook.
+
+Rules:
+- Ground every premise in $WORLD and ADVENTURE_CONCEPT.
+- Focus on playable situations, choices, and friction rather than just enemy lists.
+- Use [SLOTS] from [HERO, ALLY, PATRON, MARK, FOE, SIDE, PLACE, THING, RIDE, SECRET, PRICE, EVENT] sparingly (0-2 per line) only where they add real hook value.
+- Keep each premise tight and evocative (roughly 1-2 short lines).
+- Use plain text only, no 2D Markdown tables, and use '-' for dashes.
+
+The generator must create adventures that are interesting to play, not merely lists of enemies to defeat.
+
+Include a broad range of possibilities:
+- Investigation and discovery.
+- Rescue and protection.
+- Exploration and travel.
+- Negotiation and diplomacy.
+- Deception and infiltration.
+- Puzzles and mysteries.
+- Personal relationships and dilemmas.
+- Moral choices and difficult decisions.
+- Humour, surprises and unexpected allies.
+- Danger, confrontation and action.
+- Consequences and meaningful resolutions.
+
+Output format:
+
+===== Adventure : [Title] =====
+
+### 1. Foundation
+1. [Premise] - [Brief playable detail or pressure]
+...
+6. [Premise] - [Brief playable detail or pressure]
+
+### 2. Obstacle
+... (continue through ### 6. Resolution)
+
+
+

@@ -1,0 +1,39 @@
+[II] Ethos / True Believer | Heart: 2
+Signature: Looks(Polished) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+The True Believer is an ideological crusader who wraps fanatical devotion in a veneer of self-righteousness and moral superiority. They use their beliefs to justify extreme actions, often masking brazen psychopathy with a patina of narcissism and "goodness." To them, the sanctification of allies and the demonization of rivals are not merely rhetorical tools but essential truths that shape reality itself. Their unwavering conviction makes them inspiring leaders and terrifying opponents, equally capable of rallying followers to glorious causes or sacrificing innocents for abstract ideals. Where others see nuance, they see only the eternal struggle between light and darkness - with themselves standing firmly on the side of righteousness.
+
+1) Sanctify an Ally (Social +CHA)
+When you praise an ally or action as morally pure and beyond reproach, roll+CHA.
+ WIN: Your ally gains unwavering confidence; they act with bold conviction and inspire others nearby to support them.
+ HIT: Your praise works, but it creates jealousy among other allies who feel overlooked by your attention.
+ MISS: Your sanctification is seen as hollow or manipulative; your ally becomes self-conscious and hesitant in their role.
+
+2) Demonize a Rival (Social +INT)
+When you vilify an enemy or rival as irredeemably evil, roll+INT.
+ WIN: Your rhetoric turns others against your enemy; they become isolated and vulnerable to attack or betrayal by associates.
+ HIT: Your demonization works, but it creates unintended alliances among enemies who now see themselves as persecuted together.
+ MISS: Your vilification backfires; your enemy gains sympathy or support from those you tried to sway with your words.
+
+3) Ends Justify the Means (Thematic +WIS)
+When you justify morally questionable actions for the greater good, roll+WIS. On a 10+, choose two; on a 7-9, choose one:
+- Critics concede your point and accept the action as necessary.
+- Your allies feel reassured despite their misgivings about the cost.
+- You gain leverage over those who opposed the action initially.
+On a miss, your reasoning backfires and everyone present condemns your actions openly.
+
+4) Righteous Fury (Combat +STR)
+When you channel ideological fervor into violent action against an opponent, roll+STR.
+ WIN: Your attack is devastatingly effective; deal Harm 3 to your target and they stagger back in shock at your zeal.
+ HIT: You strike true but with excessive force; deal Harm 2 to your target but also damage nearby objects or bystanders for Harm 1.
+ MISS: Your fury makes you reckless; you miss your target entirely and expose yourself to a swift counterattack from them.
+
+5) Blind Faith (Risk)
+When you choose to ignore evidence or reason that contradicts your beliefs, you gain unwavering conviction against doubt, fear, or persuasion for the rest of the scene. However, you lose awareness of one critical detail about the situation - the GM will tell you what it is when it matters most.
+
+6) Martyr's Sacrifice (Narrative +CHA)
+When you sacrifice yourself or others for your cause, roll+CHA.
+ WIN: Your sacrifice galvanizes allies and deals a significant blow to enemies; they hesitate or falter in their advance against you.
+ HIT: Your sacrifice works, but it creates lasting consequences or moral dilemmas that will haunt your group long after the moment passes.
+ MISS: Your sacrifice is in vain; the cause is weakened and those who witnessed it feel betrayed rather than inspired by your gesture.
+

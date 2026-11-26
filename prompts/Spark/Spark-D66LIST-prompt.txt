@@ -1,0 +1,51 @@
+
+D66LIST = A compact d66 vocabulary grid containing exactly 36 distinct items.
+Format:
+- Start with the heading: ===== [Category Name] =====
+- Follow with a blank line, then exactly 6 lines of 6 items each (36 items total).
+- Separate items on each line with " • " (space, bullet, space).
+- Use single words or compact 1-2 word phrases.
+- No numbering, no section headers, no slashes, and no commentary.
+
+Example:
+
+===== Mens names =====
+
+Bran • Cael • Oswald • Garrick • Wilfrid • Silas
+Aldous • Jasper • Corin • Malthus • Bram • Edmund
+Giles • Gideon • Fletcher • Caleb • Dunstan • Torin
+Hal • Jory • Luther • Roderick • Barnaby • Guy
+Rowland • Tobias • Milo • Kaelen • Burl • Simeon
+Edwin • Marrok • Seth • Varley • Hugh • Tristan
+
+Generate a D66LIST of [Category Name] for $WORLD
+
+===============================================
+GENERATE APPROPRIATE TABLES
+
+
+Mens names
+Womens names
+Family names
+Place names
+Ship names
+??? names
+
+Personalities
+Looks
+Jobs
+Drives
+Problems
+
+Mission Verbs
+Mission Adverbs ?
+NPC Nouns
+NPC adjectives
+Place Adjective
+Place Noun
+
+Villian Adjective
+Villian Advantages
+Villian Disdvantages
+Villian Noun
+Villians

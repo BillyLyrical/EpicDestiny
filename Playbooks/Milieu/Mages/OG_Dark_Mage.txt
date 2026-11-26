@@ -1,0 +1,50 @@
+[II] Dark Mage | Heart: 2
+Caster: Level II: Eldritch (Necromancy, Curse)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Kit(Esoteric)
+
+The Dark Mage trades in forbidden knowledge and unstable power. Where other mages coax magic from the world's natural currents, you tear it free by force - a brutal, efficient art that warps everything it touches, including yourself. Your spells are devastating but unreliable; your body bears the accumulated scars of every incantation. You pursue mastery over life and death itself, yet accelerate your own decay with each casting. Grand ambitions, petty flesh.
+
+Cantrips:
+- Black Fire: Conjure a flame that burns without light or heat, only consuming.
+- Withering Touch: Cause flesh to age and decay with a gesture.
+- Shadow Bolt: Hurl darkness that leaves its target vulnerable to further magic.
+- Dark Veil: Shroud yourself in impenetrable shadow for a moment.
+- Bone Shard: Summon a razor fragment of bone to throw or wield briefly.
+- Plague Whisper: Spread disease through words spoken close to the ear.
+
+1) Channel Dhar (Magic +INT) [once per scene]
+When you cast a spell using dark magic, roll+INT.
+ WIN: The spell takes effect as intended.
+ HIT: It works, but choose one: it harms you (Harm 1), affects an unintended target, or leaves a lingering magical stain on the area that attracts attention.
+ MISS: The magic twists - your nearest enemy gains an advantage against you and reality warps around you in a way the GM describes.
+
+2) Blood Rite (Risk +CON) [once per session]
+When you sacrifice your own blood to empower a spell, roll+CON.
+ WIN: Your next spell is devastating; deal Harm 3 instead of its normal amount.
+ HIT: The spell is powerful but the wound festers - take Harm 1 and it will not heal normally until treated by magic or a healer.
+ MISS: You lose too much; take Harm 2 and your enemy notices your weakness, pressing their advantage.
+
+3) Summon the Unholy (Magic +WIS) [once per scene]
+When you call forth a creature bound to dark magic, roll+WIS.
+ WIN: The creature obeys your commands for the duration of the scene.
+ HIT: It arrives but has its own agenda - it will betray you when convenient or demand a price before acting as you wish.
+ MISS: Something else answers; a hostile entity appears and attacks whoever is nearest, possibly you.
+
+4) Warped Flesh (Thematic +DEX) [any time]
+When you twist your body with dark magic to gain an advantage, roll+DEX.
+ WIN: You gain the physical change you want for the scene - claws, hardened skin, enhanced senses, whatever serves you.
+ HIT: The transformation works but leaves a permanent mark - describe one unnatural feature that remains after the spell ends.
+ MISS: Your flesh rebels; take Harm 1 and you develop a mutation you did not want, visible to all.
+
+5) Soulrend (Combat +CHA) [once per scene]
+When you tear at a foe's soul with dark magic, roll+CHA.
+ WIN: They take Harm 2 and are shaken - they must flee or face you alone next time.
+ HIT: They take Harm 1 but the backlash lashes out; take Harm 1 as well from the recoil of their dying essence.
+ MISS: Their soul fights back; they gain an advantage against your next spell and seem almost pleased by your attempt.
+
+6) Dark Pact (Social +INT) [once per session]
+When you bargain with a dark entity for power, roll+INT.
+ WIN: You gain what you bargained for and the price is manageable - pay it when convenient.
+ HIT: The boon is granted but the price is steep - choose one: it costs you a memory of someone you love, requires a sacrifice of someone nearby, or binds you to complete the entity's task before acting freely again.
+ MISS: The entity takes more than agreed; it claims something precious from you and leaves you weakened (take Harm 1), smiling as it departs.
+

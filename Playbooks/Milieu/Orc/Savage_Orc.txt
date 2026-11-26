@@ -1,0 +1,41 @@
+[II] Orc / Savage Orc | Heart: 3
+Signature: Looks(Imposing) Background(Rural) Drive(Survival) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+The Savage Orc is no misunderstood outcast or noble warrior; they are a creature of teeth and bone who understands only the law of strength. Their connection to the wild spirits grants them terrible power, but every triumph demands payment in blood, memory, or sanity. They devour their foes not for hunger but to steal what makes them dangerous, howl to summon kin whose loyalty is as fickle as storm winds, and endure pain as proof they still exist.
+
+1) Fury of the Untamed (COMBAT +STR)
+When you unleash your rage in battle, roll+STR.
+ WIN: You enter a berserk state, dealing Harm 3 to one foe and ignoring pain until the fight ends.
+ HIT: The fury consumes you - deal Harm 2 but cannot distinguish friend from foe for the rest of the combat.
+ MISS: Your rage turns inward; you strike yourself for Harm 1 and collapse in exhaustion.
+
+2) Bone-Cruncher's Feast (RISK +CON)
+When you devour the flesh of a fallen foe, roll+CON.
+ WIN: You absorb their strength - your next attack deals Harm 2 regardless of weapon or armour.
+ HIT: You gain their strength but inherit a fragment of their memories; the GM tells you what they wanted most and it haunts you.
+ MISS: The flesh sickens you; you suffer Harm 1 and are weakened until you perform a cleansing ritual.
+
+3) Howl of the Pack (SOCIAL +CHA)
+When you call your warband to your side with a primal roar, roll+CHA.
+ WIN: They rally to you, inspired and ready to fight as one; they hold their ground against any threat for now.
+ HIT: They come, but their loyalty is uncertain - if the battle goes poorly, they may turn on you.
+ MISS: Your howl attracts a rival pack or monstrous predator, and your warband scatters in fear.
+
+4) Hunter's Instinct (EXPLORATION +WIS)
+When you track a foe through the wilds, roll+WIS.
+ WIN: You find your prey and gain the upper hand - your first strike deals Harm 2 regardless of cover or position.
+ HIT: You find your prey, but the hunt takes its toll; you are exhausted and suffer Harm 1.
+ MISS: You become the hunted; your prey turns the tables on you and strikes for Harm 1 before fleeing.
+
+5) Scarred by the Storm (THEMATIC +CON)
+When you endure a trial of pain or hardship to prove your strength, roll+CON.
+ WIN: You emerge stronger; from now on, when facing similar trials, the GM must honour that you have overcome worse.
+ HIT: You survive the trial, but it leaves a lasting mark - describe a scar, limp, or twisted limb that remains.
+ MISS: The trial breaks you; you lose something vital (your confidence, voice, or will to fight) and the GM tells you what.
+
+6) Echoes of the Ancestors (MAGIC +WIS)
+When you call upon the spirits of your ancestors for guidance, roll+WIS.
+ WIN: They grant you a vision or boon; gain 1 Clue about what you seek and their voices linger to comfort you.
+ HIT: They answer, but cryptically - gain 1 Clue but they demand a sacrifice or send you on a dangerous quest.
+ MISS: The spirits are angered; they curse you with bad luck (you suffer Harm 1 from an unseen source) or haunt your dreams (describe how).
+

@@ -1,0 +1,49 @@
+[II] The Tempest | Heart: 3
+Caster: Level II: Primal (Weather)
+Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Exotic) Armour(Light) Mobility(Augmented) Kit(Esoteric)
+
+You were struck by divine lightning and lived - changed forever, your body now a conduit for the gods' fury. Wherever you stand under open sky, storms gather at your command. But the power flows through you as much as from you; every bolt you call risks finding its mark on you instead. You are both master and servant of forces that could consume you whole.
+
+Cantrips:
+- Spark a small flame with static electricity
+- Create a brief gust to extinguish candles or stir papers
+- Make the air feel cold or warm in a small area
+- Cause a few drops of rain to fall from clear sky
+- Produce a crackling sound like distant thunder
+- Generate faint fog obscuring vision for a moment
+
+1) Call the Thunder (COMBAT +WIS)
+When you summon a bolt of divine lightning to strike your enemy, roll+WIS.
+ WIN: Lightning strikes true for Harm 4, ignoring armour. Residual charge lingers - anyone approaching the target takes Harm 1.
+ HIT: Lightning strikes for Harm 3 but wavers; choose one: it scorches a nearby ally (Harm 1) or leaves you momentarily blinded by your own power.
+ MISS: The gods' bolt finds its mark on you instead - take Harm 4 and the smell of ozone clings to you until the next rain.
+
+2) Eye of the Storm (MAGIC +INT)
+When you stand under open sky and command the weather, roll+INT. On a hit, choose an effect: fill area with dense fog; plummet temperature below freezing; control wind from gale to calm; summon or halt rain/snow.
+ WIN: The chosen effect takes place fully and lasts as long as you maintain concentration.
+ HIT: Choose one: the effect is weak or temporary; weather changes further in undesirable ways (GM says how); your body shows visible strain - Harm 1.
+ MISS: The weather goes haywire for a while. Expect weirdness from everyone, including you.
+
+3) Ride the Lightning (RISK +DEX)
+When you channel lightning to move with blinding speed or leap great distances, roll+DEX.
+ WIN: You move like a bolt itself - strike first, evade harm, and land wherever you choose within sight.
+ HIT: Choose one: your movement is unstable and causes collateral damage; the act leaves you drained (Harm 1); you draw unwanted attention from powers above.
+ MISS: Your flight goes haywire - you crash into something solid for Harm 2 and lie dazed while others react.
+
+4) Storm of the Century (MAGIC +CON)
+When you unleash an extreme weather pattern on your enemies, roll+CON.
+ WIN: Choose two effects from below.
+ HIT: Choose one effect but the storm affects allies too (Harm 1 each).
+ MISS: The storm turns against you - take Harm 3; everyone nearby takes Harm 1.
+Effects: tornado or hailstorm (Harm 3 to all except you); wall of wind deflecting projectiles; intensify existing weather to devastating degree; deafening clap of thunder stunning all within earshot.
+
+5) Light As a Feather (EXPLORATION)
+While wearing a flowing cape or carrying a suitable sail, you can fly upon strong currents of wind with limited proficiency. You may hover, drift, and make short ascents without rolling. Fancy maneuvers require Defy Danger.
+
+6) Tempest's Blessing (SOCIAL +CHA)
+When you call upon the storm for a boon, roll+CHA.
+ WIN: Choose two boons from below.
+ HIT: Choose one boon but it comes with a cost (GM describes).
+ MISS: The boon becomes a curse - Harm 2 to recipient and you're marked by divine displeasure.
+Boons: temporary supernatural ability; protection or healing (reduce Harm by 2); inspire awe or fear in witnesses; gain insight into storm's nature or origin.
+

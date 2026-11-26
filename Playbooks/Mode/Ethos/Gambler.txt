@@ -1,0 +1,38 @@
+[I] Gambler | Heart: 2
+Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Gambler treats every situation as a wager worth making, whether it involves coins, lives, or the very fabric of reality itself. They bet recklessly on deals that should fail, cheat fate through sly trickery when honest odds displease them, and risk everything in desperate gambits that either save the day or doom everyone involved. When fortune turns against them - as it inevitably does - they endure with theatrical grace before retaliating with crushing force. Their greatest talent is drawing others into their schemes, making allies and enemies alike participants in their endless game of chance where the stakes only ever rise.
+
+1) Devil's Bargain (Risk +CHA)
+When you bet everything on a reckless deal with uncertain terms, roll+CHA.
+ WIN: The deal favors you; gain Clue about your opponent's hidden weakness.
+ HIT: Fleeting victory but you owe a perilous debt to a party the GM names.
+ MISS: Your hubris invites ruin; take Harm 1 and the GM reveals a devastating hidden cost.
+
+2) Loaded Dice (Thematic +DEX)
+When you cheat fate with sly trickery, roll+DEX. Pick your method: rigged equipment, forged documents, planted witness, swapped items, or misdirected attention.
+ WIN: Your scheme works flawlessly; gain Clue about what you successfully manipulated.
+ HIT: Your ploy is spotted but still effective; your opponent now knows you cheated.
+ MISS: Your deceit backfires spectacularly; take Harm 1 and lose whatever you were manipulating.
+
+3) All In (Performance +WIS)
+When you risk everything in a desperate, all-or-nothing gambit, roll+WIS.
+ WIN: Your boldness pays off with double effect; gain Clue about the path forward.
+ HIT: You succeed but collateral damage escalates the threat or draws enemy attention.
+ MISS: Your recklessness leaves you broken; take Harm 2 and lose your current position.
+
+4) Fortune's Fool (Thematic +CON)
+When luck turns against you, you may invoke this once per scene. Choose one: absorb the blow but lose something precious to you; surrender a prize or advantage you currently hold; or betray an ally's trust for your own survival. The GM decides what "precious" means in context.
+
+5) Double or Nothing (Combat +STR)
+When you retaliate after suffering a crushing loss, roll+STR.
+ WIN: You reverse fortunes; enemies falter and allies rally against them.
+ HIT: You claw back dignity but endure a pyrrhic victory; take Harm 1.
+ MISS: Your defiance worsens the stakes; your opponent gains clear advantage over you.
+
+6) The Bard's Curse (Social +CHA)
+When you entangle others in your personal drama and schemes, roll+CHA.
+ WIN: They're ensnared by your charisma but will question your loyalty later.
+ HIT: They aid you for a price they name; you must pay it when demanded.
+ MISS: Your theatrics breed betrayal or create a vengeful rival from among them.
+

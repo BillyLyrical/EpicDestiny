@@ -1,0 +1,38 @@
+[I] Virtues / Patience | Heart: 3
+Signature: Looks(Unassuming, Polished) Background(Rural, Academic) Drive(Duty, Survival) Weapon(Light, Improvised) Armour(Light, Standard) Mobility(Foot) Kit(Survival, Scholarly)
+
+A character of Patience endures long timelines, slow grinding pressures, and sudden storms without flinching, turning unhurried persistence into leverage that scales from waiting out a hothead in a tavern to outlasting sieges, schemers, and shifting dynasties. Their steady nerve uncovers slow truths and lets impatient rivals overplay their hands, yet waiting too long can test allies' patience, miss fleeting chances, or let danger ripen undisturbed.
+
+1) Hold the Line (Combat +CON)
+When you stand firm in close quarters and wait for a foe to overextend rather than taking the bait, roll+CON.
+ WIN: You absorb or turn their rush, take Harm 0, and open a clean strike.
+ HIT: You hold ground, but take Harm 1 as their pressure tests your stance.
+ MISS: Your patience breaks late; take Harm 2 and lose your footing.
+
+2) Let Them Talk (Social +WIS)
+When you stay calm and silent long enough for a boastful or anxious speaker to talk past themselves, roll+WIS.
+ WIN: They blurt a truth, overplay their hand, or yield a clear opening.
+ HIT: They reveal a Clue, but notice you waiting and tighten up.
+ MISS: Your silence grates on them; take Harm 1 as tension snaps into hostility.
+
+3) Read the Cycle (Exploration +INT)
+When you watch routines, habits, or slow shifts over time to spot a recurring pattern or hidden flaw, roll+INT.
+ WIN: You gain 2 Clues and pinpoint when or where the pattern breaks.
+ HIT: You gain 1 Clue, but lose track of an immediate shift nearby.
+ MISS: You misread the rhythm; take Harm 1 as a sudden change catches you out.
+
+4) Bide in the Dark (Risk +CON)
+When you lie low or hold position in a tense, hazardous spot waiting for the right moment to act, roll+CON.
+ WIN: You strike or slip free right as the moment peaks, on your own terms.
+ HIT: You make your move, but take Harm 1 or leave a loose thread behind.
+ MISS: Your cover slips before you are ready; take Harm 2 and get cornered.
+
+5) Outlast the Standoff (Narrative)
+When you hold firm across a long standoff, siege, or slow investigation until exhaustion or delay shifts the balance, declare whose position erodes; impatient rivals lose ground, though allies grow restless or cut off.
+
+6) Unbroken Endurance (Recovery +CON)
+When you endure prolonged pain, confinement, or hardship without cracking, roll+CON.
+ WIN: You keep your wits intact, stay in the fight, and reduce incoming Harm by 1.
+ HIT: You endure, but take Harm 1 from deep strain or numbed resolve.
+ MISS: The long grind wears you down; take Harm 2 and falter at a bad moment.
+

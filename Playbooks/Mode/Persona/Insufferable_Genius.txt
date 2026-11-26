@@ -1,0 +1,35 @@
+[I] Insufferable Genius | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+You are a figure of unparalleled intellect and unbearable arrogance. Your brilliance is real - you genuinely see solutions others miss, patterns hidden in plain sight. But your need to prove your superiority poisons every triumph; you cannot simply solve problems, you must demonstrate that only you could have solved them. This drives those around you away even as they depend on your insight. You are isolated by your own success, a lonely sage whose greatest enemy is not any external threat but the resentment you breed in allies who must watch you shine while they remain in shadow.
+
+1) Elementary Solution (Problem-Solving +INT)
+When you declare that you've already figured out the solution to a problem, roll+INT.
+ WIN: Your solution works perfectly and you gain a Clue about an underlying pattern no one else noticed.
+ HIT: Your solution works but choose one: it creates a new minor problem for the group, or it offends someone important who now watches you warily.
+ MISS: Your solution backfires; take Harm 1 from the backlash and the situation escalates beyond your control.
+
+2) Condescending Lecture (Social)
+When explaining something to others, you may choose to lecture in a deliberately condescending tone. They understand perfectly and remember your words clearly; if pressed, they will repeat your explanation accurately to others. However, one person present harbours resentment toward you that the GM can exploit later as social friction or betrayal.
+
+3) Take Over the Task (Risk +INT)
+When you snatch a task from someone else to prove you can do it better, roll+INT.
+ WIN: You complete it brilliantly and quickly; the person you displaced is humiliated but cannot argue with the result.
+ HIT: You succeed but choose one: you publicly humiliate the other person who now resents you, or you create a new complication that only you can fix.
+ MISS: Your attempt fails spectacularly; take Harm 1 from the effort and everyone sees your overreach.
+
+4) Dismiss and Evade (Exploration +WIS)
+When you dismiss a threat or distraction as beneath your attention and move on, roll+WIS.
+ WIN: You avoid the danger entirely and gain a Clue about what truly matters in this situation.
+ HIT: You evade the immediate threat but choose one: you miss an important detail that will matter later, or you leave someone else exposed to it.
+ MISS: Your dismissal proves fatal; the thing you ignored strikes back and you take Harm 2 from its surprise attack.
+
+5) Work Alone (Thematic)
+When a problem arises that could use group effort, you may declare you will handle it yourself. You gain complete control and no one can second-guess your methods or interfere with your approach. However, until the task is complete, no ally may assist you - even if you are clearly failing or being attacked. If an enemy strikes you while you work alone this way, the attack deals Harm 2 because you have no one to watch your back.
+
+6) Prove Them Wrong (Narrative +DEX)
+When someone publicly challenges your judgement or proves you wrong in front of others, roll+DEX.
+ WIN: You improvise a brilliant recovery that turns their challenge into proof of your genius; they are left looking foolish and you gain a Clue about their methods.
+ HIT: You recover but choose one: it costs you something valuable (gear, favour, or position), or you must admit a minor error that undermines your authority.
+ MISS: Your attempt to save face fails; take Harm 1 from the stress and everyone present now doubts your competence.
+

@@ -1,0 +1,46 @@
+[II] OG Voodoo Priest | Heart: 2
+Caster: Level II: Divine (Restoration, Curse)
+Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The OG Voodoo Priest stands as intermediary between the living and the loa, drawing sacred veves to open pathways for spirit passage. They carry a gris-gris bag heavy with charms, bones, and dried herbs, speaking in prophetic riddles that confuse outsiders but guide their community through crisis. Every ritual they perform creates a debt owed to the unseen world; every healing or curse-breaking act binds them tighter to spirits whose demands grow bolder over time. They are respected healer and feared conjurer, equally capable of mending broken bones with poultice or breaking a rival's will with a carefully placed hex.
+
+Cantrips:
+- Draw a veve that glows faintly for one hour
+- Make a coin vanish into your palm
+- Cause a candle flame to turn blue
+- Speak in a voice that echoes as if from far away
+- Make an object taste of ash or honey
+- Cause a shadow to move independently for a moment
+
+1) Ritual of Binding (Magic +WIS)
+When you summon and bind a spirit to aid your crew, roll+WIS.
+ WIN: The spirit arrives powerful and loyal, doing exactly what you command until dismissed.
+ HIT: The spirit helps but demands payment - name the offering now or choose: it leaves early, acts with its own priorities, or reveals an embarrassing secret about you.
+ MISS: A spirit arrives but not the one you called; it imposes a condition on your crew before departing, and you learn what it truly wants.
+
+2) Gris-Gris Bag (Crafting)
+When you prepare a charm from your bag of bones, herbs, and trinkets, declare what specific harm or threat it guards against. The charm protects one person or object until that threat strikes once. When it does, the charm shatters and absorbs the blow entirely. You may carry three prepared charms at any time; making new ones requires an hour of quiet ritual work.
+
+3) Consult the Veve (Magic +INT)
+When you draw a sacred symbol and ask the spirits for guidance on a pressing matter, roll+INT. On a 10+, choose two. On a 7-9, choose one:
+ - Learn what unseen force influences this situation
+ - Discover one true fact about a person's hidden motives
+ - Know which of three paths leads to survival
+ - See the outcome if your crew acts rashly now
+ - Receive a warning about danger not yet visible
+
+4) Folk Remedy (Recovery +WIS)
+When you heal someone using traditional herbs, poultices, and prayer, roll+WIS.
+ WIN: The patient heals 2 harm and clears one condition; they feel renewed strength.
+ HIT: They heal 1 harm or clear a condition, but the remedy has a side effect - vivid dreams, temporary colour blindness, or an irresistible urge to confess secrets.
+ MISS: The remedy backfires; the patient takes Harm 1 and attracts the attention of something nearby that feeds on sickness.
+
+5) The Loa Speaks Through Me (Thematic)
+When you allow a spirit to possess you temporarily for power beyond your own, declare which loa enters you and what supernatural ability it grants - flight, stone skin, command over fire, or similar. While possessed, you act with the loa's priorities and personality; after the scene ends, you must make amends for anything the spirit did that contradicts your wishes, and the loa grows hungrier for future offerings.
+
+6) Crossroads Bargain (Risk +CHA)
+When you strike a deal at midnight with an entity waiting where three paths meet, roll+CHA.
+ WIN: You receive exactly what you bargained for; the terms are clear and honoured by both sides.
+ HIT: You get your wish but the entity interprets one detail literally in an unfortunate way - describe how the bargain is technically fulfilled yet disappointing or ironic.
+ MISS: The entity takes advantage of ambiguous wording; you lose something valuable to you and gain a "gift" that proves troublesome, while the spirit departs laughing.
+

@@ -1,0 +1,39 @@
+[II] Crowds / Greek Chorus | Heart: 2 | Size: 3 | Morale: 3
+Population: ~80 veiled chanters, masked observers, and ritual dancers across three city theatres and temple precincts
+Signature: Looks(Striking) Background(Clerical) Drive(Justice) Weapon(Light) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Chorus wears marble masks and flowing white robes, chanting solemn warnings that mark the turning of fate. The Coryphaeus leads the verses but must keep eighty voices in unison; half the chanters favour harsh curses on hubristic leaders while the rest prefer measured odes, a fault line that widens under pressure. They move slowly in heavy wool and linen, their incense smoke and bronze cymbals betraying stealth, yet they cannot be ignored once they begin to sing. Their ceremonial staves splinter easily, but their words outlast stone.
+
+1) Choral Ode of Omen (Performance +CHA)
+When the Chorus sings in unison to foretell impending doom or divine judgment before an audience that can hear: roll+CHA.
+ WIN: The prophecy strikes terror; gain a Clue about how fate will unfold and the GM must honour ironic fulfilment within three scenes.
+ HIT: The ode touches listeners, but choose 1: spend a Clue to clarify the verse, take Harm 1 from exhaustion, or an arrogant figure mocks the warning aloud.
+ MISS: The prophecy is rejected as madness; lose a Clue and take Harm 2 from enraged onlookers pelting the Chorus with stones.
+
+2) Voice of Conscience (Social +WIS)
+When the Chorus surrounds an individual to confront them with their moral failures and hubris: roll+WIS.
+ WIN: The target is overcome with guilt, forcing them to pause, yield ground, or confess a hidden motive.
+ HIT: The target is shaken, but choose 1: they lash out in anger dealing Harm 1, spend a Clue to maintain the chant, or they demand a compromise that binds the Chorus.
+ MISS: The target embraces their hubris and turns violent; take Harm 2 and step Morale down by 1 as chanters falter.
+
+3) Solemn Sanctuary (Thematic +CON)
+When the Chorus links arms in a sacred circle to shield themselves or an ally from harm: roll+CON.
+ WIN: An impenetrable wall of ceremonial authority deflects incoming attacks entirely for one round.
+ HIT: You hold the sanctuary, but choose 1: take Harm 1 through the ranks, step Size down by 1 as a chanter is pushed back, or the barrier breaks immediately after the strike.
+ MISS: The sacred perimeter is shattered; take Harm 2, step Size down by 1, and expose the protected ally to immediate attack.
+
+4) Historical Witness (Exploration)
+When the Chorus examines a scene or conflict through the lens of mythic history and tragedy, gain two Clues about the origin of the conflict, a target's fatal flaw, or hidden motives. Step Morale down by 1 as the weight of tragic history settles on the chanters; if Morale is already at 1, take Harm 1 instead.
+
+5) Unseen Movement (Stealth +DEX)
+When the Chorus glides across a stage or battlefield under cover of heavy robes and incense smoke: roll+DEX.
+ WIN: The entire Chorus repositions unnoticed, appearing exactly where the drama requires them.
+ HIT: You move into position, but choose 1: step Size down by 1 as a robe catches on debris, leave behind a trail of incense smoke that marks your path, or a guard hears a faint chant and becomes alert.
+ MISS: The Chorus is caught out of place; take Harm 2 and get pinned down in the open where attacks can reach them freely.
+
+6) Phalanx Stave-Drive (Combat +STR)
+When the Chorus uses ceremonial staves and unified footwork to drive back an advancing threat: roll+STR.
+ WIN: You push the enemy back with disciplined weight; deal Harm 2 and clear the path ahead.
+ HIT: You hold off the threat, but choose 1: take Harm 1 in the struggle, step Size down by 1 as staves splinter, or get locked in a stalemate that blocks your own movement.
+ MISS: The defensive line collapses under sheer force; take Harm 2 and step Morale down by 1 as chanters scatter from the press.
+

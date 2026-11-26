@@ -1,0 +1,92 @@
+# The Freemason Grimoire
+
+The Book of the Great Architect contains the operative and speculative arts passed down through the Lodges since antiquity. Its magic works not through incantation but through ritual precision - the correct grip, the proper password, the accurate chalk line drawn in sacred proportion. Each spell demands exactitude; a misplaced word or crooked line invites disaster. The brotherhood maintains its power through secrecy and mutual obligation, with Lodges operating under the authority of the Grand Orient. Practitioners carry ceremonial tools - gavel, plumb line, level, square and compasses - which focus their art. The magic draws on the archetype of perfect order embodied in Solomon's Temple, seeking to impose geometric harmony upon a chaotic world. Costs are exacted in time, rare materials, and social standing within the brotherhood; failure marks one as an imposter or worse.
+
+## Cantrips
+- Draw a chalk line that marks safe footing across unstable ground.
+- Produce a small brass compass from thin air when needed for navigation.
+- Speak in the measured cadence of a Lodge master addressing his brethren.
+- Flick a pebble so it bounces three times before coming to rest on its edge.
+- Fold any scrap of paper into a perfect cube with no visible creases.
+- Hum the Masonic anthem without moving your lips or tongue, heard only by those nearby.
+
+## Spells
+
+### Tier I
+
+1) Secret Pass-Grip (I, Freemason/Social, CHA)
+When you attempt to identify a brother or convey hidden status using secret handshakes and passwords:
+ WIN: You establish instant trust and brotherhood, gaining access, assistance, or shelter without question.
+ HIT: The token is recognised, but choose 1: they demand proof of your specific Lodge standing, a suspicious non-Mason notices the exchange, or you must reveal one personal secret to confirm your identity.
+ MISS: You speak an improper password or use an incorrect grip, marking you as a dangerous imposter. Mark XP.
+
+2) Plumb and Level (I, Freemason/Exploration, WIS)
+When you use sacred geometry and Masonic tools to inspect a structure or environment for hidden flaws:
+ WIN: You instantly spot structural weaknesses, hidden doors, or concealed architectural chambers.
+ HIT: You perceive the blueprint's secrets, but choose 1: inspecting it takes significant time, you trigger a minor mechanical trap during inspection, or your tools reveal information about yourself to nearby observers.
+ MISS: The geometry misleads you, causing you to rely on a compromised structure. Mark XP.
+
+3) Strike of the Common Gavel (I, Freemason/Combat, STR)
+When you strike an obstacle, weapon, or foe with a ceremonial mallet to break away rough edges or stone:
+ WIN: Your blow shatters physical armour, stone barriers, or structural supports with ease.
+ HIT: The strike breaks through, but choose 1: the shockwave cracks your tool, the loud crack alerts every guard in the building, or you must spend a moment steadying yourself before acting again.
+ MISS: The gavel bounces back violently, bruising your hands and leaving you disarmed. Mark XP.
+
+4) Ward of the Tyler's Sword (I, Freemason/Stealth, DEX)
+When you stand guard at a threshold with a drawn blade to keep out the uninitiated ("cowans" and eavesdroppers):
+ WIN: No uninitiated person or unseen spirit can enter or spy upon the room while you stand watch.
+ HIT: The threshold remains secure, but choose 1: maintaining the watch requires your total focus, leaving you unable to act inside, a persistent spy catches a glimpse of your outer preparations, or you must challenge every entrant individually.
+ MISS: A cowan slips past your guard unnoticed, compromising the assembly. Mark XP.
+
+5) Tracing Board Blueprint (I, Freemason/Crafting, INT)
+When you draw a quick chalk tracing board on the floor to plan an immediate tactical position or small repair:
+ WIN: Your plan proves flawless, granting your party perfect coordination or creating a sturdy temporary structure that holds under pressure.
+ HIT: The design succeeds, but choose 1: the construction requires rare or expensive materials, the chalk lines smudge easily if disturbed, or you must stand at the centre of the board to maintain its integrity.
+ MISS: A flaw in your sacred geometry causes the temporary structure to buckle and collapse. Mark XP.
+
+6) Square and Compasses (I, Freemason/Risk, WIS)
+When you invoke the sacred proportions of the Great Architect to keep yourself within due bounds during a tense moment:
+ WIN: You avoid all mistakes, maintaining absolute composure and making the perfect decision under pressure.
+ HIT: Order is restored in your mind, but choose 1: you suffer 1 strain from the effort, you must make a strict moral compromise to maintain balance, or you become rigidly focused on procedure at the expense of creativity.
+ MISS: Your boundaries collapse, plunging you into panic and poor judgment. Mark XP.
+
+### Tier II
+
+7) Pillars of Jachin and Boaz (II, Freemason/Magic, INT)
+When you summon twin spectral pillars of bronze to establish a consecrated sanctuary:
+ WIN: The area between the pillars becomes an unyielding sanctuary, granting allies immunity to mental control and physical displacement.
+ HIT: The sanctuary holds, but choose 1: maintaining the pillars drains your energy, causing 1 harm, the ward collapses if you step outside its boundaries, or enemies within range can hear a low humming that gives away their position.
+ MISS: The pillars crumble into dust, releasing a shockwave that knocks your party prone. Mark XP.
+
+8) Raising of Hiram Abiff (II, Freemason/Recovery, CON)
+When you perform the Five Points of Fellowship to raise a fallen or dying brother:
+ WIN: The target clears 2 harm, stands immediately, and gains temporary immunity to fear and pain.
+ HIT: The target rises, but choose 1: you absorb a portion of their injuries, suffering 1 harm, the target remains disorientated for the rest of the scene, or you must speak the ritual words aloud, revealing your presence to nearby enemies.
+ MISS: The ritual fails to lift the burden of mortality, leaving you both vulnerable to immediate danger. Mark XP.
+
+9) Word of the Master Mason (II, Freemason/Social, CHA)
+When you speak the Lost Word of a Master Mason to command obedience from artisans, builders, or sworn brethren in your vicinity:
+ WIN: The targets instantly cease hostilities, obey your direct commands, and dedicate their labor to your cause.
+ HIT: They obey, but choose 1: the weight of the Word leaves you mute for a scene, a rival Lodge leader hears the word spoken and marks you as a target, or the effect fades after one hour unless reinforced with further ritual.
+ MISS: The word falls on uninitiated ears nearby, causing confusion and hostility among those who do not understand its meaning. Mark XP.
+
+10) Keystone of the Royal Arch (II, Freemason/Narrative, INT)
+When you place or identify the central keystone in a defensive line, siege work, or critical tactical position:
+ WIN: You lock the structure or alliance in place, making it impervious to outside sabotage or collapse.
+ HIT: The keystone locks, but choose 1: it leaves a single visible vulnerability that a clever foe might exploit, you must make a costly material sacrifice to set it, or maintaining its position requires constant vigilance from one of your party.
+ MISS: The keystone slides out of place, causing the surrounding physical structure to collapse upon you. Mark XP.
+
+### Tier III
+
+11) Rite of the Grand Orient (III, Freemason/Risk, CHA)
+When you convene a secret council of Lodge masters across your domain to manipulate events behind the scenes:
+ WIN: Wars are halted, laws are rewritten, or political regimes shift across your entire domain according to your Grand Plan.
+ HIT: The Grand Plan executes, but choose 1: a renegade faction within the brotherhood turns against you, the public becomes dangerously aware of the secret conspiracy, or you must sacrifice a cherished personal possession to seal the agreement.
+ MISS: Your secret council is exposed, triggering widespread persecution and the collapse of your Lodge network. Mark XP.
+
+12) Temple of Solomon Restored (III, Freemason/Magic, WIS)
+When you lead a monumental ritual to manifest the archetype of the Divine Temple across your domain or major stronghold:
+ WIN: Perfect divine geometry sweeps the region, permanently cleansing corrupt rulers, ushering in an age of enlightenment, and making all structures impervious to decay.
+ HIT: The archetype manifests, but choose 1: you are permanently transformed into a stone pillar of the temple, losing your mortal form, an ancient cosmic force of entropy arrives to shatter the perfection, or the ritual requires the sacrifice of one innocent life to complete.
+ MISS: The divine geometry collapses, shattering physical reality and plunging the entire region into primordial chaos. Mark XP.
+

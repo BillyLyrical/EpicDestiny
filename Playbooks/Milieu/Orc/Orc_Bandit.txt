@@ -1,0 +1,41 @@
+[II] Orc / Orc Bandit | Heart: 3
+Signature: Looks(Imposing) Background(Underworld) Drive(Survival) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The Orc Bandit is no dashing highwayman or noble outlaw - they are a carrion-eating predator who hides in woods and demands scraps from travelers too frightened to fight back. They call themselves king but rule only over other failures, bound together by shared violence and the whispers of dead bandits who never amounted to anything either. Every raid is both triumph and humiliation: proof of their strength and reminder that they must scavenge like vermin to survive.
+
+1) Ambush Predator (COMBAT +DEX)
+When you lie in wait to strike from concealment at a target who does not expect you, roll+DEX.
+ WIN: You deal Harm 3 and your target is left reeling, unable to act until after everyone else.
+ HIT: You deal Harm 2 but the commotion draws attention - guards, rivals, or worse now know someone is here.
+ MISS: Your ambush fails and your target turns the tables, dealing you Harm 2 while you scramble for cover.
+
+2) Highwayman's Bargain (SOCIAL +CHA)
+When you demand tribute from travelers who have nowhere else to go, roll+CHA.
+ WIN: They hand over everything of value without a fight and leave with their lives.
+ HIT: They comply but one of them makes eye contact with you - they will remember your face and seek revenge or report you.
+ MISS: Your attempt backfires; the travelers rally together and deal you Harm 1 while escaping with their goods.
+
+3) Carrion Feaster (RECOVERY +CON)
+When you consume the flesh of a fallen foe to regain strength, roll+CON.
+ WIN: You recover from all your wounds and feel renewed vigor for the next hour.
+ HIT: Your wounds close but the flesh sickens you - take Harm 1 later when you least expect it.
+ MISS: The flesh is tainted; you vomit blood (Harm 2) and hear whispers that are not your own thoughts.
+
+4) Bandit King's Authority (SOCIAL +STR)
+When you assert dominance over a band of outlaws who question your leadership, roll+STR.
+ WIN: They fall in line completely, executing your orders without hesitation for the rest of the day.
+ HIT: They obey but their loyalty is shaky - one will betray you or desert when things go wrong.
+ MISS: Your authority is challenged openly; a rival steps forward and deals you Harm 1 while claiming leadership.
+
+5) Echoes of the Outlaw (MAGIC +WIS)
+When you call upon the spirits of fallen bandits for guidance in a desperate situation, roll+WIS.
+ WIN: The spirits grant you clear vision of what to do next and a boon - choose one: Harm 1 to your enemy, or gain a Clue about their weakness.
+ HIT: They answer but demand payment - you must sacrifice something valuable (name it) or send someone on a dangerous errand.
+ MISS: The spirits are angered; they curse you with bad luck for the rest of the day and haunt your dreams tonight.
+
+6) Kidnapper's Cruelty (RISK +STR)
+When you capture a hostage to use as leverage against those who care about them, roll+STR.
+ WIN: The hostage is secured and their friends or family will do whatever you demand to get them back.
+ HIT: You secure the hostage but they manage to send word of their location - rescuers are already on the way.
+ MISS: The hostage turns the tables using your own chains against you, dealing you Harm 1 while escaping.
+

@@ -1,0 +1,50 @@
+[III] Cursed Cardinal | Heart: 3
+Caster: Level III: Divine (Curse)
+Signature: Looks(Imposing) Background(Clerical) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Cursed Cardinal is a fallen shepherd who wields both holy and unholy magic to maintain dominion over those beneath him. Once a student of the Index Librorum Prohibitorum, he now consults forbidden texts that whisper truths too terrible for mortal minds. His blessings carry curses, his healing leaves scars, and his confessions extract secrets rather than granting forgiveness. He moves through the world draped in ecclesiastical authority while making pacts with forces beyond redemption, always balancing on the knife-edge between divine mandate and infernal corruption. Every exercise of power brings him closer to transformation - into something stranger, darker, and more terrible than even he can foresee.
+
+Cantrips:
+- Bind a target's hands with spectral chains for a moment.
+- Shroud yourself in darkness until you act or speak.
+- Speak words of penance that inflict Harm 1 on an unrepentant foe.
+- Create a lantern burning with soul-fire to reveal illusions.
+- Consecrate ground so one enemy falters on their next attempt within it.
+- Whisper the names of the damned, frightening one target into flight.
+
+1) By the Authority of the Church (Social +CHA)
+When you invoke your ecclesiastical authority to command or intimidate someone, roll+CHA.
+ WIN: They comply immediately and fear defiance.
+ HIT: They comply but choose one: they resent you and plot against you; a rival or inquisitor takes notice; your display of power unsettles witnesses who now suspect something darker.
+ MISS: They defy you openly, and your authority is publicly questioned. Harm 1 from the shock of rejection.
+
+2) The Weight of Sin (Thematic +WIS)
+When you confront someone with their sins or secrets, roll+WIS.
+ WIN: They are shaken into confession; you gain a Clue about their deepest secret and leverage over them.
+ HIT: They confess but choose one: they retaliate against you later; they try to manipulate your knowledge of them; the truth burdens you as much as it does them.
+ MISS: Their sin is worse than you imagined, and the revelation harms you. Harm 1 from psychic weight.
+
+3) A Blessing and a Curse (Magic)
+When you offer a boon to an ally or supplicant, choose one:
+- Grant them protection from their next source of harm; they owe you a debt they will repay when you demand.
+- Give them momentary clarity or courage for one task; they suffer Harm 1 as the blessing fades.
+- Shield them from detection by one pursuer; your own shadow grows darker and more noticeable to others.
+
+4) The Index of Forbidden Knowledge (Risk +INT)
+When you consult forbidden texts or occult sources for hidden truth, roll+INT.
+ WIN: You learn the secret and how to exploit it; gain a Clue.
+ HIT: You learn the secret but choose one: it drives a wedge between you and your allies; a dark force now knows you seek this knowledge; the truth costs you Harm 1 as it warps your mind.
+ MISS: The knowledge escapes you, but something in the text notices your attempt. A new threat emerges from what you disturbed.
+
+5) Confession of the Damned (Social +CHA)
+When you hear a confession and judge the penitent's worthiness, roll+CHA.
+ WIN: They reveal their deepest secret; you gain leverage and may grant absolution or damnation as you see fit.
+ HIT: They confess but choose one: they feel relief and become loyal to you; they feel dread and flee your presence; the confession reveals a connection to a larger conspiracy.
+ MISS: Their confession is false, designed to deceive you. You waste your authority on a lie, and they gain confidence in their deception.
+
+6) A Dark Eucharist (Magic +WIS)
+When you perform a twisted sacrament requiring sacrifice, roll+WIS.
+ WIN: The ritual succeeds; choose one powerful effect: temporary invincibility for yourself or an ally; control over a creature or spirit; a burst of dark energy that deals Harm 3 to all enemies nearby.
+ HIT: The ritual works but the sacrifice demands more than expected. Choose one: you lose a piece of your humanity (describe how); an innocent life is taken instead of the intended victim; the boon comes with a lingering curse affecting you or your ally.
+ MISS: The sacrament backfires. Harm 2 to yourself, and the sacrificed offering is consumed without granting power. Something hungers now that it has tasted.
+

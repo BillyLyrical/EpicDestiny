@@ -1,0 +1,39 @@
+[I] Crowds / The Slavers | Heart: 2 | Size: 2 | Morale: 3
+Population: ~30 recruiters, transporters, and auctioneers operating from warehouses, vans, and a single discreet showroom across the city.
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Vehicle) Kit(Subterfuge)
+
+The Slavers operate a discreet trade in human beings, recruiting through false kindness and selling to buyers who value discretion above all. Their lead recruiter, Miss Fink, believes in gentle methods - posing as social workers, teachers, or concerned neighbours. Her rival, the enforcer known as Mr. Gloom, prefers iron: break them fast, sell them hard. Between them lies the fault line of the operation: Fink's clean paper trail versus Gloom's bloody efficiency. The Slavers move their "cargo" through delivery vans with false floors, holding places disguised as warehouses or boarding houses, and a single discreet showroom where buyers inspect their purchases. They leave money trails, paper trails, and eventually - someone notices missing children.
+
+1) The Friend Routine (Social +CHA)
+When you pose as a concerned authority or kind stranger to lure a child away from their routine, roll+CHA.
+ WIN: They come willingly, trusting you completely. No one nearby notices anything wrong.
+ HIT: They come with you, but someone sees and will remember your face or vehicle. Gain 1 Clue about who saw.
+ MISS: The child resists or cries out; bystanders intervene and you must flee empty-handed. Step Morale down by 1 - the operation is now on edge.
+
+2) Human Cargo (Stealth +DEX)
+When you move a captive through the city to your holding place, roll+DEX.
+ WIN: You arrive without detection. Leave no trace of the abduction or transport.
+ HIT: You make it, but someone notices something odd - just not enough to act yet. Gain 1 Clue about who saw.
+ MISS: Your route is blocked or observed; you must abandon this captive or leave them in a worse place than before. Step Size down by 1 as your network scrambles to cover the gap.
+
+3) Break Their Will (Risk +WIS)
+When you isolate and break a captive's spirit to make them sellable, roll+WIS.
+ WIN: They submit completely, believing no one will ever come for them. The buyer gets exactly what they paid for.
+ HIT: They obey out of fear, but keep a flicker of defiance hidden - useful if they're sold to the wrong buyer, dangerous otherwise.
+ MISS: The breaking goes too far; the captive becomes catatonic or self-destructive, worth less than before. Step Morale down by 1 as your people argue over who failed.
+
+4) The Auctioneer's Tongue (Social +INT)
+When you negotiate the sale of a captive to a buyer, roll+INT.
+ WIN: You get top price and the buyer is eager for more business from you. Gain 1 Clue about other buyers in the market.
+ HIT: The deal goes through, but someone asks uncomfortable questions about the captive's origin. They'll be watching your next shipment.
+ MISS: The buyer backs out or reports you; the captive is returned to your hands with a stain on their reputation. Step Size down by 1 as your buyer network shrinks.
+
+5) The Chain Gang (Narrative)
+When you force an older captive to help abduct or break in a new one, no roll needed. The older captive does it efficiently, knowing exactly what works - they've been through it themselves. But step Morale down by 1: the resentment among your "cargo" grows, and eventually someone will try to run or fight back. If Morale reaches 1, one of them will succeed.
+
+6) The Cage's Whisper (Thematic +CON)
+When one of your own begins to see the humanity in their captives - their names, fears, families - roll+CON for that member.
+ WIN: They suppress it; business continues as usual.
+ HIT: They hesitate at a crucial moment - letting a captive go or showing mercy - but recover before anyone notices. Gain 1 Clue about what the captive knew or could have told them.
+ MISS: That slaver becomes unreliable, possibly turning informant or sabotaging the operation from within. Step Size down by 1 as you replace them and tighten security.
+

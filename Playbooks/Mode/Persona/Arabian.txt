@@ -1,0 +1,38 @@
+[II] Arabian | Heart: 3
+Signature: Looks(Imposing) Background(Trade) Drive(Duty) Weapon(Martial) Armour(Light) Mobility(Ridden) Kit(Influence)
+
+The Arabian is a warrior bound by an ancient code of honour that governs every aspect of life from hospitality to combat. They never break their word, answer every insult with formal response, and treat guests as sacred obligations. This rigid adherence creates both formidable reputation and constant complications - the traveller they shelter may be an enemy spy, the oath they swear may bind them to ruin, and the duel they demand may escalate into blood feud. Their honour is their greatest weapon and most fragile possession; a wound to it never heals.
+
+1) Sacred Word (Social +CHA)
+When you swear an oath that binds yourself to another party, roll+CHA.
+ WIN: The oath takes hold; both parties feel its weight. You gain a Clue about their true intentions.
+ HIT: The oath binds you firmly but they waver; choose one - they reveal a secret or pay a price now.
+ MISS: Your words bind only you; the other party feels no obligation and may exploit your commitment.
+
+2) Bread and Salt (Thematic)
+When you offer food and shelter to a traveller who asks, they become your guest bound by honour. While under your roof or within sight of your dwelling, you know if they intend harm. You may demand they reveal their purpose before accepting further hospitality. If they betray this bond while still your guest, Harm 1 as shame strikes them physically.
+
+3) Duel of Honor (Combat +DEX)
+When you challenge someone to formal combat to settle an insult or dispute, roll+DEX.
+ WIN: You defeat them cleanly; they must yield and apologise publicly before witnesses.
+ HIT: You win but at a cost; choose one - Harm 2 to yourself, your weapon is broken, or witnesses doubt the fairness of your victory.
+ MISS: They best you in honourable combat; their honour is vindicated and yours diminished before all who watched.
+
+4) Shield of the Tribe (Risk +CON)
+When you stand between your people and harm or insult, roll+CON.
+ WIN: You hold them back completely; your allies feel safe and inspired by your steadfastness.
+ HIT: You protect them but pay a price; choose one - Harm 3 to yourself, you must swear an oath to stay, or you alienate the threat's allies.
+ MISS: The harm reaches your people despite your efforts; someone close to you takes Harm 2 or suffers lasting shame.
+
+5) Mediator's Grace (Social +WIS)
+When you offer to mediate a dispute between two parties who both respect honour, choose one:
+ - You broker peace but must guarantee the terms with your own oath.
+ - You expose the dishonourable party; they lose face before witnesses present.
+ - You delay the conflict until both sides have cooled; neither may strike first for three days.
+
+6) Wound to Honor (Thematic +CHA)
+When an insult is made against you, your tribe, or a lady of status in your presence, roll+CHA.
+ WIN: Your response silences them; their honour is wounded and they must make amends publicly.
+ HIT: You wound their pride but provoke escalation; choose one - they challenge you to duel now, they rally allies against you, or Harm 1 as they strike back impulsively.
+ MISS: Your response falls flat or seems petty; the insult stands and others note your failure to answer properly.
+

@@ -1,25 +1,25 @@
 [I] Flaminia | Heart: 2
 Signature: Looks(Striking) Background(Outsider) Drive(Devotion) Weapon(None) Armour(Light) Mobility(Foot) Kit(Influence)
 
-Flaminia is the quintessential romantic dreamer - a passionate, idealistic Innamorata who lives and breathes for love. Her devotion to her beloved is unwavering, expressed through poetic language, grand gestures, and dramatic declarations. Sincere yet naive, she navigates love triangles and social obstacles with unshakable faith that true love conquers all, even when reality proves far more farcical than her dreams.
+Flaminia is the quintessential romantic dreamer, a passionate idealist who lives and breathes for love. Her devotion to her beloved is unwavering, expressed through poetic language, grand gestures, and dramatic declarations. Sincere yet naive, she navigates love triangles and social obstacles with unshakable faith that true love conquers all, even when reality proves far more farcical than her dreams.
 
 1) Poetic Declaration (Social +CHA)
 When you declare your love in heartfelt poetic terms to your beloved, roll+CHA.
- WIN: They are moved beyond reason; they will do anything you ask this scene.
- HIT: They are touched but distracted by the poetry itself, missing what you actually need.
- MISS: You accidentally declare love to the wrong person or at the worst possible moment.
+ WIN: They are moved beyond reason and will do anything you ask this scene.
+ HIT: They are touched but distracted by the poetry itself, missing what you need.
+ MISS: You accidentally declare love to the wrong person at the worst moment.
 
 2) Grand Gesture (Performance +DEX)
 When you stage an extravagant romantic display for all to see, roll+DEX.
  WIN: Everyone is swept up; your beloved feels chosen above all others present.
  HIT: It works but attracts a jealous rival who now watches you both closely.
- MISS: The gesture collapses into farce - wrong flowers, broken music, public humiliation.
+ MISS: The display collapses into farce and a rival steps forward to console them.
 
 3) Jealous Fire (Social +WIS)
 When you confront your beloved about their wandering affections, roll+WIS.
  WIN: They confess everything and swear off all others before you.
- HIT: You learn the truth but they are now defensive and distant from you.
- MISS: Your accusations reveal nothing; instead, you have given them an excuse to leave.
+ HIT: You learn the truth but they become defensive and distant from you.
+ MISS: Your accusations reveal nothing; instead, you give them an excuse to leave.
 
 4) Defiant Devotion (Risk +CON)
 When you defy authority or convention to be with your beloved, roll+CON.
@@ -34,5 +34,5 @@ When you give up what matters most to save your beloved, choose one: take Harm 2
 When you share your idealized vision of what love could be with others, roll+INT.
  WIN: They are inspired to act bravely for their own loves this scene.
  HIT: They are moved but see flaws in the vision that trouble them privately.
- MISS: Your vision sounds naive or mad; they pity or mock you openly.
+ MISS: Your vision sounds naive or mad; they mock you openly and turn away.
 

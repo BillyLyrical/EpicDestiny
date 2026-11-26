@@ -1,0 +1,42 @@
+[I] Alignment / Boring Pompous Satanist | Heart: 2
+Caster: Level I: Eldritch (Curse, Pact)
+Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A self-important practitioner of dark arts who believes themselves a rising agent of infernal power. Their rituals are elaborate, their speeches grandiose, and their results... modest at best. They overcomplicate everything in pursuit of an image of terrifying significance that rarely matches reality. Yet occasionally, through sheer theatrical persistence, they achieve something genuine - usually with embarrassing side effects.
+
+1) Grandiose Proclamation (Social +CHA)
+When you deliver an overly dramatic speech to intimidate or inspire, roll+CHA.
+ WIN: Your audience is struck with terror or awe; one NPC flees, yields, or reveals a secret.
+ HIT: They are affected but choose one: they misinterpret your intent, you reveal too much about yourself, or an ally openly rolls their eyes.
+ MISS: Everyone realises you're full of hot air; one NPC mocks you aloud and another loses faith in you entirely.
+
+2) Ritual of Inconvenience (Magic +INT)
+When you perform an elaborate ritual to achieve a simple goal, roll+INT.
+ WIN: The ritual works but takes twice as long as necessary while you explain every step pompously.
+ HIT: It works but choose one: unintended side effect affects you or an ally, it requires an absurd component you must improvise, or it draws the attention of something curious nearby.
+ MISS: The ritual fails spectacularly; you waste all your materials and suffer Harm 1 from your own backfire.
+
+3) Pretentious Invocation (Thematic +WIS)
+When you call upon dark forces or ancient powers for aid, roll+WIS.
+ WIN: They respond with cryptic but genuine assistance that advances your goal in an unexpected way.
+ HIT: They respond but choose one: their help comes with a steep price they immediately demand, they mock your incompetence while helping, or their presence draws unwanted attention from nearby creatures.
+ MISS: The forces ignore you entirely, and something else notices the failed summoning attempt.
+
+4) Dramatic Flourish (Performance +DEX)
+When you add unnecessary theatrics to a physical action, roll+DEX.
+ WIN: Your theatrics distract everyone present; you gain an opening to act while others watch in confusion or awe.
+ HIT: They have an effect but choose one: you draw unwanted attention from beyond the immediate area, you waste time that could be used more productively, or your allies are visibly embarrassed by your antics.
+ MISS: Your theatrics backfire; you make a fool of yourself and suffer Harm 1 from your own clumsiness.
+
+5) Overcomplicated Scheme (Narrative +INT)
+When you devise an unnecessarily complex plan to solve a problem, roll+INT.
+ WIN: The plan works but requires multiple steps that must be executed in precise order with no room for error.
+ HIT: It works but choose one: it relies on too many unreliable factors that could fail independently, it takes far longer than necessary and everyone grows restless, or it creates new problems while solving the old one.
+ MISS: Your plan backfires horribly; you're left scrambling to fix the mess you've created and lose any advantage you had.
+
+6) Ineffectual Curse (Magic +WIS)
+When you place a curse or hex on someone, roll+WIS.
+ WIN: The curse works but is more annoying than harmful - they sneeze constantly, hear faint whispering, or find all their buttons undone.
+ HIT: It works but choose one: it's easily broken by anyone with basic magical knowledge, it backfires and affects you or an ally instead, or it draws the attention of something malevolent that takes interest in your target.
+ MISS: The curse fails entirely, and your target realises how pathetic you are; they gain confidence against you.
+

@@ -1,0 +1,35 @@
+[I] 4 Colour Supers / The Drunk Detective | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Justice) Weapon(Improvised) Armour(None) Kit(Subterfuge)
+
+A stumbling philosopher-king of the dive bars, solving crimes between blackouts and bad decisions. This detective finds truth at the bottom of a bottle—if they can remember it in the morning. They win by losing everything but the case, trading sobriety for insight and dignity for results. The barstool sees more than the squad room ever will.
+
+1) Liquid Intuition (Exploration +WIS)
+When you follow a hunch born of drink, roll+WIS.
+ WIN: You uncover a clue everyone else missed; gain 1 Clue.
+ HIT: You're right but the truth is uglier than expected; take Harm 1 from the revelation.
+ MISS: Your intuition leads you astray; someone notices your mistake and exploits it against you.
+
+2) Barstool Confessional (Social +CHA)
+When you buy a round and press for secrets, roll+CHA.
+ WIN: Choose 3: They reveal their deepest secret / You learn who they're working for / They admit guilt outright / You discover their weakness / They owe you a favour.
+ HIT: Choose 2 but everyone at the bar hears what was said.
+ MISS: They clam up and someone else in the room takes offence; take Harm 1 from a thrown bottle or sharp elbow.
+
+3) Functional Alcoholic (Risk +CON)
+When injury, poison, or despair would stop you, drink deep and keep going. You ignore one source of Harm until last call tonight. At last call, that Harm returns doubled.
+
+4) Blurred Justice (Combat +STR)
+When you swing in a blackout rage at someone who wronged you, roll+STR.
+ WIN: They're down and out; you won't remember doing it but the job's done.
+ HIT: You knock them unconscious but break something important nearby or on yourself; take Harm 1.
+ MISS: You miss entirely and wake up later with a hangover and their friends closing in.
+
+5) The Morning After (Exploration +INT)
+When you piece together last night's events from bruises, receipts, and empty bottles, roll+INT.
+ WIN: The puzzle snaps into focus; gain 2 Clues about what happened.
+ HIT: You reconstruct most of it but one vital detail is missing; gain 1 Clue.
+ MISS: Your memory fills the gap with fiction; you're confident in a wrong conclusion and act on it.
+
+6) Sympathetic Bartender (Social)
+When you need help from the night-shift underworld, call on your regulars. Once per session, a bartender will hide you, lie for you, or hand you something useful under the counter at no cost to you.
+

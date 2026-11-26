@@ -1,0 +1,38 @@
+[I] Persona / Arrogant Dickhead | Heart: 1
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Arrogant Dickhead believes they are superior to everyone around them and acts accordingly. They belittle others, charge in without thinking, offer unsolicited condescending advice, and never admit fault. Their inflated ego masks a deep insecurity - they need constant validation but push people away with their behaviour. They create complications wherever they go, making enemies of those they should ally with and overextending themselves through reckless confidence. Yet beneath the bluster lies a strange resilience: their refusal to acknowledge defeat can sometimes carry them through situations that would break more humble souls.
+
+1) Superiority Complex (Social +CHA)
+When you belittle someone to assert dominance over them, roll+CHA.
+ WIN: They shrink back, conceding your superiority. You gain a Clue about their weakness or insecurity.
+ HIT: They submit but harbour resentment. Choose one: they plot against you later, or an ally witnesses and judges you harshly.
+ MISS: Your attempt exposes your own insecurity. They call you out publicly, and everyone present sees through your act.
+
+2) Overconfident Plan (Risk +DEX)
+When you charge into a situation without proper preparation, roll+DEX.
+ WIN: Your boldness catches everyone off guard. You seize the advantage before anyone can react.
+ HIT: You gain an opening but create a new problem. Choose one: you leave yourself exposed to attack, your allies must cover your reckless mistake, or you destroy something valuable in the process.
+ MISS: Your plan collapses under its own weight. You take Harm 2 and find yourself in a worse position than before.
+
+3) Condescending Explanation (Social +INT)
+When you explain something in a patronizing way to demonstrate your superior knowledge, roll+INT.
+ WIN: They understand completely and are impressed by your insight. You gain their trust or cooperation.
+ HIT: They grasp the point but feel humiliated. Choose one: they become hostile toward you, they share your explanation with others who mock it, or you reveal a gap in your own knowledge.
+ MISS: Your explanation is wrong or irrelevant. Everyone present sees you as ignorant, and you lose all credibility on the subject.
+
+4) Blame Shift (Narrative +WIS)
+When you deflect responsibility for a failure onto someone else, roll+WIS.
+ WIN: They accept the blame without protest. You escape consequences entirely.
+ HIT: They take the fall but mark you as untrustworthy. Choose one: they become openly hostile, your allies lose faith in your leadership, or the person you blamed reveals your manipulation to others.
+ MISS: Your attempt is transparent. Everyone sees who is truly at fault - you - and their resentment doubles.
+
+5) Unearned Confidence (Thematic)
+When you bluff your way through a situation requiring expertise you lack, declare what you claim to know and gain the benefit of that knowledge for this scene only. However, if anyone directly tests or challenges your claim before the scene ends, they may call you out. If they do, everyone present learns you knew nothing at all - no roll needed.
+
+6) Infallible Ego (Narrative +CON)
+When someone proves you wrong or exposes a flaw in your position, you may refuse to concede. Roll+CON.
+ WIN: You double down so convincingly that they begin to doubt themselves. They abandon their challenge.
+ HIT: You maintain your stance but at a cost. Choose one: you must take Harm 1 from the stress of holding onto your delusion, you alienate everyone watching, or you commit yourself to an impossible course of action.
+ MISS: Your refusal cracks under pressure. You admit fault publicly and lose all face before those present.
+

@@ -1,0 +1,41 @@
+[I] 4 Colour Supers / The Satanist | Heart: 2
+Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A street-level manipulator who trades in secrets, curses, and small-time pacts with forces far beyond their control. You offer tempting deals to desperate souls, whisper curses that manifest as omens and misfortune, and draw blood sigils that barely hold back what they summon. Every bargain carries a price, every ritual risks inviting something uninvited, and your growing marks of corruption remind you that you are not the master here; you are merely the middleman.
+
+1) Infernal Bargain (Social +CHA)
+When you offer a corrupt deal to someone in desperate need, roll+CHA.
+ WIN: They accept; you gain leverage over them and learn one dark secret they have buried.
+ HIT: They take the deal but demand something terrible in return, or the Devil notices your meddling.
+ MISS: The deal collapses publicly, exposing both of you; they flee or turn hostile.
+
+2) Whispered Curses (Magic +INT)
+When you utter a blasphemous curse upon a foe, roll+INT.
+ WIN: Choose two: supernatural omen follows them, their next critical action fails, you learn their greatest fear.
+ HIT: Choose one, but the curse lingers near you too - you share the misfortune.
+ MISS: The curse rebounds; you suffer the omen or failure yourself while they escape unharmed.
+
+3) Blood Sigil (Crafting +WIS)
+When you draw a forbidden sigil in blood, roll+WIS.
+ WIN: Choose one effect: weakens all who cross it, marks a target so you always know their direction, opens fleeting gateway to somewhere unnatural.
+ HIT: It works, but the blood was not enough - something else slips through with it.
+ MISS: The sigil burns you instead; Harm 1 and the mark spreads visibly across your skin.
+
+4) Pact-Bound Resilience (Recovery +CON)
+When you would suffer harm from a blow or wound, roll+CON.
+ WIN: Call upon your dark patron to endure it; shrug off the harm entirely, but next time you rest describe nightmare-visions of your debt coming due.
+ HIT: Resist the worst of it - Harm 1 instead - but visible corruption appears (blackened eyes, dark veins).
+ MISS: The patron takes more than expected; Harm 2 and a permanent mark of corruption forms on your body.
+
+5) Eyes of the Abyss (Exploration +WIS)
+When you stare into someone's soul to uncover their sins, roll+WIS.
+ WIN: Ask three questions from the list about their worst deed, who they wish to damn, what they would sell their soul for, where their moral line lies.
+ HIT: Ask one question, but they sense your intrusion and become wary or hostile.
+ MISS: You glimpse too much; Harm 1 as fragments of their guilt overwhelm you, and they know you saw.
+
+6) Dark Congregation (Performance +CHA)
+When you gather lost souls or cultists for a ritual, roll+CHA.
+ WIN: Summon enough power for one major effect: localized supernatural phenomenon, temporary weak demonic ally, prophetic vision of doom.
+ HIT: The ritual works but participants are changed - more fanatical, desperate, or altered physically.
+ MISS: Something arrives uninvited; Harm 1 to you and the congregation scatters in terror.
+

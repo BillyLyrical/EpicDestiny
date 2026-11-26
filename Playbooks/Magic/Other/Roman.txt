@@ -1,0 +1,86 @@
+# The Roman Grimoire
+
+A weathered leather-bound volume inscribed with wax tablets bound by iron clasps, its pages filled with the ritual formulae and omen-reading techniques passed down through generations of Roman haruspices and augurs. This grimoire encodes the transactional magic of the old religion - do ut des, I give so that you may give in return. Each spell requires proper observance: the correct words spoken at the right moment, offerings made to appease the divine attention, and careful interpretation of signs from birds, entrails, and lightning. The magic here is not wild or spontaneous; it is formal, legalistic, and bound by ancient precedent. Those who wield these arts understand that the gods are always watching for breaches in protocol, and that every favour extracted carries a price yet to be named.
+
+## Cantrips
+- Trace protective sigils in dust on doorframes
+- Call forth a brief gust of wind from empty air
+- Make coins rattle as if tossed by invisible hands
+- Cause a single candle flame to burn blue for an instant
+- Whisper words that echo as if spoken by many voices
+- Make water in a cup ripple without touch
+
+## Spells
+
+1) Augury of the Flight (I, Divination/Exploration, WIS)
+When you observe the flight of birds or pattern of entrails to read the will of the gods before taking action:
+ WIN: Ask the GM two of the following questions; they will answer truthfully: Which path offers the least danger? What hidden threat awaits us? Do the gods favour this course of action?
+ HIT: Ask one question from the list, but the gods demand an immediate small offering (coin, wine, or blood) to clear the omen.
+ MISS: The signs are dark and misinterpreted. The GM gives you false confidence, and you take -1 forward on your next action. Mark XP.
+
+2) Defixio (I, Curse/Social, CHA)
+When you scratch an enemy's name onto a lead tablet and pierce it with a nail to hex their fortune:
+ WIN: Choose a target you can see or know well. Name one specific action (e.g., "striking with a sword" or "lying to the guard"). They take -2 ongoing to that action for the scene.
+ HIT: The hex takes root, but choose 1: the target immediately senses who cursed them, the curse reflects onto you for a single action, or the tablet breaks after one use.
+ MISS: The curse rebounds entirely upon you, inflicting the hex on your next key action. Mark XP.
+
+3) Invocation of Mars (I, Holy/Combat, STR)
+When you call upon Mars Gradivus to instil martial fury into yourself or an ally standing near you:
+ WIN: The target gains +1 ongoing to all Combat moves for the rest of the scene and inflicts +1 harm.
+ HIT: The target gains the martial fury, but choose 1: they cannot distinguish friend from foe at a distance, they must advance relentlessly toward the nearest threat, or they suffer 1 harm from exhaustion when the scene ends.
+ MISS: The war-god demands blood; you suffer 1 harm directly and your weapon breaks or slips from your hand. Mark XP.
+
+4) Veil of Laverna (I, Glamour/Stealth, DEX)
+When you pray to the goddess of secrets to cloak yourself in shadow and silence as you move through a guarded area:
+ WIN: You become completely unnoticeable to mundane senses for as long as you move quietly and make no attacks.
+ HIT: You pass unseen, but choose 1: the veil flickers if you move faster than a walk, you leave distinct footprints behind, or the illusion ends the moment someone touches you.
+ MISS: Laverna rejects your deceit. A sharp sound alerts nearby guards directly to your position. Mark XP.
+
+5) Genius Loci (I, Elemental/Exploration, INT)
+When you commune with the guardian spirit of a natural place or structure you currently occupy:
+ WIN: The spirit reveals one hidden secret of the area (a passage, a trap, or a vulnerability) and grants your party safe passage through its domain.
+ HIT: The spirit speaks, but it demands a favour or sacrifice before it will grant safe passage or reveal its secret.
+ MISS: You offend the spirit. The local terrain becomes hostile (collapsing stone, tangling roots, or blinding dust). Mark XP.
+
+6) Devotio (I, Holy/Risk, CON)
+When you consecrate your own life force to the gods of the Underworld to turn the tide in a desperate moment:
+ WIN: All allies within sight immediately heal 2 harm, clear 1 debuff, and gain +1 forward.
+ HIT: The sacrifice works, but choose 1: you take 2 harm directly, your armour is permanently shattered, or you are rendered unconscious for the rest of the scene.
+ MISS: The Underworld gods take your offering without granting aid. You suffer 3 harm and mark a severe debuff. Mark XP.
+
+7) Aegis of Minerva (II, Abjuration/Defense, INT)
+When you raise your hands and chant the protective decrees of Minerva to shield your squad from assault:
+ WIN: Create a shimmering barrier around a large group or small fortification. The barrier absorbs all incoming ranged attacks and spell effects for the rest of the scene.
+ HIT: The barrier holds, but choose 1: melee attacks can still press through, maintaining it requires your complete focus (you cannot move or act), or the shield breaks after absorbing one massive blow.
+ MISS: The barrier shatters instantly upon creation, sending a shockwave that knocks you and your allies prone. Mark XP.
+
+8) Rite of the Vestals (II, Restoration/Recovery, WIS)
+When you tend a sacred flame to purge disease, poison, or rot from a community gathered around it:
+ WIN: All allies and up to a dozen locals are completely cured of non-magical ailments and recover from fatigue.
+ HIT: The ailment is cured, but choose 1: the sacred flame burns out and requires rare ingredients to relight, the caster takes on a mild version of the affliction for a day, or the process takes several hours of uninterrupted chanting.
+ MISS: The corruption overwhelms the flame, spreading to another target nearby. Mark XP.
+
+9) Evocatio Deorum (II, Banishing/Narrative, CHA)
+When you perform a grand ritual to convince the patron deity of a rival city or army to abandon them and join your side:
+ WIN: The enemy loses their divine favour. Their morale breaks, their fortifications weaken, and their leaders take -2 ongoing to command for the remainder of the campaign.
+ HIT: The deity departs, but choose 1: they demand a massive temple built in your home city, they require a valuable artefact as tribute, or they remain neutral rather than supporting your side.
+ MISS: The enemy deity takes offence at your audacity, striking your forces with a sudden plague or severe weather event. Mark XP.
+
+10) Triumph of Bacchus (II, Charm/Performance, CHA)
+When you host a grand feast and channel the god of madness to sway an entire settlement into frenzy:
+ WIN: The town or city descends into a state of wild celebration and frenzy. NPCs forget their grudges, guards abandon their posts, and key targets become easily manipulated for a full day.
+ HIT: The frenzy takes hold, but choose 1: the revelry escalates into destructive rioting, your party is swept up in the madness and loses track of time, or key NPCs remember everything once sober.
+ MISS: The madness turns dark and violent. The crowd turns into an angry mob directed at you and your companions. Mark XP.
+
+11) Pax Deorum (III, Blessing/Narrative, WIS)
+When you enact a nation-wide covenant with the High Pantheon to usher in a golden age of prosperity for your faction:
+ WIN: For the rest of the campaign, your nation or faction gains immunity to natural disasters, crops yield double, and all military forces gain +1 ongoing on all moves.
+ HIT: The covenant is sealed, but choose 1: the gods require an annual sacrifice of immense wealth, a major taboo must be strictly enforced across the realm, or one god feels slighted and curses a major noble bloodline.
+ MISS: You anger the high council of gods. Cataclysmic thunderbolts and earthquakes strike your capital city. Mark XP.
+
+12) Gates of Janus (III, Spatial/Combat, INT)
+When you open the mystical double gates of war to shift the battlefield across reality itself during a decisive engagement:
+ WIN: You alter reality to swap two massive locations across the world (e.g., placing an entire enemy legion into an active volcano, or bringing your home citadel to reinforce a siege).
+ HIT: The spatial shift succeeds, but choose 1: a rift to the Void remains open between the two locations, the environmental shock damages both armies equally, or the gates freeze open, allowing entities from beyond to spill through.
+ MISS: The gates collapse inward, trapping you and your squad in a dimensional pocket between worlds. Mark XP.
+

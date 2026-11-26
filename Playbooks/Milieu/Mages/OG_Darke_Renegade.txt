@@ -1,0 +1,47 @@
+[II] OG Darke Renegade | Heart: 3
+Caster: Level II: Eldritch (Void)
+Signature: Looks(Striking) Background(Underworld) Drive(Revenge) Weapon(Light) Armour(Light) Mobility(Vehicle) Kit(Subterfuge)
+
+The OG Darke Renegade is a brooding antihero draped in spiked blackleather, perpetually scowling while maintaining immaculate pomade-slicked hair. They strike from shadows with ultraviolent precision, ride a mysterious motorcycle into battle, and wield edgy void magic that sometimes spirals beyond their control. Haunted by ghosts of those they failed or killed, they pursue vengeance with theatrical flair - yet their intense presence unnerves allies as much as it terrifies enemies. The gap between their carefully constructed image of cool, controlled solitude and the chaotic reality of their consuming past defines every encounter.
+
+Cantrips:
+- Flicker any light into cold blue flame for a few seconds.
+- Make your voice echo as if spoken from far away.
+- Cause shadows in a room to briefly detach and move independently.
+- Create a momentary chill that makes everyone's skin crawl.
+- Make an object seem heavier or lighter than it actually is.
+- Whisper through the wind so only one person nearby can hear.
+
+1) Strike From The Shadows (COMBAT +DEX)
+When you ambush an enemy from concealment, roll+DEX.
+ WIN: Deal Harm 3 and vanish back into cover unseen.
+ HIT: Deal Harm 2 but leave a trace - a dropped item, scuff mark, or lingering shadow that marks your position.
+ MISS: Your strike is clumsy; the target takes Harm 1 and spots you clearly, gaining the initiative.
+
+2) Rival's Attention (SOCIAL +CHA)
+When you cross paths with your recurring rival in a tense situation, roll+CHA.
+ WIN: Choose two - they offer indirect aid; reveal a useful secret about shared enemies; acknowledge your skill publicly.
+ HIT: Choose one of the above, but they demand a favour in return before helping further.
+ MISS: They mock your efforts openly and gain an advantage over you both.
+
+3) Shadow Step (MAGIC +INT)
+When you teleport between shadows to reposition or escape, roll+INT.
+ WIN: Appear exactly where intended; leave behind a shadowy decoy that persists for a moment.
+ HIT: Arrive slightly off-target or leave a trace - displaced air, cold spot, or brief flicker of light.
+ MISS: You arrive but the shadows recoil from you; take Harm 1 and your position is obvious to all.
+
+4) Iron Horse Charge (RISK +DEX)
+When you ride your motorcycle into battle or through danger, roll+DEX.
+ WIN: Deal Harm 2 to all in your path and terrify them; allies gain a clear opening.
+ HIT: Deal Harm 1 to those in your path but take Harm 1 from the chaos yourself.
+ MISS: The charge goes awry; you take Harm 2 and your motorcycle is damaged or stuck.
+
+5) Pact Of Vengeance (THEMATIC Choice)
+When pursuing an enemy tied to your dark past, invoke your pact once per session. The GM must give you a Clue about their location, weakness, or plans. But mark the cost: describe one way your vengeance consumes you - a scar forms, a memory fades, or a shadow follows you closer than before.
+
+6) Brooding Presence (SOCIAL +CHA)
+When you let your full intensity show to unnerve or intimidate others, roll+CHA.
+ WIN: They falter - an enemy hesitates, an ally becomes cautious but respectful, a witness is shaken into silence.
+ HIT: They're unnerved but also suspicious; they back off while watching you more closely for signs of instability.
+ MISS: Your intensity reads as madness; someone nearby panics or calls for help, drawing unwanted attention to your group.
+

@@ -1,0 +1,41 @@
+[I] Fairy / Gremlin | Heart: 2
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical)
+
+Gremlins are fey from the age of machines, wiry tricksters whose manic curiosity drives them to tinker with anything mechanical. They thrive on disruption, finding joy in the unexpected and absurd. Their pranks carry biting irony - gifts that help yet curse, solutions that create new problems. Not merely destructive, they are artists of chaos who weave glitches into the fabric of technology.
+
+1) Glitch in the System (RISK +INT)
+When you tamper with a machine or mechanism to make it behave differently, roll+INT.
+ WIN: It does exactly what you intend - breaks, enhances, or misbehaves as planned.
+ HIT: It works but with an ironic side effect that slightly helps your enemies or embarrasses you.
+ MISS: The machine rebels spectacularly, dealing Harm 2 to you and creating a new problem for everyone nearby.
+
+2) Mischief's Veil (STEALTH +DEX)
+When you use machinery or shadows to hide or escape notice, roll+DEX.
+ WIN: You vanish completely, leaving no trace behind.
+ HIT: You slip away but leave a clue - a dropped tool, odd noise, or your distinctive mark.
+ MISS: Your hiding spot betrays you; the mechanism malfunctions loudly and draws attention directly to you.
+
+3) Tinker's Curse (SOCIAL +CHA)
+When you bestow a "gift" of your making on someone who accepts it willingly, choose one:
+- It works perfectly but carries a hidden ironic flaw that will reveal itself at an inconvenient moment.
+- The curse is obvious to everyone, yet the recipient cannot resist using it anyway.
+- You know exactly when and how the gift will fail, giving you leverage over its owner.
+
+4) Chaos Circuit (MAGIC +WIS)
+When you channel fey energy into a machine to make it act on your behalf temporarily, roll+WIS.
+ WIN: The machine becomes a loyal temporary ally for the scene, acting cleverly as you direct.
+ HIT: It obeys but with unpredictable enthusiasm - helpful yet destructive in equal measure.
+ MISS: The machine turns hostile, targeting you or an ally and dealing Harm 2 before calming down.
+
+5) Fey Resilience (RECOVERY +CON)
+When you endure harm from a machine or technological source, roll+CON.
+ WIN: You absorb the energy, shrugging off all Harm and gaining momentary speed or insight.
+ HIT: You take only Harm 1 instead, but your hands shake with jittery energy for the rest of the scene.
+ MISS: The energy overwhelms you; you take full Harm plus one odd malfunction in your own fey nature.
+
+6) Gremlin's Gambit (RISK +INT)
+When you sacrifice a piece of machinery to achieve a greater effect in a desperate moment, roll+INT.
+ WIN: The sacrifice empowers you with a powerful boon - choose one dramatic advantage for the scene.
+ HIT: It works, but the loss is significant and the effect proves unstable or short-lived.
+ MISS: The sacrifice is wasted; the machinery turns against you, dealing Harm 2 and creating chaos.
+

@@ -1,0 +1,42 @@
+[II] Crowds / The Wild Bunch | Heart: 2 | Size: 1 | Morale: 3
+Population: 8-14 aging outlaws in a dusty wagon train or fortified hideout, led by one named Gunfighter
+Signature: Looks(Ragged) Background(Underworld) Drive(Revenge) Weapon(Heavy) Armour(Light) Mobility(Vehicle) Kit(Survival)
+
+The Wild Bunch is a band of ruthless, weathered outlaws who embrace loud, slow-motion bloodshed as their way of life. Their named Gunfighter steers the crew toward increasingly desperate jobs, while rival leads argue over loot shares and survival tactics. The fault line runs deep: some members want to retire with what they have, others crave one final blaze of glory. They move in a battered wagon train, leaving trails of whiskey bottles, spent shells, and bodies behind them. Their reputation for slaughter walks ahead of them, but their numbers dwindle with every job.
+
+1) Devil's Payday (Social +CHA)
+When your lead demands tribute or payment through sheer intimidation and terror:
+ WIN: They pay in full, trembling. Gain a Clue about their hidden reserves or contacts.
+ HIT: They pay, but choose one: they secretly plot revenge, or leave evidence tying you to the extortion.
+ MISS: They refuse and open fire. The situation escalates into immediate bloodshed with no reward.
+
+2) Ride or Die (Combat +STR)
+When you lead a violent headfirst charge against an enemy position with your crew:
+ WIN: You break through enemy lines, dealing Harm 2 to those in your path. Your crew gains a clear route forward.
+ HIT: You break through, but choose one: step Size down by 1 as members take heavy fire, or your lead takes Harm 2.
+ MISS: The charge falters under heavy fire. Your crew is pinned down and Morale drops by 1.
+
+3) Bullets and Blood Oaths (Thematic +WIS)
+When you swear a violent oath of vengeance or loyalty in the heat of battle:
+ WIN: Your crew is inspired by your absolute resolve. Step Morale up by 1 and gain a Clue about enemy weakness.
+ HIT: Your oath binds the crew, but choose one: you must act on it immediately regardless of risk, or an innocent bystander is put in direct danger.
+ MISS: Your oath rings hollow. Your crew loses faith in your leadership; Morale drops by 1 and enemies exploit this.
+
+4) Gutshot and Glory (Recovery +CON)
+When you push through grievous injury to keep fighting alongside your crew:
+ WIN: You shrug off the pain, dealing Harm 2 to your nearest foe. Your crew fights on without faltering.
+ HIT: You fight on, but choose one: suffer a permanent scar or debility, or collapse in exhaustion immediately after the scene.
+ MISS: The injury overwhelms you. You collapse, leaving your crew vulnerable; step Size down by 1.
+
+5) Dynamite & Lead (Crafting +INT)
+When you rig explosives or set up heavy mounted firepower for a violent trap:
+ WIN: The trap detonates with terrifying precision, dealing Harm 3 to enemies in the blast zone and destroying their cover.
+ HIT: It detonates, but choose one: the explosion causes massive collateral damage to your own position (Harm 1 to nearby crew), or the gear is destroyed in the blast.
+ MISS: The fuse fails or detonates prematurely, inflicting Harm 2 directly on your crew and revealing your position.
+
+6) Slow-Motion Last Stand (Combat +DEX)
+When you initiate a desperate bloody last stand against overwhelming enemy forces:
+ WIN: You carve a path through the enemy, dealing Harm 3 to those who advance while taking no harm yourself. Gain a Clue about escape routes.
+ HIT: You fight like a demon, but choose one: step Size down by 1 as members absorb damage, or leave behind a wounded comrade for the enemy to finish.
+ MISS: You are overwhelmed by fire. Your position is destroyed; step Morale down by 2 and your crew suffers Harm 2.
+

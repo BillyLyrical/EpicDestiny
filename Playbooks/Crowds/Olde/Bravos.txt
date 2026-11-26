@@ -1,0 +1,40 @@
+[I] Crowds / Bravos | Heart: 2 | Size: 2 | Morale: 3
+Population: ~30 gutter-cutthroats and alley-bravos operating across six city districts, never more than a dozen gathered at once
+Caster: Level I: Arcane (Runic)
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+The Bravos are a feral guild of medieval street thugs who rule mud-slicked gutters through extortion, turf violence, and whisper-spells. Their named lead, the Alley Deacon, demands absolute omertà while secretly hoarding protection coin for his own escape. Rank-and-file bravos resent this greed but fear the Deacon's cursed tattoos more. The guild's fault line runs between those who want to expand into wealthy merchant wards and those content with extorting taverns and beggar-posts. They operate in small cells of four or five, never massing openly; their Size reflects how many corners they currently control rather than bodies present at once. When the night watch sweeps an alley, bravos melt into cellars, rooftops, and sewer grates - but this dispersal means they cannot reinforce each other quickly unless the Deacon sounds his brass knuckle-horn.
+
+1) Omertà of the Gutter (Risk +CON)
+When your lead or a captured bravo faces severe interrogation or torture without giving up crew secrets, roll+CON.
+ WIN: You endure it stoically; gain a Clue about your interrogator's methods and step Morale up by 1.
+ HIT: You hold out without speaking, but choose 1: bear a permanent nasty scar, take Harm 2 to the squad, or let the watch seize your stash in this district.
+ MISS: You break under pain; step Morale down by 1, reveal your hideout location, and the interrogator takes your lead into custody.
+
+2) Alley-Ghost Vanishing (Stealth +DEX)
+When you disappear into the labyrinthine urban sprawl, sewers, or shadowed rooftops after a crime, roll+DEX.
+ WIN: You vanish completely without a trace; gain a Clue about pursuer weaknesses and step Morale up by 1.
+ HIT: You slip away, but choose 1: leave behind a bloodstain or dropped item, get spotted by an eerie alley-prowler, or spend one bravo as bait who gets separated.
+ MISS: The night watchmen corner you in a blind alley; take Harm 2 and the watch seize your stolen goods.
+
+3) Cobblestone Improvisation (Crafting +INT)
+When you turn cobblestones, lantern oil, broken glass, or scrap metal into quick weapons or distractions under pressure, roll+INT.
+ WIN: You fashion a deadly tool that functions cleanly; gain a Clue about the enemy's blind spots.
+ HIT: It works, but choose 1: it breaks after a single use, it causes Harm 1 to an innocent bystander, or it draws immediate watchmen attention.
+ MISS: The device backfires horribly; take Harm 1 and your pursuers close within striking distance.
+
+4) Blood-Tithe Extortion (Social +CHA)
+When you leverage your gang's violent reputation to intimidate merchants into paying protection money, roll+CHA.
+ WIN: They yield without a fight; gain their cooperation or immediate payment and step Morale up by 1.
+ HIT: They hesitate; choose 1: spend one bravo as muscle to back up your threat, settle for a lesser cut, or draw the eye of a rival crew leader.
+ MISS: They call your bluff and hire mercenary guards; step Morale down by 1 and lose access to their shop's cellar stash.
+
+5) Call the Ribalds (Narrative)
+When you whistle up backup from your gang's territorial corners (requires Size 2+ and Morale 3+), your crew arrives armed with bludgeons and lanterns within one scene. If Morale is 4+, they arrive immediately but step Morale down by 1 as the strain of massing shows. If Size drops to 1 during the encounter, your backup thins out - choose which alley to abandon as bravos peel off to guard empty corners.
+
+6) Gallows-Mark Warding (Magic +WIS)
+When you carve cursed tallow-symbols or bone-marks into alley walls to ward your turf against rivals and spirits, roll+WIS.
+ WIN: The mark holds supernatural dread; choose 2: rivals hesitate when entering, the gang senses intruders instantly, or ghostly whispers reveal hidden secrets about pursuers.
+ HIT: The mark works, but choose 1: it requires a blood-offering (suffer Harm 1), it draws eerie spirit-vermin to the alley, or it fades after one scene.
+ MISS: The ward backfires, inviting a ghastly urban haunting; step Morale down by 1 and take Harm 1 from the unleashed entity.
+

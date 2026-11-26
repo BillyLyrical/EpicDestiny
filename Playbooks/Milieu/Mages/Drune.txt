@@ -1,0 +1,47 @@
+[II] Drune | Heart: 3
+Caster: Level II Primal (Flora), Necromancy
+Signature: Looks(Ragged) Background(Rural) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Drune is a dark druid who twists nature's energies toward decay and death, drawing power from the sourlands they create. Where other druids nurture growth, the Drune accelerates the world's slow rot, commanding blighted creatures and undead servants while their own body gradually succumbs to the corruption they wield. Each act of power expands the sourlands, making them both architect and victim of an ever-spreading wasteland where only death endures.
+
+Cantrips:
+- Wither a plant or small creature instantly
+- Cause wounds to fester and bleed black ichor
+- Summon a brief cloud of foul-smelling spores
+- Make bones rattle and shift in the earth
+- Create a patch of quick, soft mud that slows movement
+- Speak briefly with a corpse's last thoughts
+
+1) Blightcaller's Touch (Magic +WIS)
+When you channel corrupting energy to wither a living thing or spread decay, roll+WIS.
+ WIN: Your target withers and dies instantly, or the area rots away as you intend. You also heal Harm 2 as death feeds your body.
+ HIT: The decay takes hold but spreads beyond your control - an ally or nearby structure also begins to rot.
+ MISS: The corruption rebounds onto you; take Harm 3 and a visible part of your body turns grey and brittle.
+
+2) Sourland Communion (Exploration +CON)
+When you spend time in blighted land drawing on its dark energies, roll+CON.
+ WIN: The sourlands grant you power - choose one: summon an undead servant, gain a vision of hidden truth, or heal all your Harm.
+ HIT: You gain the boon but the sourlands claim something from you - lose a memory, an item, or take Harm 2.
+ MISS: The blight seizes you; take Harm 3 and become bound to this location until sunset or until someone kills you.
+
+3) Ritual of Blackened Grove (Risk +INT)
+When you perform a ritual to corrupt natural land into sourland territory, roll+INT.
+ WIN: The area becomes your domain - plants wither, the dead rise as your servants, and living creatures feel dread in your presence here.
+ HIT: The corruption takes hold but attracts something powerful from beyond - an elder undead or nature spirit arrives to claim what you've made.
+ MISS: The ritual backfires; the land rejects your corruption and lashes out with twisted growths that deal Harm 4 to everyone nearby, including you.
+
+4) Feast of Decay (Recovery +CON)
+When you consume something rotten or corrupted to fuel yourself, roll+CON.
+ WIN: You absorb its dark energy - heal all your Harm and gain a surge of power for one action this scene.
+ HIT: You are sustained but the corruption ravages you; take Harm 2 and vomit bile that attracts scavengers.
+ MISS: The rot overwhelms you; take Harm 3 and become poisoned until you find clean water or die.
+
+5) Harbinger's Mark (Thematic +WIS)
+When you enter unfamiliar territory and wish to claim it for the sourlands, touch the soil and speak the old words of death. The land accepts your mark - plants begin wilting within sight, a cold mist rises from the ground, and any buried dead stir in their graves. You gain an advantage navigating this place as if born here. But the blight spreads at its own pace now; by tomorrow it will have grown beyond what you intended or commanded.
+
+6) Eyes of Rotting World (Social +INT)
+When you peer into the spiritual decay binding a person, creature, or place, roll+INT.
+ WIN: You see the threads of corruption clearly - ask the GM two questions about their weaknesses, hidden sins, or what sustains them.
+ HIT: You perceive the rot but it taints your mind; take Harm 1 and become obsessed with one detail you witnessed.
+ MISS: The corruption sees back; a vision of your own eventual decay overwhelms you, leaving you stunned and taking Harm 2.
+

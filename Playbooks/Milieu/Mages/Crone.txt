@@ -1,0 +1,50 @@
+[II] Crone | Heart: 2
+Caster: Level II: Eldritch (Curse)
+Signature: Looks(Eccentric) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Crone is a figure of ancient wisdom and hidden power, her form bent by time but her spirit unbroken. She keeps secrets older than memory, weaves the threads of fate with gnarled fingers, and speaks for the forgotten dead. Beware her gifts, for they are always double-edged; her kindness drains her, her curses bind her to their victims, and her laughter echoes with the weight of ages she has witnessed pass into dust.
+
+Cantrips:
+- Kindle the Hearthfire - Summon a small magical flame; its flickering glow reveals unsettling shadows.
+- Whisper of the Wind - Send a whispered message on the wind, but it may reach unintended ears.
+- Thread of Fate - Mend a torn object or bind a wound with glowing thread that leaves an eerie mark.
+- Bane of the Harvest - Wither a plant or spoil food as a reminder of decay's power.
+- Cackle of the Crow - Mimic a crow's call to signal allies, but the sound unnerves and draws attention.
+- Dust of Forgetfulness - Sprinkle dust to erase a minor memory, leaving only unease behind.
+
+1) Wisdom of the Waning Moon (Social +WIS)
+When you draw upon ages of knowledge to guide or warn someone, roll+WIS.
+ WIN: Your insight is profound and they understand it fully; the truth weighs on them visibly. They gain a Clue about what lies ahead.
+ HIT: Your wisdom is sound but cryptic; they grasp only part of it. Give them a Clue, but they must interpret it themselves.
+ MISS: Your words are misunderstood in a dire way. The listener acts on the wrong interpretation and you learn what that mistake will cost.
+
+2) Bone-Reading Whispers (Exploration +INT)
+When you read bones or other omens to reveal hidden truths about a situation, roll+INT.
+ WIN: The future is laid bare in unsettling detail. You gain two Clues about what will unfold and the price it will exact.
+ HIT: The omens speak but their message is fragmented. Gain one Clue, but it is open to interpretation or carries an unsettling vision.
+ MISS: The reading reveals only darkness - a truth you were not ready for. You gain a Clue about a threat, but take Harm 1 from the psychic weight of it.
+
+3) Curse of the Withered Hand (Magic +CHA)
+When you lay a curse upon those who wrong you or the innocent, roll+CHA.
+ WIN: The curse takes hold as intended - but it binds you to the target's fate. They suffer as you willed; when they fall, you feel it too.
+ HIT: The curse works, but its effects are slow or unpredictable. Describe how it will manifest over time; the target may not notice immediately.
+ MISS: The curse rebounds. You or an ally of your choosing suffers a minor affliction - describe it and take Harm 1.
+
+4) Hearth of the Forgotten (Recovery)
+When you offer shelter or aid to the lost and broken, choose one:
+- Restore them fully, but reveal a piece of your own pain; those present learn something intimate about you.
+- Heal them at a distance through herbs and ritual, but it drains you - take Harm 1.
+- Bind their wounds with thread of fate; they recover quickly but the thread leaves a faint eerie glow that marks them.
+
+5) Veil of the Hag (Stealth +DEX)
+When you cloak yourself in an illusion of age or infirmity to be overlooked, roll+DEX.
+ WIN: Your disguise is flawless. You are underestimated and ignored; move freely among those who would otherwise notice you.
+ HIT: You are hidden, but your presence disturbs the environment - a flicker of movement, a faint cackle, shadows that seem too deep. Someone may grow suspicious.
+ MISS: Your guise falters at a critical moment. Your true nature is revealed to one person or creature present; they react with fear or recognition.
+
+6) Rite of the Hollow Crown (Magic +CHA)
+When you perform a ritual to transfer power or knowledge to another, roll+CHA.
+ WIN: The ritual succeeds completely - but it leaves you diminished. Describe what you lose (a memory, a skill, years of vitality); the recipient gains what you surrendered.
+ HIT: It works, but the transfer is incomplete or unstable. The recipient gains part of what you intended; the rest lingers between you both as an uneasy bond.
+ MISS: The ritual backfires. The power is lost or corrupted - describe how it twists into something unwanted that now haunts the location or person involved.
+

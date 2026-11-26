@@ -1,0 +1,41 @@
+[II] Dwarf / Norse Dwarf | Heart: 3
+Signature: Looks(Imposing) Background(Rural) Drive(Ambition) Weapon(Heavy) Armour(Standard) Kit(Technical)
+
+Beneath the mountains, where sunlight forgets to reach, the dwarves labour at their forges and hoards. They are makers of things that outlast empires, bound by oaths more rigid than iron, cursed by the very treasures they covet. Each dwarf carries the weight of ages in their short, dense frame - pride that borders on madness, skill that approaches sorcery, and a tragicomic habit of swearing their creations will be perfect, when perfection itself is the curse.
+
+1) Forge Eternal (CRAFTING +INT)
+When you shape metal, stone, or bone into an object meant to survive your death, roll+INT.
+ WIN: The piece gains a genuine magical property of your choice that endures indefinitely.
+ HIT: It functions, but carries a minor curse - it grows cold at night, whispers complaints, or demands regular offerings of oil and attention.
+ MISS: The material fights back; you take Harm 2 and the half-finished work warps into something useless yet oddly alive.
+
+2) Oath of Iron (SOCIAL +WIS)
+When you swear an oath on your hammer, beard, or ancestral bones to bind yourself or another, roll+WIS.
+ WIN: The oath takes supernatural hold; all present feel its weight and know it cannot be broken without dire consequence.
+ HIT: It binds, but the terms become literal in unexpected ways - "I will return tomorrow" compels you to physically reappear at dawn regardless of death or distance.
+ MISS: The oath twists against you specifically; you find yourself compelled to do something petty and humiliating that contradicts your intent.
+
+3) Hoard Deep (RISK +CHA)
+When you claim treasure as yours or defend what you have gathered, roll+CHA.
+ WIN: The wealth settles into your keeping with a sense of finality; it seems to want to be there.
+ HIT: You secure it, but now everyone nearby - allies included - feels an irrational urge to steal from you or betray you for a share.
+ MISS: The treasure claims you instead; you take Harm 1 and become obsessively paranoid about losing what you have, unable to trust anyone who approaches your hoard.
+
+4) Rune-Bind (MAGIC +INT)
+When you carve runes into an object or surface to channel ancient power, roll+INT.
+ WIN: The runes flare with authentic magic, achieving exactly the effect you intended for a full day.
+ HIT: They work, but the meaning shifts slightly - a protection rune guards against the wrong threat, a binding rune restrains something unintended.
+ MISS: You awaken a slumbering force within the stone or metal; it takes Harm 2 from arcane backlash and the runes begin to rearrange themselves into an unknown message.
+
+5) Delve Below (EXPLORATION +CON)
+When you descend into deep places - mines, caverns, or the roots of mountains - roll+CON.
+ WIN: You find what lies below and return with knowledge or materials that surface-dwellers cannot imagine.
+ HIT: You reach your destination but lose something on the way down - a memory, a tooth, or an hour of time that never returns.
+ MISS: The earth begins to close around you; you take Harm 2 and must abandon whatever you carried to squeeze back through the narrowing passage.
+
+6) Masterwork's Price (THEMATIC +WIS)
+When you complete a creation so fine it seems to contain its own soul, roll+WIS.
+ WIN: The piece achieves legendary status; those who behold it understand they have witnessed something that will outlive civilisations.
+ HIT: It is magnificent, but the act of finishing it has cost you your ability to create anything else - your hands remember too much now.
+ MISS: The masterwork becomes genuinely alive and immediately begins demanding more from you than you possess; it takes Harm 3 as it feeds on your vitality to sustain itself.
+
