@@ -1,10 +1,9 @@
 [I] Alignment / Lawful Good | Heart: 4
-Caster: Level II: Divine (Holy, Restoration)
 Signature: Looks(Imposing) Background(Clerical,Trade,Rural) Drive(Duty) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival,Medical)
 
 A righteous champion who binds themselves to sacred oaths, wielding law as both shield for the vulnerable and sword against corruption. Their rigid code demands honour above comfort, yet reality constantly tests whether their justice serves truth or merely procedure. They stand between danger and innocents, invoke authority when words fail, and accept that binding vows create vulnerabilities enemies will exploit.
 
-1) Shield of the Innocent (COMBAT +STR)
+1) Shield the Innocent (COMBAT +STR)
 When you place yourself between a vulnerable person and harm, roll+STR.
  WIN: You absorb the attack completely; the protected person is unharmed and you deal Harm 2 to the attacker.
  HIT: You block most of it but choose one: take Harm 1, the attacker targets someone else nearby, or you are knocked out of position.
