@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Light) A
 
 You sold something to gain power, and the thing you sold keeps trying to get back in. Your patron watches from beyond the veil, whispering promises that curdle into demands. You wield eldritch magic not through study or faith but through contract - every spell a clause invoked, every victory a debt accrued. The comedy lies in your grand posturing against entities that view you as an amusing pet; the tragedy in knowing exactly when they'll stop being amused and start collecting.
 
-Cantrips: Eldritch Blast, Hex, Minor Illusion, Mage Hand, Prestidigitation, Thaumaturgy
+Cantrips:
+- Eldritch Blast
+- Hex
+- Minor Illusion
+- Mage Hand
+- Prestidigitation
+- Thaumaturgy
 
 1) Eldritch Blast (COMBAT +INT)
 When you unleash crackling beams of eldritch energy at a target, roll+INT.

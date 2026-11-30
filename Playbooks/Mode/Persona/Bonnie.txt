@@ -1,10 +1,16 @@
-[II] Bonnie | Heart: 2
+[II] Persona / Bonnie | Heart: 2
 Caster: Level II: Arcane (Runic)
 Signature: Looks(Unassuming) Background(Outsider) Drive(Protection, Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
 
 The unappreciated martyr who holds everyone together through sheer force of will and sacrificial magic. You give everything - your blood, your sleep, your dignity - to keep the people around you alive, while they go about their lives barely noticing your existence. Your power grows with each loss you endure, but so does the weight on your shoulders. Somewhere between saving them for the tenth time and receiving no thanks at all lies a breaking point that terrifies you both.
 
-Cantrips: Light a candle without match or flame; mend a torn garment in seconds; make a cup of tea taste like home; whisper a message only one person hears; cause a lock to click open; make your voice carry across a crowded room.
+Cantrips:
+- Light a candle without match or flame
+- mend a torn garment in seconds
+- make a cup of tea taste like home
+- whisper a message only one person hears
+- cause a lock to click open
+- make your voice carry across a crowded room.
 
 1) Blood Price (Magic +WIS)
 When you pour your own life force into a spell beyond what any grimoire calls for, roll+WIS.

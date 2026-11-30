@@ -4,7 +4,13 @@ Signature: Looks(Striking) Background(Outsider) Drive(Protection) Weapon(Improvi
 
 An orphaned underdog marked by destiny, growing into a reluctant hero who must confront darkness within and without. Famous yet awkward, chosen yet yearning for normalcy, this character draws strength from friendship while bearing the weight of prophecy. Their journey transforms fear into courage through sacrifice, as they learn to wield both light magic and the shadow inherited from their enemy.
 
-Cantrips: Produce small flame or light; make object float briefly; create burst of cold wind or warmth; mute sounds within arm's reach; cause crackling static noise; make water drip from fingertips.
+Cantrips:
+- Produce small flame or light
+- make object float briefly
+- create burst of cold wind or warmth
+- mute sounds within arm's reach
+- cause crackling static noise
+- make water drip from fingertips.
 
 1) Marked by Fate (Thematic +WIS)
 When your past catches up to you or your enemy reaches through the connection between you, roll+WIS.

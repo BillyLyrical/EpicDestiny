@@ -3,37 +3,37 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Exotic)
 
 A weaver of shimmering possibilities who conjures false choices, staged illusions, and shifting impressions to disorient the unwary. They walk the line between sharp sleight-of-hand and uncanny intuition, offering tantalising glimpses of what could be while risking getting lost in their own schemes. Their edge comes not from brute force but from shaping what others expect and believe - working as smoke and mirrors in grounded scenes, or reinforcing real glamour and illusion when magic is in play.
 
-1. Daydream (Exploration +INT)
+1) Daydream (Exploration +INT)
 When you study a situation, person, or object closely to read how things might unfold, roll+INT.
  WIN: You map out three plausible branches. Choose 1: act on the sharpest opening with advantage, warn an ally of a specific trap, or spot a hidden detail and gain 1 Clue.
  HIT: You see one likely turn and its catch. Choose 1: the read is useful but incomplete, it flags a hazard to avoid, or it gives a partial truth and 1 Clue.
  MISS: Your own expectations cloud the picture. Choose 1: you misread the angle and walk into trouble, you draw unwanted attention while sizing things up, or a grim hunch rattles you (Harm 1).
 
-2. Paint a Picture (Social +CHA)
+2) Paint a Picture (Social +CHA)
 When you pitch a vivid story or vision to sway someone's choices, roll+CHA.
  WIN: They buy into the picture for the scene. Choose 1: they act on your framing as if it is settled fact, let slip what they truly want, or back your play against a rival.
  HIT: They are hooked by the prospect but keep their guard up. Choose 1: they press a pointed question you must answer straight, demand proof before moving, or stall for time.
  MISS: The pitch rings hollow or backfires. Choose 1: they call the bluff and turn sour, they tip off others in the room, or they push back hard against you.
 
-3. Offer a Dream (Risk +WIS)
+3) Offer a Dream (Risk +WIS)
 When you dangle what someone craves most to bend their priorities, roll+WIS.
  WIN: They chase the bait and lose sight of other angles. Choose 1: they drop other concerns for the scene, confess a secret they meant to keep, or owe you a favour.
  HIT: They are tempted but hesitate to bite. Choose 1: they name a steep price first, test the angle before committing, or waffle between greed and caution.
  MISS: The bait turns sour and snags you. Choose 1: they bolt in alarm or panic, they lash out at you thinking they are being played, or the strain leaves you rattled (Harm 1).
 
-4. Hallucinatory Maze (Combat +INT)
+4) Hallucinatory Maze (Combat +INT)
 When you turn terrain, cover, or crowd movement into a confusing tangle of false leads and shifting sights, roll+INT.
  WIN: The area becomes a disorienting maze for a while. Choose 1: foes lose their bearings and cannot find clean lanes, you slip through cleanly while others flounder, or you rig messy traps that deal Harm 1 to those who blunder into them.
  HIT: You muddle the space for a short spell. Choose 1: movement through it slows to a crawl, sightlines get messy making ranged shots harder, or one foe gets boxed in until they fight or scramble free.
  MISS: The tangle snares your side too. Choose 1: you get caught in the confusion alongside your targets, the messy scramble inflicts Harm 1 on nearby people including you, or foes track your movements through the chaos.
 
-5. Mirage Craft (Tactical +DEX)
+5) Mirage Craft (Tactical +DEX)
 When you stage a convincing decoy, misdirection, or counterfeit impression to fool observers, roll+DEX.
  WIN: The ruse holds until someone closely tests or breaks it. Choose 1: it physically interacts with the scene (a rigged prop, decoy, or staged setup), it convinces observers across multiple senses, or it lets you watch how others react before showing your hand.
  HIT: The trick holds for a brief window. Choose 1: it only fools the eye, only fools the ear, or only works at a glance - pick which angle holds.
  MISS: The ruse slips and gives the game away. Choose 1: it backfires and deals Harm 1 to a nearby target, it exposes your position or cover, or the decoy runs off-script and creates fresh trouble.
 
-6. Reality Untethered (Narrative +WIS)
+6) Reality Untethered (Narrative +WIS)
 When you push a bluff, decoy, or half-truth so hard that it briefly acts like the real thing, roll+WIS.
  WIN: A staged or imagined element carries real weight for a brief moment. Choose 1: it serves as a usable tool or makeshift weapon, it hits hard enough to deal Harm 2, or it forces a hidden truth into the open.
  HIT: The moment holds for only a heartbeat. Choose 1: it is flimsy and gives way under pressure, it is missing a key piece or detail, or it draws sharp scrutiny from nearby observers.

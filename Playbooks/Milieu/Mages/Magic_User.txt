@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 
 The Magic User treats reality as a puzzle to be solved through arcane experimentation. They approach problems not with brute force or social grace but by probing the hidden forces that underlie everything, casting spells with dramatic flair while keeping meticulous notes on what works and what spectacularly backfires. Their grand ambition to command cosmic power constantly collides with the petty reality of misfired bolts, accidental self-hypnosis, and fires that burn their own eyebrows off first.
 
-Cantrips: Light or snuff a flame at will; warm or chill an object slightly; produce a small sound like a knock or whisper; make your voice echo or seem distant; alter the colour of a small object briefly; create a puff of smoke or spark.
+Cantrips:
+- Light or snuff a flame at will
+- warm or chill an object slightly
+- produce a small sound like a knock or whisper
+- make your voice echo or seem distant
+- alter the colour of a small object briefly
+- create a puff of smoke or spark
 
 1) Bolt of Force (COMBAT +INT)
 When you hurl a bolt of pure magical energy at a target, roll+INT.

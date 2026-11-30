@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 
 The Occultist has struck a bargain with something beyond the veil of ordinary reality. Armed with forbidden tomes and artefacts, they channel eldritch power through their pact, trading autonomy for knowledge that mortals were never meant to possess. Their magic is potent but precarious - every spell cast draws them closer to their patron's grasp while pushing back the boundaries of what they can achieve. They walk a razor's edge between enlightenment and obsession, always reaching further into mysteries that may ultimately consume them.
 
-Cantrips: Eldritch Blast (bolts of otherworldly force), Mage Hand (telekinetic manipulation), Minor Illusion (small sensory deceptions), Prestidigitation (trivial magical effects), Detect Magic (sense arcane auras), Light (create or extinguish light)
+Cantrips:
+- Eldritch Blast (bolts of otherworldly force)
+- Mage Hand (telekinetic manipulation)
+- Minor Illusion (small sensory deceptions)
+- Prestidigitation (trivial magical effects)
+- Detect Magic (sense arcane auras)
+- Light (create or extinguish light)
 
 1) Pact with the Unseen (Thematic +CHA)
 When you make or renew a pact with an otherworldly entity, roll+CHA.

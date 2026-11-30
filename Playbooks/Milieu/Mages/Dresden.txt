@@ -4,7 +4,13 @@ Signature: Looks(Ragged) Background(Underworld) Drive(Justice) Weapon(Improvised
 
 A wizard who operates out of a rundown office building in the heart of Chicago's supernatural underworld. You solve crimes that don't officially exist, using blunt-force magic and hard-boiled detective work to protect people from things they'd rather not know about. Your power is raw and dangerous, often costing you more than it saves - but someone has to do it.
 
-Cantrips: Fuego (small flame), Ventus Servitus (wind gust), Forzare (telekinetic push), Infriga (cold blast), Hexus (tech disruption), Veil of Shadows (invisibility)
+Cantrips:
+- Fuego (small flame)
+- Ventus Servitus (wind gust)
+- Forzare (telekinetic push)
+- Infriga (cold blast)
+- Hexus (tech disruption)
+- Veil of Shadows (invisibility)
 
 1) Fuego! (MAGIC +INT)
 When you unleash raw fire magic in a desperate moment, roll+INT.

@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Clerical) Drive(Devotion) Weapon(None) Arm
 The chosen one who bears the weight of divine purpose on mortal shoulders. You perform miracles that cost you something each time, deliver prophecies that haunt you, and inspire devotion while growing ever more isolated by your calling. Your destiny is inescapable, and every step toward salvation exacts a personal toll that only you must endure.
 
 Cantrips:
-You can turn water into wine for those around you.
-You can heal minor wounds with a touch of your hand.
-You can make bread multiply to feed the hungry.
-You can calm storms or stir them up at will.
-You can speak in tongues that all present understand.
-You can walk briefly on water or other unstable surfaces.
+- turn water into wine for those around you.
+- heal minor wounds with a touch of your hand.
+- make bread multiply to feed the hungry.
+- calm storms or stir them up at will.
+- speak in tongues that all present understand.
+- walk briefly on water or other unstable surfaces.
 
 1) The Chosen One (Social +CHA)
 When you declare your divine purpose to inspire others in a moment of despair, roll+CHA.

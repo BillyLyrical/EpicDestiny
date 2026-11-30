@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 
 The OG Sage is a keeper of ancient secrets who wields subtle magic and boundless knowledge to outwit foes and unravel mysteries. Not a flashy spellcaster, the Sage relies on wit, preparation, and practical magical tricks to survive in a dangerous world where magic is rare and often misunderstood. Their pursuit of hidden truths draws them into occult complications that blur the line between wisdom and madness.
 
-Cantrips: Candlelight (floating flame), Mage Hand (invisible manipulation), Whispering Wind (private message), Minor Illusion (small harmless image), Prestidigitation (tiny magical effect), Mending (repair small break)
+Cantrips:
+- Candlelight (floating flame)
+- Mage Hand (invisible manipulation)
+- Whispering Wind (private message)
+- Minor Illusion (small harmless image)
+- Prestidigitation (tiny magical effect)
+- Mending (repair small break)
 
 1) Arcane Knowledge (Exploration +INT)
 When you consult your knowledge of ancient lore or magical theory to understand a situation, roll+INT.

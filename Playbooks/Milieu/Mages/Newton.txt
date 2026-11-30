@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 
 Sir Isaac Newton pursues the hidden architecture of reality through calculation, alchemy, and scripture. His brilliance borders on obsession; he sees divine mathematics in falling apples and prophetic codes in ancient texts. He transmutates base metals into gold not for wealth but to prove the universe's underlying unity. His gravity manipulations and prismatic revelations expose truths that unprepared minds cannot bear. Newton's tragic flaw is his inability to distinguish between discovering truth and creating it - each experiment risks unraveling reality itself while promising immortality through the Philosopher's Stone.
 
-Cantrips: Split light into seven spectral beams; pull small objects toward your hand with invisible force; transmute a copper coin into silver for one minute; reveal hidden writing when exposed to candlelight; calculate any object's trajectory perfectly for ten seconds; write messages that appear only under moonlight.
+Cantrips:
+- Split light into seven spectral beams
+- pull small objects toward your hand with invisible force
+- transmute a copper coin into silver for one minute
+- reveal hidden writing when exposed to candlelight
+- calculate any object's trajectory perfectly for ten seconds
+- write messages that appear only under moonlight
 
 1) Alchemical Transmutation (Crafting +DEX)
 When you attempt to transmute one substance into another through alchemical means, roll+DEX.

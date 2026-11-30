@@ -8,6 +8,8 @@
 
 - How should Casters acquire new Spells and spell Collages?
 
+- Are Cantrips in mage classes a good idea or unnecessary?
+
 - Can we crowdsource a huge variety of playbooks?
 
 - How can we manage different visions of what a Genre should be ?

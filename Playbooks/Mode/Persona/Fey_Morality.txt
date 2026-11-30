@@ -4,7 +4,13 @@ Signature: Looks(Striking) Background(Outsider) Drive(Devotion) Weapon(Light) Ar
 
 You are a being of timeless grace guided by an alien moral code that prizes beauty, artistry, and the preservation of your own kind above mortal concerns. Your long life has given you perspective on the fleeting nature of human affairs, making you both wise and detached. You move through the world with unnatural elegance, judging all things by their aesthetic merit and acting to preserve what is sacred or beautiful - even when this creates complications for those around you. Your actions inspire awe but also envy, longing, and sometimes dread in mortals who cannot comprehend your timeless perspective.
 
-Cantrips: Bloom or wilt a flower instantly. Polish an object until it gleams unnaturally. Whisper words that sound like wind through leaves. Appear briefly ageless and radiant. Close a small wound as if time reversed. Make your voice echo with distant bell resonance.
+Cantrips:
+- Bloom or wilt a flower instantly
+- Polish an object until it gleams unnaturally
+- Whisper words that sound like wind through leaves
+- Appear briefly ageless and radiant
+- Close a small wound as if time reversed
+- Make your voice echo with distant bell resonance.
 
 1) Aesthetic Judgment (Thematic +WIS)
 When you evaluate something by its beauty or artistic merit, roll+WIS.

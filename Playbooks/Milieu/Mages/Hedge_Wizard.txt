@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Rural) Drive(Curiosity) Weapon(Improvised
 
 The Hedge Wizard is a self-taught spellcaster who weaves magic from folk wisdom, found objects, and whatever scraps of knowledge they can scavenge. They are not bound by formal traditions or expensive components - their power comes from ingenuity, observation of the natural world, and a willingness to experiment with unpredictable results. Their spells work, but rarely exactly as planned; every casting carries the risk of wild magic surging in unexpected directions.
 
-Cantrips: Light a fire with a snap of your fingers. Make a small object vanish into thin air. Cause a plant to grow rapidly for a moment. Produce a puff of coloured smoke. Make an unpleasant smell disappear. Cause a lock to stick or jam.
+Cantrips:
+- Light a fire with a snap of your fingers
+- Make a small object vanish into thin air-
+- Cause a plant to grow rapidly for a moment
+- Produce a puff of coloured smoke
+- Make an unpleasant smell disappear
+- Cause a lock to stick or jam
 
 1) Improvised Spellcasting (Magic +INT)
 When you cast a spell using whatever materials are at hand - herbs, scraps of parchment, found objects - roll+INT.

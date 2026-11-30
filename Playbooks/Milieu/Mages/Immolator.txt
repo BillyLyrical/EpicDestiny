@@ -4,7 +4,13 @@ Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Improvise
 
 The Immolator carries fire within, a living flame that answers to passion and will. They shape heat into weapons, read truth in embers, and speak with such burning intensity that others cannot help but listen or flee. Their power grows through sacrifice - of objects, memories, even pieces of themselves - feeding the inner blaze that both empowers and consumes them.
 
-Cantrips: Ignite or extinguish any flame within sight; warm yourself and one other against cold; create a small harmless spark of light in your palm; make embers glow brighter for brief illumination; shield yourself from minor heat or sparks; leave a trail of warm ash that fades after an hour.
+Cantrips:
+- Ignite or extinguish any flame within sight
+- warm yourself and one other against cold
+- create a small harmless spark of light in your palm
+- make embers glow brighter for brief illumination
+- shield yourself from minor heat or sparks
+- leave a trail of warm ash that fades after an hour
 
 1) Shape the Flame (Magic +WIS)
 When you bend a flame to your will, roll+WIS.

@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Improvis
 
 The OG Demonologist trades in souls and sigils, summoning infernal entities to do their bidding while walking the razor's edge between master and meal. Each bargain grants power but binds them tighter to hell; each ritual pushes back the darkness only to invite it closer. They seek dominion over forces that view mortals as temporary playthings, maintaining grand airs even as petty imps mock their efforts from behind locked doors.
 
-Cantrips: Hellish Charm (intimidate via infernal presence); Shadow Step (blink through shadows, leaving sulfur); Fiendish Familiar (summon imp-sized spy); Curse of Agony (inflict wasting pain); Infernal Shield (wall of hellfire blocks one attack); Blood Sigil (trap minor demon in drawn mark)
+Cantrips:
+- Hellish Charm (intimidate via infernal presence)
+- Shadow Step (blink through shadows, leaving sulfur)
+- Fiendish Familiar (summon imp-sized spy)
+- Curse of Agony (inflict wasting pain)
+- Infernal Shield (wall of hellfire blocks one attack)
+- Blood Sigil (trap minor demon in drawn mark)
 
 1) Summon Lesser Demon (Magic +INT)
 When you call forth a minor demon to serve you, roll+INT.

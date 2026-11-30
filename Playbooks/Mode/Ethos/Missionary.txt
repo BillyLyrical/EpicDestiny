@@ -4,12 +4,13 @@ Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(Improvi
 
 A zealous Victorian missionary who has traveled to distant lands to spread the Good Word, only to find their faith tested by cultures, sufferings, and truths they never anticipated. They carry a worn Bible, practical clothing, and an earnest conviction that slowly bends toward humility as they encounter the world beyond their parish. Their journey is not one of conquest but of gradual, painful understanding - learning that salvation may come in forms they cannot yet recognise.
 
-Light a candle without flame or wick.
-Make stale bread taste fresh for one meal.
-Cause a small wound to stop bleeding instantly.
-Speak clearly so all within earshot hear you equally.
-Make a single flower bloom out of season.
-Calm an agitated animal with a gentle word.
+Cantrips:
+- Light a candle without flame or wick.
+- Make stale bread taste fresh for one meal.
+- Cause a small wound to stop bleeding instantly.
+- Speak clearly so all within earshot hear you equally.
+- Make a single flower bloom out of season.
+- Calm an agitated animal with a gentle word.
 
 1) Spread the Good Word (Social +CHA)
 When you preach to those who do not share your faith, roll+CHA.

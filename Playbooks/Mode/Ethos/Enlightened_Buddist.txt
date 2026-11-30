@@ -4,7 +4,13 @@ Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(Improvi
 
 A seeker of truth who has glimpsed the nature of suffering and release. You move through the world with quiet purpose, offering compassion where you find pain and wisdom where confusion reigns. Your path is one of detachment yet deep involvement - you let go of worldly attachments while remaining committed to helping others awaken. Others find your presence calming but sometimes puzzling; you speak in riddles born of genuine insight rather than pretension.
 
-Cantrips: Kindle a small eternal flame on your fingertip. Calm any frightened creature with a gentle word. Purify tainted water or food instantly. Sense the spiritual weight of a place. Create a brief vision of peace for one person. Speak so that all within earshot hear you clearly.
+Cantrips:
+- Kindle a small eternal flame on your fingertip.
+- Calm any frightened creature with a gentle word.
+- Purify tainted water or food instantly.
+- Sense the spiritual weight of a place.
+- Create a brief vision of peace for one person.
+- Speak so that all within earshot hear you clearly.
 
 1) Meditate For Clarity (Thematic +WIS)
 When you pause to meditate and centre yourself before acting, roll+WIS.

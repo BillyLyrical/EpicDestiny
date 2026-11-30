@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 
 The Summoner traffics in forbidden pacts and otherworldly contact, binding spirits and demons to mortal will through ritual and incantation. Each invocation draws power from beyond the veil of reality, but every summons exacts a toll - on sanity, on flesh, on the soul itself. The Summoner walks perpetually between command and damnation, gaining mastery over forces that should not be commanded while slowly paying the price in scars, curses, and creeping corruption.
 
-Cantrips: Produce a small flame that never goes out; briefly merge with shadows to slip past notice; project your voice from another location; send a whispered message only one person hears; make an area uncomfortably cold for a moment; cause lights to dim and flicker erratically.
+Cantrips:
+- Produce a small flame that never goes out
+- briefly merge with shadows to slip past notice
+- project your voice from another location
+- send a whispered message only one person hears
+- make an area uncomfortably cold for a moment
+- cause lights to dim and flicker erratically.
 
 1) Call Forth the Unseen (Magic +WIS)
 When you perform a ritual to summon an otherworldly entity, roll+WIS.

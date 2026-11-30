@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvi
 
 The ancient wizard who exists outside mortal time, guiding kings and heroes toward fates he has already witnessed. Merlin carries the burden of prophecy - knowing what will happen yet being bound to let it unfold. His magic draws on forces older than kingdoms, and his ageless body conceals a mind wearied by centuries of watching empires rise and fall. He speaks in riddles not from malice but because the future is vast and tangled; he sees threads, not certainties.
 
-Cantrips: Summon an eternal flame no larger than a candle. Create mist to obscure sight for moments. Speak briefly in another's voice. Make small objects float. Read residual thoughts imprinted on touched items. Cause words to echo as if spoken by many.
+Cantrips:
+- Summon an eternal flame no larger than a candle
+- Create mist to obscure sight for moments
+- Speak briefly in another's voice
+- Make small objects float
+- Read residual thoughts imprinted on touched items
+- Cause words to echo as if spoken by many
 
 1) Visions Flood In (Narrative +WIS)
 When you seek knowledge of what is to come or peer beyond the present moment, roll+WIS.

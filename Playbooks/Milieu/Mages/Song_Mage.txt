@@ -4,7 +4,13 @@ Signature: Looks(Striking) Background(Academic) Drive(Ambition) Weapon(Improvise
 
 The Song Mage channels magic through melody and voice, turning every spell into a performance. They carry an enchanted instrument and a repertoire of ancient songs that can create, destroy, heal, or corrupt. Their power lies not in raw force but in emotional resonance - they move people by making them feel, whether that is inspiration, terror, or longing. But their art has consequences: songs echo beyond intention, memories form where none were meant, and the harmony they impose is always someone else's will dressed as beauty.
 
-Cantrips: Hum a tune that calms an agitated animal or child; whistle to summon a small breeze or extinguish a candle flame; tap out a rhythm that makes nearby coins rattle toward you; sing a note so pure it shatters a thin glass object; murmur a lullaby that deepens someone's sleep; play a jaunty melody that makes listeners tap their feet.
+Cantrips:
+- Hum a tune that calms an agitated animal or child
+- whistle to summon a small breeze or extinguish a candle flame
+- tap out a rhythm that makes nearby coins rattle toward you
+- sing a note so pure it shatters a thin glass object
+- murmur a lullaby that deepens someone's sleep
+- play a jaunty melody that makes listeners tap their feet
 
 1) Sing to Someone (Social +CHA)
 When you use your voice or song to sway a single person's feelings or decisions, roll+CHA.

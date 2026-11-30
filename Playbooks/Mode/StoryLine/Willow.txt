@@ -1,10 +1,16 @@
-[II] Porcelain Witch | Heart: 2
+[II] StoryLine / Willow | Heart: 2
 Caster: Level II: Arcane (Evocation, Abjuration)
 Signature: Looks(Unassuming) Background(Academic) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
 
 The quiet girl whose power grows beyond her ability to control it. You learned magic through books and desperate practice, not innate talent or formal training. Your spells work but always carry a price - physical toll, unintended consequences, or the attention of things that notice when reality is bent. You're socially awkward yet project an eerie authority when you speak with magical intent. Deeply loyal to your friends, you'd burn the world down to save them, and sometimes you almost do.
 
-Cantrips: Light a candle without matches; make an object slightly heavier or lighter; cause a lock to stick or open easily; make someone forget something trivial for a moment; sense when someone nearby is lying; heal a minor cut or bruise.
+Cantrips:
+- Light a candle without matches
+- make an object slightly heavier or lighter
+- cause a lock to stick or open easily
+- make someone forget something trivial for a moment
+- sense when someone nearby is lying
+- heal a minor cut or bruise.
 
 1) Porcelain Scholar (Magic +INT)
 When you pore over magical texts to understand a problem...

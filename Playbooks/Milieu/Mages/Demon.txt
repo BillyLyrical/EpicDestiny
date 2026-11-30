@@ -4,7 +4,13 @@ Signature: Looks(Imposing) Background(Outsider) Drive(Ambition) Weapon(Exotic) A
 
 A fallen entity from the pits below, you wear a mortal shape but hunger for souls. You make deals that bind, tempt with desires mortals cannot resist, and reveal your true form when words fail. Every power you wield draws you closer to the darkness that birthed you - and further from any hope of redemption.
 
-Cantrips: Flicker into shadow briefly; make eyes glow with inner fire; summon burst of sulphurous smoke; whisper across distance; cause object to burn without flame; appear momentarily as another creature.
+Cantrips:
+- Flicker into shadow briefly
+- make eyes glow with inner fire
+- summon burst of sulphurous smoke
+- whisper across distance
+- cause object to burn without flame
+- appear momentarily as another creature
 
 1) Make a Deal (Social +CHA)
 When you offer someone something they desire in exchange for service, loyalty, or their soul, roll+CHA.

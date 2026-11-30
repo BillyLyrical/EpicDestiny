@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Rural) Drive(Protection) Weapon(Improvise
 
 A cold-blooded reptile who has learned to channel the ancient wisdom of wetlands and rivers. You move between worlds - part beast, part sage - drawing on the swamp's patient, rotting intelligence to protect what grows in mud and shadow. Your body remembers scales; your mind remembers spells. Where others see only muck and mosquitoes, you perceive a living network of hunger and renewal that predates civilisation itself.
 
-Cantrips: Summon a cup of clean water from thin air. Make weeds sprout rapidly to trip or entangle. Sense the direction of flowing water within sight. Create a brief fog bank no larger than a room. Command insects to swarm briefly at a target. Still the surface of water so it reflects perfectly.
+Cantrips:
+- Summon a cup of clean water from thin air
+- Make weeds sprout rapidly to trip or entangle
+- Sense the direction of flowing water within sight
+- Create a brief fog bank no larger than a room
+- Command insects to swarm briefly at a target
+- Still the surface of water so it reflects perfectly
 
 1) Swamp Sense (Exploration +WIS)
 When you use your attunement to the swamp to track, hide, or navigate, roll+WIS.

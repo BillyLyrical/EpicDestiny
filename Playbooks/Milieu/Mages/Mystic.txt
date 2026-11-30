@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvi
 
 The mystic stands between the world of the living and the hidden realms beyond. Through seances, rituals, and communion with spirits, they grasp truths that ordinary folk cannot perceive - and occasionally invite forces better left undisturbed. Whether genuine practitioner or skilled charlatan, the mystic deals in omens, prophecies, and the thin places where reality frays. Their art carries perpetual risk: every contact with the otherworld demands a price, and fate itself resists being bent.
 
-Cantrips: Make a candle flame whisper backwards; cause coins to float briefly before dropping; make your shadow move independently for an instant; produce the smell of ozone or old books at will; cause a mirror to show another room momentarily; make written words crawl across paper like insects.
+Cantrips:
+- Make a candle flame whisper backwards
+- cause coins to float briefly before dropping
+- make your shadow move independently for an instant
+- produce the smell of ozone or old books at will
+- cause a mirror to show another room momentarily
+- make written words crawl across paper like insects
 
 1) Conduct a Seance (Magic +WIS)
 When you conduct a seance to contact the spirits of the dead, roll+WIS.

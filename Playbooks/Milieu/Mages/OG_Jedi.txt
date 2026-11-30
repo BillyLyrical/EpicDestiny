@@ -4,7 +4,13 @@ Signature: Looks(Polished) Background(Clerical) Drive(Duty) Weapon(Exotic) Armou
 
 The OG Jedi is a disciplined warrior-monk who channels the Force through years of training and meditation. They carry a lightsaber, wear simple robes, and strive to maintain balance between light and dark. Their power comes from detachment and wisdom, yet they remain human - prone to attachment, pride, and the constant temptation of the dark side. Every use of the Force carries weight; every victory risks imbalance.
 
-Cantrips: Flick a switch or open a locked door with the Force. Nudge an object just enough to distract or tip it over. Call your lightsaber back to your hand after throwing it. Stun a small creature temporarily. Mend a minor tear in clothing or paper. Sense if someone nearby is lying (very short range).
+Cantrips:
+- Flick a switch or open a locked door with the Force
+- Nudge an object just enough to distract or tip it over
+- Call your lightsaber back to your hand after throwing it
+- Stun a small creature temporarily
+- Mend a minor tear in clothing or paper
+- Sense if someone nearby is lying (very short range)
 
 1) Duel with Lightsaber (Combat +DEX)
 When you engage in lightsaber combat against a foe, roll+DEX.
