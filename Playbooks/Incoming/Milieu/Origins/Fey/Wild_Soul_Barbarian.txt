@@ -1,0 +1,38 @@
+[II] Wild Soul Barbarian | Heart: 4
+Signature: Looks(Ragged) Background(Outsider) Drive(Rebellion) Weapon(Heavy) Armour(Light) Mobility(Augmented) Kit(Survival)
+
+A fey-touched warrior from the liminal spaces between worlds, part human and part something older. They reject iron, order, and civilisation's pretensions, preferring the honest violence of teeth and claws. Their body can shift into beast-form when needed, and their rage is not mere anger but a channel for primal forces that predate kings and churches alike.
+
+1) Shape of the Wild (RISK +CON)
+When you transform into your animal form - bear, wolf, or other great predator - roll+CON.
+ WIN: You become the beast completely, gaining its strengths, senses, and instincts for as long as you need.
+ HIT: The transformation works but something is wrong - you retain a human thought that clouds your judgement, or the change is incomplete in one noticeable way.
+ MISS: Your body rebels; you are stuck half-changed, vulnerable and confused, taking Harm 1 from the strain.
+
+2) Feywild Rage (COMBAT +STR)
+When you let go into primal fury during a fight, roll+STR.
+ WIN: You become unstoppable for a time, dealing devastating blows and ignoring minor wounds; choose one foe to terrify into hesitation.
+ HIT: Your rage carries you forward but costs you - you take Harm 1 from overexertion or strike at the wrong target momentarily.
+ MISS: The fury consumes your reason; you attack whoever is nearest, friend or foe, dealing Harm 2 to them before snapping back.
+
+3) Iron's Bane (THEMATIC +WIS)
+When iron touches you or threatens you - a weapon, chain, nail, or coin - roll+WIS.
+ WIN: The iron loses its power over you; it rusts, breaks, or simply ceases to affect you as if it were wood.
+ HIT: You resist the iron's influence but pay for it - your skin burns (Harm 1) or you must flee from it immediately.
+ MISS: The iron claims you; you are weakened, bound, or cursed by its presence until someone removes it or you escape entirely.
+
+4) Wild at Heart (SOCIAL +CHA)
+When you use your feral presence to awe, frighten, or move others - standing up in council, facing down a bully, or rallying frightened folk - roll+CHA.
+ WIN: They are utterly affected; choose one: they back down completely, they follow your lead without question, or they reveal what truly troubles them.
+ HIT: You affect them but at a cost - they demand something in return, grow wary of you, or their reaction is more complex than you intended.
+ MISS: Your wildness repels them; they see you as a monster rather than a leader and take steps to protect themselves from you.
+
+5) Feral Instincts (EXPLORATION +DEX)
+When you rely on your animal senses to track, hunt, navigate wilderness, or detect danger - following a trail, finding food, or sensing an ambush - roll+DEX.
+ WIN: Your instincts guide you perfectly; you find what you seek or avoid the threat entirely, and you learn one useful detail about the situation.
+ HIT: You succeed but your instincts also warn you of something else - a secondary danger, a deeper mystery, or an unwanted pursuer now aware of you.
+ MISS: Your senses deceive you; you follow the wrong trail, miss the danger entirely, or attract the attention of something that was hiding well.
+
+6) Beast Within (THEMATIC)
+Your animal nature is always present, even in human form. When you are fighting for your life or protecting someone you love, you may choose to let it surface without transforming: gain a momentary burst of speed, strength, or ferocity as if you had rolled a 10+ on any one physical action this scene. Once used, the beast sleeps again until tomorrow.
+

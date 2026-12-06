@@ -1,0 +1,39 @@
+[I] The Assassin | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A cold, calculating killer who treats murder as performance art. Patient, precise, and obsessed with control, they strike from the shadows and leave calling cards that mock their victims' helplessness. Their power lies not in superhuman ability but in intelligence, preparation, and ruthless efficiency - until the world reminds them they are merely human after all.
+
+1) One Shot, One Kill (COMBAT +DEX)
+When you take a single, perfectly aimed strike at a target you have studied: roll+DEX.
+ WIN: Deal Harm 3. The target is incapacitated or dead before they realise what happened.
+ HIT: Deal Harm 2. The target gets one desperate move - a cry for help, a return shot, or a final word to their allies.
+ MISS: You miss entirely. Your position is exposed and you take Harm 1 from the target's immediate retaliation.
+
+2) Silent as a Shadow (STEALTH +WIS)
+When you move unseen through an environment familiar to your enemies: roll+WIS.
+ WIN: You vanish completely. No trace, no sound, no memory of your passage.
+ HIT: You remain hidden but leave one fleeting clue - a scrap of fabric, a faint scent, or the impression of weight on a floorboard.
+ MISS: Someone spots you. They know exactly where you are and what you look like.
+
+3) The Art of Fear (SOCIAL +CHA)
+When you deliver a psychological threat or leave your signature calling card for a target to find: roll+CHA. On a 10+, choose two. On a 7-9, choose one.
+ - They hesitate at a critical moment, losing their nerve.
+ - They flee their secure location in panic.
+ - They reveal a secret to someone they trust, hoping for protection.
+ - They become convinced another of your victims is still alive and watching.
+On a miss, the target laughs it off or immediately calls for armed backup.
+
+4) You Should Have Seen It Coming (RISK +INT)
+When you spring a hidden trap or ambush on an unsuspecting mark: roll+INT.
+ WIN: The trap works flawlessly. Deal Harm 2 and choose one: isolate your target from their companions, vanish without a trace, or leave a mocking clue for investigators.
+ HIT: It works but leaves unintended evidence - a broken wire, a screech of metal, or the smell of chemicals that forensics will detect.
+ MISS: The trap fails catastrophically, possibly harming yourself or an ally instead. Your target now knows to expect tricks.
+
+5) A Ghost in the Machine (EXPLORATION +CON)
+When you have had time to study a target's security systems - alarms, cameras, access codes - you can manipulate them without rolling. Disable sensors, loop footage, trigger false alerts, or open locked doors as if they were unlocked. If interrupted, rushed, or working on unfamiliar technology, roll+INT instead using the outcomes of You Should Have Seen It Coming.
+
+6) The Devil's Bargain (THEMATIC +DEX)
+When you offer a target a cruel choice - spare them for information, betray an ally to live, give up something precious in exchange for their life - choose one:
+ - They comply fully, but you must honour the terms of your deal exactly as stated.
+ - They resist or lie, but you gain a Clue about their deepest fear or most vulnerable weakness that can be exploited later.
+

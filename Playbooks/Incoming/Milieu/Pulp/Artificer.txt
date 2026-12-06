@@ -1,0 +1,50 @@
+[II] Artificer | Heart: 2
+Caster: Level I: Arcane (Transmutation)
+Signature: Looks(Eccentric) Background(Trade) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+The Artificer is a master craftsman who solves problems not with spells or swords but with clever devices and gadgets. They carry a kit of tools and inventions, constantly tinkering and improving their creations. Where others see broken objects, they see potential; where magic users cast spells, the Artificer builds something that does the job better - usually. Their workshop is their sanctuary, and their latest invention is always just one more tweak away from perfection... or catastrophic failure.
+
+Cantrips:
+- Spark a small flame with a flint device
+- Create a brief flash of light to blind momentarily
+- Produce a loud mechanical clatter to distract
+- Generate static electricity for a mild shock
+- Emit a whistling sound at various pitches
+- Cause small metal objects to vibrate or rattle
+
+1) Craft a Device (Crafting +INT)
+When you spend time and materials in your workshop creating or repairing something, roll+INT.
+ WIN: You make exactly what you intended, working perfectly.
+ HIT: It works but has one flaw - choose: slower/weaker than planned, needs rare fuel/components, or attracts unwanted attention when used.
+ MISS: The device malfunctions spectacularly and takes Harm 1 from the backlash, or you waste your materials entirely.
+
+2) Gadgeteer's Kit (Risk +DEX)
+When you deploy a gadget from your kit in a risky situation where failure means harm or exposure, roll+DEX.
+ WIN: The gadget works perfectly and gives you exactly what you need.
+ HIT: It works but choose one: breaks after use, causes collateral damage to nearby objects/people, or draws unwanted attention.
+ MISS: The gadget fails catastrophically - it backfires on you for Harm 1 or creates a worse situation than before.
+
+3) Artificer's Eye (Exploration +WIS)
+When you examine an object of artifice or magic to understand how it works, roll+WIS.
+ WIN: You learn its origin, function, and one weakness or vulnerability.
+ HIT: You learn either its function OR a weakness, but not both.
+ MISS: You misinterpret what you see - the GM tells you something false about it that seems plausible.
+
+4) Tinkerer's Charm (Social +CHA)
+When you try to impress or persuade someone by demonstrating your inventions or technical knowledge, roll+CHA.
+ WIN: They're thoroughly impressed and agree to help you or give you what you want.
+ HIT: They're interested but want something in return, or they have reservations that could change their mind later.
+ MISS: You bore them or come across as a fiddling tinkerer - they dismiss you and may mock your work to others.
+
+5) Arcane Engineering (Magic +INT)
+When you infuse magic into an invention or use magical components in your device-making, roll+INT.
+ WIN: The magic integrates perfectly, creating a powerful effect that lasts as long as the device functions.
+ HIT: It works but choose one: limited duration, has a side effect/drawback, or requires rare/expensive components to maintain.
+ MISS: The magic backfires - it damages the device and anyone nearby takes Harm 1 from arcane backlash.
+
+6) Grand Unveiling (Performance +CHA)
+When you present a new invention to an audience, patron, or potential buyer, roll+CHA.
+ WIN: They're thrilled and offer you exactly what you hoped for - funding, contract, or acclaim.
+ HIT: They like it but choose one: want changes before committing, offer less than expected, or a rival is watching and takes notes.
+ MISS: The demonstration goes wrong in front of everyone - your invention malfunctions publicly and you lose face with your audience.
+

@@ -1,0 +1,38 @@
+[I] Cowboy | Heart: 2
+Signature: Looks(Ragged) Background(Rural) Drive(Honour) Weapon(Exotic) Armour(Light) Mobility(Ridden) Kit(Survival)
+
+A cowboy lives by reputation and quick decisions, spinning tall tales that blur the line between memory and invention. They draw first in every dispute, ride into trouble before thinking it through, and solve problems with decisive physical action rather than words or subtlety. Their confidence is genuine but often exceeds their actual skill, creating situations where boldness saves them as much as it endangers them. When down to their last shot, luck seems to favour them - until the gun clicks empty.
+
+1) Spin a Tall Tale (Social +CHA)
+When you spin an elaborate story to impress, deceive, or inspire someone, roll+CHA.
+ WIN: They believe every word and act accordingly; you gain their trust, fear, or admiration as appropriate.
+ HIT: They're convinced but notice one detail that doesn't add up; they'll remember this tale and may test it later.
+ MISS: Someone present knows the truth or has heard a different version; your reputation takes a hit and they call you out publicly.
+
+2) Read the Horizon (Exploration +WIS)
+When you scan for trouble, opportunity, or signs of what's coming, roll+WIS.
+ WIN: You spot exactly what's ahead - distance, numbers, intentions - and have time to prepare or position yourself.
+ HIT: You see something important but it's already moving toward you; you know what's coming but not how much time remains.
+ MISS: You misread the signs entirely; what you prepared for isn't there and what actually arrives catches everyone off guard.
+
+3) Quick Draw (Combat +DEX)
+When you reach for your weapon before anyone else in a confrontation, roll+DEX.
+ WIN: Your shot lands first - deal Harm 2 to one target or force them to drop their weapon and step back.
+ HIT: You're fast but something goes wrong; deal Harm 1 to your target but also take Harm 1 from a stray shot, ricochet, or fumble.
+ MISS: Your gun jams, misfires, or you draw on the wrong person; everyone else gets their shots off before you recover.
+
+4) Lasso Logic (Risk +STR)
+When you try to catch, restrain, or pull something into place with rope or wire, roll+STR.
+ WIN: It's caught tight and secure - no escape for your target or slippage from the load.
+ HIT: You get it but at a cost; your target is restrained but dragging you along, or the line snaps back and whips you (Harm 1).
+ MISS: The loop misses entirely or breaks under strain; whatever you were trying to catch gets away or falls.
+
+5) Push the Horse (Risk +CON)
+When you drive your mount beyond normal limits in pursuit or escape, roll+CON.
+ WIN: You cover impossible ground and arrive ahead of danger or just in time - the horse is tired but steady.
+ HIT: You make it but the horse is spent; it can't move again until rested and you're vulnerable right now.
+ MISS: The horse stumbles, bolts the wrong way, or collapses; take Harm 2 from the fall and your mount is done for today.
+
+6) Decisive Action (Permission)
+When a situation calls for bold physical action rather than words, subtlety, or planning, you may act first and explain later. You don't need permission, consensus, or time to deliberate - just the will to do it. However, once you've acted decisively this way in a scene, others notice your habit and may second-guess your future actions or try to restrain you before you can move.
+

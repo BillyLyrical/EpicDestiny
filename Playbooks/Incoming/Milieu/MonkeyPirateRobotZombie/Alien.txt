@@ -1,0 +1,44 @@
+[I] Alien | Heart: 1
+Signature: Looks(Eccentric, Exotic) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Technical)
+
+A funny little space visitor from a distant system, earnest and well-meaning but perpetually misreading Earthly customs. Your big eyes inspire affection; your bizarre biology inspires confusion. You mean to help, and sometimes you do - in ways no one expected.
+
+1) Universal Translator Glitch (Social +CHA)
+When you try to speak a local language or understand someone, roll+CHA.
+ WIN: You are understood perfectly, but with hilariously wrong word choices that amuse everyone present.
+ HIT: You are misunderstood in a useful way - "danger" becomes "dancing," turning tension into opportunity.
+ MISS: You accidentally insult someone's mothership, family, or sacred tradition. They react accordingly.
+
+2) Wide-Eyed Wonder (Exploration +WIS)
+When you encounter something totally normal to humans but alien to you, roll+WIS and pick two:
+- Freak out joyfully; everyone nearby is charmed by your enthusiasm
+- Analyse it incorrectly but confidently ("This Earth creature must be worshipped!")
+- Treat it as a sacred artefact worth protecting at all costs
+- Misidentify its purpose in a way that creates a new opportunity
+
+3) Tentacle Fumble (Risk +DEX)
+When you try to use your alien limbs or tractor beam to grab something, roll+DEX.
+ WIN: Success! The object floats with pretty lights as you secure it.
+ HIT: You get it... plus three extra things you did not mean to grab. Choose what they are.
+ MISS: Your grip fails; the object flies away and strikes someone or something for Harm 1.
+
+4) Probey-Wobey Gadgets (Thematic)
+Once per scene, when you need a tool or device, your body produces a gadget. Choose one quirk:
+- A scanner that only identifies colours
+- A shrink ray that just makes things damp
+- A communicator that calls the wrong alien
+- A laser that cuts paper but not metal
+The gadget works perfectly for its intended purpose despite the quirk.
+
+5) Anti-Gravity Wobble (Risk +CON)
+When you try to walk or move normally, roll+CON.
+ WIN: You float gracefully through the area, avoiding all obstacles.
+ HIT: You move fine... in the wrong direction. You end up somewhere unexpected but safe.
+ MISS: You cannot stop floating until you hit something solid for Harm 1.
+
+6) Emergency Blast-Off (Risk +DEX)
+When panicked or cornered, you can rocket-jump fifty feet straight up. Roll+DEX.
+ WIN: You land safely wherever you choose within sight.
+ HIT: You land but are stuck in something awkward - a tree, ceiling grate, or pile of debris.
+ MISS: You overshoot entirely and land in the most exposed spot visible to everyone nearby.
+

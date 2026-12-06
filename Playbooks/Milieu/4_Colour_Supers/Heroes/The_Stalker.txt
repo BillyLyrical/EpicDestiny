@@ -1,0 +1,46 @@
+[I] The Stalker | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+The Stalker is a terrifying force of patience and precision, operating in the liminal space between observer and predator. You do not rush; you wait for days or weeks, learning your target's rhythms until their habits become predictable patterns you can exploit. Your greatest weapon is knowledge - knowing where they feel safe, who they trust, what keeps them awake at night. But the longer you watch, the more human they become, and empathy is a predator's weakness. You reduce people to variables in your hunt, yet crave understanding them completely. The line between following and becoming the monster blurs with each stalk; your shadow grows teeth as you shed your own humanity for the sake of the perfect strike. When you finally move, it happens at the moment they sigh in relief - the exhale after tension, when vigilance drops just enough for death to slip through.
+
+Cantrips (learn one per level in this Class):
+- Silent Step Boots: Soft-soled footwear muffles sound when you take your time moving.
+- Urban Camouflage: Reversible jacket, dirt smears, or reflective panels help you blend into crowds or shadows.
+- Marked Territory: Leave subtle signs - chalk marks, broken twigs, spray-paint symbols - to track movement or signal allies.
+- The Waiting Game: Go without food, water, or sleep longer than most; outlast targets in stakeouts.
+- False Trail: Plant evidence like dropped gloves or fake witnesses to mislead pursuers or investigators.
+- Pressure Point Strike: Precise blow to nerve cluster stuns or temporarily paralyzes target (once per fight).
+
+1) I Have Been Watching You (Exploration +WIS)
+When you spend time observing a target before acting, roll+WIS. On a 10+, ask three. On a 7-9, ask one: What is their greatest weakness? Where do they feel safest? Who do they trust the most? What are they afraid of?
+ WIN: Ask three questions; GM answers truthfully based on established fiction.
+ HIT: Ask one question; GM also tells you something unsettling that complicates your view - they're not what they seem, or someone else is watching them too.
+ MISS: You learn a detail that makes striking harder - empathy for their situation or revelation that someone is watching you back.
+
+2) The Perfect Moment (Combat +DEX)
+When you strike from ambush after careful preparation, roll+DEX.
+ WIN: Your attack is devastating; deal Harm 3 and they don't get to react.
+ HIT: Deal Harm 2 but they cry out or manage a desperate counter-attack - take Harm 1.
+ MISS: Your timing is off; you miss or hit the wrong spot, taking Harm 2 from their surprise reaction.
+
+3) Ghost in the Shadows (Stealth +INT)
+When you disappear into environment to evade pursuit, roll+INT.
+ WIN: Vanish without trace; gain a Clue about your pursuer's identity or intent.
+ HIT: Escape but leave behind something incriminating - dropped tool, locked door, or false trail leading somewhere specific.
+ MISS: Caught in act of vanishing; take Harm 1 and they now know exactly where you are.
+
+4) The Hunt is On (Risk +CON)
+When you relentlessly pursue a fleeing target over extended time or distance, roll+CON.
+ WIN: Close the gap and corner them; deal Harm 2 from exhaustion or force surrender.
+ HIT: Keep pace but take Harm 1 as exhaustion sets in; they know you're close.
+ MISS: Lose sight of them temporarily; take Harm 2 from the chase - injury or exposure to elements.
+
+5) A Knife in the Dark (Social +CHA)
+When you interrogate or intimidate someone you've isolated after stalking them, roll+CHA. On a 10+, ask two. On a 7-9, ask one: What secret are they hiding? Who do they really work for? What will make them break?
+ WIN: They break completely; ask two questions and get truthful answers.
+ HIT: Ask one question; they answer but lie about one detail or someone hears their screams.
+ MISS: They resist or turn on you - take Harm 2 from their desperate strike or reveal that exposes you to others.
+
+6) No Escape (Thematic)
+When you cut off a target's retreat after stalking them, choose one: Trap them completely; they cannot flee but get first strike in combat. Force them into specific location of your choosing where you have advantage. Make them believe escape is possible when it isn't; they waste time fleeing while you prepare.
+

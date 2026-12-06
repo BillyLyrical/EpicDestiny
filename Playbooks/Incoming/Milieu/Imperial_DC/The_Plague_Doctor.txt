@@ -1,0 +1,41 @@
+[III] The Plague Doctor | Heart: 3
+Signature: Looks(Polished) Background(Academic) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Medical, Influence)
+
+Medicus Senatus - Physician of the Senate. You are the expert summoned when everything burns, then blamed when the flames approach your own desk. Science does not bend, but you have learned to twist just enough to endure. In this town the scalpel and the dagger serve identical purposes: cut deep, control the narrative, survive until tomorrow's crisis demands your particular brand of wisdom.
+
+1) The Herd Immunity Gambit (Social +INT)
+When you frame an inconvenient truth in a way the powers-that-be can stomach, roll+INT.
+ WIN: They accept your wisdom repackaged as their own idea and grant you what you need. You gain a Clue about their true priorities.
+ HIT: They take half-measures - choose one: The compromise will cost lives but save your position; A rival faction spins it as weakness and gains leverage over you.
+ MISS: They reject the framing, blame you for the problem itself, and demand someone's head. Name a scapegoat or take Harm 1 from political exposure.
+
+2) Bureaucratic Triage (Risk +WIS)
+When you decide who gets saved and who gets sacrificed due to policy constraints, roll+WIS.
+ WIN: You minimise casualties and keep your conscience clean(ish). The survivors owe you a debt of gratitude they may one day repay.
+ HIT: The math works but choose one: A grieving faction marks you for revenge; You are forced to protect the wrong people and it will return to haunt you.
+ MISS: Your triage fails - the sacrificed rise up or the saved die anyway. Harm 1 from guilt or political fallout, plus a Clue about your own blind spot.
+
+3) Flip-Flop with Dignity (Performance +CHA)
+When you publicly reverse your stance without losing credibility, roll+CHA.
+ WIN: The pivot appears as wisdom rather than weakness. You gain temporary immunity to criticism on this issue and the press praises your evolving understanding.
+ HIT: You survive but choose one: The press hangs your indecision around your neck as permanent stain; True believers feel betrayed and abandon you publicly.
+ MISS: The reversal reads as panic or corruption. Your enemies demand an inquiry and you must either resign or take Harm 2 from political destruction.
+
+4) The Emperor's New Data (Thematic +INT)
+When you massage findings to avoid political annihilation, roll+INT.
+ WIN: The numbers say what they need to and your enemies lack expertise to call bullshit. You gain a Clue about which data points remain vulnerable to scrutiny later.
+ HIT: It holds but choose one: A junior researcher notices the fudge and will eventually expose it; You have set a precedent that will bite you when others must massage their own numbers.
+ MISS: The falsification is discovered immediately. Harm 1 from professional disgrace, plus your enemies now possess proof of systematic dishonesty usable anytime.
+
+5) Plague and Circumstance (Narrative +WIS)
+When you leverage a crisis to expand your institutional power, roll+WIS.
+ WIN: You gain budget, staff, and authority for the emergency's duration. Your office becomes indispensable and enemies must work through you.
+ HIT: You get power but choose one: It arrives with impossible expectations that will be wielded against you when inevitably unmet; Old enemies now gun for your new perch with renewed vigour.
+ MISS: The crisis escalates beyond control, exposing your power grab as selfish rather than necessary. Harm 1 from public backlash and a Clue about which faction orchestrates the escalation.
+
+6) The Retirement Scenario (Social +CHA)
+When you plan your exit before they force you out, roll+CHA.
+ WIN: You leave on your terms with legacy intact and consulting gigs lined up. Your successor must follow your established protocols for at least one season.
+ HIT: You escape but choose one: Your successor is a hack or puppet who will undo your work; They will still drag you back for the postmortem when things go wrong.
+ MISS: Your exit plan fails - they force you out publicly as scapegoat. Harm 2 from political destruction, plus all institutional power transfers to whoever orchestrated your fall.
+

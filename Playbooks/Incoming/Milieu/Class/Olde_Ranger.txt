@@ -1,0 +1,44 @@
+[II] Olde Ranger | Heart: 3
+Caster: Level II: Divine (Banishing), Arcane (Abjuration)
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The Olde Ranger is a lawful lone wolf who hunts giants and evil creatures across the wilderness, bound by ancient restrictions that limit their possessions, forbid hirelings, and cap their company at two. They track with uncanny skill, cast both divine and arcane spells despite limited training, and impose their personal code of justice on beasts and men alike. Their power grows from solitude and their tragic flaw is an inability to trust or work within larger groups.
+
+Cantrips:
+- Light a fire without matches or tinder
+- Make your footsteps silent on any surface
+- Cause a small wound to bleed slightly more
+- Sense if food or water is poisoned
+- Make an animal notice you (or not) at will
+- Find the nearest source of fresh water within sight
+
+1) Tracker's Eye (Exploration +WIS)
+When you follow a trail or search for signs of your quarry, roll+WIS.
+ WIN: You find exactly what you're looking for and gain a clear tactical advantage over it.
+ HIT: You find something useful but lose time, attract attention, or uncover an unexpected complication.
+ MISS: The trail goes cold or leads you into a trap set by someone who knows you're hunting.
+
+2) Giant Slayer (Combat +STR)
+When you fight a creature towering over normal men and women in combat, roll+STR.
+ WIN: You strike with precision and ferocity, dealing Harm 3 and gaining the upper hand.
+ HIT: You deal Harm 2 but are left wounded or the fight escalates beyond your control.
+ MISS: Your attack falters; you take Harm 2 and are left vulnerable to their next blow.
+
+3) Solitary Edge (Thematic)
+When you operate alone or with a single trusted companion, choose one: track without leaving signs of your own passage; ignore the need for sleep for up to 24 hours; or sense when someone nearby is lying to you. This advantage vanishes if a third person joins your company.
+
+4) Arcane Hunter (Magic +INT)
+When you push beyond your normal spell repertoire to cast something unfamiliar or powerful, roll+INT.
+ WIN: The spell takes effect fully; you've tapped into reserves you didn't know you had.
+ HIT: The spell works but leaves you exhausted and vulnerable for the rest of the scene.
+ MISS: The magic overwhelms you; take Harm 2 and forget one spell you knew before this moment.
+
+5) Scrying the Wilds (Risk)
+When you consult your scrying items or commune with the spirits of dead beasts, choose one: learn what danger approaches within a day; discover the location of a specific person or object nearby; or foresee one possible outcome of your current course of action. Each use permanently degrades one scrying item; when all are ruined, find replacements before using this again.
+
+6) Law of the Wild (Social +CHA)
+When you declare your authority over beasts, plants, or wild places as if they were subjects under your rule, roll+CHA.
+ WIN: They submit to your command and act according to your wishes for this scene.
+ HIT: They obey but mockingly or with petty sabotage - following the letter of your command while undermining its spirit.
+ MISS: Your declaration provokes them; they actively work against you or summon greater creatures to challenge your authority.
+

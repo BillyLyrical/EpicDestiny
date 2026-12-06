@@ -1,0 +1,38 @@
+[I] Wiseguy | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A Brooklyn petty criminal trying to go straight while caught between every faction in the crime war. Survives by wit, fast talk, and dumb luck rather than muscle or planning. Cracks wise under pressure not from confidence but from terror - the joke keeps him from noticing how close he is to dying. Wants respectability but his reflexes are all small-time: dodge, deflect, distract, and stumble into whatever comes next with a grin that doesn't quite reach his eyes.
+
+1) Crack Wise (Social +CHA)
+When you defuse tension or distract someone with a well-timed joke or insult, roll+CHA.
+ WIN: They're so thrown they let their guard down completely; you slip away unnoticed or turn the situation against them entirely.
+ HIT: It works but they remember it; they'll hold a grudge and look for an excuse to retaliate later.
+ MISS: Your joke lands flat and reads as a challenge; they take offence and the situation escalates immediately.
+
+2) Duck and Weave (Risk +DEX)
+When you dodge danger through quick reflexes and dumb luck, roll+DEX.
+ WIN: You slip out of harm's way with style; describe how you narrowly avoid it and gain an opening to escape or counter.
+ HIT: Choose 1: you drop something important, draw attention to yourself, or take Harm 1 from a glancing blow.
+ MISS: Your luck runs out; you're caught, cornered, or hit for Harm 2.
+
+3) Fast Talker (Social +INT)
+When you talk your way out of a tight spot with an elaborate story, roll+INT.
+ WIN: They buy it completely and let you go; you're off the hook for now.
+ HIT: They believe you but want something in return; they'll name their price or attach strings you must honour later.
+ MISS: They see right through you and now know exactly what kind of trouble you're in; word spreads quickly.
+
+4) Eyes in the Back of My Head (Exploration +WIS)
+When danger approaches you or your allies, you notice it first and can take one quick action before anyone else reacts - no roll needed. Use this to warn others, grab cover, position yourself advantageously, or snatch something useful from the environment.
+
+5) Improvised Weapon (Combat +STR)
+When you grab whatever's at hand and turn it into a weapon, roll+STR.
+ WIN: Your makeshift weapon is surprisingly effective; deal Harm 2 and disarm or disable your opponent.
+ HIT: Deal Harm 1 but your weapon breaks after use or injures you slightly as well (Harm 1).
+ MISS: Your improvisation backfires; you're left defenceless and take Harm 1 from the attempt.
+
+6) Stumble Into Trouble (Narrative +CHA)
+When you accidentally walk into a dangerous situation, roll+CHA to turn your bad timing to your advantage.
+ WIN: Your clumsiness or poor timing works in your favour; you catch someone off guard or create chaos that helps you escape.
+ HIT: You survive but make things worse for everyone else around you; they'll blame you when the dust settles.
+ MISS: You make things dramatically worse for yourself and everyone nearby; the situation escalates beyond anyone's control.
+

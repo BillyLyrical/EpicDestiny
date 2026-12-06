@@ -1,0 +1,41 @@
+[II] Paladin | Heart: 3
+Caster: Level I Divine (Blessing, Banishing)
+Signature: Looks(Imposing) Background(Clerical) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Combat)
+
+A paladin is a warrior bound by oath to a deity or cause, wielding faith as both shield and sword. Their rigid moral code grants power beyond mortal capacity but demands constant vigilance - every broken tenet weakens them, every act of righteousness strengthens their bond with the divine. They stand between the innocent and the darkness, inspiring allies and terrifying foes alike through unwavering conviction made manifest in steel and prayer.
+
+Cantrips: Produce a small light from your holy symbol; bless food or water to sustain one person for a day; purify a small area from filth or mild corruption; cause a ringing tone that startles nearby creatures; mend minor tears in cloth or leather; speak briefly in a language you do not know.
+
+1) Pray For Guidance (Thematic +WIS)
+When you pray to your deity or ask "what here is evil?" roll+WIS.
+ WIN: The GM tells you honestly about any evil, holy presence, or hidden thing nearby - up to three facts.
+ HIT: You learn one truth but it exposes you, attracts unwanted attention, or costs something valuable.
+ MISS: You receive a false vision or the wrath of a deity; the GM will tell you what goes wrong.
+
+2) Smite The Unholy (Combat +STR)
+When you attack a creature of darkness, evil, or death with your holy weapon, roll+STR.
+ WIN: Deal Harm 3 and choose one: banish them if unanchored to this world; brand them as an agent of chaos; break their resolve so they flee or yield.
+ HIT: Deal Harm 2 but the enemy makes an attack against you or you are left exposed.
+ MISS: You strike wrong or miss entirely; take Harm 1 from divine backlash and the enemy gains advantage in position.
+
+3) Lay On Hands (Recovery +WIS)
+When you touch someone skin-to-skin and pray for their well-being, roll+WIS.
+ WIN: They recover from up to Harm 2 or are cured of one poison, disease, or curse.
+ HIT: They are healed but the harm transfers to you, or it costs you something valuable like energy or gear.
+ MISS: You fail to heal them; they take Harm 1 from your touch and you attract unwanted attention.
+
+4) I Am The Law (Social +CHA)
+When you invoke divine authority to issue an order or warning, roll+CHA.
+ WIN: They do what you say and you know their next move before they make it.
+ HIT: Choose one: they obey but demand something in return; they back away and flee; they attack you.
+ MISS: They defy you openly, mock your authority, and gain a concrete advantage against you.
+
+5) Shield Another (Combat +CON)
+When you interpose yourself between an attack and someone else, roll+CON.
+ WIN: The attack misses them entirely and you take no Harm either.
+ HIT: You block the attack but take Harm 1, or they are safe but you are knocked back into danger.
+ MISS: You fail to block; both you and they take Harm 1 from the blow.
+
+6) Beacon Of Hope (Narrative)
+When you make a heroic stand at the front against overwhelming darkness, everyone fighting alongside you gains courage: they cannot miss their next roll. But all eyes turn to you - enemies prioritise attacking you and your position becomes exposed to danger.
+

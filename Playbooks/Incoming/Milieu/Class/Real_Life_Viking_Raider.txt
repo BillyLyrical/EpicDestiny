@@ -1,0 +1,49 @@
+[II] Real Life Viking Raider | Heart: 3
+Signature: Looks(Imposing, Ragged) Background(Military) Drive(Survival) Weapon(Heavy) Armour(Standard) Mobility(Transport) Kit(Combat)
+
+The Gritty Mundane Real-Life Viking Raider strips away romanticized myth to focus on survival, intimidation, and the harsh realities of raiding. No gods, no glory, just cold water and sharp steel. These warriors emphasize fatigue, brutality, and the unglamorous grind - pushing crews beyond exhaustion, looting settlements with practical cunning, standing in shield walls where allies fall beside them, enduring hardship that breaks lesser men, and remembering the dead not with songs but with carved runes and quiet vows. Every success costs something; every raid leaves a mark.
+
+1) Cold Steel and Colder Resolve (Social +CHA)
+When you stare down an enemy before battle, roll+CHA.
+ WIN: They hesitate; their first attack against you misses or deals only Harm 1.
+ HIT: They attack but reveal a weakness - they tell you what frightens them or show you where their guard drops.
+ MISS: They see your hesitation and land the first blow - you take Harm 2 before you can act.
+
+2) Blood on the Oars (Risk +STR)
+When you push your crew beyond exhaustion to reach a target, roll+STR.
+ WIN: You arrive on time; your crew is tired but functional and ready to raid.
+ HIT: Choose one:
+ - You arrive, but half the crew takes Harm 1 from exhaustion.
+ - You're delayed by an hour; the target has time to bar doors and arm themselves.
+ MISS: The crew mutters of mutiny - they refuse to disembark until you give them a share upfront or let them rest for a full day.
+
+3) Salt and Smoke (Exploration +INT)
+When you loot a settlement, roll+INT.
+ WIN: You find something valuable and avoid major traps or ambushes; the raid is clean.
+ HIT: Choose one:
+ - You grab good plunder but leave something better behind - you notice it as you flee.
+ - You trigger an alarm; horns sound and armed locals pour from buildings.
+ - A local escapes to bring reinforcements; they'll arrive within the hour.
+ MISS: The place was already stripped by earlier raiders, or it's a trap set for you - you take Harm 2 and lose your best weapon.
+
+4) The Weight of the Shield Wall (Combat)
+When you stand shoulder-to-shoulder with your kin in battle, you and allies in the wall gain +1 Armour against attacks from the front. If an ally falls beside you, you may rage - drop your shield to swing with both hands; your next attack deals Harm 2 instead of Harm 1, but you lose that +1 Armour until you pick your shield back up.
+
+5) I Have Seen Worse (Risk +CON)
+When you endure extreme hardship (storm, torture, starvation), roll+CON.
+ WIN: You suffer but remain functional; the hardship passes without lasting effect.
+ HIT: Choose one:
+ - You survive, but take Harm 1 from the ordeal.
+ - You lose something important - gear, a tooth, or a finger.
+ - The memory haunts you; next time a comrade dies, you automatically take up their weapon whether you want to or not.
+ MISS: You break in a way that changes you - take Harm 2 and choose one lasting mark (a limp, a scar across your eyes, or the inability to sleep through the night).
+
+6) No Songs for the Dead (Thematic +WIS)
+When a comrade dies, you may carve a rune of remembrance and speak their fate. If you do, roll+WIS.
+ WIN: Their memory steels you - take up their weapon with full confidence; it serves you as well as theirs did.
+ HIT: Choose one:
+ - You take up their weapon, but your first attack with it deals only Harm 1 regardless of roll result.
+ - You drink to forget; wake up the next morning with Harm 1 and no memory of the night.
+ - You vow revenge even if it's reckless - you must attack their killer at first chance, ignoring all other priorities.
+ MISS: Their ghost whispers in your dreams - every night for a week, you lose an hour of sleep to visions of them asking why they died.
+

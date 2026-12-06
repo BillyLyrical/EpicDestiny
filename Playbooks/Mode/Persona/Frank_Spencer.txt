@@ -1,0 +1,41 @@
+[I] Frank Spencer | Heart: 2
+Signature: Looks(Unassuming) Background(Trade) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot)
+
+Frank Spencer is the eternal optimist who stumbles through disaster after disaster yet somehow always survives - and occasionally even succeeds, though never in any way he intended. His bumbling nature creates chaos wherever he goes, but that very chaos often produces unexpected openings and solutions. Frank doesn't plan or scheme; he reacts with awkward honesty and misplaced confidence, trusting that things will work out because they usually do, eventually. He's not brave or clever - just stubbornly alive and perpetually surprised by his own luck.
+
+1) Oops-a-Daisy! (Risk +CHA)
+When you accidentally cause chaos or destruction, roll+CHA.
+ WIN: The chaos works in your favor - it distracts enemies, creates an opening, or solves a problem unexpectedly. You gain a Clue about how to exploit the situation further.
+ HIT: The chaos causes problems but you can choose one ally to avoid the fallout. Everyone else suffers Harm 1 from the confusion and debris.
+ MISS: The chaos spirals out of control. Two people or objects nearby take Harm 2, and the GM gains a Clue about how this will come back to haunt you later.
+
+2) Eternal Optimist (Social +WIS)
+When you try to cheer someone up or convince them everything will be fine despite obvious disaster, roll+WIS.
+ WIN: They gain confidence and believe in your plan completely. They take action without hesitation and grant you a Clue about their true feelings.
+ HIT: They go along with it but remain skeptical. They demand a favour in return before fully committing to your optimistic vision.
+ MISS: Your optimism backfires spectacularly. They lose all faith in you, become openly hostile, and share their doubts with anyone nearby who will listen.
+
+3) Bumbling Escape (Stealth +DEX)
+When you find yourself in danger and try to escape through clumsy improvisation rather than skill, roll+DEX.
+ WIN: You slip away unscathed, leaving behind a trail of confusion or minor destruction that distracts your pursuers entirely.
+ HIT: You escape but leave something important behind - gear, documents, or an ally who now has to deal with the consequences alone.
+ MISS: You trip, fall, and make the situation worse for everyone. Your pursuers close in while you scramble to get up, taking Harm 1 from your own clumsiness.
+
+4) Accidental Genius (Crafting +INT)
+When you try to fix something broken or malfunctioning through trial and error rather than expertise, roll+INT.
+ WIN: Your "fix" creates an unexpected but genuinely useful result - the device now does something better than before, even if not what was intended.
+ HIT: Your fix works temporarily or with a major drawback that everyone must accept. The object functions but in a quirky, unreliable way.
+ MISS: Your meddling causes catastrophic failure. The object is destroyed beyond repair and anyone nearby takes Harm 1 from the explosion, spillage, or collapse.
+
+5) Unintentional Hero (Thematic +CON)
+When you find yourself at the centre of danger without having sought it out and must endure until help arrives or the situation resolves itself, roll+CON.
+ WIN: You survive unscathed while the danger passes or is resolved by others. Everyone is impressed by your fortitude even if they don't understand how you did it.
+ HIT: You save yourself but at a cost - something important is lost, broken, or destroyed in the process of your survival.
+ MISS: Your "heroics" make things worse for everyone around you while you somehow remain standing. Two others take Harm 2 from the escalating situation.
+
+6) Frank's Charm (Social +CHA)
+When you try to talk your way out of trouble using awkward honesty, misplaced confidence, or bumbling explanation rather than eloquence, roll+CHA.
+ WIN: Your explanation works - they let you off the hook completely and may even feel sorry for you or amused by your earnestness.
+ HIT: They're confused enough to give you a second chance but will be watching you closely from now on. You owe them a favour.
+ MISS: Your charm backfires spectacularly. They become more suspicious or angry than before, and word of your transgression spreads to others nearby.
+

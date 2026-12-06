@@ -1,0 +1,44 @@
+[II] Skald | Heart: 2
+Caster: Level I: Arcane (Runic)
+Signature: Looks(Striking) Background(Academic) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The skald is a living archive and shaper of memory, wielding song, oath, and verse as instruments of power. Where others record history, the skald performs it into being - praising allies into courage, cursing enemies into error, binding themselves with public vows that carry weight beyond mere words. Their art demands an audience; their power grows with witnesses but so does their exposure. They chase immortality through legend while remaining painfully mortal, grandiose in aspiration yet dependent on the attention of others to function at all.
+
+Cantrips: Make your voice carry across great distances without strain. Cause written words to glow faintly for an hour. Produce the sound of distant music or singing from nowhere. Make a small object float and spin as if caught in wind. Cause ink to write itself into simple patterns or symbols. Create a brief echo that repeats your last spoken word.
+
+1) Song of Heroes (Performance +CHA)
+When you sing a song praising your allies' deeds to inspire them in a moment of need, roll+CHA.
+ WIN: Choose 3: an ally heals Harm 2; an ally gains a Clue about the situation; an ally acts with renewed courage and can attempt one bold action without fear; NPCs nearby are moved and impressed by your verse.
+ HIT: Choose 1 above, but your song draws unwanted attention or reveals your position to enemies watching from afar.
+ MISS: Your song falters at the worst moment; an ally is wounded by their own overconfidence (Harm 1) or you expose a private shame of someone listening.
+
+2) Curse of Foes (Performance +CHA)
+When you sing a mocking verse about an enemy's flaws, failures, or fears within earshot, roll+CHA.
+ WIN: Choose 2: the enemy hesitates at their next action; they reveal a weakness or secret to you; they act recklessly and expose themselves to danger; NPCs nearby turn against them in contempt.
+ HIT: Choose 1 above, but the enemy takes personal offense and now targets you specifically rather than your allies.
+ MISS: Your verse misses its mark or insults the wrong person; an ally is offended and distrusts you, or the enemy laughs and acts more boldly against you.
+
+3) Lore of Legends (Exploration +WIS)
+When you recall sagas, myths, or historical accounts relevant to a person, place, or situation, roll+WIS.
+ WIN: The GM tells you something true and useful about the subject's nature, history, or connections; you gain 2 Clues.
+ HIT: You learn something true but obscure or tangential that may prove valuable later; you gain 1 Clue.
+ MISS: You remember a tale that sounds right but is wrong; you gain a false Clue that misleads you until corrected by other evidence.
+
+4) Voice of the Spirits (Magic +INT)
+When you attune yourself to ancestral spirits or echoes of the past in a place of significance, roll+INT.
+ WIN: Ask the spirits 3 questions about events, people, or hidden truths; they answer truthfully but cryptically. You gain 2 Clues.
+ HIT: Ask 1 question and receive a truthful but unsettling answer that reveals something you wished to forget. You gain 1 Clue.
+ MISS: The spirits hear you but respond with riddles, warnings, or demands; you learn something true but it costs you - perhaps a memory fades, or the spirits claim a token of value from you.
+
+5) Oath of the Skald (Thematic +CON)
+When you swear a public oath before witnesses, binding yourself to a task, promise, or code, roll+CON.
+ WIN: Your oath takes hold; until fulfilled or broken, you act with unshakeable resolve - when pursuing your oath's goal, ignore Harm 1 and fear effects.
+ HIT: Your oath binds you but at a cost - you must also accept one condition set by the GM (a restriction, obligation, or vulnerability) as part of the binding.
+ MISS: The oath binds too tightly; it becomes absolute and unforgiving. Breaking it means public disgrace and loss of reputation among those who heard it sworn.
+
+6) Skaldic Duel (Social +DEX)
+When you challenge someone to a contest of wit, skill, or courage - a riddle-match, drinking bout, or trial by combat - roll+DEX.
+ WIN: You win the duel decisively; your opponent yields and grants you one boon of your choosing (information, passage, tribute, or public acknowledgment).
+ HIT: You win but barely; your opponent concedes grudgingly and demands something in return before fulfilling their obligation to you.
+ MISS: You lose the duel; your opponent imposes a condition on you that you must accept publicly, and word of your defeat spreads among those who witnessed it.
+

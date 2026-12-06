@@ -1,0 +1,48 @@
+[I] The Exorcist | Heart: 2
+Caster: Level I: Divine (Banishing, Holy)
+Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Exorcist is a street-level supernatural vigilante who fights evil not with gadgets or super-strength but with ancient rites, sacred relics, and unshakeable faith. Operating in the shadows of modern cities where corruption seeps from forgotten places, they sanctify battlegrounds, name and bind entities, and confront the possessed with the weight of their own sins. Each victory costs something - vitality, time, or peace of mind - and the darkness always takes notice.
+
+Cantrips:
+- A pinch of salt reveals hidden footprints of the unholy
+- Your rosary beads burn when evil is near, warning you
+- Holy water from your flask deals Harm 1 to a touched spirit
+- You trace a protective sigil that holds back minor entities for an hour
+- Incense from your censer forces nearby spirits to briefly manifest
+- Your stole wards off one supernatural attack while worn
+
+1) See Through the Veil (Exploration +WIS)
+When you focus to perceive supernatural corruption in a place or person, roll+WIS.
+ WIN: You sense the evil's nature and its weak point. The GM tells you how to hurt it.
+ HIT: You learn its nature but not its weakness - or the entity notices your scrutiny.
+ MISS: The awareness overwhelms you; take Harm 1 and the thing knows you see it.
+
+2) Rite of Banishment (Magic +CHA)
+When you perform an ancient ritual to repel darkness, roll+CHA.
+ WIN: The entity is driven back or trapped as your rite intends.
+ HIT: It resists - choose one: the rite takes longer than expected, requires a rare component you must find, or leaves you vulnerable to Harm 1 from its counter-strike.
+ MISS: The ritual fails and the entity lashes out; take Harm 2 and it gains the upper hand.
+
+3) Sanctify This Ground (Risk +CON)
+When you claim a space as sacred through prayer, symbol, or sacrifice, you make it hostile to evil. The area becomes a temporary sanctuary - unholy things cannot enter without effort and suffer Harm 1 if they do. The sanctification lasts until you leave or choose to end it. If the space is already corrupted, you must first cleanse it by enduring Harm 2 as the corruption fights back against your claim.
+
+4) By My Blood and Faith (Combat +STR)
+When you use your own vitality to empower a blessing or curse against an unholy foe, roll+STR. You take Harm 1 as the price.
+ WIN: Your empowered strike deals Harm 3 and wounds the entity's essence, not just its form.
+ HIT: It deals Harm 2 but the cost is severe - you bleed out, faint momentarily, or draw unwanted attention from beyond.
+ MISS: The effort breaks something in you; take Harm 2 instead of dealing damage, and the entity feeds on your sacrifice.
+
+5) Name the Thing (Thematic +INT)
+When you uncover a supernatural entity's true name or origin through research, intuition, or interrogation, roll+INT.
+ WIN: You gain power over it - the GM gives you a Clue about its weakness and how to exploit it.
+ HIT: You learn part of its nature but it lashes out at your intrusion; take Harm 1 or it escapes temporarily.
+ MISS: You misidentify it entirely, and the real entity takes advantage of your error to strike.
+
+6) The Weight of Sin (Social +CHA)
+When you confront a corrupted individual with their misdeeds, choose one:
+- Appeal to their conscience; if they have any left, they hesitate or confess
+- Threaten exposure; they yield but mark you for later revenge
+- Remind them of what they've lost; they falter, giving you an opening to strike or bind them
+Your choice succeeds unless the corruption has consumed them entirely - in which case your words only enrage it.
+

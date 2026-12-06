@@ -1,0 +1,43 @@
+[I] Goblin Ninja | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+Small, green, and perpetually underestimated, the goblin ninja turns ridicule into a weapon. They sneak through shadows and sewers alike, giggling maniacally while coating their blades in filth that disgusts as much as it cuts. Their grand ambition to be feared collides with reality: squeaky boots, toenail shurikens, and snack-stealing habits make them seem like a pet or joke until the moment they strike. That gap between lethal intent and clownish execution is their greatest asset - nobody takes the thing that looks like it belongs in a trash heap seriously enough to watch for its knife.
+
+Cantrips:
+- Squeak: Make your boots squeak loudly to distract or signal allies.
+- Toe-Nail Toss: Flick a sharpened toenail at an eye from short range.
+- Swamp Smell: Release a puff of foul gas that makes nearby creatures sneeze.
+- Goggle-Gaze: Your eyes bulge huge and green, startling small animals and children.
+- Sticky Step: Make your feet temporarily adhesive to cling to surfaces briefly.
+- Giggle-Echo: Project your laughter from another direction to confuse pursuers.
+
+1) Shadow-Scurry (Stealth +DEX)
+When you move through shadows or hide in a filthy environment like a trash heap, sewer, or mud pit, roll+DEX.
+ WIN: You vanish completely, leaving no trace. Magical detection fails to find you.
+ HIT: You are hidden but leave a faint clue - a tiny green toe-print, whiff of swamp gas, or single dropped toenail. The GM tells you what.
+ MISS: You make a squelching noise or release a foul odour that draws attention from the nearest creature.
+
+2) Goblin Giggles (Social +CHA)
+When you laugh maniacally in the face of danger to unnerve your enemies, roll+CHA.
+ WIN: Your enemies are unnerved and hesitate, giving you an opening to act first or slip away unnoticed.
+ HIT: They are confused and attack clumsily, but they still come at you with renewed determination.
+ MISS: They find your laughter adorable and try to capture you as a pet rather than kill you outright.
+
+3) Explosive Exit (Risk +INT)
+When you throw a small unstable explosive or really stinky bomb to create a diversion for escape, roll+INT.
+ WIN: The explosion creates chaos and you slip away unnoticed while everyone deals with the aftermath.
+ HIT: You escape but the explosion draws unwanted attention from somewhere else - guards, passersby, or worse.
+ MISS: The bomb fizzles and you are left holding a smoking, embarrassing dud as your enemies close in on you.
+
+4) Sneaky Snack (Thematic +DEX)
+When you steal something small and edible mid-combat or during tension, roll+DEX.
+ WIN: You snatch it without anyone noticing and gain a moment of renewed energy to act decisively.
+ HIT: You get the snack but someone sees you and is now very angry, focusing their attention on you alone.
+ MISS: You accidentally eat something poisonous or inedible - a button, live beetle, or rotten scrap - and take Harm 1.
+
+5) Filthy Fury (Combat)
+When you attack from surprise, you may coat your weapon in something disgusting - rotten fish guts, fermented mushroom slime, or your own sticky saliva. On a hit, the target is disgusted and distracted for a moment, giving you an opening to escape or strike again. However, you leave a trace of the filth behind on them or the environment that others can see and remember.
+
+6) Goblin's Gambit (Social)
+When you pretend to be weaker or dumber than you are, your enemies underestimate you and give you an opening to act. However, if they discover the truth - through a Clue, observation, or your own slip-up - they focus all their attention on crushing you immediately, and any advantage you had vanishes in their sudden fury.
+

@@ -1,0 +1,41 @@
+[III] The Crimson Eminence | Heart: 2
+Signature: Looks(Polished) Background(Clerical, Elite) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Vehicle) Kit(Influence)
+
+The Senate thinks it rules. The Emperor thinks he rules. You know who truly governs Rome. Every whispered confession, every burned document, every dagger in the dark bears your fingerprints - and yet you appear only as a pious old man praying for the state's salvation. Your power lies not in armies or wealth but in secrets, timing, and the careful orchestration of other people's ambitions against each other.
+
+1) Confessional Espionage (Social +WIS)
+When you weaponize secrets heard under holy seal or in private confidence, roll+WIS.
+ WIN: The sinner becomes your puppet - their soul your leverage. They do exactly as you command for one week.
+ HIT: They comply, but the Gods grow restless at your sacrilege. You gain a Clue about a hidden enemy watching you.
+ MISS: The confession was planted by your enemies. Trap sprung. They now hold proof of your manipulation and demand a favour or expose you publicly.
+
+2) The Red Robe Veto (Thematic +INT)
+When you kill a measure without appearing to act, through bureaucratic delay or procedural obstruction, roll+INT.
+ WIN: The law dies in committee - no trace leads back to you. Your opponents never learn who stopped them.
+ HIT: It's buried, but leaves one loose end. A clerk or junior official knows your hand was involved and can be questioned.
+ MISS: The Emperor notices your hand. He summons you for a private audience where he coldly informs you that your interference has been noted and will not be tolerated again.
+
+3) Musketeer Problem (Risk +DEX)
+When you dispatch unaffiliated enforcers to handle a problem requiring violence, roll+DEX.
+ WIN: The job's done clean - just common bandits, truly. No connection can be established between the act and your office.
+ HIT: They succeed, but demand permanent employment. You must either formally employ them or find another way to keep them quiet.
+ MISS: They're caught alive with your signed orders. The authorities now have both the perpetrators and proof of your involvement.
+
+4) Council of Shadows (Narrative +CHA)
+When you create a secret committee to bypass official bureaucracy, roll+CHA.
+ WIN: Your shadow cabinet governs more efficiently than the real one. They accomplish in days what formal institutions take months to debate.
+ HIT: It works, until the real ministers discover it. They begin feeding your shadow council false information and half-truths.
+ MISS: The Emperor declares it treason. He names your committee publicly as a rival government and orders their arrest.
+
+5) Siege Mentality (Thematic +INT)
+When you invent an existential threat to consolidate power, roll+INT.
+ WIN: The mob demands you take emergency powers - how convenient. You are granted sweeping authority that would otherwise have taken years of negotiation.
+ HIT: The panic works, but creates actual instability. Riots break out in the streets and your opponents exploit the chaos to advance their own agendas.
+ MISS: The threat arrives in force. Your fabrication attracted real enemies who now believe you've accurately assessed them as a danger worth destroying.
+
+6) Burn After Reading (Risk +CON)
+When you immolate incriminating records for the good of Rome, roll+CON.
+ WIN: The flames purify all sins, yours especially. Every copy is destroyed and no one can reconstruct what was lost.
+ HIT: The documents burn, but one copy survives elsewhere. You gain a Clue about where it's hidden, but someone else knows too.
+ MISS: The fire spreads beyond your control. The entire archive burns, including records you needed - and everyone notices the massive loss of institutional memory.
+

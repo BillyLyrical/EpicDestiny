@@ -1,0 +1,43 @@
+[I] Prestidigitator | Heart: 2
+Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A cheap and cheesy stage magician who turns every situation into a performance. You deal in sleight of hand, misdirection, and the art of the con - making the impossible look easy while hiding the real work behind a curtain of spectacle. Your tricks are obvious if examined too closely, which is why you never let anyone look carefully.
+
+Cantrips:
+- Make a coin appear from thin air
+- Produce a fluttering white dove (it's actually a trained pigeon)
+- Bend a spoon with your mind (you use a hidden magnet)
+- Make someone's voice sound like it's coming from elsewhere
+- Create a puff of coloured smoke that smells faintly of burnt sugar
+- Make an object seem heavier or lighter than it really is
+
+1) Sleight Of Hand (Risk +DEX)
+When you palm, switch, or conceal an object with your hands, roll+DEX.
+ WIN: Your trick works flawlessly; no one notices a thing.
+ HIT: It works, but requires a risky distraction or leaves a clue behind.
+ MISS: Your trick is exposed and you're caught red-handed.
+
+2) The Con (Social +CHA)
+When you run a scam on someone, selling them something worthless or tricking them out of their money, roll+CHA.
+ WIN: They fall for it completely; you walk away with what you want.
+ HIT: Your con works, but they become suspicious or demand a rematch later.
+ MISS: Your con is exposed and your mark is angry and alert.
+
+3) Misdirection (Exploration +INT)
+When you create a distraction to divert attention from what you're really doing, roll+INT.
+ WIN: Perfect diversion; everyone looks the wrong way at exactly the right moment.
+ HIT: It works, but creates a new problem or leaves you exposed elsewhere.
+ MISS: Your misdirection backfires, drawing even more attention to yourself.
+
+4) Pickpocket's Finesse (Stealth, trade-off)
+When you steal from someone in plain sight, choose your approach: quick and dirty (fast but risky if anyone watches), elaborate misdirection (slower but harder to detect, requires a distraction), or social engineering (talk them into handing it over).
+
+5) The Reveal (Performance, conditional)
+When you've set up a trick or con and reach its climax - the moment of revelation - describe what they see. They must react before doing anything else. If your setup was convincing, their reaction is genuine surprise or wonder.
+
+6) Flim-Flam Artist (Social +WIS)
+When you need to talk your way out of trouble by spinning an elaborate story on the fly, roll+WIS.
+ WIN: They believe every word and give you exactly what you want.
+ HIT: They buy in but demand something in return or become indebted to you.
+ MISS: Your story unravels publicly, making the situation worse than before.
+

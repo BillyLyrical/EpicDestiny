@@ -1,0 +1,41 @@
+[I] The Philosophical Thief | Heart: 2
+Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Philosophical Thief steals not for wealth but to prove a point - about society's corruption, the illusion of security, or their own superiority. Each heist is an essay, each escape a rebuttal, each calling card a manifesto dropped at the feet of a complacent world. They target the "unbreakable" vaults and untouchable figures precisely because those are the arguments worth making. But beneath the grand rhetoric lies a petty truth: they still need to pick locks, dodge guards, and hope their elaborate schemes do not unravel from some careless mistake. The gap between their philosophical ambitions and criminal reality is where both their genius and their downfall reside.
+
+1) The Perfect Crime is an Essay (Social +INT)
+When you leave behind a calling card or symbolic message after a heist, roll+INT.
+ WIN: Your statement resonates - choose one: authorities panic and overreact, a faction debates your ideals openly, or a powerful figure takes personal offense.
+ HIT: Your message is noticed but misinterpreted or mocked; you gain attention without respect.
+ MISS: Your message contains a telltale detail that traces back to your previous crimes or known associates.
+
+2) A Thief Knows the Illusion (Exploration +WIS)
+When you study a security system, institution, or social hierarchy before acting against it, roll+WIS.
+ WIN: You identify its true philosophical weakness - not just physical locks but the arrogance of those who built it. Exploit this in your approach.
+ HIT: You spot a flaw, but exploiting it requires an ugly compromise that contradicts your stated principles.
+ MISS: The system is more corrupt (or more honest) than you thought, and this shakes your confidence in your own philosophy.
+
+3) The Performance of Guilt (Performance +CHA)
+When you publicly humiliate a powerful figure by exposing their sins, roll+CHA. On a 10+, choose two; on a 7-9, choose one but they retaliate immediately:
+ - They withdraw temporarily from public life in shame.
+ - Their allies begin questioning their loyalty openly.
+ - The general public turns against them visibly.
+ - In panic, they reveal a deeper secret nearby.
+ - You gain leverage over another opposing faction.
+On a 6-, you have misjudged; their sins are worse than you knew and now they pursue you personally rather than responding publicly.
+
+4) Ownership is a Delusion (Risk +DEX)
+When you steal something irreplaceable just to return or destroy it later, roll+DEX.
+ WIN: Your act sparks genuine debate - was it art, terrorism, or justice? You gain notoriety and a Clue about the item's true significance.
+ HIT: You succeed, but your act leaves an unintended victim in the fallout; someone innocent suffers for your point.
+ MISS: The item was never what it seemed, and now you are marked by those who truly understand its nature.
+
+5) The Uncatchable Argument (Narrative +INT)
+When you escape custody or a trap by turning your predicament into a spectacle, roll+INT.
+ WIN: You walk free and the system looks foolish; your captors appear incompetent to everyone watching.
+ HIT: You escape, but the debate you started takes on a life of its own - someone else claims credit or twists your argument against you.
+ MISS: They silence you the old-fashioned way; your words are cut short by direct force.
+
+6) Theft as a Gift (Social)
+When you choose to steal from one person to give directly to another rather than keeping or selling it, the recipient is awed and your legend grows among those who value such gestures. But you forfeit all plausible deniability - both victim and recipient now know exactly who you are and what you stand for. State how this changes their behaviour toward you going forward.
+

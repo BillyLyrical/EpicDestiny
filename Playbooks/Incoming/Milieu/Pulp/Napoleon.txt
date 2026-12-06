@@ -1,0 +1,38 @@
+[III] Napoleon | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Influence)
+
+You are the Corsican who rose to emperor through sheer will, lawmaking genius, and military brilliance. You reshape nations with your code, crush enemies with your Grande Armee, and return from exile when fate would have you forgotten. But every victory sows the seeds of betrayal - in your court, your marriages, your final lonely rock. Your ambition is infinite; your vulnerabilities are human.
+
+1) Coup d'etat (Social +CHA)
+When you overthrow an existing government or regime, roll+CHA.
+ WIN: You seize power and establish yourself as the new leader. The old regime crumbles without lasting resistance.
+ HIT: You seize power but must share it with rivals or face immediate opposition from within your own ranks.
+ MISS: Your coup fails; you are arrested, exiled, or killed by the existing powers who now know your name.
+
+2) Napoleonic Code (Narrative +INT)
+When you enact a sweeping law or reform affecting society, roll+INT.
+ WIN: You create lasting positive change that benefits the majority and earns widespread respect. Your code endures beyond your rule.
+ HIT: You create temporary or partial change that benefits some but angers powerful others who begin plotting against you.
+ MISS: Your reform backfires, causing unrest or harm that reflects poorly on your judgement and weakens public confidence in your leadership.
+
+3) Grande Armee (Combat +STR)
+When you mobilize a large loyal army to wage war or conquer territory, roll+STR.
+ WIN: You lead your army to decisive victory and glory, expanding your empire with minimal lasting cost in lives or resources.
+ HIT: You win the battle but at high cost; your enemies are weakened but not destroyed, and your people mourn their dead.
+ MISS: Your campaign ends in disaster; you lose troops, territory, and prestige in a humiliating defeat that emboldens all your rivals.
+
+4) Continental System (Risk +WIS)
+When you impose a trade embargo or economic blockade on enemies, roll+WIS.
+ WIN: You cripple their economy without further bloodshed, forcing surrender or favourable negotiation on your terms.
+ HIT: You weaken their economy but provoke retaliation or drive them to ally with your other enemies in desperation.
+ MISS: The embargo fails to affect them and instead harms your own people's prosperity, breeding resentment toward your rule.
+
+5) Hundred Days (Thematic +CHA)
+When you return from exile or captivity to reclaim your throne or position, roll+CHA.
+ WIN: You rally supporters and allies, restoring your authority with renewed prestige and momentum that surprises even your enemies.
+ HIT: You rally some supporters but face resistance; your return is contested, fragile, and requires constant vigilance against plots.
+ MISS: No one rallies to you; you are captured, killed, or forced back into obscurity by those who thought you finished.
+
+6) The Josephine (Performance)
+When you fall in love with someone beautiful, charming, and unfaithful, you gain their affection and the social benefits of the relationship. Their connections open doors; their presence enhances your public image. However, at any time a rival may reveal their infidelity to you. You must then choose: acknowledge it publicly and suffer humiliation, or ignore it privately and let resentment fester. Either way, the knowledge weakens your position among those who value loyalty.
+

@@ -1,0 +1,38 @@
+[I] Dashing | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A swashbuckling adventurer who lives life as a performance, combining physical daring with social charm and quick wit. They seek admiration through bold exploits and romantic conquests, but their grand airs often collide with petty reality and embarrassing complications. Their greatest strength is also their weakness: the need to always appear glorious, even when circumstances demand humility or caution.
+
+1) Daring Escape (Risk +DEX)
+When you try to get away from a dangerous or sticky situation with style, roll+DEX.
+ WIN: You escape and take someone else with you.
+ HIT: You escape but choose one: leave something behind, owe someone a favour, or end up somewhere worse.
+ MISS: You're trapped or caught, and your pursuers are amused by your efforts.
+
+2) Charming Smile (Social +CHA)
+When you flash a smile at someone to win them over, roll+CHA.
+ WIN: They're smitten and will do anything to please you.
+ HIT: They're smitten but choose one: they have a rival, they have a secret, or they have a condition.
+ MISS: They're offended or suspicious of your intentions.
+
+3) Quick Wit (Performance +INT)
+When you use wit or humour to defuse a tense situation, roll+INT.
+ WIN: Everyone laughs and forgets their troubles; tension dissipates.
+ HIT: Someone laughs and eases the tension but choose one: you insult someone else, reveal something you shouldn't, or attract unwanted attention.
+ MISS: You make things worse or put yourself in danger with your joke.
+
+4) Dashing Blade (Combat +STR)
+When you fight with a rapier or dagger in a formal duel or stylish combat, roll+STR.
+ WIN: You deal Harm 2 and choose two: avoid harm, disarm opponent, taunt them, impress onlookers.
+ HIT: You deal Harm 1 and choose one of those options.
+ MISS: You're wounded (Harm 1) or disarmed, and your opponent gains the upper hand.
+
+5) Master of Disguise (Stealth +WIS)
+When you disguise yourself as someone else, roll+WIS.
+ WIN: No one can tell the difference unless you reveal yourself.
+ HIT: No one tells the difference unless they have reason to doubt or inspect closely.
+ MISS: Someone recognises you or sees through your disguise immediately.
+
+6) Dramatic Entrance (Permission)
+Once per session, when entering a combat or tense situation, you may make a dramatic entrance that stuns foes or bypasses guards. The GM must agree the architecture allows it. Choose one effect: a single foe is stunned and cannot act until after your first turn, start toe-to-toe with the boss/henchman without fighting through guards, or appear instantly at an ally's side in combat.
+

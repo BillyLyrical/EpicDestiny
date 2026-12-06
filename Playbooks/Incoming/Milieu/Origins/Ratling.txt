@@ -1,0 +1,42 @@
+[I] Ratling | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Ratling is a creature of shadows and schemes, surviving not through strength or magic but through cunning, contacts, and an intimate knowledge of the city's underbelly. Small and overlooked by those in power, they thrive in alleys, rooftops, and sewers where grand ambitions go to die. Every success creates new enemies; every escape leaves something behind. They are the urban ecosystem's scavengers and schemers, turning trash into treasure and danger into opportunity through quick wit and ratty trickery.
+
+1) Street Smarts (Risk +INT)
+When you use your knowledge of the underworld to find what you need or navigate a dangerous situation, roll+INT.
+ WIN: You get exactly what you're looking for and learn something useful about the area's power structure.
+ HIT: You find it but attract unwanted attention from someone who knows too much.
+ MISS: You lead yourself into a trap set by those who control this part of town; take Harm 1 or lose whatever you were carrying.
+
+2) Ratty Trickery (Performance +CHA)
+When you scheme, deceive, or manipulate using mischievous cunning rather than force, roll+CHA. Choose your approach:
+- An elaborate con requiring setup and patience
+- A quick swindle exploiting someone's greed or fear
+- A series of small deceptions building to one big reveal
+ WIN: Your target falls for it completely; you get what you want plus something unexpected.
+ HIT: They believe the trick but notice a flaw; choose - they let it slide for now, or they'll be watching you closely from now on.
+ MISS: The deception backfires publicly; your target exposes you to everyone nearby and seizes whatever you were after.
+
+3) Burrow Deep (Stealth +DEX)
+When you slip away, hide, or escape through the urban environment - alleys, rooftops, sewers, crowds - roll+DEX.
+ WIN: You vanish completely; your pursuers lose all trace of you and must start over.
+ HIT: You escape but leave something behind or create a new problem; choose - drop an item, take Harm 1 from the scramble, or lead them to someone else's territory.
+ MISS: Your escape route is blocked or watched; you're cornered and must fight your way out or surrender.
+
+4) Outlaw Favours (Social +CHA)
+When you call on your network of criminals, informants, and shady contacts for assistance, roll+CHA.
+ WIN: They deliver exactly what you need, promptly and discreetly.
+ HIT: They help but want something in return; name the favour they'll call in later or pay a steep price now.
+ MISS: Your contact betrays you to whoever's pressing them; that party now knows your location and intentions.
+
+5) Urban Instincts (Exploration)
+You sense danger in the city before it strikes. When entering unfamiliar urban territory, you automatically know which areas are safe, which are contested, and who holds power where - no roll needed. If ambushed while aware of this knowledge, you can react first.
+
+6) Quick Wit (Thematic +INT)
+When caught off-guard by sudden trouble, you may trade something for a clever solution:
+- Trade an item or piece of gear for an improvised tool or weapon suited to the situation
+- Trade your current position (exposed, trapped, etc.) for a momentary advantage (surprise attack, escape opening)
+- Trade information you know for leverage over whoever's threatening you
+No roll needed; the trade is immediate but permanent.
+

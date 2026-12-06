@@ -1,0 +1,52 @@
+[II] Shadow Warrior | Heart: 3
+Caster: Level I: Arcane (Void)
+Signature: Looks(Ragged) Background(Outsider) Drive(Curiosity) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Shadow Warrior broods over a dark past and grim destiny, wielding shadow magic and a great sword while wallowing in self-pity that somehow makes them dangerous. Their grand existential despair collides with petty emotional fragility - they can devastate enemies yet crumble at painful memories, offering depressing philosophy that either inspires mass melancholy or earns mockery. They linger in darkness where people forget them, striking from shadows when trauma flips their switch into relentless combat fury.
+
+Cantrips:
+- Whisper words of binding to make deep shadows writhe and reach
+- Douse a light source with a gesture, plunging an area into gloom
+- Step briefly into shadow to avoid a single blow or glance
+- Make your eyes glow faintly purple in darkness to unnerve foes
+- Cause shadows to momentarily lengthen and distort around you
+- Slip a small object into shadow to hide it from plain sight
+
+1) Depressing Philosophy (Social +WIS)
+When you tell people about what you consider to be the true nature of the world, roll+WIS.
+ WIN: They set aside everything to wallow in depression; take a Clue from their despair.
+ HIT: They are distracted by your blathering; one person becomes briefly melancholic.
+ MISS: They find your philosophy stupid and mock you openly.
+
+2) Shadow Walk (Stealth +DEX)
+When you vanish into shadows to travel unseen, roll+DEX. On a hit pick 1 (on 10+ also take +1 forward):
+- Follow someone for the rest of the scene no matter where they go
+- Slip through what would normally be an impossible obstacle
+- Vanish from sight even in the midst of pitched battle
+ MISS: You stumble into danger or your disappearance causes chaos.
+
+3) Trauma Switch (Combat +CHA)
+When someone brings up something connecting to a painful memory, roll+CHA.
+ WIN: Take +1 ongoing to tenaciously attack someone until one of you falls or the scene ends.
+ HIT: Flip out and attack with +1 forward.
+ MISS: Wallow in self-pity for a bit; take Harm 1 from your own despair.
+
+4) Unfettered Sight (Exploration +INT)
+When you stop and contemplate the situation, roll+INT. On a hit choose 1 (on 10+ choose 2):
+- Notice something important everyone else has missed
+- Receive a Clue
+- Realise the solution to a problem
+ MISS: You get depressed for a while; take Harm 1 from staring into the abyss.
+
+5) Shadow Blade (Combat +STR)
+When you unsheathe your blade of darkness and attack an unsuspecting opponent, roll+STR.
+ WIN: Inflict Harm 2 and choose one: gain insight into your opponent or take +1 forward to your next move.
+ HIT: Inflict Harm 1 but leave yourself vulnerable or exposed.
+ MISS: Your attack backfires; you harm yourself or someone nearby for Harm 1.
+
+6) Thin Shadow (Stealth +CHA)
+When someone is supposed to be paying attention to you and there is a distraction or pressing matter, roll+CHA.
+ WIN: Even enemies actively searching forget about you until you do something overt and offensive.
+ HIT: Your friends and normal people forget about you; enemies still notice.
+ MISS: The distraction draws more attention to you instead.
+

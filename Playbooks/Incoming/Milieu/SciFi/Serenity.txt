@@ -1,0 +1,38 @@
+[II] Serenity | Heart: 2
+Signature: Looks(Ragged) Background(Underworld, Trade) Drive(Rebellion) Weapon(Improvised) Armour(Light) Mobility(Vehicle) Kit(Technical, Subterfuge)
+
+A scrappy free spirit who answers to no one but themselves, living by their wits aboard their own ship. They defy authority on principle, rescue those in need when it matters most, and pull off jobs that keep them fed - even if it means making powerful enemies along the way. Their jury-rigged ingenuity gets them out of tight spots, though not always elegantly. Beneath the rebellious exterior lies someone who craves genuine connection but fears being tied down, indulging in small pleasures to stave off the loneliness of constant motion.
+
+1) I Aim To Misbehave (Social +CHA)
+When you defy authority or stand up for your beliefs in a tense situation, roll+CHA.
+ WIN: You inspire bystanders to join your cause and slip away before anyone can retaliate.
+ HIT: Choose one - you inspire bystanders to join your cause, OR you slip away before retaliation begins.
+ MISS: Your defiance draws the attention of someone dangerous who vows to make an example of you.
+
+2) Big Damn Heroes (Risk +DEX)
+When you come to someone's rescue in a dire situation, roll+DEX.
+ WIN: You pull them from harm's way with style; they're alive, grateful, and tell everyone what you did.
+ HIT: Choose one - you pull them from harm's way with style, OR you take Harm 1 shielding them.
+ MISS: Your rescue attempt goes wrong; they suffer Harm 2 and blame you for making it worse.
+
+3) Shiny (Crafting +INT)
+When you jury-rig a device or gadget under time pressure or with unusual materials, roll+INT.
+ WIN: Your improvised creation functions perfectly; it's ready to use immediately.
+ HIT: Choose one - your creation functions perfectly, OR it's unstable and might fail at a critical moment.
+ MISS: Your jury-rigged device malfunctions spectacularly, causing Harm 1 or destroying the materials you used.
+
+4) Can't Take The Sky From Me (Exploration +WIS)
+When you fly your ship through a perilous situation, roll+WIS.
+ WIN: You pilot your ship through the danger smoothly; everyone aboard is safe and impressed.
+ HIT: Choose one - you pilot your ship through safely, OR your ship takes damage that needs repairs.
+ MISS: Your ship crashes or stalls at a bad moment; everyone aboard suffers Harm 1 and your cargo is damaged.
+
+5) Let's Be Bad Guys (Risk +STR)
+When you pull off a heist or a job, roll+STR.
+ WIN: You secure the target and escape without leaving traces or witnesses behind.
+ HIT: Choose one - you secure the target and escape cleanly, OR you leave evidence that could lead back to you.
+ MISS: The job goes sideways; you lose the target and make a powerful enemy who now knows your name.
+
+6) I'll Be In My Bunk (Recovery Permission)
+When you have downtime and indulge in your vice or passion - gambling, drinking, reading, tinkering, or something else entirely - you restore yourself completely and feel refreshed for whatever comes next. Your indulgence never costs more than a few hours of your time.
+

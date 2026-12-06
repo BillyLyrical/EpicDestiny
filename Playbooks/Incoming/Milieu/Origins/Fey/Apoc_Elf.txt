@@ -1,0 +1,50 @@
+[II] Apoc Elf | Heart: 3
+Caster: Level II: Primal (Flora, Elemental)
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Vehicle) Kit(Survival)
+
+Once lords of ancient forests and starlit courts, now you scavenge the irradiated dunes in a rusted-out hovercar powered by bottled lightning. Your people's magic did not die with their cities - it seeped into your blood, twisted by fallout and desperation into something feral and new. You are the last of your line, driving through the wasteland with a bow strung from spider-silk cable and arrows tipped with pre-war isotopes. The old world's ruins whisper to you; the new world's horrors hunt you. You survive by being faster, meaner, and more magically unpredictable than anything else out there.
+
+Cantrips:
+- Summon a brief gust of toxic wind that stings eyes and throats
+- Cause scrap metal to momentarily animate and scuttle away from danger
+- Make your vehicle's engine roar like a predatory beast for intimidation
+- Create a small patch of temporary vegetation that provides shade or cover
+- Emit a faint bioluminescent glow from your hands in darkness
+- Sense the direction of the nearest clean water source within a mile
+
+1) Scavenge the Ruins (Exploration +WIS)
+When you scavenge for resources in the ruins of the old world, roll+WIS.
+ WIN: You find exactly what you need in good condition.
+ HIT: You find something useful but it is damaged, limited, or comes with a cost such as being guarded or cursed.
+ MISS: Your scavenging attracts the attention of raiders, mutants, or a lurking horror.
+
+2) Wasteland Velocity (Risk +DEX)
+When you navigate high-speed chases or dangerous terrain in your vehicle, roll+DEX.
+ WIN: You outmaneuver pursuers and hazards with ease, gaining the upper hand to disable a pursuer or secure strategic advantage.
+ HIT: You succeed but take Harm 1, lose resources, or leave an ally behind.
+ MISS: You crash, get caught, or find yourself in a worse situation than before.
+
+3) Dying World's Wrath (Magic +CHA)
+When you channel the dying magic of the earth to strike your foes, roll+CHA and choose one effect: deal Harm 2 to a single target; create a barrier or hazard hindering movement; poison or disorient a group of enemies.
+ WIN: The effect is powerful and precise.
+ HIT: The magic is unstable and also deals Harm 1 to you or an adjacent ally.
+ MISS: The magic backfires catastrophically, dealing Harm 2 to everyone nearby including yourself.
+
+4) Salvage Ingenuity (Crafting +INT)
+When you improvise a tool, weapon, or vehicle modification from scrap, roll+INT.
+ WIN: You create something functional and effective with an unexpected bonus.
+ HIT: It works but is fragile, limited in use, or has a drawback.
+ MISS: The creation fails spectacularly, wasting resources or causing harm to you or nearby allies.
+
+5) Desert Stalker (Stealth +WIS)
+When you track a target across the wasteland, roll+WIS.
+ WIN: You follow their trail and gain insight into their movements or intentions, allowing you to set up an ambush or tactical advantage.
+ HIT: You find the target but are exposed or delayed, giving them time to prepare.
+ MISS: You lose the trail entirely or stumble directly into a trap laid for you.
+
+6) Blood of the Ancients (Magic +CHA)
+When you tap into the ancient elven magic still lingering in your blood, roll+CHA and choose one effect: heal Harm 2 to yourself or an ally; enhance your speed, strength, or senses temporarily; communicate with wasteland spirits for cryptic guidance.
+ WIN: The effect is powerful and controlled.
+ HIT: The magic is wild and unpredictable - you suffer a side effect such as exhaustion, temporary mutation, or attracting a hostile spirit.
+ MISS: The magic consumes you, leaving you weakened and cursed by the ancient power.
+

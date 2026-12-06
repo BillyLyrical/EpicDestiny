@@ -1,0 +1,35 @@
+[I] Milieu | Heart: 2
+Signature: Looks(Unassuming) Background(Rural) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+The relentlessly good neighbour whose faith is genuine, whose help is sincere, and whose cheerful persistence drives everyone around him to distraction. You see the light in every situation and try to share it, whether people want it or not. Your kindness creates obligations; your forgiveness exposes guilt; your optimism makes cynics squirm. Beneath the meek exterior lies surprising strength and a capacity for righteous fury that even you sometimes fear.
+
+1) Hey-Diddly-Ho, Neighborino! (Social +CHA)
+When you offer sincere help or neighbourly advice to someone in need, roll+CHA.
+ WIN: They accept your aid gratefully and trust you completely; they will follow your lead on this matter.
+ HIT: They appreciate it but expect more from you going forward, or a rival takes notice of your good deed.
+ MISS: Your gesture backfires - they feel patronised or someone exploits your kindness to set up a scheme against them.
+
+2) Turn the Other Cheek (Thematic +WIS)
+When you respond to insult, theft, or mistreatment with forgiveness and patience, roll+WIS.
+ WIN: Your example diffuses tension; an enemy becomes genuinely friendly toward you.
+ HIT: Choose one: they back down but remember this slight; you keep peace but someone sees your forbearance as weakness; you convert a bystander to your side.
+ MISS: You bottle up frustration that will erupt later - take Harm 1 and the GM notes what triggers it.
+
+3) Leftorium Proprietor (Risk)
+Permission: You may leverage your shop's reputation and customer base for information or assistance. Ask the GM any question about local happenings, people's reputations, or available goods - they must answer truthfully based on what a small-town business owner would know. Once per session, you may also call in a favour from a regular customer to provide minor aid at a critical moment.
+
+4) Righteous Resilience (Recovery +CON)
+When you weather a crisis - natural disaster, personal loss, or community strife - with faith and optimism, roll+CON.
+ WIN: Your steadfastness inspires others to rally; everyone nearby recovers one step of Harm or shakes off a debility.
+ HIT: You endure but at personal cost - choose: exhaustion (take Harm 1), growing doubt about your faith, or strained relationships with those who see your optimism as naive.
+ MISS: Your positivity falters and you must confront suppressed anger or despair; the GM describes what surfaces.
+
+5) Diddly-Doodly Dialogue (Performance +DEX)
+When you use trademark cheerful speech and mannerisms to mask stress or avoid conflict, roll+DEX.
+ WIN: Your quirky charm completely disarms suspicion or hostility; they forget their grievance or doubt.
+ HIT: Your speech buys time but people sense something is off - one person becomes suspicious of your true feelings.
+ MISS: Your babbling gives away your real emotions or makes the situation worse through awkward timing.
+
+6) Buff Benevolence (Combat)
+Conditional: When a moment calls for surprising physical strength that contradicts your gentle appearance, you may act without rolling. You succeed at the task - lifting, breaking, throwing with force appropriate to peak condition. But this display shocks observers; one person nearby becomes suspicious of you or forms a new expectation about your capabilities that will matter later.
+

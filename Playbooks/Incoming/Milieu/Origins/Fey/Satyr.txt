@@ -1,0 +1,41 @@
+[I] Satyr | Heart: 1
+Caster: Level I Primal (Flora, Fauna)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Light) Armour(None) Mobility(Foot) Kit(Survival)
+
+A child of the faewild who mistakes danger for a dance partner. Satyrs project boundless vitality while hiding genuine fragility; their revelry masks terror of stillness and being forgotten. They lead crowds into wild abandon, charm everyone they meet, then cannot quite direct the chaos toward anything useful. Every triumph carries exposure - the music always draws eyes, the pranks breed grudges, and the borrowed energy must be repaid.
+
+Cantrips: Make a flower bloom or wilt at will; cause a small creature to sleep or wake; create a puff of fragrant smoke that briefly obscures vision; make your voice echo as if from far away; cause vines to grow rapidly for a moment then wither; produce the sound of distant music or laughter.
+
+1) Revelers Charm (Social +CHA)
+When you charm or beguile someone with your fey presence, roll+CHA.
+ WIN: They do as you suggest for the scene.
+ HIT: They comply but become fixated on you, following or watching obsessively.
+ MISS: Your charm backfires; they see through you and feel contempt, turning others against you.
+
+2) Pans Pipes (Performance +CHA)
+When you play your pipes to sway emotions or creatures, roll+CHA.
+ WIN: Choose the effect: calm a crowd, inspire courage, or lure beasts closer.
+ HIT: Pick one: The music draws unwanted attention; the effect overwhelms them into frenzy; you must keep playing to maintain it.
+ MISS: The melody twists; something wild and hungry hears it and comes looking for you.
+
+3) Fey Step (Stealth +DEX)
+When you vanish in a burst of fey light and reappear elsewhere nearby, roll+DEX.
+ WIN: You teleport without issue, unseen.
+ HIT: You arrive but leave behind glittering motes or faint laughter that marks your path; take Harm 1 from the strain.
+ MISS: You appear somewhere dangerous or exposed to enemies.
+
+4) Wild Empathy (Exploration +WIS)
+When you speak honestly to beasts or plants, not commanding but asking, you gain a Clue about their nature or needs. If you ask for aid, they help but expect something in return later - the GM will call on this debt at an inconvenient moment.
+
+5) Satyrs Vigor (Recovery +CON)
+When you dance, drink, or revel to restore your energy after taking Harm, roll+CON.
+ WIN: You recover all Harm and feel invigorated for the scene.
+ HIT: You recover but the revelry attracts attention; someone notices your wild state.
+ MISS: The energy is borrowed from tomorrow; you recover now but will be exhausted later when the GM decides.
+
+6) Feywild Trickster (Thematic +DEX)
+When you play a prank or trick on someone to gain an advantage, roll+DEX.
+ WIN: The trick works perfectly; they are confused and you get what you want.
+ HIT: Pick one: They become angry and vengeful; the prank has unintended consequences that complicate your plans; a powerful fae notices your cleverness and takes interest.
+ MISS: Your trick backfires spectacularly, humiliating you in front of everyone present.
+

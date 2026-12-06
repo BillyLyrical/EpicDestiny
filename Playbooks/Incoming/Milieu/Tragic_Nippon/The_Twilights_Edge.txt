@@ -1,0 +1,49 @@
+[II] The Twilight's Edge | Heart: 3
+Signature: Looks(Striking) Background(Military) Drive(Revenge) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+Your steel still sings, but your flesh has long since turned to dust. Bound by shame, oath-breakers' blood, or unfulfilled vengeance, you walk the border between realms. The living fear your hollow eyes; the dead whisper of your unfinished war. Every battle is your last battle, fought again and again until the cosmos itself tires of your sorrow. Will you break the cycle, or drown the world in your rage?
+
+Cantrips:
+- Your blade passes through flesh as if it were smoke
+- You appear briefly at the edge of vision, then vanish
+- The sound of your footsteps echoes like distant drums
+- You can step through thin walls or rotten wood
+- Your eyes glow with cold blue light in darkness
+- You leave frost on surfaces you touch
+
+1) Echoes of the Final Cut (COMBAT +WIS)
+When you enter combat, roll+WIS.
+ WIN: The memory of your last battle sharpens your blade; deal Harm 2 to one foe.
+ HIT: You fight with preternatural skill but your form flickers; deal Harm 1 and choose: you're visible only as a blur, or you relive a moment of your death (Harm 1 to yourself).
+ MISS: The past consumes you; attack the nearest creature regardless of allegiance.
+
+2) Moonlit Oath Unfulfilled (SOCIAL +CHA)
+When you confront someone connected to your unfinished business, roll+CHA.
+ WIN: They remember you in fear, guilt, or sorrow and must answer one question truthfully.
+ HIT: They sense your presence but resist; choose: they flee and you cannot follow, or they strike at you with purifying energy (Harm 1).
+ MISS: They deny you utterly; your grip on this world weakens and you become harder to perceive.
+
+3) The Husk of Bushido (THEMATIC +INT)
+When you invoke the code you failed in life, roll+INT.
+ WIN: The remnants of your dignity manifest as a temporary boon - a ghostly ally, an insight, or a moment of clarity.
+ HIT: You channel the idea of honour but it is brittle; choose: it crumbles when tested, or it draws attention from something that mocks your hypocrisy.
+ MISS: You are a parody of Bushido; the kami turn away in disgust and you suffer Harm 1.
+
+4) Blood Recollection (MAGIC +WIS)
+When you wield your ghostly weapon against a foe's memory instead of flesh, roll+WIS.
+ WIN: They recall a wound from their past and suffer it anew for Harm 2.
+ HIT: The memory is vague but painful; they recoil, but you must also relive one of your own regrets (Harm 1 to yourself).
+ MISS: You lose yourself in the echoes; take Harm 2 instead.
+
+5) Flickering Candle Vigil (MAGIC +CHA)
+When you call upon other restless dead, roll+CHA.
+ WIN: They answer as allies, omens, or mourners at your side.
+ HIT: They come but choose one: they demand a favour in return, or they are not what they seem.
+ MISS: You summon something else, something that should not know your name.
+
+6) The Severed Vow (RECOVERY +CON)
+When you lean into your damnation to draw power from the cycle, roll+CON.
+ WIN: Embrace the eternal return; regain all Heart, but your ties to the living world fray further.
+ HIT: Regain 1d4 Heart; choose: forget something precious, or temporarily become more ghost than man.
+ MISS: You slip deeper into the underworld; the living begin to forget you ever existed.
+

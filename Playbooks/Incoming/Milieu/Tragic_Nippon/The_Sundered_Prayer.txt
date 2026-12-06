@@ -1,0 +1,38 @@
+[II] The Sundered Prayer | Heart: 3
+Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Combat)
+
+The sutras whisper of enlightenment, but your hands know only blood. You were meant to be a bridge between heaven and earth, yet war has made you its instrument. The gods speak through your staff - in cracks of bone and cries of the fallen. Will you wield their wrath with purpose, or become just another demon in holy robes?
+
+1) Mantra of Broken Steel (COMBAT +STR)
+When you shatter a foe's weapon with your iron-shod staff, roll+STR.
+ WIN: It breaks spectacularly; they must flee immediately or fight unarmed at half effect.
+ HIT: It breaks, but the shock travels up your arms and into your teeth (take Harm 1).
+ MISS: Your own staff cracks under the strain; the foe gains an opening against you.
+
+2) Eightfold Path Through Hell (RISK +CON)
+When you enter battle chanting a death sutra, roll+CON.
+ WIN: Ignore all harm for three turns; emerge unscathed, having moved like wind between strikes.
+ HIT: Ignore harm for two turns, but when the trance ends count every wound avoided as now bleeding from your flesh (take Harm 2).
+ MISS: The trance shatters at the first blow; you are exposed and take Harm 3.
+
+3) Karma's Heavy Hand (SOCIAL +WIS)
+When you spare a foe who has wronged you, mark them with sacred ash. If they ever raise arms against you again, your next attack automatically hits for maximum damage. If they truly repent before then, you must absolve them or lose all divine gifts until atonement.
+
+4) Blood Ink Scriptures (MAGIC +INT)
+When you write a sutra in your own blood after battle, roll+INT.
+ WIN: Ask the GM three questions about the nature of your violence; receive clear answers.
+ HIT: The answers come as terrible visions that haunt your dreams (take Harm 1 against fear).
+ MISS: The blood reveals truths you cannot bear; gain a Clue but confess one secret to the nearest ally.
+
+5) One Strike Enlightenment (NARRATIVE +DEX)
+When you declare a single perfect blow against your mortal enemy, everything falls still and the attack lands true. Afterward, roll+DEX.
+ WIN: You transcend the moment, gaining insight into your next great trial (gain a Clue).
+ HIT: The emptiness of victory consumes you; you cannot deal lethal damage until you find new purpose.
+ MISS: In pursuit of perfection you lose all sense of proportion; an ally must remind you what matters or you wander off alone.
+
+6) The Last Temple (THEMATIC +CHA)
+When you prepare to die fighting against impossible odds, roll+CHA.
+ WIN: Your staff becomes an extension of divine will; until you fall, attacks strike all adjacent foes and death hesitates to claim you. When you finally fall, your corpse becomes holy ground that repels evil.
+ HIT: Same as WIN but when you fall, your spirit rises to fight one final battle only when your name is spoken in prayer.
+ MISS: The divine will passes through you and beyond; you die but the enemy also falls, leaving only silence.
+

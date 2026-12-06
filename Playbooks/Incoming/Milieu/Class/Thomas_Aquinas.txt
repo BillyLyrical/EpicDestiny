@@ -1,0 +1,41 @@
+[III] Thomas Aquinas | Heart: 2
+Signature: Looks(Imposing) Background(Academic, Clerical) Drive(Curiosity, Devotion) Weapon(None) Armour(Light) Mobility(Foot) Kit(Scholarly)
+
+Thomas Aquinas was a massive man who moved slowly but thought with devastating precision. His pursuit of absolute truth through systematic inquiry often left him more confused than those he sought to enlighten, yet his ability to synthesize opposing viewpoints into coherent frameworks made him indispensable in times of intellectual crisis. He believed that faith and reason could be reconciled, though his own journey suggested otherwise - every answer generated new questions, every victory in debate left lingering doubt. His physical bulk contrasted comically with his spiritual aspirations; he was a mountain of flesh seeking to understand the immaterial. Yet when he spoke after long contemplation, even his most formidable opponents fell silent.
+
+1) Summa Theologica (Exploration +INT)
+When you systematically analyze a complex problem before deciding how to proceed, roll+INT.
+ WIN: You identify the core issue and articulate a solution that convinces everyone present to act on it immediately.
+ HIT: Your analysis is sound but reveals an additional complication; one person now knows something troubling about the situation.
+ MISS: Your reasoning falters publicly; an opponent spots a flaw and uses it to undermine your authority in this matter.
+
+2) Faith and Reason (Thematic +WIS)
+When you must reconcile conflicting spiritual and intellectual demands, roll+WIS.
+ WIN: You find a path that satisfies both concerns; all parties involved accept your judgement without further dispute.
+ HIT: Your solution works temporarily but one party harbors private doubts they may reveal at an inconvenient moment.
+ MISS: The conflict deepens; both sides become more entrenched and openly hostile toward any compromise you propose.
+
+3) Scholastic Debate (Social +CHA)
+When you engage in a formal debate or public disputation, roll+CHA.
+ WIN: Your opponent concedes publicly; their supporters follow suit and you gain their allegiance for this matter.
+ HIT: You win the argument but your opponent's faction harbors resentment; they will remember this slight and may act later.
+ MISS: Your arguments fall flat before neutral observers; you lose credibility and your opponent gains momentum in discussion.
+
+4) Divine Revelation (Magic +WIS)
+When you seek divine inspiration during a moment of crisis, roll+WIS.
+ WIN: You receive clear guidance that illuminates the best course of action; everyone who witnesses this is impressed by your certainty.
+ HIT: The insight comes but with a cost; you gain understanding while experiencing a moment of doubt about everything else you believe.
+ MISS: Your search leads you astray; you become more confused and may act on false inspiration that others will notice.
+
+5) Natural Law (Social +INT)
+When you appeal to universal principles to justify an action or decision, roll+INT.
+ WIN: Your argument resonates with everyone present; they support your position without reservation or further question.
+ HIT: Your reasoning is sound but cold; listeners accept it intellectually while feeling uneasy about its implications for themselves.
+ MISS: Your appeal backfires; listeners see your logic as unnatural and turn against you, favoring more emotional arguments instead.
+
+6) Theological Synthesis (Narrative +CHA)
+When you attempt to unite opposing viewpoints into a single coherent framework, roll+CHA.
+ WIN: You create a synthesis that all factions can accept; rival groups set aside their differences to embrace your vision.
+ HIT: Your synthesis works for some but leaves unresolved contradictions; one faction will exploit these gaps later when convenient.
+ MISS: Your attempt fails spectacularly; the result is fragmented and incoherent, mocking your ambition before everyone present.
+

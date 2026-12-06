@@ -1,0 +1,49 @@
+[I] Enlightened | Heart: 2
+Signature: Looks(Unassuming) Background(Clerical) Drive(Duty) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A sage who has glimpsed truth and now walks among mortals, seeking to share what they have learned. They meditate, advise, manipulate reality through will alone, and accept the karmic consequences of every deed. Their presence makes people examine their lives - for better or worse. They pursue detachment while remaining hopelessly involved in worldly affairs, offering wisdom that often confuses as much as it clarifies.
+
+Cantrips:
+- Calm a frightened animal or child instantly
+- Make a small object float briefly
+- Sense the emotional state of anyone nearby
+- Heal a minor wound with touch and concentration
+- Create an illusion of silence in a noisy place
+- Foresee one immediate danger within the next hour
+
+1) Inner Peace (Recovery +WIS)
+When you meditate or focus on your breathing to heal, roll+WIS.
+ WIN: You clear your mind and heal one condition completely.
+ HIT: You heal one condition but attract unwanted attention, disturb someone important, or miss a crucial detail in the situation.
+ MISS: Your meditation is broken - you take Harm 1 from a sudden attack, distraction, or physical discomfort that shatters your concentration.
+
+2) Zen Master (Social +INT)
+When you offer wisdom or advice to someone seeking guidance, roll+INT.
+ WIN: They listen deeply and act on your counsel immediately. You gain a Clue about their true intentions.
+ HIT: They listen and value your words, but ask you for a specific favour in return before they will act.
+ MISS: They mock your advice openly or harbour resentment toward you. Someone nearby takes note of their displeasure.
+
+3) Mind Over Matter (Magic +CON)
+When you use mental power to manipulate objects or affect reality directly, roll+CON.
+ WIN: You succeed and choose one: it is subtle, lasting, or harmless to bystanders.
+ HIT: You succeed but take Harm 1 from the strain, expose your abilities to observers, or draw unwanted attention from a powerful entity.
+ MISS: You lose control - you deal Harm 2 to yourself or an unintended target, and the effect persists in an uncontrolled way.
+
+4) Karma (Thematic +CHA)
+When you perform a deliberate good or bad deed for someone, roll+CHA.
+ WIN: The karmic balance favours you. Choose one: gain their lasting loyalty, receive a favour owed to you later, or learn a secret truth about them.
+ HIT: You get what you deserve but also lose something: they owe you but distrust you, or you help them at personal cost (Harm 1).
+ MISS: The karmic balance reverses. They betray your kindness with cruelty, or your malice backfires to harm someone you care about instead.
+
+5) Nirvana (Exploration +DEX)
+When you experience something transcendent - beauty, terror, revelation - roll+DEX.
+ WIN: You grasp the deeper meaning and gain a Clue that reveals an important truth about the situation or world.
+ HIT: You glimpse the truth but lose touch with immediate reality for a moment, missing an opportunity or failing to react to danger.
+ MISS: The experience overwhelms you. You take Harm 1 and become temporarily obsessed with the vision, neglecting practical concerns.
+
+6) Enlightened (Social +STR)
+When you attempt to share your enlightenment with someone willing to learn, roll+STR.
+ WIN: You teach them something profound that changes their perspective permanently. They become your devoted disciple.
+ HIT: You enlighten them but also challenge or offend them deeply. They respect the truth but resent how it was delivered.
+ MISS: Your teaching fails entirely. They misunderstand you completely or turn against you, spreading a distorted version of your wisdom to others.
+

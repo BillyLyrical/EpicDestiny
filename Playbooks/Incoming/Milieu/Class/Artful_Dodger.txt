@@ -1,0 +1,38 @@
+[I] Artful Dodger | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Artful Dodger survives by being everywhere at once - in pockets, in words, in shadows, in other people's faces. Where others see walls, you see doors; where they see strangers, you see marks or allies depending on the moment. Your life is a series of small deceptions and bigger escapes, each requiring quick thinking and quicker fingers. You're not strong or armed - you're clever, adaptable, and always moving. One mistake means capture, so you never stop performing, never let your guard down, and never trust anyone completely. But beneath the slick exterior lies genuine fear: that someday the web of lies will collapse and there'll be nowhere left to run.
+
+1) Fingers Like Smoke (Stealth +DEX)
+When you try to take something from someone without them noticing, roll+DEX.
+ WIN: You get it clean; they never know.
+ HIT: Choose one: you get it but drop something else of yours; you get it but they notice later; you get it but attract unwanted attention.
+ MISS: They catch your hand and now everyone nearby is watching.
+
+2) Silver Tongue (Social +CHA)
+When you charm, persuade, or deceive someone with words, roll+CHA.
+ WIN: They believe you completely and do what you want.
+ HIT: Choose one: they agree but ask for something in return; they believe you but remain suspicious; they're convinced but tell someone else about it.
+ MISS: They see through your story and feel insulted by the attempt.
+
+3) Know the Way (Exploration +WIS)
+You always know shortcuts, safe houses, back alleys, and which streets to avoid in any city or town you've spent time in. When navigating urban areas, describe your route using this knowledge; the GM cannot surprise you with obvious dangers or dead ends.
+
+4) Another Face (Performance +INT)
+When you disguise yourself as someone else, roll+INT.
+ WIN: No one can tell it's not them unless they have specific reason to doubt.
+ HIT: Choose one: your disguise is imperfect in one noticeable way; maintaining the disguise requires constant attention; you need a specific prop or item to sell it.
+ MISS: Someone recognizes you despite the disguise, or the disguise falls apart at an inconvenient moment.
+
+5) Out the Back Door (Risk +DEX)
+When you escape from a tight spot or dangerous situation, roll+DEX.
+ WIN: You vanish with style; your pursuers are left confused.
+ HIT: Choose one: you leave something valuable behind; you take Harm 1 in the scramble; you owe someone a favour for getting you out.
+ MISS: Your escape attempt makes things worse - you're now trapped somewhere more dangerous or exposed to greater threat.
+
+6) The Sad Tale (Thematic +CHA)
+When you appeal to someone's pity with your story of woe, roll+CHA.
+ WIN: They take genuine pity and give you what you need without question.
+ HIT: Choose one: they help but want something in return; their pity overwhelms them and they try to do too much for you; they pity you but don't trust your story.
+ MISS: They're moved by your tale but it makes them uncomfortable, so they distance themselves or become hostile.
+

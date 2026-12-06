@@ -1,0 +1,47 @@
+[II] Spark | Heart: 2
+Caster: Level I, Arcane (Transmutation)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical)
+
+A Spark is a compulsive inventor whose creative drive borders on madness. When they get "sparky," ethics and safety fade as obsession with their current project takes over completely. They experiment without permission, treat people as test subjects, and build mechanical constructs called clanks to do their bidding. Their genius is real but inseparable from their megalomania - they genuinely believe they are changing the world for the better while everyone around them watches in horror at what they have done.
+
+Cantrips:
+- Jump-start any mechanical device with a touch of spark energy
+- Cause wires to briefly glow and emit warning sparks
+- Make a small metal object temporarily magnetic
+- Create a brief static discharge that stuns insects or small creatures
+- Warm your hands or a cup with focused spark heat
+- Cause a clock or timer to run fast or slow for a moment
+
+1) Eureka Moment (Crafting +INT)
+When you invent or modify a device using spark technology, roll+INT.
+ WIN: It works perfectly and has one unexpected bonus feature.
+ HIT: It works but choose one: takes longer than expected, costs more materials, or has a flaw or side effect.
+ MISS: The invention explodes or malfunctions catastrophically, dealing Harm 1 to you or someone nearby and destroying your materials.
+
+2) For Science! (Risk +INT)
+When you experiment on someone or something with your spark devices, roll+INT.
+ WIN: You learn something valuable and useful about spark technology. Gain a Clue.
+ HIT: You learn something valuable but choose one: the subject suffers Harm 1, they become angry at you, or you lose access to them.
+ MISS: The experiment goes wrong - the subject suffers Harm 2 and you gain no knowledge, only their hatred.
+
+3) Clank Command (Magic +CHA)
+When you build or command a clank powered by spark technology, roll+CHA.
+ WIN: You create or control a loyal, powerful clank that does exactly what you want.
+ HIT: The clank works but is quirky - it follows your commands most of the time and has one odd habit or limitation.
+ MISS: The clank malfunctions dangerously - it attacks someone nearby for Harm 1 or destroys itself spectacularly.
+
+4) Spark Frenzy (Thematic)
+When you let your spark creativity run wild, losing yourself in the work, you can achieve something remarkable that would normally take much longer or be impossible. Describe what you accomplish. But choose one cost: you go berserk and attack someone nearby for Harm 1, you become compulsively obsessed with a new project (the GM names it), or your megalomania flares - you declare yourself superior to everyone present and insult them all.
+
+5) The Spark in Her Eyes (Social +CHA)
+When you use your spark flair, enthusiasm, and charisma to impress or persuade someone, roll+CHA.
+ WIN: They are smitten by your vision and will do anything to help you.
+ HIT: They are intrigued but choose one: they have ulterior motives, they want something in return, or they are only interested in the technology not you.
+ MISS: You come across as manic and unhinged - they are offended or frightened and actively oppose you.
+
+6) Legacy of Sparks (Narrative +WIS)
+When you follow or oppose the legacy of a famous spark from history, roll+WIS.
+ WIN: You honour or defy their legacy brilliantly, gaining a concrete advantage in your current work from their blessing or curse.
+ HIT: You emulate or challenge them adequately but gain their attention - they or their followers now take notice of you.
+ MISS: You tarnish their legacy and earn their scorn - a rival faction or enemy spark now targets you specifically.
+

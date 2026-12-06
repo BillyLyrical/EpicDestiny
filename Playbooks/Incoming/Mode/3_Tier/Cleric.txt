@@ -1,0 +1,47 @@
+[II] Cleric | Heart: 3
+Caster: Level II: Divine (Holy, Restoration)
+Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(Light) Armour(Standard) Mobility(Foot) Kit(Medical)
+
+You are a servant of the divine, bound by vows and driven by devotion to protect the faithful and scourge the unholy. You habitually pray, heal wounds at personal cost, and speak for those without voice, often attracting unwanted attention or creating obligations through your miracles. Your faith is tested by silence from the gods and ambiguous signs, forcing you to interpret meaning where none seems present. You depend on your deity's will yet must act with human frailty, risking martyrdom or founding new faiths in broken lands. The tragedy lies in grand vows meeting petty reality; healing that binds others to you; and the irony of seeking divine clarity while creating earthly complications through every miracle performed.
+
+Cantrips:
+Light: Create small holy light to illuminate area for one hour.
+Mending: Repair minor damage to object instantly without tools.
+Guidance: Whisper advice that grants Clue on next roll made by you or ally.
+Purify Food/Water: Make tainted sustenance safe to consume immediately.
+Sacred Flame: Flicker of divine fire deals Harm 1 to target within sight.
+Resistance: Bolster ally against next Harm they take, reducing it by 1 step.
+
+1) By The Light I Swear (Social +CHA)
+When you make a solemn vow before a sacred symbol or altar to heal, protect, or avenge, roll+CHA.
+ WIN: You gain a Clue about how to fulfil it and allies feel inspired.
+ HIT: Your vow is heard but attracts unwanted attention from a rival faction or evil entity.
+ MISS: The vow binds you tighter than intended; breaking it later causes Harm 1 and loss of face.
+
+2) Lay On Hands Not Perfection (Recovery)
+When you use divine magic to heal a wound on an ally or yourself, choose one:
+- Heal Harm 3 with no cost.
+- Heal Harm 4; the healed person gains Burden of Gratitude and will demand aid when inconvenient.
+- Heal Harm 5; you take Harm 2 as part of the wound transfers to you.
+
+3) I Know The Prayers (Exploration +INT)
+When you consult scripture or pray during a moment of doubt or danger, roll+INT.
+ WIN: The GM gives you a clear sign and a Clue about your situation.
+ HIT: The sign is true but ambiguous; gain a Clue but risk misinterpretation later.
+ MISS: Silence from the gods; lose a Clue or gain Visions of Doubt (Harm 1 if ignored).
+
+4) Turn Back The Shadow (Combat +CON)
+When you confront an undead or fiendish creature with holy symbol and prayer, roll+CON.
+ WIN: You repel it; it flees and cannot return unless summoned by name.
+ HIT: Drive it back, but it marks you; next time face it, take Harm 1 immediately.
+ MISS: It laughs at your god; wounds your soul (Harm 2) and advances on you.
+
+5) The People Need A Voice (Social)
+When you speak for the common folk in a moment of injustice, you may rally them to act even if it means rebellion. They will follow your lead but demand proof of your cause through sacrifice or suffering before committing fully.
+
+6) Ward The Threshold (Magic +WIS)
+When you bless a door, gate, or threshold with holy water or prayer, roll+WIS.
+ WIN: It holds against any supernatural intrusion for one night or scene.
+ HIT: It holds, but something else is drawn to the unprotected edges; a shadow watches.
+ MISS: The blessing fails and sanctity is tainted; attract stronger evil or cause Harm 1 inside.
+

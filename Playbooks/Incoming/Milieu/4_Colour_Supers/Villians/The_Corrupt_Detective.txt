@@ -1,0 +1,46 @@
+[I] The Corrupt Detective | Heart: 2
+Signature: Looks(Polished) Background(Outsider) Drive(Ambition, Survival) Weapon(Improvised) Armour(Light) Mobility(Vehicle) Kit(Subterfuge, Influence)
+
+A cop who sells the law to the highest bidder. You wear the badge but answer to no one - not the department, not justice, not yourself. Every case you touch bends toward your profit; every witness becomes a lever. Your paranoia is earned: honest rookies ask questions, double-crossed criminals plot exposure, and Internal Affairs files grow thicker each month. You maintain a web of blackmail, planted evidence, and bought silences that could snare the entire precinct - including you. The system protects you only as long as it remains corrupt enough to need protecting.
+
+Cantrips:
+- Drop Gun: Plant an unregistered pistol at any scene within arm's reach.
+- Ghost Witness: Produce a convincing informant file with testimony on demand.
+- Blue Wall: Call one favour from your network of dirty cops (they remember).
+- Lockbox: Access your hidden cache of blackmail files, cash, and burner phones.
+- Redirect: Stage forensic details to point investigation elsewhere for one hour.
+- Rat: Query your snitch inside a rival organisation for one piece of intel.
+
+1) I've Got a File on You (Social +CHA)
+When you leverage blackmail or sensitive information against someone, roll+CHA.
+ WIN: They fold completely - they do what you want and keep quiet.
+ HIT: They comply but demand a future favour or vow revenge when you're not watching.
+ MISS: They call your bluff; the evidence surfaces publicly or was forged by someone else targeting you.
+
+2) The Fix Is In (Narrative +INT)
+When you manipulate a legal outcome through contacts and bribes, roll+INT.
+ WIN: Evidence disappears, witnesses change stories, or the case vanishes entirely.
+ HIT: It works, but a powerful figure notices your interference and takes note of you personally.
+ MISS: Your corruption is exposed to the wrong people - not Internal Affairs, but someone who will kill for it.
+
+3) Two Faces, One Lie (Stealth +DEX)
+When you commit a crime while wearing your badge or police authority, roll+DEX.
+ WIN: No one questions your presence or actions; you move freely through any precinct area.
+ HIT: You're convincing but someone files an anonymous complaint that will surface later.
+ MISS: Your double life is made public in the moment - officers draw weapons and civilians record it all.
+
+4) Dirty Hands, Clean Exit (Risk +WIS)
+When you frame someone else for your crimes, roll+WIS.
+ WIN: The evidence is airtight; they take the fall and your hands stay clean.
+ HIT: It sticks temporarily but an investigator begins digging deeper into the inconsistencies.
+ MISS: Your setup unravels publicly and the framed person's allies come looking for you specifically.
+
+5) The Thin Blue Lie (Permission)
+You may exploit police resources for personal gain without roll: surveillance footage, evidence lockup access, patrol schedules, or radio channels. Each use creates one Clue that Internal Affairs is closing in on your activities. When you have three such Clues, they open a formal file on you - the GM describes how this manifests as pressure.
+
+6) Nobody's Saint (Social +CHA)
+When you confess a dark secret to manipulate someone's guilt or shame, roll+CHA.
+ WIN: They're shaken into helping you or backing off entirely, haunted by your words.
+ HIT: It works momentarily but they later use your confession against you in their own scheme.
+ MISS: They see through the manipulation and turn your secret into leverage over you instead.
+

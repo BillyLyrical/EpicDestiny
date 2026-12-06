@@ -1,0 +1,50 @@
+[III] Galadriel | Heart: 3
+Caster: Level III: Divine (Holy, Restoration)
+Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(None) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A being of transcendent beauty and ancient power whose love destroys what it touches. Once light among the Eldar, now sovereign of shadowed grace - you bend reality through your gaze, offer gifts that curse as they bless, and command with a voice like silver chain. Your wisdom isolates, your sorrow becomes storm, and all who see you are changed forever. You pursue dominion not through force but through unbearable allure, knowing that to be loved by you is to despair.
+
+Cantrips:
+- Whisper a truth into someone's ear that they cannot forget
+- Make shadows briefly thicken to hide one small object
+- Cause a single tear to fall that heals a minor wound
+- Speak in a voice that echoes as if from far away
+- Touch something broken and make it appear whole for an instant
+- Gaze at the stars and know one thing they have forgotten
+
+1) My Voice is a Silver Chain (Social +CHA)
+When you speak a promise or command in a soft voice to someone who already wants to believe you, roll+CHA.
+ WIN: They obey now and gain the Bond Bound by the Whisper - they will act on it later when least expected.
+ HIT: They resist now but the seed is planted; mark them with Bound by the Whisper for later.
+ MISS: The chain wraps around you instead; you must fulfill your own promise or suffer Harm 1.
+
+2) I See the Cracks in Your Soul (Magic +WIS)
+When you gaze into someone's eyes and speak of their past or future, roll+WIS.
+ WIN: Name one true thing from their past and one from their possible future; they must believe you and answer one question honestly about their heart.
+ HIT: Reveal truth of past OR future but not both; they may resist your question at a cost to themselves.
+ MISS: You see only what you most fear in them, and it becomes real in your mind; you must act on that fear this scene.
+
+3) I Remember What the World Has Forgotten (Risk +INT)
+When you invoke a lost name, place, or law, roll+INT.
+ WIN: The forgotten returns for one scene under your control - a dead god stirs, a sunken city rises, or an unknown spell is cast.
+ HIT: It returns but broken and hungry; it demands a toll from someone present.
+ MISS: The past claims you instead; you are trapped reliving a memory until freed by another's action.
+
+4) I Am Not Cruel - Only True (Social +CHA)
+When you offer someone a gift that seems kind but carries a hidden cost, roll+CHA.
+ WIN: They accept and the gift transforms them into something greater; they swear a vow to you.
+ HIT: They accept but the cost is greater than you knew; name one thing of theirs that will be lost soon.
+ MISS: You must accept the gift from them instead, and it breaks something in you - take Harm 1 or forget an important name.
+
+5) I Have Wept for This World (Thematic +WIS)
+When you mourn openly a death, betrayal, or lost age, roll+WIS.
+ WIN: Your tears become magic; one person is resurrected or redeemed if they were once pure.
+ HIT: The world weeps with you - a storm, plague, or revelation strikes; choose who suffers most.
+ MISS: Your sorrow becomes a curse on those who loved you; all within earshot now hate you and will act on it.
+
+6) I Have Drunk the Cup of Power (Magic +INT)
+When you claim dominion over a place - forest, tower, or city - roll+INT.
+ WIN: The land answers to you; it hides your enemies, reveals their paths, and withers those who defy you for one scene.
+ HIT: The land obeys but hungers; name one thing you must sacrifice soon (a memory, a loved one, or a piece of your light).
+ MISS: The land rejects you and becomes a prison; you are its first captive until someone breaks in to free you.
+

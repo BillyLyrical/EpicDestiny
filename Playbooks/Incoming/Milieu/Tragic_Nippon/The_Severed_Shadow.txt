@@ -1,0 +1,41 @@
+[I] The Severed Shadow | Heart: 3
+Signature: Looks(Ragged) Background(Military) Drive(Survival) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Combat)
+
+Your sword still remembers its oaths, though your lord's name has turned to ash. You walk the bleeding edge between honour and survival, a ghost clad in tattered silks and regret. Every duel is a funeral for the man you once were. The road claims you day by day, but when death comes, will you greet it as a samurai, or as the wild dog you've become?
+
+1) The Cut That Lingers (Combat +DEX)
+When you strike a foe in single combat, roll+DEX.
+ WIN: You kill cleanly or wound as you choose; your blade finds its mark without hesitation.
+ HIT: Your strike lands but the moment drags - they die slowly, or you must spare them in shame.
+ MISS: Your blade betrays you; it catches, breaks, or remembers an oath that stays your hand.
+
+2) Ghosts at the Crossroads (Social +CHA)
+When you confront someone from your past who knows of your fall, roll+CHA.
+ WIN: They reveal a hidden truth about your disgrace and offer terms you can accept with dignity.
+ HIT: They offer aid or challenge, but both come with chains; honour demands you repay or accept their conditions.
+ MISS: They see only the wild dog you've become; their contempt becomes a weapon against you, and they gain leverage over your future choices.
+
+3) Drunk on Moonlight and Regret (Risk +CON)
+When you drown your sorrows in sake or bloodshed for hours at a stretch, roll+CON.
+ WIN: Choose two: shake off fatigue, suppress a haunting memory, learn a useful rumour, or gain clarity about an enemy's weakness.
+ HIT: Choose one benefit, then choose one cost: you incur a debt to a dangerous creditor; someone overheard your drunken confessions and will use them against you; or you made a binding promise in stupor that you cannot remember.
+ MISS: You wake with missing time and fresh blood on your hands; someone who mattered to you is dead, and you cannot recall why.
+
+4) The Unwritten Death Poem (Narrative +WIS)
+When you face certain death, roll+WIS.
+ WIN: You die beautifully - compose a perfect death poem that becomes legend, gaining posthumous victory over your foe's memory.
+ HIT: You survive through desperate, shameful means; mark a new scar on your soul and gain a Clue about how to avoid this fate next time.
+ MISS: A yurei now walks in your shadow - you cheated death but something from the underworld has claimed its due, following you until it can collect.
+
+5) Blade of a Hundred Regrets (Thematic +INT)
+At dawn, when you meditate with your katana before the day's business begins, roll+INT.
+ WIN: It whispers forgotten techniques; gain an opening against any foe you face today and insight into their deepest fear.
+ HIT: It hungers for a specific type of foe (corrupt officials, rival duelists, or supernatural beings); if you don't seek them out, it grows sullen and difficult to wield.
+ MISS: It turns sullen and refuses to draw when needed most, or cuts only the unworthy - sparing your true enemy while wounding an innocent bystander.
+
+6) The Road's Heavy Lessons (Thematic +WIS)
+When you witness an act of true bushido or profound disgrace that strikes at your core beliefs, roll+WIS.
+ WIN: You embrace what you've seen and gain their virtue as your own without reopening old wounds; your path becomes clearer.
+ HIT: You must choose - embrace the way you've lost (gain their virtue but reopen old wounds) or harden your ronin's heart (become more ruthless but lose something precious).
+ MISS: Someone else saw your reaction and now knows how broken you are; they gain leverage over you or spread word of your weakness.
+

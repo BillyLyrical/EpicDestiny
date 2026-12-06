@@ -1,0 +1,41 @@
+[II] Wielder | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Devotion) Weapon(Exotic) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+"There are many like it," you declare, polishing your blade with religious fervour, "but this one is mine." Your weapon is not merely steel; it is a living companion with its own hungers and standards. You maintain it obsessively, consult it on matters great and small, and feed it blood to keep it satisfied. It has saved your life countless times - and nearly ended yours just as often. Others see only an impressive blade; you know the truth. Your weapon judges you constantly, measuring your worth against some ancient scale. Prove yourself worthy through deeds, or risk being discarded like so many wielders before you.
+
+1) There Are Many Like It (COMBAT +STR)
+When you make a killing blow with your signature weapon against an enemy that opposes or threatens you, roll+STR.
+ WIN: You kill them cleanly. The weapon purrs with satisfaction. Gain a Clue about the next threat or take Harm 1 from anyone who tries to stop you.
+ HIT: You kill them, but the weapon demands more blood before it is satisfied. Take Harm 2 or the enemy's allies press their attack with renewed vigour.
+ MISS: The weapon strikes true, but not at whom you intended. Someone else falls - perhaps an ally, a bystander, or even yourself (Harm 3). The weapon is pleased regardless.
+
+2) Feed Its Hunger (RISK +CON)
+When you sacrifice something of value - blood, treasure, memory, or pride - to satisfy your weapon's desire, roll+CON.
+ WIN: The weapon is sated and grants you a boon: ignore Harm 1-3 for this scene, gain a Clue about its origin, or learn what it truly wants.
+ HIT: It accepts the sacrifice but takes more than offered. Lose something else of value (GM decides) or take Harm 2 as it feeds on your vitality.
+ MISS: The weapon rejects the offering and turns its hunger toward you. Take Harm 3 and it will not aid you until you make amends.
+
+3) Consult the Steel (MAGIC +INT)
+When you ask your weapon for guidance in a moment of doubt, holding it close and listening, roll+INT.
+ WIN: It speaks clearly through visions or whispers. Gain two Clues about the situation ahead.
+ HIT: Its answer is cryptic or comes with a price. Gain one Clue but the weapon asks you something personal in return - answer truthfully or take Harm 1.
+ MISS: It shows you what it wants to see, not what you need. You gain a false Clue that leads you astray, and the weapon laughs at your confusion.
+
+4) Show It Off (SOCIAL +CHA)
+When you reveal your signature weapon to impress, intimidate, or inspire others, roll+CHA.
+ WIN: They are awed into submission or generosity. Gain a Clue from them, secure their aid, or cause enemies to hesitate.
+ HIT: Some are impressed, but others covet it or feel threatened. You gain what you want, but now someone is plotting against you or eyeing the weapon greedily.
+ MISS: Your display backfires. The weapon's presence provokes envy, fear, or mockery that turns hostile. Take Harm 1 from their reaction or lose face publicly.
+
+5) Let Another Hold It (SOCIAL +WIS)
+When you lend your signature weapon to an ally in a moment of need, roll+WIS.
+ WIN: They wield it with skill and accomplish what they set out to do. The bond between you deepens.
+ HIT: They succeed, but the weapon marks them - they now feel its hunger too. They must make a sacrifice or take Harm 2 when they return it to you.
+ MISS: The weapon rejects them or overwhelms them. Take Harm 2 as it lashes out at your ally, and the bond between you is strained.
+
+6) Forge a New Edge (CRAFTING +DEX)
+When you use a forge to graft powers from another magical item onto your signature weapon, roll+DEX.
+ WIN: The graft succeeds. Your weapon gains a new power (choose one or GM decides). The sacrificed item is destroyed.
+ HIT: The weapon gains the power but changes in an unexpected way - its appearance, temperament, or hunger shifts. Describe the change with the GM.
+ MISS: The metals reject each other. Both items are ruined, and you take Harm 2 from the failed fusion. Your weapon will not forgive this waste.
+

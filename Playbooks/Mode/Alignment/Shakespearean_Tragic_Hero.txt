@@ -1,0 +1,46 @@
+[II] Tragic Hero | Heart: 3
+Caster: Level I: Illusion (Glamour)
+Signature: Looks(Imposing) Background(Ellite) Drive(Ambition) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Influence)
+
+You are a figure of grandeur and pathos, destined for greatness and ruin in equal measure. Your heart burns with noble purpose, but your flaws - pride, ambition, love, or wrath - will be your undoing. The world will remember your name, but your story will end in sorrow. You speak in elevated language, take risks others would not, and confront authority directly. Small disputes become matters of honour around you; practical problems get wrapped in ideology. Your greatest strengths become your weaknesses, yet even in defeat you leave a mark that changes those who witness it.
+
+Cantrips:
+- Dramatic lighting shifts to match your mood
+- Voice carries with unnatural resonance for a minute
+- Flowers wilt or bloom at your words
+- One action passes while time stands still for you alone
+- Wounds appear more or less severe than they are
+- Compel one person to finish your sentence truthfully
+
+1) Noble Declaration (Social +CHA)
+When you announce your intentions before others with full theatrical gravity... roll+CHA.
+ WIN: All present must take your words seriously and respond in kind.
+ HIT: They respond, but one person privately doubts or mocks you - the GM tells you who.
+ MISS: Your declaration is interrupted, misunderstood, or used against you immediately.
+
+2) Pride Before the Fall (Thematic)
+Once per scene when you've just suffered a setback due to your own overconfidence... choose 1:
+- Declare the setback proves your worth; gain one Clue about what's truly at stake.
+- Admit fault publicly with grand gesture; force one person present to reveal their honest opinion of you, which must be unflattering in some way.
+
+3) Hubris (Risk +STR)
+When you attempt something beyond mortal capability through sheer will and defiance... roll+STR.
+ WIN: You achieve it, momentarily transcending your limits.
+ HIT: Success, but suffer Harm 2 as the strain shows; describe how reality resists.
+ MISS: The attempt breaks something essential - gear, relationship, or body (Harm 3).
+
+4) Tragic Insight (Exploration +INT)
+When you reflect on a pattern of failure in yourself or others... roll+INT.
+ WIN: Gain two Clues about the root cause.
+ HIT: One Clue, but you must confess something painful to someone present.
+ MISS: The insight comes too late; describe what's already been lost beyond repair.
+
+5) The Fall (Narrative +WIS)
+When everything you've built or fought for collapses around you... roll+WIS.
+ WIN: Find meaning in the ruin and inspire one person to continue your work.
+ HIT: Meaning comes but at Harm 2 to yourself or a companion.
+ MISS: The fall is meaningless; describe the petty, absurd detail that sealed it.
+
+6) Haunting Presence (Thematic)
+Once per session when you've been defeated or humiliated... declare your failure will be remembered. One witness must carry this memory and it affects their future choices - the GM describes how to them privately.
+

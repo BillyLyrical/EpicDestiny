@@ -1,0 +1,50 @@
+[II] Ice Elf | Heart: 3
+Caster: Level II: Primal (Weather, Elemental)
+Signature: Looks(Striking) Background(Outsider) Drive(Survival) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+Ice Elves are ancient, cold-hearted survivors of the frozen wastes who view warmth as both a vulnerability and a weapon. They move with glacial precision, speak in measured tones that chill rooms, and calculate every interaction as a transaction of heat and loss. Their magic draws from deep winter itself - not mere temperature but the entropy of endings, the slow freeze that preserves and destroys simultaneously. They are elegant, ruthless, and fundamentally alien to warmer-blooded folk, seeing emotion as a metabolic waste product. Yet their own isolation gnaws at them; they covet the very warmth they despise.
+
+Cantrips:
+- Form a small ice shard for throwing or use as a tool
+- Chill a drink or preserve food briefly against spoilage
+- Make your breath visible in a dramatic, cold plume
+- Create a thin layer of ice on any flat surface
+- Slow the growth of a plant or the healing of a wound slightly
+- Make an object feel unnaturally cold to anyone who touches it
+
+1) Chill Assessment (Risk +INT)
+When you pause to analyse a situation for its most efficient, least wasteful solution, roll+INT.
+ WIN: You identify the optimal path and gain a Clue about the weakest point in any opposing plan or structure.
+ HIT: You find an effective approach but it requires exploiting someone's attachment or emotion - name what must be sacrificed.
+ MISS: Your cold logic misses a crucial human factor; you gain a Clue but it leads to a costly misjudgement that costs Harm 1 or exposes you to immediate danger.
+
+2) Frostbite Strike (Combat +DEX)
+When you channel focused frost magic into a precise attack on an enemy, roll+DEX.
+ WIN: Your strike deals Harm 3 and leaves the target's joints stiffened; they must succeed at a CON roll or drop what they hold.
+ HIT: You deal Harm 2 but the cold rebounds slightly onto your own hand, causing it to tremble until you warm it.
+ MISS: The frost magic misfires, dealing Harm 1 to yourself and leaving you momentarily blinded by crystalline spray.
+
+3) Frozen Veil (Stealth +INT)
+When you use frost and ice to conceal yourself or allies from detection, roll+INT.
+ WIN: You become nearly invisible against any cold or wintry backdrop; observers must actively search with advantage to find you.
+ HIT: Your concealment works but requires you to remain perfectly still; any movement creates audible cracking that draws attention.
+ MISS: The frost magic backfires, creating a telltale pattern of ice crystals that marks your exact location to anyone nearby.
+
+4) Exploit Their Warmth (Social +CHA)
+When you manipulate someone by targeting their emotions, attachments, or need for comfort, roll+CHA.
+ WIN: You gain leverage over them - they reveal a secret, yield an advantage, or act against their better judgement as you direct.
+ HIT: They respond to your manipulation but grow suspicious; you get what you want now but lose future goodwill with them.
+ MISS: Your cold approach alienates them completely; they become hostile and may share their resentment with others nearby.
+
+5) Icebound Fortress (Magic +WIS)
+When you raise a barrier of living ice to protect yourself or allies from attack, roll+WIS.
+ WIN: The barrier absorbs up to Harm 4 before cracking; it holds for the duration of the current encounter.
+ HIT: The barrier forms but is fragile - it stops only one instance of Harm 2 before shattering into dangerous shards.
+ MISS: The ice collapses prematurely or forms incorrectly, leaving you exposed and creating a slippery hazard that costs everyone nearby Harm 1.
+
+6) Cryomancer's Gambit (Risk +CON)
+When you sacrifice your own warmth and vitality to amplify your frost magic beyond normal limits, roll+CON.
+ WIN: Your next frost spell or attack deals double its usual Harm; you feel invigorated by the cold flowing through you.
+ HIT: The amplified magic succeeds but leaves you shivering and weakened; take Harm 1 and you cannot use this move again until you rest.
+ MISS: The cold overwhelms your body; you freeze partially in place, taking Harm 2 and becoming vulnerable to attack until someone warms you or you struggle free.
+

@@ -1,0 +1,38 @@
+[II] Man at Arms | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Martial) Armour(Heavy) Mobility(Foot) Kit(Combat)
+
+You are a professional of violence, clad in steel and bound by oath. Your armour is both shield and cage; your weapon an extension of will. You move through the world with military precision, seeking order in chaos, yet find yourself entangled in the messy human dramas that no drill can prepare you for. Loyalty drives you, but to whom? And at what cost?
+
+1) Bulwark (COMBAT +CON)
+When you plant your feet and raise your shield or armour to block an attack meant for yourself or a companion, roll+CON.
+ WIN: You absorb the blow completely; your companion takes no harm, and you remain steady.
+ HIT: You take Harm 1, but your companion is unharmed; however, the impact jars you, and you drop something or lose balance momentarily.
+ MISS: The force drives you back; you take Harm 2, and your companion is exposed to follow-up attacks.
+
+2) Flourish of Steel (COMBAT +DEX)
+When you use your weapon to perform a daring manoeuvre or strike with showmanship, aiming to impress or unnerve as much as harm, roll+DEX.
+ WIN: Your strike lands with precision and flair; deal Harm 3, and your opponent hesitates or falters.
+ HIT: You deal Harm 2, but your showmanship draws the attention of others nearby who now focus on you.
+ MISS: You overextend in your flourish; you deal no harm, and your weapon is momentarily out of position (Harm 1 from a counterstrike).
+
+3) Tactical Eye (EXPLORATION +INT)
+When you survey a situation with military discipline, looking for weaknesses and opportunities in the environment or enemy formation, roll+INT.
+ WIN: The GM tells you two exploitable details about the situation or enemy.
+ HIT: The GM tells you one detail, but it comes at a cost - perhaps you waste time analysing or expose your position to gather information.
+ MISS: You misread the situation; the enemy has an advantage you didn't foresee, and they act on it immediately.
+
+4) Rally Cry (SOCIAL +CHA)
+When you speak or act to bolster your companions' spirits in a dire moment, drawing on shared experience or duty, roll+CHA.
+ WIN: Your companions' spirits are lifted; they ignore one setback or complication in this scene.
+ HIT: They are inspired but become reckless or demand something in return for their renewed effort.
+ MISS: Your words fall flat or provoke resentment; morale drops, and one companion acts against the group's interest.
+
+5) Iron Will (RISK +CON)
+When you push through pain, fatigue, or fear to keep going, relying on discipline rather than hope, roll+CON.
+ WIN: You overcome the hardship completely, pushing past pain or fatigue without lasting effect.
+ HIT: You push through, but suffer Harm 1 or a lingering drawback (e.g., trembling hands, blurred vision) that persists until rest.
+ MISS: The hardship breaks you temporarily; you are stunned or collapse, taking Harm 2 and unable to act until aided.
+
+6) Hard-Won Wisdom (THEMATIC)
+When faced with a dilemma, you can draw on past experience: choose to gain one Clue about the situation, or to impose a specific disadvantage on an opponent (e.g., they must roll with -1), but not both.
+

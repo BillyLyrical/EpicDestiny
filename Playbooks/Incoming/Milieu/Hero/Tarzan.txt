@@ -1,0 +1,38 @@
+[III] Lord of the Jungle | Heart: 3
+Signature: Looks(Striking) Background(Rural, Outsider) Drive(Protection, Survival) Weapon(Improvised, Martial) Armour(None) Mobility(Augmented) Kit(Survival, Influence)
+
+A nobleman by birth who chose the wild over civilization, you rule a domain of trees and beasts with absolute authority. Your body is lean and powerful from years of swinging through canopy and wrestling great cats; your mind retains the education of European aristocracy even as your loincloth and bare feet mark you as savage to those who know only cities. You speak to animals as equals, command jungle folk with a gesture, and fight with a fury that frightens even yourself. Yet beneath the grand title "King" lies a simple truth: you are merely a man who refuses to bow, living by instinct while remembering the books he once read.
+
+1) Primal Fury (COMBAT +STR)
+When you abandon reason and fight with pure animal instinct, roll+STR.
+ WIN: You deal Harm 3 and your foe is shaken into submission or flight.
+ HIT: You deal Harm 2 but tear something valuable in the frenzy - gear, clothing, or a nearby object of worth.
+ MISS: Your rage consumes you; an enemy strikes you for Harm 2 while you howl at the sky.
+
+2) Speak with Beasts (SOCIAL +WIS)
+When you converse with animals about matters of importance, roll+WIS.
+ WIN: They tell you what you need to know and offer their aid freely.
+ HIT: Choose one: they reveal a Clue but demand payment in food or protection; they aid you now but expect something later.
+ MISS: The animal misunderstands your intent entirely and acts on its own interpretation, creating an unexpected complication.
+
+3) Lord of the Canopy (EXPLORATION +DEX)
+You can swing through trees, climb any surface, and navigate dense jungle as if it were open ground. When you need to reach a high or distant place quickly, describe your path and arrive without delay. If interrupted mid-swing or climb, roll+DEX: on 7-9 you land safely but lose momentum; on 6- you fall and take Harm 1.
+
+4) King's Decree (SOCIAL +CHA)
+When you command those who live in or visit your jungle domain with grand gesture and speech, roll+CHA.
+ WIN: They obey immediately and completely, moved by your authority.
+ HIT: Choose one: they obey but grumble and plot against you later; they obey now but demand a favour in return; their obedience is public only - privately they do as they please.
+ MISS: Your authority is challenged openly. Someone refuses, and others watch to see if you can enforce your will.
+
+5) Jungle Lore (THEMATIC +INT)
+When you need knowledge about the jungle's creatures, plants, or hidden paths, choose one:
+- You know it instinctively without needing to search or study.
+- You find a local expert who shares their knowledge for a price.
+- You recall reading about it in some obscure book and apply that learning.
+
+6) Endure the Wild (RISK +CON)
+When you face hunger, thirst, disease, poison, or exposure in harsh conditions, roll+CON.
+ WIN: The hardship passes without lasting effect on you.
+ HIT: You endure but suffer Harm 1 from the ordeal.
+ MISS: Your body fails; you must find shelter and rest immediately or take Harm 2.
+

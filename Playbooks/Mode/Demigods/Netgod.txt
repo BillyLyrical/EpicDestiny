@@ -1,0 +1,47 @@
+[III] Netgod | Heart: 3
+Caster: Level II: Arcane (Runic, Spatial)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Teleportation) Kit(Technical)
+
+The sysadmin of reality - wrinkled, caffeinated, and terrifying when the CLI starts echoing back. You see the world as a badly configured simulation running on ancient hardware, and you've got the root password. Your power comes not from spells or muscle but from understanding how everything connects, where the vulnerabilities hide, and what happens when you send just the right packet at just the wrong moment.
+
+Cantrips:
+- The Infinite Loop: Make time stutter locally for one target.
+- VPN to Nowhere: Open a tunnel that exits somewhere else entirely.
+- Core Dump Divination: Read crash logs like tea leaves; gain 1 Clue.
+- sudo make me a sandwich: Reality complies with your request, at a cost.
+- Hex Editor Eyes: See and edit the raw data of one object or person.
+- Magic Smoke: Bottle the essence that escapes when tech dies; use later.
+
+1) Root Access (Risk +INT)
+When you assert dominance over a system - machine, organisation, or institution - roll+INT.
+ WIN: You own it completely; it obeys your commands without question.
+ HIT: You gain control but leave traces that someone will notice later.
+ MISS: The system fights back hard; take Harm 2 and the GM names one way it retaliates against you specifically.
+
+2) Packet Prophet (Magic +WIS)
+When you whisper to the machine in its native tongue, speaking directly to reality's underlying code - roll+WIS.
+ WIN: It obeys flawlessly; your command executes exactly as intended.
+ HIT: It complies but misinterprets one detail; the GM names what goes slightly wrong.
+ MISS: It answers in machine rage; take Harm 1 and the system broadcasts your presence to everything connected.
+
+3) Fork Bomb Ascension (Risk +CON)
+When you multithread your consciousness across multiple systems or locations simultaneously - roll+CON.
+ WIN: Split your mind cleanly; act through each instance independently until the scene ends.
+ HIT: You fragment but lose cohesion; take Harm 1 and one instance acts against your interests.
+ MISS: You fork() until you crash; take Harm 3 and all instances collapse into confusion for a moment.
+
+4) Zero-Day Divinity (Magic)
+When you exploit an unseen flaw in reality, find the vulnerability no one else knows about - choose one:
+- Bend a rule that shouldn't break, but it works only once ever.
+- Gain 2 Clues about the system's hidden architecture and weaknesses.
+- Force one target to reveal their deepest secret or fear immediately.
+
+5) Ping of Death (Combat +STR)
+When you strike through the network itself, sending a packet so large it crashes your target - roll+STR.
+ WIN: The target crashes violently; deal Harm 3 and they're out for the count.
+ HIT: They're rattled but retaliate; deal Harm 2 and they get one free attack against you.
+ MISS: The echo hits you instead; take Harm 2 and your target is unaffected.
+
+6) Daemon Whisperer (Social)
+You can summon or corrupt autonomous processes to serve you. At any time, call forth a daemon that will execute one specific task without rest until complete. It cannot be reasoned with, only given new instructions or killed. Daemons you create are loyal but literal; they do exactly what you say, not what you mean.
+

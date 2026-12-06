@@ -1,0 +1,46 @@
+[I] Half Elf | Heart: 2
+Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+The Half Elf lives between worlds, belonging fully to neither. They've learned to charm their way into any circle and slip away before anyone notices they don't truly fit. Their elven blood grants them magic and longevity; their human side gives them ambition and restlessness. This combination makes them adaptable survivors who can blend in anywhere - but also perpetually unsatisfied wanderers, always chasing the next place where they might finally feel at home. They're cynical about belonging yet desperate for it, using wit and grace to mask a deep-seated loneliness.
+
+Cantrips
+Forgetfulness: Make someone forget a minor detail or event.
+Sense Magic: Detect the presence of magical effects nearby.
+Throw Voice: Project your voice to sound like it comes from elsewhere.
+Mend: Repair small breaks in objects worth less than a gold piece.
+Light: Create a faint glow on an object you touch.
+Chill Touch: Make someone feel a brief, unsettling coldness.
+
+1) Blend In (Social +CHA)
+When you adopt the manners, dress, or speech of a culture not your own to slip past suspicion, roll+CHA.
+ WIN: You pass as native; no one questions your presence.
+ HIT: You blend in, but choose one: someone notices your accent; you commit a social blunder requiring cover-up; you owe a favour to a local who patches things up.
+ MISS: Someone exposes you as an outsider and they're not pleased.
+
+2) Arcane Bloodline (Magic +INT)
+When you draw on elven magic beyond your known spells - improvising effects or pushing the weave itself - roll+INT.
+ WIN: The magic works exactly as intended, lasting as long as you wish.
+ HIT: It functions, but choose one: it's weak and flickers; a side effect plagues you; those sensitive to magic take notice.
+ MISS: You lose control; the spell backfires on you for Harm 1.
+
+3) Find the Hidden Way (Exploration)
+When exploring unfamiliar places, you always spot hidden doors, passages, and shortcuts that others miss. If anyone else fails to notice such features while you're present, you may still find them.
+
+4) Steal the Spotlight (Performance +CHA)
+When you charm, entertain, or seduce someone into doing your bidding through flair rather than force, roll+CHA.
+ WIN: They do as you wish and ask for nothing in return.
+ HIT: They comply but demand something specific - name it now.
+ MISS: They're bored or offended; they turn on you or walk away.
+
+5) Dodge the Blow (Risk +DEX)
+When you use your agility to evade an attack or danger aimed at you, roll+DEX.
+ WIN: You dodge completely and gain a clear opening against your foe.
+ HIT: You avoid it, but choose one: you land in a worse spot; you drop something important; someone else takes the hit instead.
+ MISS: The blow strikes you for Harm 2.
+
+6) Deny Your Blood (Thematic +WIS)
+When you hide or reject your half-elf heritage to be accepted by humans or elves, roll+WIS.
+ WIN: They accept you as one of their own; the pretence holds.
+ HIT: They tolerate you provisionally, but choose one: endure a humiliation; sacrifice something precious; make an enemy who suspects the truth.
+ MISS: They discover your mixed blood and scorn you openly.
+

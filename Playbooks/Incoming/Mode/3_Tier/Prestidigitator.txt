@@ -1,0 +1,41 @@
+[Tier II] Prestidigitator | Heart: 2
+Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A cheap and cheesy stage magician who believes their three-card monte is high art. They charm, con, and dazzle with sleight of hand, always performing even when no one watches. Their grand illusions are built from petty materials, and they will never admit the difference between a trick and the truth - because to them, it does not exist.
+
+1) Sleight Of Hand (Stealth +DEX)
+When you slip something from someone's person or produce an object from concealment, roll+DEX.
+ WIN: You take the item cleanly. No one notices unless you want them to.
+ HIT: You succeed but choose one: seen by someone who could cause trouble; the item is damaged or not what you expected; you leave a telltale clue behind.
+ MISS: Your hand is caught. The person reacts with alarm, and you take Harm 1 from their quick strike or grab.
+
+2) Three Cards One Lie (Social +CHA)
+When you run a fast scam using misdirection - rigged dice, shell game, or clever patter - roll+CHA.
+ WIN: The mark is thoroughly fooled. You gain what you sought and they will not realise until too late.
+ HIT: The mark is suspicious. They demand proof or a rematch, giving the GM an opening to press them into action.
+ MISS: The mark sees through it completely and feels humiliated. They become your enemy and will pursue you with determination.
+
+3) Distract And Disappear (Performance +DEX)
+When you create a theatrical distraction to slip away or let someone else act unseen, roll+DEX.
+ WIN: You vanish from attention. You or your ally can move freely, unnoticed, for the duration of the scene.
+ HIT: The distraction works but draws unwanted eyes - someone important saw you, or a guard now watches the area closely.
+ MISS: Your performance falls flat. Everyone stares at you in confusion, and you take Harm 1 from an impatient shove or thrown object.
+
+4) The Double Bluff (Risk +WIS)
+When you intentionally get caught in a lie or small crime to manipulate a bigger situation, roll+WIS.
+ WIN: Your capture is part of the plan. You gain leverage - the captor trusts you slightly, or you have planted evidence on them.
+ HIT: You are in deeper than intended but overhear something vital or make an unexpected ally among your captors.
+ MISS: The bluff collapses entirely. They see through every layer and expose your scheme publicly, turning everyone present against you.
+
+5) The Audience Believes (Narrative +CHA)
+When you perform an illusion so convincing that reality bends to belief, roll+CHA.
+ WIN: The illusion becomes functionally real for as long as people believe it. A drawn sword holds weight; a painted door opens.
+ HIT: The illusion works but someone sees the strings. That person now knows your secret and believes they can do the same.
+ MISS: The audience rejects the illusion entirely, laughing at you. Your confidence shatters; you stumble back in humiliation and take Harm 1 from the jolt.
+
+6) The Infinite Deck (Thematic +INT)
+When you draw a card from your worn deck and declare what it represents in the current situation, roll+INT.
+ WIN: The card manifests its meaning - the Ace of Swords becomes a real blade; the Queen appears as an ally; the Joker triggers chaos favourable to you.
+ HIT: The card works but draw one additional card representing a cost or consequence that will return to haunt you later.
+ MISS: You draw the wrong card entirely - one that represents your deepest fear or failure, and it manifests briefly before vanishing.
+

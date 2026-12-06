@@ -1,0 +1,41 @@
+[II] Military | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty, Ambition) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+A career soldier who has learned that war is won not by courage alone but by paperwork, protocol, and the right medal at the right moment. They impose order on chaos through drill, discipline, and an unshakeable belief in chain of command - even when the chain leads to fools above them. Their tragedy: they crave glory yet must submit to bureaucracy that buries heroism under red tape.
+
+1) Stand To Attention (Social +CHA)
+When you formally address a superior officer or represent your unit before authority, roll+CHA.
+ WIN: They grant your request and note your professionalism for future favour.
+ HIT: They grant it but make you wait in line, demand paperwork, or assign a demeaning task first.
+ MISS: They dismiss you rudely, forget your name immediately, or blame you for someone else's error.
+
+2) Drill Sergeant (Social +WIS)
+When you bark orders at subordinates, recruits, or civilians to get them moving and organized, roll+WIS.
+ WIN: They obey promptly, efficiently, and without complaint.
+ HIT: They obey but one resents you deeply, demands a favour later, or does it with sullen incompetence.
+ MISS: One openly defies you, the group panics instead of organizing, or they organize against you.
+
+3) Impose Order (Social +INT)
+When you impose military discipline, formations, or protocol on a disorganized group or chaotic situation, roll+INT.
+ WIN: They fall into line and function as a cohesive unit under your direction.
+ HIT: They organize but one faction resents your authority or demands formal recognition of their role.
+ MISS: Your rigid structure breaks under pressure; they turn on each other or blame you for the confusion.
+
+4) Charge (Combat +STR)
+When you lead a frontal assault, push through enemy lines, or force an opening by sheer momentum, roll+STR.
+ WIN: You break their formation and deal Harm 3 to their leader or key figure.
+ HIT: You break through but take Harm 2 yourself, lose your weapon, or leave comrades behind in the dust.
+ MISS: They hold firm; you are exposed and they deal Harm 2 to you while laughing at your effort.
+
+5) Medal Ceremony (Thematic +CON)
+When you perform a conspicuous act of bravery specifically for others to witness and remember, roll+CON.
+ WIN: You succeed dramatically; everyone present will tell stories about this moment for years.
+ HIT: You succeed but are injured (Harm 1-2), owe someone a debt, or your heroism is overshadowed by minor protocol disputes.
+ MISS: Your bravery goes unnoticed, is mocked as showmanship, or backfires into embarrassing failure before witnesses.
+
+6) Retreat to the Rear (Risk +DEX)
+When you fall back under fire to regroup, escape encirclement, or withdraw tactically, roll+DEX.
+ WIN: You withdraw cleanly and establish a better defensive position with clear fields of fire.
+ HIT: You get away but leave behind gear, wounded comrades, or appear to be fleeing in cowardice.
+ MISS: They cut off your retreat; you must fight at disadvantage or surrender your weapons formally.
+

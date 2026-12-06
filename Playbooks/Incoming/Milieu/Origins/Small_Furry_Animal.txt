@@ -1,0 +1,38 @@
+[I] Small Furry Animal | Heart: 1
+Signature: Looks(Unassuming) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+You are a tiny bipedal creature - chipmunk, squirrel, rabbit, rat or meerkat - dressed in patched clothes and carrying a pack too big for you. The world treats you as cute or edible; you intend to prove them wrong through cunning, speed, and the simple fact that nobody expects danger from something so small.
+
+1) Squeeze Through Anything (Exploration +DEX)
+When you try to fit into a space too small for any normal person, roll+DEX.
+ WIN: You slip through easily and see what lies beyond.
+ HIT: You get through but tear your clothes or leave an item behind; take Harm 1 from scraping.
+ MISS: You are wedged tight and cannot move until someone pulls you free or you panic.
+
+2) The Big Squeak (Social +CHA)
+When you use your high-pitched voice, wide eyes, or general cuteness to disarm suspicion, roll+CHA.
+ WIN: They completely let their guard down; ask the GM one question about them.
+ HIT: They are charmed but still watchful; they will observe you closely from now on.
+ MISS: You come across as creepy or irritating; they back away and tell others to avoid you.
+
+3) Nip and Skitter (Combat +DEX)
+When you attack a much larger foe with hit-and-run tactics, roll+DEX.
+ WIN: Deal Harm 2 and choose: knock them off balance or make them drop something important.
+ HIT: Deal Harm 1 but they grab at you; take Harm 1 from their claws or fists.
+ MISS: You miss entirely and they swat at you in anger; take Harm 2.
+
+4) Keen Sniff (Exploration +WIS)
+You always know which way is up, where the nearest exit lies, and if something nearby is watching or hunting you. When danger approaches that others cannot sense, the GM tells you first. You can also track by scent, identifying who has passed through an area within the last day.
+
+5) Burrow Cache (Crafting +INT)
+When you rummage through debris, refuse, or a cluttered space for useful items, roll+INT.
+ WIN: You find exactly what you need plus one extra useful thing.
+ HIT: You find something useful but it is damaged, used up, or attracts unwanted attention.
+ MISS: You find nothing but disturb whatever was hiding in there; take Harm 1 from a bite or sting.
+
+6) Pack Call (Thematic +CHA)
+When you are in trouble and whistle for the local animal population, roll+CHA. The animals expect payment later - food, shelter, or protection from predators.
+ WIN: A swarm of small creatures arrives to distract foes, harass them, or carry away something important; choose what they do.
+ HIT: Animals arrive but they are chaotic; they help you but also cause damage or take things that are not theirs.
+ MISS: The wrong animals show up - predators who eye you hungrily and begin closing in.
+

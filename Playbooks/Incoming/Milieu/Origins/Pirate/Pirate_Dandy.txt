@@ -1,0 +1,41 @@
+[II] Pirate Dandy | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Influence)
+
+A vain duelist dressed in finery who treats battle like a cruel game. The Pirate Dandy wears an exterior of lush expensive beauty concealing a dark twisted soul, turning violence into theatre and cruelty into art. Their grand airs constantly collide with petty reality - the ruined coat, the misjudged flourish, the compliment that lands as insult - yet they persist in making every encounter a performance worth remembering.
+
+1) Duel at Dawn (Social +CHA)
+When you challenge a foe to single combat with elaborate theatrical terms, roll+CHA.
+ WIN: They accept your terms exactly. You choose weapon, ground, and whether spectators may watch.
+ HIT: They accept but twist one term - perhaps first blood only, or an audience member interferes at their signal.
+ MISS: They refuse on principle, calling your theatrics cowardly. Your reputation takes a dent; someone nearby notes your overreach.
+
+2) Killing Flourish (Combat +DEX)
+When you draw your rapier in battle and declare a killing flourish before attacking, roll+DEX.
+ WIN: You land the flourish perfectly. Deal Harm 3 and choose to spare them - they owe you a debt of shame.
+ HIT: You land but your vanity shows; they spot an opening. Deal Harm 2, but take -1 Armour against their next strike.
+ MISS: Your flourish is interrupted or misjudged. Take Harm 2 from their counter-attack and your rapier slips from your grip.
+
+3) Poisoned Compliments (Thematic +INT)
+When you flatter someone to manipulate them, targeting their vanity or pride, roll+INT.
+ WIN: They believe your honeyed words completely. You learn one secret they guard closely.
+ HIT: They are charmed but sense cruelty beneath your smile. You gain their favour for now, but they watch you more carefully.
+ MISS: Your compliment lands as insult. They realise your intent and turn cold; someone nearby overhears the exchange.
+
+4) Mock as They Strike (Performance +DEX)
+When you mock an enemy as they strike at you, roll+DEX.
+ WIN: Their attack becomes farce - you evade with a pirouette or catch their blade with your glove. Deal Harm 2 in counter-attack.
+ HIT: You escape unharmed but your finery is ruined. Mark that you will take revenge for the insult to your appearance.
+ MISS: Your mockery breaks your concentration. Take Harm 3 and stumble backward into something inconvenient.
+
+5) Villain's Entrance (Narrative +CHA)
+When you make a grand arrival to shift the scene's tone, roll+CHA.
+ WIN: The spotlight follows you. Choose two: a foe hesitates doubting their action; an ally is inspired by your audacity; the environment bends to your drama.
+ HIT: Choose one of those effects, but your theatrics draw unwanted attention from someone powerful nearby.
+ MISS: Your entrance falls flat or arrives at the worst possible moment. Someone mocks you openly and others join in.
+
+6) Leave Them Awe-Struck (Risk +WIS)
+When you leave a defeated foe broken but alive, roll+WIS to inflict a psychological wound.
+ WIN: They will remember you with awe, not hatred. Next time you meet, they hesitate to raise a hand against you.
+ HIT: They are shaken but not awed. They return obsessed, seeking to ruin you and restore their pride.
+ MISS: Your attempt to break them spiritually backfires. They find grim satisfaction in your cruelty and vow revenge with renewed purpose.
+

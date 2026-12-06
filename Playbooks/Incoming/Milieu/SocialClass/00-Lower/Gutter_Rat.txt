@@ -1,0 +1,49 @@
+[I] Gutter Rat | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+Born in the alleys and raised on discarded scraps, the Gutter Rat survives by reading danger before it arrives, finding value where others see only trash, and channeling the chaotic magic that seeps from the city's foundations. Ragged and overlooked, they move through crowds like ghosts, steal with charm rather than force, and speak a coded tongue understood only by those who live beneath respectable society. Their power grows not from training or birthright but from the desperate cunning of one who must turn every scrap into an advantage.
+
+Cantrips:
+- Make a discarded bottle cap spin to predict outcomes
+- Cause streetlights to flicker in Morse code patterns
+- Command rats to gather information from sewers and report back
+- Turn trash into convincing fake documents for one hour
+- Create the illusion of footsteps leading away from you
+- Make your voice echo as if spoken by many people at once
+
+1) Gut Instinct (Risk +WIS)
+When your street-honed paranoia warns of approaching danger, roll+WIS.
+ WIN: Dodge the threat entirely and learn who sent it and why.
+ HIT: Survive but leave a trail - blood, dropped item, or witness.
+ MISS: Caught flat-footed; take Harm 1 and now they know you are easy prey.
+
+2) Junk Value (Exploration +INT)
+When rummaging through the city's refuse for something useful, roll+INT.
+ WIN: Find exactly what you need plus a bonus trinket of value.
+ HIT: Find it but choose one: broken beyond repair, cursed with minor affliction, or stolen from someone dangerous.
+ MISS: Attract the attention of something worse than trash - a rival scavenger or urban predator.
+
+3) Crowd Ghost (Stealth +DEX)
+When you melt into the masses to slip past notice, roll+DEX.
+ WIN: Vanish completely; no one remembers your face or direction.
+ HIT: Disappear but choose one: abandon your gear, step into unknown danger, or let someone else take the blame.
+ MISS: Someone locks onto you - a guard, thug, or worse - and now they are hunting.
+
+4) Palms Up (Social +CHA)
+When you lift something from someone's pocket with charm and sleight of hand, roll+CHA.
+ WIN: Item in hand; victim none the wiser.
+ HIT: Get the item but choose one: victim notices later, a bystander sees, or you leave your scent behind.
+ MISS: Caught mid-lift; take Harm 1 and face immediate consequences.
+
+5) Street Tongue (Social +CHA)
+When you speak the coded slang of the city's underbelly to underworld contacts, roll+CHA.
+ WIN: They understand perfectly and do as you ask.
+ HIT: They get it but demand a favour, payment, or piece of information in return.
+ MISS: Misunderstanding - they think you are insulting them, flirting, or declaring war.
+
+6) Pavement Arcana (Magic +INT)
+When you draw on the chaotic magic seeping from the city's foundations, roll+INT.
+ WIN: Your spell takes effect exactly as intended.
+ HIT: It works but choose one: painful backlash to yourself, attracts supernatural attention, or corrupts nearby objects.
+ MISS: The magic rebels - it affects you instead of your target.
+

@@ -1,0 +1,50 @@
+[II] Ars Aged | Heart: 1
+Caster: Level III: Arcane (Runic)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly, Esoteric)
+
+You are the last keeper of forgotten truths. Your body is brittle as old parchment but your mind spans centuries of accumulated knowledge. You trade vitality for wisdom, memory for power, and always pay in full. Time bends around your stooped shoulders because you have read too much of it.
+
+Cantrips:
+- Trace a sigil that glows faintly blue for one minute
+- Make a dropped object float back to your hand
+- Speak clearly enough to be heard over any noise
+- Warm cold hands with a small circle of heat
+- Cause ink to flow from an empty pen
+- Make a locked door creak open an inch
+
+1) Consult Ancient Texts (Exploration +INT)
+When you pore over ancient texts, deciphering footnotes or the scribbles of long-dead hands, roll+INT.
+ WIN: You uncover a hidden truth - a weakness, ritual, or name that holds power. Gain 2 Clues.
+ HIT: You learn something useful but it unsettles you. Gain 1 Clue and take Harm 1 from mental strain.
+ MISS: The text reveals a truth about you rather than your subject. Someone nearby notices your distress.
+
+2) Cast Through Time's Lens (Magic +WIS)
+When you perform a spell not as it is but as it was, channeling raw unrefined magic of an earlier age, roll+WIS.
+ WIN: The spell bypasses modern resistances and works with devastating potency.
+ HIT: It works but you age visibly - your hair whitens or joints stiffen permanently.
+ MISS: The present world rejects the old magic. Your spell backfires, dealing Harm 2 to yourself.
+
+3) Read the Room's Memory (Exploration +CHA)
+When you sense lingering echoes of past events in a place steeped in history, roll+CHA.
+ WIN: You witness a clear vision of a pivotal moment that occurred here. Gain 2 Clues.
+ HIT: You see fragments - one is about you and something you would rather forget. Gain 1 Clue.
+ MISS: The echoes overwhelm you. You hear voices arguing in languages no longer spoken for an hour.
+
+4) Mend a Fractured Spell (Crafting +INT)
+When you reconstruct a damaged or incomplete incantation from memory or fragments, choose one:
+- Spend an hour and gain the spell at full strength but it may not work again
+- Work quickly and gain the spell with a flaw - unintended side effect or partial success
+- Draw on your own vitality and gain the spell perfectly but take Harm 1
+
+5) Anchor a Fading Soul (Recovery +WIS)
+When you use your knowledge to tether a dying ally's spirit just long enough to speak or act, roll+WIS.
+ WIN: They get one last moment - clear, strong, and meaningful. Their words carry weight.
+ HIT: They stay but their soul clings to you. You now carry their unfinished business as burden.
+ MISS: The spirit passes but takes part of your memory with it. Forget something important to you.
+
+6) Die Knowing (Narrative +CHA)
+When you reach the end of your life and choose how your knowledge is passed on, roll+CHA.
+ WIN: Your legacy endures - your books survive, your student rises, your warning is heeded.
+ HIT: Your knowledge lives but twisted. Choose who inherits it and what they misunderstand.
+ MISS: Everything you learned dies with you. The world forgets what you knew.
+

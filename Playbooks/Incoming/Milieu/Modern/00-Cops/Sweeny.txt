@@ -1,0 +1,38 @@
+[II] Cockney Copper | Heart: 3
+Signature: Looks(Imposing) Background(Ellite) Drive(Justice) Weapon(Martial) Armour(Light) Mobility(Vehicle) Kit(Influence)
+
+A flying squad detective from London's most feared police unit. You catch criminals in the act with theatrical aggression, blustering authority that masks genuine skill and street smarts. Your methods are unorthodox - you bend rules, intimidate suspects, and drive like a maniac - but you deliver results that the proper authorities cannot match. Every arrest tightens your grip on the city's underworld while drawing scrutiny from superiors who question your rough tactics.
+
+1) You're Nicked! (SOCIAL +CHA)
+When you confront a suspect in the act, laying down your authority with full force, roll+CHA.
+ WIN: They submit to arrest. You gain a Clue about their operation and they fear crossing you again.
+ HIT: Choose 2 - they submit but resist physically; they spill info on an accomplice; they owe you a favour; you get a Clue about their plans.
+ MISS: They bolt or fight back, dealing you Harm 1. Your boss hears about the commotion.
+
+2) Flying Squad (RISK +DEX)
+When you pile into your car and tear off in pursuit of fleeing suspects, roll+DEX.
+ WIN: You intercept them before they reach safety. No damage to anyone or anything.
+ HIT: Choose 2 - you catch up but attract unwanted attention; you arrive safely but they have prepared; your car takes a beating; you crash through something valuable.
+ MISS: You crash or get blocked, taking Harm 1 and losing the trail for now.
+
+3) Guv'nor's Word (SOCIAL)
+When you give orders to fellow coppers or demand cooperation from civilians, they do what you say but it costs you something concrete: a favour owed, your reputation with someone higher up, or you must personally back them up when things go wrong. Every command tightens the noose around your own neck eventually.
+
+4) Hard as Nails (COMBAT +CON)
+When you take a beating but refuse to drop, roll+CON.
+ WIN: You shrug it off, taking only Harm 1 regardless of what hit you.
+ HIT: You stay on your feet but take the full harm and mark a debility - describe it.
+ MISS: You go down, taking Harm 2 and a lasting injury that will need attention.
+
+5) Blagging (SOCIAL +WIS)
+When you talk someone into believing your story or seeing things your way, roll+WIS.
+ WIN: They believe you completely and act accordingly.
+ HIT: Choose 2 - they believe you but want proof; they agree but ask for a favour first; they are convinced but tell someone else; you get what you want but they remember the lie.
+ MISS: They see through it and react badly, possibly involving others or taking action against you.
+
+6) Savvy (EXPLORATION +INT)
+When you examine a crime scene or dig into case details, roll+INT.
+ WIN: You uncover three concrete facts about the crime. State them and the GM must honour them as true.
+ HIT: You find one solid fact and one red herring. The GM tells you which is which after you have acted on both.
+ MISS: You discover something that complicates your position - evidence pointing to someone powerful, or a detail contradicting your theory embarrassingly.
+

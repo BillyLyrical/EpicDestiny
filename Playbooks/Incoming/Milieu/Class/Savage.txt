@@ -1,0 +1,38 @@
+[I] Savage | Heart: 3
+Signature: Looks(Exotic) Background(Rural) Drive(Survival) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A warrior of the deep jungle, bound to tribe and ancestor alike. You wear the trophies of your kills as armour and proof of worth, wield a weapon passed down through generations, and call upon forest spirits for aid. Your war dances rally allies and unsettle foes, though sometimes they provoke the wrong reaction. Every victory feeds your collection; every defeat risks what you have built.
+
+1) Jungle Survival (Exploration +WIS)
+When you defy danger by using your jungle survival skills:
+ WIN: You avoid or overcome the danger entirely.
+ HIT: You succeed but encounter a new challenge or opportunity in the undergrowth.
+ MISS: A worse danger emerges from the jungle, drawn to your presence.
+
+2) Poison Dart Strike (Combat +DEX)
+When you fire your blowgun at a target:
+ WIN: You hit and deal Harm 1 plus one effect: poison spreads, target staggers, or dart sticks fast.
+ HIT: You hit but expose yourself or run low on darts.
+ MISS: You miss and your position becomes obvious to nearby foes.
+
+3) Commune with Spirits (Thematic +WIS)
+When you commune with the rainforest spirits for guidance:
+ WIN: The spirits grant clear insight, advice, or a blessing that aids your situation.
+ HIT: You gain useful information but owe the spirits a favour or sacrifice.
+ MISS: You anger or offend the spirits; they withdraw their protection temporarily.
+
+4) Ancestral Weapon Mastery (Combat +STR)
+When you wield your ancestral weapon in combat:
+ WIN: You strike with ancestral power, dealing Harm 2 and achieving one feat others cannot.
+ HIT: You deal Harm 1 but draw attention or exhaust yourself.
+ MISS: Your weapon is damaged or momentarily lost; foes press their advantage.
+
+5) War Dance (Performance +CHA)
+When you perform your war dance to rally allies or intimidate foes:
+ WIN: Allies gain confidence and one foe hesitates or flees.
+ HIT: You boost morale but expose yourself or make a tactical mistake.
+ MISS: Your performance fails; someone is provoked or mocked by the display.
+
+6) Claim Trophy (Thematic)
+After defeating a creature more dangerous than any previously slain, you may claim its trophy. While wearing it, you gain +1 Armour and resist that creature type's special abilities. You may wear multiple trophies from increasingly dangerous foes, but each additional trophy makes you more conspicuous to others of your kind.
+

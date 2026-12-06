@@ -1,0 +1,46 @@
+[II] Wood Elf | Heart: 2
+Caster: Level I: Primal (Flora, Fauna)
+Signature: Looks(Exotic) Background(Rural) Drive(Curiosity) Weapon(Light) Armour(None) Mobility(Foot) Kit(Survival)
+
+A Wood Elf is an ancient being who takes themselves enormously seriously, judging all of creation by woodland standards of propriety and natural order. They speak in riddles, move with deliberate grace, and assess everyone's worth by their posture and bearing. Their wisdom is genuine but often applied to trivial matters - they can tell you a squirrel's mating habits but may misread an orc warband's plans entirely. They are patient beyond human comprehension, which means they delay action for "proper" timing that never arrives. Their magic is subtle and real, but small-scale: healing wounds by borrowing from the green, speaking to plants who only understand hunger and fear. The tragedy of a Wood Elf is that their ancient perspective makes them seem wise when often they are simply out of touch; the comedy is that they never realise this.
+
+Cantrips:
+- Cause a seed to sprout into a small vine in seconds
+- Make a leaf rustle audibly at will
+- Sense the direction of flowing water nearby
+- Briefly illuminate your path with faint green light
+- Calm a frightened animal for a moment
+- Know whether food is fresh or spoiled by smell
+
+1) Consult the Elders (Exploration +INT)
+When you seek guidance from ancient trees, stones, or natural formations about a course of action...
+ WIN: You receive clear, useful wisdom that applies to your situation.
+ HIT: The advice is genuine but cryptic - a riddle about seasons and roots that may or may not help.
+ MISS: You hear only wind and creaking wood; the "elders" are silent, and you've wasted precious time standing solemnly in the forest.
+
+2) Speak for the Small (Magic)
+You can communicate with plants and small animals, but they think only of immediate needs: hunger, fear, warmth, light. They cannot tell you secrets or complex information - only their sensations. You may ask one question per scene; the answer comes as a feeling or image, not words.
+
+3) Move Like Moss (Risk +DEX)
+When you creep through undergrowth or difficult terrain to observe or approach unseen...
+ WIN: You reach your destination without being noticed.
+ HIT: You arrive but disturb something - a beetle scuttles away, a leaf rustles audibly, a twig snaps like a gunshot.
+ MISS: The vegetation itself seems to resist you; Harm 1 from thorns, nettles, or a sudden fall as roots trip you.
+
+4) Borrow the Green (Magic)
+When you draw on natural magic to heal yourself or another...
+Choose one:
+- Heal Harm 2 but become temporarily plant-like (slow, rooted in place for a scene)
+- Heal Harm 1 and sprout thorns that deal Harm 1 to anyone who grabs you
+- Cause nearby plants to grow wildly, blocking paths or creating cover
+
+5) Judge Their Bearing (Social +CHA)
+When you assess someone's worth by their posture, gait, or how they carry themselves...
+ WIN: You discern a genuine truth about them - their fear, ambition, or hidden wound.
+ HIT: You notice something real but misinterpret its meaning; your judgement is sharp but wrong.
+ MISS: Your haughty assessment offends them visibly; they remember this slight and act on it later.
+
+6) The Long View (Thematic)
+When you have spent at least a full day immersed in woodland without interruption...
+You may declare that time has passed differently for you than for others. To you, hours feel like years; you gain perspective as if viewed from centuries away. This grants you one Clue about the deeper pattern at work - but when you return to normal time, everyone else notices they have aged slightly more than you have.
+

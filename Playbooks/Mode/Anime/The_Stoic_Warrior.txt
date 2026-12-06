@@ -1,0 +1,38 @@
+[II] The Stoic Warrior | Heart: 3
+Signature: Looks(Unassuming) Background(Military) Drive(Duty) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Combat)
+
+Silence cloaks them like a second skin, their blade an extension of will rather than hand. They speak in actions, not words, and every scar tells a story of battles fought for something deeper than glory - something they may never name aloud. Their discipline borders on the absurd: maintaining composure when screaming would be natural, communicating volumes through a single nod or the way they grip their hilt.
+
+1) Silent Strike (COMBAT +DEX)
+When you attack an enemy who is distracted, unprepared, or caught mid-action, roll+DEX.
+ WIN: Your strike finds its mark with surgical precision; deal Harm 3 and describe exactly how your blade slipped past their guard.
+ HIT: You land the blow but your silence breaks - a grunt, gasp, or sharp intake of breath betrays you to nearby foes who now focus on you. Deal Harm 2.
+ MISS: Your strike misses entirely and leaves you overextended; an enemy within reach strikes back at you for Harm 1 before you can recover your stance.
+
+2) Weight of Scars (RISK +CON)
+When harm is dealt to you, you may recall a worse wound from the past and roll+CON.
+ WIN: The memory steadies you; reduce the harm by 2 and gain a Clue about how this particular injury will affect your fighting style going forward.
+ HIT: You endure it but the old wound flares in sympathy with the new; reduce harm by 1 but you must describe one specific way your past injury limits your movement or response for the rest of the scene.
+ MISS: The memory overwhelms you momentarily - you freeze, reliving the older pain instead of reacting to the present. Take the full harm and an enemy may make a free attack against you before anyone else acts.
+
+3) Stand Beside Me (THEMATIC +CHA)
+When an ally faces danger and you silently move to position yourself between them and the threat, choose one: take the blow meant for them (they suffer no harm but you do), create a distraction that forces enemies to hesitate (all foes must declare their next action before acting), or simply stand there with your blade drawn so steadily that one enemy breaks eye contact first and backs off. No roll required; this is what you do when someone needs protecting and words would waste time.
+
+4) The Unspoken Word (SOCIAL +WIS)
+When you need to convey complex information, warning, or intent without speaking aloud, roll+WIS.
+ WIN: Your gesture, expression, or choice of action communicates everything perfectly; the recipient understands completely and gains a Clue about your intentions or knowledge.
+ HIT: They grasp the core meaning but misinterpret one crucial detail; they understand your intent but draw an incorrect conclusion about how to act on it.
+ MISS: Your attempt at silent communication is entirely missed or read as something trivial - a yawn, a stretch, a random twitch. The recipient may even comment on it aloud, drawing unwanted attention.
+
+5) Blade Memory (COMBAT +STR)
+When you face an enemy using a weapon technique, fighting style, or tactic you have encountered before in past battles, you may unleash the counter-technique you learned then. Roll+STR.
+ WIN: Your counter is flawless; the enemy's attack unravels and they are left open to your strike for Harm 3. Describe the specific technique and its history briefly.
+ HIT: The counter works but costs you dearly in effort or position; deal Harm 2 but you must give up something - your weapon, your shield, your footing, or your silence (you shout the name of the technique).
+ MISS: You misjudge the timing or the enemy has adapted since you last faced this style. Your counter fails and they exploit your predictable response for Harm 2 against you.
+
+6) Last Stand (RISK +DEX)
+When all other options have failed, you are surrounded or cornered, and retreat is impossible, roll+DEX.
+ WIN: You fight with a desperation that transcends skill; describe how you turn the hopeless situation into a moment of brutal clarity. Deal Harm 3 to each enemy within reach and create an opening for escape or victory.
+ HIT: You achieve your goal but at terrible personal cost; deal Harm 2 to enemies in range but take Harm 3 yourself from wounds sustained during the fight. Your silence finally shatters - you laugh, weep, or curse as the last enemy falls.
+ MISS: The stand is truly last; you hold them off long enough for someone else to escape or act, but you are overwhelmed. Take Harm 4 and describe your final moments with dignity even in defeat.
+

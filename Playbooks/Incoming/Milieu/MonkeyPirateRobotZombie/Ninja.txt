@@ -1,0 +1,41 @@
+[I] Ninja | Heart: 2
+Signature: Looks(Unassuming) Background(Outsider) Drive(Duty) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Ninja is an earnest shadow warrior still on their training wheels, treating foam swords and glitter bombs with deadly seriousness. They believe wholeheartedly in the ninja way even as everything about them screams amateur - the colourful footprints, the embarrassing weapon malfunctions, the accidental loud noises at critical moments. Yet beneath the silliness lies genuine dedication; they practice constantly, blame failures on training exercises, and somehow their ridiculous tools occasionally work like real ones. They move through the world seeking to prove themselves worthy of the title, one clumsy but determined step at a time.
+
+1) Sneaky Whisper (Social +CHA)
+When you try to communicate silently with allies using shadow puppets or secret hand signs, roll+CHA.
+ WIN: Your message arrives perfectly understood by your intended recipients.
+ HIT: Only part of it gets through - they hear "danger" but not from what, or vice versa.
+ MISS: You accidentally signal the enemy instead, and they now know your exact position.
+
+2) Ninja Focus (Exploration +WIS)
+When you meditate for ten seconds to gain insight into a situation, roll+WIS.
+ WIN: Learn one useful secret - an enemy's weak point or a hidden path forward.
+ HIT: You notice something important but sneeze glitter from your meditation powder, drawing attention.
+ MISS: Your meditation reveals nothing; instead you fall asleep and miss what happens next.
+
+3) Plastic Sword Strike (Combat +DEX)
+When you attack with your foam ninja-to or other silly weapon, roll+DEX.
+ WIN: It somehow works like a real sword - deal Harm 2 to your target.
+ HIT: You hit but your weapon gets stuck in something embarrassing; pull free at the cost of your next action.
+ MISS: Your strike misses and you overbalance, taking Harm 1 from falling awkwardly.
+
+4) Pocket Smoke Bomb (Risk +INT)
+When you throw your "smoke" bomb made of glitter or chalk dust to create a distraction, roll+INT.
+ WIN: Perfect distraction - everyone coughs and rubs their eyes while you act unseen.
+ HIT: It works but now everyone can track you by the colourful footprints you leave behind.
+ MISS: The bomb fizzles; instead it tickles your nose so badly you sneeze loudly in place.
+
+5) Wall Run Fail (Risk +STR)
+When you attempt an epic wall run or jump to reach a high place, roll+STR.
+ WIN: You stick the landing with a cool ninja pose, ready for whatever comes next.
+ HIT: You make it but knock over a pile of pots with a CLANG that echoes through the area.
+ MISS: You miss entirely and tumble down, taking Harm 2 from the fall.
+
+6) Shadow Hop (Stealth +DEX)
+When you try to move between hiding spots without being seen, roll+DEX.
+ WIN: You vanish and reappear like magic - completely unseen by anyone watching.
+ HIT: You mostly succeed but your ninja tail (scarf or belt) gets left behind in plain sight.
+ MISS: You trip over your own feet and land where everyone can see you. If you claim it was a training exercise, gain a Clue about the area's layout from your "practice."
+

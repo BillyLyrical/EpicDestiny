@@ -1,0 +1,41 @@
+[II] Lancelot | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Devotion) Weapon(Martial) Armour(Heavy) Mobility(Ridden) Kit(Combat)
+
+The greatest knight of the Round Table, a paragon of skill and valor undone by his own flaws. His unwavering loyalty to King Arthur is matched only by his forbidden love for Queen Guinevere, a conflict that defines his life and legacy. To encounter Lancelot is to witness the duality of human nature - the capacity for both greatness and frailty. Beware his blade, for it is as much a weapon of justice as a symbol of his inner turmoil.
+
+1) Oath of the Broken Heart (COMBAT +STR)
+When you fight to protect someone you love at great personal cost, roll+STR.
+ WIN: You drive them back with unmatched valor; they deal no Harm to your charge.
+ HIT: Your charge is safe, but you take Harm 2 and reveal a vulnerability others can exploit.
+ MISS: Your devotion falters; your charge takes Harm 3 and you are left hollow, exposed.
+
+2) Blade of the Betrayer (RISK +CON)
+When you wield your sword while torn by inner conflict or guilt, roll+CON.
+ WIN: Your skill is unmatched despite yourself; strike true for Harm 3.
+ HIT: You hit for Harm 1, but your hesitation lets them counter - they deal Harm 1 to you.
+ MISS: Turmoil overwhelms you; you falter and take Harm 2 from their riposte.
+
+3) Chivalry's Shadow (SOCIAL +CHA)
+When you act with honour in a world that no longer believes in it, roll+CHA.
+ WIN: Your nobility inspires them; they yield or reveal what they know.
+ HIT: They respect your action but it creates unintended consequences - choose one: they grow jealous, rumours spread, or an ally is alienated.
+ MISS: Your ideals are mocked openly; you gain a Clue about their contempt but lose face.
+
+4) Knight of Two Masters (THEMATIC +INT)
+When you struggle to reconcile loyalty to your king with love for his queen, roll+INT.
+ WIN: You find fleeting balance; serve both without immediate exposure.
+ HIT: You manage both duties but the strain is evident - choose one: Arthur grows suspicious, Guinevere feels neglected, or you must lie to one of them.
+ MISS: Your divided loyalties tear you apart; you betray one and the other learns.
+
+5) The Fallen Knight (NARRATIVE +WIS)
+When you confront the consequences of your sins directly, roll+WIS.
+ WIN: You face them with courage; gain a Clue about redemption or atonement.
+ HIT: You acknowledge your faults but they continue to haunt you - take Harm 1 as guilt weighs on you.
+ MISS: Your sins consume you momentarily; despair strikes and you must flee or confess.
+
+6) Unbreakable Resolve (RECOVERY)
+When you push through pain to achieve your goal, choose one:
+- Endure Harm 2 now but complete the task without further setback.
+- Complete the task but sacrifice something precious - name a possession, memory, or relationship and it is gone.
+- Push forward wounded; take no Harm now but when next struck in this scene, they deal one step more Harm to you.
+

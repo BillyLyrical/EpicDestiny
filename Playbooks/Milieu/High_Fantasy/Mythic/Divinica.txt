@@ -1,0 +1,50 @@
+[III] High Fantasy / Divinica | Heart: 3
+Caster: Level II: Divine (Blessing, Restoration)
+Signature: Looks(Imposing) Background(Clerical) Drive(Duty) Weapon(Light) Armour(Standard) Mobility(Foot) Kit(Esoteric)
+
+The gods chose you without asking. You are a saint whether you wanted it or not - an unwilling vessel for miracles that arrive unbidden, heal and harm in equal measure, and draw the attention of mortals who expect salvation from someone who merely wishes to be left alone. Your power grows with each act, but so does the divine expectation pressing down on your mortal shoulders.
+
+Cantrips:
+- A candle lights itself when you enter darkness
+- wounds near you close slightly faster
+- your voice occasionally echoes as if from everywhere at once
+- small coins appear in your pockets unbidden
+- water you drink tastes faintly of wine
+- the air warms noticeably around you when angry.
+
+1) Speak Truth in Place of Lies (Social +WIS)
+When you declare what is true in a place built on deception, roll+WIS.
+ WIN: Your words pierce every lie present. All who hear must acknowledge the truth aloud or flee the room. You gain a Clue about the deceiver's greatest fear.
+ HIT: The truth emerges but wounds someone loyal to you. They take Harm 1 and turn against you, while your enemies hesitate in confusion.
+ MISS: Your certainty shatters. You realise you have been deceived too - reveal what you believed that is false, then take Harm 1 as divine disappointment strikes.
+
+2) Mend Flesh or Spirit (Recovery +CHA)
+When you lay hands on the wounded or broken to heal them, roll+CHA.
+ WIN: They recover fully, flesh and spirit restored. You feel divine warmth flow through you - gain a Clue about what the gods want from you right now.
+ HIT: They are healed but the miracle leaves a mark. Choose: they bear a glowing scar that attracts attention, or you owe a debt to the divine that will be collected later.
+ MISS: The wound resists grace. You must pour more of yourself into it - take Harm 2 and they recover only partially, still weakened.
+
+3) Refuse the Miracle Granted (Thematic +CON)
+When you reject a miracle offered to you or forced upon you, roll+CON.
+ WIN: The divine respects your will. The power recedes and you keep your autonomy - but mark that the gods are disappointed in you.
+ HIT: The miracle happens anyway, twisted by your resistance. It helps as intended but harms someone else nearby - they take Harm 1.
+ MISS: The gods override your will entirely. The miracle occurs on their terms and you lose a memory of someone you love to the void between prayers.
+
+4) Stand Between Innocent and Doom (Risk +WIS)
+When you place yourself between those who cannot defend themselves and certain destruction, roll+WIS.
+ WIN: Divine light erupts from you. The threat is banished or broken, none are harmed, and your enemies remember this moment forever.
+ HIT: You save them but the cost falls on you. Take Harm 2 or lose a treasured possession to the divine - your choice.
+ MISS: The miracle fails and doom arrives. But the gods offer a terrible bargain: sacrifice someone else present to save the many.
+
+5) Work Miracle Before Crowd (Performance +CHA)
+When you perform a visible miracle in front of an assembled crowd, roll+CHA.
+ WIN: Faith spreads like wildfire. A new shrine rises in your name within days and three loyal followers join your cause permanently.
+ HIT: The people are awed but now expect more. Gain one devoted follower who will die for you, but lose all privacy - anyone can approach you with requests.
+ MISS: Someone in the crowd sees not a saint but a threat. They begin hunting you down, and word spreads that you are dangerous to mortals.
+
+6) Challenge a God's Decree (Narrative +CON)
+When you openly defy a ruling or command issued by a god, roll+CON.
+ WIN: The god relents or is overruled by higher powers. The decree is undone and you are marked as a divine rebel - gods now watch you with interest rather than contempt.
+ HIT: The decree stands but you gain an exception for yourself alone. The god watches closely, waiting for you to slip up again.
+ MISS: Divine fury strikes. You are struck down (Harm 3) but your defiance echoes in mortal hearts - gain a Clue about where faith is strongest against the gods.
+

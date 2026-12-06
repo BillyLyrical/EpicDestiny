@@ -1,0 +1,38 @@
+[I] Punk | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Rebellion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A punk lives loud in a world that wants them silent. They speak truth to power with more bark than bite, mark their territory in spray-paint and song, and rely on their gang when things go south. Their defiance is both genuine and performative - they need an audience to matter. Authority figures underestimate them at their peril, but the punk's greatest enemy is often their own inability to stay hidden or keep quiet long enough for plans to work.
+
+1) Speak Truth to Power (Social +CHA)
+When you brashly speak out truth to someone more powerful than you, roll+CHA.
+ WIN: They unwittingly reveal useful information and avoid reprisal for now.
+ HIT: Choose one: they reveal useful information, or you avoid reprisal for now.
+ MISS: You provoke them; they take immediate action against you or your group.
+
+2) Bait and Brawl (Combat +STR)
+When you pull a degenerate, violent tactic against someone who doesn't expect you to cheat, roll+STR. If others can see or hear, you also bait enemies into prioritising you.
+ WIN: Deal Harm 2 to your target; one other enemy hesitates or turns their attention to you.
+ HIT: Choose one: deal Harm 1 to your target, or one other enemy focuses on you instead of allies.
+ MISS: You miss and take Harm 1 from your target's counterattack.
+
+3) Mark Your Territory (Performance +DEX)
+When you spray-paint graffiti or otherwise mark territory to express yourself or send a message, roll+DEX.
+ WIN: Choose two: deal Harm 2 to someone's reputation; gain a Clue about local power dynamics; attract admiration from your intended audience.
+ HIT: Choose one of the above.
+ MISS: Your mark is crude and mocking; it offends those you meant to impress or alerts enemies to your presence.
+
+4) Rouse the Crowd (Performance +CON)
+When you play punk rock, chant, or perform to energise allies or agitate a crowd, roll+CON.
+ WIN: Choose two: revive someone who has fallen down or fainted; your allies feel motivated and intimidating; foes flinch or hesitate.
+ HIT: Choose one of the above.
+ MISS: Your performance falls flat; allies feel embarrassed and an enemy seizes the moment to act against them.
+
+5) Street Rat (Stealth +DEX)
+In urban locations, when you have a moment's distraction and available cover, describe how you disappear from view into hiding without rolling. Once per scene, when discovered or needing to reappear, roll+DEX:
+ WIN: Slip away unnoticed before pursuit begins.
+ HIT: They spot you, but you get one action before they close in.
+ MISS: Caught immediately; no escape this time.
+
+6) The Boys (Social +WIS)
+You've attracted the admiration of a gang who look up to you. Name your gang and two closest members. Once per session, tell them what you want acquired or who you want harassed - they do their best with whatever resources they have. When dealing with someone being harassed by your gang, you may use "we'll leave you alone if..." as leverage in parley. Your gang is loyal but impulsive; they act on emotion and may escalate situations beyond your control.
+

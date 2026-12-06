@@ -1,0 +1,50 @@
+[II] Fairy | Heart: 1
+Caster: Level II: Illusion (Glamour, Charm)
+Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Esoteric)
+
+Fairies of the Unseelie Court are beings of haunting beauty and unsettling grace, their forms shimmering with an otherworldly glow that belies their malevolent nature. Clad in intricate garments of gossamer and gold, they move with hypnotic elegance, their delicate wings humming like clockwork. These fairies are not the benevolent sprites of children's tales but capricious and amoral tricksters, delighting in weaving illusions, binding mortals with cursed pacts, and leading the unwary astray. Their voices are honeyed whispers that sow doubt and desire, and their gifts are always double-edged, carrying hidden costs that unravel lives. To encounter a fairy is to dance on the edge of enchantment and ruin, where every step could lead to wonder or woe.
+
+Cantrips:
+- Make a small object glitter with unnatural light for attention
+- Cause flowers to bloom or wilt instantly in your presence
+- Slip through a keyhole or narrow crack as if made of smoke
+- Speak in a voice that echoes from everywhere at once briefly
+- Turn your tears into tiny pearls or thorns depending on mood
+- Make your shadow move independently for a few heartbeats
+
+1) Glamour of the Unseelie Court (Magic +CHA)
+When you weave an illusion to enchant or deceive someone, roll+CHA.
+ WIN: The illusion is flawless; they believe it completely and act accordingly for as long as you maintain attention on them.
+ HIT: They believe it but notice something slightly wrong - a flicker of truth beneath the surface that makes them uneasy.
+ MISS: Your glamour falters visibly; they see through it entirely and recognise your true form or intent, gaining a Clue about you.
+
+2) Thorned Blessing (Social +WIS)
+When you grant someone a gift, boon, or favour, roll+WIS.
+ WIN: The gift is powerful and exactly what they need, but carries a hidden cost that will reveal itself later at your discretion.
+ HIT: The gift works well but its price is immediate and obvious; they must accept the trade-off now or refuse entirely.
+ MISS: Your blessing backfires on you as much as helps them; both of you suffer Harm 1 from the twisted magic.
+
+3) Dance of the Will-o'-Wisps (Risk +DEX)
+When you lure someone into danger with your mesmerizing light or song, roll+DEX.
+ WIN: They follow you willingly and completely, oblivious to the peril until it is too late.
+ HIT: They follow but grow suspicious partway through; they may resist or turn on you at any moment.
+ MISS: Your luring fails and draws attention instead; nearby creatures notice both of you and approach curiously or hostilely.
+
+4) Ethereal Whispers (Magic +INT)
+When you speak directly into someone's mind to plant a suggestion or seed of doubt, roll+INT.
+ WIN: Your words take root firmly; they cannot ignore the thought and it shapes their decisions going forward.
+ HIT: They hear your whisper but recognise it as foreign; they are shaken and aware that something is manipulating them.
+ MISS: Your intrusion rebounds; you catch a fragment of their private thoughts instead, which may unsettle or distract you (Harm 1).
+
+5) Gilded Chains (Social +CHA)
+When you bind someone with a promise, pact, or formal agreement, roll+CHA.
+ WIN: The binding is absolute; they cannot break it without dire consequences that you can trigger at will.
+ HIT: The binding holds but they find a loophole or technicality; the obligation remains but its terms are weakened.
+ MISS: Your attempt to bind them rebounds; instead, you become bound by their terms or owe them a debt of your own choosing.
+
+6) Flicker of the Forgotten (Stealth +INT)
+When you vanish from sight and memory, roll+INT.
+ WIN: You disappear completely; no one recalls seeing you or that you were ever there.
+ HIT: You vanish but traces remain - a dropped item, a lingering scent, or someone's vague sense that they forgot something important.
+ MISS: Your attempt to fade fails spectacularly; instead of disappearing, everyone present becomes acutely aware of your presence and location.
+

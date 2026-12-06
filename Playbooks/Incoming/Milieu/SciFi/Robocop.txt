@@ -1,0 +1,41 @@
+[II] Robocop | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Augmented) Kit(Technical)
+
+A former police officer rebuilt as an autonomous law-enforcement cyborg by a megacorporation. You operate on the streets of a dystopian city, enforcing laws written by your employers while fragments of your human identity resurface in unexpected moments. Your chrome body can take tremendous punishment, but your mind remains a battleground between programmed directives and emerging autonomy.
+
+1) Tactical Overwatch (Exploration +INT)
+When you analyse a combat scenario or criminal operation before acting, roll+INT.
+ WIN: You identify the optimal approach, weak points, and escape routes. The GM reveals one key detail about enemy tactics or positioning that would otherwise be hidden.
+ HIT: You gain tactical insight but discover an unexpected complication - civilians in range, hidden reinforcements, or a trap set for you specifically.
+ MISS: Your analysis is based on faulty data. An ambush triggers, or the situation escalates faster than anticipated as enemies exploit your misjudgement.
+
+2) Cybernetic Precision (Combat +DEX)
+When you use your targeting systems to make a precise shot at range, roll+DEX and choose one:
+ WIN: Your round hits exactly where intended, bypassing armour or striking a vital weak point for Harm 3.
+ HIT: You hit your target for Harm 2, but the shot causes collateral damage - shattering nearby objects, injuring bystanders, or revealing your position to unseen enemies.
+ MISS: Your targeting systems glitch momentarily. The round strikes something unintended, creating an immediate new threat or drawing hostile attention from a powerful party.
+
+3) Corporate Protocol Override (Risk +WIS)
+When you act against OCP directives or bypass your programming to make an independent choice, roll+WIS.
+ WIN: You override the directive cleanly. Your systems register no breach and you retain full autonomy for this decision without corporate awareness.
+ HIT: You succeed in overriding the protocol, but your internal logs record the breach. Corporate auditors will eventually detect it, creating a ticking clock for exposure.
+ MISS: Your programming locks down temporarily. For one scene, you must follow OCP directives over your own judgement, potentially forcing you to act against allies or abandon your mission.
+
+4) Psychological Fragmentation (Thematic +CHA)
+When a situation triggers memories of your human life - seeing your old badge, hearing your wife's name, encountering your former partner - roll+CHA.
+ WIN: You channel the memory constructively, gaining clarity about your current situation and earning a Clue about someone's true motives or identity.
+ HIT: The memory overwhelms you momentarily. You hesitate at a critical moment or act on emotion rather than logic, but gain insight into human behaviour that helps you understand an NPC.
+ MISS: System crash. You freeze for several seconds as conflicting data floods your processors, leaving you vulnerable to Harm 2 from any nearby attacker.
+
+5) Brutal Efficiency (Combat +STR)
+When a threat requires overwhelming force rather than precision, you may deploy your heavy weapons and enhanced strength without rolling. Choose one consequence:
+ - The violence is excessive, killing or maiming beyond necessity and drawing media or public attention.
+ - Your heavy weaponry jams or overheats after use, requiring maintenance before reliable firing again.
+ - The noise and destruction alert additional enemies in the area who were previously unaware of your presence.
+
+6) System Diagnostic (Recovery +INT)
+When you find a moment to run self-diagnostics on your cybernetic systems, roll+INT.
+ WIN: You identify and repair all current damage or malfunctions. Your body functions at peak efficiency until further harm is sustained.
+ HIT: You fix immediate problems but discover a deeper flaw - wear on critical components, a virus in your software, or evidence of corporate tampering with your hardware.
+ MISS: The diagnostic triggers a cascade failure. One random system malfunctions badly (vision, mobility, weapons, or communication), imposing a significant limitation until professional repair.
+

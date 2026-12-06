@@ -1,0 +1,43 @@
+[II] Journalist | Heart: 2
+Signature: Looks(Polished) Background(Trade) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Vehicle) Kit(Subterfuge)
+
+The journalist chases truth while creating drama, claiming neutrality while manipulating every situation for the best story. They exploit sources, challenge the powerful on live television, and compete ruthlessly with rivals - all in service of bringing facts to the public. Their grand ambition collides constantly with petty reality: ratings wars over substance, sensationalism over accuracy, and the eternal tension between getting the story right and getting it first.
+
+1) Breaking News (Social +CHA)
+When you report on a major event or scandal to the public, roll+CHA.
+ WIN: Your report captivates everyone who hears it. You may expose someone involved or sway public opinion decisively in your favour.
+ HIT: Your report reaches people and seems credible. Choose one: those exposed take notice of you personally, your report contains an error that matters later, or a rival claims part of the credit.
+ MISS: Your report backfires badly. Someone powerful is offended or endangered by it, and they know exactly who sent it out. You have made a lasting enemy.
+
+2) Investigative Journalism (Exploration +INT)
+When you dig deeper into a story, following leads and connecting disparate facts, roll+INT.
+ WIN: You uncover the truth with solid proof to back it up. Gain 2 Clues about what really happened behind the scenes.
+ HIT: You find something real but choose one: your sources are now exposed to those they fear, the truth is more dangerous than you expected, or you've uncovered a smaller story that distracts from the bigger picture.
+ MISS: You follow a false trail or uncover something worse - information that makes the original problem look trivial by comparison.
+
+3) Press Pass (Permission)
+Your press credentials grant you access to restricted areas and information otherwise closed off. When presenting your pass, choose one consequence you accept:
+- You draw attention from those around you who notice an outsider present where they do not belong.
+- You owe a favour to whoever granted or renewed your credentials, callable at their discretion later.
+- Your access is temporary - it will be revoked soon by someone with authority over the location.
+If the GM rules your credentials are invalid for this particular place or situation, you must find another way in.
+
+4) Live Interview (Social +WIS)
+When you interview someone on live television or broadcast, roll+WIS.
+ WIN: You ask the perfect questions at precisely the right moments. Your subject reveals what you need to know and your audience is convinced by your handling of them.
+ HIT: You get useful answers but choose one: your subject senses your agenda and grows guarded for future contact, you miss an opportunity to press further on something important, or your audience focuses on a trivial detail instead of the substance.
+ MISS: You ask the wrong question at the worst moment. Your subject becomes hostile or evasive entirely, and your audience loses interest or turns against you personally.
+
+5) Camera Crew (Choice/Trade-off)
+When working with your camera crew to record or broadcast, choose one trade-off before acting:
+- Speed over quality: You get footage out immediately but it is shaky and poorly lit, reducing its impact on viewers who see it.
+- Quality over speed: Your footage is professional and compelling but takes longer to produce, giving subjects time to react or flee the scene.
+- Safety over coverage: You stay protected from immediate danger but miss key moments as events unfold beyond your camera's range.
+State your choice clearly before the GM describes outcomes based on it.
+
+6) Ratings War (Risk +DEX)
+When you compete with another journalist for viewership, recognition, or being first with a story, roll+DEX.
+ WIN: You beat them to it decisively. Your rival is publicly humiliated and you gain an advantage that will persist beyond this moment.
+ HIT: You tie or narrowly win but choose one: your rival learns something valuable from the competition for next time, you have burned through resources that will not be replaced easily, or your victory draws scrutiny from superiors who question your methods.
+ MISS: You lose the ratings war entirely. Your rival gets the story and may use it strategically to undermine your professional standing going forward.
+

@@ -1,0 +1,49 @@
+[II] Dwarf Bard | Heart: 3
+Signature: Looks(Imposing) Background(Rural) Drive(Duty) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Esoteric)
+
+The Skald is a warrior-poet who carries the weight of centuries in their songs. Their music binds community and inspires courage, but it also forces confrontation with buried fears, old grudges, and ancestral regrets that cannot be unsung. Every ballad is both celebration and reckoning - the Skald knows that to sing truthfully is to risk what the song reveals.
+
+Cantrips:
+- Hum a tune that makes a lock's tumblers align momentarily
+- Sing a note that shatters glass or thin ceramic objects
+- Whistle to summon a draft that extinguishes candles or stirs embers
+- Chant a rune that causes ink to flow or fade on paper
+- Beat a rhythm that syncs the footsteps of those who hear it
+- Croak a low tone that makes stone dust fall from old walls
+
+1) The Song Of Unyielding Stone (COMBAT +CHA)
+When you sing of dwarven resilience to steady your allies against fear or harm, roll+CHA.
+ WIN: Your allies stand firm; blows that would have staggered them glance off and no one is shaken.
+ HIT: They are steadied but must confront a buried doubt - the GM names it and they act on it.
+ MISS: The weight of stone becomes too much; an ally freezes in place, taking Harm 2 from their own paralysis.
+
+2) The Ballad Of Forgotten Kings (MAGIC +INT)
+When you recount deeds of ancient dwarven heroes to draw on their legacy, choose 1:
+- Their spirits grant your allies a momentary boon, but demand a promise you must keep.
+- You learn a forgotten fact that could change everything, but it is uncomfortable truth.
+- The heroes' flaws are revealed to all present, stirring pride and shame alike.
+
+3) The Drinking Song Of Revelations (SOCIAL +CON)
+When you lead a raucous drinking song among companions or foes, roll+CON.
+ WIN: Tongues loosen and spirits lift; someone reveals a hidden truth or a strong bond forms.
+ HIT: Laughter and tears mix; someone reveals more than intended, to your advantage or peril.
+ MISS: Old grudges resurface; two people present turn on each other with Harm 1 violence.
+
+4) The War Chant Of The Deep (COMBAT +STR)
+When you lead allies into battle with a thunderous war chant, roll+STR.
+ WIN: Your song fills them with fury; their strikes land harder and they press forward unbroken.
+ HIT: Blood stirs but recklessness follows; allies must charge immediately or lose all momentum.
+ MISS: The chant awakens something ancient beneath the earth that takes notice of you all.
+
+5) The Lament Of Broken Oaths (SOCIAL +WIS)
+When you sing of betrayal to shake someone's resolve, roll+WIS.
+ WIN: You expose a lie or hidden treachery; your target's confidence cracks and they hesitate.
+ HIT: The truth emerges but also touches the loyal; an ally must confess their own failing aloud.
+ MISS: Your song dredges up a betrayal from your own past that someone present remembers.
+
+6) The Echoes Of The Ancestors (MAGIC +WIS)
+When you have been in a place long enough to hear its history and call upon forebears, roll+WIS.
+ WIN: Their wisdom guides you; gain a Clue about what truly happened here or what will happen next.
+ HIT: Voices conflict; you get the Clue but inherit one of their regrets that haunts your next decision.
+ MISS: Ancestors' failures overwhelm you; you are paralyzed by doubt until someone else acts, and they see your weakness.
+

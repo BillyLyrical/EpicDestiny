@@ -1,0 +1,35 @@
+[II] Juggernaut | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Heavy) Mobility(Foot) Kit(Combat)
+
+The Juggernaut is an unstoppable force that sometimes bounces off, breaks itself, or triggers worse things through sheer mass and momentum. They charge where others hesitate, take hits meant for companions, and wield weapons too heavy for normal people to lift. Their bulk makes them feel isolated; they share strength because they know what it is to stand alone against the world. Despite being called unstoppable, they fear actually stopping - failing, breaking down, or being left behind when the fighting ends.
+
+1) Unstoppable Force (Combat +STR)
+When you charge at an enemy or smash through a barrier, roll+STR.
+ WIN: You break through completely. Deal Harm 2 to your target or destroy the obstacle. Choose one: knock them back three spaces, create an opening for allies, or make enough noise to draw attention from elsewhere.
+ HIT: You get through but at a cost. Deal Harm 1 and choose one of the above, OR deal Harm 2 but take Harm 1 yourself from the impact.
+ MISS: The force rebounds. Take Harm 2, your weapon or tool breaks, and you are stuck in place until someone helps or you spend your next turn struggling free.
+
+2) Tough as Nails (Recovery)
+When you take Harm that would drop you below Heart 1, you can immediately stand back up at Heart 1 instead of falling. You are bleeding, limping, and marked by the wound, but you keep moving. Use this once per scene when injury would otherwise remove you from action.
+
+3) Intimidating Presence (Social +CHA)
+When you use your size, reputation, or sheer presence to control a situation without violence, roll+CHA.
+ WIN: They do what you want immediately and without argument. You also learn one thing they are hiding or afraid of.
+ HIT: They comply but at a cost to you. Choose one: they demand something in return, they tell someone else about this encounter, or they do it resentfully and will look for revenge.
+ MISS: Your presence backfires. They mock you openly, call for backup, or turn on an ally of yours instead. You have made the situation worse.
+
+4) Juggernaut's Gift (Thematic +WIS)
+When you share your strength or courage with someone else in a moment of crisis, choose one: take Harm 1 yourself to reduce their current Harm by 2; give them permission to use this move once as if they had it themselves; or stand between them and danger so the next time they would take Harm before your next turn, you take it instead (up to Harm 3).
+
+5) Heavy Hitter (Combat +DEX)
+When you swing a massive or improvised weapon - something too heavy for most people to wield effectively - roll+DEX.
+ WIN: You deal Harm 2 and choose one: knock the target down, destroy their weapon or shield, or hit two targets with one swing.
+ HIT: You deal Harm 1 and choose one of the above, OR you deal Harm 2 but your weapon jams, bends, or becomes stuck in something.
+ MISS: The weight overcomes you. Take Harm 1 from the strain, drop or break your weapon, and hit nothing - or worse, an ally within reach.
+
+6) Iron Will (Risk +CON)
+When you are already hurt (at Heart 2 or below) and face mental or emotional pressure - fear, charm, confusion, rage-inducing taunts - roll+CON.
+ WIN: You shrug it off completely. The pressure affects no one near you either; your calm steadies them all.
+ HIT: You resist but the effort shows. You are marked by what they tried to do to you - shaken, angry, or fixated on something specific for the rest of the scene.
+ MISS: The pressure breaks through. Choose one: you act on impulse against your better judgement, you become confused about who is friend and foe until someone snaps you out of it, or you are overwhelmed by emotion and cannot take action this turn.
+

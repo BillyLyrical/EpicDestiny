@@ -1,0 +1,41 @@
+[II] Data Jack | Heart: 2
+Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+A master of the Matrix and urban underworld, you have built a reputation as both technical prodigy and information broker. Your network - part community resource, personal power base - makes you indispensable to shadowrunners everywhere while leaving you vulnerable to those who would cut off your connections or expose what you know. You see the world through data streams and digital traces, always jacked in even when physically present, trading secrets for leverage while guarding your own carefully curated mysteries.
+
+1) Always Jacked In (Risk +INT)
+When you dive into the Matrix to hack systems, manipulate code, or extract data, roll+INT. Your body sits vulnerable while your mind races through circuits.
+ WIN: Total breach - access, control, or data in hand without a trace left behind.
+ HIT: You get it but choose one: trip an alarm, leave digital breadcrumbs, or create unstable hack that could collapse later.
+ MISS: The system fights back - neural feedback gives you Harm 1 and kicks you out empty-handed.
+
+2) Info Broker (Social +CHA)
+When you trade secrets, call in favours through your network, or leverage what you know about people, roll+CHA. Everyone has something to hide; you hold the keys.
+ WIN: Your information gets you exactly what you want and someone now owes you a favour.
+ HIT: You gain advantage but choose one: owe a favour back, reveal too much about yourself, or attract attention from those who dislike your network.
+ MISS: Your info is stale, wrong, or exposed - you look foolish and lose credibility with your contacts.
+
+3) Electronic Warfare (Combat +DEX)
+When you hack enemy gear mid-fight to disable, disrupt, or turn tech against them, roll+DEX. While others swing blades, you rewrite their world.
+ WIN: Their equipment betrays them - disabled or working against them for the rest of combat.
+ HIT: Disruption works but choose one: temporary effect that fades quickly, draws enemy backup, or leaves your own gear momentarily vulnerable.
+ MISS: Your hack misfires and affects your own equipment - take Harm 1 from the backlash.
+
+4) Urban Oracle (Exploration +WIS)
+When you read the city's rhythms to predict danger, spot opportunity, or navigate its underbelly, roll+WIS. The streets speak if you know how to listen through all the noise.
+ WIN: You see it coming perfectly - avoid threat or exploit opening with precision.
+ HIT: Intuition warns you but choose one: narrow escape that still costs Harm 1, opportunity with hidden price, or your scrutiny draws suspicious eyes.
+ MISS: City deceives you - you misread signals and walk into what you tried to dodge.
+
+5) Digital Archaeologist (Exploration +INT)
+When you excavate buried data, follow digital trails, or reconstruct events from system logs and records, roll+INT. The past never disappears; it just gets archived.
+ WIN: You uncover the truth - gain a solid Clue about what really happened.
+ HIT: Find something significant but choose one: whoever hid this notices you found it, info comes with complicating context, or trail leads to unexpected dead end requiring new approach.
+ MISS: False trail or corrupted data - waste time and gain misleading impression of events.
+
+6) Phantom Signal (Stealth +DEX)
+When you erase your digital footprint, spoof identities, or make yourself disappear from surveillance networks, roll+DEX. Become static on their screens, a ghost in every database.
+ WIN: You vanish completely - no trace remains and you gain advantage from being untracked.
+ HIT: Mostly hidden but choose one: faint signal that determined trackers could follow, limited ability to communicate while cloaked, or your disappearance itself raises eyebrows.
+ MISS: Caught on camera or logged - exposed precisely when you needed to be invisible.
+

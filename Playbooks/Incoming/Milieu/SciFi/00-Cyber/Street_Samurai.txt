@@ -1,0 +1,38 @@
+[I] Street Samurai | Heart: 2
+Signature: Looks(Imposing) Background(Underworld) Drive(Survival) Weapon(Martial) Armour(Light) Mobility(Augmented) Kit(Combat)
+
+You are a blade in the urban jungle, your body augmented with chrome and circuitry to survive where ordinary humans fail. Your reputation precedes you through neon-lit alleys and corporate towers alike - some hear it and open doors, others hear it and reach for their weapons. You fight with precision and fury, tapping into your implants when the moment demands more than flesh can give. But every enhancement has a price, and your street cred draws eyes that wish to see you fall.
+
+1) Cybernetic Edge (PERMISSION)
+You have one cybernetic implant that defines how you operate. Choose: Arm Cannon (retractable weapon dealing Harm 2 at range), Cyber Eyes (see in darkness, spot details others miss), Cyber Legs (move faster, jump farther, never stumble), or Neural Interface (jack directly into devices and systems). This is your signature enhancement - the thing that makes you more than human.
+
+2) Street Cred (SOCIAL +CHA)
+When you leverage your reputation with underworld types - gangs, hackers, fixers, dealers - roll+CHA.
+ WIN: They do what you ask and spread word of your favour through their networks.
+ HIT: They comply, but a known rival hears about it or you owe them a specific favour they'll call in at an inconvenient time.
+ MISS: Your cred backfires publicly - they mock you to anyone listening, or a wanted enemy shows up drawn by the attention.
+
+3) Blade Mastery (COMBAT +DEX)
+When you strike with a blade against a living target, roll+DEX.
+ WIN: You hit where it matters most. Deal Harm 2 and create an opening - your choice of knocking them off balance, disarming them, or positioning yourself behind cover.
+ HIT: You deal Harm 1 but your blade catches on something or you overextend, leaving yourself exposed to a counterattack from another foe.
+ MISS: You miss entirely and take Harm 1 as they strike back or dodge into a better position.
+
+4) Cyber Rage (RISK +STR)
+When combat pushes you beyond what your body should endure, you can force your implants to overdrive. Roll+STR.
+ WIN: For one devastating moment you are unstoppable. Deal Harm 3 to one target and move through enemies as if they were not there.
+ HIT: Same effect, but then your systems overload - take Harm 2 from feedback and you're slowed, unable to act until the next round.
+ MISS: Your cybernetics seize up catastrophically. Take Harm 2 and drop whatever weapon or tool you're holding; it's ruined.
+
+5) Urban Predator (STEALTH +WIS)
+When you use your enhanced senses to track someone or hide within the city, roll+WIS.
+ WIN: You find exactly what or who you seek, unseen and untraced. If hiding, no one finds you unless they already know where you are.
+ HIT: You locate them but they sense your presence too - mutual awareness that could mean opportunity or danger.
+ MISS: You lose the trail completely, and something else in the city notices you searching - a predator of its own.
+
+6) Neural Link (CRAFTING +INT)
+When you jack into a device, computer system, or network to access data or gain control, roll+INT.
+ WIN: Full access. You get exactly what you came for and can exit cleanly without leaving traces.
+ HIT: You obtain the information or control you need, but leave a digital footprint that could be traced back to you later.
+ MISS: The system fights back - take Harm 1 from neural feedback and you're locked out, possibly triggering alarms.
+

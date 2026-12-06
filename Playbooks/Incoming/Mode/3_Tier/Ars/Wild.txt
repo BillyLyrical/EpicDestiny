@@ -1,0 +1,38 @@
+[II] Ars Wild | Heart: 2
+Caster: Level II: Arcane (Evocation, Transmutation)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(None) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+Magic did not choose you - you were born with a storm in your blood and a crack in your soul where the Weave leaks through. Spells do not obey you; they ride you. Every incantation is a gamble, every gesture a dare. You do not cast magic - you survive it, hoping the dam holds just long enough for the effect to matter before chaos reclaims everything.
+
+Cantrips: Make a candle flame turn blue and cold. Cause coins to briefly float before dropping. Make your voice echo as if from far away. Turn water in a cup into wine for one sip. Make flowers bloom or wither instantly. Create a small puff of smoke that smells like ozone.
+
+1) Channel the Storm (Magic +CHA)
+When you cast a spell through your wild magic, roll+CHA.
+ WIN: The spell works exactly as intended with no side effects.
+ HIT: It works but produces one bizarre side effect: flowers bloom out of season, everyone hears distant music, or your hair turns silver temporarily.
+ MISS: Wild surge - the spell transforms into something else entirely affecting all nearby creatures and objects in a chaotic way.
+
+2) Suppress the Surge (Risk +WIS)
+When you try to hold your magic in to avoid notice, roll+WIS.
+ WIN: Perfect suppression. No sparks, whispers, or signs of power escape you.
+ HIT: You suppress it but pressure builds. Your next spell this scene is amplified but costs you Harm 1.
+ MISS: Magic erupts uncontrollably - floating objects, spontaneous rain indoors, or your shadow dancing alone. Everyone nearby notices.
+
+3) Read the Weave (Exploration +INT)
+When you touch or study magical objects, ley lines, or artifacts, you sense their nature and any wild magic within them. You may spend 1 Clue to predict one side effect of a spell cast near it, turning that specific HIT outcome into a WIN.
+
+4) Ride the Surge (Combat +DEX)
+When a wild surge hits you or your allies unexpectedly during conflict, roll+DEX.
+ WIN: You channel it into something useful for everyone nearby.
+ HIT: It helps but also harms randomly - one ally and one enemy are affected equally by the chaotic energy.
+ MISS: The surge creates a permanent local anomaly: floating rock, reversed gravity patch, or door leading to yesterday.
+
+5) Bargain with Chaos (Magic +CHA)
+When you push your magic beyond its limits for a greater effect, roll+CHA.
+ WIN: Devastating precise effect with no cost to you.
+ HIT: It works but tears something inside you. Take Harm 2 or gain a permanent wild trait such as echoing voice or plants withering near you.
+ MISS: The spell consumes you. You vanish in raw magic and reappear somewhere else, changed, with no memory of the journey.
+
+6) Become the Storm (Narrative +INT)
+When you cast during a natural storm, eclipse, or celestial event, your magic merges with it. The spell is mythic in scale but for 1d6 hours you become part of the phenomenon - no one can approach without risk and you cannot leave until it ends naturally.
+

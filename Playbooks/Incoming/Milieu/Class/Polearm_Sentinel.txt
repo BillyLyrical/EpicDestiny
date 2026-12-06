@@ -1,0 +1,46 @@
+[II] Polearm Sentinel | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty, Protection) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+The Polearm Sentinel stands as an immovable bulwark on the field of battle, wielding a long reach weapon to control space and dictate terms. Part guardian, part executioner, they intercept threats before they reach their allies while delivering crushing blows that end fights decisively. Their tactical mind reads combat like a chessboard, exploiting openings and punishing mistakes with brutal efficiency. Where others see chaos, the Sentinel sees patterns to be exploited - and enemies to be put down permanently.
+
+Cantrips:
+- Read the flow of battle to spot openings before they happen
+- Call out enemy positions and weaknesses to nearby allies
+- Use terrain features to gain temporary cover or advantage
+- Intimidate a single enemy into hesitating for a moment
+- Quickly assess an opponent's fighting style after watching them strike once
+- Signal coordinated attacks to allies with hand gestures
+
+1) Reach of the Sentinel (Combat +STR)
+When you strike an enemy from beyond their reach with your polearm, roll+STR.
+ WIN: Deal Harm 2 and they cannot approach you this turn.
+ HIT: Deal Harm 1; choose - they stumble back or you overextend and leave yourself open to a counterattack.
+ MISS: Your swing misses and you're off-balance; the enemy closes in and deals Harm 1 to you.
+
+2) Sentinel's Guard (Risk +WIS)
+When an ally within your reach is attacked, roll+WIS to intercept.
+ WIN: The attack never reaches them; deal Harm 1 to the attacker instead.
+ HIT: You block the attack but take Harm 1 yourself; the attacker hesitates.
+ MISS: You're too slow; the ally takes the full attack and you're left exposed.
+
+3) Battlemaster's Gambit (Thematic +INT)
+When you execute a trained combat maneuver, roll+INT.
+ WIN: Choose two - deal Harm 1, push an enemy back, gain a clear path to another target, or force an enemy to drop their weapon.
+ HIT: Choose one of the above; the enemy learns from it and is harder to trick next time.
+ MISS: The maneuver fails spectacularly; choose - you fumble your weapon, expose yourself to Harm 1, or give an enemy a clear opening.
+
+4) Crushing Blow (Combat +DEX)
+When you time a devastating strike against a vulnerable target, roll+DEX.
+ WIN: Deal Harm 3 and the target is knocked prone.
+ HIT: Deal Harm 2; choose - they're dazed for a moment or your weapon sticks in them temporarily.
+ MISS: You miss entirely and strain yourself; take Harm 1 from the effort.
+
+5) Hold the Line (Permission)
+When you plant your feet and declare a position, no enemy can pass through that space without facing you first. Allies behind you gain cover. This lasts until you move or are forced back.
+
+6) Opportune Strike (Risk +CHA)
+When an enemy within reach moves away from you, roll+CHA to punish their retreat.
+ WIN: Deal Harm 2 and they must stop moving.
+ HIT: Deal Harm 1; choose - they stumble or you have to follow them to land the blow.
+ MISS: You swing at empty air; the enemy escapes your reach entirely this turn.
+

@@ -1,0 +1,50 @@
+[II] Basic Fantasy / Discworld Witch | Heart: 2
+Caster: Level II (Primal: Flora, Fauna; Arcane: Transmutation)
+Signature: Looks(Eccentric) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A witch who understands that magic is less about grand incantations and more about knowing what to say, when to say it, and which animal to borrow. She deals in practical sorcery with ironic costs, connected to a network of other witches who share sight and power across the land. Her strength lies not in force but in perception - seeing people as they truly are and nudging them toward their own better (or worse) decisions through careful words and well-timed spells that always carry a price.
+
+Cantrips:
+- Make a small object float briefly
+- cause a candle flame to turn blue
+- make your voice echo as if from far away
+- turn water into weak tea or vice versa
+- make a door lock or unlock itself
+- cause someone's hair to stand on end momentarily
+
+1) Headology (Social +WIS)
+When you use your knowledge of human nature to manipulate someone through words, wits, or carefully chosen silence, roll+WIS.
+ WIN: They do exactly what you want or believe what you tell them.
+ HIT: They comply, but choose one: they demand a favour in return, they spread word of the encounter, or they begin to suspect something is off.
+ MISS: They see through your manipulation and react with hostility; they may turn it back on you or expose you publicly.
+
+2) Borrowing (Exploration +WIS)
+When you project your mind into an animal to see through its eyes or guide its actions, roll+WIS.
+ WIN: You have full control of the animal's senses and movements as long as you wish.
+ HIT: You succeed, but choose one: the connection flickers weakly, the animal occasionally acts on instinct against your will, or you feel the animal's fears pressing into your own mind.
+ MISS: You lose yourself in the animal; for a time you think and act as it does, forgetting who you are.
+
+3) Witchcraft with a Cost (Magic +INT)
+When you cast a spell to achieve some practical effect beyond your cantrips, roll+INT.
+ WIN: The spell works exactly as intended.
+ HIT: The spell works, but choose one: it has an ironic side effect fitting the situation, it draws unwanted attention from those nearby, or someone close takes Harm 1 as the cost falls on them.
+ MISS: The spell backfires in a way that is both unfortunate and slightly humiliating; you or your target take Harm 2, and everyone nearby sees it happen.
+
+4) The Weird Sisters Network (Social +CHA)
+When you reach out to other witches through the network for aid, information, or shared power, roll+CHA.
+ WIN: They respond fully and do as you ask within reason.
+ HIT: They help, but choose one: they want something specific in return, their advice is cryptic and open to interpretation, or another witch takes notice of your activity with suspicion.
+ MISS: The network is silent, or a witch who dislikes you intercepts your call and mocks you before cutting the connection.
+
+5) A Hat Full of Sky (Risk +CON)
+When you use witch magic to fly or levitate yourself or others through the air, roll+CON.
+ WIN: You soar with ease, carrying one person or object as needed for as long as required.
+ HIT: You fly, but choose one: it is unstable and requires constant attention, you can only carry a small weight, or those below see you clearly and will remember.
+ MISS: You fall or crash; you and anyone with you take Harm 2, and your hat is ruined beyond repair.
+
+6) Esme's Eye (Exploration +INT)
+When you try to see the true nature of something - its essence, purpose, or hidden qualities - roll+INT.
+ WIN: You perceive it clearly and can act on this knowledge immediately.
+ HIT: You see the truth, but choose one: it is more than you wanted to know, seeing it draws attention from whatever it is, or the vision leaves you shaken (you take Harm 1).
+ MISS: You see something false or distorted; for a time you are deceived about its true nature and act accordingly.
+

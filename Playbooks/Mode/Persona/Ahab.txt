@@ -1,0 +1,41 @@
+[II] Mode / Ahab | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Revenge) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Combat)
+
+A captain driven by a singular, consuming obsession to destroy his quarry - whatever wronged him and stole something precious. He rallies crews to doomed causes with grand speeches about vengeance, sacrificing everything in the path of his pursuit. His monomania makes him both transcendent in resolve and tragically petty; he would strike the sun itself if it insulted him, yet his cosmic ambition masks a personal grudge. Those who follow him find inspiration and ruin intertwined.
+
+1) From Hell's Heart I Stab at Thee (COMBAT +DEX)
+When you channel your hatred into a devastating strike against your quarry, roll+DEX.
+ WIN: Your blow lands with terrible precision. Deal Harm 3; your enemy reels, unable to act until after you.
+ HIT: You wound them badly - deal Harm 2 - but they twist from the killing stroke. They gain a Clue about countering your style.
+ MISS: Hatred makes you reckless. You miss and expose yourself; your enemy deals Harm 2 to you and gains the upper hand.
+
+2) The Monomania Burns (THEMATIC +WIS)
+When you fixate on pursuing your quarry to the exclusion of all else, roll+WIS.
+ WIN: You gain a Clue about your quarry's location or habits that no one else could have found. Your pursuit becomes relentless.
+ HIT: You discover something useful - gain a Clue - but your obsession strains an ally's bond with you; they mark it as strained.
+ MISS: Fixation blinds you to obvious dangers. An enemy or hazard takes advantage, dealing Harm 1 to you or one of your allies.
+
+3) I'd Strike the Sun If It Insulted Me (SOCIAL +CHA)
+When you defy an overwhelming force or authority with grand words and deeds, roll+CHA.
+ WIN: Your defiance shakes them. They hesitate, yield ground, or reveal their true intentions; you gain a Clue about their weakness.
+ HIT: You stand firm and impress witnesses - they remember your courage. But the authority takes personal offence and will target you specifically.
+ MISS: Your grandstanding backfires. The authority crushes your defiance publicly; you suffer Harm 1 or lose something valuable to them.
+
+4) The Line! The Line! (RISK +CON)
+When you sacrifice something precious - an item, bond, or part of yourself - to gain advantage in your pursuit, roll+CON. Describe what you give up and its significance.
+ WIN: Your sacrifice yields powerful results. Gain a Clue about your quarry's vulnerability AND deal Harm 1 to them or their cause.
+ HIT: You gain the advantage sought - a Clue or opening - but the loss weighs on you. Mark yourself as Scarred by this sacrifice.
+ MISS: The sacrifice proves futile. You've lost something precious and gained nothing; worse, your quarry senses your desperation and presses harder.
+
+5) All That Most Maddens and Torments (THEMATIC +WIS)
+When you confront a reminder of what your quarry did to you - an object, place, or person connected to your loss - roll+WIS.
+ WIN: The memory fuels you with terrible clarity. You gain a Clue about how to finally destroy your quarry that eluded you before.
+ HIT: Your rage sharpens focus - you gain a Clue - but it also makes you reckless. You act on impulse, creating a complication for yourself or an ally.
+ MISS: The reminder overwhelms you. Paralyzed by grief or fury, you allow an enemy to deal Harm 1 to you or seize something important.
+
+6) Towards Thee I Roll, Thou All-Destroying But Unconquering Whale (NARRATIVE +CHA)
+When you face certain doom but refuse to yield, choosing instead to strike back at your fate itself, roll+CHA.
+ WIN: Your defiance becomes legend. Even in defeat, you wound your foe or achieve a pyrrhic victory that inspires others. Deal Harm 2 to your quarry and gain lasting renown.
+ HIT: You go down fighting with honour. Deal Harm 1 to your quarry and leave behind a story told for generations - but the doom still claims you or something precious.
+ MISS: Your defiance is crushed utterly. The doom takes everything, and your quarry emerges unscathed and triumphant.
+

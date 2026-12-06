@@ -1,0 +1,41 @@
+[I] Bootlegger | Heart: 2
+Signature: Looks(Ragged) Background(Rural) Drive(Survival) Weapon(Heavy) Armour(None) Mobility(Vehicle) Kit(Technical)
+
+A Depression-era hillbilly moonshiner who brews potent liquor, outruns the law in a modified car, and settles disputes with a sawed-off shotgun. You thrive on local grudges, old debts, and under-the-table deals, always one step ahead of the sheriff, the mob, and your own past.
+
+1) Moonshine Mastery (Crafting +INT)
+When you distill a fresh batch of hooch in your still, roll+INT.
+ WIN: The liquor is potent and smooth; anyone who tastes it owes you a favour or reveals a secret (Clue).
+ HIT: It's strong but harsh; the first drinker suffers Harm 1 but gains courage to act rashly.
+ MISS: The still backfires, dealing Harm 1 to you or destroying the batch and alerting nearby patrols.
+
+2) Fast and Furious (Risk +DEX)
+When you outrun a tax collector or mob enforcer in your modified Ford, roll+DEX.
+ WIN: You vanish into traffic or backroads; pursuers are left confused (they gain no Clue).
+ HIT: You escape, but your cargo spills or your car takes Harm 1 (mechanical damage).
+ MISS: Your engine blows or you spin out; take Harm 2 and the pursuers close in.
+
+3) Sawed-Off Authority (Combat +STR)
+When you assert your authority with your heavy sidearm, roll+STR.
+ WIN: The target drops or flees; no one else intervenes.
+ HIT: You hit your mark, but a bystander is wounded (Harm 1) or the mob/sheriff takes notice (they gain a Clue).
+ MISS: Your gun jams or you miss wildly; take Harm 1 from return fire and lose the element of surprise.
+
+4) Feuding Neighbors (Social +CHA)
+When you exploit a local grudge or old debt to your advantage, roll+CHA.
+ WIN: You turn two rivals against each other, creating an opening for you (gain a Clue or position).
+ HIT: You stir up trouble, but one of them suspects your hand in it (they gain a Clue about you).
+ MISS: The feud erupts into violence that traps you; take Harm 1 and lose any leverage.
+
+5) Ghosts of the Past (Thematic +WIS)
+When you encounter a former partner or betrayed friend from your early days, roll+WIS.
+ WIN: You control the narrative; they reveal what they know (Clue) and leave you alone.
+ HIT: They share their knowledge, but it's twisted to make you look bad (social complication).
+ MISS: Your past is exposed publicly; everyone present learns a damaging secret about you.
+
+6) Under the Table (Choice/Trade-off)
+When you need to grease palms or secure a deal with authority figures, choose one:
+- Pay off the local sheriff (they ignore your operation for a week, but demand a cut of profits).
+- Bribe a mob accountant (your books are clean, but they know your routes).
+- Slip money to a judge (a pending charge is dropped, but you owe them a favour).
+

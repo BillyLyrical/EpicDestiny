@@ -1,0 +1,50 @@
+[II] Knight | Heart: 4
+Caster: Level I: Divine (Blessing)
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Ridden) Kit(Combat)
+
+The Knight is a walking elegy - their glory a thin veneer over inevitable ruin. Every act of heroism feeds the tragedy, every wound a verse in their ballad. They stand resplendent in shining armour while within them scars fester and blight spreads. Chivalry wars against the monster growing inside, and they know the end approaches even as they swear oaths they cannot keep. Their legend will outlive their body, but what remains when the last virtue is spent?
+
+Cantrips:
+- Herald's Cry: Your battle shout carries unnaturally far, shaking leaves from trees.
+- Gilded Blood: Your wounds weep liquid gold for a moment before turning black.
+- Ghostly Steed: A spectral horse answers your whistle, but its eyes are hollow.
+- Oathmark: A touch brands a promise onto flesh - yours or another's.
+- Rust's Kiss: A weapon you bless strikes true but crumbles after one blow.
+- Last Light: Your blade glows in the presence of those who've broken vows.
+
+1) The Shining Facade (Performance +CHA)
+When you stand resplendent in armour and declare your noble purpose, roll+CHA.
+ WIN: Allies are inspired to follow your lead; foes hesitate as your radiance overwhelms them.
+ HIT: Your radiance flickers momentarily - one person glimpses the cracks beneath but says nothing.
+ MISS: The facade shatters briefly; someone sees clearly what writhes beneath and reacts accordingly.
+
+2) The Rot Within (Risk +CON)
+When you push past your wounds to fight on, roll+CON.
+ WIN: Ignore the damage for now; strike with renewed ferocity dealing Harm 2.
+ HIT: The pain fuels you but something inside stirs hungrily; deal Harm 1 and take Harm 1 yourself.
+ MISS: Your body rebels; take Harm 2 and your armour creaks with new fractures visible to all.
+
+3) Oath of the Hollow (Narrative +WIS)
+When you swear a vow you know you cannot keep, roll+WIS.
+ WIN: The lie rings true; divine favour manifests as a concrete advantage the GM must honour for this scene.
+ HIT: The vow binds you tightly; breaking it will exact a price the GM names now.
+ MISS: The oath twists into reality in a way you did not intend, creating an obligation worse than failure.
+
+4) The Black Lance (Combat +STR)
+When you channel your corruption into a single devastating strike, roll+STR.
+ WIN: Deal Harm 3 and the wound festers unnaturally, preventing natural healing.
+ HIT: Deal Harm 2 but the backlash taints you further; your armour gains a visible new flaw.
+ MISS: The corruption surges back; deal no harm to your foe but take Harm 1 as it spreads within you.
+
+5) The Weeping Visor (Social +INT)
+When you remove your helm to reveal your face to another, roll+INT.
+ WIN: The sight of your suffering disarms hostility or stirs deep compassion; they treat you with genuine care.
+ HIT: They see the truth but their reaction is mixed; one moment of connection followed by recoil or pity.
+ MISS: The truth of your decay spreads like a curse to them; they take Harm 1 and may flee or turn against you.
+
+6) The Final Virtue (Thematic)
+When you sacrifice yourself to uphold a dying ideal, choose one:
+- Your legend outlives your body; those who knew you gain inspiration that persists beyond this scene.
+- You do not die but what remains is scarcely recognisable; survive with Harm 1 but lose your shining facade permanently.
+- The ideal itself dies with you; everyone present understands the futility of such vows, gaining a Clue about deeper truths.
+

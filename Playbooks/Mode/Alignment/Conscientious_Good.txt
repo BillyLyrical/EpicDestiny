@@ -1,0 +1,38 @@
+[II] Conscientious Good | Heart: 3
+Signature: Looks(Imposing) Background(Clerical) Drive(Justice) Weapon(Light) Armour(Standard) Mobility(Foot) Kit(Influence)
+
+The Conscientious Good character is driven by an unshakeable moral compass that compels them to step forward whenever wrong is done. They see injustice not as a distant abstraction but as a personal affront demanding immediate action. Their empathy runs deep - they feel the suffering of others as their own and cannot rest until they have helped. Yet this earnest dedication carries its own burdens: their rigid principles sometimes clash with practical necessity, their optimism can blind them to harsh realities, and their willingness to sacrifice themselves often leaves those around them feeling inadequate or guilty. They inspire loyalty and admiration in equal measure, drawing allies who share their vision while making enemies of everyone who benefits from the status quo.
+
+1) Moral Compass (Exploration +WIS)
+When you seek guidance on a moral dilemma, roll+WIS.
+ WIN: You gain clear insight into the right course of action; take a Clue about what will truly resolve the situation.
+ HIT: You receive guidance, but it demands a sacrifice; choose one: give up something precious to you, or accept that someone innocent will suffer.
+ MISS: Your moral certainty blinds you; you pursue the wrong course with conviction and create a new problem for those you meant to help.
+
+2) Stand Against Injustice (Risk +CHA)
+When you publicly confront an act of cruelty or oppression, roll+CHA.
+ WIN: Your intervention halts the injustice; witnesses are moved to join your cause or at least stop supporting the oppressor.
+ HIT: You make an impact, but draw the ire of a powerful enemy who now marks you for retaliation.
+ MISS: Your confrontation backfires; the oppressed feel humiliated by your interference and turn against you as well as their oppressor.
+
+3) Take the Burden (Narrative +CON)
+When you take on a task or duty that others avoid, roll+CON.
+ WIN: You complete the task successfully and inspire others to follow your example; they gain confidence to tackle their own responsibilities.
+ HIT: You finish the work, but it takes a toll; suffer Harm 1 from exhaustion or neglect another important duty - name what slips through your fingers.
+ MISS: The burden overwhelms you; you collapse under the strain (Harm 2) and leave the task unfinished, disappointing everyone who depended on you.
+
+4) Voice for the Voiceless (Social +CHA)
+When you speak up for those who cannot speak for themselves before people in power, roll+CHA.
+ WIN: Your advocacy is heard and respected; the powerless gain a concrete advantage or right they lacked before.
+ HIT: Your words make an impact, but provoke resistance; someone in power now actively works to undermine your efforts.
+ MISS: You make a powerful enemy who retaliates not just against you but against those you represented; their situation worsens because of your intervention.
+
+5) Beacon of Hope (Performance +WIS)
+When you inspire others with unwavering optimism during dark times, roll+WIS.
+ WIN: Your hope is contagious; allies find the courage to face something they would normally flee or give up on.
+ HIT: Your words lift spirits, but your optimism reveals a vulnerability; an enemy learns what your group values most and can exploit it.
+ MISS: Your earnest cheerfulness strikes others as tone-deaf or naive; morale sags further because people feel their suffering is being dismissed.
+
+6) Unyielding Integrity (Thematic)
+When you refuse to compromise your principles, state them clearly. You cannot be bribed, coerced, or swayed from this position for the rest of the scene. However, anyone who witnesses this now knows exactly what will and won't change your mind; they gain a Clue about how to manipulate situations around you.
+

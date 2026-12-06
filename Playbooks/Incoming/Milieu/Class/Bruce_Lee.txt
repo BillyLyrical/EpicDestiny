@@ -1,0 +1,40 @@
+[I] Bruce Lee | Heart: 3
+Signature: Looks(Striking) Background(Outsider) Drive(Rebellion) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Combat)
+
+The martial artist as philosopher-warrior, expressing truth through economical motion and direct action. You believe in being like water - formless yet powerful, adapting to any container while retaining your essential nature. Your Jeet Kune Do principles reject rigid tradition in favour of what works: intercept the attack before it arrives, strike with precision rather than force, and end conflicts decisively. You teach through demonstration, showing others their own potential or weakness through physical example. The tension between disciplined training and spontaneous expression defines every movement you make.
+
+1) Enter the Dragon (COMBAT +DEX)
+When you face multiple opponents and use economy of motion to strike at their openings, roll+DEX.
+ WIN: You take them all down with grace and speed. Each takes Harm 2.
+ HIT: You defeat them but suffer in the process. Take Harm 1 or drop something important.
+ MISS: They overwhelm you. Take Harm 3 and one opponent gets a free attack.
+
+2) Be Water (RISK +WIS)
+When you must adapt mid-fight to an unexpected attack or changing environment, roll+WIS. On a 10+, pick two. On a 7-9, pick one.
+ - Flow with the change and gain better position
+ - Use their momentum against them (they take Harm 1)
+ - Find an opening they did not see (gain a Clue about their weakness)
+ - Protect yourself completely (no harm this round)
+On a 6-, you get stuck trying to adapt. Take Harm 2 and your opponent gains the initiative.
+
+3) Intercepting Fist (COMBAT)
+When an opponent commits fully to a strike, you may step inside their reach and strike first, before they can pull back or change direction. No roll needed if the fiction supports it - describe your movement as economical and direct. Deal Harm 2 to them; they take no damage from their own attack.
+
+4) Way of the Dragon (SOCIAL +CHA)
+When you teach someone through physical demonstration rather than words, roll+CHA.
+ WIN: They grasp the lesson instantly and can apply it immediately. Give them a Clue about their own potential or weakness.
+ HIT: They understand but misapply it slightly, or they owe you for the insight. Your choice which.
+ MISS: They are offended by your method or learn something unintended that troubles them.
+
+5) The Way (THEMATIC)
+When a fight drags on and neither side can finish it, you may choose to end it decisively. Choose one:
+ - Strike for the kill: Deal Harm 5 but if you miss (GM decides based on fiction), they deal Harm 3 to you.
+ - Break their will: They surrender or flee, but remember this humiliation and may seek revenge.
+ - Teach them in blood: They take Harm 4 and learn a lesson about underestimating you; give them a Clue.
+
+6) Nunchaku Display (PERFORMANCE +INT)
+When you use your nunchaku to intimidate or impress rather than attack, roll+INT.
+ WIN: You dazzle or frighten them into doing what you want. They yield without further resistance.
+ HIT: They are impressed but wary; they will remember this display and may prepare for next time.
+ MISS: You fumble the display - drop them or hit yourself (Harm 1). Their respect is gone.
+

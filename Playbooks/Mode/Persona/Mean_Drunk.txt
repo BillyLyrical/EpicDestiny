@@ -1,0 +1,35 @@
+[I] Mean Drunk | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Mean Drunk is a creature of liquid courage and self-sabotage, someone who drinks to face the world and pays for it in brawls, confessions, and blackouts. Their alcoholism is both armour and curse - it gives them nerve they otherwise lack while robbing them of control over their own actions. They wake to mysteries of their own making, leave trails of broken bottles and wounded feelings, yet somehow keep stumbling forward with a grim, darkly comic resilience that borders on the heroic.
+
+1) Liquid Courage (Risk +CON)
+When you down a drink to steel your nerves before doing something risky, roll+CON.
+ WIN: The alcohol steadies your hands and clears your head. You approach the risk with unshakable confidence - describe how you walk into it like you own the place.
+ HIT: The drink helps but costs you control. Choose one: you become belligerent and insult someone nearby; you stumble or slur, giving away your nervousness; the drink hits harder than expected and you'll need another soon to keep going.
+ MISS: The alcohol clouds your judgment completely. You act recklessly - charge in without thinking, say something foolish, or grab the wrong thing. Describe how your drunken boldness makes things worse.
+
+2) Barroom Brawler (Combat +STR)
+When you get into a fight while drunk, roll+STR.
+ WIN: You're a whirlwind of fists and fury. Deal Harm 3 to one opponent and they're reeling - describe how you overwhelm them with drunken power.
+ HIT: You hold your own but pay a price. Choose one: take Harm 1 from their return blows; break something valuable (a bottle, table, or someone's nose); the fight draws unwanted attention from authorities or enemies nearby.
+ MISS: You're too drunk to fight effectively. Take Harm 2 and describe how you get your ass kicked - maybe you swing at air, trip over your own feet, or grab the wrong target.
+
+3) Dutch Courage Confessions (Social +CHA)
+When you say something brutally honest while drunk, roll+CHA.
+ WIN: Your words hit hard and true. The target is shaken and reveals a secret or concedes a point - describe what truth cuts through to them. Gain a Clue about their weakness or motive.
+ HIT: Your honesty has an impact but costs you goodwill. Choose one: you offend or alienate someone important in the room; you reveal something personal you didn't mean to share; your words come out slurred and lose some of their bite, though they still land.
+ MISS: Your drunken rambling makes you look like a fool. You say something embarrassing or nonsensical that undermines your position - describe how others react with pity or mockery.
+
+4) Bottle to the Head (Crafting)
+When you grab whatever's at hand as a weapon in a tense moment, you can treat it as a proper weapon for one attack. Describe what mundane object becomes deadly in your hands - a bottle, chair leg, ashtray, or fire poker. This doesn't require a roll; the fiction of your drunken resourcefulness makes it work.
+
+5) Blackout Rampage (Narrative +WIS)
+When you wake up after heavy drinking with no memory of what happened, roll+WIS.
+ WIN: You somehow managed to pull off something impressive in your blackout state. Describe an advantage you've gained - a useful item, new ally, or problem solved while unconscious. Gain a Clue about how it happened.
+ HIT: You wake up to a mess but with some upside. Choose one: you've made a new enemy who wants revenge, but they're currently distracted; you've lost something important (wallet, weapon, dignity), but found something else in its place; you're in a dangerous situation, but someone's watching over you for reasons unknown.
+ MISS: You wake up in deep trouble. Describe the serious harm or damage you caused while blacked out - maybe someone's hurt, property's destroyed, or you've insulted a powerful person. Someone's definitely out for blood now.
+
+6) Hair of the Dog (Recovery)
+When you drink to recover from a hangover or injury, choose one: clear Harm 1 but become drunk again; take another drink later and clear an additional Harm 1 then; or nurse your wounds without drinking and gain no benefit until tomorrow. The alcohol numbs pain but at a cost - describe how the drink affects your state of mind as you recover.
+

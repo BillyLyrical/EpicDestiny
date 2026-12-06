@@ -1,0 +1,42 @@
+[II] Policeman | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty, Justice) Weapon(Light) Armour(Light) Mobility(Vehicle) Kit(Subterfuge, Combat)
+
+You wear the badge and carry the weight of order in a world that resists it. Every day you walk the line between justice and compromise, procedure and instinct. The book tells you how to do your job; the street teaches you what it costs. Your authority is real but fragile - one wrong move and respect evaporates. You keep going because someone has to, even as the personal toll mounts and the temptation to cut corners grows.
+
+1) By the Book (Thematic +WIS)
+When you follow established procedure or protocol to handle a situation, roll+WIS.
+ WIN: You do it right by professional standards; gain a Clue about what's really going on beneath the surface.
+ HIT: You follow the rules but miss something important - choose: overlook a crucial detail, take Harm 1 from stress, or attract unwanted attention from superiors.
+ MISS: The procedure fails you; the GM reveals how the book is wrong in this case and you must improvise under worse conditions.
+
+2) Detective Work (Exploration +INT)
+When you examine a crime scene, suspect's belongings, or evidence for clues, roll+INT.
+ WIN: Ask the GM three questions from the list below.
+ HIT: Ask one question.
+ MISS: Ask one question but the GM also asks you one about your own blind spots or assumptions.
+Questions: What happened here? What is being concealed? Who is involved? Where did they go? Why did they do this? How can I catch them?
+
+3) Badge of Authority (Social +CHA)
+When you flash your badge or invoke your rank to command attention, intimidate, or persuade, roll+CHA.
+ WIN: They comply with your request or tell you what you want to know.
+ HIT: They comply but demand something in return - a favour, information, or concession that costs you later.
+ MISS: Your authority is challenged; they react with hostility or contempt and gain leverage over you.
+
+4) Under Pressure (Combat +DEX)
+When you act decisively in a dangerous or chaotic situation where seconds count, roll+DEX.
+ WIN: You do what you set out to do and get clear of immediate danger.
+ HIT: You succeed but at a cost - choose: take Harm 1, lose something valuable on your person, or draw the attention of someone who will make trouble later.
+ MISS: The pressure breaks your focus; you fumble and the situation escalates against you.
+
+5) Burnout (Risk +CON)
+When you face horror, madness, or the accumulated weight of what you've seen on the job, roll+CON.
+ WIN: You keep your cool and function normally despite it all.
+ HIT: You flinch or hesitate; the GM offers you a worse outcome, hard bargain, or ugly choice to press on.
+ MISS: The weight crushes you momentarily - you freeze, break down, or react in a way that embarrasses or endangers you.
+
+6) Dirty Cop (Risk +WIS)
+When you bend or break the law for your own benefit or agenda, roll+WIS.
+ WIN: You get away with it and gain something useful or valuable.
+ HIT: You succeed but leave a trail - choose: owe someone a favour, make an enemy who knows, or leave a clue that could expose you.
+ MISS: You're caught or exposed; the GM tells you how your corruption comes to light.
+

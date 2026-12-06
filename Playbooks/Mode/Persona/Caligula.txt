@@ -1,0 +1,44 @@
+[III] Caligula | Heart: 3
+Signature: Looks(Imposing, Eccentric) Background(Elite) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Ridden) Kit(Influence)
+
+The Emperor is not merely a ruler but a living spectacle, a god who has descended to rule through whim, cruelty, and boundless theatrical excess. His authority rests on the gap between his divine self-image and the petty, absurd reality of his reign - a gap that terrifies his subjects even as it invites their laughter. Every decree is performance; every punishment, art. He creates enemies by the dozen but commands loyalty through sheer unpredictability, knowing that no one can plot against a man whose next act may be mercy or madness.
+
+1) Divine Decree (Social +CHA)
+When you declare yourself a god and demand worship from those present, roll+CHA.
+ WIN: They kneel and obey your command without question. You gain a Clue about their deepest fear.
+ HIT: They obey outwardly but one among them plots against you in secret. Name the traitor or learn it later.
+ MISS: Someone laughs openly at your claim. That person gains leverage over you - they may defy one of your future commands without penalty.
+
+2) Golden Excess (Performance +CHA)
+When you spend absurd wealth on a lavish spectacle to dazzle, distract, or bankrupt your enemies, roll+CHA and pick up to two:
+- Your audience is spellbound; they forget their grievances for now.
+- You learn what truly matters to those watching.
+- A rival's plans are disrupted by the sheer noise of your display.
+- You create a lasting monument that outlives current politics.
+- Someone in the crowd sees through it all and despises you for it.
+
+3) Tyrant's Whim (Risk +INT)
+When you issue a cruel or arbitrary command to assert dominance, roll+INT. On any result, your command is carried out - but so is its consequence upon yourself.
+ WIN: The target suffers exactly as intended; the blowback on you is minor and manageable.
+ HIT: The target suffers greatly, but you also take Harm 1 or lose a valuable possession to the same fate.
+ MISS: Your whim rebounds catastrophically. You take Harm 2 and your authority is publicly questioned by at least one powerful figure.
+
+4) Theatrical Cruelty (Social +WIS)
+When you turn a punishment or execution into a grand public spectacle, choose one:
+- Terrify all witnesses into submission; they will not rebel for a time.
+- Send a specific message to a particular enemy about what awaits them.
+- Reveal the victim's crimes or secrets to everyone present.
+Cost: The spectacle creates at least one new enemy who resents your cruelty, even if they fear you.
+
+5) Mad Genius Scheme (Narrative +DEX)
+When you have spent time planning a bizarre, seemingly insane scheme and put it into motion, roll+DEX.
+ WIN: Your scheme works exactly as intended, baffling everyone involved. Gain two Clues about your enemies' reactions.
+ HIT: The scheme succeeds but in an unexpected way that creates a new problem you must now solve.
+ MISS: The scheme collapses publicly. You take Harm 1 from the embarrassment and one of your advisors openly questions your sanity.
+
+6) Horse Consul (Thematic +CON)
+When you appoint someone or something utterly absurd to a position of power, roll+CON.
+ WIN: The appointment is accepted as legitimate. The absurd appointee gains real authority and you learn what they discover in that role.
+ HIT: Most accept it grudgingly, but one faction openly protests and takes concrete action against your decision.
+ MISS: The appointment triggers open revolt or civil war among those who cannot bear the insult to tradition.
+

@@ -1,0 +1,44 @@
+[III] The Liche | Heart: 4
+Caster: Level III: Eldritch (Necromancy, Curse)
+Signature: Looks(Imposing) Background(Academic) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+Once a scholar who feared the dark, now a sovereign of undeath whose soul is bound to fractured relics and whispered names. You command legions of the dead yet still fumble with sigils; you eclipse the sun but cannot stop your own jaw from unhinging in conversation. Every spell is a dirge, every breath stolen, every victory tasting of ash and forgotten names. The living pity you even as they flee.
+
+Cantrips: Chill Touch (Harm 1 by touch), Speak with Dead (one question to corpse), Skeleton Key (bone opens any lock once), Withering Word (rot plants/wood), Phantasmal Light (cold candle-light, one hour), Bone Mending (heal Harm 1 injury)
+
+1) Conceal the Rot (Social +CHA)
+When you disguise your decaying form to pass among the living, roll+CHA.
+ WIN: You appear entirely alive and well. Charm someone into helping you or gain access anywhere a healthy person could go.
+ HIT: You pass but one detail betrays you. Choose: voice cracks like dry bone, eyes too still, or breath smells of crypts. Someone notices.
+ MISS: Your disguise fails grotesquely. A hand falls off or your jaw unhinges. Those nearby scream and flee; gain Notoriety here.
+
+2) Borrow the Breath (Magic +CON)
+When you steal vitality from a living creature by touch to heal yourself, roll+CON.
+ WIN: You regain Heart 1 worth of wounds. The victim coughs and pales but suffers no lasting harm.
+ HIT: You regain Heart 1 worth of wounds. The victim gains -1 STR until they rest or are magically healed.
+ MISS: You drain too much. The victim drops dead. Their soul lingers nearby, hating you; it may haunt your dreams or whisper to others about you.
+
+3) Whisper to the Dust (Exploration +WIS)
+When you commune with a corpse or skeletal remains for information, roll+WIS.
+ WIN: You learn one true thing about their death or final thoughts. The dead remember clearly.
+ HIT: You learn something true but the corpse's jaw unhinges and it speaks in your voice. Someone nearby hears it.
+ MISS: The corpse lies, and its lie burrows into your dreams. Take Harm 1; the GM chooses a false memory you now believe as fact.
+
+4) Patchwork Servant (Crafting +INT)
+When you assemble a corpse from mismatched parts and animate it, roll+INT.
+ WIN: It obeys perfectly. Grotesque but functional, it has Heart 1 and can carry things or fight.
+ HIT: It obeys mostly. Roll d6: on 1-3 it has a compulsion (collects teeth, sings dirges); on 4-6 it remembers one piece of its past life and may act on it.
+ MISS: It rises but not for you. It attacks the nearest living being with unnatural strength; it has Heart 2.
+
+5) The Name Unspoken (Magic +INT)
+When you utter the true name of a being, living or dead, roll+INT.
+ WIN: They must answer one question truthfully or suffer Harm 2 psychic damage. Your choice.
+ HIT: They answer but twist the truth, or they suffer Harm 1 and gain -1 on their next roll against you.
+ MISS: You mispronounce the name. The cosmos notices. Take Harm 1; a greater entity now knows your true name.
+
+6) Bone to Bone (Risk +CON)
+When you shatter your own skeleton to reassemble in a new form, roll+CON.
+ WIN: Transform for the scene. Gain claws, rib-spikes, or other bone weapons at no cost.
+ HIT: Transform, but it hurts. Take Harm 1. You cannot revert until you rest.
+ MISS: Your bones rebel. You collapse, taking Harm 2 and becoming Helpless as they grind back into place.
+

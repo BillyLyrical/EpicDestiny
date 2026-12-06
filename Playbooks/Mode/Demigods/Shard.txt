@@ -1,0 +1,47 @@
+[II] Shatterborn | Heart: 2
+Caster: Level II: Divine (Holy, Restoration)
+Signature: Looks(Striking) Background(Outsider) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+You are a shard of a fallen god, sharp-edged and brittle. Your body cracks with luminous fissures when you exert yourself, and each use of your divine remnant risks further breaking. You walk the knife's edge between ruin and rebirth - will you become a vessel for new divinity, or merely the last echo of something greater? Power comes through fracture; every triumph costs you a piece of what remains.
+
+Cantrips:
+- Glinting Step: Your footprints shimmer like crushed crystal briefly
+- Silvered Fracture: A crack in your skin glows when lies are spoken near you
+- Echoing Break: When you snap your fingers, the sound lingers seconds too long
+- Splinter-Tongue: Your voice sometimes comes from reflective surfaces nearby
+- Pale Mirror: Still water shows your reflection as you were before the breaking
+- Godsblood: Your wounds weep liquid starlight or molten gold
+
+1) Godshatter Strike (Combat +STR)
+When you channel divine wrath through your fractured form in combat, roll+STR.
+ WIN: Deal Harm 3; the target's armour splits like glass and steps down one level.
+ HIT: Deal Harm 2, but choose one: your wounds glitter with starlight (heal Harm 1 over time) or the impact echoes, dealing Harm 1 to all nearby foes.
+ MISS: You shatter yourself; deal Harm 1 to target but take Harm 2 as shards fly from your body.
+
+2) Porcelain Prophet (Magic +WIS)
+When you lean into your fractures to glimpse the divine and ask about fate or forgotten truths, roll+WIS.
+ WIN: See through your god's remaining eyes; learn one true thing about the situation, a person's hidden motive, or what lies ahead.
+ HIT: Learn the truth, but take Harm 1 as cracks spread across your skin from the vision.
+ MISS: You see too much; glimpse divine reality that overwhelms you. Take Harm 2 and forget one thing you knew for certain.
+
+3) Reflection's Wrath (Combat +DEX)
+When an attack strikes you and you turn it back through your mirrored form, roll+DEX.
+ WIN: The attack rebounds with refined force; deal the attacker Harm 2.
+ HIT: Deal the attacker Harm 1, but take Harm 1 as your body absorbs some reflected violence.
+ MISS: Your reflection fractures; you fail to turn it back and take the full attack's harm plus Harm 1 from internal cracks.
+
+4) Shardwalk (Risk +CON)
+When you step through a reflection or broken thing to emerge elsewhere, roll+CON.
+ WIN: You arrive at your destination, leaving behind only dust.
+ HIT: You arrive, but leave a piece of yourself - describe what fragment remains and take Harm 1 as your form thins.
+ MISS: Something in the cracks notices you; arrive damaged (Harm 2) with something following partway after you.
+
+5) Last Words of the Divine (Social +CHA)
+When you speak with the voice of your dead god to deliver a final truth or command, roll+CHA.
+ WIN: Everyone present must heed your words; one person gains a Clue about their deepest fear or desire.
+ HIT: They heed your words, but this truth cannot be spoken again - choose what aspect fades from memory forever.
+ MISS: The voice speaks something unintended; reveal a truth you didn't mean to share that complicates matters for everyone.
+
+6) Kintsugi Soul (Thematic)
+When you embrace your fractures as strength and choose to resist death at a cost, trade a piece of your divinity to survive what would otherwise kill you. Describe the missing shard and how it is replaced - with gold, void, or something else entirely. This becomes both armour (resist Harm 1 from all sources) and wound (choose one permanent limitation: lose a sense, forget a name, or speak only in echoes).
+

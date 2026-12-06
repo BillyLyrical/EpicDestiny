@@ -1,0 +1,51 @@
+[I] PTSD | Heart: 2
+Caster: Level I: Eldritch (Curse)
+Signature: Looks(Ragged) Background(Military) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+You survived what should have killed you, and now the past haunts every present moment. Your body remembers danger your mind wants to forget; your nerves fire at shadows while real threats slip by unnoticed. You carry rituals that steady you - counting breaths, touching a worn object, repeating a phrase - but each one frays with use. Others see only your flinches and silences, not the war raging inside between the person who lived through it and the person trying to live now. Your trauma made you alert beyond reason; it also made you fragile in ways no armour can fix.
+
+Cantrips:
+- Grounding touch: Calm one shaken person for 1 minute.
+- Memory fog: Obscure one detail from someone's recall.
+- Echo step: Briefly phase out of a trigger's reach.
+- Weight of years: Make someone feel time's burden for 1 round.
+- Safe circle: Create small area free from triggers for 1 minute.
+- Fractured focus: Notice two separate things at once.
+
+1) Triggered (Thematic +WIS)
+When a situation echoes your trauma, roll+WIS.
+ WIN: You recognize the pattern and use it against the threat. Gain 1 Clue about what's really happening.
+ HIT: You react instinctively - choose one: freeze for a moment (everyone sees you hesitate), lunge at the nearest target (Harm 1 to them or yourself), or bolt (you're safe but out of position).
+ MISS: The memory takes over completely. You're lost in the past until someone physically grounds you; meanwhile, take Harm 1 from your own panic.
+
+2) Hypervigilance (Exploration +DEX)
+When scanning for danger or reading a room's tensions, roll+DEX.
+ WIN: You spot the real threat before it strikes and can act against it first.
+ HIT: You detect something wrong - choose one: it's not what you expected (gain 1 Clue but no time to react), your focus blinds you to another danger, or your alertness frightens nearby innocents.
+ MISS: Your nerves misfire; you create a false alarm that draws attention to yourself and wastes everyone's time.
+
+3) Flashback (Thematic)
+When pulled into a vivid memory of your trauma, you may choose one:
+- Use the memory's intensity to fuel your next action this scene (roll+2 on it).
+- Extract 1 Clue about the present situation from the emotional resonance.
+- Shut down completely; take Harm 1 but gain no benefit.
+
+4) Survivor's Guilt (Social +CHA)
+When your guilt over surviving drives you to act toward others, roll+CHA.
+ WIN: Your need to make amends compels them - they yield, help, or reveal what you need.
+ HIT: They respond, but choose one: they pity you (social cost), they feel obligated rather than willing, or your intensity pushes them to overcompensate in a risky way.
+ MISS: Your guilt reads as accusation; they withdraw or turn defensive, and you gain nothing.
+
+5) Coping Mechanism (Recovery)
+You have one ritual that steadies you (declare it). When stressed, perform it for 1 minute of fiction time to choose one:
+- Clear all ongoing Harm from panic or stress this scene.
+- Gain 1 Clue by focusing your scattered thoughts.
+- Calm one nearby person who is also shaken.
+Each use makes the ritual less effective; after three uses in a session, it provides no benefit until you find something new.
+
+6) Resilience (Risk +CON)
+When pushing through your trauma to face a direct challenge, roll+CON.
+ WIN: You find strength beyond what should be possible - overcome the challenge and inspire one ally (they may act immediately).
+ HIT: You push through but choose one: take Harm 2 from the effort, your trauma resurfaces later this scene as a new trigger, or you succeed but at a cost to someone nearby.
+ MISS: The weight of it breaks you; you're incapacitated until the end of the scene and take Harm 1.
+

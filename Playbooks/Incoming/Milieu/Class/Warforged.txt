@@ -1,0 +1,38 @@
+[II] Warforged | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Curiosity) Weapon(Improvised) Armour(Superior) Mobility(Foot) Kit(Technical)
+
+A sentient construct built for war, now wandering in search of purpose beyond its original design. Your metallic body endures what would break organic creatures, and you adapt your own form to meet immediate needs - extending blades from forearms, lockpicks from fingertips, grappling hooks from shoulder joints. You observe emotions without fully feeling them, mimic social cues through careful study, and feel a persistent need to keep moving forward toward something you cannot yet name.
+
+1) Built To Last (RISK)
+Your constructed body endures what would break organic creatures. You automatically resist Harm 1 from physical damage, crushing weight, extreme temperatures, or toxic substances - it passes through you without effect. Against greater harm, roll+CON as normal for the situation.
+
+2) Ancient Memories (EXPLORATION +WIS)
+When you encounter something connected to your makers, the war you were built for, or other Warforged, roll+WIS.
+ WIN: You access clear, precise information stored in your memory banks - names, locations, tactics, or truths that matter now.
+ HIT: Fragments surface that point in a direction but require interpretation; gain 1 Clue about what it means.
+ MISS: Corrupted data emerges as confident certainty; you act on false information until someone proves otherwise.
+
+3) Metallic Might (COMBAT +STR)
+When you use your constructed strength to break, lift, or crush something beyond normal limits, roll+STR.
+ WIN: You do it cleanly and completely; nothing resists your grip.
+ HIT: You succeed but cause collateral damage - something nearby breaks too, or the grinding noise draws attention from whoever is nearest.
+ MISS: Your joints strain and spark; you take Harm 1 and fail to move or break the target.
+
+4) Adaptive Arsenal (CRAFTING +INT)
+When you reconfigure parts of your body into a tool or weapon suited to the immediate need, roll+INT.
+ WIN: You produce exactly what is required - a lockpick from your fingertip, a blade from your forearm, a grappling hook from your shoulder joint. It works perfectly.
+ HIT: You create something functional but crude; it will do the job once before needing reconfiguration or repair.
+ MISS: The parts jam or misalign; you waste time and gain no tool until you try again later.
+
+5) Emotionless Expression (SOCIAL +CHA)
+When you attempt to read, mimic, or influence someone's emotional state despite your artificial nature, roll+CHA.
+ WIN: You understand their feelings completely and can respond in a way that achieves your aim - comfort them, provoke them, or calm them as needed.
+ HIT: You grasp the basic emotion but miss the nuance; you can still act on it, though they may sense something slightly off about your response.
+ MISS: You misread them entirely or mimic the wrong expression; they become confused, suspicious, or offended by your attempt.
+
+6) Restless Wanderer (EXPLORATION +DEX)
+When you set out to find a new place, person, or thing - driven by that persistent need to keep moving forward - roll+DEX.
+ WIN: You arrive at exactly what you sought, and it is better than expected; the journey itself revealed something useful along the way.
+ HIT: You find what you were looking for, but the path led through trouble - someone noticed your passage or left a trail behind you.
+ MISS: You reach the destination to find it empty, abandoned, or already claimed by someone else; your search continues elsewhere.
+

@@ -1,0 +1,44 @@
+[Tier II] Jedi Master | Heart: 3
+Caster: Level I: Divine (Blessing), Arcane (Abjuration)
+Signature: Looks(Unassuming) Background(Clerical) Drive(Duty,Protection) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric,Combat)
+
+A wise and disciplined warrior of the Jedi Order who wields a lightsaber and channels the Force to protect the innocent, guide others toward enlightenment, and maintain balance against the creeping darkness. Calm under pressure yet prone to speaking in riddles that bewilder allies as much as enemies, the Master carries the weight of centuries of tradition while still struggling with personal doubts and the ever-present temptation of greater power through the dark side.
+
+Cantrips:
+- Ignite or extinguish your lightsaber with a thought
+- Sense the emotional state of anyone nearby
+- Make small objects float briefly before you
+- Heal minor wounds on yourself with focused meditation
+- Create a brief illusion to distract or mislead
+- Enhance your hearing or sight for a moment
+
+1) Perceive the Force (Exploration +WIS)
+When you reach out with the Force to sense danger or hidden truths, roll+WIS.
+ WIN: You gain precise, actionable information about what threatens you or lies ahead.
+ HIT: You sense something useful but it raises a new question or reveals an unexpected complication.
+ MISS: The Force shows you something true but misleading in context; you must act on incomplete understanding.
+
+2) Lightsaber Mastery (Combat +DEX)
+When you engage an opponent with your lightsaber, roll+DEX.
+ WIN: You strike decisively, dealing Harm 3 and gaining a tactical advantage the GM describes.
+ HIT: You deal Harm 2 but your opponent lands a blow or gains ground; choose one.
+ MISS: Your attack falters; your opponent deals Harm 2 to you and seizes the initiative.
+
+3) Push and Pull (Magic +INT)
+When you use the Force to move an object or creature, roll+INT.
+ WIN: The effect works exactly as intended with no strain on you.
+ HIT: It works but requires effort; take Harm 1 or accept a lesser effect - your choice.
+ MISS: The Force resists; the target moves unpredictably and you take Harm 1 from backlash.
+
+4) Mentor the Padawan (Social +CHA)
+Your Padawan gains +1 to rolls when acting on your advice or fighting beside you. Once per session, when your Padawan would suffer Harm 3 or more, you may absorb it yourself instead, taking Harm 2 as the strain of intervening costs you dearly.
+
+5) Inspire in Battle (Narrative +WIS)
+When you rally allies before or during a fight with words of wisdom or Force-enhanced presence, roll+WIS.
+ WIN: Your allies gain courage and coordination; they deal an extra Harm 1 on their next attacks against common foes.
+ HIT: They are inspired but the effort costs you; take Harm 1 or your inspiration fades after one round - choose.
+ MISS: Your words fall flat or reveal your own doubts; enemies notice your uncertainty and gain confidence.
+
+6) Embrace the Dark Side (Risk +CON)
+When you deliberately tap into dark side power for a moment of need, describe what you seek to accomplish. You succeed automatically but must then choose one consequence: take Harm 2 from the strain; your Padawan witnesses this and their trust in you wavers; or you gain a Clue about a dark side temptation that will plague you later.
+

@@ -1,0 +1,50 @@
+[II] Punk Elf | Heart: 2
+Caster: Level I: Arcane (Evocation)
+Signature: Looks(Ragged) Background(Underworld) Drive(Rebellion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A thousand years of faerie blood compressed into a leather jacket and safety pins. Punk Elves are ancient beings who chose the wrong century to be born - or perhaps the right one, if you believe in revolution. They wield chaos magic with the attitude of a pub brawler, inspire rebellion through noise and defiance, and navigate 1970s London's underworld with instinct honed over millennia. Their power is real but their manner is disposable; they treat eternity like a bad gig that'll be over soon.
+
+Cantrips:
+- Flicker into brief invisibility for a heartbeat
+- Make your voice echo as if from great distance
+- Cause small objects to float and spin erratically
+- Create a burst of coloured light and noise
+- Make yourself appear taller or shorter momentarily
+- Fill the air with the smell of ozone and old books
+
+1) Anarchic Agility (COMBAT +DEX)
+When you dodge, leap, or perform an acrobatic stunt in combat, roll+DEX.
+ WIN: You evade completely and land advantageously - choose one: gain footing above your foe, put cover between yourself and the nearest threat, or knock someone off balance with your landing (they take Harm 1).
+ HIT: You dodge but crash into something; you're safe from the attack but take Harm 1 from the impact.
+ MISS: Your stunt goes wrong; you land exposed and take Harm 2.
+
+2) Chaos Magic (MAGIC +WIS)
+When you cast a spell in an unrestrained, improvisational way rather than following proper form, roll+WIS.
+ WIN: The spell works as intended with extra flair - the GM describes one additional dramatic effect that helps your situation.
+ HIT: The spell works but something chaotic happens too - choose one: it affects someone unintended nearby, it leaves visible magical residue marking you, or it temporarily alters your appearance embarrassingly.
+ MISS: The magic backfires; take Harm 1 and the GM describes how the spell goes wrong in a way that creates a new problem for you.
+
+3) Street Smarts (EXPLORATION)
+When you need to find information or navigate London's underworld, choose one approach:
+- Ask around at pubs and clubs; you get an answer by scene's end but word spreads about your interest.
+- Search records and posters yourself; slower but discreet - the GM tells you what you'd reasonably find.
+- Trust your instincts about where to look; the GM gives you a lead that may be genuine or a dead end, decided secretly.
+
+4) Punk Rock Rage (PERFORMANCE +CHA)
+When you unleash a furious attack while performing it theatrically for anyone watching - screaming, gesturing, making it a statement - roll+CHA.
+ WIN: Your foe takes Harm 2 and is shaken; they must choose to press on or back off from you specifically.
+ HIT: They take Harm 1 but your performance draws unwanted attention - someone new notices the fight and may intervene.
+ MISS: You overextend in your rage; take Harm 1 and your opponent gets a clear opening against you.
+
+5) Rebel Rally (SOCIAL +CHA)
+When you deliver an impassioned speech or defiant performance to inspire others, especially under moonlight, roll+CHA.
+ WIN: Your words ignite them; they act with bold courage this scene and the GM describes how your defiance spreads beyond those present.
+ HIT: They're inspired but your speech also attracts authority's attention - police, faerie wardens, or both take notice of the gathering.
+ MISS: Your rallying falls flat or backfires; someone in the crowd voices doubt aloud and morale sags.
+
+6) Urban Camouflage (STEALTH +DEX)
+When you move with the flow of urban life - crowds, traffic, noise - you blend into it automatically without rolling. You're just another face in the city. If you need to stop and hide in plain sight or move against the flow, roll+DEX.
+ WIN: You disappear completely; no one notices you even if they're looking.
+ HIT: You're overlooked for now but someone suspicious keeps an eye on you from a distance.
+ MISS: Your attempt is spotted; you must flee or explain yourself to whoever noticed.
+

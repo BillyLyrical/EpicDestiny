@@ -1,0 +1,44 @@
+[II] The False Witness | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge, Influence)
+
+A villain who wins by turning order against itself - forging evidence, corrupting officials, and framing innocents until the justice system does their work for them. They thrive on lies so elaborate they become reality to everyone who believes them, yet live in constant dread that one detail will unravel everything. Their schemes are grand but brittle; every victory rests on someone else's credulity.
+
+Cantrips (learn one per level):
+- Fabricate a convincing forged document or signature in seconds
+- Create a perfect alibi with fake witnesses or doctored records
+- Plant physical evidence such as fingerprints or fibres on any object
+- Spread a damaging rumour that takes hold within hours
+- Exploit legal technicalities to dismiss charges or void contracts
+- Adjust your appearance slightly to pass as someone else temporarily
+
+1) I Have Proof! (Social +CHA)
+When you present forged evidence to implicate someone, roll+CHA.
+ WIN: The authorities believe and act immediately against your target.
+ HIT: They are convinced but demand one more piece of corroboration - provide a lead or risk suspicion falling on you.
+ MISS: Someone notices a flaw; they begin investigating the evidence's origin and it leads back toward you.
+
+2) It Wasn't Me (Risk +INT)
+When you frame someone else for your crime, roll+INT. On a 10+ choose two; on 7-9 choose one:
+- The evidence is airtight and convinces everyone immediately
+- Your patsy takes the fall without suspecting you
+- You leave no trace connecting yourself to the scheme
+On a 6-, your scheme backfires: the truth emerges and both of you are wanted.
+
+3) The Law Is My Weapon (Permission)
+Once per scene, when authorities move against you, declare this and they halt - case dismissed, warrant voided, or judge rules in your favour through loophole or corruption. However, one person now watches you closely: a detective, rival lawyer, or official who suspects foul play and will remember.
+
+4) Trust Me (Social +WIS)
+When you manipulate someone into doing your dirty work through lies and promises, roll+WIS.
+ WIN: They believe completely and act as directed without question.
+ HIT: They will do it but want something in return - leverage, money, or a promise you may not keep.
+ MISS: They see through you; now they are angry and know your game, potentially exposing you to others.
+
+5) Blackmail Dossier (Choice)
+You maintain files of secrets on powerful figures. When you need an advantage, choose one secret from your dossier and spend it: the target does what you want or looks the other way. That secret is now used - cross it off permanently. If you have no remaining secrets, fabricate one (roll+CHA; on 6- they discover it is fake).
+
+6) Just As Planned (Risk +DEX)
+When your scheme is exposed or fails and authorities close in, roll+DEX to spring your contingency plan.
+ WIN: You escape cleanly with a new identity, location, or cover story already prepared.
+ HIT: You escape but must abandon something valuable - assets, allies, or your current operation.
+ MISS: Your contingency fails; you are caught but manage to implicate one other person before arrest.
+

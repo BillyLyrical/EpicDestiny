@@ -1,0 +1,38 @@
+[II] Hafling Boar Rider | Heart: 3
+Signature: Looks(Unassuming) Background(Rural) Drive(Protection) Weapon(Light) Armour(Light) Mobility(Ridden) Kit(Survival)
+
+The Hafling Boar Rider is a small folk who proves that size matters less than heart and tusks. Mounted on a battle-bred boar, these riders charge into combat with reckless courage, weaving through enemy ranks with nimble grace. Their bond with their mount runs deep - they share meals, dangers, and triumphs as one entity split between two bodies. Stubborn as mules and ferocious when roused, Hafling Boar Riders turn the battlefield into a chaotic dance of hooves, tusks, and steel. They feast after every fight, believing that a well-fed boar is a happy boar, and a happy boar charges harder.
+
+1) Charge of the Boar Riders (COMBAT +CON)
+When you charge into combat atop your boar, roll+CON.
+ WIN: You deal Harm 2 to a target and knock them prone or drive them back. Your boar savages another foe for Harm 1.
+ HIT: Choose one - your attack deals Harm 2 but the boar takes Harm 1, or the boar's charge scatters foes (they must flee or face Harm 1) but you're left momentarily exposed.
+ MISS: The boar charges past its target; a nearby foe strikes you for Harm 2 as you pass.
+
+2) Small Target, Big Trouble (RISK +DEX)
+When you barrel through enemy ranks on your boar, roll+DEX.
+ WIN: You weave safely through; foes who try to strike you stumble and miss.
+ HIT: Choose one - you get through but the boar tramples something valuable nearby, or enemies manage a glancing blow (Harm 1) as you pass.
+ MISS: The boar veers off course into cover or obstacles; you take Harm 2 from the impact.
+
+3) Hold Tight, Piglet! (RISK +STR)
+When you urge your boar into a reckless maneuver - leaping chasms, plowing through barricades, shaking off grapples - roll+STR.
+ WIN: The boar's raw power carries you through unscathed and looking impressive.
+ HIT: You pull it off, but the boar gets a mind of its own - it tramples something unintended or refuses to listen next time (GM chooses).
+ MISS: The boar balks at the last moment; you both take Harm 2 from the failed attempt.
+
+4) Root and Tusk Tactics (COMBAT +WIS)
+When you dismount to fight alongside your boar, roll+WIS.
+ WIN: You and your boar coordinate perfectly - each makes an attack and enemies can't focus on both at once. Deal Harm 2 with your weapon; the boar deals Harm 1.
+ HIT: Choose one - you deal Harm 2 but the boar's attack misses, or the boar deals Harm 2 while you're left open to a counterattack (Harm 1).
+ MISS: Your boar gets tangled up in the fight; both you and it take Harm 1 as enemies exploit the confusion.
+
+5) That's My Pig! (THEMATIC +CHA)
+When your boar takes Harm or faces danger, you can leap from the saddle and interpose yourself. The boar is spared; you take the Harm instead. If you do this while enemies watch, they must acknowledge your bond - one foe hesitates, drops their guard, or reveals something about themselves.
+
+6) Feast After the Fight (RECOVERY +INT)
+When you and your boar take time after battle to feast together, roll+INT.
+ WIN: You both recover fully - heal Harm 2 each and gain renewed vigor for the next challenge.
+ HIT: Choose one - you heal Harm 1 but the boar eats something it shouldn't (GM chooses consequence), or the boar heals Harm 2 while you're left with a stomachache (Harm 1).
+ MISS: The feast goes wrong; both you and your boar take Harm 1 from food poisoning or overindulgence.
+

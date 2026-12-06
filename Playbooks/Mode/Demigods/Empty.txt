@@ -1,0 +1,46 @@
+[II] Empty Champion | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+The Empty Champion walks between the living and the dead, bound by an oath never completed. You fight with weapons wielded by ghosts, draw strength from their unfinished business, and stand where others would fall - but each echo you summon adds another voice demanding its due. Will you fulfill your vow before the dead consume what remains of your own purpose?
+
+Cantrips:
+- Whispering Steel: Your weapon murmurs warnings of ambushes or hidden foes nearby.
+- Pale Sigil: Mark a door with a ghostly handprint; know if it is touched while away.
+- Fading Breath: Briefly cease breathing, speaking, or bleeding to slip past detection.
+- Echo Strike: Leave a phantom blow that strikes again if the foe moves within three seconds.
+- Grave-Touched: Hands pass through objects containing memories of death.
+- Oath's Pull: Sense direction of someone who swore an unfulfilled vow to you.
+
+1) Echoes of the Fallen (Social +CHA)
+When you call upon spectral remnants of those who died with unfinished oaths, roll+CHA.
+ WIN: The echoes answer clearly. Ask the GM one question about immediate danger or a nearby foe's weakness; they must answer truthfully. You also gain a Clue about what binds these particular dead to this place.
+ HIT: The echoes murmur conflicting advice. Learn something true but unsettling - either a danger you had not noticed or a secret about your own oath that troubles you. Choose one.
+ MISS: The echoes grow too loud, demanding attention for their own unfinished business. One nearby foe gains advantage on their next move against you as the dead argue amongst themselves in your ear.
+
+2) Unbreakable Vow (Thematic)
+When you swear an oath in battle or at a moment of crisis, name its terms clearly to those present. Until fulfilled: you cannot be killed by mundane means - Harm 5 wounds leave you broken but breathing. You gain a Clue whenever someone nearby acts contrary to the spirit of your vow. If you break it voluntarily, your body becomes increasingly spectral; describe one way this manifests physically and accept that all living creatures instinctively recoil from you until you make amends.
+
+3) Spectral Arms (Combat +CON)
+When you summon a weapon wielded by someone who died in combat, roll+CON.
+ WIN: The ghost-weapon forms solidly in your grip. It deals Harm 2 and whispers tactical advice - ask the GM one question about how to wound your current foe effectively.
+ HIT: Choose one: the weapon is heavy with regret (-1 ongoing to DEX moves while wielding it), or it flickers and may vanish after your first strike (GM decides when).
+ MISS: The previous owner's enemy recognizes you. A nearby hostile creature turns its attention to you specifically, as if you have personally wronged them in another life.
+
+4) Deathless Stance (Risk +WIS)
+When you stand defiant against overwhelming odds or refuse to yield despite severe wounds, roll+WIS.
+ WIN: Choose two: your wounds stop bleeding and begin knitting together slowly; allies within sight gain a Clue about how to exploit the enemy's overextension; one enemy hesitates, losing their next move as doubt creeps in.
+ HIT: Choose one of the above options.
+ MISS: You remember too vividly a fallen comrade's death. Describe what you see and accept Harm 1 from the psychic weight - but gain a Clue about that person's unfinished business.
+
+5) Oathforged Chains (Social +STR)
+When you confront someone who has broken a promise or sworn falsely, roll+STR.
+ WIN: The weight of their guilt manifests physically. They are immobilized until they confess the truth aloud or you release them - your choice when to end it.
+ HIT: They break free but not unscathed. Choose one: they take Harm 1 from the psychic strain, or they flee in shame and will avoid confrontation with you for a time.
+ MISS: Their broken promise rebounds onto you. You feel the weight of your own unfulfilled vows; describe how this manifests and accept that one ally gains leverage over you regarding your oath.
+
+6) The Empty Crown (Narrative +INT)
+When you accept a title, authority, or mantle belonging to someone dead, roll+INT.
+ WIN: Their authority lingers through you. Command respect or fear as if you were them for the duration of this scene. You also gain a Clue about what doomed them originally.
+ HIT: You wear their fate as well. The GM tells you one specific doom that comes with this title, and it will manifest soon - but you have time to prepare or mitigate it.
+ MISS: The dead person's unfinished business transfers entirely to you. Their oath becomes yours; describe what it is and accept that you must now pursue it alongside your own goals.
+

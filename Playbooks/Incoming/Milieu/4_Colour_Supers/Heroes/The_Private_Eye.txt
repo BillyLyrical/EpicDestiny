@@ -1,0 +1,49 @@
+[I] The Noir Private Eye | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Justice) Weapon(Improvised) Armour(None) Kit(Subterfuge)
+
+A world-weary investigator who navigates the shadows of the city, armed with sharp instincts, a sharper tongue, and a .38 with one bullet left. They don't have superpowers - just a fedora, a flask, and a knack for finding trouble. The Noir Private Eye walks a razor's edge between justice and corruption, until the city itself starts playing dirty. Will they solve the case, or will the case solve them?
+
+Cantrips:
+- Whiskey Flask Recorder: A hidden mic inside a flask captures drunken confessions.
+- Cigarette Lighter Flashbang: A modified Zippo pops with blinding flare when flicked too hard.
+- Trench Coat Concealment: Secret pockets hide lockpicks, brass knuckles, or a derringer.
+- Blackmail Book: A coded ledger of secrets on half the city's power players.
+- Shatterproof Flask: Doubles as an improvised sap or window breaker.
+- Taxi-Driver Network: Loose group of cabbies who trade tips for cash or favours.
+
+1) Gut Feeling (Exploration +WIS)
+When you trust your instincts about a person or situation, roll+WIS.
+ WIN: The GM tells you what's really going on beneath the surface - one concrete truth.
+ HIT: You sense danger or deception but not the full picture; take Harm 1 from the wrong assumption.
+ MISS: Your instinct is catastrophically wrong; you've been reading your own fears, not reality. Take Harm 2 and the GM reveals what actually happened.
+
+2) The Truth Hurts (Social +CHA)
+When you confront someone with a hard fact they've been hiding, roll+CHA.
+ WIN: They crack - confessing, fleeing, or slipping up in a way that gives you leverage.
+ HIT: They react violently or call for backup; choose which.
+ MISS: Your "fact" is wrong or they expose yours instead; take Harm 1 and now you're the one with something to hide.
+
+3) Shadow Tail (Stealth +DEX)
+When you follow someone unnoticed through the city's underbelly, roll+DEX.
+ WIN: You learn where they're going and something they'd kill to keep hidden - one Clue.
+ HIT: You're made; choose: lose them or walk into a trap of their setting.
+ MISS: They spot you and turn on you; take Harm 2 from their ambush.
+
+4) Cheap Shot (Combat +STR)
+When you exploit an enemy's momentary weakness - distraction, injury, vice - roll+STR.
+ WIN: You gain the upper hand; deal Harm 3 or escape unscathed.
+ HIT: You hit them where it hurts but they hit back harder; both take Harm 2. The cheap shot worked too well; now it's personal.
+ MISS: Your shot misses and exposes you; take Harm 3 from their counterattack.
+
+5) I Know a Guy (Social +INT)
+When you call in a favour from a shady contact, roll+INT.
+ WIN: They deliver exactly what you need - no strings attached (yet).
+ HIT: They help but the cost will be steep; the GM names one specific debt you now owe that will embarrass you later.
+ MISS: Your contact is compromised or double-crosses you; take Harm 1 and lose access to them for this case.
+
+6) One Last Bullet (Risk +CON)
+When you're outgunned and down to your final shot, roll+CON.
+ WIN: It's a miracle - the bullet finds its mark against all odds; deal Harm 4.
+ HIT: It hits but the aftermath is messy; deal Harm 3 and choose one: cops show up, collateral damage, or a fire starts.
+ MISS: The gun jams or you miss entirely; take Harm 2 from your exposure.
+

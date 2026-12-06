@@ -1,0 +1,41 @@
+[I] Brownie | Heart: 1
+Signature: Looks(Unassuming) Background(Rural) Drive(Duty) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+Small fey servants bound to homes they maintain through tireless night work, mending broken things and keeping hearths warm in exchange for quiet respect and occasional offerings of cream or bread. A brownie's greatest need is usefulness; their deepest wound comes from being thanked outright or paid directly - both drive them away forever. Wronged, a brownie becomes a poltergeist of petty ruin: spoiling food, breaking tools, tangling threads until the household begs for their return. They thrive in shadows and dust, unseen but essential, measuring their worth by what they accomplish rather than what they receive.
+
+1) Tend The Hearth (Risk +WIS)
+When you restore comfort and safety to a home or hearth through your tireless work, roll+WIS.
+ WIN: The place is filled with warmth and protection. Anyone within gains an edge against harm and misfortune for as long as they remain there.
+ HIT: The home is restored, but the effort leaves you weary (take Harm 1) or draws the attention of something that does not belong in this place.
+ MISS: Your work backfires - a tool breaks, a fire smokes, or something hidden in the walls stirs and takes notice of you.
+
+2) Night's Work (Stealth +CON)
+When you labor through the night to complete a task unseen by those who dwell here, roll+CON.
+ WIN: The work is done flawlessly before dawn. No one knows you were there; they simply find things mended and in order.
+ HIT: You finish the task, but must take something small as payment (a crust of bread, a spoonful of cream) or leave behind a trace that invites curiosity.
+ MISS: Someone wakes and catches sight of you at work. They will remember your face - or what they think they saw.
+
+3) Slighted (Magic +CHA)
+When those you serve wrong you, forget their obligations to you, or offer thanks where none is due, roll+CHA.
+ WIN: Your curse takes hold. Misfortune follows the offender - tools break, food spoils, doors jam shut at crucial moments.
+ HIT: The curse works, but it also touches innocents in the household or draws unwanted attention to your presence among them.
+ MISS: Your grudge manifests as petty chaos that amuses rather than frightens; the slighted party laughs off your efforts as childish pranks.
+
+4) Mend And Make (Crafting +INT)
+When you repair a broken thing or fashion something new with your skilled hands, roll+INT.
+ WIN: The item is made perfectly, carrying a touch of fey magic that makes it last beyond its years.
+ HIT: It works, but has a quirky flaw - it hums when used, attracts flies, or only functions at night.
+ MISS: The materials reject your work; the item snaps apart or transforms into something useless (a spoon becomes a twig, thread unravels).
+
+5) Hearth's Whisper (Exploration +WIS)
+When you listen to the secrets of a home through its walls and hearth, roll+WIS.
+ WIN: You learn a hidden truth about those who dwell here - their fears, plans, or betrayals. Gain a Clue.
+ HIT: You learn something true but troubling, revealing a moral stain on the household that complicates your service to them.
+ MISS: The walls whisper back at you with someone else's secrets, confusing your own thoughts and making you doubt what is real.
+
+6) Fade Away (Stealth +DEX)
+When you need to disappear from sight entirely, roll+DEX.
+ WIN: You vanish completely. No one can see or track you; you become as present as dust motes in sunlight.
+ HIT: You fade from view but must leave behind a small token of yourself - a thread, a drop of cream, your scent on the air.
+ MISS: Your attempt to disappear draws attention instead; eyes fix on where you stand and someone calls out, "There! I see it now."
+

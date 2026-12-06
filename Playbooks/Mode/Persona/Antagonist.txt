@@ -1,0 +1,32 @@
+[II] Antagonist | Heart: 2
+Signature: Looks(Imposing) Background(Ellite) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Influence)
+
+You are the architect of schemes, the mastermind whose plans reshape fortunes and topple institutions. Your grand design drives every choice you make, yet it is perpetually threatened by your own flaw - that one weakness which haunts your darkest hours. You command through charm and manipulation, wielding power with calculated precision while depending on bonds you would sooner exploit than acknowledge. Your talent sets you apart, but it also draws the scrutiny of rivals who sense your vulnerability. Every victory brings you closer to your goal and to your undoing; the scheme always contains the seed of its own collapse, waiting for the moment when hubris overcomes caution or loyalty proves stronger than ambition.
+
+1) Orchestrate Your Scheme (Narrative +INT)
+When you advance your grand design at a critical juncture, roll+INT.
+ WIN: You make decisive progress and learn one weakness in the opposition's position.
+ HIT: You advance but create a new complication or expose yourself to scrutiny.
+ MISS: Your scheme falters; the opposition gains an advantage or learns part of your plan.
+
+2) Wield Your Power (Risk +INT)
+When you deploy your signature power or resource in a decisive moment, roll+INT.
+ WIN: You succeed without consequence.
+ HIT: You succeed but suffer Harm 1 or lose something valuable to the opposition.
+ MISS: Your power backfires; you take Harm 2 and the opposition exploits the opening.
+
+3) Showcase Your Talent (Performance)
+You possess a distinctive talent that sets you apart from mere henchmen. When accomplishing something through it, choose one: perform flawlessly before witnesses and gain their admiration or fear, but reveal yourself fully to all observers; work in shadows and succeed unnoticed, but take longer or leave the task deliberately incomplete for later exploitation.
+
+4) Manipulate and Command (Social +CHA)
+When you manipulate or deceive someone important to your scheme, roll+CHA. On a WIN, choose two: they do exactly what you want; they admire or fear you deeply; you learn something valuable from them that advances your design. On a HIT, choose one. On a MISS, they resist, expose you, or turn hostile - and word of your involvement reaches the opposition.
+
+5) Confront Your Flaw (Thematic +CON)
+When your defining weakness threatens to undermine you at a critical moment, roll+CON.
+ WIN: You master it and act with renewed clarity and purpose.
+ HIT: You overcome it but relive its pain or reveal it to those watching you.
+ MISS: It overwhelms you; take Harm 1 and your flaw dictates your next action against your will.
+
+6) Rely on Your Bond (Social)
+You have someone who cares about you beyond your scheme - a friend, ally, or loved one whose loyalty is genuine. Once per scene, when in genuine peril or need, call on them for aid without rolling. They arrive with whatever help they can provide, but afterward they expect honesty from you about your true intentions; if you lie to them, their future loyalty becomes uncertain and they may withhold support when you next require it.
+

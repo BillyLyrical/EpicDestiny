@@ -1,0 +1,41 @@
+[II] Theatrical Villain | Heart: 2
+Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Theatrical Villain is a master of spectacle and self-dramatisation, turning every scheme into a performance and every defeat into a dramatic exit. They crave not just success but admiration - their evil must be seen as magnificent, artistic, worthy of legend. Their schemes are elaborate to the point of absurdity, their monologues longer than necessary, their escapes more flamboyant than practical. Yet beneath the camp and cheese lies genuine cunning and occasional flashes of real nobility; when they choose redemption, it is as dramatic as their villainy but no less sincere. They thrive on having an audience, and without one, their grand gestures collapse into pathetic self-indulgence.
+
+1) Dastardly Monologue (Performance +CHA)
+When you deliver a grand speech about your evil plans instead of striking immediately, roll+CHA.
+ WIN: Your words stun them into submission; they yield to your will or flee in terror. You gain a Clue about their deepest fear.
+ HIT: They're impressed but not broken; choose one: they hesitate long enough for you to act, or they reveal a weakness in their position. But someone nearby takes note of your presence.
+ MISS: Your monologue falls flat - they laugh, yawn, or interrupt you with violence. You take Harm 1 from the embarrassment and exposure.
+
+2) The Grand Scheme (Narrative +INT)
+When you hatch an elaborate evil plan involving multiple parties, stages, or dramatic reveals, roll+INT.
+ WIN: Your scheme unfolds perfectly; all threads converge as planned. You gain a valuable resource or position of power.
+ HIT: The scheme works but with unintended consequences; choose one: it draws unwanted attention from a powerful figure, it leaves behind a trail of Clues for investigators, or it succeeds at a cost you didn't anticipate.
+ MISS: Your over-elaborate plan collapses under its own weight. Multiple parties are betrayed and turn on each other - including possibly you. You take Harm 2 from the chaos.
+
+3) Villainous Charm (Social +CHA)
+When you use theatrical wit, dramatic flair, or calculated vulnerability to manipulate someone, roll+CHA.
+ WIN: They're completely convinced; they agree to your terms and reveal a secret or valuable information willingly.
+ HIT: They're swayed but suspicious; choose one: they demand something in return, they have lingering doubts that may surface later, or they agree but tell someone else about the deal.
+ MISS: They see through your performance entirely. You take Harm 1 from their contempt and they gain a Clue about your true intentions.
+
+4) Theatrical Escape (Risk +DEX)
+When you make a dramatic getaway complete with flair, misdirection, or a parting shot, roll+DEX.
+ WIN: Your escape is legendary; pursuers are left stunned and dazzled. You leave behind only a calling card or taunt.
+ HIT: You escape but at a cost; choose one: you leave behind a valuable item or ally, you're physically drained (take Harm 1), or you draw attention to your next destination.
+ MISS: Your dramatic exit fails - pursuers catch up and corner you. You take Harm 2 from their attack as they close in.
+
+5) Redemption Arc (Thematic +WIS)
+When you have a sudden change of heart and try to do the right thing at great personal cost, roll+WIS.
+ WIN: Your redemption is genuine and powerful; you gain a loyal ally or resource, and those who witness it are moved to forgive or admire you.
+ HIT: Your attempt works but creates new complications; choose one: your former allies are betrayed and angry, the act draws unwanted attention from enemies, or the redemption feels unstable under pressure.
+ MISS: Your attempt at goodness backfires spectacularly. You take Harm 1 and those you tried to help turn against you in confusion or anger.
+
+6) Villain's Gambit (Combat +STR)
+When you risk everything in a bold, audacious physical move to turn the tide, roll+STR.
+ WIN: Your gambit pays off magnificently; your enemies are left reeling or defeated. You gain a powerful tactical advantage.
+ HIT: The gambit works but leaves you vulnerable; choose one: you're physically exhausted (take Harm 2), your actions have unintended consequences, or you draw the attention of a greater threat.
+ MISS: Your bold move fails catastrophically. You take Harm 3 and your enemies gain the upper hand completely.
+

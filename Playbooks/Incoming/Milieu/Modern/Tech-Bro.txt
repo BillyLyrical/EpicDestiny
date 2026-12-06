@@ -1,0 +1,35 @@
+[I] Tech-Bro | Heart: 2
+Signature: Looks(Unassuming) Background(Trade) Drive(Ambition) Weapon(None) Armour(None) Mobility(Foot) Kit(Technical)
+
+You write code that works for reasons you cannot explain. You copy, paste, and pray your way through systems nobody fully understands, including yourself. Your solutions are fragile monuments to luck, held together by duct tape and Stack Overflow answers from 2014. You do not build; you assemble. Yet somehow the machines keep running, and someone is always paying you to make them run faster.
+
+1) Brute Force It (Risk +INT)
+When you throw code at a problem until something works:
+ WIN: The problem solves itself. You gain a Clue about the system's weak point.
+ HIT: It works, but creates a new minor issue. Choose: Harm 1 from stress, or your fix will fail under pressure.
+ MISS: Your code breaks something else entirely. Someone important notices and remembers your name.
+
+2) Stack Overflow Savior (Thematic)
+You can always find existing code that solves your current problem. When you need a quick fix, describe what you copy-paste and the GM tells you one limitation or side effect it introduces. To anyone watching, you look like a genius working from first principles.
+
+3) It Works on My Machine (Social +CHA)
+When you deploy untested code and insist it is production-ready:
+ WIN: The system runs flawlessly for now. Everyone is impressed by your confidence.
+ HIT: It works, but only in specific conditions. You gain a Clue about when it will fail.
+ MISS: The system crashes publicly. Someone important witnesses the failure and demands answers you cannot give.
+
+4) Technical Debt Collector (Thematic)
+When you need to meet an impossible deadline, ship now and pay later. Choose one cost that manifests later this session: Your code becomes unreadable by others; A random system feature breaks; You must work through the night with no rest.
+
+5) Automate the Boring Stuff (Crafting +DEX)
+When you write a script to handle tedious repetitive tasks:
+ WIN: The automation works perfectly and saves hours of work.
+ HIT: It mostly works but requires manual intervention once. You gain a Clue about improving it.
+ MISS: The script runs too well, automating something that should have stayed manual. Harm 1 from the surprise.
+
+6) The Magic Black Box (Risk +INT)
+When you use a tool or library you do not understand and it fails:
+ WIN: You accidentally discover a feature no one knew existed.
+ HIT: You make it work but create a dependency that will bite you later this session.
+ MISS: The tool does something completely unexpected that changes the situation for everyone present.
+

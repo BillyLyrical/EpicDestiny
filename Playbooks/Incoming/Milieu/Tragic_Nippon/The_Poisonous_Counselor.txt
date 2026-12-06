@@ -1,0 +1,50 @@
+[III] The Poisonous Counselor | Heart: 2
+Caster: Level I: Illusion (Glamour)
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+A silk tongue hiding venom, a smile sharper than any blade. You were cast out from the celestial bureaucracy for crimes even the gods found too subtle. Now you whisper in the ears of lords, turning their virtues into nooses. They call you sensei while reaching for their swords. The only thing more dangerous than your lies? The truths they conceal.
+
+Cantrips:
+- Whisper through silk screens to anyone within earshot
+- Make your tea cup refill itself with lukewarm water
+- Cause a single hair on your head to turn white or black at will
+- Make your shadow briefly move independently of you
+- Produce a convincing but empty scroll bearing any seal
+- Make your voice echo as if from far away
+
+1) Serpent's Counsel (Social +INT)
+When you advise a superior on a course of action that will harm them or their interests, roll+INT.
+ WIN: They adopt your advice; mark 1 Clue about how it will unravel for later leverage.
+ HIT: They adopt it but notice something amiss - choose: they question your loyalty openly, or you must provide additional help that costs you position.
+ MISS: They reject your advice and implement their own plan, which inadvertently exposes one of your other schemes to them.
+
+2) Borrowed Face (Magic +CHA)
+When you take on the appearance and mannerisms of someone else to infiltrate or deceive, roll+CHA.
+ WIN: You pass as them completely; use their relationships, access, and authority for the duration.
+ HIT: You pass but must maintain one telltale habit of theirs that occasionally slips at a critical moment.
+ MISS: The person you are impersonating appears unexpectedly nearby, forcing you to abandon cover or confront them directly.
+
+3) Gift of the Scorpion (Thematic +WIS)
+When you present a carefully chosen gift carrying an obligation or curse, roll+WIS.
+ WIN: They accept and the hidden consequence triggers exactly when you intend; gain 1 Clue about their reaction.
+ HIT: They accept but sense something is wrong - choose: they delay using it, or they use it immediately in an unexpected way.
+ MISS: The gift backfires on you instead, revealing your hand to everyone present and costing you Harm 1 from the backlash of your own scheme.
+
+4) Plausible Deniability (Narrative +INT)
+When your machinations go wrong and blame must be assigned, roll+INT.
+ WIN: You successfully pin responsibility on another; they face consequences while you emerge unscathed, perhaps even praised for handling the situation.
+ HIT: You escape direct blame but must sacrifice something valuable - choose: a prized possession, a trusted ally's position, or your reputation in one specific circle.
+ MISS: The scapegoat proves their innocence publicly, and the search for the real culprit turns toward you with renewed suspicion.
+
+5) Calculated Cowardice (Risk +DEX)
+When you abandon a losing position to survive another day, roll+DEX.
+ WIN: You escape unharmed; someone else takes your place and faces whatever was coming for you.
+ HIT: You survive but must leave behind something essential - choose: your weapons, your notes and plans, or the chance to save an ally who will remember this.
+ MISS: Your retreat is seen as desertion rather than strategy; those you abandoned now actively seek to replace you and claim your position.
+
+6) The Only Honest Moment (Social +CHA)
+When you reveal a genuine, unvarnished truth about yourself or your intentions, roll+CHA.
+ WIN: Your honesty disarms everyone present; for a moment they see past all pretense and grant you what you ask.
+ HIT: The truth comes out as a cutting joke or riddle - some understand and are moved, others feel mocked and insulted.
+ MISS: You reveal more than intended, exposing your deepest fear or desire to those least able to keep it secret.
+

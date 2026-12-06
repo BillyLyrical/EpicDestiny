@@ -1,0 +1,41 @@
+[II] The Witcher | Heart: 3
+Signature: Looks(Eccentric) Background(Outsider) Drive(Duty) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Combat, Esoteric)
+
+A mutated monster hunter bound by an ancient code, feared and distrusted in equal measure. You carry silver and steel blades, brew toxic decoctions, and cast Signs to slay creatures that stalk the night. The world spits on your kind, yet depends on you when darkness rises. You drink heavily, move alone, and accept payment in coin or favour - always watching for betrayal from those who hire you.
+
+1) Silver and Steel (COMBAT +DEX)
+When you fight a monster using your witcher blade and training, roll+DEX.
+ WIN: You deal Harm 3 to the creature. Choose one more: take no Harm yourself, wound it so it cannot flee, or create an opening for an ally.
+ HIT: You deal Harm 2 but choose one: take Harm 1, the creature lands a blow on you (Harm 1), or your blade is damaged.
+ MISS: The monster exploits your position; take Harm 2 and it gains the advantage in the fight.
+
+2) Signs of the Order (MAGIC +INT)
+When you cast a Sign - Aard, Igni, Quen, Yrden, or Axii - roll+INT.
+ WIN: The Sign achieves its full effect. Choose one more: it lasts longer, affects multiple targets, or leaves no trace.
+ HIT: The Sign works but suffers a drawback: it is weaker than intended, attracts unwanted attention, or costs you Harm 1 from the strain.
+ MISS: The Sign backfires; choose one: it affects you instead of your target, it fails entirely and wastes your effort, or it draws a powerful creature's notice.
+
+3) Mutated Senses (EXPLORATION +WIS)
+When you use your witcher senses to track prey or investigate, roll+WIS.
+ WIN: You find what you seek and gain a Clue about its nature or weakness. Choose one more: you remain undetected, you find something unexpected of value, or the trail leads directly to it.
+ HIT: You gain information but choose one: you attract unwanted attention, the effort costs you Harm 1, or you learn something unsettling along with what you sought.
+ MISS: Your senses deceive you; you follow a false trail or miss crucial details, and time is lost.
+
+4) Witcher Lore (THEMATIC +INT)
+When you draw on your knowledge of monsters, poisons, and the world's dark corners, roll+INT.
+ WIN: You recall vital information and gain a Clue. Choose two: it reveals a weakness, you know how to exploit it, or you can share it without revealing your sources.
+ HIT: You remember something significant but encounter a complication: the knowledge is incomplete, it comes with a warning you would rather not hear, or recalling it costs you Harm 1 from mental strain.
+ MISS: Your memory fails at a critical moment; you recall incorrect information or forget crucial details when needed most.
+
+5) Decoctions and Oils (RISK +CON)
+When you consume a mutagenic potion or apply special oils before a hunt, roll+CON.
+ WIN: You gain the full benefit and choose two: resist a specific effect, extend the duration, or gain an additional advantage against your prey.
+ HIT: You gain the benefit but suffer a drawback: temporary blindness, slowed reflexes, increased thirst, or Harm 1 from toxicity.
+ MISS: The concoction reacts badly; take Harm 2 and suffer a debilitating side effect until you rest.
+
+6) The Witcher's Code (SOCIAL +CHA)
+When you invoke the reputation of the witchers or follow their ancient code in dealing with others, roll+CHA.
+ WIN: You earn respect, trust, or cooperation. Choose two: gain valuable information, receive a favour owed, or secure payment for your services.
+ HIT: You achieve your aim but reveal a vulnerability: they learn you are desperate, they sense your isolation, or you owe them something in return.
+ MISS: Your reputation works against you; they mock your mutations, refuse to deal with you, or report your presence to those who hunt witchers.
+

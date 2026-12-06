@@ -1,0 +1,38 @@
+[I] Hardscrabble | Heart: 3
+Signature: Looks(Ragged) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+Born to the hills, you know what it means when the frost comes early and the well runs dry. Your family has held its patch of mountain for generations, fighting off wolves, neighbours, and time itself. You trust your own two hands, the old songs passed down by word of mouth, and the right to settle disputes with a rock or a knife. Outsiders see backward hillbillies; you see people who have survived what would break anyone else.
+
+1) Mountain Tough (RISK +CON)
+When you push through pain, exhaustion, or harsh conditions by sheer grit, roll+CON.
+ WIN: You keep going as if nothing's wrong; the GM gives you a Clue about what lies ahead.
+ HIT: You endure but pay a price - take Harm 1 or lose something small and precious to you.
+ MISS: Your body betrays you at the worst moment; take Harm 2 and the GM seizes an advantage.
+
+2) Quick to Violence (COMBAT +STR)
+When anger boils over and you strike first without thinking, roll+STR.
+ WIN: Your blow is decisive - your foe takes Harm 3 and backs down or flees.
+ HIT: You land a good hit (Harm 2), but now everyone knows what you're capable of; the GM names who's watching and why they care.
+ MISS: You swing wild or get caught off guard; take Harm 1, your foe gains the upper hand, and mocks you about something deeply personal.
+
+3) Backwoods Ingenuity (CRAFTING +INT)
+When you jury-rig a solution from scrap, natural materials, or whatever's lying around, roll+INT.
+ WIN: It works perfectly and gives you an edge the GM describes; you also gain a Clue about how to improve it further.
+ HIT: It works but is fragile - it'll fail at a critical moment unless you shore it up first.
+ MISS: Your contraption backfires spectacularly; take Harm 1 or destroy something valuable, and your foe notices.
+
+4) Family Feud (SOCIAL +CHA)
+When you leverage blood ties, old grudges, or kinship obligations to get what you want, roll+CHA.
+ WIN: You secure their loyalty or cooperation fully; the GM tells you a secret they've been keeping.
+ HIT: They agree but at a cost - name a favour owed that'll come due later, or take Harm 1 from their resentment.
+ MISS: You poke the wrong nerve; an old feud flares up and now you have enemies where you expected allies.
+
+5) Mountain Lore (THEMATIC)
+You know the old stories, songs, and signs of the hills. When a situation echoes folklore - a strange animal, an eerie silence, a child born under certain stars - you can choose to interpret it through tradition rather than reason. State what the lore says about this sign; the GM must honour its implications in the fiction (omen, warning, or opportunity). However, acting on folk wisdom instead of practical sense means you forgo any Clues that careful observation might have revealed.
+
+6) Isolation's Toll (NARRATIVE +WIS)
+When you're alone with your thoughts too long - nights by yourself, long walks in the hills, waiting in silence - roll+WIS.
+ WIN: You emerge clearer-headed; gain a Clue about yourself or your situation that no one else would know.
+ HIT: You find some peace but also remember something painful; name an old wound or regret that resurfaces.
+ MISS: The loneliness gets to you; take Harm 1 and the GM describes how your isolation warps your judgement in a specific way.
+

@@ -1,0 +1,46 @@
+[II] Wild | Heart: 3
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+You are not quite human anymore - or perhaps you never were. Civilization's rules feel like a tight collar around your neck; you long for open spaces where instinct matters more than etiquette. You move through the world with an animal's awareness of scent and sound, tracking by smell what others miss with their eyes. Your emotions are too large for polite conversation, so sometimes you howl instead. People either fear you or want to understand you; few can do both.
+
+Cantrips:
+- Growl low enough to rattle bones in a quiet room
+- Smell fear on any creature within arm's reach
+- Move silently across dry leaves and twigs at night
+- Heal a minor wound by licking it clean with your tongue
+- See in near-darkness as if it were moonlit
+- Urge an animal to approach you or retreat from danger
+
+1) Beast Within (Risk +STR)
+When you let your animal instincts override your human caution in a moment of danger or passion, roll+STR.
+ WIN: You act with perfect predatory precision - strike first, move fastest, or sense the threat before anyone else notices it.
+ HIT: Your body moves on its own and succeeds, but afterward you're left panting, trembling, and vaguely ashamed of what you did in front of others.
+ MISS: The animal takes over completely; you attack the nearest living thing (friend or foe) until someone physically stops you.
+
+2) Track by Scent and Sound (Exploration +WIS)
+When you follow a trail using smell, hearing, or instinct rather than sight, roll+WIS.
+ WIN: You find what you're tracking and learn one detail about it - its condition, direction, or recent activity.
+ HIT: You find the trail but something else has been following it too; you've alerted your quarry or attracted a predator to both of you.
+ MISS: You follow the wrong scent or sound; you end up somewhere unexpected that interests you more than your original target.
+
+3) Vanish into the Green (Stealth)
+When you're in natural terrain with cover - woods, hills, caves, tall grass - you can disappear from sight by moving to a concealed spot. While vanished, you cannot act or be acted upon; time passes normally for everyone else. You may reappear at any moment by emerging from your hiding place.
+
+4) Howl at the Moon (Performance +CHA)
+When you howl, roar, or scream to communicate something too big for words - warning, grief, triumph, rage - roll+CHA.
+ WIN: Everyone within earshot feels your emotion viscerally; they know exactly what you're feeling and why, and respond accordingly.
+ HIT: They feel it but misinterpret the source or intensity; someone thinks you're calling them personally or warning of specific danger that isn't there.
+ MISS: Your cry attracts something that wasn't listening before - a predator, a patrol, or an unwanted admirer who now knows where you are.
+
+5) Snarl and Bite (Combat +DEX)
+When you fight using your body - teeth, claws, fists, headbutt - rather than weapons, roll+DEX.
+ WIN: You land a vicious strike; deal Harm 2 and choose to knock them down, leave a wound that won't stop bleeding without attention, or daze them momentarily.
+ HIT: You hurt them (Harm 1) but they manage to grab you or wound you back in the struggle (you take Harm 1).
+ MISS: You miss and expose yourself; your opponent gets a free attack against you before you can recover your footing.
+
+6) Bond with the Pack (Social +CON)
+When you share a raw, wordless moment of connection with another creature - human or animal - through shared experience rather than conversation, roll+CON.
+ WIN: You form an immediate, deep bond; they trust your instincts and will follow your lead in this situation without question.
+ HIT: They connect with you but also see something unsettling about you; they're loyal now but wary of what you might become when things go wrong.
+ MISS: Your intensity frightens them; they withdraw or try to put distance between you both physically and emotionally, perhaps never again approaching you willingly.
+

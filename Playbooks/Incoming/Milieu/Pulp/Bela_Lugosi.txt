@@ -1,0 +1,41 @@
+[II] Bela Lugosi | Heart: 3
+Signature: Looks(Striking) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+You are a creature of night and theatre, part aristocrat, part predator. Your hypnotic gaze bends wills; your monstrous form terrifies or awes. You feed on life force to sustain yourself, dabble in forbidden science, and draw upon ancient knowledge predating civilisation itself. Every interaction risks exposing your true nature - the bestial hunger beneath the cultured exterior.
+
+1) Children of the Night (Social +CHA)
+When you use your hypnotic gaze or voice to charm, frighten, or command someone, roll+CHA.
+ WIN: They do what you want for as long as you want.
+ HIT: They comply but the GM chooses one: they resist briefly, snap out when you leave, or remember everything afterwards.
+ MISS: They are immune and the GM chooses one: they attack you, alert others nearby, or mock your attempt to their face.
+
+2) It's Alive! (Risk +CON)
+When you use unnatural strength or resilience to overcome a physical obstacle, roll+CON.
+ WIN: You succeed easily and choose one: impress someone present, intimidate an observer, or avoid collateral damage entirely.
+ HIT: You succeed but the GM chooses one: you take Harm 1, anger someone watching, or cause noticeable collateral damage.
+ MISS: You fail and the GM chooses one: you break something valuable, expose yourself to immediate danger, or attract unwanted attention from authority figures.
+
+3) The Horror! (Performance +STR)
+When you reveal your monstrous appearance or nature to shock or compel someone, roll+STR.
+ WIN: Choose two: they flee in terror, beg for mercy, faint from shock, or worship you as something greater than human.
+ HIT: Choose one of the above effects.
+ MISS: Choose one effect but the GM also chooses one: they fight back desperately, call for help immediately, laugh at your display, or pity you as a tragic creature.
+
+4) The Curse of the Undead (Recovery +DEX)
+When you feed on the blood or life force of a living being to heal yourself, roll+DEX.
+ WIN: You drain them fully and recover from all Harm currently suffered.
+ HIT: You drain partially and recover from some Harm but the GM chooses one: they survive as your thrall, survive as your bitter enemy, or die in a way that attracts suspicion.
+ MISS: You drain partially and recover minor Harm but the GM also chooses one: they resist and deal you Harm 1, escape and expose your location to others, or infect you with a curse or disease.
+
+5) The Mad Scientist (Crafting +INT)
+When you use scientific knowledge or equipment to create or modify something unnatural, roll+INT.
+ WIN: You achieve what you want and choose one: it works better than expected, lasts longer than expected, or operates more safely than expected.
+ HIT: You achieve your goal but the GM chooses one: it performs worse than hoped, functions for a shorter time, or carries greater risk of failure.
+ MISS: You create something but the GM also chooses one: it actively works against you, behaves unpredictably in dangerous ways, or triggers an immediate hazardous reaction affecting everyone nearby.
+
+6) The Mummy's Tomb (Exploration +WIS)
+When you use ancient knowledge or relics to uncover secrets or protect what matters, roll+WIS.
+ WIN: You succeed and choose one: gain a crucial insight into the situation, secure a temporary ally among those present, or establish a tactical advantage for future actions.
+ HIT: You succeed but the GM chooses one: you lose something valuable in the process, alienate someone important to your plans, or waste significant time that could prove costly later.
+ MISS: You achieve partial results but the GM also chooses one: you awaken a dormant enemy nearby, trigger an ancient curse affecting all present, or spring a hidden trap dealing Harm 1 to whoever is closest.
+

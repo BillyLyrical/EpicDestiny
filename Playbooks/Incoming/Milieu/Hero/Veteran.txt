@@ -1,0 +1,41 @@
+[II] Veteran | Heart: 3
+Signature: Looks(Ragged) Background(Military) Drive(Survival) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+You have seen too much and lived to tell it. Peasant militias look to you when authority fails; nobles listen until you overstep, then reach for their horsewhips. Your war stories are true, your paranoia justified, and your old friends - or enemies - never stop hunting you down across the world.
+
+1) Under Fire (COMBAT +CON)
+When you act while danger closes in or under direct attack, roll+CON.
+ WIN: You do it cleanly; choose one: deal Harm 2 to an attacker, take a solid position they must overcome, or shield an ally from their strike.
+ HIT: You do it but pay the price; choose one: take Harm 1, leave yourself open to a counterattack, or knock over something valuable nearby.
+ MISS: The danger overwhelms you momentarily; take Harm 2 and lose your footing in the fight.
+
+2) Read the Field (EXPLORATION +WIS)
+When you assess a tactical situation before committing to action, roll+WIS.
+ WIN: You see three clear facts about the situation that will help you succeed.
+ HIT: You see one clear fact but also notice something troubling you cannot quite identify; gain 1 Clue.
+ MISS: Your experience misleads you; you assume a familiar pattern where none exists and commit to a flawed plan.
+
+3) Tell It Like It Was (SOCIAL +CHA)
+When you tell a true war story relevant to your current predicament, roll+CHA.
+ WIN: Those listening are moved; choose one: they trust you implicitly, they act bravely despite fear, or they reveal something personal in return.
+ HIT: They are moved but the story attracts unwanted attention from someone who recognises it; gain 1 Clue about them.
+ MISS: Your tale rings hollow or angers those present; they turn on you with suspicion or hostility.
+
+4) Hold Fast (THEMATIC +WIS)
+When you stand your ground alongside allies under crushing pressure, roll+WIS.
+ WIN: No one near you breaks; choose one: an ally acts without fear, a foe hesitates at your resolve, or you spot the moment to strike back.
+ HIT: You hold but strain visibly; take Harm 1 and an ally notices your vulnerability.
+ MISS: Your line buckles; an ally near you panics and flees or freezes in terror.
+
+5) Seen It Before (RISK +CON)
+When you endure harm, stress, or deprivation that would break lesser folk, roll+CON.
+ WIN: You shrug it off as if nothing happened; choose one: ignore Harm 1 already taken, act normally despite exhaustion, or comfort a shaken ally with grim humour.
+ HIT: You bear it but it leaves its mark; take 1 Clue about your own limits and acknowledge something you have been avoiding.
+ MISS: It breaks through your composure; take Harm 1 and reveal a fear or weakness to those nearby.
+
+6) Call Them Out (SOCIAL +CHA)
+When you issue a formal challenge to an NPC you are not currently fighting, roll+CHA.
+ WIN: They accept on your terms; choose one: single combat at dawn, a public contest of skill, or they must answer for their deeds before witnesses.
+ HIT: They accept but twist the terms slightly in their favour; gain 1 Clue about what they fear most.
+ MISS: They refuse contemptuously and take steps to humiliate or remove you before you can act again.
+

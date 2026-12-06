@@ -1,0 +1,39 @@
+[II] Skud | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Heavy) Mobility(Foot) Kit(Combat)
+
+Skud is a cybered-up ogre/orc heavy weapons operator who treats combat like a varsity sport. Massive, imposing, and bristling with cybernetic enhancements, he charges headfirst into fights roaring with bloodlust, unleashing devastating barrages from his favourite heavy weapon. His jock mentality makes him competitive in every situation - he trash-talks opponents, rallies allies like teammates, and measures success by how thoroughly he crushes the opposition. But beneath the machine parts and monstrous size beats a simple heart that just wants to win the game, sometimes with tragicomic results when his intimidation fails on those too small or brave to care.
+
+1) Unleash Your Heavy Weapon (COMBAT +STR)
+When you open fire with your heavy weapon in a sustained barrage, roll+STR.
+ WIN: Devastating firepower; enemies fall or flee, position secured.
+ HIT: Hits hard but ammo runs low or weapon needs cooling before next use.
+ MISS: Weapon jams at the worst moment or overheats, forcing you to reload under fire.
+
+2) Charge Into Combat (COMBAT +CON)
+When you roar and charge headfirst into the fight, roll+CON.
+ WIN: You plow through opposition, reaching your target unimpeded.
+ HIT: You reach your target but overshoot slightly or find yourself surrounded.
+ MISS: Your charge goes wrong - you trip and fall prone, overshoot entirely, or crash into a wall taking Harm 1.
+
+3) Cyberware Sustains You (RECOVERY +CON)
+When wounded, when you push past pain using your cybernetic enhancements, roll+CON.
+ WIN: You function as if unharmed; the machine parts keep going.
+ HIT: You keep moving but one cyber-system glitches - choose: vision flickers, arm spasms, or hearing distorts.
+ MISS: Your cyberware fails catastrophically - a limb seizes, power drops out, or an implant malfunctions painfully.
+
+4) Intimidate With Your Presence (SOCIAL +CHA)
+When you use your size, cyberware, and reputation to cow others, roll+CHA.
+ WIN: They yield immediately, intimidated by your imposing presence.
+ HIT: They yield but resent it, muttering threats or calling for backup later.
+ MISS: They laugh at you, mock your appearance, or challenge you directly despite your size.
+
+5) Break Through With Brute Force (RISK +STR)
+When a problem requires force rather than finesse and you apply overwhelming strength, roll+STR.
+ WIN: The obstacle shatters; the problem is solved decisively.
+ HIT: You break through but create collateral damage or leave a mess to clean up.
+ MISS: Your brute force backfires - you break the wrong thing, injure an ally with Harm 1, or create a new obstacle.
+
+6) Play Like It's a Game (THEMATIC +CHA)
+When you treat a tense situation like a competitive sport, calling out scores and trash-talking...
+You gain an edge in social interactions with those present, but they remember your mockery later. Choose one: boost morale of allies, unnerve opponents, or create distraction for others to act.
+

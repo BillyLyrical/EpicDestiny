@@ -1,0 +1,44 @@
+[II] Witch | Heart: 2
+Caster: Level II: Arcane (Curse, Transmutation)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Augmented) Kit(Esoteric)
+
+The Witch is a practitioner of kitchen-sink sorcery, brewing power from junk and misfortune alike. She sees what others miss, speaks truths that twist into prophecy, and moves through shadows with her moody broomstick as faithful companion. Her magic is real but unreliable - every triumph carries the seed of ironic misfire, and her greatest strength (improvisation) is also her greatest weakness. She thrives on chaos, turning side effects into features and hexes meant for enemies into lessons for herself.
+
+Cantrips: Flicker a candle into blue smokeless flame; make a dropped coin land heads up every time; whisper so it sounds like someone else's voice; turn spilled water back into its cup; cause a door latch to rattle without opening; summon a single black feather from empty air.
+
+1) Third Eye Glare (Magic +WIS)
+When you peer into someone's soul or aura, roll+WIS.
+ WIN: You learn their deepest secret, fear, or desire - something they've hidden from everyone including themselves.
+ HIT: You glimpse something true but vague; they feel your gaze and become wary of you.
+ MISS: You see something about yourself you wish you hadn't noticed.
+
+2) Witch's Whisper (Social +CHA)
+When you mutter a curse, prophecy, or cryptic warning to someone, roll+CHA.
+ WIN: It manifests exactly as spoken within the hour.
+ HIT: It works but the words twist slightly - not quite what you intended.
+ MISS: Something else nearby hears your whisper and takes notice of you.
+
+3) Brew of the Day (Crafting +INT)
+When you concoct a quick potion from nearby junk, roll+INT.
+ WIN: The GM tells you exactly what it does; it works perfectly.
+ HIT: It works but pick one: unstable, tastes awful, or has side effects on the drinker.
+ MISS: The brew reacts violently - Harm 1 to you and it's ruined.
+
+4) Bony Finger Hex (Combat +DEX)
+When you point at someone to jinx them in a moment of danger, roll+DEX.
+ WIN: Choose one: they trip, their weapon sticks, or they sneeze violently at the worst moment.
+ HIT: It works but the hex bounces - pick another nearby creature who suffers it instead.
+ MISS: The hex rebounds onto you; take Harm 1 and describe your misfortune.
+
+5) Broomstick Ballet (Risk +DEX)
+When you take flight on your broom in a tight or dangerous spot, roll+DEX.
+ WIN: You soar gracefully, weaving through any obstacles with room to spare.
+ HIT: You fly but the broom is moody - it swerves, hovers too low, or bucks once.
+ MISS: The broom drops you; take Harm 2 from the fall and your broom is broken.
+
+6) Creeping Shadow Step (Stealth +CON)
+When you melt into darkness to slip away unseen, roll+CON.
+ WIN: You vanish completely, leaving no trace behind.
+ HIT: You disappear but leave a clue - a cackle, a black cat, or your hat.
+ MISS: The shadow rejects you; you're exposed and take Harm 1 from the backlash.
+

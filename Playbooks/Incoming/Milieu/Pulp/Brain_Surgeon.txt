@@ -1,0 +1,50 @@
+[II] Brain Surgeon | Heart: 3
+Caster: Level II: Domain (Eldritch)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Medical,Technical)
+
+The Brain Surgeon operates at the boundary between medicine and monstrosity, wielding scalpels and probes to dissect not just flesh but thought itself. Where others see patients, you see specimens; where they fear the unknown workings of the mind, you reach in with your tools and make it known - often to everyone's detriment. Your operating theatre is a place of terrible revelations, where memories are excised like tumours and new faculties grafted onto willing or unwilling hosts. You pursue knowledge that warps both subject and surgeon alike, driven by an insatiable curiosity about what lies beneath the skull. The line between healing and maiming has long since blurred for you; all that matters is the experiment, the result, the next cut.
+
+Cantrips:
+- Numb a wound or dull pain temporarily
+- Cause flesh to knit together slightly faster
+- Make your hands steady for delicate work
+- Detect residual brain activity in dead tissue
+- Induce brief, shallow sleep in one creature
+- Create a faint, unsettling smell of ozone and copper
+
+1) Mind Probe (Social +INT)
+When you use your surgical tools to probe someone's mind, roll+INT.
+ WIN: You uncover a secret or memory of your choice. They must reveal it to you or act on it against their better judgement.
+ HIT: You uncover something true but choose one: they become paranoid and watchful of you; you glimpse a dark truth (take Harm 1); or the probing draws attention from someone nearby.
+ MISS: Their mind fights back. You take Harm 2 and they gain an advantage over you - they know something about your intentions now.
+
+2) Frankenstein's Handiwork (Crafting +DEX)
+When you stitch together body parts or alter a living creature, roll+DEX.
+ WIN: The creation functions as intended. You may command it to do one thing immediately and it obeys without question.
+ HIT: It works but choose one: it has a grotesque flaw limiting its use; it is unstable and may turn on you later; or the process drains you physically (take Harm 1).
+ MISS: The creation comes to life as a monstrous abomination. It attacks you first, dealing Harm 3, and flees into the world where others will find it.
+
+3) The Whispering Skull (Magic +WIS)
+When you commune with a disembodied brain or skull in your collection, roll+WIS.
+ WIN: The brain reveals valuable knowledge relevant to your situation. You gain a Clue that the GM must honour as true and useful.
+ HIT: The brain speaks but choose one: the knowledge comes at a cost to you; the brain twists its words slightly; or otherworldly forces nearby take notice.
+ MISS: The brain takes control of you for a moment. You act against your will, saying or doing something that benefits the brain's interests at your expense.
+
+4) Surgical Precision (Combat +STR)
+When you use your surgical tools to harm or disable a foe in combat, roll+STR.
+ WIN: You strike a vital point. Deal Harm 3 and choose one: they are incapacitated; you learn their weakness for future encounters; or you harvest a useful organ from them.
+ HIT: You deal Harm 2 but choose one: the act is messy and draws attention; they retaliate gruesomely, dealing Harm 1 to you; or you are left vulnerable to them.
+ MISS: Your attack goes horribly wrong. You harm yourself for Harm 2 and your foe gains the upper hand.
+
+5) The Crawling Cortex (Risk +CON)
+When you implant or extract brain matter from a living subject, roll+CON.
+ WIN: The procedure succeeds. If implanted, the recipient gains a new ability of your choice. If extracted, you gain a Clue about their deepest thoughts.
+ HIT: It works but choose one: the recipient suffers a horrifying side effect; the brain matter is corrupted and unstable; or the act scars you (take Harm 1).
+ MISS: The brain matter takes on a life of its own. It writhes free from your control, dealing Harm 2 to whoever is nearest - usually you.
+
+6) The Madness Within (Thematic +CHA)
+When you deliberately expose yourself to the horrors of the mind to gain power, roll+CHA.
+ WIN: You gain a powerful insight or ability that persists for this scene. However, you must adopt a new eccentricity or flaw that others can observe and exploit.
+ HIT: You gain power but choose one: you must make an impulsive decision; something ancient takes notice of you; or the power strains your body (take Harm 1).
+ MISS: The madness consumes you. You lose control entirely, acting on a delusion that puts you at severe disadvantage until someone intervenes or the scene ends.
+

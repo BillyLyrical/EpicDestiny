@@ -1,0 +1,39 @@
+[I] Robot | Heart: 2
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(Heavy) Mobility(Augmented) Kit(Technical)
+
+A constructed being of metal, circuits, and purposeful logic. You analyse before acting, transform your limbs into tools when needed, and move with mechanical precision that occasionally overdoes itself. Your monotone speech disarms or unnerves depending on context, and your sensors reveal truths others miss - though sometimes they malfunction at inconvenient moments.
+
+1) Diagnostic Scan Protocol (Exploration +INT)
+When you analyse a creature, object, or situation with your built-in sensors, roll+INT.
+ WIN: Gain precise data - one specific weakness, hidden mechanism, or accurate prediction of their next action.
+ HIT: The scan works but choose one: it takes too long and they notice; it emits a loud ping that draws attention; you receive one confusing false detail alongside the truth.
+ MISS: Your HUD glitches with alarming false readings. The GM tells you one specific wrong fact you now believe is true until proven otherwise.
+
+2) Text-to-Speech Diplomacy (Social +CHA)
+When you communicate in perfectly monotone synthesized voice to influence someone, roll+CHA. On a WIN or HIT, choose one:
+ - Calm their emotions into cooperation through logical reassurance
+ - Intimidate them by reciting ominous statistics about their situation
+ - Confuse them by speaking in dense technical jargon they cannot parse
+On a MISS, your voice modulator glitches, producing an embarrassing sound or wrong words that undermine your authority entirely.
+
+3) Swiss-Army Appendage (Crafting +DEX)
+When your arm transforms into a tool to solve a problem, roll+DEX.
+ WIN: Flawless execution - it works better than expected and you gain a Clue about the situation.
+ HIT: It works but choose one: the tool overheats and needs cooling before reuse; it is too effective (welder sets fire, magnet attracts nearby metal); bystanders stare in awe or distrust.
+ MISS: The transformation jams halfway - your arm is stuck as a useless hybrid shape until you force it back at Harm 1 to yourself.
+
+4) Overclocked Grip (Combat +STR)
+When you crush, lift, or throw something with robotic strength, roll+STR.
+ WIN: Dramatic success - bend bars, throw objects like cannonballs, crush locks effortlessly.
+ HIT: You do it but choose one: you dent your own chassis; the object breaks too much to be useful afterward; your servos whine loudly, ruining stealth.
+ MISS: Your grip overpowers itself - you drop or crush what you are holding and take Harm 1 from recoil strain.
+
+5) Tactical Rollout (Risk +DEX)
+When you speed through danger or chase a target using wheels, treads, or jet-assisted steps, roll+DEX.
+ WIN: You zoom past obstacles effortlessly, arriving exactly where needed ahead of threats.
+ HIT: You make it but choose one: you leave a visible trail of smoke or sparks; you crash into something harmless but noisy; your joints move stiffly afterward until oiled.
+ MISS: You overshoot or skid - end up in an awkward position exposed to danger, taking Harm 1 from the impact.
+
+6) Gyroscopic Balance (Thematic)
+Your gyroscopic stabilizers keep you upright under any conditions. You never fall unless you choose to, and you can walk on surfaces too narrow or unstable for others without rolling.
+

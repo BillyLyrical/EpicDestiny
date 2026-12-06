@@ -1,0 +1,44 @@
+[III] Evil Overlord | Heart: 4
+Caster: Level III: Eldritch (Necromancy, Curse)
+Signature: Looks(Imposing) Background(Elite) Drive(Ambition) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Influence)
+
+The Evil Overlord does not merely rule; they embody dominion itself. Their presence warps the air into something heavier, colder - a weight that settles on the shoulders of all who stand near. They build fortresses not for protection but as monuments to their will, and even in death their subjects remain bound to serve. Yet this power isolates them utterly: their own dread strikes allies as readily as foes, their paranoia turns every gesture into potential betrayal, and when they finally fall, the world itself seems to shudder with their rage.
+
+Cantrips:
+- Flicker a moment of dread that makes one person hesitate
+- Summon a skeletal hand to fetch small objects within reach
+- Darken a room with unnatural, clinging shadow
+- Cause an open wound to fester and bleed more freely
+- Whisper through the wind to speak across a short distance
+- Make nearby bones rattle in warning or mockery
+
+1) Tyrant's Gaze (Social +CHA)
+When you fix your gaze on someone to dominate or terrify them, roll+CHA.
+ WIN: They freeze in place or flee from you at once.
+ HIT: They falter and give ground, but one of your own nearby also flinches away from you.
+ MISS: Your stare passes through them; they laugh at you, and two of your allies turn their backs on you.
+
+2) Dark Architect (Crafting)
+When you design or reinforce a stronghold, it gains an extra layer of defense that the GM must acknowledge as formidable. However, you must also specify one way in which your own security measures inconvenience or restrict those loyal to you - a locked door they cannot open, a guard who questions them, a passage that delays their movement.
+
+3) Soulbound Minions (Magic +WIS)
+When you bind souls to serve you beyond death, roll+WIS.
+ WIN: You raise a cadre of undead servants who obey without question for the duration of this session.
+ HIT: The undead rise, but one retains a fragment of its former self and acts on it once before resuming service.
+ MISS: The binding backfires; you take Harm 2 as the souls claw at your own spirit, and only half the expected servants emerge.
+
+4) Aura of Despair (Thematic)
+Your presence saps hope from all nearby. Enemies within sight of you must acknowledge a specific way their morale is shaken - hesitation before striking, doubt about their cause, or despair that slows their advance. However, one ally near you must also reveal how your aura weighs on them: they move slower, speak less confidently, or question whether victory matters at all.
+
+5) Iron Will (Risk +CON)
+When someone tries to charm, frighten, or mentally dominate you, roll+CON.
+ WIN: Their attempt fails utterly; their mind recoils from yours and they stumble back shaken.
+ HIT: You resist, but in doing so you become rigid and unyielding - specify one way your inflexibility complicates matters for those around you.
+ MISS: They penetrate your defenses; you must obey them or accept Harm 1 as your will fractures under the strain.
+
+6) Overlord's Wrath (Combat +STR)
+When you are brought to the brink of death, roll+STR.
+ WIN: You erupt in a final burst that deals Harm 3 to all enemies nearby and leaves you standing at Heart 1.
+ HIT: Your wrath strikes true against one enemy for Harm 4, but you collapse afterward, reduced to Heart 0 until someone revives you.
+ MISS: The effort shatters something within you; you take Harm 2 and are left unable to act for the rest of this scene as your body gives out entirely.
+

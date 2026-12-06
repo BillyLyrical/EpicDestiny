@@ -1,0 +1,47 @@
+[II] Basic Fantasy / Immolator | Heart: 3
+Caster: Level II: Primal (Elemental)
+Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Immolator carries fire within, a living flame that answers to passion and will. They shape heat into weapons, read truth in embers, and speak with such burning intensity that others cannot help but listen or flee. Their power grows through sacrifice - of objects, memories, even pieces of themselves - feeding the inner blaze that both empowers and consumes them.
+
+Cantrips:
+- Ignite or extinguish any flame within sight
+- warm yourself and one other against cold
+- create a small harmless spark of light in your palm
+- make embers glow brighter for brief illumination
+- shield yourself from minor heat or sparks
+- leave a trail of warm ash that fades after an hour
+
+1) Shape the Flame (Magic +WIS)
+When you bend a flame to your will, roll+WIS.
+ WIN: The fire takes any shape or motion you command, lasting until its fuel burns out.
+ HIT: The fire obeys but fades quickly, lasting only a brief moment before dying.
+ MISS: The flame escapes your control, burning something unintended and dealing Harm 1 to you.
+
+2) Read the Flames (Exploration +INT)
+When you stare into flames seeking insight, roll+INT.
+ WIN: The fire reveals clear truth about your situation; gain 2 Clues.
+ HIT: You glimpse something true but vague; gain 1 Clue or ask one specific question.
+ MISS: The flames show you a burning vision of what could go wrong, not what is happening now.
+
+3) Burning Brand (Combat +CON)
+When you forge a weapon from living flame, roll+CON. Choose options for your weapon:
+ WIN: Pick any two: close, reach, precise, thrown and near, pierce armour one step, messy, forceful, thrown and far.
+ HIT: Pick one of the above options for your flaming weapon.
+ MISS: The weapon forms but hungers; it deals Harm 1 to you each turn until fed or dismissed.
+
+4) Enkindler's Speech (Social)
+When you speak with burning passion to someone, choose one and accept its cost:
+- Instill a new idea they'll pursue fervently; they become obsessed, neglecting other concerns.
+- Bolster their resolve against fear; they act boldly but recklessly in the moment.
+- Belittle them into backing down; they remember this humiliation and seek revenge later.
+
+5) Twice as Bright, Half as Long (Risk +WIS)
+When you sacrifice part of yourself to the flame for power, tell the GM what you lose and roll+WIS.
+ WIN: Treat your last failed roll as a 10+; the flames grant their boon fully.
+ HIT: Treat your last failed roll as a 7-9; the flames demand something in return - they will tell you what.
+ MISS: The sacrifice is consumed but yields nothing; you've lost what you gave with no gain.
+
+6) Phoenix Soul (Recovery)
+When dying flames consume you at your last breath, you rise from the ashes with Heart restored to half its maximum. However, something inherent and valuable to you is sacrificed to the fire - the GM tells you what it is. This can happen once per session.
+

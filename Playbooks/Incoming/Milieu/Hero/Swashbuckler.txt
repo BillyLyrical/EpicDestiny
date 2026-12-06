@@ -1,0 +1,38 @@
+[II] Swashbuckler | Heart: 2
+Signature: Looks(Striking) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The swashbuckler lives for the gasp of the crowd, turning every encounter into a spectacle of daring and wit. They leap before they look, challenge authority with a quip, and treat danger as an audience waiting to be impressed. Their courage is genuine but their motivation is vanity - they risk death not for ideals but for applause. This makes them brilliant in crisis yet terrible at subtlety; where others would slip away unseen, the swashbuckler stages a dramatic entrance. They collect rivals like trophies and romantic entanglements like souvenirs, always performing as if history itself watches their every flourish.
+
+1) Dashing Entrance (Risk +DEX)
+When you leap into a dangerous situation with theatrical flair, roll+DEX.
+ WIN: You land in position of advantage; everyone present takes notice.
+ HIT: You land safely but take Harm 1 or create a distraction that aids your enemies.
+ MISS: You crash spectacularly, taking Harm 2 and becoming the focus of all attention.
+
+2) Rapier Finesse (Combat +DEX)
+When you strike with precision using your rapier or similar slender weapon, roll+DEX.
+ WIN: Deal Harm 3; choose to disarm them or wound a specific limb.
+ HIT: Deal Harm 2 but they land a retaliatory strike dealing Harm 1 to you.
+ MISS: You miss entirely and leave yourself open for Harm 2 from your opponent.
+
+3) Witty Banter (Social +CHA)
+When you taunt, distract, or unnerve an enemy with sharp words during conflict, roll+CHA.
+ WIN: They hesitate or make a tactical error; one ally gains advantage against them.
+ HIT: You distract them but they become fixated on you personally.
+ MISS: Your insult backfires; they rally nearby allies to focus fire on you.
+
+4) Romantic Distraction (Social +CHA)
+When you use charm and allure to divert attention under pressure, roll+CHA.
+ WIN: Your target is completely smitten; gain passage, information, or their cooperation.
+ HIT: You distract them but create a romantic obligation or jealous rival.
+ MISS: You offend your target; they become hostile and alert others to your presence.
+
+5) Daring Escape (Risk +WIS)
+When you read a desperate situation for an opening to slip away, roll+WIS.
+ WIN: You find and exploit the perfect exit; pursuers are left confused behind.
+ HIT: You escape but must abandon something or someone of value.
+ MISS: Your planned route fails; you're captured in a humiliating manner.
+
+6) Challenge to Duel (Thematic)
+When you formally challenge an opponent to single combat before witnesses, they must accept unless willing to be branded a coward by all present. If accepted, the duel proceeds with honourable terms: first blood or surrender decides it. Their pride is already engaged; they will fight recklessly to prove themselves rather than strategically.
+

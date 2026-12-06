@@ -1,0 +1,45 @@
+[II] Cromwell | Heart: 3
+Caster: Level II: Arcane (Abjuration, Evocation)
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Influence)
+
+A solemn, world-weary leader who bears the weight of history on their shoulders and expresses it through brooding silences, dramatic monologues delivered at inopportune moments, and an unshakeable conviction that they alone understand the true stakes. Their melancholy is both armour and weapon - it shields them from petty concerns while unsettling everyone around them into taking things seriously. They see themselves as a tragic figure destined for greatness, though whether that greatness will be salvation or ruin remains unclear even to them.
+
+Cantrips:
+- Speak in a voice that echoes slightly larger than your body
+- Make shadows around you deepen momentarily
+- Cause a single tear to form without sadness
+- Whisper words only one person can hear across a room
+- Make your eyes briefly glow with inner light
+- Produce an aura of cold, still air
+
+1) Solemn Resolve (Social +WIS)
+When you declare your moral position to sway others' choices or resist being swayed yourself, roll+WIS.
+ WIN: They adopt your stance or abandon theirs; no one dares contradict you.
+ HIT: They waver and reveal their true priorities before deciding.
+ MISS: Your righteousness exposes a hypocrisy in yourself that someone notices.
+
+2) Brooding Presence (Social +CHA)
+When you enter a situation radiating solemn gravity, choose how to unsettle those present:
+- Make one person feel personally judged by history
+- Cast doubt on the legitimacy of whatever they're doing
+- Imply you know something terrible about their future
+- Silence all conversation for a moment that stretches too long
+
+3) Gloomy Monologue (Narrative)
+Once per session, when things are dire or decisions hang in balance, deliver a melancholic soliloquy about your regrets, the weight of leadership, or the futility of it all. Everyone who hears you gains a Clue about what truly matters in this situation, but they must endure your words first - no action can be taken until you finish.
+
+4) Dark Strategist (Exploration +INT)
+When you spend time plotting against an enemy or planning a complex scheme, roll+INT.
+ WIN: You discern their next move and position yourself to exploit it.
+ HIT: You learn one thing they intend but also reveal your own hand slightly.
+ MISS: Your overthinking leads you astray; you prepare for the wrong threat entirely.
+
+5) Melancholy Shield (Risk)
+Your brooding disposition makes you difficult to read or manipulate emotionally. When someone attempts to charm, frighten, or psychologically probe you, they must overcome your natural reserve first. You're immune to surprise emotional appeals but vulnerable to sustained, patient pressure over time.
+
+6) Grim Determination (Combat +CON)
+Once per session, when you've been reduced to Harm 4 or more and face defeat, roll+CON.
+ WIN: You rally and deal Harm 2 to your nearest foe; they falter at your unyielding will.
+ HIT: You keep fighting but suffer Harm 1 from the strain of pushing past your limits.
+ MISS: Your body gives out; you fall but manage one last word or gesture that haunts them.
+

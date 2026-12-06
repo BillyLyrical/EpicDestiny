@@ -1,0 +1,47 @@
+[I] Hippy Earth Mama | Heart: 2
+Caster: Level I: Primal (Flora)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Protection) Weapon(None) Armour(Light) Mobility(Foot) Kit(Medical, Esoteric)
+
+The Hippy Earth Mama heals with herbs, crystals, and deep empathy, drawing on ancient earth wisdom filtered through counterculture. She knows which plants cure what ailments, how to channel healing energy through stones, and where to find solace in yoga or tai chi. Her network of rock stars, roadies, and showbiz contacts owes her favors - she's traded remedies for backstage passes and spiritual advice for concert tickets. But her empathy makes her vulnerable; she absorbs others' pain as readily as she dispenses healing. Her remedies work, but they come with side effects; her wisdom is genuine, but sometimes leads astray. She moves between the sacred and the profane, offering transcendence while trading gossip about famous musicians' love lives.
+
+Cantrips:
+- Brew tea that calms or invigorates one person
+- Make a small plant grow rapidly or bloom
+- Sense someone's emotional state through their aura
+- Create a soothing scent that eases tension in a room
+- Find fresh water or edible plants in barren areas
+- Bind a small wound with leaf or natural fiber
+
+1) Herbal Remedy (Recovery +WIS)
+When you prepare and administer an herbal remedy or natural cure to someone, roll+WIS.
+ WIN: They're healed of their ailment or injury. Harm 1-2 is removed entirely; more serious conditions are eased significantly.
+ HIT: The remedy works but has a side effect - choose: they become drowsy for hours, develop an allergic rash (Harm 1), or you're now out of scarce ingredients.
+ MISS: The remedy backfires. They suffer Harm 2 from adverse reaction, and you've lost your materials.
+
+2) Empathic Connection (Social +CHA)
+When you sit with someone in silence, truly listening to their pain or joy without judgment, roll+CHA.
+ WIN: Choose two: learn what they're hiding; make them trust you completely; ease their emotional burden so they can think clearly; gain a Clue about their situation.
+ HIT: Choose one of the above, but you absorb some of their emotional weight - describe how it affects you for the rest of the scene.
+ MISS: Their emotions overwhelm you. You're shaken and distracted (describe how), and they sense your intrusion and become guarded or hostile.
+
+3) Rock Star Connections (Social)
+You know people who know people in showbiz, music, and entertainment. When you need something - a favor, information, access, or an introduction - you can call on these connections without rolling. However, every time you do, the GM adds one complication: they want something back; their help draws unwanted attention; or it costs you money or possessions you value.
+
+4) Crystal Healing (Magic +INT)
+When you use crystals, stones, or other natural objects to channel healing energy or protective wards, roll+INT.
+ WIN: The target is healed or protected as intended. If healing, remove Harm 1-3. If protecting, they gain a tangible advantage against the next threat they face (describe it).
+ HIT: It works, but you're left drained and vulnerable - describe your weakened state. Or the energy flows unpredictably, affecting someone else nearby in an unexpected way.
+ MISS: The energy misfires. You suffer Harm 1 from backlash, and the target gains no benefit or is even harmed (GM's choice).
+
+5) Yoga and Tai Chi (Risk +DEX)
+When you use your physical discipline to maintain balance, avoid danger, or move with grace under pressure, roll+DEX.
+ WIN: You're perfectly balanced and poised. Avoid the threat entirely or gain a clear advantage in the situation.
+ HIT: You find your center but it takes time - describe how this delays you or leaves an opening for others to exploit.
+ MISS: Your practice fails at the worst moment. You stumble, fall, or are thrown off balance, suffering Harm 1 and losing your position.
+
+6) Earth Wisdom (Exploration +WIS)
+When you're outdoors or connected to natural surroundings and face a problem that requires understanding of nature, seasons, weather, or the land itself, roll+WIS.
+ WIN: You perceive the solution clearly - the right path, the safe crossing, the edible plants, the coming storm. Describe it concretely.
+ HIT: You understand what's needed but it requires a risky compromise or has unintended consequences (describe them).
+ MISS: Your connection to the earth leads you astray. You misread signs and make the situation worse in a specific way (GM describes how).
+

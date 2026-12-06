@@ -1,0 +1,47 @@
+[II] The Cultist | Heart: 2
+Caster: Level II: Eldritch (Curse, Void)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Devotion) Weapon(Improvised) Armour(None) Kit(Esoteric)
+
+The Cultist trades in forbidden knowledge and carefully measured madness, always walking the razor's edge between power and self-destruction. Their greatest weapon is not magic but making reasonable people consider unreasonable things. They prepare rituals with obsessive precision, brand their victims with sigils of binding, and twist scripture until it serves their purposes. Every step toward summoning the old god costs them a piece of themselves or draws attention from things that should remain unnoticed.
+
+Cantrips:
+- Summon a momentary shadow that obscures vision for one person
+- Make an object feel unnaturally cold to anyone who touches it
+- Whisper words only one specific person can hear across a room
+- Cause candles or flames to burn blue briefly without explanation
+- Make a surface appear wet and slick for a single moment
+- Produce the sound of distant chanting or tolling bells
+
+1) Forbidden Invocation (Magic +INT)
+When you chant forbidden words to unnaturally influence reality, roll+INT.
+ WIN: Choose two: the effect is potent, leaves no evidence, or doesn't drain you.
+ HIT: Choose one.
+ MISS: The whispers answer too well; something unseen takes notice and moves closer.
+
+2) Mark of the Void (Magic +WIS)
+When you brand a victim with occult sigils to bind them as your pawn, roll+WIS.
+ WIN: They obey your subtle commands; choose two: they act naturally, forget the branding, or can be directed remotely.
+ HIT: Choose one, but the connection works both ways; their pain reaches you.
+ MISS: The marks burn you instead for Harm 1 and they remember everything about what you did.
+
+3) Ritual Preparation (Thematic)
+When you spend uninterrupted time preparing a dark ceremony, describe your arrangements to the GM. You gain Clues about the ritual's requirements and the GM must honour your preparations as fictional anchors for future moves. If interrupted before completion, lose one Clue.
+
+4) Maddening Truth (Social +CHA)
+When you reveal an awful cosmic secret to break someone's will, roll+CHA.
+ WIN: They're shaken to their core; choose two: they flee in terror, reveal a secret, or yield to your command.
+ HIT: Choose one, but they resist and are haunted; gain a Clue about what broke them.
+ MISS: They see you're the broken one; they turn on you or an ally does.
+
+5) Sacrificial Calculus (Risk +WIS)
+When you offer something precious for power, name your price and roll+WIS.
+ WIN: Get exactly what you needed from the sacrifice.
+ HIT: It comes with strings attached; choose one: it's temporary, it attracts attention, or it costs more later.
+ MISS: The hunger turns on you; Harm 2 and you lose something irreplaceable.
+
+6) False Prophet (Performance +CHA)
+When you twist scripture to manipulate followers into action, roll+CHA.
+ WIN: They obey fanatically; choose two: they act immediately, believe completely, or defend your authority.
+ HIT: Choose one, but one among them questions you privately.
+ MISS: They see the lies in your eyes; one turns traitor and reveals your plans.
+

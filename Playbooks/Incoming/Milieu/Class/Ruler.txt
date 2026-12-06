@@ -1,0 +1,41 @@
+[III] The Sovereign | Heart: 3
+Signature: Looks(Imposing) Background(Elite) Drive(Ambition) Weapon(Light) Armour(Standard) Mobility(Foot) Kit(Influence)
+
+The Sovereign rules not through one instrument of power but all of them, knowing when to strike with force, when to whisper promises, when to open the purse, and when to reveal secrets. You maintain a web of obligations, debts, and alliances that extends across your domain, each thread both strengthening and endangering your position. Your authority is absolute in appearance but fragile in reality - built on constant calculation, mutual suspicion, and the ever-present risk that one broken thread will unravel everything.
+
+1) The Iron Fist (COMBAT +STR)
+When you use violence or intimidation to enforce your authority or will, roll+STR.
+ WIN: You crush opposition completely; deal Harm 2 and they yield in fear.
+ HIT: Deal Harm 1 but create enemies who will plot against you later.
+ MISS: You fail to impose your will; take Harm 1 from retaliation.
+
+2) The Silver Tongue (SOCIAL +CHA)
+When you use lies, charm, or manipulation to influence someone's decisions, roll+CHA.
+ WIN: You deceive or persuade them completely and get what you want.
+ HIT: They are persuaded but harbour doubts that may surface later.
+ MISS: Your scheme is seen through; they expose or actively oppose you.
+
+3) The Golden Coin (NARRATIVE)
+When you spend money or offer bribes to shape events, choose one:
+- Bribe someone into loyalty; they serve faithfully until betrayed again
+- Fund an operation; gain immediate support but attract scrutiny from rivals
+- Buy off a threat; it vanishes for now but returns when richer
+
+4) The Blackmail (RISK +INT)
+When you expose or threaten to expose a secret to force compliance, roll+INT.
+ WIN: They comply immediately and fear your knowledge.
+ HIT: They comply but now know your methods; expect similar tactics from them.
+ MISS: The secret was false or already known; you look foolish and they gain leverage.
+
+5) The Spy (STEALTH +DEX)
+When you deploy agents to gather intelligence or sabotage enemy plans, roll+DEX.
+ WIN: Your network succeeds unseen; learn valuable information or cause damage.
+ HIT: Success, but your operation is nearly discovered; tighten security.
+ MISS: Caught or exposed; your agents are compromised and the target is warned.
+
+6) The Alliance (SOCIAL +WIS)
+When you form a pact with someone powerful to strengthen your position, roll+WIS.
+ WIN: You gain their trust and cooperation; benefit from their resources.
+ HIT: They cooperate but have demands or expectations you must eventually meet.
+ MISS: They betray or manipulate you for their own gain behind your back.
+

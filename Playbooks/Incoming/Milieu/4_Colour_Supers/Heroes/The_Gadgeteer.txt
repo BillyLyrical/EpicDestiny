@@ -1,0 +1,49 @@
+[I] The Gadgeteer | Heart: 2
+Signature: Looks(Unassuming) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+The Gadgeteer is a street-level hero who substitutes ingenuity for superpowers, carrying an arsenal of custom-built devices that turn any scrap heap into salvation. Meticulous and over-prepared, they plan contingencies for contingencies - until reality inevitably surprises them, forcing improvisation from whatever lies at hand. Their greatest strength (having the right tool) is also their weakness (bringing the wrong one), and their non-lethal philosophy constantly clashes with the brutal efficiency of their enemies. Underestimated as a mere tinkerer, they prove that creativity outlasts any gadget when the batteries die and the backup plan needs its own backup plan.
+
+Cantrips:
+- Grappler Gauntlet: wrist-mounted launcher for quick ascents or snagging objects; limited cable length, jams under stress
+- Flash-Bang Pellets: throwable non-lethal explosives that blind and deafen in a small radius; you are not immune either
+- Electro-Knuckles: brass knuckles wired to deliver a stunning shock; risks short-circuiting in water
+- Smoke Canister Belt: discreet pods releasing thick smoke when crushed; wind can ruin the effect entirely
+- Adhesive Gel Spray: quick-hardening goo that traps limbs or seals doors; useless if applied wrong
+- Sonic Distraction Beacon: emits high-pitched whine to lure enemies or disrupt comms; also annoys dogs and you
+
+1) Always Prepared (PERMISSION)
+When you declare you have the right gadget for the job and describe its effect, if you planned ahead or scouted first, you do - no roll needed. If caught off guard, roll+INT.
+ WIN: You have exactly what is needed; use it immediately.
+ HIT: You have something close but flawed - pick one: fragile (one use), obvious to observers, or limited range.
+ MISS: Wrong gadget entirely or it malfunctions on activation.
+
+2) Jury-Rigged Genius (CRAFTING +INT)
+When you spend a moment cobbling together a device from nearby materials, roll+INT.
+ WIN: Create a functional gadget that solves the immediate problem; describe its effect.
+ HIT: It works but pick one: fragile (one use), obvious to observers, or has an unexpected side effect.
+ MISS: The attempt backfires - your improvised device fails catastrophically and draws attention to you.
+
+3) Tactical Misdirection (STEALTH +DEX)
+When you deploy a gadget to distract, deceive, or create cover, roll+DEX.
+ WIN: Your targets are completely fooled; gain the upper hand or escape unnoticed.
+ HIT: It works but only briefly - act fast before they recover and realise what happened.
+ MISS: They see through it immediately and now know exactly where you are.
+
+4) Non-Lethal Takedown (COMBAT +INT)
+When you use a gadget to incapacitate an enemy with precision, roll+INT.
+ WIN: Your target is down - stunned, trapped, or disarmed without lasting harm.
+ HIT: They are slowed but not stopped; pick one: delayed effect, your gadget is spent, or you expose yourself while deploying it.
+ MISS: The device backfires on you (Harm 1) or they adapt and use your gadget against you.
+
+5) Gadget Overload (RISK +CON)
+When you activate multiple devices at once in a chaotic burst, roll+CON.
+ WIN: The combined effect overwhelms everyone nearby; describe the spectacular result.
+ HIT: It works but pick two: one gadget fails, you are left vulnerable, or collateral damage occurs to objects around you.
+ MISS: Cascading failure - your gadgets chain-react, dealing Harm 2 to everyone nearby including yourself.
+
+6) Reverse Engineer (EXPLORATION +WIS)
+When you study an enemy's tech, weapon, or trap to find its weakness, roll+WIS.
+ WIN: You understand it well enough to exploit a flaw or repurpose it against them; gain a Clue about their methods.
+ HIT: You learn something useful but pick one: takes extra time, risks triggering a failsafe, or only works once.
+ MISS: You tamper with something dangerous and alert your enemy to your presence.
+

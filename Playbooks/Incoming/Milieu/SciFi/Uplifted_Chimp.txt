@@ -1,0 +1,38 @@
+[II] Uplifted Chimp | Heart: 3
+Signature: Looks(Exotic) Background(Academic) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical)
+
+The product of ambitious genetic experimentation, you possess human-level intelligence housed in an evolved primate body. Your mind schemes and plans while your instincts urge simpler, more direct action. Humans see fur and fangs; they do not perceive the calculating intellect behind your eyes. You navigate a world that treats you as clever animal rather than person, constantly proving your worth through cunning, strength, and unshakeable loyalty to those who accept you. Your greatest triumphs come when you bridge civilized strategy and primal power - but at moments of stress, ancient urges surface, reminding everyone present exactly what you are.
+
+1) Primal Reflexes (Risk +DEX)
+When danger strikes suddenly and you react on instinct rather than thought, roll+DEX.
+ WIN: You evade harm entirely, slipping through the chaos unscathed.
+ HIT: You avoid the worst but end up in a precarious position or take Harm 1.
+ MISS: Your instincts betray you; you stumble into greater danger and take Harm 2.
+
+2) Strength of the Forest (Combat +STR)
+When you need raw, primal power beyond normal human limits, roll+STR.
+ WIN: You perform your feat of incredible strength cleanly and effectively.
+ HIT: You succeed but the exertion leaves you winded or causes unintended destruction that draws unwanted attention.
+ MISS: Your strength creates a worse problem than it solved and you take Harm 1 from overexertion.
+
+3) Cunning Mimicry (Social +CHA)
+When you imitate human behaviour, speech patterns, or social cues to blend in among them, roll+CHA.
+ WIN: Your mimicry is flawless; even the most observant humans are completely fooled.
+ HIT: It is convincing but incomplete; you must think quickly to maintain the ruse under scrutiny.
+ MISS: Your attempt comes across as clumsy or mocking, drawing suspicion or outright anger.
+
+4) Pack Tactics (Combat)
+When you fight alongside allies, you may always coordinate your actions without rolling. Once per scene, when an ally would take Harm from an attack, you may interpose yourself to reduce their Harm by 1 (to a minimum of 0). If the original Harm was 3 or more, you take Harm 1 instead.
+
+5) Empathic Bond (Social +WIS)
+When you connect deeply with another creature, choose one:
+- Learn their hidden fear or intention; they notice you probing.
+- Soothe them briefly; absorb their distress (Harm 1 if intense).
+- Win their temporary loyalty; they demand payment later.
+
+6) Uncanny Problem-Solver (Exploration +INT)
+When you use your enhanced intelligence and creativity to solve a complex problem, roll+INT.
+ WIN: You devise a clever solution that impresses allies and confounds enemies alike.
+ HIT: Your solution works but requires a risky compromise or sacrifice from someone involved.
+ MISS: Your attempt creates a new, worse problem for everyone present.
+

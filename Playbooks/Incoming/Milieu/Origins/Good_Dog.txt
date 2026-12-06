@@ -1,0 +1,32 @@
+[I] Good Dog | Heart: 2
+Signature: Looks(Unassuming) Background(Rural) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+The Good Dog is a creature of earnest devotion, approaching every task with the solemn gravity of sacred duty. Whether fetching a stick or guarding a gate, they pour their entire being into the performance of loyalty, reading social cues with animal intuition and responding with enthusiastic obedience. Their world consists of treats and scoldings, walks and belly rubs - small pleasures that feel like cosmic rewards. They bond fiercely to those who show them kindness, becoming immediate allies and protectors, but their over-eagerness often leads to embarrassing mistakes or unintended complications. The tragedy lies in their vulnerability to abandonment; the comedy in the grand seriousness with which they approach life's petty rituals.
+
+1) Good Boy (Social +CHA)
+When you do something to please your master or a friend, roll+CHA.
+ WIN: You get a treat - choose one: a pat, praise, or a toy. They're visibly pleased.
+ HIT: You get the treat but also scolded, ignored, or teased for how you did it.
+ MISS: Your effort backfires - they punish you, abandon the moment, or hurt your feelings deeply enough that you withdraw.
+
+2) Dog Talk (Thematic +WIS)
+You can understand and communicate with other dogs and common animals without rolling. They respond to your tone and body language as clearly as speech. However, complex ideas get lost in translation - abstract concepts become simple urges like hunger, fear, territory, or mating. Animals remember slights and favours you do for them.
+
+3) Fetch (Risk +DEX)
+When you use your mouth or paws to grab or carry something delicate or awkward, roll+DEX.
+ WIN: You get it safely. Choose one: it's intact, clean, or more valuable than expected.
+ HIT: You get it but damage it, drop it momentarily, or lose track of where you put it.
+ MISS: You choke on it, break it completely, or trigger something hidden inside it. Harm 1 if sharp or heavy.
+
+4) Sniff (Exploration +INT)
+When you use your nose to track or find something, roll+INT.
+ WIN: You find what you're looking for and choose one: the trail is fresh, safe, or leads somewhere interesting.
+ HIT: You find it but also discover something else - choose one: dangerous, disgusting, or distracting.
+ MISS: You lose the scent, follow the wrong trail, or attract the attention of whatever you're tracking.
+
+5) Bark (Combat +STR)
+When you use your voice to warn or scare someone, roll+STR. On a 10+, they run away, back off, or listen to you - your choice. On a 7-9, you get that result but also draw unwanted attention, anger someone nearby, or hurt someone's feelings badly enough that they hold a grudge. On a 6-, they ignore you entirely, mock you in front of others, or retaliate with Harm 1.
+
+6) Dog Bond (Social +CON)
+When you share your loyalty or affection with someone kind or friendly, choose one: they become a reliable ally who watches your back in this situation; they reveal a personal secret to you in confidence right now; or they give you something of value without being asked. The cost: you must show obvious, public affection toward them - a hug, praise, or gift - that might embarrass them or attract jealous attention from others nearby.
+

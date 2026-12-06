@@ -1,0 +1,41 @@
+[II] Warrior | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+The Warrior is a solitary fighter bound by pride and oath, seeking glory through combat that echoes beyond death. They fight alone but crave recognition, making vows with their blade and measuring worth in scars earned and foes bested. Every victory costs something - blood, memory, honour - and the weight of their name grows heavier with each battle won.
+
+1) My Weapon is My Oath (COMBAT +STR)
+When you draw your weapon with intent to fight a specific foe or purpose, roll+STR.
+ WIN: You declare your vow aloud; the foe must acknowledge it before striking first, giving you the opening.
+ HIT: Your vow binds you tightly - if you break it, suffer Harm 1 and they gain a Clue about your weakness.
+ MISS: The oath feels hollow; your weapon slips or jams, and the foe strikes (Harm 2).
+
+2) No Retreat, No Surrender (RISK +CON)
+When you refuse to fall despite being downed or mortally wounded, roll+CON.
+ WIN: You rise roaring and make a free attack that deals Harm 3; enemies hesitate.
+ HIT: You rise but your body rebels - take Harm 1 and drop your weapon.
+ MISS: You collapse and cannot move; the nearest enemy moves to finish you (Harm 2).
+
+3) The Name I Earned (SOCIAL +CHA)
+When you declare your name before a worthy foe or crowd, roll+CHA.
+ WIN: Your legend precedes you - the foe hesitates, giving you the first strike or concession.
+ HIT: They recognize the name but mock it; they reveal a past wrong or challenge your honour.
+ MISS: Your name means nothing here, or worse - it's been sullied. Take Harm 1 from their contemptuous attack.
+
+4) I Know the Weight of Strength (EXPLORATION +WIS)
+When you size up a warrior in combat, studying their stance and scars, roll+WIS.
+ WIN: You see their true nature - learn their greatest strength or deepest fear as a Clue.
+ HIT: You sense something but it's ambiguous; gain a half-Clue that may mislead.
+ MISS: You misjudge them completely; your next attack against them deals no Harm.
+
+5) Blood is the Price (THEMATIC +INT)
+When you choose to push past your limits in combat, feeding on the fight itself, roll+INT.
+ WIN: You deal Harm 4 and heal yourself of one wound; the blood fuels you.
+ HIT: You deal Harm 3 but take Harm 1 from the exertion; bloodlust clouds your judgement.
+ MISS: The bloodlust takes over - you attack the nearest living thing, ally or foe (Harm 2).
+
+6) One Against the Horde (COMBAT +DEX)
+When you fight multiple enemies alone and refuse backup, roll+DEX.
+ WIN: You turn the tide; after combat, one enemy yields and becomes a follower.
+ HIT: You hold your ground but are overwhelmed - take Harm 2 and drop to one knee.
+ MISS: You're surrounded and disarmed; enemies close in for the killing blow (Harm 3).
+

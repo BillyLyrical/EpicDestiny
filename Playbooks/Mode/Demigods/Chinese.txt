@@ -1,0 +1,50 @@
+[II] Celestial Mandate | Heart: 3
+Caster: Level II: Primal (Elemental)
+Signature: Looks(Imposing) Background(Clerical) Drive(Duty) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A demigod descended from ancient Chinese celestial pantheons, wielding authority over elements, spirits, and mortal fate. You carry heaven's mandate but answer to its bureaucracy; your miracles require paperwork, your boons attract hungry ghosts, and your divine visage terrifies even those you mean to bless. Every act of power risks upsetting the cosmic balance - rivers dry, fires rage, zodiac animals vanish - yet without your intervention, mortals drift into oblivion. You are both judge and petitioner, rising from ashes while something always follows you back from the spirit world.
+
+Cantrips:
+- Paper Talisman's Might: A written charm ignites, sticks to surfaces, or repels nearby spirits briefly.
+- Tea of Forgotten Memories: A sip makes a mortal forget the last hour entirely.
+- Shadow Puppetry: Your hands cast living shadows that whisper secrets or mimic gestures silently.
+- Lotus Step: You tread on water or delicate surfaces without ripples or breaking them.
+- Eight Trigrams Glimpse: Toss coins or bones to receive a clear yes/no omen about one question.
+- Dragon Scale Ward: A touch grants temporary resistance, reducing the next Harm you take by 1.
+
+1) Mandate of Heaven (Social +CHA)
+When you invoke divine authority to judge a mortal's worth or settle a dispute by heavenly decree, roll+CHA.
+ WIN: The heavens respond - favour shines on the righteous, misfortune befalls the wicked as you declare.
+ HIT: Your judgement is true but celestial balance demands payment; someone innocent nearby suffers Harm 1 or loses something precious.
+ MISS: The celestial bureaucracy rejects your petition; a heavenly clerk arrives demanding paperwork and your authority is publicly questioned.
+
+2) Dragon's Whisper (Exploration +WIS)
+When you channel the wisdom of ancient dragons to discern the true nature of a person, place, or object, roll+WIS.
+ WIN: Gain profound insight and one Clue about its deepest secret or vulnerability.
+ HIT: The knowledge comes but you draw the attention of something draconic and possessive that now watches you.
+ MISS: A jealous dragon spirit claims the knowledge as its own; it approaches you demanding tribute or a favour in return.
+
+3) Five Elements Harmony (Magic +INT)
+When you manipulate the balance of Wu Xing to reshape your surroundings, roll+INT.
+ WIN: The elements obey - fire dances, earth trembles, water bends exactly as you will them.
+ HIT: One element rebels or overflows unpredictably, creating a minor complication for everyone present.
+ MISS: Elemental imbalance causes a local disaster; rivers dry, fires rage, or the ground splits open dealing Harm 2 to those nearby.
+
+4) Ghost-Faced Judge (Social +CON)
+When you reveal your divine visage to intimidate the unworthy or compel obedience through awe, roll+CON.
+ WIN: They are struck with terror or awe, frozen in place or fleeing without resistance.
+ HIT: They resist but their soul is marked; the underworld's attention now turns toward them permanently.
+ MISS: They see through your guise and mock you openly; your divine authority is exposed as hollow to all present.
+
+5) Monkey's Cunning (Risk +DEX)
+When you trick or outwit an opponent using playful deception, illusions, or misdirection, roll+DEX.
+ WIN: They are utterly fooled and you gain the upper hand in any contest or negotiation.
+ HIT: They see through it but underestimate your true intentions anyway; they act on false assumptions.
+ MISS: Your deception backfires spectacularly; the opponent gains advantage and everyone laughs at your expense.
+
+6) Phoenix's Renewal (Recovery +WIS)
+When you sacrifice something precious to rise from failure, defeat, or near-death, roll+WIS.
+ WIN: You return stronger with a boon from the ashes - recover all Harm and gain one Clue about your path forward.
+ HIT: You return but part of you is still burning; take Harm 1 that cannot be healed until you complete a significant task.
+ MISS: What you sacrificed was more important than you realised; it is gone forever and something else takes its place.
+

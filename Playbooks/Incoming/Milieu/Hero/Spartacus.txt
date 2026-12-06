@@ -1,0 +1,41 @@
+[III] Spartacus | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Rebellion) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A betrayed ally turned gladiator turned rebel leader, you embody the arc from chains to defiance. You fight not for glory or gold but for the simple truth that no one should live bound. Your presence turns skirmishes into uprisings and hope into a weapon sharper than any blade - though the cost of freedom rises with each step toward it.
+
+1) Chains of Betrayal (Risk +STR)
+When you break free from bonds or obligations imposed by those who betrayed your trust, roll+STR.
+ WIN: You shatter your chains completely. Your former masters lose control over you and any others bound like you.
+ HIT: You break free but your escape is noticed. Take Harm 1 as they try to recapture you.
+ MISS: The bonds hold - or worse, tighten. A nearby ally is seized instead as you struggle.
+
+2) Gladiator's Resolve (Recovery +CON)
+When you endure pain, torture, or exhaustion while performing for an audience that expects your defeat, roll+CON.
+ WIN: You stand firm despite everything. The crowd turns against your tormentors; they must stop or face the mob.
+ HIT: You endure but take Harm 1. The crowd is impressed but your enemies press on, bolder now.
+ MISS: You falter visibly. Take Harm 2 and your captors gain a Clue about how to break you permanently.
+
+3) Rise of the Rebellion (Social +CHA)
+When you rally slaves, prisoners, or the downtrodden to take up arms against their masters, roll+CHA.
+ WIN: They rise with you immediately, armed and ready. Your numbers swell as word spreads.
+ HIT: Many join but some hesitate. You gain followers but must prove yourself in combat before they fully commit.
+ MISS: Only a few follow. The rest scatter or inform their masters of your gathering place.
+
+4) Blade of Vengeance (Combat +DEX)
+When you fight an enemy who has personally wronged you - not just any foe, but one specific to your history, roll+DEX.
+ WIN: You strike them down decisively. Others watching are shaken and may yield or flee.
+ HIT: You wound them but they land a blow first - take Harm 1. The fight continues with renewed fury from both sides.
+ MISS: Your vengeance fails; your enemy gains the upper hand and deals you Harm 2.
+
+5) The People's Champion (Thematic +INT)
+When you make a hard decision that sacrifices your own safety, comfort, or ambition for your followers' benefit, roll+INT.
+ WIN: Your choice proves wise beyond doubt. Your people are united and stronger because of it; enemies take notice.
+ HIT: It works but creates a new problem - perhaps resentment from those who disagree with the sacrifice you made.
+ MISS: Your sacrifice is wasted. Your people suffer anyway and openly question your leadership.
+
+6) Legacy of Defiance (Narrative +STR)
+When you face death or capture knowing it will inspire others to continue the fight after you're gone, roll+STR.
+ WIN: Your defiance becomes legend in that moment. Those who witness it are emboldened beyond reason; they press on despite overwhelming odds.
+ HIT: You inspire some but your enemies work immediately to erase your name and deeds from memory. The legacy is contested.
+ MISS: You die forgotten or remembered as a fool. The rebellion falters without its symbol of hope.
+

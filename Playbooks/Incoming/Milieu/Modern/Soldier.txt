@@ -1,0 +1,41 @@
+[II] Soldier | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+The Soldier is a professional of violence, trained to impose order on chaos through discipline, planning, and coordinated action. They believe in the chain of command, the value of preparation, and that any situation can be handled with the right tactics - until they face something no drill prepared them for. Their greatest strength (reliance on training and teamwork) becomes their weakness when improvisation is needed or others fail to follow orders.
+
+1) Suppressive Fire (COMBAT +DEX)
+When you lay down suppressive fire to pin enemies in place, roll+DEX.
+ WIN: Your fire is devastating; enemies are pinned and your allies can maneuver freely.
+ HIT: Enemies take cover but one breaks through or your position is revealed.
+ MISS: Your fire is ineffective; an enemy returns accurate fire (Harm 2) or advances on you.
+
+2) Ambush (RISK +WIS)
+When you spring a prepared ambush, roll+WIS.
+ WIN: The ambush is perfect; enemies are caught completely off guard and suffer Harm 3 before they can react.
+ HIT: The ambush works but your position is compromised or one enemy escapes to warn others.
+ MISS: Your ambush fails; the enemy counter-attacks you while you're still in formation (Harm 2).
+
+3) Assault Position (COMBAT +STR)
+When you lead a direct assault on a defended position, roll+STR.
+ WIN: You overwhelm the defenders and take the position with minimal losses to your unit.
+ HIT: You take the position but at heavy cost; your unit suffers Harm 2 or is left exposed.
+ MISS: The assault falters under fire; you must retreat (Harm 1) or press on into a killing field.
+
+4) Hold the Line (RISK +CON)
+When you stand firm against superior force, roll+CON.
+ WIN: You hold your ground unshaken; the enemy attack breaks against you like water on stone.
+ HIT: You hold but barely; your position is damaged or one defender falls (Harm 3).
+ MISS: The line breaks; you're overrun and must fall back in disorder (Harm 2 to you or a comrade).
+
+5) Rally (SOCIAL)
+When you rally your unit under pressure, pick one:
+- They hold their ground against any odds for the rest of the scene.
+- One person finds the nerve to attempt something reckless but potentially decisive.
+- Everyone nearby gains confidence; they'll trust your next order without question.
+
+6) Direct Fire (SOCIAL +INT)
+When you coordinate your unit's fire on a target, roll+INT.
+ WIN: Your direction is flawless; the combined fire destroys the target completely.
+ HIT: The target is hit but survives or your coordination exposes one of your people to return fire.
+ MISS: Your orders are misinterpreted; friendly fire wounds an ally (Harm 2) or the attack misses entirely.
+

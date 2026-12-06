@@ -1,0 +1,46 @@
+[I] The Urban Survivor | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge, Survival)
+
+You know every alley, sewer grate, and abandoned building in the city because you have lived among them. You move through the urban underbelly like a ghost - unseen until it is too late for those who hunt you. The streets are your shelter, your arsenal, and your enemy; you survive by being invisible, adaptable, and always ready to vanish into the shadows that birthed you.
+
+Cantrips:
+- Sewer Ghost Maneuver: Pre-planned escape route through storm drains or abandoned tunnels.
+- Newspaper Armour: Layers of scavenged materials provide 1 Armour but look like rags.
+- Bottlecap Caltrops: Scatter modified caps and broken glass to slow pursuers.
+- Graffiti Code: Hidden markings only the streetwise understand for messages or warnings.
+- Flash-Bang Trash: Rigged canister of powdered chemicals for a quick, dirty distraction.
+- Rat Familiar: A trained city rat that fetches small items or scouts ahead unseen.
+
+1) Ghost in the Streets (Stealth +DEX)
+When you move unseen through the city's underbelly - alleys, rooftops, sewers, or abandoned buildings - roll+DEX.
+ WIN: You vanish without a trace, leaving no evidence of your passage.
+ HIT: You leave one clue behind; choose: a footprint, a whispered sound, or a discarded item.
+ MISS: They see you clearly and someone else nearby notices too.
+
+2) Rat King's Bargain (Social +CHA)
+When you call upon the unseen networks of the city's dispossessed - tramps, thieves, night workers - roll+CHA.
+ WIN: Choose one: vital information about a target, a hidden path through the district, a small favour from streetfolk, warning of approaching danger, or a momentary distraction created for you.
+ HIT: You get what you need but owe a favour; the GM names it when collected.
+ MISS: They betray your location to whoever is looking for you.
+
+3) Shadow Strike (Combat +DEX)
+When you ambush a foe from darkness - an alley, doorway, or shadowed corner - roll+DEX.
+ WIN: Deal Harm 2 and vanish before they can retaliate.
+ HIT: Deal Harm 1; choose one: leave a trace of yourself, take a glancing blow (Harm 1), or alert nearby reinforcements.
+ MISS: They dodge your strike and grab you in the darkness.
+
+4) Nothing But Scraps (Crafting)
+When you scavenge and improvise a tool or weapon from urban debris - wire, glass, wood, metal scraps - you create something functional but flawed. It works for one specific purpose: cutting, bludgeoning, locking, signalling, climbing, or distracting. It breaks after use or when subjected to stress beyond its obvious fragility.
+
+5) Eyes in the Dark (Exploration +WIS)
+When you spend time observing a location or person from hiding - a dumpster, fire escape, or boarded window - roll+WIS.
+ WIN: Ask three questions from this list: What is their routine? Where are they weak? What secret do they keep? Which exit will they use? When are they most vulnerable? What valuables do they carry?
+ HIT: Ask one question; the GM decides if they notice something is off.
+ MISS: They spot you watching and now know you are interested in them.
+
+6) Unbreakable (Risk +CON)
+When you endure hardship, deprivation, or torture - cold, hunger, beatings, or interrogation - roll+CON.
+ WIN: You suffer no lasting effects and may turn the situation to your advantage.
+ HIT: You hold out but choose one: take Harm 1 from exhaustion, leave a mark they will remember, or become indebted to someone dangerous.
+ MISS: You break; they get what they want from you.
+

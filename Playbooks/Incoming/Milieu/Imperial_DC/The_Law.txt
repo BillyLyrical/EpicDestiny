@@ -1,0 +1,41 @@
+[III] The Law (Praetor) | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Republic is a corpse, but you intend to carve your name into its ribs before it rots. You don't believe in justice; you believe in leverage, precedent, and the careful application of pressure at precisely the right moment. Like some ancient Praetor reborn in marble corridors and press conferences, you wield law not as truth but as weapon—invoking tradition real or fabricated, turning allies against one another with whispered promises, and spinning every disaster into opportunity. Your office is a stage, your paperwork a gladius, and the mob's attention a commodity to be bought, distracted, and sold.
+
+1) I Dissent (Loudly and With Paperwork) (PERFORMANCE +CHA)
+When you publicly denounce an opponent's maneuver, exposing their hypocrisy or corruption to witnesses who matter, roll+CHA.
+ WIN: Their reputation crumbles before the assembled crowd; they must yield ground or retreat in disgrace. A rival faction takes notice and offers you their support.
+ HIT: They lose face, but choose one: they retain a legal pretext for retaliation, or your own past indiscretions surface in the same breath.
+ MISS: The denunciation backfires spectacularly; they turn it into proof of your malice and gain the crowd's sympathy instead.
+
+2) Senatorial Privilege (THEMATIC +INT)
+When you invoke ancient precedent, real or fabricated, to justify an underhanded action before those who value tradition, roll+INT.
+ WIN: They accept your citation as binding; the action stands as legitimate if not moral, and no one dares challenge it openly.
+ HIT: It works for now, but choose one: a sharp-eyed scholar notes the discrepancy and will pursue it, or you must produce supporting documents that may not exist.
+ MISS: Someone in the room recognises the fabrication; your authority is mocked and the action is rejected outright.
+
+3) Backroom Gladius (SOCIAL +WIS)
+When you leverage blackmail, coercion, or a past favour to force someone's compliance in private, roll+WIS.
+ WIN: They fold completely; you gain their explicit agreement and a tangible token of their obligation that you can produce later if needed.
+ HIT: They obey for now, but choose one: they harbour deep resentment and will seek payback when convenient, or your evidence is messier than realised and could implicate you.
+ MISS: They see through your leverage; instead of complying, they expose your attempt to mutual acquaintances as desperate and underhanded.
+
+4) Bread and Circuses (PERFORMANCE +CHA)
+When you distract the public or press with a spectacle, scandal, or hollow concession to divert attention from your real aims, roll+CHA.
+ WIN: The mob is thoroughly appeased; their attention shifts entirely and you can act on your true objective without scrutiny for the duration of this affair.
+ HIT: It works temporarily, but choose one: you must sacrifice a useful pawn to maintain the distraction, abandon a personal principle publicly, or make a real concession that costs you something tangible.
+ MISS: The spectacle collapses under its own weight; instead of distracting them, it draws more attention to your situation and inflames public suspicion.
+
+5) The Fifth Column (SOCIAL +INT)
+When you turn an enemy's ally against them through whispered promises, threats, or carefully timed revelations, roll+INT.
+ WIN: They defect openly to your side, delivering you a critical advantage and leaving your enemy exposed without warning.
+ HIT: They are swayed but demand something concrete in return; choose one: pay the price immediately from your own resources, or promise them double later with a written instrument they can enforce.
+ MISS: Your approach is discovered; instead of defecting, the ally warns your enemy and tightens their loyalty out of suspicion and fear.
+
+6) Cui Bono? (NARRATIVE +WIS)
+When you spin a disaster or defeat into a hidden victory through careful narrative control and selective disclosure, roll+WIS.
+ WIN: You not only salvage the situation but profit from it; gain a tangible asset, a new ally's explicit support, or a documented advantage extracted from the wreckage.
+ HIT: You mitigate the damage, but choose one: let someone else take the public fall for the failure, or burn a bridge with a faction whose goodwill you may need later.
+ MISS: The spin unravels publicly; instead of salvaging anything, you compound the disaster and become personally blamed for both the original failure and your clumsy attempt to cover it.
+

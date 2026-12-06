@@ -1,0 +1,38 @@
+[III] Finch | Heart: 2
+Signature: Looks(Eccentric) Background(Elite, Outsider) Drive(Survival, Curiosity) Weapon(Improvised) Armour(Light) Mobility(Vehicle) Kit(Technical, Subterfuge)
+
+A reclusive tech genius operating from hidden workshops and buried bunkers, haunted by past betrayals and powerful enemies. You build solutions no one else can imagine while preparing for threats that may never come - until they do. Your brilliance isolates you; your paranoia keeps you alive. The line between genuine danger and imagined conspiracy blurs with each new threat, real or otherwise.
+
+1) Shadow Architect (Crafting +INT)
+When you design or engineer a solution using your off-the-grid workshop and resources, roll+INT.
+ WIN: Your creation works flawlessly and gives you a decisive advantage in the situation.
+ HIT: It works but is unstable, requires rare components, or draws unwanted attention from nearby observers.
+ MISS: The design backfires catastrophically - it breaks, malfunctions at the worst moment, or exposes your location to enemies.
+
+2) Paranoia Pays Off (Risk +DEX)
+When you take precautions against a potential threat or betrayal before it materialises, roll+DEX.
+ WIN: Your preparations save you from harm and put you in a position of advantage over whoever threatened you.
+ HIT: You avoid the immediate danger but waste resources, alienate an ally who thought you distrusted them, or reveal your hand too soon.
+ MISS: Your paranoia blinds you to the real threat - you prepare for the wrong thing and are caught completely off guard by what actually happens.
+
+3) Cold War Secrets (Social +CHA)
+You maintain a network of old contacts, retired agents, and classified files from decades past. When you need information, resources, or assistance that ordinary people cannot access, you can call in favours or dig up old records. The GM tells you what is available but it always comes with strings attached - someone wants something back, the information is outdated, or calling this contact wakes up sleeping dogs.
+
+4) Off-the-Grid Survival (Recovery +CON)
+When you retreat to your hidden bunker, safehouse, or stockpile to endure a crisis, roll+CON.
+ WIN: You weather the storm unscathed and emerge with enough supplies to help others as well.
+ HIT: You survive but your supplies are depleted, your safehouse is compromised, or you are stuck there longer than planned.
+ MISS: Your preparations fail - power outage, food spoilage, structural damage - leaving you exposed and vulnerable when you needed protection most.
+
+5) Ghost in the Machine (Exploration +INT)
+When you hack, sabotage, or manipulate a system remotely through your network of satellites, drones, or buried cables, roll+INT.
+ WIN: You gain complete control over the system and no one traces your actions back to you.
+ HIT: You succeed but leave a digital trail, trigger automated countermeasures, or temporarily disrupt other systems as collateral damage.
+ MISS: Your intrusion is detected immediately and traced directly to your known locations - enemies now know exactly where to strike.
+
+6) Calculated Risk (Thematic +WIS)
+When you take a dangerous or morally questionable action to achieve your goals, choose one:
+- Sacrifice an asset (equipment, contact, location) to guarantee success but lose it permanently
+- Push forward without backup for a chance at greater reward but accept Harm 1 if anything goes wrong
+- Compromise your principles to gain immediate advantage but create lasting resentment from those who notice
+

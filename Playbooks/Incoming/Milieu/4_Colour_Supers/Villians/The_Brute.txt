@@ -1,0 +1,46 @@
+[I] The Brute | Heart: 4
+Signature: Looks(Imposing) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Combat)
+
+Raw, unfiltered force wrapped in skin and bone. You do not need finesse when your fists can crack concrete and your presence makes grown men wet themselves. You are the wrecking ball they send in when subtlety has failed - or when they want to send a message that will be remembered. Your reputation precedes you: doors open, fights end before they begin, and anyone who has ever crossed you knows exactly what happens next. But for all your power, there is something simple about you, something predictable. And in this line of work, being predictable can get you killed.
+
+Cantrips
+- Swing a burlap sack stuffed with bricks like a flail.
+- Punch through wood and thin metal with reinforced knuckles.
+- Tear a door from its hinges for shield or battering ram.
+- Flash prison tattoos that tell stories of violence past.
+- Block hallways and alleys with your sheer bulk alone.
+- Hurl broken bottles, loose bricks, or chairs with lethal aim.
+
+1) Unstoppable Force (COMBAT +STR)
+When you charge through an obstacle or at an enemy, roll+STR.
+ WIN: You smash through, dealing Harm 2 to whatever was in your way and reaching your target unimpeded.
+ HIT: You break through but take Harm 1 from the impact or leave yourself exposed as you barrel past.
+ MISS: You crash into it hard - take Harm 2 and the obstacle (or enemy) is still standing, now watching you groggily recover.
+
+2) Pain Don't Hurt (RISK +CON)
+When you push through injury to keep fighting or functioning, roll+CON.
+ WIN: The pain fades into background noise; you act as if unharmed and gain a Clue about what is actually wrong with your body.
+ HIT: You power on but the injury worsens - take Harm 1 now and mark that it will trouble you later (GM describes how).
+ MISS: Your body rebels - take Harm 2 and you must stop or risk collapsing entirely.
+
+3) Grapple & Grin (SOCIAL +CHA)
+When you seize someone in your grip and bare your teeth at them, roll+CHA.
+ WIN: They freeze with terror; you can demand anything reasonable and they will comply, or you can hurt them as much as you like.
+ HIT: They are trapped but still fighting back - you hold them but must choose between hurting them or letting them go.
+ MISS: They slip free and now they are not just scared - they are furious and looking for an opening to strike.
+
+4) Intimidation Display (PERMISSION)
+When you enter a room, confront a group, or stand your ground against smaller opponents, any opponent who is physically smaller than you or less committed must either back down, declare their intent openly, or flee. Those who match or exceed you in size or resolve are unaffected.
+
+5) Human Weapon (RISK +DEX)
+When you grab something from your surroundings to use as a weapon on the fly, roll+DEX.
+ WIN: You turn it into an effective weapon - deal Harm 2 with it and it holds together for the fight.
+ HIT: It works but is crude - deal Harm 1 and it breaks after one use, or you fumble slightly giving your foe a moment to react.
+ MISS: It backfires - take Harm 1 from it breaking in your hands or slipping away, and your foe sees your desperation.
+
+6) Last One Standing (CHOICE)
+When you find yourself the only one left fighting on your side, choose one:
+- Roar and stun nearby foes; they must react to you first.
+- Attack recklessly: deal Harm 2 but take Harm 1 yourself.
+- Stand tall; foes must attack openly, drawing attention.
+

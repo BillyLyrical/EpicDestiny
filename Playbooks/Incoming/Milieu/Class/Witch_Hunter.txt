@@ -1,0 +1,50 @@
+[II] Witch Hunter | Heart: 3
+Caster: Level I: Divine (Banishing, Holy)
+Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A fanatical pursuivant of witchcraft and heresy, armed with bogus proofs and genuine conviction. You smell the Devil's work in every mole, birthmark, and unexplained misfortune. Your zeal is infectious, your methods questionable, and your faith absolute - until something real answers back.
+
+Cantrips:
+- Trace salt line that burns those who cross it
+- Make iron filings reveal hidden enchantments
+- Speak in a voice that compels brief silence
+- Produce a convincing holy relic from thin air
+- Smell witchcraft within ten feet (once per day)
+- Bind wrists with spectral rope for one minute
+
+1) By the Signs I Shall Know Thee (Social +CHA)
+When you accuse someone of witchcraft before witnesses, roll+CHA.
+ WIN: They are condemned on the spot; witnesses turn hostile to them and offer you their aid.
+ HIT: Accusation sticks but doubt is sown; choose one - they demand a formal trial you must oversee, or half the witnesses openly question your evidence.
+ MISS: The crowd turns on you as a madman or fraud; you take Harm 1 from thrown objects or are dragged away by local constables.
+
+2) The Devil's Mark (Exploration +INT)
+When you search a suspect for signs of witchcraft, roll+INT.
+ WIN: You find undeniable proof - a mark, charm, or familiar that convinces any observer; gain 1 Clue about their practices.
+ HIT: You find something suspicious but inconclusive; press the issue and they may confess under pressure, or let it go and search again later.
+ MISS: Your search reveals nothing - or worse, you discover a mark on yourself that could implicate you in witchcraft.
+
+3) Burn the Heretic (Risk +CON)
+When you publicly execute a suspected witch or heretic, roll+CON.
+ WIN: The execution is a flawless spectacle; your authority is cemented and all present are terrified into obedience for days.
+ HIT: It proceeds but with complication; choose one - the crowd is horrified and some whisper against you, the accused curses you with their dying breath (you take Harm 1), or a powerful enemy takes note of your methods.
+ MISS: The execution goes horribly wrong - the pyre fails, the rope breaks, or the accused escapes in the chaos; your authority crumbles before everyone's eyes.
+
+4) The Inquisitor's Gaze (Social +INT)
+When you interrogate a suspect with righteous fury, roll+INT.
+ WIN: They break completely, confessing to everything and naming accomplices; gain 2 Clues about the witch network.
+ HIT: They confess but their answers are vague or deliberately misleading; you must dig deeper or accept partial truth.
+ MISS: Their defiance shakes your confidence; they see your doubt and press their advantage, possibly turning the interrogation against you.
+
+5) Witchfinder General (Narrative +CHA)
+When you declare a town or area infested with witchcraft, roll+CHA.
+ WIN: The people rally to your cause; you gain temporary authority over the area including command of local militia and resources for one week.
+ HIT: Support is divided; some back you while others resist - the GM tells you which faction opposes you and what they control.
+ MISS: Open rebellion erupts against your declaration; you are driven from the area and branded a tyrant or madman by all who witnessed it.
+
+6) The Lord's Work (Magic +WIS)
+When you perform a ritual to protect yourself from witchcraft, roll+WIS.
+ WIN: You are shielded from supernatural harm for the rest of the scene; any curses or hexes targeting you fail automatically.
+ HIT: Protection works but is unstable; maintain it by speaking prayers aloud at all times, or it drops when you are distracted or wounded.
+ MISS: Your ritual backfires, attracting the attention of something truly malevolent that now knows your location and your fear.
+

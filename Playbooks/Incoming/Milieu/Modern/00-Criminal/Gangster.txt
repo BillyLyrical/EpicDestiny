@@ -1,0 +1,38 @@
+[I] Gangster | Heart: 2
+Signature: Looks(Imposing) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+The Gangster builds power through respect and fear on the streets they control. Every deal made, every rival crushed, every favour called in adds to their reputation but also draws new eyes onto them - rivals, law enforcement, even members of their own crew who see opportunity in betrayal. They must balance bold ambition against constant vigilance, knowing that the same network that elevates them can just as quickly turn and destroy them when they overreach or show weakness.
+
+1) Territorial Posture (Social +CHA)
+When you assert dominance in your territory or demand respect from those who doubt you, roll+CHA.
+ WIN: They back down completely. You gain a Clue about their weaknesses or plans.
+ HIT: They respect you but choose one: they demand something in return, draw attention from rivals, or mark you as a target.
+ MISS: They call your bluff and escalate - violence breaks out or your authority is publicly challenged.
+
+2) The Hustle (Risk +INT)
+When you make a deal, sell contraband, or negotiate a transaction on the streets, roll+INT.
+ WIN: The deal goes smoothly. You gain a valuable resource or connection and learn something useful about the other party.
+ HIT: The deal works but choose one: the other party tries to screw you over later, unwanted attention is drawn, or you must give up something extra.
+ MISS: The deal collapses. You're left empty-handed, in debt, or ambushed by one party taking advantage of the situation.
+
+3) Crew Loyalty (Thematic)
+You can call on your crew for backup at any time. Each time you do, the GM notes it. When three calls have been made, your crew demands a major favour or begins plotting against you - their loyalty has limits. Until then, they provide support appropriate to the situation: muscle, information, safehouse access, or tactical advantage as fictionally warranted.
+
+4) Drive-By Solution (Combat +STR)
+When you handle a conflict with violence or the threat of immediate force, roll+STR.
+ WIN: You achieve your goal without taking harm. Choose one: send a clear message to enemies, gain control of territory or resource, or earn crew loyalty.
+ HIT: You succeed but choose one: take Harm 1, violence escalates drawing more heat, or you lose something valuable in the chaos.
+ MISS: The conflict spirals out of control. Take Harm 2 and your position becomes vulnerable to counterattack.
+
+5) Street Smarts (Exploration +DEX)
+When you navigate the urban jungle to avoid trouble or find an opportunity others miss, roll+DEX.
+ WIN: You slip through unnoticed or find exactly what you need. Gain a Clue about the area's secrets or movements.
+ HIT: You succeed but choose one: leave something important behind, attract attention of rival or law, or the opportunity comes with strings attached.
+ MISS: You walk right into a trap or dead end. Take Harm 1 and lose your advantage.
+
+6) Reputation Leverage (Social +CON)
+When you leverage your street cred to get what you want from someone who knows your name, roll+CON.
+ WIN: Your rep opens doors. You gain significant advantage and they owe you a favour.
+ HIT: Your rep works but choose one: you owe them a favour in return, draw heat from rivals or law, or your rep takes a hit in the process.
+ MISS: Your rep backfires. They expose you as a fraud or make you a target. Take Harm 1 from the confrontation.
+

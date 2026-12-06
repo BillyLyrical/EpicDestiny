@@ -1,0 +1,49 @@
+[I] Gypsy Merchant | Heart: 2
+Signature: Looks(Eccentric) Background(Trade) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Vehicle) Kit(Influence)
+
+A purveyor of cursed luxuries and miraculous poisons, whose caravan holds treasures no honest soul would sell. Every deal is a story with teeth; every coin carries a whisper of the fine print that bleeds. You wander from town to town, offering bargains that bind souls as surely as they fill purses.
+
+Cantrips:
+- A coin that always lands heads up when flipped for luck
+- Thread that leads you to the nearest potential buyer
+- Ink that writes itself into binding contract terms
+- A bell that rings when a deal is about to go sour
+- Dust that makes any item look new and desirable
+- Scales that weigh not weight but true value
+
+1) Silver-Tongued Contract (Social +CHA)
+When you make an offer they cannot refuse, roll+CHA.
+ WIN: They accept your terms; the price is paid in full - coin, memory, or years off their life.
+ HIT: They agree, but after the deal is struck you must reveal one hidden clause to them.
+ MISS: They reject the deal and insult your wares to everyone within earshot.
+
+2) The Wandering Shop (Exploration +WIS)
+When you open your caravan in a new place, roll+WIS.
+ WIN: Locals come bearing exactly what you need, for whatever price you name.
+ HIT: They bring what you asked for but not what you wanted; the exchange leaves you wanting.
+ MISS: The shop attracts the wrong customers - ones who want to buy you instead.
+
+3) Cursed Coin (Magic +INT)
+When you pay someone with a marked coin, roll+INT.
+ WIN: The coin brings them fortune until it returns to you, carrying their luck with it.
+ HIT: It works as intended, but the coin whispers to them in their sleep about you.
+ MISS: They refuse to spend it; misfortune hunts them relentlessly until they do.
+
+4) The Devil's Sample (Social +CON)
+When you offer a free taste of your wares, roll+CON.
+ WIN: They are addicted - they will pay anything for more, come what may.
+ HIT: They crave it desperately, but so does something else watching from the dark.
+ MISS: The sample takes effect at the worst possible moment, ruining their day entirely.
+
+5) The Bargain Bin (Crafting +DEX)
+When you sell something "as is," roll+DEX.
+ WIN: The item works perfectly... for a while, until they forget they bought it from you.
+ HIT: It has one unforeseen side effect - it bleeds, sings, or hates its owner.
+ MISS: They try to return it and find the caravan gone; the item remains, forever theirs.
+
+6) The Last Customer (Narrative +CHA)
+When you close up shop for the final time in a place, roll+CHA.
+ WIN: You vanish without a trace, leaving only debts and legends behind you.
+ HIT: You escape, but one angry client remembers exactly what you look like.
+ MISS: All old bargains come due at once as you try to leave; creditors appear everywhere.
+

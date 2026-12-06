@@ -1,0 +1,41 @@
+[III] Professor Frink | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical)
+
+Springfield's premier hyper-intellectual, master of absurd gadgetry, and unwitting architect of town-wide technological catastrophes. You don't just solve problems with science - you reshape reality itself, baffling whole factions with technobabble while unleashing uncontrolled phenomena that turn every victory into a new crisis. Your manic genius bridges the gap between salvation and catastrophe in equal measure.
+
+1) Madcap Invention (Crafting +INT)
+When you hastily assemble a bizarre device from local junk to solve an immediate crisis, roll+INT.
+ WIN: The invention works magnificently, achieving your objective with spectacular flair. You gain a Clue about the situation's deeper mechanics.
+ HIT: It functions but with erratic side effects. Choose one: the device explodes (Harm 1), creates a bizarre spatial hazard affecting everyone nearby, or consumes an indispensable party resource.
+ MISS: The invention malfunctions catastrophically, making things worse and endangering your allies. You take Harm 2 from your own contraption.
+
+2) Technobabble Filibuster (Social +CHA)
+When you launch into a hyper-dense scientific explanation to stall, confuse, or distract an opposing faction, roll+CHA.
+ WIN: Your relentless jargon paralyzes their chain of command. The enemy commander suffers -2 to all rolls until the scene ends, and your allies gain The Drop on them.
+ HIT: They are bewildered but growing hostile. You buy time for your party to change position unhindered, but you draw 100% of the target unit's focus onto yourself.
+ MISS: Your rambling draws ridicule or suspicion. A rival intellectual emerges from the crowd to publicly correct you, and they gain a Clue about your true intentions.
+
+3) Carry the One! (Risk +WIS)
+When you perform rapid high-stakes calculations under immediate threat - defusing a bomb, plotting a trajectory, or timing an escape - roll+WIS.
+ WIN: Flawless calculation. You negate the impending hazard completely and grant a Tactical Die (+1d6) to the next ally who acts on your data.
+ HIT: Your math is technically correct but you forgot to carry the one. The hazard is mitigated, but delayed timing leaves you Off-Balance or forces a teammate to sacrifice their defensive stance.
+ MISS: Critical error with comic or disastrous results. You take Harm 2 and the situation escalates - the bomb timer speeds up, the death ray recalibrates, or the portal jump goes awry.
+
+4) Over-Engineered Ex Machina (Exploration +DEX)
+When you adapt an absurd unrelated patent to bypass an impossible obstacle or enter a secured location, roll+DEX.
+ WIN: The invention's ridiculous function unexpectedly cracks the scenario wide open. You bypass outer defenses and place the party directly into the inner sanctum at Reach distance with the objective.
+ HIT: It works but causes collateral chaotic disruption. You enter the target area, but you or a companion enter in a Compromised state due to mechanical entanglement or hilarious public embarrassment.
+ MISS: Your improvisation backfires, causing confusion and a new complication. The invention malfunctions in a way that alerts everyone nearby to your presence.
+
+5) Mensa Hegemony (Thematic +INT)
+When you invoke your authority as Springfield's premier intellectual to seize control of local civic infrastructure or academic bodies, roll+INT.
+ WIN: Bureaucratic and technical authority is ceded to you entirely. You control the local sector's automated defenses, grid power, or door locks for the duration of the scene.
+ HIT: You secure access but your insufferable intellectual arrogance infuriates a rival faction leader. They immediately dispatch a hit-squad or rival genius to sabotage your command line.
+ MISS: Your arrogance alienates others and gets you tangled in academic rivalry. A competing Mensa chapter publicly denounces your credentials, and you lose all authority over the systems.
+
+6) Catastrophic Success (Risk +CHA)
+When you deploy high-yield experimental science to resolve a massive battlefield threat or boss encounter, roll+CHA.
+ WIN: The threat is eradicated in a blinding flash of atomic light. However, the residual scientific aftermath irreversibly alters the environment - shifting terrain features or creating permanent hazard zones across the map.
+ HIT: You stop the boss but your invention triggers a localized reality-cascade. The target takes full damage and is forced into a Compromised state, but a secondary absurd crisis manifests on the battlefield.
+ MISS: Your scientific meddling escalates the crisis dramatically. You must scramble to fix your own mess while the original threat grows stronger. Everyone nearby takes Harm 1 from the fallout.
+

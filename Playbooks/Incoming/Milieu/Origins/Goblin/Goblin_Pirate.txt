@@ -1,0 +1,38 @@
+[II] Goblin Pirate | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Vehicle) Kit(Survival)
+
+The Goblin Pirate is a whirlwind of chaos, greed, and rum-fuelled antics aboard a patchwork ship held together by spit, seaweed, and sheer luck. They trade treasure maps for buckets of shrimp, use cannonballs as makeshift stools, and somehow always stay afloat - mostly. Whether swinging from rigging, haggling over loot, or accidentally setting the ship on fire, no one is quite sure if they're brilliant or just really, really lucky.
+
+1) Swamp-Sailor's Luck (Risk +CHA)
+When you navigate treacherous waters or escape certain doom aboard your ship, roll+CHA.
+ WIN: The winds and waves conspire to carry you to safety. You find something valuable floating in the brine - a shiny trinket, barrel of grog, or soggy map worth one Clue.
+ HIT: You escape, but your ship takes damage (Harm 1) or you lose something important overboard that someone will notice is missing.
+ MISS: You're shipwrecked on an unfamiliar shore. The island has coconuts, but also something watching from the trees.
+
+2) Cannonball Chaos (Combat +DEX)
+When you fire a cannon in the heat of battle, roll+DEX.
+ WIN: Your shot hits true, causing havoc and splinters. Deal Harm 3 to your target.
+ HIT: You hit something, but not what you aimed for - maybe you sink a rowboat, knock down a mast, or accidentally strike your own ship (Harm 1). Choose who suffers.
+ MISS: The cannon backfires. You're sent flying into the rigging and take Harm 2. Your target is unharmed but thoroughly amused.
+
+3) Goblin Greed (Thematic)
+When you spot something shiny or valuable, you must try to steal it before doing anything else. If caught in the act, your opponent may demand a share of whatever you've taken or make you owe them a favour. If successful, you gain the item but everyone present now knows you're a thieving little goblin who can't be trusted with valuables.
+
+4) Rum-Soaked Resilience (Recovery +CON)
+When you drink an excessive amount of rum or other questionable liquids before facing danger, roll+CON.
+ WIN: You gain temporary toughness against the next Harm you suffer this scene - reduce it by one step. You also feel a burst of manic energy that makes your next action particularly bold.
+ HIT: You're drunk but functional. Reduce the next Harm by one step, but you must say or do something embarrassing before acting.
+ MISS: You pass out in a puddle of your own making and miss whatever happens next. When you wake, someone has taken advantage of your absence.
+
+5) Parrot Panic (Social +CHA)
+When you send your parrot to cause a distraction, roll+CHA.
+ WIN: The target is thoroughly confused or terrified, giving you an opening to act without opposition for the moment.
+ HIT: The distraction works, but your parrot insults someone important or steals something you didn't want it to take. Deal with that first.
+ MISS: The parrot turns on you, squawking your secrets to everyone nearby. They now know one thing about you that you'd rather keep hidden.
+
+6) Treasure-Sniffing Snout (Exploration +WIS)
+When you search for hidden treasure or loot in a place others have overlooked, roll+WIS.
+ WIN: You find something valuable and unexpected - a chest of gold, magical artefact, or stash worth at least one Clue about the location's history.
+ HIT: You find something, but it's cursed, booby-trapped, or guarded by something that was sleeping. Take Harm 1 or deal with what you've woken.
+ MISS: You dig up something terrible - a vengeful ghost, ancient curse, or creature that considers this its home. It is not pleased to be disturbed.
+

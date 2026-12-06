@@ -1,0 +1,41 @@
+[I] Upper Class Twit | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+A person of breeding and confidence who mistakes enthusiasm for competence, charm for skill, and loud declarations for genuine authority. They charge into situations with jolly bravado, appealing to social bonds and personal honour while creating complications through poor judgement and misplaced self-assurance. Their greatest strength is their refusal to be daunted; their fatal flaw is believing that being noticed equals being respected.
+
+1) Jolly Good Show (Performance +CHA)
+When you act with enthusiasm or confidence before witnesses, roll+CHA.
+ WIN: You impress them; they treat you as a person of note and offer support or deference.
+ HIT: You attract notice but it is mixed - some are amused while others watch for your next misstep.
+ MISS: You offend someone present; they turn against you and begin plotting to undermine you.
+
+2) What Ho! (Social +INT)
+When you greet or address someone new, sizing them up as you speak, roll+INT.
+ WIN: You read their disposition and gain a Clue about what they want or fear.
+ HIT: You learn something useful but reveal your own intentions; they now know what you seek.
+ MISS: You misread them entirely and say the wrong thing; they regard you with disdain and withdraw.
+
+3) Tally Ho! (Risk +STR)
+When you charge headlong into danger or trouble rather than wait, roll+STR.
+ WIN: You overcome it and emerge triumphant, gaining the respect of those who watched.
+ HIT: You overcome it but suffer Harm 2 or lose something valuable in the process.
+ MISS: You fail and need help; someone must rescue you or you face Harm 3 from the threat.
+
+4) Pip Pip (Thematic +DEX)
+When danger strikes and you rely on quick wit rather than strength, roll+DEX.
+ WIN: You escape unharmed, turning the threat into a joke everyone remembers fondly.
+ HIT: You escape but leave something behind or create a new problem for someone else to solve.
+ MISS: Your cleverness backfires; you are caught off guard and take Harm 2 from the surprise.
+
+5) Old Chap (Social +WIS)
+When you appeal to someone's friendship, loyalty, or sense of honour, roll+WIS.
+ WIN: They act as you wish, moved by genuine feeling toward you or their own principles.
+ HIT: They agree but expect something in return later; a social debt is created and recorded.
+ MISS: They feel manipulated and resent you; the bond between you is strained or broken entirely.
+
+6) Oh Dear (Narrative +CHA)
+When you make a mistake or cause a problem through your own actions, roll+CHA.
+ WIN: You apologize convincingly and fix it; no lasting harm is done to anyone involved.
+ HIT: Your apology works but makes things worse elsewhere - perhaps embarrassing someone else or revealing an unwanted secret.
+ MISS: You fail to apologize properly or simply do not care; the person affected holds a grudge and may act against you later.
+

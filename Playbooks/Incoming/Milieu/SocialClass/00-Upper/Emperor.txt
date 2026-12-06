@@ -1,0 +1,38 @@
+[III] Emperor | Heart: 3
+Signature: Looks(Imposing) Background(Elite) Drive(Ambition) Weapon(Martial) Armour(Light) Mobility(Ridden) Kit(Influence)
+
+The Emperor stands at the apex of human ambition, ruling through a blend of absolute authority and theatrical performance. Your power rests on two foundations: the genuine force of your domain's armies and treasury, and the fragile belief of your subjects that you deserve to rule. Every decree, display of splendor, and public execution serves both practical and symbolic purposes - maintaining order while reinforcing the myth of your legitimacy. Yet isolation is the price of supremacy; surrounded by sycophants and spies alike, you must constantly distinguish loyalty from calculation, genuine devotion from self-interest. Your greatest enemy may not be the rebel in the provinces but the doubt gnawing at your own conviction that you are truly fit to rule.
+
+1) Imperial Decree (Social +CHA)
+When you issue a law or proclamation affecting your domain, roll+CHA.
+ WIN: It is enforced immediately and completely.
+ HIT: It is enforced, but choose one: it proves unpopular; it fails against the wealthy; a rival faction openly opposes it.
+ MISS: Your decree backfires - either a rebellion erupts in response or your weakness is exposed to all who hear of it.
+
+2) The Emperor's New Clothes (Performance +WIS)
+When you use wealth, splendor, or ceremony to impress, persuade, or manipulate someone important, roll+WIS.
+ WIN: They are dazzled and do as you wish.
+ HIT: They are dazzled, but choose one: they have ulterior motives; their hidden rivals take note; a dark secret of theirs is revealed to you.
+ MISS: They see through your display entirely and either mock you privately or expose your vanity publicly.
+
+3) Behind the Scenes (Exploration +INT)
+When you use your network of spies and agents to gather information or sabotage enemies, roll+INT.
+ WIN: You learn something valuable and useful; your agents remain undetected.
+ HIT: You learn something valuable, but choose one: an agent is discovered; an agent is compromised by the enemy; an agent is killed.
+ MISS: Your intelligence is wrong or outdated, and your enemies now know you are watching them.
+
+4) Off with Their Heads (Combat +STR)
+When you publicly execute or banish someone who has betrayed or displeased you, roll+STR.
+ WIN: They are gone for good; the example deters others from similar treachery.
+ HIT: They are gone, but choose one: their allies vow revenge; their followers mourn and grow restless; they leave behind secrets that could expose you.
+ MISS: They escape in the chaos, dealing you Harm 2 with a desperate strike; or public opinion turns against your cruelty and rallies to their cause.
+
+5) Divine Right (Thematic)
+When your authority is publicly challenged, declare yourself divinely appointed. The challenger must yield or openly defy you, exposing their opposition to all. If they defy you, gain a Clue about their true allegiance.
+
+6) Let Them Eat Cake (Recovery +CHA)
+When you use generosity, gifts, or benevolence to appease your subjects or secure loyalty, roll+CHA.
+ WIN: They are happy and content; their loyalty is secured for now.
+ HIT: They are temporarily placated, but choose one: it satisfies them only briefly; they now expect even more; resentment had already taken root.
+ MISS: They perceive your generosity as condescension or manipulation; resentment grows instead of loyalty.
+

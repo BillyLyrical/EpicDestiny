@@ -1,0 +1,44 @@
+[II] Viking | Heart: 3
+Caster: Level I: Arcane (Runic)
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Standard) Mobility(Vehicle) Kit(Survival)
+
+A warrior from the northern shores who measures life by deeds worth singing about. You raid, you fight in berserk fury, and you carve runes to bend fate itself. Death is not your enemy - being forgotten is. Every wound, every plundered hall, every tale told at mead-hall fires builds toward one purpose: a name that outlives the bones.
+
+Cantrips: Ward with protective rune; call storm winds briefly; bind wound with herbs and spit; read omens in animal bones; charm small animal to follow you; ignite torch without flint or spark.
+
+1) Raid (COMBAT +STR)
+When you attack or plunder a settlement or ship, roll+STR.
+ WIN: You succeed and gain loot and glory. Choose one: deal Harm 2 to someone or something, capture someone or something valuable, or secure advantageous position for next action.
+ HIT: You succeed but choose one: suffer Harm 1, cause collateral damage that draws attention, or create complication the GM names.
+ MISS: The settlement fights back effectively, dealing you Harm 2 and forcing retreat or worse terms.
+
+2) Berserk (COMBAT +CON)
+When you fight with reckless abandon and fury, roll+CON.
+ WIN: You deal Harm 3 and ignore harm until scene ends. Choose one: frighten someone into fleeing, break something valuable, or gain clear tactical advantage.
+ HIT: You deal Harm 2 and ignore harm until scene ends, but choose one: suffer debility like bleeding or exhaustion, anger someone important, or lose something valuable in frenzy.
+ MISS: You attack nearest target regardless of friend or foe, dealing them Harm 2 while leaving yourself open to Harm 1 from others.
+
+3) Seafarer (EXPLORATION +WIS)
+When you sail through dangerous waters or navigate by stars, roll+WIS.
+ WIN: You reach destination safely and swiftly. Choose one: find something useful along way, avoid unwanted attention or danger, or arrive in position of advantage.
+ HIT: You reach destination safely but slowly. Choose one: suffer Harm 1 from exposure or accident, damage ship requiring repairs, or create complication delaying you further.
+ MISS: You get lost in fog, run aground taking Harm 1, or are ambushed by pirates dealing you Harm 2 before you can fight back.
+
+4) Skald (PERFORMANCE +CHA)
+When you tell story or sing about deeds to audience, roll+CHA.
+ WIN: You impress and inspire them. Choose one: gain favour from someone present, learn secret they keep, or earn lasting respect remembered beyond this gathering.
+ HIT: You entertain and amuse them. Choose one: owe debt for hospitality shown, anger rival of someone in audience, or become subject to someone's influence through performance.
+ MISS: They mock you, throw things, or spread embarrassing version of your tale known beyond this gathering.
+
+5) Runes (MAGIC +INT)
+When you carve or read runes to cast spell or divine future, roll+INT.
+ WIN: The runes work as intended. Choose one: deal Harm 2 to target, affect additional person or object, or gain insight revealing Clue about situation.
+ HIT: The runes work but take toll. Choose one: suffer Harm 1 from magical strain, cause collateral damage nearby, or create complication troubling you later.
+ MISS: The runes backfire, affecting you instead of intended target and dealing you Harm 2 while leaving you vulnerable to what you sought to counter.
+
+6) Valhalla (THEMATIC +STR)
+When you face certain death in battle and choose your manner of dying, roll+STR.
+ WIN: You die gloriously - deal Harm 3 to enemies as you fall, leaving legacy sung about for generations by skalds and bards.
+ HIT: You die bravely but without fanfare - deal Harm 2 to enemies and leave memory those present will honour in quiet remembrance.
+ MISS: You die ignominiously - captured first, killed while fleeing, or collapsing without striking back. No glory here; shame falls on your kin instead.
+

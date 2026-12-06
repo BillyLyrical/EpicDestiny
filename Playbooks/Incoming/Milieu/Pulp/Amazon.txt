@@ -1,0 +1,38 @@
+[II] Amazon | Heart: 3
+Signature: Looks(Striking) Background(Outsider) Drive(Duty) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Combat)
+
+You are a warrior woman bound by an ancient code of pride and honour, trained from childhood in the arts of bow, spear, and sisterhood. You hunt not merely for food but for proof of your worth, claiming trophies from worthy foes to display your deeds. Your loyalty to fellow women warriors runs deeper than any bond with men, whom you view with a mixture of contempt and wary respect. The code demands courage, purity of purpose, and never retreat - even when retreat would save your life.
+
+1) Draw the Bow (COMBAT +DEX)
+When you take careful aim at a target with your bow, roll+DEX.
+ WIN: Your arrow finds its mark. Choose one: deal Harm 2; drop what they hold; pin them in place for a moment.
+ HIT: You hit but choose one: deal only Harm 1; the shot draws unwanted attention; you must nock another before they can react.
+ MISS: The arrow flies wide or strikes something else entirely, and your target knows it.
+
+2) Stand Your Ground (RISK +CON)
+When danger presses in and you refuse to retreat, roll+CON.
+ WIN: You hold firm and the pressure breaks against you; choose one: deal Harm 1 to an attacker; force someone back a step; gain a clear opening for your next action.
+ HIT: You stand but at cost - take Harm 1 or drop something important as you endure.
+ MISS: Your legs buckle, your breath fails, and you stumble backward into worse trouble.
+
+3) Sister's Bond (SOCIAL +CHA)
+When you call on a fellow warrior woman for aid in a moment of need, roll+CHA.
+ WIN: She answers with strength; choose one: she draws enemy fire away from you; she lends you her weapon or gear; she shares knowledge that turns the situation.
+ HIT: She helps but demands something in return - a favour owed, a secret revealed, or your loyalty pledged.
+ MISS: She hesitates, falters, or is not where you expected; the bond proves thinner than you believed.
+
+4) Trophy of the Hunt (THEMATIC +STR)
+When you defeat a worthy foe, you may claim a trophy from them - a weapon, cloak, tooth, or lock of hair. Displaying it grants you leverage: when you later confront someone who knows this foe or their kin, they must acknowledge your deed before acting against you.
+
+5) Code's Demand (NARRATIVE +WIS)
+When your honour code compels you to act against prudence - to fight a greater foe, spare a defeated enemy, or keep an oath at personal cost - roll+WIS.
+ WIN: You act with dignity and those who witness it must respect you; gain their trust or obedience in what follows.
+ HIT: You uphold the code but pay for it - take Harm 1, lose something valuable, or alienate someone who disagrees.
+ MISS: In trying to honour the code, you betray its spirit; your action is seen as hollow or cruel.
+
+6) Pride Before the Fall (THEMATIC +CHA)
+When you boast of your prowess, challenge a superior foe, or act on pride rather than caution, roll+CHA.
+ WIN: Your display stuns all who watch; choose one: an enemy hesitates to strike you; allies rally behind you with renewed courage; you gain a momentary advantage in the fight.
+ HIT: You impress but overreach - make an enemy of someone powerful or commit yourself to a promise you may not keep.
+ MISS: Your pride is publicly wounded; someone mocks you, exposes your weakness, or takes what you tried to claim.
+

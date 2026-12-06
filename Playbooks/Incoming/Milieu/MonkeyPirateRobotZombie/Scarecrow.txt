@@ -1,0 +1,36 @@
+[I] Scarecrow | Heart: 1
+Signature: Looks(Ragged) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+A floppy, seed-dispensing field guardian whose protective instincts constantly collide with their fragile straw body. They attract birds and small creatures wherever they go, turning every situation into an ecosystem of unintended consequences. Their wisdom comes out as literal seeds that grow into something else entirely, and their attempts at imposing presence are undermined by snagging on everything within reach.
+
+1) Seed Wisdom (Thematic +WIS)
+When you shake your head to dispense advice or insight to someone facing a problem, roll+WIS.
+ WIN: Seeds of truth fall from your mouth - they gain one clear, useful insight into their situation.
+ HIT: You spit out random seeds that grow into confusing but potentially valuable clues; the GM tells them what grows.
+ MISS: Your head rolls away and must be retrieved before you can speak again; meanwhile, everyone hears only rustling straw.
+
+2) Changeable Face (Social)
+You can rearrange your straw features to express any emotion you choose. Happy face with sunflower eyes gives you an opening to charm someone. Angry face with a crooked mouth makes creatures hesitate or back away. Confused upside-down face causes people to overlook you entirely. Each expression lasts until you change it again.
+
+3) Stretchy Straw Reach (Risk +DEX)
+When you extend your arms impossibly far to grab something out of normal reach, roll+DEX.
+ WIN: You snatch the object from up to 20 feet away, though one sleeve gets caught on something nearby.
+ HIT: You reach it and grab hold, but now you're tangled in yourself or whatever was near the object; untangling takes time.
+ MISS: Your arm stretches too far and pops off at the shoulder joint; someone must reattach it before you can use that hand again.
+
+4) Seed Bomb Distraction (Combat +INT)
+When you throw a handful of birdseed as a distraction or improvised weapon, roll+INT. On a 10+, choose two. On a 7-9, choose one.
+ - A frenzy of birds descends, creating perfect cover for anyone nearby.
+ - Whatever was chasing someone loses interest in pursuing them temporarily.
+ - The seed grows instantly into a small plant that blocks or slows movement.
+ - An enemy is forced to spend their next action dealing with the sudden bird activity.
+
+5) Fencepost Hops (Exploration +STR)
+When you move by stilt-walking on fence posts, walls, or other elevated surfaces instead of walking on the ground, roll+STR.
+ WIN: You glide gracefully along the tops, leaving pretty straw trails behind you; you reach your destination quickly and safely.
+ HIT: You make it across, but your pants get snagged on a nail or wire; you arrive with torn clothing and possibly Harm 1 from falling off briefly.
+ MISS: You lose your balance and tumble down; take Harm 2 and land in an inconvenient spot that everyone can see.
+
+6) Tumbleweed Travel (Risk)
+When you're in open ground with wind blowing, you can choose to curl up and roll like a tumbleweed instead of walking. You arrive wherever the wind takes you - possibly not where you intended, but always faster than walking. If you need to go somewhere specific, you must first find or create an updraft that blows in that direction.
+

@@ -1,0 +1,38 @@
+[II] Arcane Detective | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Justice) Weapon(Light) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Arcane Detective walks the razor's edge between shadowed alleys and eldritch abysses, whisky-stained trench coat flapping as sigils flare to life on their knuckles. They seek truth in a world where demons wear human faces and crimes unravel the fabric of reality itself. Armed with a revolver loaded with soul-slivers and an occult library tucked under their arm, they grill suspects with equal parts charm and menace, inscribe hasty wards in the rain, and bargain with entities that would gladly devour them. Their cases are never simple; every clue leads deeper into madness, every victory carries a price, and every exit leaves something behind. They do not save the world - they make sure it remembers what it cost to survive another night.
+
+1) Consult the Occult Archives (Exploration +INT)
+When you consult your memory or occult library for clues about a mystery, demon, or crime scene, roll+INT.
+ WIN: You gain a Clue and learn one hidden weakness or secret connection.
+ HIT: You gain a Clue but uncover a dark memory; take Harm 1 or mark an enemy who knows this secret.
+ MISS: You find too much; the entity you seek notices your research and sends a messenger to warn it.
+
+2) Trench Coat Diplomacy (Social +CHA)
+When you lean into a suspect, informant, or terrified witness with charm, menace, or arcane implication, roll+CHA.
+ WIN: They give you what you want and owe you a favour; they cannot lie to you again this scene.
+ HIT: They give you what you want but demand something in return or gain an enemy who will exploit the debt.
+ MISS: They vanish into the shadows or summon a worse presence to take their place.
+
+3) Sigil in the Rain (Magic +DEX)
+When you hastily inscribe a ward, trap, or binding sigil in the field using chalk, blood, or bullet casings, roll+DEX.
+ WIN: It holds as long as needed; choose one: it is invisible, it drains no energy from you, or it angers nothing nearby.
+ HIT: It works barely; choose one complication: it is visible to all, it drains your stamina (take Harm 1), or it angers a nearby entity.
+ MISS: It backfires; the sigil binds you instead of the target, or something breaks free from within it.
+
+4) Last Cigarette Logic (Risk)
+When cornered, wounded, or out of options, take a moment to steady yourself by lighting a cigarette, muttering a prayer, or checking your revolver. You may choose one: ignore Harm 1 until the scene ends, gain a Clue about your opponent's weakness, or force an enemy to hesitate (they cannot act next turn). Once used, you are exhausted; take Harm 1 at the end of the scene regardless of outcome.
+
+5) Demon's Bargain, Detective's Terms (Social +WIS)
+When you open a dialogue with a bound demon, cursed spirit, or eldritch entity to extract information or a favour, roll+WIS.
+ WIN: You get what you want and set one ironclad term they cannot break; they must honour it literally.
+ HIT: You get what you want but they twist your wording or demand a personal sacrifice (lose an item or take Harm 1).
+ MISS: They turn the tables; you now owe them a debt, and they begin collecting immediately with a minor curse or inconvenience.
+
+6) Bullet of Sainted Silver (Combat +DEX)
+When you fire a round inscribed with holy runes or loaded with a sliver of your own soul at a supernatural foe, roll+DEX.
+ WIN: It strikes true; choose two: banish it temporarily, break its form, inflict Harm 2, or learn its true name.
+ HIT: Choose one effect; the bullet is gone forever and your weapon jams until cleared.
+ MISS: The round misfires; the entity now knows your true name and can call upon it to track or haunt you.
+

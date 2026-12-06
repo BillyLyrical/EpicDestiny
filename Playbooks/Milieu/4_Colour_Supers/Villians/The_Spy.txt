@@ -1,0 +1,41 @@
+[I] The Licensed to Kill Spy | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Duty) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Licensed to Kill Spy operates through calculated precision and elegant tools, always one step ahead until they are not. They pursue flawless mission completion while remaining invisible, yet every success risks exposure - gadgets fail spectacularly, agencies disavow them mid-operation, and their greatest enemy is often recognition itself. Dressed in polished attire with improvised weapons concealed throughout, they blend duty to an abstract cause with personal survival instinct. Their tragedy lies in the gap between grand ambitions of perfect execution and the petty reality of malfunctioning equipment, suspicious bystanders, and bureaucratic betrayal.
+
+1) Licensed to Kill (COMBAT +DEX)
+When you execute a precise calculated attack on a target, roll+DEX.
+ WIN: Strike is flawless - silent, lethal or perfectly disabling. Target takes Harm 3.
+ HIT: You succeed but leave evidence, alert reinforcements, or must improvise escape. Target takes Harm 2.
+ MISS: The target was ready for you - it's a trap. They take Harm 1 and you face an immediate threat.
+
+2) A Game of Shadows (STEALTH +INT)
+When you disappear into a crowd or evade pursuit, roll+INT.
+ WIN: You vanish without trace, leaving pursuers baffled. They lose your trail entirely.
+ HIT: You escape but they gain a clue to your identity or next move. Give them 1 Clue about you.
+ MISS: They're closer than ever and they've seen your face. Pursuit escalates immediately.
+
+3) For Queen and Country... Or Not (SOCIAL)
+When you leverage your official or former status to gain access or compliance, choose one:
+ - Present forged credentials: You gain entry but someone suspicious will investigate later.
+ - Invoke diplomatic immunity: They comply now but your agency is notified and may disavow you.
+ - Claim urgent business: Doors open immediately but you must leave within the scene.
+
+4) Elegant Weapons for a More Civilized Age (RISK +INT)
+When you reveal a hidden gadget or weapon at a critical moment, roll+INT.
+ WIN: It works exactly as intended, turning the tide. Choose one: disarm target, create distraction, secure escape route, deliver precise strike for Harm 2.
+ HIT: It works but with complication. Choose two: limited use remains, malfunctions next time, draws unwanted attention, costs you your current weapon.
+ MISS: It fails spectacularly and now you're unarmed. The gadget is destroyed or lost.
+
+5) The Spy Who Knows Too Much (SOCIAL +CHA)
+When you exploit a secret you've uncovered to manipulate a foe, roll+CHA.
+ WIN: They hesitate, betray their side, or make a fatal mistake. You gain leverage over them for the rest of the session.
+ HIT: They react violently - you must fight now or lose the advantage. They take Harm 1 from shock but attack immediately.
+ MISS: They already knew you knew and they've prepared accordingly. Your secret is worthless; they reveal a counter-secret about you.
+
+6) Shaken, Not Stirred (RECOVERY)
+When you push through poison, torture, or exhaustion to complete your mission, choose one:
+ - Endure the pain: You function normally but take Harm 1 at scene's end.
+ - Adapt and exploit: You disarm or distract one specific threat but suffer lasting penalty noted by GM.
+ - Collapse strategically: You appear defeated, buying time for allies or setting up an ambush.
+

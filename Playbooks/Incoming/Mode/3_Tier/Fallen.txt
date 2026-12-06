@@ -1,0 +1,50 @@
+[III] Fallen | Heart: 3
+Caster: Level III: Divine (Holy, Banishing) / Eldritch (Curse, Pact)
+Signature: Looks(Striking) Background(Outsider) Drive(Devotion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A Fallen Angel walks between damnation and grace, each step a prayer, each wound a sacrament. Once you sang in the Choir of Light; now your wings are clipped and your name is smudged in the books above and below. You carry relics of both realms - holy water that burns like acid, chains that sing hymns, tarot cards printed with faces of the dead. Mortals see only a ragged stranger with too-old eyes, but the unseen world knows you: angels flinch when you pass, demons debate whether to worship or devour you. Every ritual, every word in tongues, every moment of penance pushes you toward one end or the other. Redemption waits at the Gates of Mercy. Damnation yawns open in the Abyss. And you are still walking.
+
+Cantrips:
+- Whisper of Wings: A faint sound of great wings stirs fear in one creature for a moment.
+- Sigil of Binding: Draw a mark that holds a minor spirit or object in place briefly.
+- Ash and Incense: Fill an area with choking smoke that obscures sight and scent.
+- Tongue of Serpent: Speak one sentence in any language, mortal or otherwise.
+- Cold Light: Produce a pale glow that reveals hidden writing or runes.
+- Feather's Descent: Slow the fall of yourself or one object you touch.
+
+1) Speak in Tongues (Social +CHA)
+When you speak in tongues of Heaven or Hell to command or reveal truth, roll+CHA.
+ WIN: Your words pierce illusion; reveal one hidden truth or compel one being to heed you for a moment.
+ HIT: They understand but twist your meaning. Choose: they obey wrongly, or remember your voice and fear or revere you later.
+ MISS: Your words summon something that should not hear them; a celestial or infernal entity moves toward the sound.
+
+2) Touch of Burden (Recovery +WIS)
+When you touch a mortal marked by sin or suffering to ease their pain, roll+WIS.
+ WIN: You sense their burden and may offer a fragment of your light or shadow to ease it.
+ HIT: You feel their pain as your own; take Harm 1 or let them glimpse your true nature.
+ MISS: The burden transfers fully to you; take Harm 2 and gain a Mark of Sin that clings like tar.
+
+3) Ritual of Penance (Thematic +CON)
+When you perform a ritual of penance or indulgence, roll+CON.
+ WIN: You regain composure; clear one stress or resist one temptation.
+ HIT: The ritual works but draws attention; a celestial, demon, or mortal zealot notices and approaches.
+ MISS: Your penance becomes indulgence for something else; name what gains from your suffering.
+
+4) Walk Sacred Ground (Exploration +WIS)
+When you walk through a place steeped in sacred or profane energy, roll+WIS.
+ WIN: You sense the spiritual currents and may briefly bend them to your will.
+ HIT: The place recognizes you; it may aid you or reject you violently - choose which.
+ MISS: The place claims you as its own; you cannot leave until dawn or dusk, whichever comes first.
+
+5) Tarot of the Damned (Magic +INT)
+When you consult the Tarot of the Damned or any divinatory relic, roll+INT.
+ WIN: Draw one card; its omen is clear and true.
+ HIT: Draw one card but its meaning is veiled in paradox; choose between two interpretations, one hopeful, one dire.
+ MISS: The cards show your own fate, not what you asked about - and it is worse than you feared.
+
+6) Defy the Edict (Risk +CHA)
+When you defy a celestial edict or infernal pact, roll+CHA.
+ WIN: You break the chain; that law no longer binds you but Heaven or Hell marks you as renegade.
+ HIT: You defy it at great cost; choose: lose an ally, gain a permanent flaw, or awaken a sleeping archon or demon lord.
+ MISS: The edict enforces itself through someone close to you; they must obey in your place and suffer the consequence.
+

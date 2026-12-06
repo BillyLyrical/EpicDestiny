@@ -1,0 +1,38 @@
+[II] Alien | Heart: 2
+Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Weapon(Exotic) Armour(None) Mobility(Augmented) Kit(Technical)
+
+You are a visitor from another world, carrying alien physiology, strange technology, and a mind shaped by different stars. Your exotic nature fascinates and frightens humans in equal measure; your gadgets work miracles but fail at inconvenient moments; your body thrives in some environments while crumbling in others. You pursue a mission you barely understand among people whose customs baffle you, all while enemies from home close in.
+
+1) Out of This World (Social +CHA)
+When you try to impress or charm someone with your exotic appearance or culture, roll+CHA.
+ WIN: They are fascinated by you and will do what you want within reason.
+ HIT: They are intrigued but want something in return or have reservations.
+ MISS: They are offended or scared by you and may react badly.
+
+2) Alien Knowledge (Exploration +INT)
+When you consult your memory about something related to your home planet or species, roll+INT.
+ WIN: The GM will tell you something useful and interesting about the subject.
+ HIT: The GM will tell you something useful but not interesting or interesting but not useful.
+ MISS: The GM will tell you something that seems true but is actually false or misleading.
+
+3) Strange Technology (Risk +DEX)
+When you use your advanced gadget to solve a problem or overcome an obstacle, roll+DEX.
+ WIN: It works perfectly as intended with no complications.
+ HIT: It works but the GM chooses one: it attracts unwanted attention, runs out of power, breaks down needing repair, or has a side effect.
+ MISS: It malfunctions badly, dealing Harm 1 to you and attracting unwanted attention.
+
+4) Home Advantage (Permission)
+In environments matching your alien physiology (aquatic, arctic, desert, jungle, volcanic), you can take one extra action when defying danger without rolling. In mismatched environments, you must roll+CON to defy danger or take Harm 1 immediately.
+
+5) Fragile in This World (Risk +CON)
+When you defy danger in an environment mismatched with your physiology, roll+CON.
+ WIN: You succeed without taking Harm.
+ HIT: You succeed but take Harm 1 and reveal a physical vulnerability to onlookers.
+ MISS: You take Harm 2 and an enemy or hazard exploits your physiological weakness in a concrete way.
+
+6) Reveal Yourself (Social +WIS)
+When you reveal your true alien nature to someone who trusts or cares about you, roll+WIS.
+ WIN: They accept you fully and offer their support without reservation.
+ HIT: They accept you but have reservations, doubts, or want something in return.
+ MISS: They reject you, betray your confidence, or turn on you immediately.
+

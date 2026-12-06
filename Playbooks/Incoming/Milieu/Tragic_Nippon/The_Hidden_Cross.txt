@@ -1,0 +1,44 @@
+[II] The Hidden Cross | Heart: 3
+Caster: Level II Divine (Holy, Restoration)
+Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+Your God is forbidden here. The sacraments you perform must be whispered in cellars, your scriptures hidden beneath floorboards. The shogunate hunts your kind with fire and blade, yet still you minister to the desperate and damned. Every miracle risks discovery, every prayer could be your last. Will your faith survive the persecution, or will you break upon the rack of this cruel land?
+
+Cantrips: Bless a weapon against evil spirits. Create small light to read scriptures by night. Heal minor wounds with consecrated water. Multiply bread slightly for the hungry. Silence sounds within arm's reach. Reveal hidden writing or sacred symbols.
+
+1) Baptism in Shadows (Social +CHA)
+When you perform a secret sacrament for a convert, roll+CHA.
+ WIN: Their faith ignites. They will never renounce the Cross, even under torture. Mark them as a true believer.
+ HIT: They are moved, but choose one: they bear a visible sign of heresy; their zeal draws shogunate attention; or they misinterpret your teachings dangerously.
+ MISS: The ritual is corrupted. They betray you to save themselves, or worse - they believe something else answered.
+
+2) Martyr's Resolve (Risk +CON)
+When you endure torture or persecution without recanting, roll+CON.
+ WIN: Your steadfastness inspires others. Gain 1d6 secret followers who swear loyalty to the Cross.
+ HIT: You hold firm, but choose one: your body is broken (take Harm 2); you reveal a fellow believer under duress; or your faith twists with fury toward those who persecute.
+ MISS: You break. The shogunate extracts names - yours and others'. Choose which believers fall.
+
+3) Eucharist of the Persecuted (Magic +WIS)
+When you turn meager rations into holy sustenance for your flock, roll+WIS.
+ WIN: The food nourishes body and soul. All who partake recover from Harm 1 or gain strength against despair.
+ HIT: The miracle works, but choose one: the bread bleeds; a heretic hunter smells the sacrament on the air; or it only feeds the faithful while others taste ashes.
+ MISS: The meal becomes poison. Those who eat take Harm 2. Was it God's will, or something else?
+
+4) Hidden Hand of God (Magic +INT)
+When you call upon divine intervention in desperate silence, roll+INT.
+ WIN: A subtle miracle occurs - chains loosen, guards falter, a hidden path reveals itself. The situation shifts decisively.
+ HIT: God answers, but choose one: the miracle bears cruel irony; it is mistaken for sorcery by witnesses; or you must deny it publicly to avoid exposure.
+ MISS: Silence. Either God has abandoned you, or He never spoke at all. The moment passes without aid.
+
+5) Judas' Kiss (Social +DEX)
+When you betray someone to save yourself or your flock, roll+DEX.
+ WIN: The deception is flawless. You escape suspicion and the blame falls elsewhere entirely.
+ HIT: It works, but choose one: an innocent suffers in your place; your guilt manifests physically (take Harm 1); or you must confess to another believer or lose your faith.
+ MISS: The trap snaps shut. You are exposed as both betrayer and priest.
+
+6) The Last Confession (Thematic +WIS)
+When you hear the final confession of a dying soul, roll+WIS.
+ WIN: Their sins are absolved. You gain divine insight - learn one truth about your situation or receive a boon from God.
+ HIT: They find peace, but choose one: their sins weigh on you instead; their death reveals a terrible secret to you; or you see the face of their despair and it resembles yours.
+ MISS: They die screaming, damned. And you wonder if you were ever truly a priest at all.
+

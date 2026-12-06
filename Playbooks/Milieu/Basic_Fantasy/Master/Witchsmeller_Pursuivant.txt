@@ -1,0 +1,49 @@
+[II] Witchsmeller Pursuivant | Heart: 2
+Signature: Looks(Ragged) Background(Clerical) Drive(Devotion) Weapon(Heavy) Armour(None) Kit(Esoteric)
+
+You are the zealous inquisitor of a plague-ridden dark age, draped in rags smelling of sulphur and spoiled cabbage. You see witches in every shadow, devils in every sneeze, heresy in every unlicensed loaf of bread. Armed with a rusted iron mace and dubious theology, you wield authority that is real only because people are too afraid to question it. The common folk fear you; the nobles tolerate you; the rats follow you - not out of loyalty, but because you drop mouldy communion wafers. Your descent from paranoid functionary to apocalyptic zealot is already underway.
+
+Cantrips
+- Smell heresy on any person or object within arm's reach.
+- Make your voice boom like a church bell for one sentence.
+- Produce a handful of mouldy communion wafers from thin air.
+- Cause a black cat to appear at the edge of sight, then vanish.
+- Make iron objects rust visibly over the course of an hour.
+- Speak in tongues that sound like genuine scripture to listeners.
+
+1) By Royal Decree (I Think) (Social +CHA)
+When you formally accuse someone of witchcraft or heresy before witnesses, roll+CHA.
+ WIN: They must flee immediately, submit to your inspection, or bribe you with something valuable - their choice.
+ HIT: They do one, but a powerful observer takes note: noble, priest, or actual witch. Name who watches.
+ MISS: Your "warrant" is exposed as bogus; you're now wanted for impersonating authority and must flee or face arrest.
+
+2) The Evidence Is Everywhere (Exploration +WIS)
+When you scrutinize someone or something for signs of the unnatural, roll+WIS.
+ WIN: You spot a genuine tell - describe it and gain a Clue about their true nature or plans.
+ HIT: You find a sign but it's ambiguous; you must pursue this thread to be sure, closing other options.
+ MISS: You see witchcraft where there is none; name what you "discover" and the GM makes it real for this scene only.
+
+3) Confess or I'll Make Up Worse (Risk +INT)
+When you press someone under ecclesiastical pressure or threat of ordeal, roll+INT.
+ WIN: They confess to something true or useful; gain leverage over them or learn a genuine secret.
+ HIT: They confess, but it implicates someone beyond your reach - now you've made an enemy you cannot touch.
+ MISS: They turn the tables and expose one of your own past sins; you're under scrutiny until you atone publicly.
+
+4) The Holy Relic (It Might Be Cursed) (Combat +CON)
+When you wield your "sacred" object against the unnatural in close range, roll+CON.
+ WIN: It repels or harms the target - deal Harm 2 and they must back off or take Harm 1 more.
+ HIT: It works but breaks, leaks, or angers something worse; choose one consequence.
+ MISS: The relic was cursed; you suffer its effects (GM describes) until you purify yourself through painful ritual.
+
+5) The Mob Is My Weapon (Performance +CHA)
+When you incite a crowd to act on your behalf against a target, roll+CHA.
+ WIN: They obey without question - describe their frenzy and what they accomplish for you.
+ HIT: They obey but also loot, burn, or kill someone you needed alive; choose who suffers.
+ MISS: They turn on you; you must flee from torches and pitchforks immediately, dropping your target.
+
+6) My Madness Is My Armour (Thematic +WIS)
+When you're about to take Harm or suffer a mental break, you may instead lean into your delusion, roll+WIS.
+ WIN: You shrug it off - the blow "was an illusion" or bounced off your sanctified filth. No Harm taken.
+ HIT: Take Harm 1, but believe something new and terrible is true; GM tells you what.
+ MISS: You fully break; the GM takes control of your actions for the next scene while you're lost in delusion.
+

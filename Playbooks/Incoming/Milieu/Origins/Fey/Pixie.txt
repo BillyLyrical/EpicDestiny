@@ -1,0 +1,50 @@
+[I] Pixie | Heart: 1
+Caster: Level I: Primal (Flora)
+Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Esoteric)
+
+A tiny fey creature who flies between the cracks of the world, granting wishes with catches and cursing enemies with petty malice. You appear harmless - a glowing wisp no bigger than a thumb - but mortals who underestimate you learn that small hands can wield fateful power. Your pranks escalate beyond control, your grudges last centuries, and your loyalty, once earned, bends reality itself to protect those you care about.
+
+Cantrips:
+- Make a small object glow faintly for an hour.
+- Cause a flower to bloom or wilt instantly.
+- Whisper a message into someone's ear from across the room.
+- Make your voice sound like it comes from everywhere at once.
+- Turn water into tea (or vice versa) in a small cup.
+- Create a brief, harmless spark of light.
+
+1) Wisp Form (Magic +WIS)
+When you take on the immaterial form of a glowing light, roll+WIS.
+ WIN: Choose 2. You light the way handily; physical blows pass through you but you cannot harm physically; you draw no unwanted attention; you confuse someone and lead them into danger.
+ HIT: Choose 1 from above.
+ MISS: You become a wisp but something goes wrong - you cannot return to solid form until dawn, or your light reveals secrets that should stay hidden.
+
+2) Pixie Dust (Magic +DEX)
+When you sprinkle pixie dust on someone or something, roll+DEX.
+ WIN: Choose 2. They fly briefly; they become invisible briefly; they shrink or grow briefly; they gain charm and persuasiveness briefly.
+ HIT: Choose 1 from above.
+ MISS: The dust backfires - it affects you instead, or the effect is reversed (they fall, become visible, lose charm).
+
+3) Tinker and Mend (Crafting +INT)
+When you use your tools to create or repair something, roll+INT.
+ WIN: You do it quickly and efficiently with no waste.
+ HIT: You succeed but choose one: it takes longer than expected; it consumes more resources than expected; the result has a flaw or quirk.
+ MISS: You fail and cause damage - Harm 1 to yourself from flying debris, or you break what you were trying to fix.
+
+4) Daredevil Flight (Risk +CHA)
+When you do something daring while flying, roll+CHA.
+ WIN: You pull it off with style and flair, impressing all who watch.
+ HIT: You succeed but choose one: you attract unwanted attention; you make an enemy or rival; you lose something important in the process.
+ MISS: You crash or collide - take Harm 1 and land in a compromising position where enemies can see or reach you.
+
+5) Grant a Wish (Social +WIS)
+When you aid someone in need or grant them a wish, roll+WIS.
+ WIN: The wish comes true fully; they are grateful and loyal to you forever.
+ HIT: The wish comes true but choose one: it has a catch or limitation; it costs you something valuable or dear; it has unintended consequences that will surface later.
+ MISS: The wish comes true terribly wrong - in the most literal, ironic way possible that harms rather than helps them.
+
+6) Curse the Ungrateful (Thematic +CON)
+When you curse someone who wronged you or someone you care about, roll+CON.
+ WIN: You inflict a powerful and lasting curse on them that will plague their days.
+ HIT: You inflict a moderate and temporary curse - annoying but not fateful.
+ MISS: The curse is weak and harmless, or it backfires on you - take Harm 1 as the magic rebounds.
+

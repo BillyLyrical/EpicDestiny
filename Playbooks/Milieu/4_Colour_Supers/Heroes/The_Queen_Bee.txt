@@ -1,0 +1,49 @@
+[I] The Queen Bee | Heart: 2
+Signature: Looks(Polished, Striking) Background(Elite, Underworld) Drive(Ambition, Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence, Subterfuge)
+
+A razor-sharp social manipulator ruling through influence rather than force. She commands rooms with a glance, trades in secrets and obligations, and never lifts a finger when someone else can do the work. Her empire is built on perception, gossip, and the careful cultivation of debt - one scandal away from collapse at any moment.
+
+Cantrips:
+- The Freeze-Out: A cold stare that silences and excludes instantly.
+- Poisoned Compliment: Sweet words that linger like a knife twist.
+- The Entourage: Loyal followers who amplify your presence and will.
+- The Paparazzi Whisper: Leak just enough to shape the narrative.
+- The False Ally: Pretend to help while setting them up for a fall.
+- The Wardrobe Malfunction: Strategic distraction to steal focus.
+
+1) Darling, You Wouldn't Dare (Social +CHA)
+When you freeze someone with sheer social dominance, roll+CHA.
+ WIN: They back down completely or obey a minor demand.
+ HIT: They resist but reveal something embarrassing about themselves.
+ MISS: They turn your dominance back on you publicly.
+
+2) A Favor for a Favor (Thematic +INT)
+When you call in a social debt owed to you, roll+INT.
+ WIN: They comply and go above and beyond, fearing your influence.
+ HIT: They do it but now expect repayment or word gets out about your manipulation.
+ MISS: They refuse publicly and announce the debt is settled.
+
+3) The Spotlight Is Mine (Performance +DEX)
+When you redirect attention to yourself to control the scene, roll+DEX.
+ WIN: All eyes are on you; you dictate the next social move.
+ HIT: You draw unwanted scrutiny from someone dangerous.
+ MISS: Someone else steals the spotlight and makes you look foolish.
+
+4) I Know Everything (Exploration +WIS)
+When you leverage gossip as a weapon against a target, roll+WIS.
+ WIN: The damaging secret spreads like wildfire; your target crumbles socially.
+ HIT: The truth gets twisted and someone turns it back on you.
+ MISS: Your source is wrong; the "secret" exposes your ignorance instead.
+
+5) A Queen Never Gets Her Hands Dirty (Risk +CHA)
+When you manipulate someone into doing your dirty work, roll+CHA.
+ WIN: They act on your behalf believing it was their idea.
+ HIT: They suspect you but cannot prove it; they watch you warily.
+ MISS: They discover your hand and make it known to everyone present.
+
+6) The Crown Is Heavy (Recovery +CON)
+When you publicly fail or lose face, roll+CON.
+ WIN: You lash out viciously, inflicting Harm 1 on the source of your humiliation.
+ HIT: You retreat to rebuild your image but take -1 forward until reasserting dominance.
+ MISS: The failure defines you; everyone remembers this moment forever.
+

@@ -1,0 +1,43 @@
+[III] Wizard | Heart: 2
+Caster: III (Domain) - Arcane, Eldritch
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Kit(Esoteric)
+
+The wizard pursues power through knowledge and covenant with forces beyond mortal ken. Every spell is a trade, every insight a debt incurred. They grow not by collecting spells but by deepening their relationship with the unseen architecture of reality - gaining mastery while losing pieces of themselves: memories, senses, days of life. Their ambition is cosmic; their costs are intimate and petty.
+
+Cantrips: Light or snuff a candle. Chill a drink or warm cold hands. Mend a small tear in cloth or paper. Make an object briefly weightless. Cause a faint eerie sound from nowhere. Write a message only one person can read.
+
+1) Read the Weave (Magic +WIS)
+When you study a magical phenomenon, object, or location for at least a minute, roll+WIS.
+ WIN: You perceive its true nature - origin, purpose, and one hidden vulnerability. Gain 1 Clue about how to exploit it.
+ HIT: You learn the truth but absorb a fragment of its magic. The GM names an Arcane Debt that now clings to you (a compulsion, weakness, or obligation).
+ MISS: The weave recoils. You take Harm 1 and gain an Arcane Debt chosen by the GM.
+
+2) Borrow a Glimmer (Magic +INT)
+When you attempt a minor magical effect you have not learned - lighting a candle, chilling wine, mending a tear - roll+INT.
+ WIN: It works perfectly. You feel the shape of the magic and gain an Insight Token to spend reducing the cost of your next spell.
+ HIT: It works but choose one: the effect is unstable (GM names complication), you gain 1 Arcane Debt, or you must leave something behind (a memory, lock of hair, day's time).
+ MISS: The magic lashes out. You take Harm 1 and the GM chooses what it costs you beyond that.
+
+3) Speak the True Name (Social +CHA)
+When you invoke the true name of a being, object, or force to command it, roll+CHA.
+ WIN: It must answer truthfully, obey one simple command, or reveal its weakness - your choice.
+ HIT: It answers or obeys but demands a price: service, memory, or future favour from you or someone near you.
+ MISS: It now knows YOUR true name and may call upon you in turn. The GM names when and how it will do so.
+
+4) Bargain with the Quill (Thematic)
+When you trade knowledge for power - surrendering a memory, skill, or truth to gain a magical effect or insight - state what you give up and what you seek.
+If you give something genuine and meaningful, you get it. The cost is clean but permanent.
+If you try to cheat the bargain with something trivial or false, you still get the power but lose something vital instead - the GM names it.
+
+5) Unwrite the Law (Risk +WIS)
+When you challenge a natural or magical law - gravity, time, death itself - roll+WIS.
+ WIN: You suspend it in a small way for a brief time. The universe remembers; gain 1 Cosmic Scar (a reality glitch the GM may invoke).
+ HIT: You succeed but the law reasserts violently. Something nearby suffers - a companion ages, an object petrifies, or time skips ahead.
+ MISS: The law consumes you. You become its prisoner (frozen in time, turned to stone, or erased from memory) until someone breaks it for you.
+
+6) Write the First Spell (Crafting +INT)
+When you create a new form of magic never seen before, roll+INT.
+ WIN: It works. You define its effect and cost. Magic has a new colour in the world.
+ HIT: It works but choose one: it only works for you, it demands a terrible cost each use, or it spreads uncontrollably to others.
+ MISS: The magic is real but was never yours to give. Something else now knows it exists and will come claiming it.
+

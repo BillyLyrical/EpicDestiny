@@ -1,0 +1,39 @@
+[II] 00-Cops | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Duty) Weapon(Light) Armour(None) Mobility(Vehicle) Kit(Subterfuge)
+
+An elite agent of a fictional British intelligence agency, licensed to kill and equipped with cutting-edge gadgets. You operate internationally under cover identities, reporting to superiors while maintaining an image of effortless sophistication. Your missions blend assassination, espionage, and social manipulation - always with a martini nearby and a fast car waiting. The tragedy lies in the gap between your polished professionalism and the brutal, messy reality of state-sanctioned murder; the comedy in gadgets that fail at critical moments and cover stories unraveling while you sip your drink.
+
+1) License to Kill (COMBAT +DEX)
+When you execute a target with precision, roll+DEX.
+ WIN: Clean kill. No witnesses notice; you gain a Clue about their organisation.
+ HIT: Target dies but something goes wrong - alarm sounds, witness flees, or your cover is strained.
+ MISS: Target survives and now knows who sent you. You take Harm 1 from the struggle.
+
+2) Gadgeteer's Touch (RISK +INT)
+Before a mission, select one Q Branch gadget to carry. When you use it under pressure, choose:
+- Disguise kit: Assume any identity for one scene (lose access to other gadgets).
+- Explosive pen: Destroy one object or injure one target (Harm 2), but the blast is loud and obvious.
+- Laser watch: Cut through locks or restraints instantly (attract attention of anyone nearby).
+- Smoke grenade cufflinks: Create dense smoke for escape (blind yourself temporarily too).
+
+3) Cover Story (SOCIAL +CHA)
+When you maintain your cover identity under scrutiny, roll+CHA.
+ WIN: Your story holds perfectly; you gain a Clue about your interrogator's true purpose.
+ HIT: They believe you but remain suspicious - they'll verify later or test you again soon.
+ MISS: Your cover is exposed. You must flee, fight, or confess to something worse than the truth.
+
+4) Martini Moment (THEMATIC +WIS)
+When danger approaches and you pause to compose yourself - sip a drink, adjust your tie, take a steadying breath - you gain one Clue about the situation or notice an opening others miss. This calm focus lasts until the first shot is fired or words are exchanged.
+
+5) Brawl in the Lounge (COMBAT +STR)
+When you fight hand-to-hand where decorum matters (dinner party, casino, office), roll+STR.
+ WIN: You subdue your opponent without disturbing anyone else; they remember nothing of it later.
+ HIT: You win but cause a scene - glasses break, furniture overturns, or someone is accidentally injured.
+ MISS: Your opponent gains the upper hand and you take Harm 2 while everyone watches in horror.
+
+6) Report to M (NARRATIVE +CHA)
+When you check in with your superiors between missions, choose one:
+- Receive new orders (gain a Clue about upcoming threats but must follow their plan).
+- Request backup (arrive at next mission with an ally who has one useful skill).
+- Complain about conditions (your next gadget or vehicle is upgraded, but M notes your insubordination).
+

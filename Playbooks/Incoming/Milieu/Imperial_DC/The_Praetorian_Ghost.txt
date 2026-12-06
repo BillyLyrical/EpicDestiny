@@ -1,0 +1,49 @@
+[III] Praetorian Ghost | Heart: 2
+Signature: Looks(Unassuming) Background(Military) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A veteran of Rome's darkest campaigns, you know where the bodies are buried because you buried half of them. The Senate denies your existence. The Emperor forgets your name. But when the Republic needs blood spilled quietly, suddenly everyone remembers your talents - until it is done, then you are a ghost again, erasing yourself from history one operation at a time.
+
+Cantrips:
+- Forge any document or seal with a moment's work
+- Blend into any crowd, becoming unremarkable instantly
+- Pick any lock or open any door without tools
+- Mimic any voice you have heard for up to one minute
+- Disappear in plain sight by stepping behind any object
+- Know the exact location of anyone within earshot
+
+1) Non Est Liber (Stealth +INT)
+When you erase all evidence of an operation, roll+INT.
+ WIN: It never happened. No records, no witnesses, no trace remain.
+ HIT: The paper trail vanishes but someone remembers; the GM names who and what they recall.
+ MISS: Documents resurface at the worst moment with added detail that implicates you personally.
+
+2) Cui Bono? (Exploration +WIS)
+When you trace a political murder back to its true sponsor, roll+WIS.
+ WIN: You learn exactly who gave the order and why they will kill to keep it quiet. Take a Clue about their next move.
+ HIT: You identify the sponsor but they know you are onto them; they will act first.
+ MISS: You find the wrong sponsor; the real one laughs as your target takes the fall.
+
+3) Silentium Est Aureum (Social +INT)
+When you blackmail a target into compliance, naming your price, roll+INT.
+ WIN: They obey completely and quietly. No retaliation follows.
+ HIT: They obey but send assassins after you; you know they are coming and can prepare.
+ MISS: They refuse and expose the blackmail itself, turning it against you publicly.
+
+4) Homo Homini Lupus (Risk +DEX)
+When you betray your own agency for survival, describing your justification, roll+DEX.
+ WIN: You escape immediate danger with a concrete advantage; the GM names what you gain.
+ HIT: You survive but a former colleague becomes your enemy and knows exactly what you did.
+ MISS: The betrayal fails; your agency abandons you to your enemies while keeping all leverage.
+
+5) Ultima Ratio Regum (Narrative +WIS)
+Once per campaign, when you invoke Senatorial Privilege to make a problem disappear permanently, roll+WIS.
+ WIN: The problem vanishes but the GM names which innocent bystander must be sacrificed to maintain the lie; it happens immediately.
+ HIT: Problem mostly disappears but leaves one loose end that will fester. Innocent still sacrificed.
+ MISS: Privilege invoked but rejected; you are publicly exposed as a fraud while the problem worsens.
+
+6) Morituri Te Salutant (Social +CHA)
+When cornered, ask which of your many enemies wants you dead least and roll+CHA.
+ WIN: That faction intervenes miraculously to save you but names a price that will haunt you later.
+ HIT: They intervene but the price is immediate and steep; you owe them something specific now.
+ MISS: All your enemies want you equally dead; none intervene and one steps forward to finish it personally.
+

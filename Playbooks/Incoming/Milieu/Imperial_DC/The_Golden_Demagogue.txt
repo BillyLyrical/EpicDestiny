@@ -1,0 +1,49 @@
+[III] The Golden Demagogue | Heart: 2
+Signature: Looks(Imposing, Polished) Background(Elite, Trade) Drive(Ambition, Survival) Weapon(Improvised) Armour(None) Mobility(Vehicle) Kit(Influence)
+
+You are the living embodiment of panem et circenses - a gilded carnival barker turned emperor. Your words are weapons, your ego is armour, and your loyalty is a currency traded hourly. The senate sneers, the mob adores, and the historians will lie about you either way. Every triumph risks exposing the hollowness beneath; every declaration of greatness invites the moment it proves false.
+
+Cantrips:
+- Name-dropping that opens any door
+- A handshake that seals deals instantly
+- Hair that never falls out of place
+- A tan suggesting eternal vacation
+- Handwriting resembling a signature on anything
+- A voice filling any room without amplification
+
+1) The Best Words (Social +CHA)
+When you declare something to be true with absolute confidence before a crowd or media, roll+CHA.
+ WIN: They believe it completely; facts bend to your word for the scene.
+ HIT: They believe it but one skeptic notices the lie and gains a Clue.
+ MISS: The declaration backfires spectacularly; they see through it and mock you publicly.
+
+2) Art of the Steal (Risk +INT)
+When you openly demand a favour, endorsement, or bribe in exchange for your support, roll+INT.
+ WIN: They comply immediately and throw in extra leverage against their rivals.
+ HIT: They comply but record everything; they now hold blackmail material on you.
+ MISS: They refuse publicly and leak the conversation to destroy your credibility.
+
+3) Gold-Plated Grudge (Thematic +STR)
+When you publicly humiliate or sabotage someone who slighted you, roll+STR.
+ WIN: They are ruined; their allies flee in terror of your wrath.
+ HIT: They fall but become a martyr; their supporters rally around their memory.
+ MISS: Your attack misses entirely and exposes your own vulnerability to all. You take Harm 1 as they counterstrike publicly.
+
+4) Circus Maximus (Performance +DEX)
+When you create a scandal, spectacle, or media storm to divert attention, roll+DEX.
+ WIN: The distraction works perfectly; your real agenda advances unnoticed.
+ HIT: They take the bait but the spectacle overshadows everything including your goals.
+ MISS: The distraction becomes the story and it is worse than what you hid.
+
+5) The Loyalty Test (Social +WIS)
+When you force an underling to debase themselves publicly to prove devotion, roll+WIS.
+ WIN: They obey; their humiliation terrifies others into absolute compliance.
+ HIT: They obey but their eyes show resentment; they will betray you when the moment comes. Gain a Clue about their plan.
+ MISS: They snap and flip to your enemies, taking damning stories with them.
+
+6) I Alone Can Fix It (Narrative)
+When a crisis strikes that threatens everyone present, you may step forward and declare yourself the sole solution. Choose one:
+- The masses rally behind you instantly, but you must deliver results or face their wrath.
+- Skeptics reluctantly fall in line, but they are watching for your first mistake.
+- You gain absolute authority over the situation, but all blame falls on you if it fails.
+

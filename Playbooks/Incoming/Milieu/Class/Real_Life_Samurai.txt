@@ -1,0 +1,35 @@
+[I] Real Life Samurai | Heart: 3
+Signature: Looks(Unassuming) Background(Military) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+A warrior bound by duty to a lord whose orders grow ever more petty and cruel. You fight not for glory but because it is your place, performing elaborate rituals around death while your superiors barely notice you exist. Your sword arm is steady, your loyalty absolute, and your despair quiet - buried beneath layers of protocol and the weight of tradition that no one else remembers why they follow.
+
+1) Decisive Strike (COMBAT +STR)
+When you draw your sword with intent to kill, roll+STR.
+ WIN: Your strike is decisive - Harm 3 or they drop their weapon and flee.
+ HIT: You wound them (Harm 2) but they land a blow first (Harm 1).
+ MISS: Your blade catches on bone or mail; you are stuck trying to free it while they press the attack.
+
+2) Swallow Your Doubts (SOCIAL +CHA)
+When you follow an order that conflicts with your conscience, roll+CHA.
+ WIN: You obey without showing hesitation and gain a Clue about your lord's true intentions.
+ HIT: You obey but choose one: visibly shaken until rest, witness questions your loyalty, or guilt resurfaces later as Harm 1.
+ MISS: You hesitate; your lord notices and demands an explanation on the spot.
+
+3) Close Quarters (COMBAT +DEX)
+When fighting indoors or in tight spaces, you may reroll one missed attack per fight by sacrificing footing or breaking the environment around you. Your armour counts as one step lighter while doing so.
+
+4) The Empty Bow (RISK +INT)
+When you run out of arrows mid-fight, roll+INT.
+ WIN: You scavenge 1d4 usable arrows from fallen foes without exposing yourself.
+ HIT: Find 1 arrow but expose yourself to a nearby enemy's attention.
+ MISS: In your scramble, you drop your bow and must draw your sword immediately.
+
+5) Spare the Defeated (SOCIAL +WIS)
+When you spare a defeated foe who expects death, roll+WIS.
+ WIN: They owe you a debt; they will aid you once when called upon.
+ HIT: They vanish for now; mark that they will reappear at the worst possible moment with an advantage over you.
+ MISS: They spit in your face and swear vengeance that will come soon.
+
+6) The Last Ritual (THEMATIC +CON)
+When you prepare for death by seppuku or hopeless battle, ask the GM one question about your legacy; they answer truthfully. Then in your final act, when you would take Harm 5, instead describe how you fall and gain a Clue about what comes after. If you survive against all odds, your lord is displeased - he wanted you dead.
+

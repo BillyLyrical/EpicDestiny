@@ -1,0 +1,38 @@
+[I] Homer | Heart: 2
+Signature: Looks(Unassuming) Background(Trade) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+The Homer is a lovable bumbling everyman who stumbles through life with good intentions, dumb luck, and sheer absurdity. He desires nothing more than to provide for his family and enjoy simple pleasures like food, drink, and comfort. His spectacular failures somehow turn into successes; his accidental brilliance baffles experts; his unwavering dedication to loved ones often backfires but always comes from the heart. The contradiction within him lies in profound incompetence paired with supernatural survival instinct. He creates complications wherever he goes - turning simple tasks into disasters, solving problems by making them worse first - yet somehow endures and even thrives against all odds.
+
+1) D'oh! (Risk +CON)
+When you fail at something so spectacularly that it should be fatal, roll+CON.
+ WIN: Your failure creates an unexpected opening; you stumble into a better position than before.
+ HIT: You survive the disaster, but someone else must clean up your mess or pay for it.
+ MISS: The catastrophe is real; take Harm 2 and everyone sees how incompetent you are, but gain 1 Clue from the wreckage.
+
+2) Lovable Oaf (Social +CHA)
+When you appeal to someone's better nature with earnest, slightly foolish sincerity, roll+CHA.
+ WIN: They forgive your transgression or grant your request without reservation.
+ HIT: They agree, but demand a favour in return or make you promise something embarrassing.
+ MISS: Your attempt offends them; they treat you as a nuisance and shut the door on you.
+
+3) Accidental Genius (Exploration +INT)
+When you fiddle with a problem without understanding it, roll+INT.
+ WIN: You fix it or discover something valuable that experts missed; gain 1 Clue.
+ HIT: It works, but in a way no one expected; the GM tells you an unexpected side effect.
+ MISS: You make it worse and now there are two problems instead of one.
+
+4) Stubborn Determination (Risk +STR)
+When you refuse to give up despite everyone telling you it's hopeless, roll+STR.
+ WIN: Your persistence breaks through; the obstacle yields to your sheer refusal to quit.
+ HIT: You make progress, but exhaust yourself or alienate those trying to help you.
+ MISS: Your stubbornness causes a setback; take Harm 1 and lose whatever advantage you had.
+
+5) Food Coma (Recovery +CON)
+When you eat or drink your way through a crisis, roll+CON.
+ WIN: The indulgence gives you exactly what you need; recover from Harm 1 or gain renewed energy.
+ HIT: It helps, but leaves you sluggish or distracted for the rest of the scene.
+ MISS: You overindulge and become incapacitated; take Harm 1 and can't act until fed again.
+
+6) Family First (Social)
+When you foolishly put your family above all else, choose one: they are protected but embarrassed by your methods; or they gain an advantage but must deal with the consequences of your sacrifice.
+

@@ -1,0 +1,50 @@
+[II] Savage Elf | Heart: 3
+Caster: Level I Primal (Fauna, Flora)
+Signature: Looks(Striking) Background(Rural) Drive(Revenge) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The Savage Elf is a creature of raw emotion and untamed fury, their wild hair and woad tattoos marking them as beings of chaos and vengeance. They are tribal and berserk, their emotions ruling them in a visceral and tangible sense. They feel no emotion in moderation: strong elation immediately turns into terrible rage, volatile disgust, or deep depression at the drop of a hat. To encounter a Savage Elf is to face the storm of their heart, a being as unpredictable as they are dangerous.
+
+Cantrips:
+- Summon a gust of wind to scatter foes or carry your voice far
+- Cause plants to grow rapidly, entangling enemies or creating cover
+- Speak briefly with animals and birds in your vicinity
+- Create a small flame that burns cold and never goes out
+- Sense the presence of living creatures within a short distance
+- Heal minor wounds by pressing moss and herbs against them
+
+1) Berserker's Fury (COMBAT +STR)
+When you fly into a rage in battle, roll+STR.
+ WIN: You deal Harm 3 to your target and they must retreat one step or face you alone.
+ HIT: You deal Harm 2 but take Harm 1 from your own wild swings.
+ MISS: Your fury blinds you; an enemy strikes you for Harm 2 while you rage at empty air.
+
+2) Woad of the Ancestors (MAGIC +WIS)
+When you invoke the power of your woad tattoos in a moment of need, roll+WIS.
+ WIN: Choose two: gain Armour 1 until end of scene, deal Harm 1 to all enemies nearby, or see through one illusion or deception.
+ HIT: Choose one, but the spirits demand a price - name something you value and lose it.
+ MISS: The spirits are angered; they twist your power against you, dealing Harm 2 to you or an ally of your choice.
+
+3) Volatile Heart (THEMATIC +CHA)
+When you are overwhelmed by a sudden intense emotion, roll+CHA.
+ WIN: Your emotion fuels you; gain a Clue about the situation and inspire one ally to act boldly.
+ HIT: Your emotion takes hold but alienates one person nearby - they turn against you or leave.
+ MISS: Your emotion spirals out of control; you harm yourself for Harm 1 or lash out at an innocent bystander.
+
+4) Tribal Vengeance (NARRATIVE +CHA)
+When you swear vengeance against a foe, declaring their name and the wrong done to your people, roll+CHA.
+ WIN: Your vow binds fate itself. Until your vengeance is fulfilled, you deal Harm 1 extra to that foe and they cannot hide from you.
+ HIT: Your vow empowers you but blinds you; you ignore all other dangers while pursuing this foe.
+ MISS: The vow consumes you; you must pursue this foe above all else, even against your tribe's wishes or your own survival.
+
+5) Wild Instincts (EXPLORATION +DEX)
+When you track a foe or prey through wild terrain using your ancestral knowledge of the land, roll+DEX.
+ WIN: You find them and gain a tactical advantage - surprise them or choose the ground for the encounter.
+ HIT: You find them but they've been warned; they're prepared when you arrive.
+ MISS: You follow false trails and waste precious time while your quarry escapes deeper into the wilderness.
+
+6) Ritual of the Wild (MAGIC +CON)
+When you perform a tribal ritual to commune with the spirits, roll+CON.
+ WIN: The spirits grant you a powerful boon - choose one: visions of the future, strength equal to two men for an hour, or protection from one specific danger.
+ HIT: The spirits respond but their aid comes with a condition - they name something you must do or sacrifice.
+ MISS: The spirits are angered and unleash their wrath; something wild and terrible appears to hunt you or your tribe.
+

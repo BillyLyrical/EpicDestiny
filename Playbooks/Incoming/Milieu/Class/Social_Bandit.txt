@@ -1,0 +1,38 @@
+[II] Social Bandit | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Rebellion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A charismatic outlaw who lives among the common folk, striking boldly at their oppressors while remaining perpetually hunted. The Social Bandit is criminal by law but hero by popular acclaim, surviving through wit, theatrical defiance, and the fragile loyalty of those they claim to champion. Every act of rebellion makes them more famous to the people but more visible to their enemies.
+
+1) Voice of the Oppressed (Social +CHA)
+When you speak to common folk about their grievances or rally them against their betters, roll+CHA.
+ WIN: They see you as their champion. Choose 2: they provide shelter or supplies; share useful rumors or secrets; join your cause ready to act; mislead or slow your pursuers.
+ HIT: Choose 1 above, but the authorities take note of your speech and increase patrols in the area.
+ MISS: The people are moved but suspicious - one among them reports your words to a local official who arrives within the hour.
+
+2) Strike from the Shadows (Combat +DEX)
+When you ambush an enemy who underestimates you or has let their guard down, roll+DEX.
+ WIN: Deal Harm 3 and vanish into the crowd or wilderness before they can respond.
+ HIT: Deal Harm 2, but choose one: they get a parting shot at you (Harm 1), or reinforcements arrive within moments.
+ MISS: Your ambush is spotted too soon - deal no harm, but the enemy now knows your tactics and will be prepared next time.
+
+3) Folk Hero's Luck (Risk +WIS)
+When authorities close in and you need to disappear among the common folk, roll+WIS.
+ WIN: The peasants hide you flawlessly. Your pursuers lose your trail entirely.
+ HIT: They help you evade capture for now, but the pursuers are closing in - you must move soon or fight.
+ MISS: One of those helping you is compromised or changes their mind. You escape immediate capture but lead your pursuers toward innocent bystanders who trusted you.
+
+4) I Fight for You! (Performance +CHA)
+When you publicly defy a tyrant, tax collector, or oppressor in front of a crowd, roll+CHA.
+ WIN: The people are roused to action - they physically intervene on your behalf, distracting guards or aiding your escape.
+ HIT: Your words stir them but they hesitate. One brave soul steps forward to help you, drawing the oppressor's attention away from you temporarily.
+ MISS: The crowd watches in silence as the oppressor responds with contempt and force. You gain Harm 1 and the people learn that defiance has a price.
+
+5) Poetic Justice (Thematic +INT)
+When you turn an oppressor's own tools, wealth, or symbols against them - stealing a tax collector's gold, sabotaging a noble's carriage, exposing corruption publicly - roll+INT.
+ WIN: The act humiliates your target and emboldens the people. You gain a Clue about their next move or weakness.
+ HIT: It works, but your target now personally hunts you rather than leaving it to hired thugs.
+ MISS: Your scheme backfires spectacularly - the oppressor uses it as propaganda to justify harsher measures against the very people you meant to help.
+
+6) The People Remember (Narrative +WIS)
+Once per session, when you have previously done something bold for the common folk in this area, you may call on their debt of gratitude. Describe what you need - a weapon, information, an alibi, or one person willing to risk everything for you. You get it immediately. However, word reaches your enemies that you maintain such networks, and they begin targeting those who helped you.
+

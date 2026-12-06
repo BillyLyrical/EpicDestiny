@@ -1,0 +1,41 @@
+[I] Real Life Cowboy | Heart: 2
+Signature: Looks(Ragged) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Ridden) Kit(Survival)
+
+You wake before dawn to the smell of coffee and horse manure. Your hands are calloused, your clothes worn thin by sun and wind. You know how to mend a fence, rope a steer, and read the sky for rain. The land doesn't care about you; neither do most people in town. But when trouble comes - coyotes, storms, rustlers - they'll remember your name.
+
+1) Rise with the Sun (Exploration +CON)
+When you start your day before dawn, roll+CON.
+ WIN: You're refreshed and alert; gain a Clue about today's challenges or opportunities.
+ HIT: You're stiff but functional; choose one: move slower today OR take Harm 1 from fatigue later.
+ MISS: You oversleep; the day starts behind schedule and someone notices your tardiness.
+
+2) Fix a Broken Saddle (Crafting +DEX)
+When you repair equipment under pressure, roll+DEX.
+ WIN: It's fixed good as new; it will hold up to any strain today.
+ HIT: You jury-rig a temporary fix; it works but will fail if pushed beyond normal use.
+ MISS: You make it worse; the item breaks completely and you need time or parts to truly fix it.
+
+3) Herd 'Em Up (Risk +STR)
+When you drive livestock through difficult terrain or past threats, roll+STR.
+ WIN: The herd moves as one; they reach their destination safely and on schedule.
+ HIT: You lose a few head to stragglers or predators; the rest make it but arrive tired.
+ MISS: The herd scatters; you must spend significant time tracking them down, and some may be lost forever.
+
+4) Fend Off a Predator (Combat +INT)
+When you face a wild animal threatening your charge or yourself, roll+INT.
+ WIN: You outsmart it; the predator retreats without harm to anyone.
+ HIT: You drive it off but take Harm 1 in the process.
+ MISS: The animal attacks; take Harm 2 and something valuable (gear, livestock) is lost or damaged.
+
+5) Ride Out the Storm (Recovery +WIS)
+When bad weather catches you exposed on the open range, roll+WIS.
+ WIN: You find shelter and wait it out safely; everyone under your care survives unharmed.
+ HIT: You make it through but take Harm 1 from exposure or injury during the storm.
+ MISS: The storm overwhelms you; take Harm 2 and lose something important to the elements.
+
+6) A Hard Day's Work (Social +CHA)
+When you present your completed work to those who hired or expect results, roll+CHA.
+ WIN: They recognize your effort; gain a Clue about future opportunities or earn lasting respect.
+ HIT: The job is done but they're unsatisfied with some aspect; choose what displeases them.
+ MISS: Your work goes unnoticed or unappreciated; someone else takes credit or you're blamed for problems beyond your control.
+

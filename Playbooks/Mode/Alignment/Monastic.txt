@@ -1,0 +1,41 @@
+[I] Monastic | Heart: 2
+Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A contemplative seeker who pursues purity of mind and body through disciplined practice, meditation, and humble service. The Monastic believes that enlightenment comes not from grand deeds but from quiet attention to the present moment, denial of ego, and endurance of hardship without complaint. Their presence unsettles worldly ambitions and reminds others of higher purposes they have forgotten or ignored.
+
+1) Meditative Focus (Thematic +WIS)
+When you spend time in quiet contemplation before facing a challenge, roll+WIS.
+ WIN: Ask the GM one question about your situation; receive a truthful answer.
+ HIT: You gain insight but at a cost - take Harm 1 or your meditation is interrupted by an unwanted disturbance.
+ MISS: Your mind wanders to troubling thoughts; you learn something unsettling about yourself that you wish you had ignored.
+
+2) Humble Presence (Social +CHA)
+When you interact with someone while embodying monastic humility and devotion, roll+CHA.
+ WIN: They are moved - choose: they offer aid, reveal a secret, or reconsider hostile actions toward you or your allies.
+ HIT: They respond positively but underestimate you as harmless or insignificant.
+ MISS: Your humility reads as weakness; they mock you or become more determined in their opposition.
+
+3) Disciplined Body (Risk +CON)
+When you endure physical hardship that would break an ordinary person, roll+CON.
+ WIN: You endure without faltering and may immediately take one action despite your condition.
+ HIT: You endure but take Harm 1 or become exhausted until you rest.
+ MISS: The hardship overwhelms you; take Harm 2 and must retreat or seek aid.
+
+4) Denial of Ego (Social +INT)
+When you reject praise or deflect attention from yourself to others, roll+INT.
+ WIN: You inspire those around you - the next ally to act gains a concrete advantage: striking first, carrying extra weight in words, or noticing what others miss.
+ HIT: Your rejection has mixed effect - they are grateful but suspicious of your motives.
+ MISS: Your refusal angers them; they feel slighted and become hostile or withdraw their support entirely.
+
+5) Voice of Serenity (Social +CHA)
+When you speak words of wisdom to influence others, roll+CHA.
+ WIN: Your words resonate - choose: an ally acts with renewed courage or an enemy hesitates in their actions.
+ HIT: Your words provoke a strong emotional reaction - gratefully embraced or angrily rejected.
+ MISS: You alienate your listeners; they become more entrenched in opposing views or turn against you.
+
+6) Path to Enlightenment (Thematic +WIS)
+When you spend extended time seeking divine vision through deep contemplation, roll+WIS.
+ WIN: Receive a clear vision providing a solution to your current problem or revealing a hidden truth.
+ HIT: The vision is cryptic - gain one Clue but it may lead astray if misunderstood.
+ MISS: You become physically and spiritually vulnerable; take Harm 1 and remain disoriented until you rest.
+

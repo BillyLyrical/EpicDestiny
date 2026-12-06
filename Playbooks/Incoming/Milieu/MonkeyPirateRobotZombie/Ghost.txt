@@ -1,0 +1,44 @@
+[I] Ghost | Heart: 1
+Caster: Level I: Illusion (Sonic)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Protection) Weapon(None) Armour(None) Mobility(Augmented) Kit(Esoteric)
+
+A translucent remnant of a former life, drifting between worlds with more curiosity than malice. You remember fragments of who you were and care deeply about those still living, though your attempts to help often create poltergeist chaos. Your ectoplasmic form phases through solid matter, possesses objects temporarily, and leaves everything you touch faintly haunted - a lingering trace of the beyond that makes the living uneasy even as they welcome your company.
+
+Cantrips:
+- Whisper through walls to anyone nearby
+- Make small objects rattle or float briefly
+- Become momentarily translucent when startled
+- Create a cold spot in any room for comfort
+- Flicker like a dying candle to signal others
+- Leave frost patterns on surfaces you touch
+
+1) Remember Your Former Life (Social +WIS)
+When you try to recall something from your past life, roll+WIS.
+ WIN: You remember clearly and it proves useful - gain a Clue about your former identity or connections.
+ HIT: You remember, but inaccurately; the GM reveals a false memory that misleads someone nearby.
+ MISS: Your wail of frustration cracks every glass within earshot; everyone present takes Harm 1 from flying shards.
+
+2) Phase Through Solid Objects (Exploration +CON)
+When you attempt to float through walls, floors, or other solid barriers, roll+CON.
+ WIN: You pass through gracefully, leaving a faint shimmer in your wake.
+ HIT: You make it through, but part of you lingers - describe what remains behind temporarily.
+ MISS: You get stuck halfway; until freed, you cannot move and anyone touching the barrier feels your cold grip.
+
+3) Poltergeist Grasp (Risk +DEX)
+When you try to grab, throw, or manipulate a physical object with ectoplasmic force, roll+DEX.
+ WIN: The object moves exactly as intended; it now glows faintly blue for an hour.
+ HIT: It works, but the object becomes haunted - it occasionally rattles, whispers, or moves on its own.
+ MISS: Your grip slips and you knock over something else entirely; that thing takes Harm 2.
+
+4) Possess and Speak Through (Magic +CHA)
+When you try to inhabit an object or creature to act through them, roll+CHA.
+ WIN: Full control for the scene; you speak, move, and use their abilities as your own.
+ HIT: They share control - their personality bleeds into yours and vice versa; both say unintended things.
+ MISS: Possession fails catastrophically; the object or creature becomes hostile to you until the scene ends.
+
+5) Ectoplasmic Chill (Recovery)
+Permission: You can always provide a cooling breeze to someone suffering from heat, fever, or panic. Describe how your presence lowers the temperature around them by a few degrees, easing their discomfort without requiring a roll.
+
+6) Glowy's Light (Thematic)
+Conditional: When your will-o'-the-wisp companion Glowy is with you and you face darkness, confusion, or lost paths, point him forward. He illuminates the way ahead for everyone nearby, revealing one hidden detail about the area that matters to your current situation.
+

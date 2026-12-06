@@ -1,0 +1,41 @@
+[I] The Fox Without a Tail | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+Once a man of law or its shadow, you now weave lies like silk to defend the wretched and wicked alike. Every victory tastes pyrrhic, every deal carries slow poison within it. The magistrates despise your cleverness while outcasts revere your silver tongue, and the karma you've accrued hangs overhead like a headsman's blade waiting for its moment. Will you outwit fate itself through cunning schemes, or will those very schemes become the noose that finally hangs you?
+
+1) The Serpent's Bargain (Social +CHA)
+When you offer someone a deal that seems too good to be true, roll+CHA.
+ WIN: They accept eagerly, giving you leverage over them. But they'll discover the hidden cost eventually - mark this as a future complication.
+ HIT: They agree but demand one specific condition in writing, or they'll seek retribution if betrayed. Your choice which.
+ MISS: They see through you completely and spread word to their allies. Someone powerful now considers you an enemy.
+
+2) Shadows Cast in Court (Social +INT)
+When you twist the law to your client's advantage in a trial or formal dispute, roll+INT.
+ WIN: You find the perfect loophole; your client is vindicated. But someone present swears vengeance - name them and their grievance.
+ HIT: You win, but the magistrate marks you as troublemaker. Future judgments will be harsher on your clients.
+ MISS: Your trickery is exposed publicly. You lose face and your right to speak in court for a time.
+
+3) A Favor Owed (Social +WIS)
+When you call in a debt from a powerful or dangerous figure, roll+WIS.
+ WIN: They honor it fully, but remind you at the worst possible moment that you still owe them one back.
+ HIT: They help, but only in a way that benefits themselves more than you. You must accept their terms.
+ MISS: They refuse and declare the debt repaid by turning against you. Your former ally becomes an enemy.
+
+4) The Unseen Blade (Risk +INT)
+When you betray someone who trusts you, roll+INT.
+ WIN: It goes flawlessly; you gain what you wanted. But your soul darkens - take Harm 1 as karmic weight settles on you.
+ HIT: You succeed, but they survive and now know it was you. They'll be watching for their chance.
+ MISS: The betrayal backfires spectacularly. Your allies abandon you and your name becomes mud in every circle.
+
+5) The Laughing Defense (Performance +CHA)
+When you humiliate an opponent publicly to undermine their authority, roll+CHA.
+ WIN: They are utterly disgraced before the crowd, but their allies now see you as a threat to be eliminated.
+ HIT: You embarrass them effectively, but they retaliate with a cutting remark or hidden threat that sticks.
+ MISS: Your jest goes too far - you've made a mortal enemy and the crowd turns against you in disgust.
+
+6) The Last Laugh (Stealth +DEX)
+When all seems lost and you must flee justice, roll+DEX.
+ WIN: You slip away unseen, but leave behind something precious - a keepsake, a friend, or your last shred of honor. Your choice.
+ HIT: You escape, but are marked. A bounty is set on your head or a curse laid upon you by those you've wronged.
+ MISS: You're caught red-handed and your fate now rests in the hands of those you've betrayed.
+

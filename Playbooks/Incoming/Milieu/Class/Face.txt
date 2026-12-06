@@ -1,0 +1,39 @@
+[I] Face | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge, Influence)
+
+The Face lives through other people's eyes, shaping reality with words, appearance, and carefully timed gestures. They know that truth is whatever someone can be made to believe, and they wield this knowledge like a blade wrapped in velvet. Their power grows when surrounded by admirers but crumbles in solitude; they are at once the most connected and loneliest person in any room. Every interaction is a performance, every relationship a negotiation, and every moment an opportunity to bend perception toward their design - even as they fear the day someone finally sees past the mask to find nothing worth admiring beneath.
+
+1) Smooth Talker (Social +CHA)
+When you lie, bluff, or persuade someone in private conversation, roll+CHA.
+ WIN: They believe you and do what you want.
+ HIT: They believe you but choose one: ask for something in return, harbour doubts or suspicions, set a condition or limit.
+ MISS: They see through your lies or take offense at your words.
+
+2) Master of Disguise (Stealth +INT)
+When you spend time and resources creating a convincing disguise, roll+INT.
+ WIN: You look and sound exactly like them; pass without suspicion.
+ HIT: Mostly convincing but choose one: flaw in your disguise, someone who knows them well might recognise you, won't last long.
+ MISS: Your disguise is obvious or falls apart at the worst moment.
+
+3) Silver Tongue (Social +WIS)
+When you use words to manipulate, intimidate, or inspire a group publicly, roll+WIS.
+ WIN: They do what you want and choose one: don't realise they've been manipulated, don't hold it against you, spread your words to others.
+ HIT: They comply but choose one: resent the manipulation, hold it against you and seek revenge, twist your words to suit their agenda.
+ MISS: Your words backfire or have unintended consequences.
+
+4) Know Your Audience (Exploration +INT)
+When you observe someone closely to figure out their motivations, roll+INT.
+ WIN: Ask up to three questions from the list; they must answer truthfully.
+ HIT: Ask one question; they must answer truthfully.
+ MISS: They ask you one question; you must answer truthfully.
+List: What are you afraid of? What do you want from me? What are you hiding? What are you loyal to? How can I get you to agree?
+
+5) Fast Friends (Social)
+When you meet someone new and try to make a good impression, choose one: they like and trust you immediately, or they're intrigued but want something in return. If you pick the second, name what they want before proceeding.
+
+6) The Art of the Deal (Risk +DEX)
+When you negotiate with bold timing, dramatic gesture, or physical demonstration, roll+DEX.
+ WIN: You get what you want and more; they're impressed by your audacity.
+ HIT: You get what you want but must give something up or make a promise.
+ MISS: You don't get what you want and the situation escalates into confrontation.
+

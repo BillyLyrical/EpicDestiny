@@ -1,0 +1,49 @@
+[II] Bugbear | Heart: 4
+Signature: Looks(Imposing) Background(Outsider) Drive(Survival) Weapon(Heavy) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A hulking, hairy goblinoid predator that embodies the primal fear of what lurks in darkness. Patient and cunning despite its brutish appearance, the bugbear stalks prey through shadows before striking with savage ferocity. It feeds not just on flesh but on terror itself, growing stronger as its victims' dread mounts. Its cruel laughter echoes with the promise of violence, a sound that haunts survivors long after they escape.
+
+Cantrips:
+- Growl of Dread: Your low growl makes nearby creatures uneasy and alert.
+- Shadow Step: Briefly blur into darkness, becoming hard to see for a moment.
+- Clawed Strike: Your fingers extend into temporary claws for a vicious scratch.
+- Stench of Decay: Emit a foul odor that sickens those nearby.
+- Night Vision: See clearly in near-total darkness.
+- Feral Howl: Let out a howl that echoes unnaturally far, startling prey or signaling allies.
+
+1) Shadow Stalker (Stealth +DEX)
+When you move silently through darkness to ambush your prey, roll+DEX.
+ WIN: You remain undetected, striking from perfect concealment with no warning to your target.
+ HIT: You're hidden but your presence is felt - a creak of floorboards, a flicker of movement. They're on edge but don't know where you are.
+ MISS: You reveal yourself too soon. Your prey sees you and prepares to fight back before you can strike.
+
+2) Brutal Surprise (Combat +STR)
+When you attack from hiding with overwhelming savage force, roll+STR.
+ WIN: Your ambush is devastating. Deal Harm 4 and your target drops whatever they hold in shock.
+ HIT: You deal Harm 3 but your position is compromised - they know exactly where you are now.
+ MISS: Your attack is clumsy. You stumble into the open dealing only Harm 1, vulnerable to counterattack.
+
+3) Fearful Presence (Social +CHA)
+When you unleash your terrifying aura to cow enemies around you, roll+CHA.
+ WIN: Your enemies are overcome with dread. They flee or freeze in place, unable to act against you.
+ HIT: They hesitate, giving you an opening. But their fear may turn to desperate aggression soon.
+ MISS: Your attempt backfires. They rally together against you, emboldened by shared terror of your failure.
+
+4) Hulking Resilience (Risk +CON)
+When you endure a powerful blow or magical effect that would stagger lesser creatures, roll+CON.
+ WIN: You shrug it off, growling with defiance. No Harm to you; you seem almost amused.
+ HIT: You withstand it but the effort leaves you winded - take Harm 1 and your next action is slower.
+ MISS: The blow staggers you badly. Take Harm 3 and your fear of weakness is exposed to all who watch.
+
+5) Predator's Cunning (Exploration +INT)
+When you track or outwit your prey, anticipating their movements and plans, roll+INT.
+ WIN: You anticipate perfectly, setting a trap or cutting off escape routes. Gain a Clue about their intentions.
+ HIT: You gain the upper hand but they catch a glimpse of your plan - they'll be more cautious now.
+ MISS: Your overconfidence leads you into their trap. Lose a Clue if you have one, or take Harm 1 from surprise.
+
+6) Feast of Fear (Recovery +WIS)
+When you feed on the terror of nearby victims to restore yourself, roll+WIS.
+ WIN: You regain up to 3 Heart based on how many terrified creatures are near. Your eyes glow with malevolent glee.
+ HIT: You regain 1 Heart but their fear lingers in your mind - you see brief visions of your own demise.
+ MISS: Their terror overwhelms you. Take Harm 2 and are paralyzed by dread for a moment, unable to act.
+

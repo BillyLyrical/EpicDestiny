@@ -1,0 +1,47 @@
+[II] Stormforged | Heart: 3
+Caster: Level I Primal (Weather)
+Signature: Looks(Striking) Background(Outsider) Drive(Justice) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A mortal struck by divine lightning, now a living conduit for the sky's fury. You carry tempest in your veins and judgment on your tongue, but the storm that empowers you also hungers to consume what remains of your humanity. Each bolt you call down brings you closer to becoming something older than flesh - and further from peace.
+
+Cantrips:
+- Sparktongue: Your whispers carry static that shocks listeners' ears.
+- Fulminant Sigil: Trace a glowing rune in air; it lingers briefly before vanishing with a snap.
+- Storm's Echo: Your footsteps leave faint thunder, masking your true position.
+- Sky-Scent: You smell approaching storms, divine presence, and hidden electricity.
+- Static Cling: Small metal objects stick to your skin until you shrug them off.
+- Ozone Veil: Mist wraps around you, charged with faint sparks, obscuring your features.
+
+1) Thunderbrand (Combat +CHA)
+When you sear a sigil onto a foe's flesh or gear, roll+CHA.
+ WIN: Lightning remembers them - next time they act against you, a bolt strikes for Harm 2 and they're stunned until their next turn.
+ HIT: The brand takes but the storm is impatient - choose: it lashes out now at a random target within sight (Harm 1), or it fades after one failed strike attempt.
+ MISS: The lightning finds its own mark - you take Harm 1 from backlash and the bolt strikes someone else entirely, to the GM's choice.
+
+2) Sky's Wrath (Magic +WIS)
+When you raise your arms and call down the full fury of the heavens on a target area, roll+WIS.
+ WIN: Devastating storm descends - all foes in the area take Harm 3; choose one: allies are untouched, fires are quenched, or the thunder deafens foes until next scene.
+ HIT: The storm answers but is indiscriminate - pick two of the above effects, but the GM chooses what else is damaged or harmed by the tempest.
+ MISS: You've angered something older than the storm - Harm 2 to everyone in the area including you, and a greater presence takes notice of your summoning.
+
+3) Static Veins (Risk +CON)
+When you take Harm and let the storm inside you surge outward, roll+CON.
+ WIN: Arcs of lightning blast from your wounds - your attacker takes Harm 2 and is thrown back; you're left crackling but unharmed by this strike.
+ HIT: The energy surges wildly - your attacker takes Harm 1, but so does the nearest ally or bystander as stray bolts arc through them.
+ MISS: The storm consumes more than intended - you take an additional Harm 1 and something about you changes permanently (GM picks one strange effect).
+
+4) Storm Step (Stealth +DEX)
+When you move with the speed of a thunderclap to reach a target location, roll+DEX.
+ WIN: You vanish in a crack of lightning and reappear exactly where you intended, leaving only ozone and awe behind.
+ HIT: You arrive but the storm leaves its mark - choose one: your clothes are scorched and smoking, every metal object within arm's reach sparks violently, or you arrive a moment too late to matter.
+ MISS: The lightning carries you somewhere else entirely - you appear at a random nearby location chosen by the GM, disoriented and exposed.
+
+5) Heaven's Ire (Social +STR)
+When you publicly defy a tyrant, oathbreaker, or false authority and declare them judged, roll+STR.
+ WIN: The sky itself acknowledges your verdict - your next attack against them deals Harm 3 and they must yield ground or flee the scene.
+ HIT: Your strike is empowered (Harm 2) but so is theirs - they gain renewed fury and their next counterattack against you will be devastating unless you act first.
+ MISS: The storm's judgment falls on your words, not them - you're struck dumb with thunder in your throat for the rest of the scene while they laugh or strike back at will.
+
+6) The Tempest Remembers (Exploration)
+When you stand where great storms have raged and ask what fury was unleashed here, the storm answers through scent of ozone, phantom strikes, or taste of iron on your tongue. You learn one truth about the place's violent history - who called lightning down, what wrath remains unfinished, or what still crackles with ancient anger. But the storm also shows you a vision of your own future tempest, and you must endure its weight.
+

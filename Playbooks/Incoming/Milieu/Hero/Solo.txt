@@ -1,0 +1,41 @@
+[I] Solo | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Light) Armour(None) Mobility(Foot) Kit(Combat)
+
+The aging gunfighter who complains about every job but delivers when it matters. You're past your prime, too old for this shit, and you say so constantly - yet somehow you're still the one they need when things go wrong. Your cynicism masks a stubborn competence; your grumbling never stops you from stepping into the line of fire to save people you claim not to care about.
+
+1) I Don't Have Time To Bleed (Recovery +CON)
+When you ignore your wounds and keep fighting despite injury, roll+CON.
+ WIN: You shrug off the pain; treat your current Harm as one step lower until the scene ends.
+ HIT: You push through, but take Harm 1 from exhaustion or infection by end of scene.
+ MISS: You collapse from blood loss; take Harm 2 and must rest before acting again.
+
+2) I'm Too Old For This Shit (Social +CHA)
+When you complain about your age or situation to someone who might help or hinder you, roll+CHA.
+ WIN: They gain sympathy or respect for you; they'll assist without asking for anything in return.
+ HIT: They sympathise but can only offer advice, not direct aid - or they want something small in return.
+ MISS: You annoy them; they become hostile or dismissive toward you and walk away.
+
+3) I'll Be The Bait (Risk +STR)
+When you deliberately draw enemy attention to yourself to protect others or set up an ambush, roll+STR.
+ WIN: You lure them exactly where you want; your allies gain a clear opening against the distracted foes.
+ HIT: You draw their fire but expose yourself; take Harm 1 while your allies get their opening.
+ MISS: They see through it or ignore you entirely; they focus on someone else instead and you stand there looking foolish.
+
+4) I Know A Guy (Narrative +INT)
+When you contact someone from your past who owes you a favour or has useful information, roll+INT.
+ WIN: They're happy to help and ask for nothing in return; they provide what you need immediately.
+ HIT: They'll help but want something in return - name your price or accept theirs on the spot.
+ MISS: They're hostile, unavailable, or have forgotten you entirely; the connection is broken and possibly worse.
+
+5) I Never Miss (Combat +DEX)
+When you make a precise shot at a specific target under pressure, roll+DEX.
+ WIN: You hit exactly where intended and deal Harm 2 to your target.
+ HIT: You hit your target for Harm 1, but choose one: spend extra ammo, make noise that draws attention, or take Harm 1 from recoil or exposure.
+ MISS: You miss entirely and hit something else - the GM tells you what unfortunate thing it is.
+
+6) I Have A Bad Feeling About This (Exploration +WIS)
+When you pause to sense danger before committing to a course of action, roll+WIS.
+ WIN: You get a clear vision of what's coming and how to avoid it; gain 1 Clue about the threat.
+ HIT: You get a vague feeling of danger from a specific direction or source - enough to be cautious but not certain.
+ MISS: Your instinct is wrong; you feel safe when you should be worried, or you spot a phantom threat that isn't there.
+

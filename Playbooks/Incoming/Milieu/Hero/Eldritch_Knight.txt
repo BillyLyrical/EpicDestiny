@@ -1,0 +1,50 @@
+[II] Eldritch Knight | Heart: 3
+Caster: Level II: Arcane (Evocation, Abjuration)
+Signature: Looks(Imposing) Background(Academic) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Esoteric)
+
+The Eldritch Knight is a warrior who has learned to weave spellcraft into their fighting style, channeling arcane power through blade and shield alike. They train rigorously in both swordplay and sorcery, understanding that true mastery comes from combining these disciplines rather than choosing between them. In battle, they are unpredictable - one moment swinging their weapon with brutal force, the next casting spells that twist reality itself. Their magic is practical and direct, focused on enhancing their combat abilities rather than grand displays of power.
+
+Cantrips:
+- Spark: Create a small flame to light fires or signal allies
+- Mending: Repair minor damage to gear or objects
+- Gust: Push objects or creatures slightly with air pressure
+- Ward: Create a brief protective barrier against one attack
+- Detect Magic: Sense nearby magical auras or enchantments
+- Light: Illuminate an area or object with steady light
+
+1) Spellblade Strike (Combat +STR)
+When you strike an enemy with your weapon channeling magic through it, roll+STR.
+ WIN: You deal Harm 2 to them and choose one: they're stunned for a moment, their gear is damaged, or you gain a Clue about their weakness.
+ HIT: You deal Harm 1 to them but the magic sputters - either your weapon overheats (Harm 1 to yourself) or the spell attracts unwanted attention.
+ MISS: The magic backfires; you take Harm 2 and your enemy gains an opening against you.
+
+2) Arcane Infusion (Magic +INT)
+When you use magic to enhance your weapon or armour, roll+INT.
+ WIN: Choose two: it deals +1 Harm, grants +1 Armour, has a special effect of your choice, or the enhancement is permanent.
+ HIT: Choose one of those effects but the GM decides if it's temporary or draws attention.
+ MISS: The enchantment fails and you take Harm 1 from magical backlash; the GM describes how it manifests.
+
+3) War Magic (Risk +CHA)
+When you cast a spell while making a melee attack in the same action, roll+CHA.
+ WIN: Both the spell and your attack hit their targets as intended.
+ HIT: Either the spell or your attack hits (your choice), but not both; the other fizzles.
+ MISS: Both miss and the magical energy dissipates chaotically - everyone nearby takes Harm 1.
+
+4) Arcane Charge (Exploration +DEX)
+When you use magic to propel yourself toward an enemy or obstacle, roll+DEX.
+ WIN: You reach them and deal Harm 2 or break through the obstacle completely.
+ HIT: You reach them but take Harm 1 from the impact or suffer a setback of the GM's choice.
+ MISS: You fail to reach them and crash into something else; you take Harm 2 and are disoriented.
+
+5) Shield of Force (Magic +WIS)
+When you use magic to create a shield around yourself or an ally, roll+WIS.
+ WIN: The shield blocks up to 3 Harm and lasts until dismissed or struck down.
+ HIT: The shield blocks up to 2 Harm but shatters after blocking damage once.
+ MISS: The shield fails to form properly; you or your ally take Harm 1 from the misfired magic.
+
+6) Spell Recovery (Recovery +CON)
+When you take a moment to recover your magical energy through physical exertion, roll+CON.
+ WIN: You regain all your spell slots and feel refreshed.
+ HIT: You regain one spell slot but are exhausted; you must rest before casting again.
+ MISS: You regain nothing and the effort leaves you vulnerable; you take Harm 1.
+

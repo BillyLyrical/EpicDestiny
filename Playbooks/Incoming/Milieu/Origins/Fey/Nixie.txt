@@ -1,0 +1,38 @@
+[II] Nixie | Heart: 2
+Caster: Level I: Primal
+Signature: Looks(Striking) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Esoteric)
+
+Nixies are water fey of Northern European folklore, as haunting as they are beautiful. These enigmatic beings dwell in rivers, lakes, and mist-shrouded ponds, their forms shimmering like reflections on the water's surface. Nixies are both alluring and treacherous, their songs capable of enchanting the unwary and their gifts often carrying hidden curses. They are guardians of their watery domains, but their sense of loyalty is as fluid as the currents they command. Nixies embody the duality of water - life-giving and life-taking, serene and tempestuous. To encounter a Nixie is to step into a world of riddles and peril, where beauty masks danger and every promise has a price.
+
+Cantrips: Create distracting ripples; echo your voice as if from underwater; gather mist briefly around you; heal minor wounds with cool clean water; make objects float on water's surface; speak the language of fish and frogs.
+
+1) Siren's Lure (Social +CHA)
+When you sing or speak to enchant a listener, roll+CHA.
+ WIN: They are captivated and must obey your words, though not against their nature.
+ HIT: They are drawn to you but may resist if it conflicts with their deepest desires; they ask what you want in return.
+ MISS: They see through your enchantment and mark you as a threat; they warn others nearby.
+
+2) Veil of the Water's Edge (Stealth)
+You can step into mist or the shimmering surface of water to hide from view. Your presence disturbs the environment - creating ripples, unnatural stillness, or a faint song. Anyone who notices these signs gains a Clue about your location and nature.
+
+3) Gift of the Drowned (Thematic)
+When you offer a treasure or boon from the depths to someone, choose what debt it creates: they must obey one command from you, reveal a secret they keep, or return to you when you call. The recipient understands the price but accepts your gift anyway.
+
+4) Current's Embrace (Risk +CON)
+When you call upon water to carry or protect you in danger, roll+CON.
+ WIN: The water obeys, lifting you swiftly to safety or shielding you from harm.
+ HIT: The water responds but its power is erratic - it saves you but drains your energy (take Harm 1) or leaves you somewhere unexpected.
+ MISS: The water turns against you, pulling you under; you must swim free or take Harm 2.
+
+5) Whispers of the Deep (Exploration +WIS)
+When you listen to the secrets held by nearby water, roll+WIS.
+ WIN: Pick two: learn the location of something lost near the water; know the true intentions of someone standing close by; hear a fragment of the past that happened here; sense what danger approaches from beyond sight.
+ HIT: Pick one.
+ MISS: The whispers grow loud and maddening; you learn nothing but take Harm 1 as your mind reels with meaningless noise.
+
+6) Tide's Retribution (Combat +STR)
+When you summon the water's wrath against an enemy, roll+STR.
+ WIN: Water rises to crush or drown your foe - they take Harm 3.
+ HIT: The water lashes out at them (Harm 2) but its fury is indiscriminate; choose one ally or nearby object that also takes Harm 1.
+ MISS: The water turns on you, dragging you into its depths; you take Harm 2 and your enemy gains the upper hand.
+

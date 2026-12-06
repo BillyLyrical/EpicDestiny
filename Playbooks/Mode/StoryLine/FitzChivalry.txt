@@ -1,0 +1,50 @@
+[II] FitzChivalry Farseer | Heart: 3
+Caster: Level II: Arcane (Runic), Primal (Fauna)
+Signature: Looks(Unassuming, Striking) Background(Underworld, Elite) Drive(Loyalty, Survival) Weapon(Improvised, Light) Armour(None) Mobility(Foot, Augmented) Kit(Subterfuge, Esoteric)
+
+A royal bastard trained as an assassin, wielding both the Skill to touch minds and the Wit to bond with beasts. He moves between court and wilderness, tool and man, always loyal to someone he loves while knowing his gifts isolate him from everyone else. His animal companions are extensions of himself; when he calls on the Wit, he becomes part wolf.
+
+Cantrips:
+- Speak briefly through a nearby bird or rodent
+- Sense emotions within arm's reach via the Skill
+- Move silently for one minute as if unseen
+- Heal a minor wound with a poultice of herbs and spittle
+- Command a small animal to fetch, guard, or lead
+- Mask your presence from casual observation
+
+1) The Skill's Reach (Magic +INT)
+When you reach into another's mind to influence, read, or communicate, roll+INT.
+ WIN: You achieve your aim cleanly; they feel only their own thoughts.
+ HIT: You succeed but choose one: they sense a foreign presence in their mind; you absorb their strongest current emotion as Harm 1; you glimpse something about them you cannot unsee.
+ MISS: Their mind pushes back or another Skill user nearby notices the intrusion. The GM tells you what you now face.
+
+2) Wit of the Wolf (Magic +WIS)
+When you call on your animal companion to act, see through its eyes, or share its instincts, roll+WIS.
+ WIN: Perfect harmony; it acts exactly as you intend with full coordination.
+ HIT: It helps but choose one: the bond leaves you both weary and vulnerable for a time; its animal instinct overrides your plan in a small way; those who distrust the Wit take notice.
+ MISS: The connection falters. Your companion hesitates, flees, or acts on pure instinct against your wishes.
+
+3) Assassin's Art (Combat +DEX)
+When you move to kill someone unseen and leave no trace of your involvement, roll+DEX.
+ WIN: Clean strike. The target falls; no one knows it was you or even that an assassin struck.
+ HIT: You kill them but choose one: a witness sees something they cannot explain; you are wounded (Harm 2) in the attempt; guilt marks you - Harm 1 to your spirit, visible as pallor and tremor.
+ MISS: Your strike fails or is interrupted. The target lives, suspects, or raises an alarm that brings real danger to you.
+
+4) Bastard at Court (Social +CHA)
+When your status as a royal bastard gives you access where others are barred - or makes you invisible when needed - state how you use it and roll+CHA.
+ WIN: You gain exactly what you need from the situation, accepted or overlooked as required.
+ HIT: You achieve your aim but choose one: someone takes offence at your presumption; you must make a concession that costs you favour later; your bastard status is mentioned aloud, reminding everyone of your place.
+ MISS: Your position works against you. You are excluded, mocked openly, or used as a convenient scapegoat by those above you.
+
+5) The Weight of Loyalty (Thematic +WIS)
+When duty to your prince or lord conflicts with what your heart demands for someone you love, roll+WIS.
+ WIN: You find a way to honour both, though it costs you something tangible - a possession, a secret revealed, or a debt incurred.
+ HIT: You choose and succeed in that choice, but the person or cause you did not choose is damaged or alienated permanently.
+ MISS: Your choice fractures your sense of self. You betray someone you love or abandon your duty, and both losses are real and known to those involved.
+
+6) Wolf's Heart (Risk +CON)
+When you embrace the primal aspect of the Wit to protect someone you love in a moment of desperate danger, roll+CON.
+ WIN: Your body becomes part beast; you act with terrifying speed and strength, saving them without losing yourself.
+ HIT: You save them but choose one: for a time afterward you see the world through animal senses only - smells, sounds, instincts override reason; you injure yourself (Harm 2) in the frenzy; those who witnessed it now fear you as much as they are grateful.
+ MISS: The wolf takes over completely. You save them but do something to or near them that they will remember with dread.
+

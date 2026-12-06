@@ -1,0 +1,35 @@
+[II] Action Hero | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Vehicle) Kit(Combat)
+
+The Action Hero is a lone operator who turns impossible odds into personal showcases of skill and grit. They thrive on solo exploits, improvising solutions under fire while projecting unshakeable confidence even when bleeding out or terrified. Their quips mask exhaustion; their swagger hides doubt. They create bigger problems by refusing help, then solve those too with greater violence and ingenuity.
+
+1) One Man Army (COMBAT +STR)
+When you stand alone against multiple enemies and start fighting back, roll+STR.
+ WIN: You cut through them like paper; the survivors flee or surrender.
+ HIT: You win but it is ugly - take Harm 2 or one enemy escapes to report back.
+ MISS: They overwhelm you; take Harm 3 and they do something cruel with your body or gear.
+
+2) Fast and Furious (RISK +DEX)
+When you pilot a vehicle at suicidal speed in pursuit or escape, roll+DEX.
+ WIN: You reach them first or vanish completely; the chase ends on your terms.
+ HIT: Choose one: crash into them (both take Harm 2), barely evade (they close the gap next time), or spin out dramatically but survive (stranded).
+ MISS: You wreck hard; take Harm 3 and the vehicle is destroyed.
+
+3) Die Hard (THEMATIC +CON)
+When you are wounded, exhausted, or spent but refuse to fall, you can push through as if unharmed for a short time. When this burst ends, take Harm 3 as your body finally gives out.
+
+4) Badass (SOCIAL +CHA)
+When you swagger into a tense situation and project absolute confidence, roll+CHA.
+ WIN: Everyone present is awed or intimidated; they treat you as the most important person in the room.
+ HIT: They are impressed but suspicious - one of them starts watching you closely or testing your claims.
+ MISS: Your bluster cracks visibly; someone calls you a fraud and everyone sees through your act.
+
+5) MacGyver (CRAFTING +INT)
+When you improvise a tool, weapon, or gadget from scraps at hand under pressure, roll+INT.
+ WIN: You create exactly what you need, working perfectly despite the circumstances.
+ HIT: Choose one: it works but is fragile (breaks after one use), has a quirk (unpredictable side effect), or takes longer than expected (you are exposed while building).
+ MISS: It backfires; take Harm 1 and the materials are ruined.
+
+6) Jack Bauer (SOCIAL +WIS)
+When you interrogate someone under pressure, force them to reveal one truth by choosing a cost: inflict Harm 2 on them, destroy something they value, or promise mercy you may not keep. They tell the truth but remember who made them do it.
+

@@ -1,0 +1,42 @@
+[I] The Shaft | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Justice) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A grounded, tactical crime-fighter who operates in the shadows of the city's underworld. You dig into cases that others won't touch, using street-smart investigation, old contacts, and dirty tricks to bring justice where the law can't reach. Every advantage you gain comes at a cost - favours owed, enemies made, truths uncovered that bite back.
+
+1) You Dig Too Deep (Social +CHA)
+When you press a suspect or informant for information, roll+CHA.
+ WIN: They reveal something useful and owe you a favour.
+ HIT: Choose two: they owe you now; they're lying about one detail; someone else is watching you; they're more afraid of someone else.
+ MISS: You learn something dangerous about them, and they know it.
+
+2) Cool Under Fire (Risk +CON)
+When you keep your composure in a life-or-death situation, roll+CON.
+ WIN: You stay focused and gain the upper hand.
+ HIT: You keep your cool but your enemies mark you as a real threat.
+ MISS: Your hands shake; take Harm 1 and reveal your fear to everyone present.
+
+3) Streetwise Intel (Exploration +INT)
+When you hit the streets to gather rumours, roll+INT. Ask questions about the underworld situation.
+ WIN: Ask three questions.
+ HIT: Ask one question but gain a Clue that someone is feeding you information.
+ MISS: The streets talk back; take Harm 1 and learn something unpleasant.
+Questions: Who's the weak link? Where's the next big score? Who has a grudge against the target? What's the hidden cost of knowing this?
+
+4) Right Place, Right Time (Stealth +DEX)
+When you use your knowledge of the city to intercept someone or something in motion, roll+DEX.
+ WIN: You arrive at the critical moment and gain the upper hand.
+ HIT: You arrive just in time but are exposed or outnumbered.
+ MISS: You're too late; take Harm 2 and the situation worsens for everyone.
+
+5) A Favour Called In (Social +CHA)
+When you leverage an old contact for help, roll+CHA.
+ WIN: They assist and are willing to stick their neck out.
+ HIT: Their help comes with strings - dangerous ones that will be called in later.
+ MISS: The favour is called in immediately; take Harm 1 or lose something important.
+
+6) Dirty Tricks (Combat +STR)
+When you fight dirty to gain an edge, roll+STR.
+ WIN: Choose two: take something important from them; leave them humiliated seeking revenge; expose a weakness for allies to exploit.
+ HIT: Choose one of the above.
+ MISS: They remember this forever and will make it personal; take Harm 1.
+

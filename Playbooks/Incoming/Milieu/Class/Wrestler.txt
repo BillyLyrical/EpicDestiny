@@ -1,0 +1,41 @@
+[II] Wrestler | Heart: 4
+Signature: Looks(Imposing) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Influence)
+
+The Wrestler turns every fight into a spectacle, blending genuine combat skill with theatrical showmanship to dominate opponents and captivate audiences alike. They understand that victory is not just about winning but how you win, the story told through your body, and the reaction drawn from everyone watching. Whether suplexing a dungeon monster or intimidating a room full of suspects, they bring the same larger-than-life presence, selling every move as if it were the climax of a championship match. Their greatest weapon is not strength alone but the ability to make opponents believe in the performance - and then deliver real pain when the moment calls for it.
+
+1) The People's Elbow (Combat +STR)
+When you perform a flashy finishing move on an opponent in front of witnesses, roll+STR.
+ WIN: Deal Harm 3 and choose 1: opponent is knocked unconscious; witnesses back off awed; gain a Clue about the situation; allies feel emboldened to act boldly; opponent's weapon or gear is destroyed.
+ HIT: Deal Harm 2 but choose 1: you overextend and are momentarily exposed; your pose draws unwanted attention from elsewhere; you exhaust yourself noticeably.
+ MISS: You miss or fumble the move spectacularly. The opponent gains the upper hand and deals you Harm 2 while witnesses jeer.
+
+2) Crowd Hype (Social +CHA)
+When you rally an audience or group with your performance, roll+CHA.
+ WIN: They are fully engaged. Choose 1: they provide useful information (Clue); create a distraction for you to exploit; physically intervene on your behalf; fund or supply what you need; their attention forces NPCs to act differently.
+ HIT: They are interested but choose 1: distracted by something else entirely; their enthusiasm is short-lived; they demand something in return before helping.
+ MISS: They boo, heckle, or turn hostile. Your enemies feel emboldened and one seizes the moment to strike at you with Harm 1.
+
+3) Submission Hold (Combat +WIS)
+When you grapple an opponent and work to find their weak point, roll+WIS.
+ WIN: You lock them in securely. Choose 2: they yield or surrender; reveal information under pressure; you deal Harm 2 as the hold tightens; position yourself advantageously against others nearby; learn their fighting style (Clue).
+ HIT: You have them but choose 1: they struggle violently, dealing you Harm 1; the hold is unstable and may break if interrupted; other enemies close in to interfere.
+ MISS: They break free and counter immediately, dealing you Harm 2 while gaining a clear tactical advantage over you.
+
+4) No-Sell (Risk +CON)
+When you take a hit and refuse to show it, roll+CON.
+ WIN: You absorb the blow completely. Reduce incoming Harm by 2 (minimum 1). Your opponents doubt their effectiveness and hesitate before striking again.
+ HIT: You hide most of it. Reduce incoming Harm by 1 but choose 1: you are visibly shaken; your breathing becomes ragged; blood shows despite your composure.
+ MISS: The injury shows clearly. Take full Harm and your opponents press the advantage, one landing another blow dealing Harm 1 before you can respond.
+
+5) Tag Team (Thematic +INT)
+When you coordinate with an ally in combat or a risky situation, roll+INT.
+ WIN: Perfect timing between you both. Choose 2: your ally strikes at the perfect moment (dealing Harm 2); you cover each other's weaknesses; execute a combined maneuver that surprises opponents; gain a tactical Clue about enemy positions; your coordination demoralises opponents into retreating.
+ HIT: Good coordination but choose 1: your ally is left exposed after their part; the timing was slightly off, reducing impact; your plan becomes obvious to observant enemies.
+ MISS: You misjudge the timing badly. Your ally's effort clashes with yours and one of you takes Harm 1 from friendly fire or confusion while opponents laugh.
+
+6) Comeback Kid (Thematic +DEX)
+When you are down and beaten but refuse to stay there, roll+DEX.
+ WIN: Explosive recovery that stuns everyone watching. Choose 2: spring back to your feet instantly; opponents are caught off guard and hesitate; the crowd rallies behind you loudly; recover from one instance of Harm; gain momentum carrying into your next action with renewed vigour.
+ HIT: You get up but choose 1: it is not pretty, drawing pity rather than awe; your recovery is slower than hoped; you feel the accumulated damage keenly now.
+ MISS: You try to rise but collapse again under the weight of your injuries. Take Harm 1 and lie helpless for a moment while opponents decide your fate.
+

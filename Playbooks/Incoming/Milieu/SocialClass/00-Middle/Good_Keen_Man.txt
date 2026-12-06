@@ -1,0 +1,41 @@
+[I] Good Keen Man | Heart: 2
+Signature: Looks(Unassuming) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+The Good Keen Man is an ordinary person who faces extraordinary problems with unshakeable optimism and practical skill. They tackle challenges head-on with gusto, improvise solutions from whatever's at hand, and keep everyone's spirits up with good humour - even when things go spectacularly wrong. Their laid-back "she'll be right" attitude masks a stubborn resilience that refuses to give up, no matter how many times they make a fool of themselves or create more problems than they solve.
+
+1) Good Keen Man (RISK +STR)
+When you tackle a physical challenge with gusto and optimism, roll+STR.
+ WIN: You overcome it completely, impressing everyone watching.
+ HIT: You succeed but suffer Harm 1 or leave yourself exposed to one complication.
+ MISS: You fail spectacularly, suffering Harm 2 and making a fool of yourself in front of whoever's watching.
+
+2) She'll Be Right (SOCIAL +WIS)
+When you use common sense and pragmatism to calm someone down or sort out a tense situation, roll+WIS.
+ WIN: They relax and the situation resolves smoothly.
+ HIT: You resolve it but must choose: they owe you a favour, or you reveal something personal about yourself.
+ MISS: You make things worse - they become angry or suspicious and turn against you.
+
+3) No Worries (PERFORMANCE +CHA)
+When you use humor or charm to lighten the mood or distract someone from their troubles, roll+CHA.
+ WIN: They laugh genuinely and forget their worries for a moment.
+ HIT: You amuse them but also annoy them slightly - they're entertained but not charmed.
+ MISS: You offend them or accidentally reveal something you shouldn't have said.
+
+4) Number Eight Wire (CRAFTING +INT)
+When you improvise a fix, tool, or solution from whatever's at hand, roll+INT.
+ WIN: You create something effective and reliable that works perfectly.
+ HIT: It works but has one drawback - it's fragile, loud, temporary, or attracts attention.
+ MISS: Your creation is dangerous or defective, causing Harm 1 to you or someone nearby.
+
+5) Kiwi As (THEMATIC +DEX)
+When you use your culture, accent, or identity to bond with someone or stand out from the crowd, roll+DEX.
+ WIN: You impress them completely and win their loyalty or admiration.
+ HIT: You interest them but also draw unwanted attention from others nearby.
+ MISS: You confuse or alienate them - they think you're mocking them or don't understand your reference at all.
+
+6) Sweet As (RISK +CON)
+When you push through to get something you want despite obstacles, roll+CON.
+ WIN: You get it with no problem and feel energised by the success.
+ HIT: You get it but pay a price - Harm 1 or you lose something else of value.
+ MISS: You don't get it and lose something else entirely in the attempt.
+

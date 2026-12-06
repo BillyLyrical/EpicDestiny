@@ -1,0 +1,38 @@
+[I] Monkey | Heart: 2
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Subterfuge)
+
+A nimble, mischievous creature who turns junk into tools and chaos into advantage. You see the world as a playground of possibilities - every object is a potential weapon, every surface a climbing route, every crowd an opportunity for distraction. Your cleverness is real but your methods are ridiculous, and you never quite know what you'll create until you've already started.
+
+1) Ook Ook! I Have an Idea (CRAFTING +INT)
+When you improvise a tool or solution from random junk, roll+INT.
+ WIN: It works perfectly. The GM tells you how it functions and what it accomplishes.
+ HIT: It works but choose one: it breaks after one use, it looks ridiculous to observers, or you draw unwanted attention while making it.
+ MISS: You make something functional but definitely not what you intended. Describe the unintended result with the GM.
+
+2) Banana-Fueled Insight (EXPLORATION)
+When you eat a banana to focus your mind, ask the GM one factual question about the immediate surroundings or a nearby person. They must answer truthfully, but in monkey-logic terms ("danger smells like burnt hair"). You may do this once per scene.
+
+3) Tail-Hand Trickery (STEALTH +DEX)
+When you use your prehensile tail to steal, grab, or interact with something at arm's length away, roll+DEX.
+ WIN: You do it cleanly and without notice.
+ HIT: You succeed but choose one: you drop something else you were holding, someone nearby notices, or you knock over an object loudly.
+ MISS: Your tail fumbles; the target escapes or falls, and someone definitely sees you trying.
+
+4) Monkey See, Monkey Throw (COMBAT +STR)
+When you hurl an object or smaller creature as an improvised weapon, roll+STR.
+ WIN: It strikes true and deals Harm 2 to your target.
+ HIT: It hits but choose one: the thrown object shatters on impact, it also strikes something else nearby, or you stumble off-balance after releasing it.
+ MISS: You miss entirely; the object bounces away and may strike an innocent bystander or valuable item.
+
+5) Swinging Vine Escape (RISK +DEX)
+When you leap, climb, or swing to escape immediate danger, roll+DEX.
+ WIN: You're gone - effortlessly out of reach and in a safe position.
+ HIT: You escape but choose one: you drop something important from your pockets, you land awkwardly taking Harm 1, or you swing directly into another problem.
+ MISS: Your grip slips; you fall or crash down, taking Harm 2 and landing in an exposed spot.
+
+6) Cheeky Distraction Dash (SOCIAL +CHA)
+When you scramble through a crowded or dangerous area to draw attention away from your allies, roll+CHA.
+ WIN: You cause utter chaos! All nearby enemies focus solely on you for the rest of the scene.
+ HIT: They're distracted long enough for your allies to act, but they remember where you went and will look for you next.
+ MISS: Your antics backfire; instead of distracting them, you provoke a coordinated response that targets both you and your allies more aggressively.
+

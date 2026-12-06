@@ -1,0 +1,41 @@
+[I] Horned Goblin | Heart: 2
+Signature: Looks(Striking) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Horned Goblin of Dekanter is no mere monster; it is a creature of jagged ambition and twisted wit, born in the deep mines where stone dreams of rising. With horns like broken pickaxes and eyes that gleam with molten greed, these goblins fight dirty because they must - and because they revel in it. Their traps are clever but often kill their makers; their charges are brave but frequently end against walls. They are the underdogs who know they will lose unless they cheat, and even then they may still lose spectacularly. Yet they persist, cackling into the dark, proving that ingenuity and chaos can wear the same face.
+
+1) Horned Charge (Combat +STR)
+When you lower your great jagged horns and charge a foe like a bull possessed by greed, roll+STR.
+ WIN: Your horn finds its mark; deal Harm 2 and knock them sprawling into the dust where they belong.
+ HIT: You gore them for Harm 1 but momentum carries you past - choose: drop your weapon or take Harm 1 as you stumble.
+ MISS: You charge straight through them, into the stone wall behind; take Harm 2 and your foe laughs while picking itself up.
+
+2) Tunnel Rat's Instinct (Exploration +WIS)
+When you navigate the twisting dark by instinct rather than map or light, roll+WIS.
+ WIN: The tunnels sing to you; you find the safest path and gain a Clue about what waits ahead.
+ HIT: You make progress but wake something sleeping - choose: take Harm 1 from falling debris or alert an unseen watcher.
+ MISS: The stone itself seems to shift your way; you emerge somewhere hostile with no memory of the journey between.
+
+3) Scavenger's Eye (Crafting +INT)
+When you rummage through heaps of rust, bone, and broken things for something worth using, roll+INT.
+ WIN: Your eye gleams like molten ore; you find exactly what you need, functional and ready.
+ HIT: You find something potentially useful but flawed - describe its curse or breakage to the GM before using it.
+ MISS: Whatever hid in the junk stirs and takes offence; take Harm 1 and it now hunts you specifically.
+
+4) Crude Trapmaker (Risk +DEX)
+When you rig a trap from scavenged parts, knowing full well it might kill you first, roll+DEX.
+ WIN: Your ingenuity shines; the trap is hidden and deadly, dealing Harm 2 to whoever triggers it.
+ HIT: The trap works but betrays your cleverness - choose: it only deals Harm 1 or anyone nearby can see its mechanism.
+ MISS: Your own creation springs early; take Harm 2 from your trap before your enemy even arrives at the scene.
+
+5) Pack Tactics (Social +CHA)
+When you howl and coordinate an attack with your kin, all of you moving as one ravenous thing, roll+CHA.
+ WIN: You strike together like teeth in a jaw; pick two: gain surprise, flank your target, or have allies distract defenders.
+ HIT: Your pack attacks but their hunger creates chaos - choose: allies deal Harm 1 to each other or your formation shatters after this strike.
+ MISS: They turn on one another mid-attack; take Harm 1 from a friendly claw and your enemy slips away into the confusion.
+
+6) Feral Frenzy (Combat +CON)
+When you abandon all caution and let the ancient savagery inside you loose, roll+CON.
+ WIN: You become horn, claw, and tooth incarnate; deal Harm 2 to every foe within reach this round.
+ HIT: The frenzy is uncontrolled - choose: deal Harm 1 to everyone nearby (including allies) or take Harm 1 as your own claws find you.
+ MISS: The savagery devours your mind; take Harm 3 and attack the nearest creature, friend or foe, until someone stops you.
+

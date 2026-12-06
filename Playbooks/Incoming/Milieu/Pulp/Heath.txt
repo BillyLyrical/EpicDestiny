@@ -1,0 +1,41 @@
+[II] Heath | Heart: 2
+Signature: Looks(Eccentric) Background(Underworld) Drive(Rebellion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+An agent of chaos who thrives on disruption and spectacle, the Heath is not merely a criminal but a philosopher of anarchy. They turn every moment into a performance that exposes the fragility of order, delighting in pushing others to their limits to prove that one bad day can unravel even the most composed individual. Their methods are unpredictable, theatrical, and often cruel, leaving a trail of confusion and moral compromise in their wake.
+
+1) Why So Serious? (Social +CHA)
+When you taunt or mock an enemy to break their composure, roll+CHA.
+ WIN: They are shaken and lose focus; they reveal a Clue or yield a position.
+ HIT: They fixate on you with anger, but hesitate before acting.
+ MISS: Their rage overcomes them; they take immediate, reckless action against you.
+
+2) Agent of Chaos (Risk +WIS)
+When you introduce an element of unpredictability to disrupt the situation, roll+WIS.
+ WIN: The chaos spirals in your favour; enemies are disorganised and vulnerable.
+ HIT: The disruption works, but it creates an unintended consequence or draws unwanted attention.
+ MISS: The chaos backfires, affecting you or your allies more than your foes.
+
+3) The Pencil Trick (Combat +DEX)
+When you use an improvised object as a weapon to surprise an opponent, roll+DEX.
+ WIN: You deal Harm 2 and they are stunned by the audacity.
+ HIT: You deal Harm 1, but the object breaks or your position is exposed.
+ MISS: Your strike misses; the object flies away or injures someone else for Harm 1.
+
+4) Social Experiment (Narrative +INT)
+When you engineer a scenario forcing others to choose between self-interest and principle, roll+INT.
+ WIN: They betray their principles; you gain a Clue or leverage over them.
+ HIT: Most comply, but one individual resists or sees through your manipulation.
+ MISS: They hold firm to their principles, exposing your scheme and turning against you.
+
+5) Theatrical Escape (Stealth +DEX)
+When you make a dramatic exit from custody or danger, roll+DEX.
+ WIN: You slip away unscathed, leaving your pursuers baffled.
+ HIT: You escape, but leave behind a Clue or draw attention to another location.
+ MISS: Your escape is interrupted; you are caught in a worse position than before.
+
+6) Do You Want to Know How I Got These Scars? (Performance +CHA)
+When you tell a disturbing personal anecdote to unnerve or manipulate someone, roll+CHA.
+ WIN: They are deeply affected and grant you a Clue or concession.
+ HIT: They are disturbed but become suspicious or hostile towards you.
+ MISS: Your story falls flat or is disbelieved; they mock your tale back at you.
+

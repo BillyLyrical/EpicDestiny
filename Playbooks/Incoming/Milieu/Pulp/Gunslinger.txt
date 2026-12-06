@@ -1,0 +1,38 @@
+[II] Gunslinger | Heart: 3
+Signature: Looks(Striking) Background(Underworld) Drive(Justice) Weapon(Light) Armour(None) Mobility(Foot) Kit(Combat)
+
+The gunslinger walks into town with their hand near their holster and their eyes on every face. They want respect, a clean reputation, and one more drink before the trouble starts again. But trouble always starts - because they draw too fast, talk too much about their gun, and never leave well enough alone. Their speed saves them from death but dooms them to loneliness; every enemy they kill creates two more who want what they have.
+
+1) Quick Draw (Combat +DEX)
+When you draw your gun and fire in a sudden confrontation, roll+DEX.
+ WIN: You deal Harm 2 to your target and avoid their retaliation.
+ HIT: You deal Harm 2 but choose one: expose yourself to danger, waste precious ammo, or attract unwanted attention.
+ MISS: You miss; your target gets the first shot at you (Harm 1).
+
+2) Silver Tongue (Social +CHA)
+When you charm or persuade someone with gun stories and swagger, roll+CHA.
+ WIN: They do what you want within reason.
+ HIT: They are impressed but choose one: demand something in return, harbour reservations, or reveal a secret about themselves.
+ MISS: They see through your act; they distrust you and warn others nearby.
+
+3) Read the Wind (Risk +WIS)
+When you act on a hunch about danger or opportunity involving guns, roll+WIS.
+ WIN: You discover or create a clear advantage to exploit immediately.
+ HIT: You gain an advantage but choose one: it is not obvious, costs something valuable, or alerts someone nearby.
+ MISS: You overlook something important; the situation worsens and you take Harm 1.
+
+4) Silver Bullet (Exploration +INT)
+When you assess a supernatural or mythical threat to find its weakness, roll+INT.
+ WIN: You know exactly how to kill it; gain a Clue about its vulnerability.
+ HIT: You learn something useful but choose one: it has an immunity, it has a secret agenda, or learning this alerts it to you.
+ MISS: You misjudge the threat; your attempt fails and it now knows what you are doing.
+
+5) The Last Stand (Narrative +WIS)
+When you fight for what you believe in or protect someone you care about, roll+WIS.
+ WIN: You inspire others to join you; they take one action to help without hesitation.
+ HIT: You inspire them but choose one: lose something precious, gain a lasting doubt, or must make a sacrifice later.
+ MISS: Your cause falters; an ally abandons you or betrays your position to the enemy.
+
+6) Signature Piece (Thematic)
+You have one special gun that means something to you. When you use it in a critical moment, describe what makes it special and choose one effect: your shot pierces through cover or armour, it fires without sound or flash, or it never jams at the worst moment. You can only do this once per scene.
+

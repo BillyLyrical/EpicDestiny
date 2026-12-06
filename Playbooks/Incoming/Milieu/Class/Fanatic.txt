@@ -1,0 +1,38 @@
+[II] Fanatic | Heart: 3
+Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Influence)
+
+A zealot who proves their faith through action - charging into battle, making solemn vows of destruction, and rallying followers to their cause. Their absolute conviction creates unstoppable momentum but also blinding vulnerability; they can misinterpret signs, curse the wrong person, or attract mockery while pursuing grand divine purpose.
+
+1) Zealot's Charge (Combat +STR)
+When you charge into battle with reckless abandon, roll+STR.
+ WIN: You deal Harm 3 and choose one: frighten enemies within reach, inspire allies to act first, or avoid all Harm from the charge.
+ HIT: You deal Harm 2 but take Harm 1 from your own recklessness.
+ MISS: Your charge is broken; you take Harm 2 and an enemy strikes at will.
+
+2) Blind Faith (Risk +WIS)
+When you act on a sign, omen, or word attributed to your god, roll+WIS.
+ WIN: You gain a Clue about what truly matters in this situation.
+ HIT: You gain the Clue but must also accept one consequence: sacrifice something precious, reveal a secret, or take Harm 1.
+ MISS: The sign was false or misread; you lose something of value and an enemy gains advantage over you.
+
+3) Martyr's Sacrifice (Recovery +CON)
+When you throw yourself between harm and someone else, roll+CON.
+ WIN: They suffer no Harm; you take Harm 1.
+ HIT: You split the Harm equally with them.
+ MISS: You fail to intercept; both of you take full Harm as if unshielded.
+
+4) Heretic's Bane (Social +WIS)
+When you confront someone who opposes your faith, roll+WIS.
+ WIN: You expose their lie or weakness; they must yield, flee, or reveal a secret.
+ HIT: You expose them but they also reveal something true about your faith that shakes your confidence.
+ MISS: They prove you wrong on a point central to your belief; you take Harm 1 from the blow to your conviction.
+
+5) Crusader's Call (Social +CHA)
+When you rally others to join your cause, roll+CHA.
+ WIN: You gain three devoted followers who will act as one with you.
+ HIT: You gain one follower who is loyal but has a demand or flaw that will complicate matters.
+ MISS: You gain a follower who is secretly an enemy; they will betray you at the worst moment.
+
+6) Vow of Destruction (Thematic)
+When you solemnly swear to destroy a person, creature, place, or concept, describe how it offends your god. This vow becomes your alignment. While pursuing it, you suffer no fatigue, hunger, or doubt. Fulfilling the vow earns a boon from your god; breaking it brands you an oathbreaker until penance is made.
+

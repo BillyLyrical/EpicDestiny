@@ -1,0 +1,38 @@
+[II] Soprano | Heart: 3
+Signature: Looks(Imposing) Background(Underworld) Drive(Protection) Weapon(Light) Armour(None) Mobility(Vehicle) Kit(Influence)
+
+A mob boss navigating the brutal demands of organised crime while maintaining a fragile domestic life and seeking understanding through psychiatric therapy. This character commands loyalty through fear and charisma, protects their family with suffocating intensity, and uses professional insight to manage both paranoia and ambition. The double life creates constant tension between ruthless authority and vulnerable self-knowledge, where every solution breeds new complications and every moment of clarity deepens the anxiety.
+
+1) Command Loyalty (Social +CHA)
+When you use your position and reputation to demand obedience or instil fear in underlings or rivals, roll+CHA.
+ WIN: They comply without question; you gain a Clue about their true loyalties.
+ HIT: They obey but harbour resentment; choose - they will betray you later or demand a favour now.
+ MISS: Your authority is openly challenged; someone steps forward to oppose you and gains the loyalty of others watching.
+
+2) Protect My Own (Thematic)
+When you must choose between shielding your family and preserving your business interests, make a choice:
+- Sacrifice a business asset or relationship to keep your family safe.
+- Expose your family to danger but secure your position in the organisation.
+- Lie to both sides, buying time but creating a debt that will come due with interest.
+
+3) Session Insight (Narrative +INT)
+When you consult your therapist or engage in deep self-reflection about a pressing problem, roll+INT.
+ WIN: You gain profound understanding of the situation and a Clue about someone's hidden motive or weakness.
+ HIT: You learn something useful but it shakes you; take Harm 1 from anxiety or panic attack.
+ MISS: The session reveals an uncomfortable truth about yourself that undermines your confidence; state it aloud.
+
+4) Send a Message (Risk +STR)
+When you use calculated violence or intimidation to solve a problem and make an example, roll+STR.
+ WIN: Your target is broken; deal Harm 3 and everyone watching understands the consequences of crossing you.
+ HIT: You succeed but draw unwanted attention; deal Harm 2 but someone powerful takes notice.
+ MISS: The violence backfires; your target deals Harm 2 to you or an ally, and word spreads that you overreached.
+
+5) Keep Up Appearances (Stealth)
+When navigating between your criminal and personal lives, you may suppress one aspect of yourself to maintain the other's facade. Declare which life you are fronting; while doing so, you gain access to that world's resources but cannot acknowledge the other without rolling+DEX to cover it up. On a miss, both worlds notice the slip.
+
+6) Read the Room (Performance +WIS)
+When assessing a group of associates, rivals, or family members to understand tensions and alliances, roll+WIS.
+ WIN: You perceive everyone's true feelings and agendas; gain two Clues about hidden dynamics.
+ HIT: You see most of it but miss one crucial detail; gain one Clue but someone is watching you watch them.
+ MISS: Your reading is wrong in a significant way; state what you misread and how it will cost you.
+

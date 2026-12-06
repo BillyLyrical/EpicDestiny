@@ -1,0 +1,38 @@
+[I] Apex Predator | Heart: 3
+Signature: Looks(Imposing) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+You move through the world as a creature of instinct and hunger, reading every situation in terms of prey, pack, or threat. Your patience is bottomless when stalking; your violence is absolute when striking. You understand that dominance must be earned through blood and nerve, not claimed by title. The line between hunter and hunted haunts you - you know what it feels like to be both, and you intend never again to be only the latter.
+
+1) Stalk and Strike (COMBAT +DEX)
+When you ambush prey from concealment, roll+DEX.
+ WIN: Deal Harm 3 and remain hidden.
+ HIT: Deal Harm 2 but reveal your position.
+ MISS: Your strike misses; the prey flees or turns on you with Harm 1.
+
+2) Read the Prey (EXPLORATION +WIS)
+When you track or assess a target through scent, sound, or instinct, roll+WIS.
+ WIN: Learn their location, weakness, and current state.
+ HIT: Learn two of those three things.
+ MISS: You detect them but they sense your scrutiny; choose one thing to learn.
+
+3) Assert Dominance (SOCIAL +CHA)
+When you fix a target with your predator's gaze or bare your teeth in warning, roll+CHA.
+ WIN: They freeze, submit, or flee - your choice.
+ HIT: They hesitate and yield ground but may call for help.
+ MISS: They lunge at you in panic; take Harm 1.
+
+4) Pack Hunt (COMBAT +STR)
+When you coordinate an attack with allies to bring down a target, roll+STR.
+ WIN: Deal Harm 3; your allies gain the opening they need.
+ HIT: Deal Harm 2 but your allies are exposed to retaliation.
+ MISS: The attack scatters them; take Harm 1 from confusion.
+
+5) Relentless Chase (RISK +CON)
+When you pursue fleeing prey across difficult terrain or through exhaustion, roll+CON.
+ WIN: You catch them and deal Harm 2 before they can recover.
+ HIT: You catch them but are winded; take Harm 1.
+ MISS: They escape into cover; you're left gasping in the open.
+
+6) Unleash the Beast (THEMATIC, conditional)
+When you've taken Harm this scene and your prey is within reach, you may abandon restraint. Deal Harm 4 to them but take Harm 2 yourself as instinct overwhelms control.
+

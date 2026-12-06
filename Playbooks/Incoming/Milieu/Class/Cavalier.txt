@@ -1,0 +1,35 @@
+[II] Cavalier | Heart: 3
+Signature: Looks(Imposing) Background(Ellite) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Ridden) Kit(Combat)
+
+The Cavalier rides into battle as a statement of honour, pride, and martial glory. They do not merely fight; they perform their prowess for all to witness, turning every clash into a declaration of who they are. Their bond with their mount is sacred - steed and rider move as one entity of steel and muscle. Yet beneath the polished armour and formal challenges lies a creature driven by need for recognition, vulnerable to mockery, and forever balancing the romantic ideal of knighthood against the bloody reality of combat.
+
+1) Charge (Combat +STR)
+When you gallop at least twenty feet straight toward a creature and strike it with your weapon on the same turn, roll+STR.
+ WIN: Deal Harm 3. If Large or smaller, they fall prone beneath your hooves.
+ HIT: Deal Harm 2. Choose: they fall prone OR your momentum carries you past them into whatever lies beyond.
+ MISS: You overshoot or stumble in your eagerness. Take Harm 1 and the target strikes back before anyone else acts.
+
+2) Parry (Risk +DEX)
+When a melee attack hits you, use your reaction to deflect it with your weapon or shield. Roll+DEX.
+ WIN: The blow glances off harmlessly. You step back out of reach, unscathed.
+ HIT: Reduce the harm by 1. Your grip slips; your weapon clatters from your hand and must be retrieved before you can attack again.
+ MISS: You parry but lose your footing entirely. Take the full harm and fall prone, exposed to further strikes.
+
+3) Riposte (Performance +DEX)
+When a creature misses you with a melee attack, use your reaction to seize the opening and strike back. Roll+DEX.
+ WIN: Deal Harm 2 and knock their weapon aside. They cannot attack again this turn, stunned by your counter.
+ HIT: Deal Harm 1. Your flashy counter leaves your guard down; announce how they exploit it on their next attack.
+ MISS: You swing wide in your eagerness to strike back. Take Harm 1 from their follow-up thrust and they learn a weakness in your style.
+
+4) Loyal Companion (Thematic)
+Your mount is partner in glory and disgrace, not mere transport. Within one hundred feet you share thoughts without speaking. It rolls for initiative but follows your will; when you fall or are absent, it acts on its own judgement. As you grow through experience, so does your mount - a true extension of yourself.
+
+5) Mounted Combatant (Permission)
+While mounted and fighting unmounted foes smaller than your mount, you may strike down on them (deal one step more harm), draw attacks meant for your mount onto yourself instead, or have your mount shrug off effects that would otherwise harm it if it succeeds its saving throw. Your position atop your steed makes you formidable and difficult to reach.
+
+6) Knight's Challenge (Social +CHA)
+When you issue a formal challenge to creatures within thirty feet, compelling them to face you in battle rather than flee, roll+CHA.
+ WIN: Every creature you challenge is bound by honour or fear to stay within range and fight. They cannot willingly retreat until the confrontation ends.
+ HIT: Most are compelled as above, but one finds an excuse to slip away (the GM chooses which). You have publicly shamed them; they bear a lasting grudge.
+ MISS: Your challenge falls flat or is mocked aloud. One challenged creature laughs at you and gains a Clue about your weaknesses. The others hesitate, buying time to regroup or call for aid.
+

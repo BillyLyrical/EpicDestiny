@@ -1,0 +1,47 @@
+[II] The Feral Ranger | Heart: 3
+Caster: II: Primal (Flora, Fauna)
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Light) Armour(Light) Kit(Survival)
+
+A feral, semi-druidic guide who prefers animals to people. You track what others cannot see and move through the world like a rumour. Your animal familiar tolerates your company - it watches, scouts, and occasionally helps when it feels like it. You read signs of spirits lingering in places, find paths where none seem to exist, and understand that nature's indifference is both protection and threat. Civilisation views you with suspicion; you view it as temporary shelter before returning to the wild.
+
+Cantrips:
+- Grow a thorned vine to snare or trip (Flora)
+- Call birds to scatter attention or carry small items (Fauna)
+- Summon a brief fog bank for concealment (Weather)
+- Kindle a flame without tinder or spark (Elemental)
+- Heal a minor wound on yourself or an animal (Restoration)
+- Sense the direction of flowing water within half a mile (Flora)
+
+1) The Arrow Finds Its Mark (COMBAT +DEX)
+When you take a shot at range through wilderness terrain or in poor visibility, roll+DEX.
+ WIN: It lands true. Deal Harm 2 and choose one: pin something to a surface, silence all nearby noise, or make it look effortless.
+ HIT: You hit something - maybe not what you intended. Deal Harm 1 and choose one: pin an innocent bystander, silence allies' warnings too, or inspire someone to imitate your shot.
+ MISS: You lose the arrow and the enemy's patience. They gain a clear opening against you.
+
+2) Speak to the Beasts (SOCIAL +CHA)
+When you negotiate with an animal instead of a person about something important, roll+CHA.
+ WIN: It understands and agrees to help. Ask it one question about its territory and receive a truthful answer.
+ HIT: It helps, but choose one: it demands something in return, it brings friends you did not ask for, or it helps in its own unpredictable way.
+ MISS: It attacks you, flees in terror, or lures a larger predator from the woods toward your group.
+
+3) Spirits Linger Here (MAGIC +WIS)
+When you sense a supernatural presence in a place and try to understand it, roll+WIS.
+ WIN: You perceive its nature, intent, and one thing it wants. The spirit reveals itself to you alone.
+ HIT: You sense it, but it also perceives you. Choose one: it retreats deeper into hiding, it approaches cautiously, or it shows you something unsettling about the place.
+ MISS: You attract something that should have stayed hidden. It now knows where you are and what you seek.
+
+4) I Know a Shortcut (EXPLORATION)
+When you lead the party through wilderness terrain while others doubt your path, you may choose to take an unmarked route known only to you and local animals. Arrive at your destination ahead of schedule, but the GM learns one secret about yourself or the group that could be exploited later.
+
+5) The Wild Does Not Forgive (RISK +STR)
+When you invoke the harsh laws of nature to justify brutality against a target, roll+STR.
+ WIN: The wilderness itself aids you - roots trip, branches blind, the ground gives way beneath them. Deal Harm 2 and they are off-balance.
+ HIT: It works, but your methods unsettle even you. Choose one: take Harm 1 from channeling nature's fury, the target escapes wounded and vengeful, or the party openly questions your judgement.
+ MISS: Nature turns its indifference on you. You take Harm 2 and the target gains a clear advantage over you.
+
+6) The Land Remembers (MAGIC +CON)
+When you sink into the memory of a place to learn what happened here after first sensing spirits present, roll+CON.
+ WIN: You see the full truth - past events, hidden passages, buried secrets. Ask three questions and receive clear answers. The place reveals a useful relic nearby or grants safe passage.
+ HIT: You see fragments, but the vision costs you. Choose one: take Harm 1 from the strain, reveal your location to something ancient watching, or lose something personal to the memory.
+ MISS: The land shows you what it wants you to see and binds you to serve it - perhaps tending a grove, protecting an animal, or never leaving this region again.
+

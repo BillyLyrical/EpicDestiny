@@ -2,7 +2,13 @@
 
 In *Epic Destiny*, GM moves are non-rolled rules that turn the fiction, player rolls, and class moves into momentum without needing canned `MISS` text on core moves. They work across solo scenes, `Crowd` play, and `Tier III Domain` fronts, giving you clear levers whenever the story needs pressure, a twist, or a new angle.
 
-Instead of only having warnings and punishments, GM moves split into seven six-line classes: **Soft** (warnings, setup, teases), **Hard** (immediate fallout, `Harm`, `Strain`, lost ground), **Pivot** (camera, scene, or spotlight shifts), **Reveal** (truths, twists, hidden costs), **Tempt** (risky bait, shortcuts, hooks), **Escalate** (clocks, supply squeeze, shifting factions), and **Spotlight** (pressure on `Modes`, `Scars`, debts, or loyalties).
+Instead of only having warnings and punishments, GM moves split into six six-line classes:
+* **Soft** (warnings, setup, teases)
+* **Hard** (immediate fallout, `Harm`, `Strain`, lost ground)
+* **Hint** (truths, twists, hidden costs)
+* **Bait** (risky bait, shortcuts, hooks)
+* **Escalate** (clocks, supply squeeze, shifting factions)
+* **Spotlight** (pressure on `Modes`, `Scars`, debts, or loyalties)
 
 Reach for a **Soft** move when setting up danger or giving players room to react, and a **Hard** move when a roll comes up `MISS`, players walk straight into a live threat, or the fiction demands real weight. Use **Pivot** when a scene drags or splits, **Reveal** when mystery or hidden motives matter, **Tempt** when players are playing too safe or hunting a score, **Escalate** when wider clocks or domains are ticking, and **Spotlight** when personal flaws or ties should bite.
 
@@ -29,16 +35,6 @@ You do not have to overthink the choice. When a specific line jumps straight out
 4. **Cut Off Positioning or Escape:** Trap them in a bad spot, separate the party, or turn an advantage into a disadvantage.
 5. **Advance a Rival or Domain Front:** Let an enemy faction seize ground, snatch a prize, break a truce, or inflict strategic `Harm` on a `Crowd` or `Tier III Domain`.
 6. **Twist the Truth or Flip the Frame:** Reveal that a `Clue`, ally, or safe haven is compromised, false, or playing a deeper angle.
-
-
-## Frame
-
-1. **Zoom out to Crowd or Domain:** Shift focus from a single character to how the wider `Crowd` or `Tier III Domain` front is tilting.
-2. **Cut to another active thread:** Move the spotlight to an ally, rival faction, or ticking clock elsewhere when a scene loses steam.
-3. **Drop them in mid-action:** Skip slow preamble and open the next beat right at the point of friction or danger.
-4. **Reframe the room or vantage:** Change who has cover, high ground, or sightlines without rolling dice to force a rethink.
-5. **Isolate or pair characters:** Split the crew across doors or alleys, or throw two characters together who have unfinished business.
-6. **Zoom in on a telling detail:** Hold the camera on a trembling hand, a frayed fuse, a `Scar`, or a piece of gear to sharpen tension.
 
 ## Hint
 

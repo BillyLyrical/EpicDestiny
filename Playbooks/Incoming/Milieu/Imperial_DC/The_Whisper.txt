@@ -1,0 +1,35 @@
+[III] Invidus: The Whisper | Heart: 2
+Signature: Looks(Unassuming) Background(Elite) Drive(Ambition) Weapon(None) Armour(None) Mobility(Foot) Kit(Influence)
+
+Rome does not need knives in the dark when it has men like you. You do not seize power - you make others destroy themselves for it. The Senate thinks you are harmless, which is your greatest weapon. Honest Iago would nod and smile at this assessment; he would agree with perfect sincerity.
+
+1) Honest Counsel (Social +INT)
+When you offer guidance designed to ruin the recipient, roll+INT.
+ WIN: They follow your words to disaster, convinced it was their own idea. You gain a Clue about their next move.
+ HIT: It works, but they catch a flicker of suspicion - now wary of future advice from you.
+ MISS: They see through you and turn on someone else first, leaving you exposed.
+
+2) The Wedge (Social +WIS)
+When you plant seeds of doubt between allies, roll+WIS.
+ WIN: Their bond shatters publicly - each blames the other before witnesses.
+ HIT: They quarrel privately but might reconcile if given proof of your meddling.
+ MISS: They compare notes and turn their suspicion directly on you.
+
+3) Plausible Deniability (Thematic)
+You never give direct orders. When you arrange for someone else to act on your behalf, choose one: they take full credit if successful; they bear all blame if caught; or you gain a Clue about their true intentions.
+
+4) Virtuous Facade (Social +CHA)
+When you commit treachery in plain sight of witnesses, roll+CHA.
+ WIN: No one considers you a suspect - your reputation remains spotless.
+ HIT: One person doubts you but has no proof to share with others.
+ MISS: Your mask slips momentarily - someone sees the viper beneath and Harm 1 as they react violently.
+
+5) The Pinprick (Social +INT)
+When you escalate a minor slight into a vendetta, roll+INT.
+ WIN: Your target self-destructs publicly, never knowing your hand guided them.
+ HIT: They lash out but not at who you intended - someone else pays the price.
+ MISS: They see the strings and now you are the enemy they hunt.
+
+6) The Unraveling (Narrative)
+When your schemes finally implode, choose one: take the fall silently while plotting revenge; drag everyone down with you in mutual destruction; or sacrifice a pawn to absorb the blame entirely.
+

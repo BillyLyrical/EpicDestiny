@@ -1,0 +1,38 @@
+[II] Pulp Hero | Heart: 3
+Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+The Pulp Hero lives for the grand adventure, leaping into danger with a grin and a gadget. They project absolute confidence while often winging it entirely, turning every crisis into a stage for spectacular action. Their bravado sometimes masks genuine fear, but their audacity repeatedly saves the day - usually by creating an even bigger problem first.
+
+1) Leap Before Looking (Risk +DEX)
+When you jump, dive, or swing into danger without planning your exit, roll+DEX.
+ WIN: You land safely in a position of advantage and catch your breath.
+ HIT: You land but choose one: exposed to view, gear damaged, or attract unwanted attention.
+ MISS: You crash spectacularly, take Harm 2, and create a new immediate problem for everyone nearby.
+
+2) Improvise a Gadget (Crafting +INT)
+When you build a device from scraps under pressure, roll+INT.
+ WIN: It works perfectly for one use as intended.
+ HIT: It works but choose one: unstable after this use, requires exotic fuel, or has dramatic side effect.
+ MISS: The gadget backfires, takes Harm 1, and draws the attention of everyone within earshot.
+
+3) Silver Tongue (Social +CHA)
+When you bluff, charm, or fast-talk your way past an obstacle, roll+CHA.
+ WIN: They believe you completely and act accordingly.
+ HIT: They believe you but choose one: demand proof later, see through part of it, or want a favour in return.
+ MISS: Your words provoke them into hostility or reveal information you meant to hide.
+
+4) Stand Against the Odds (Combat +STR)
+When you face overwhelming force alone to protect others, roll+STR.
+ WIN: You defeat them or break their spirit; they retreat or yield.
+ HIT: You hold them off but take Harm 2 and they remain a threat.
+ MISS: Overwhelmed, take Harm 3 and must retreat or sacrifice something precious to escape.
+
+5) Sense the Strange (Exploration +WIS)
+When you encounter something otherworldly or inexplicable, roll+WIS.
+ WIN: You understand what it is and how to deal with it effectively.
+ HIT: You learn something useful but disturbing about its nature or intentions.
+ MISS: You glimpse too much; take Harm 1 from psychic strain and become fixated on the wrong detail.
+
+6) Heroic Sacrifice (Narrative, non-rolled)
+When things look hopeless for your allies, you may step forward dramatically and take Harm 2 to give them a clear opening, vital Clue, or moment of respite that changes the situation's momentum in their favour.
+

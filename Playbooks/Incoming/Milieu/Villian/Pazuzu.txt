@@ -1,0 +1,48 @@
+[II] Pazuzu | Heart: 2
+Caster: Level II: Eldritch (Curse, Void), Divine (Banishing)
+Signature: Looks(Exotic) Background(Outsider) Drive(Rebellion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The ancient wind demon who preys on the faithful. Pazuzu does not merely kill; he corrupts, possessing mortal bodies to whisper despair into the ears of those who pray. He is the rot beneath the altar, the doubt that unravels faith thread by thread. Wherever he goes, sacred things become unholy and the pure are made unclean. Yet for all his cosmic malice, he remains trapped in fragile human flesh - a king reduced to hiding in borrowed skin, forever one ritual away from being cast back into the void.
+
+Cantrips: Summon foul wind that snuffs flames; make your voice echo as if from far off; cause a wound to fester slightly; darken an area briefly; instil sudden unexplained dread; turn water brackish and undrinkable.
+
+1) Possess A Mortal (Magic +INT)
+When you attempt to enter and control a mortal body, roll+INT.
+ WIN: You fully possess them. Their will is suppressed but not destroyed - they remain aware, trapped within their own skull as you act through their hands and mouth.
+ HIT: You enter but they resist. You share the body; each time you wish to override their will, roll+INT again. They can struggle against you whenever the GM deems it fitting.
+ MISS: Their body convulses and expels you violently. You are thrown back into the void between worlds, weakened. The mortal gains a Clue about your nature and purpose.
+
+2) Whisper Through The Vessel (Social +CHA)
+When you speak through a possessed body to sow doubt, fear, or despair in those who hear you, roll+CHA and pick up to 3:
+- They see their deepest shame made manifest before them
+- Their faith in something sacred cracks visibly
+- They turn against an ally they trust most
+- A wound opens on them that will not heal (Harm 1)
+- They hear voices calling from the void, promising release
+On a WIN, pick 3. On a HIT, pick 2 but they gain a moment of clarity - they know something is wrong and may seek help. On a MISS, pick 1 but your voice falters; they glimpse your true form beneath the mortal shell and their fear turns to hatred.
+
+3) Unleash Pestilential Breath (Combat +STR)
+When you exhale a gale of foul, pestilent air at your enemies, roll+STR.
+ WIN: All within range take Harm 2 and are poisoned - each time they act, roll+CON or suffer another Harm 1 as the filth works through them. The wind scatters objects and creatures alike.
+ HIT: They take Harm 1 and are disoriented (roll+DEX to act normally), but the wind is uncontrolled. It catches allies or the environment too - the GM decides what else is swept up in it.
+ MISS: The wind turns back on you; your own body convulses as you inhale the filth. You take Harm 2 and must roll+CON or be sickened, unable to act until next round.
+
+4) Cloak In Winged Shadow (Stealth +DEX)
+When you draw the darkness of your true form around yourself to hide, roll+DEX.
+ WIN: You vanish completely into shadow, invisible and untraceable until you choose to emerge. No one can perceive you without magic or special senses.
+ HIT: You are hidden but your presence disturbs the environment - lights flicker, temperature drops, shadows move independently. Someone with sharp eyes might notice something is wrong even if they cannot see you.
+ MISS: Your veil falters; for a moment everyone sees your grotesque winged form before it snaps back into place. They are terrified but now know what you look like. You must flee or fight - hiding is no longer an option.
+
+5) Curse With Decay (Magic +WIS)
+When you invoke a curse of sickness, rot, or wasting upon someone, roll+WIS.
+ WIN: The curse takes hold immediately. They take Harm 1 now and another Harm 1 each day until the curse is broken by powerful magic or ritual. Their body visibly deteriorates - hair falls out, skin greys, teeth loosen.
+ HIT: The curse works but slowly; they do not notice at first. However, you feel a thread of the decay connect back to you. If they die from it before you break the connection, you take Harm 1 as well.
+ MISS: The curse rebounds partially onto you or someone near you (the GM chooses). You must roll+CON or suffer the same wasting for one day.
+
+6) Desecrate The Sacred (Ritual)
+When you defile a holy place, object, or ritual, choose 1:
+- Destroy all sanctity in the area; no prayers or blessings work here for a week
+- Turn a sacred symbol into a conduit for your power (you may cast spells through it)
+- Corrupt everyone present; they must roll+CHA or fall to despair (Harm 1)
+But divine forces take notice. Within three days, a priest, angel, or holy artefact will seek you out with intent to banish or destroy you.
+

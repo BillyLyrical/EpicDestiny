@@ -1,0 +1,41 @@
+[I] Fixer | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Kit(Subterfuge)
+
+The Fixer is the person you call when nothing else works. They maintain a web of contacts, debts, and half-remembered favours that stretches across every level of society. Every problem has a solution if you know who to ask, what to pay, and how much discretion is required. But each fix creates new obligations, exposes fresh secrets, and tightens the noose around everyone involved - including themselves.
+
+1) I Know a Guy (Social +INT)
+When you need someone with specific skills, access, or information that ordinary channels cannot provide, roll+INT.
+ WIN: You find exactly the right person, willing to help immediately at fair terms.
+ HIT: You find someone capable, but they demand payment upfront, want something in return, or have inconvenient conditions.
+ MISS: Your contact is compromised, unavailable, or deliberately sets you up for failure.
+
+2) No Questions Asked (Stealth +DEX)
+When you deliver, receive, or conceal something that must remain secret from prying eyes, roll+DEX.
+ WIN: Perfectly discreet; no one notices the transaction or cares about its nature.
+ HIT: The exchange happens, but a suspicious party takes note, follows you, or begins investigating.
+ MISS: Someone intercepts the item, steals it outright, or publicly exposes what it is and why it matters.
+
+3) Fix It (Crafting +WIS)
+When you use your tools and know-how to repair, modify, or improve an object or mechanism, roll+WIS.
+ WIN: Choose two: make it work better, last longer, function differently, or operate quietly.
+ HIT: Choose one improvement, but also choose one drawback: it takes time, makes noise, costs money, or leaves traces.
+ MISS: It breaks down completely, malfunctions at the worst moment, or explodes in your hands.
+
+4) Fixer's Fee (Social +CHA)
+When you negotiate payment for your services or arrange a deal that binds others to you, roll+CHA.
+ WIN: You get paid well upfront and create a lasting obligation they will honour when needed.
+ HIT: They pay, but haggle bitterly, cheat slightly on terms, or the debt remains vague and disputable.
+ MISS: They refuse to pay, rob you of your fee, frame you for something worse, or make a permanent enemy.
+
+5) One Step Ahead (Risk +INT)
+When you prepare contingencies before trouble arrives, anticipating what could go wrong, roll+INT.
+ WIN: Your plan covers the situation perfectly; you have the right tool, person, or information ready.
+ HIT: Good preparation but with a flaw an enemy could exploit, or it requires taking unnecessary risk.
+ MISS: Your contingency fails entirely, backfires spectacularly, or draws unwanted attention to your plans.
+
+6) Quick Fix (Thematic +DEX)
+When time is short and you must solve a problem on the spot using whatever lies at hand, roll+DEX.
+ WIN: You avoid harm, suspicion, and responsibility; the solution is clean and complete.
+ HIT: The immediate problem vanishes, but you attract attention, curiosity, sympathy, envy, or hostility.
+ MISS: You lose your fix, your credibility, your composure, your memory of events, or your sense of self.
+

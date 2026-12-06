@@ -1,0 +1,32 @@
+[II] Berzerk | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Survival) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+The Berzerk is a warrior who trades control for overwhelming force, channeling primal fury into devastating combat. They roar before striking, charge without caution, and cannot stop fighting once the rage takes hold - even when allies become targets or precious objects lie in their path. Their loyalty to one trusted bond is absolute, but their indiscriminate destruction makes them as dangerous to friends as foes. The tragedy lies in their inability to wield power precisely; the comedy in their grand battle cries achieving nothing but noise and broken furniture.
+
+1) Berserker Rage (Risk +CON)
+When you work yourself into a howling frenzy, roll+CON.
+ WIN: Choose 3: your attacks deal Harm 2 instead of 1; you are immune to fear and mind control; gain Armour 1; ignore all current debilities.
+ HIT: Choose 2 above, but you cannot stop fighting until every enemy is dead or fled - including allies who draw steel against you.
+ MISS: Choose 1 above, but your rage blinds you: the GM names something precious nearby that you will destroy in your fury.
+
+2) Frightful Roar (Social +CHA)
+When you unleash a fearsome roar to intimidate foes or inspire allies, roll+CHA.
+ WIN: Choose 3: an enemy flees or surrenders; an ally overcomes fear and acts boldly; neutral parties respect you; you feel no pain for the rest of the scene.
+ HIT: Choose 2 above, but your roar draws unwanted attention from somewhere worse nearby.
+ MISS: You make noise but achieve nothing - someone mocks your effort and gains confidence against you.
+
+3) Reckless Charge (Combat +STR)
+When you charge into danger without regard for your own safety, roll+STR.
+ WIN: You reach your target and strike first, dealing Harm 2. No one can intercept or hinder you.
+ HIT: You reach your target but expose yourself - an enemy of the GM's choice attacks you before you strike.
+ MISS: Something stops you short - obstacle, threat, or your own momentum carries you past your target into danger.
+
+4) Collateral Damage (Combat)
+When you fight while in Berserker Rage, your attacks cannot be precise. Every successful melee attack deals Harm 1 to one other creature or object within reach of the target - ally, enemy, or environment as the GM decides. You may choose which if multiple are present, but you must always inflict this secondary damage.
+
+5) Blood Oath Bond (Social)
+Choose one ally you trust and respect as your bond. When fighting alongside them, you may roll+CHA instead of the usual stat to aid or protect them. When they are harmed or endangered, you must act to help them or suffer Harm 1 from guilt and shame. You may have only one bond at a time; forming a new one breaks the old.
+
+6) Unstoppable (Thematic)
+When suffering a debility such as stunned, confused, or frightened, you may act despite it by accepting Harm 1 from pushing through. The debility does not end - you simply function while afflicted by it. You may use this any number of times per scene.
+

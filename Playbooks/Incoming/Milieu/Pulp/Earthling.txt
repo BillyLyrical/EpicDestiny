@@ -1,0 +1,35 @@
+[I] Earthling | Heart: 2
+Signature: Looks(Exotic) Background(Outsider) Drive(Survival, Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical, Subterfuge)
+
+You are an ordinary person from Earth who found yourself in a world of magic and monsters. Something about you - your appearance, your possessions, or perhaps the circumstances of your arrival - marks you as the prophesied Chosen One. The problem is that prophecy expects someone extraordinary, and you're just trying to survive. Your greatest assets are human ingenuity, stubborn resilience, and a handful of familiar gadgets that work in ways this world cannot explain.
+
+1) Marked by Prophecy (Social +CHA)
+When you meet new people who have heard the legends about the Chosen One, roll+CHA.
+ WIN: They treat you with awe; one offers shelter, another reveals a secret, and none suspect your ordinariness.
+ HIT: They welcome you but expect something specific of you - a task, sacrifice, or journey that will test you.
+ MISS: Someone recognises the signs but knows the prophecy is false; they confront you about being an imposter.
+
+2) Earth Gadgets (Permission)
+You carry two familiar items from Earth. Once per session, use one to gain an edge in a situation where its properties matter fictionally - a mobile phone's light reveals hidden writing, gym clothes' synthetic fibres resist flame, a textbook's diagrams suggest a solution. The gadget must be appropriate to the problem; you cannot force it. After use, note that the gadget is worn or depleted.
+
+3) Human Ingenuity (Risk +INT)
+When you apply Earth science or practical knowledge to solve a problem in this world, roll+INT.
+ WIN: Your approach works brilliantly and impresses observers; gain a Clue about how this world's systems connect to familiar principles.
+ HIT: It works but with an unexpected side-effect - the solution creates a new minor problem or attracts unwanted attention.
+ MISS: Your assumptions about how things work prove wrong here; you waste resources and take Harm 1 from the failure.
+
+4) Culture Shock (Exploration +WIS)
+When you navigate unfamiliar customs, social hierarchies, or alien environments, roll+WIS.
+ WIN: You adapt quickly, avoiding faux pas and finding your footing; gain a Clue about local power dynamics.
+ HIT: You manage but offend someone minor or miss an important nuance that may matter later.
+ MISS: You commit a grave cultural error; take Harm 1 from the resulting conflict or humiliation.
+
+5) Mysterious Power (Magic +DEX)
+When you push beyond your limits in a moment of crisis, channeling the strange power that manifested when you arrived, roll+DEX. Choose one effect: strike with unnatural speed, leap impossible distances, or momentarily phase through solid matter.
+ WIN: You achieve the feat flawlessly and feel the power recede; it will return eventually.
+ HIT: You succeed but the power surges unpredictably - you overshoot, arrive disoriented, or emerge in an inconvenient location.
+ MISS: The power backfires; take Harm 2 and the ability vanishes for a time as your body struggles to contain it.
+
+6) Sacred Machine (Choice)
+When a situation demands overwhelming force or ancient authority, you may activate the mysterious robot that accompanied you from Earth. Choose one: deploy it to fight alongside you in combat, use its computational abilities to analyse a complex problem, or have it broadcast a signal that draws attention across great distances. Once activated this way, it cannot be used again until the next session.
+

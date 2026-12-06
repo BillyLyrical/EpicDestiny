@@ -1,0 +1,32 @@
+[II] Draconic | Heart: 3
+Signature: Looks(Imposing) Background(Outsider) Drive(Ambition) Weapon(Exotic) Armour(Superior) Mobility(Augmented) Kit(Combat)
+
+You carry dragon blood and all its burdens: immense power paired with an insatiable need for recognition from creatures who may never accept you. Your scales gleam, your wings stretch wide, and when you roar, seasoned warriors tremble - or so you insist. Sometimes your breath sputters into smoke, your challenges meet laughter rather than dread, and your hoard consists of market trinkets. Yet beneath the embarrassment burns genuine fire: the ancient will to prove dragon-blood runs true in you, no matter how small your beginnings.
+
+1) Breath of the Ancients (Combat +CON)
+When you unleash your draconic breath weapon at enemies or obstacles, roll+CON.
+ WIN: You deal Harm 3 to all targets in the blast area. Choose one: knock them prone, ignite flammable objects nearby, or leave witnesses trembling with awe.
+ HIT: You deal Harm 2 but choose one complication: you also take Harm 1, an ally takes Harm 1, or you cough up smoke and lose your next action.
+ MISS: Your breath backfires. You deal no harm to enemies but take Harm 2 yourself as everyone nearby watches you splutter like a broken bellows.
+
+2) Draconic Presence (Social +CHA)
+When you roar, bare your teeth, or otherwise project your draconic aura to intimidate or awe others, roll+CHA.
+ WIN: Your targets freeze in terror or grovel at your feet. They will not act against you for the rest of the scene unless provoked further.
+ HIT: Your targets hesitate before acting against you, but choose one: they attract unwanted attention, make a desperate demand to be spared, or spot a vulnerability in your posture.
+ MISS: Your roar echoes pathetically. Your targets laugh at you or grow bolder, and someone nearby notes your failure for future mockery.
+
+3) Mountain-Breaking Strength (Risk +STR)
+When you attempt a feat of physical power that would break ordinary beings - lifting ruins, crushing locks, hurling boulders, or restraining giants - roll+STR.
+ WIN: You accomplish the feat effortlessly. Choose one: destroy any object, carry impossibly heavy weight, throw something impressive distance, or restrain a foe who cannot escape your grip.
+ HIT: You succeed but choose one cost: break something useful, exhaust yourself requiring rest before another effort, or draw attention from someone powerful watching.
+ MISS: Your strength fails. You break something trivial, strain a muscle (take Harm 1), or create a new problem like collapsing needed tunnel or alerting nearby creatures.
+
+4) Scale and Sinew (Thematic)
+Your draconic scales cover your body like living armour forged by ancient fires. You have +1 Armour against all harm. Additionally, extreme heat and cold do not bother you - you can walk through forge-fires or stand in glacial winds without injury or discomfort. When you deliberately expose yourself to fire or ice to protect others or create an advantage, describe how your scales glow or shimmer, and the GM must honour this as a concrete fictional benefit that changes the situation.
+
+5) Wings of Heritage (Thematic)
+You possess a pair of mighty wings that allow you to fly at your walking speed. You can soar above obstacles, reach high places, and escape ground-based threats. When falling, you can glide to reduce the harm by one step. Your wings are not merely for flight - they can be used to buffet enemies, shield allies from attacks, or signal across great distances with dramatic flaps that catch the eye of anyone watching. The GM must treat your ability to fly as a concrete advantage in any situation where vertical movement matters.
+
+6) Dragon's Fury (Narrative)
+When you fall below half your maximum Heart in combat, the ancient blood stirs and you become something more than human. Until you recover to half Heart or the encounter ends, when you use Breath of the Ancients, on a HIT (7-9) deal Harm 3 instead of Harm 2 and suffer only one complication. Additionally, once per round after taking another action, you may make a claw or bite attack dealing Harm 1 without rolling - your fury makes these strikes automatic but less devastating than your breath. However, while in this state you cannot retreat; each round you must approach an enemy or take Harm 1 from your own pent-up rage.
+

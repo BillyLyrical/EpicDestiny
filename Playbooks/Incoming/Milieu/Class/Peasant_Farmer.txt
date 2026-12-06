@@ -1,0 +1,41 @@
+[I] Peasant Farmer | Heart: 2
+Signature: Looks(Ragged) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+A hardworking, downtrodden farmer who struggles to eke out a living under the weight of taxes, lords, and the whims of nature. This character knows the value of every seed, drop of rain, and coin earned through backbreaking toil. They endure what others would flee from, finding dignity in small victories against overwhelming odds.
+
+1) Backbreaking Labor (Risk +CON)
+When you spend a day working the fields or performing manual labor to get something done, roll+CON.
+ WIN: You complete your work and gain a small surplus of food, coin, or materials.
+ HIT: You finish but are left exhausted; take Harm 1 or lose half your expected yield.
+ MISS: Your labor is wasted - bad weather, pests, or injury ruin the day's work. Take Harm 2.
+
+2) Pay the Tithe (Social +WIS)
+When you face your lord's tax collector or try to satisfy a feudal obligation, roll+WIS.
+ WIN: You pay what's owed and keep the rest for yourself.
+ HIT: You satisfy the collector but it costs more than expected; give up something valuable or owe a favour.
+ MISS: The collector isn't satisfied; they take what they want plus an extra toll, or mark you for later attention.
+
+3) Barter at Market (Social +CHA)
+When you trade goods or services with neighbors, travelers, or merchants, roll+CHA.
+ WIN: You get a fair deal and gain something useful.
+ HIT: The trade works but it's uneven; you get what you need but give up more than you'd like.
+ MISS: You're cheated or swindled; lose the item traded and gain nothing in return.
+
+4) Pray for Rain (Thematic +INT)
+When you seek divine help through prayer, ritual, or visiting the local priest, roll+INT.
+ WIN: Your prayers are answered with a small blessing - rain comes, illness breaks, or you receive aid.
+ HIT: Help arrives but with a cost; the priest demands payment, or the blessing brings an unexpected burden.
+ MISS: Your prayers go unanswered; the situation worsens and faith is shaken in those who heard you pray.
+
+5) Desperate Measure (Risk +DEX)
+When circumstances force you to take bold action - steal, revolt, flee, or fight back - roll+DEX.
+ WIN: You succeed and escape unharmed; your boldness pays off.
+ HIT: You achieve your goal but at a cost; take Harm 2, leave witnesses, or create an enemy who will remember.
+ MISS: Your attempt fails spectacularly; you're caught, injured (Harm 3), or made an example of for others to see.
+
+6) Know the Land (Exploration +WIS)
+When you use your knowledge of weather, soil, animals, or local conditions to guide a decision, roll+WIS.
+ WIN: You accurately predict or understand the situation; gain a Clue about what's coming or how to proceed.
+ HIT: Your knowledge helps but is incomplete; gain a partial Clue with one wrong detail.
+ MISS: You misread the signs; your plan fails due to an unexpected natural factor (storm, terrain, animal behavior).
+

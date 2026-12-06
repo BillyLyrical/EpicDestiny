@@ -1,0 +1,41 @@
+[II] Surgeon | Heart: 3
+Signature: Looks(Ragged) Background(Military) Drive(Protection) Weapon(Improvised) Armour(Light) Kit(Medical)
+
+The battlefield surgeon has seen too much blood to flinch at anything. They move between the living and the dead with equal ease, their hands steady whether stitching a wound or opening one up. Death is not an ending to them but a condition to be managed, delayed, or occasionally hastened. Their kit contains both salvation and ruin in equal measure.
+
+1) Triage Under Fire (Risk +WIS)
+When you stabilize a wounded ally while enemies still press the attack, roll+WIS.
+ WIN: They recover 2d6 HP and can act immediately. You also gain one Clue about what injured them.
+ HIT: They recover 1d6 HP but choose one: they are dazed until their next turn; you must use a rare supply item; or an enemy takes advantage of your attention to strike at you for Harm 1.
+ MISS: Your patient's condition worsens - they take Harm 2 and cannot act this round. An enemy notices your focus and moves to exploit it, gaining tactical advantage against the group.
+
+2) Know Where It Hurts (Combat +DEX)
+When you attack with a surgical tool, aiming at anatomy rather than brute force, roll+DEX.
+ WIN: Deal Harm 3 and choose one: disarm them; they cannot act next round due to shock; or you learn their physical weakness for future encounters.
+ HIT: Deal Harm 2 but the target retaliates immediately with their own attack against you.
+ MISS: Your strike misses vital structures entirely, dealing only Harm 1. The target realizes your method and guards accordingly, closing off that approach for the rest of the fight.
+
+3) Anatomy of Violence (Exploration +INT)
+When you examine wounds on the living or dead to understand what happened, roll+INT.
+ WIN: Ask the GM three questions about injuries, poisons, diseases, or causes of death. You gain two Clues.
+ HIT: Ask one question and gain one Clue, but your examination disturbs those around you - an ally becomes agitated or a nearby enemy notices your attention.
+ MISS: Your curiosity draws unwanted attention from something that prefers to remain unexamined. Gain one Clue but it reveals something horrifying about the wound's origin.
+
+4) Harvest the Fallen (Risk +CON)
+When you take organs, blood, or materials from a corpse for later use, roll+CON.
+ WIN: You gain a valuable resource - toxin, healing serum, ritual component, or leverage against someone who knew the deceased. The GM specifies what.
+ HIT: You get what you need but choose one: the process is messy and attracts attention; the resource has an unpleasant side effect; or you are haunted by what you have done, taking Harm 1 to your spirit.
+ MISS: Something in the corpse reacts - it twitches, bleeds anew, or whispers. The dead do not appreciate being dismantled.
+
+5) Bedside Manner (Social +CHA)
+When you use medical authority to command compliance or extract truth from someone under your care, roll+CHA.
+ WIN: They tell you what you want to know or do as instructed. You also gain leverage over them for future situations.
+ HIT: They comply but choose one: they resent you and will seek revenge later; they give only partial information; or their condition worsens from the stress of your interrogation.
+ MISS: They resist your authority entirely, perhaps turning on you or fleeing. Your medical expertise means nothing to someone who has decided not to listen.
+
+6) Surgeon's Resolve (Recovery +STR)
+When you push through your own injuries to keep working while others watch, roll+STR.
+ WIN: You shrug off all current Harm and gain momentum - everyone nearby sees that death cannot stop what must be done. Allies feel emboldened.
+ HIT: You continue functioning but choose one: you take Harm 1 from exhaustion; you lose access to a tool or supply; or your grim determination unsettles those around you, making them uneasy.
+ MISS: Your body gives out at the worst moment. You collapse, taking Harm 2 and leaving whatever task you were performing unfinished.
+

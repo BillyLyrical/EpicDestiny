@@ -1,0 +1,38 @@
+[II] Dark Elf | Heart: 2
+Caster: Level II: Eldritch (Curse, Void, Pact)
+Signature: Looks(Exotic) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A dark elf from the Underdark who climbs through cunning rather than strength. They wield shadow, poison, and lies as tools of ascent in a society where betrayal is currency and mercy is weakness. Their magic draws on void and spider-lore, always demanding payment. They believe themselves noble despite relying on underhanded tricks, and their grand ambitions constantly collide with petty rivalries, debts to darker powers, and the ironic truth that those they manipulate often see through them anyway.
+
+Cantrips: Create a pocket of shadow large enough to hide in; speak briefly with spiders or insects; cause minor pain through touch; see clearly in darkness for one minute; conjure an illusory spider web across a doorway; whisper a message through shadows to someone nearby.
+
+1) Shadow Step (Stealth +DEX)
+When you move through darkness or shadows to reach a position unseen, roll+DEX.
+ WIN: You appear where you want, unseen and unheard, leaving no trace of your passage.
+ HIT: You arrive but choose one: someone spots you, you leave a trace behind, or you draw unwanted attention from nearby creatures.
+ MISS: You emerge somewhere else entirely (GM decides) and are seen by whoever is there.
+
+2) Spider's Kiss (Social +CHA)
+When you use poison or charm to manipulate someone into doing what you want, roll+CHA.
+ WIN: They comply; choose one: they become addicted to your touch, they owe you a favour, or they reveal a secret to you.
+ HIT: They comply but choose two from the list above plus they grow suspicious of your motives and ask for reassurance.
+ MISS: The poison or charm affects you instead - Harm 1 and they see through your scheme entirely.
+
+3) Eldritch Weaving (Magic +INT)
+When you cast a spell drawing on shadow, void, or spider-lore beyond standard casting, roll+INT.
+ WIN: The magic works as intended and you gain a Clue about the target's weakness or nature.
+ HIT: It works but choose one: it draws unwanted attention, you suffer Harm 1 from backlash, or it produces an unpredictable side effect (GM decides).
+ MISS: The magic backfires - Harm 2 to yourself and the GM gains a Clue about your intentions that they may use against you later.
+
+4) Cruelty's Edge (Combat +STR)
+When you inflict pain on someone who is already wounded or cornered, choose one: deal Harm 1 extra, break their will so they flee or yield, or take something of value from them. Your enemies learn to fear and watch for you specifically; word spreads of your savagery.
+
+5) Devious Tongue (Social +CHA)
+When you lie, cheat, or manipulate someone through words alone, roll+CHA.
+ WIN: They believe you completely and act as you desire without further question.
+ HIT: They believe you but choose one: they ask for something in return, they need proof before acting, or they pursue a hidden agenda alongside your plan.
+ MISS: They see through your deception and take offence - they turn hostile and may warn others of your schemes.
+
+6) Lolth's Favour (Narrative +WIS)
+When you have performed an act of devotion to dark powers (sacrifice, ritual, or prayer), you may petition them for aid once per session without rolling. They grant your request - guidance, protection, or a sign - but the GM decides what it costs you later and when that debt comes due.
+

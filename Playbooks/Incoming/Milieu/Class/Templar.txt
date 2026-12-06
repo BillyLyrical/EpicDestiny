@@ -1,0 +1,38 @@
+[III] Templar | Heart: 3
+Caster: Level II Divine (Holy, Banishing)
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Influence)
+
+You carry the seal of a sorcerer-king and wield their authority across distant provinces. Your power is immense yet borrowed; you command others while remaining utterly dependent on your liege's favour. Every decree you issue, every judgement you pass, echoes back to the throne - for better or worse. You are both enforcer and supplicant, imposing order while constantly petitioning for the strength to maintain it.
+
+Cantrips: Brand with sigil of authority; summon minor chains of light to bind; speak in amplified voice carrying across crowd; reveal hidden writing or forgeries; create brief blinding flash of holy light; sense presence of magic within line of sight.
+
+1) Royal Decree (Social +CHA)
+When you invoke the authority of your sorcerer-king to command someone, roll+CHA.
+ WIN: They obey immediately and acknowledge your standing.
+ HIT: They obey but demand a concession or openly resent your order.
+ MISS: They publicly challenge your authority; the king's seal means nothing here.
+
+2) King's Favour (Magic +WIS)
+When you petition your sorcerer-king for aid through prayer, sigil, or scrying bowl, roll+WIS.
+ WIN: The king grants exactly what you request, delivered swiftly.
+ HIT: You receive aid but choose one: it arrives late; it carries a binding condition; the king now expects specific service in return.
+ MISS: The king's answer comes as rebuke; you gain nothing and must report your failure personally.
+
+3) Templar's Judgement (Combat +STR)
+When you strike down an offender with righteous force, roll+STR.
+ WIN: Deal Harm 2 and impose one effect fitting their crime: blinded by shame, restrained in chains of light, frightened into flight, or branded with the king's mark.
+ HIT: Deal Harm 1 and impose one effect; your weapon is left smoking and brittle.
+ MISS: Your strike rebounds as divine irony; you take Harm 1 and the offender escapes or turns on you.
+
+4) Oathbound Loyalty (Thematic)
+When you must choose between your sorcerer-king's interest and the immediate needs of those around you, declare which you serve. If you serve the king, gain a Clue about their larger design or secure their protection against one future threat. If you serve others, note that the king's patience thins; next time you petition for aid, the king demands proof of your loyalty first before granting anything.
+
+5) Network of Eyes (Exploration +INT)
+When you query your web of informants, contacts, and royal agents about a person, place, or plot, roll+INT.
+ WIN: Gain two Clues and identify one useful contact in the area.
+ HIT: Gain one Clue; your informant reveals themselves to be watched or compromised.
+ MISS: Your network feeds you false information; gain one misleading Clue that seems genuine.
+
+6) Seal and Sigil (Permission)
+Your badge, seal, and documents authenticate you as an agent of the crown. You may enter restricted areas, inspect ledgers and records, verify forgeries, and demand audience with local officials. When your authority is questioned by someone without royal backing, they must produce their own credentials or yield.
+

@@ -1,0 +1,38 @@
+[III] The Librarian | Heart: 1
+Signature: Looks(Unassuming) Background(Clerical) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+You don't control the game - you control the records of who won. While senators brawl in daylight, you're in the archives rewriting history before the ink dries. The Republic runs on paperwork, mythologies, and carefully misplaced scrolls; if the files say it happened, who's to argue? Your enemies drown in forms in triplicate while you sip lukewarm tea and stamp 'APPROVED' with the weight of empire.
+
+1) Lost to the Footnotes (RISK +INT)
+When you erase or misplace inconvenient records, roll+INT.
+ WIN: The truth vanishes along with anyone who might remember it differently.
+ HIT: The paper trail is gone but whispers remain; someone still asks questions and holds a Clue about the purge.
+ MISS: The purge is too thorough - now people suspect you covered something up and gain a Clue pointing at your department.
+
+2) Palimpsest Politics (CRAFTING +WIS)
+When you edit a document to contradict its original intent, roll+WIS.
+ WIN: The new version becomes gospel; the original authors start doubting themselves.
+ HIT: It holds up unless someone checks the archives very carefully; they gain a Clue if they do.
+ MISS: Your forgery is spotted and your credibility crumbles; everyone present gains a Clue about your methods.
+
+3) The Ghost Amendment (RISK +CHA)
+When you slip an unnoticed clause into legislation, roll+CHA.
+ WIN: It slithers into law, ready to invoke at the perfect moment.
+ HIT: It passes but a clerk or rival catches on and starts digging; they gain a Clue about the trap.
+ MISS: The trap springs immediately and you're left holding the knife; your enemies gain a Clue about your involvement.
+
+4) Citation Needed (SOCIAL +INT)
+When you invent a legal precedent out of whole cloth, roll+INT.
+ WIN: Even experts nod along; it's now established tradition that binds everyone present.
+ HIT: It works but you need to produce a source; forge one or accept they gain a Clue about the fabrication.
+ MISS: The bluff collapses and you're laughed out of the room; your opponents gain a Clue about your weakness for invention.
+
+5) Controlled Burn (SOCIAL +CHA)
+When you leak a document to manipulate a scandal, roll+CHA.
+ WIN: The fallout lands exactly where you want it; your target takes Harm 1 from the exposure.
+ HIT: The fire spreads but not entirely in your favour; an unintended party also takes Harm 1 and gains a Clue about the leak's origin.
+ MISS: The wrong people notice your fingerprints on the leak; they take no Harm but gain two Clues pointing directly at you.
+
+6) The Paper Shield (THEMATIC)
+When threatened, invoke bureaucratic procedure to control how enemies must proceed. Choose one: they file formal complaint first (buying time), provide documented justification (exposing motives), or seek your department's approval (giving you veto). They cannot bypass this without attracting higher-up attention.
+

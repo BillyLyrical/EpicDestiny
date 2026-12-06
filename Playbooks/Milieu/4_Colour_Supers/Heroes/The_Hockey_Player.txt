@@ -1,0 +1,41 @@
+[I] The Hockey Player | Heart: 3
+Signature: Looks(Imposing) Background(Underworld) Drive(Justice) Weapon(Improvised) Armour(Standard) Mobility(Augmented) Kit(Combat)
+
+The Hockey Player is a masked bruiser who treats street justice like Game 7 of the Stanley Cup Finals. Padded in hockey gear, wielding a taped-up stick or axe, they charge into scrums with slap-shot momentum and never learn to quit - even when quitting would be wise. They play by game rules in a world without referees: calling their own penalties, showboating at dangerous moments, and treating every alleyway like the rink. Their body keeps score of every fight taken, but their heart refuses to acknowledge the toll until it is too late.
+
+1) Blades of Justice (COMBAT +DEX)
+When you charge into combat on skates, greased floors, or sheer momentum, roll+DEX.
+ WIN: You bowl through foes like a one-man power play. Deal Harm 2 to all in your path and end where you choose.
+ HIT: You wipe out spectacularly but take someone down with you. Deal Harm 1 to one foe; the GM chooses what else you crash into.
+ MISS: Your momentum betrays you. Take Harm 1 from the impact and a foe gets a free swing at you.
+
+2) Sin Bin Savior (RISK +CON)
+When you take a cheap shot meant for someone weaker, roll+CON.
+ WIN: You shake it off. The attacker hesitates, and your allies gain confidence - they can act first next round.
+ HIT: You absorb the hit but draw attention. Take Harm 1; the cops or the crowd now focus on you.
+ MISS: The shot lands hard. Take Harm 2 and you are dazed - a foe can move past you freely.
+
+3) Puck Luck (EXPLORATION +INT)
+When you bank an improvised projectile off surfaces to hit a distant target, roll+INT.
+ WIN: Perfect ricochet. Deal Harm 1 to your intended target or disable their weapon and gear.
+ HIT: It hits something - just not what you aimed for. Choose: deal Harm 1 to the wrong target, or create a distraction that draws all attention elsewhere.
+ MISS: The shot goes wild and reveals your position. A foe spots you and can act against you immediately.
+
+4) Zamboni Zen (THEMATIC)
+When you methodically clear a path through chaos - bodies, debris, or confusion - you may choose one:
+- Deal Harm 1 to every obstacle in your way as you push through
+- Leave behind a trail that marks the safe route for allies following you
+- Find and secure one useful item amid the wreckage before anyone else notices
+
+5) Fighting Stance (SOCIAL +CHA)
+When you drop your gloves, raise your stick, and square up to challenge someone directly, roll+CHA.
+ WIN: Even hardened thugs hesitate. Your target must back down or fight you alone - they cannot call for backup this scene.
+ HIT: They are game, but the fight draws attention. The target accepts, but now everyone nearby is watching and may intervene.
+ MISS: You look foolish standing there. Take Harm 1 from their first strike as they laugh and attack.
+
+6) Sudden Death Overtime (RECOVERY +WIS)
+When all seems lost and you are running on fumes - exhausted, battered, or out of options - roll+WIS.
+ WIN: Championship-round stamina ignites in you. You can act again immediately despite your condition.
+ HIT: You push through the pain but pay later. Act now, but after this scene you must rest or take Harm 1.
+ MISS: Your body gives out at the worst moment. Take Harm 2 and drop whatever you are holding.
+

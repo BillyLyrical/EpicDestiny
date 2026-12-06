@@ -1,0 +1,50 @@
+[II] Chaos Champion | Heart: 4
+Caster: Level II: Eldritch (Curse, Pact)
+Signature: Looks(Striking) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+A mortal who has opened themselves to the power of a Chaos god and survived - barely. They channel divine fury through ritual bloodletting, summon lesser daemons, and trade their own flesh for momentary glory. Each act of power costs them something: control, sanity, or life itself. Their patron watches, amused by their struggle.
+
+Cantrips:
+- Bloodletting: Cut your palm to spurt blood at a target within arm's reach (Harm 1).
+- Daemon's Whimper: Summon a wail that makes all nearby hesitate for one moment.
+- Warp Spark: Flicker chaotic energy to ignite flammables or blind momentarily.
+- Flesh Mend: Accelerate healing to close minor wounds over an hour.
+- Omen Read: Glimpse possible futures, gaining one Clue about what approaches.
+- Blood Sigil: Draw a temporary ward in blood against one specific threat for a scene.
+
+1) Blood for the Blood God (Risk +CON)
+When you cut yourself open to pour your lifeblood into a strike against an enemy, roll+CON.
+ WIN: Your blood becomes a weapon; deal Harm 3 and they must flee or face you alone.
+ HIT: Deal Harm 2, but stagger from blood loss (Harm 1).
+ MISS: The wound won't stop bleeding; take Harm 2 and your enemy sees their chance.
+
+2) Chaos Reigns (Magic +CHA)
+When you call upon your patron god to fill you with their power for a moment, roll+CHA.
+ WIN: Choose two: next attack deals Harm 3; shrug off first Harm 2 this scene; enter frenzy and must attack nearest enemy.
+ HIT: Choose one benefit plus one drawback: wreathed in unnatural energy drawing attention; body begins changing in unsettling ways.
+ MISS: Power overwhelms you; take Harm 1 and your patron's voice demands something specific before fading.
+
+3) Unleash the Hordes (Magic +INT)
+When you open a rift to summon lesser daemons to fight beside you, roll+INT.
+ WIN: Three daemon spawn appear, each dealing Harm 1 or taking one attack; they obey for this scene.
+ HIT: Two spawn appear but are unstable - after first action, GM decides if one turns on a random nearby target.
+ MISS: Rift opens too wide; two spawn plus something larger regards you with curiosity and hunger.
+
+4) Soulrend (Combat +WIS)
+When you focus chaotic energy to strike at an enemy's essence rather than their body, roll+WIS.
+ WIN: Deal Harm 2 directly to their soul - unhealable by ordinary means this scene; they feel life force waning.
+ HIT: Deal Harm 1 to their soul, but backlash exposes your own spirit (Harm 1).
+ MISS: Your mind brushes against theirs and you glimpse something terrible that haunts you; no damage dealt.
+
+5) Corruption is Your Strength (Recovery +CON)
+When you embrace the corruption spreading through you rather than fighting it, roll+CON.
+ WIN: Corruption stabilizes into power; clear all frenzy tags and next attack deals Harm 3.
+ HIT: Clear half your frenzy tags (rounded up); next attack gains one extra effect of GM's choice.
+ MISS: Corruption surges uncontrollably; gain two new frenzy tags and take Harm 1 as body rebels.
+
+6) Evoke the Primal (Risk +STR)
+When you abandon training to fight with raw, primal force, roll+STR.
+ WIN: For this scene, attacks deal Harm 3 and you're immune to being knocked down; nothing stops your advance.
+ HIT: Attacks deal Harm 2 and you can't be knocked down, but enemies get a free attack when ending their turn adjacent to you.
+ MISS: Locked in blind rage; attack nearest creature each turn until something kills you or you kill everything within reach.
+

@@ -1,0 +1,39 @@
+[I] The Hacker | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Rebellion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical, Subterfuge)
+
+A digital phantom who fights corruption from a hidden terminal, the Hacker trades anonymity for impact. Omniscient online yet physically fragile, they expose truths and sabotage empires through keystrokes, always leaving a trace that could unravel them. Their grand ambition to control information clashes with the petty reality of digital breadcrumbs and system failsafes.
+
+1) Backdoor Access (Risk +INT)
+When you spend time probing a secure system, roll+INT.
+ WIN: You find an exploitable flaw and gain ongoing access until detected.
+ HIT: You get in, but choose one: leave a digital trace, trigger a minor security alert, or obtain only partial data.
+ MISS: The system's admins detect the intrusion and begin tracing your signal back to you.
+
+2) Ghost in the Machine (Stealth +WIS)
+When you disappear into the digital landscape to evade detection, roll+WIS.
+ WIN: You vanish without a trace; pursuers lose all leads.
+ HIT: You escape, but they now know someone was there and will watch for your next move.
+ MISS: They pin down one of your key nodes or aliases and destroy it, cutting off part of your network.
+
+3) Data Bomb (Combat +CHA)
+When you sabotage a system or leak damaging information through social engineering, roll+CHA.
+ WIN: It works flawlessly; the target is crippled by the revelation or disruption.
+ HIT: It works, but choose one: the backlash hits an unintended target, your identity is almost exposed, or the system's failsafe triggers unexpectedly.
+ MISS: The bomb backfires; your own systems are compromised and you take Harm 1 from the feedback surge.
+
+4) I See Everything (Exploration +INT)
+When you scour networks for information on a person or organization, roll+INT.
+ WIN: You gain three Clues about their operations; ask any three questions below.
+ HIT: You gain one Clue; ask one question.
+ MISS: You uncover something significant, but it reveals your digital footprint to them.
+Questions: What are they hiding? Who do they fear? Where are they vulnerable? What is their next move?
+
+5) Zero-Day Exploit (Thematic)
+You have prepared a secret, unreported flaw in a specific system. When you deploy this exploit against that target, you gain total control over it for the duration of the scene. However, once used, the admins will eventually patch it, and your anonymity is compromised; they now know a hacker like you exists.
+
+6) Proxy Life (Social +DEX)
+When you use a remote drone or automated avatar to interact physically with the world, roll+DEX.
+ WIN: The illusion holds perfectly; no one suspects the interaction is mediated.
+ HIT: It works, but there's a tell - a slight lag, mechanical stiffness, or unnatural precision that someone observant might notice.
+ MISS: The proxy malfunctions or is discovered; you take Harm 1 from the physical backlash as it is damaged or destroyed.
+

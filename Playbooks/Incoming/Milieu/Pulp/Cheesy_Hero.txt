@@ -1,0 +1,41 @@
+[I] Cheesy Hero | Heart: 2
+Signature: Looks(Striking) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Cheesy Hero lives for the spotlight of danger, turning every crisis into a stage for daring feats and romantic conquests. They trust to fortune over planning, charm over force, and showmanship over subtlety - achieving genuine results through methods that seem almost too convenient to be real. Their luck is their greatest asset and most fragile foundation; when it holds, they accomplish the impossible with a smile, but when it fails, the fall is as dramatic as the rise.
+
+1) Cheesy Luck (Thematic +WIS)
+When you trust to fortune in a moment of genuine peril, roll+WIS.
+ WIN: Fortune favours you beyond reason; the situation resolves in your favour in a way that seems almost staged for your benefit.
+ HIT: You escape or succeed, but at a cost - choose one: lose something valuable, attract unwanted attention, or create a new problem elsewhere.
+ MISS: Your luck snaps back violently; the situation worsens dramatically and you gain a lasting complication (the GM names it).
+
+2) Cheesy Stunt (Performance +DEX)
+When you attempt a daring physical feat meant to impress as much as accomplish, roll+DEX.
+ WIN: You pull it off flawlessly and everyone watching is awed; you gain their admiration or temporary cooperation.
+ HIT: You succeed but choose one: take Harm 1, damage your equipment, or leave yourself exposed to a follow-up attack.
+ MISS: The stunt fails spectacularly; you take Harm 2 and become the target of mockery or renewed aggression.
+
+3) Cheesy Charm (Social +CHA)
+When you use flirtation or romantic appeal to influence someone already attracted to you, roll+CHA.
+ WIN: They are completely smitten and will do anything you ask without question for the duration of the scene.
+ HIT: They agree but want something in return - name their price before they commit.
+ MISS: Your charm backfires; they feel used or insulted and turn hostile or withdraw entirely.
+
+4) Cheesy Gadget (Crafting +INT)
+When you improvise a device from scraps to solve an immediate problem, roll+INT.
+ WIN: The gadget works perfectly as intended with no drawbacks.
+ HIT: It works but choose one: it is unreliable for future use, dangerous to operate, or single-use only.
+ MISS: The gadget malfunctions catastrophically; you take Harm 1 and the device is destroyed.
+
+5) Cheese It! (Stealth +DEX)
+When you flee a dangerous situation in a dramatic or clever way, roll+DEX.
+ WIN: You escape completely unscathed and leave your pursuers confused or behind.
+ HIT: You get away but choose one: abandon something important, take Harm 1, or lead them to someone else's location.
+ MISS: Your escape fails; you are caught and at the mercy of whoever was pursuing you.
+
+6) Cheesy Heroics (Recovery +CON)
+When you throw yourself into danger to save another person from harm, roll+CON.
+ WIN: You save them completely and emerge unharmed yourself; your bravery inspires those who witness it.
+ HIT: You save them but take half the Harm they would have suffered (minimum Harm 1).
+ MISS: You fail to save them and take the full Harm yourself; your sacrifice may be in vain.
+

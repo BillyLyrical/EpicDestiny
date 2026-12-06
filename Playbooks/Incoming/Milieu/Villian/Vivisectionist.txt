@@ -1,0 +1,35 @@
+[II] Vivisectionist | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Kit(Medical, Technical, Scholarly)
+
+The vivisectionist pursues knowledge by taking living things apart. Armed with scalpels, jars of formaldehyde, and an insatiable appetite for understanding, they dissect creatures to learn their secrets, splice genetics in reckless experiments, and maintain a growing collection of specimens that whisper truths about the natural world. Their lab is part clinic, part zoo, part graveyard - and every discovery costs something alive. They view all living things as potential subjects, including themselves when pressed.
+
+1) Vivisect (Risk +INT)
+When you cut into a living creature to understand its nature, roll+INT.
+ WIN: Learn its weakness, one strength, and a secret about its biology or origin.
+ HIT: Learn one of those; the creature escapes, attacks you for Harm 2, or screams loudly enough to draw every nearby threat.
+ MISS: You learn nothing; it dies uselessly, infects you with a lasting ailment (Harm 1), or alerts every predator in range.
+
+2) Autopsy (Exploration +WIS)
+When you dissect a corpse to understand death itself, roll+WIS.
+ WIN: Learn how it died plus one of: what it ate recently, where it originated, or what disease it carried.
+ HIT: Learn one of those; the body is not truly dead and stirs, it's diseased (Harm 1 to you), or scavengers arrive hungry.
+ MISS: You learn nothing; the corpse bursts with fluids, reanimates as a shambling thing, or attracts a pack of predators.
+
+3) Experiment (Crafting +DEX)
+When you surgically alter creatures or splice their genetics in your lab, roll+DEX.
+ WIN: Your creation gains one new ability or loses one flaw - your choice.
+ HIT: It gains that but also becomes unstable and erratic, hostile toward you, or addicted to a specific substance.
+ MISS: The creature becomes monstrous beyond control, gains sentience and demands freedom, or the mutation spreads contagiously.
+
+4) Command Abomination (Social +CHA)
+When you direct your created monster in a critical moment, roll+CHA.
+ WIN: It does exactly what you need, even something unprecedented for its kind.
+ HIT: It obeys but at a cost - it wounds an ally, destroys something valuable, or reveals itself to everyone present.
+ MISS: It does what IT wants instead, turning on you or fleeing in the worst possible direction.
+
+5) Consult Specimens (Exploration)
+Your jars of preserved creatures and annotated notes provide answers about biology and anatomy. When confronted by an unfamiliar creature or biological phenomenon, identify which specimen is most similar and state what you recall from studying it. The GM must give you one accurate insight useful to the situation. If you need more certainty, destroy a specimen on the spot for a second guaranteed-true insight.
+
+6) Obsessive Focus (Thematic)
+When you fixate on a single problem or creature to the exclusion of everything else, choose your madness: paranoia, megalomania, sadism, nihilism, delusion, or addiction. While obsessed, gain one Clue about your focus that no one else would find. When the obsession ends - through success or failure - choose: you've alienated an ally, neglected a vital task with consequences, or harmed yourself (Harm 1) in pursuit of it.
+

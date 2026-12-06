@@ -1,0 +1,47 @@
+[I] The Mutable | Heart: 2
+Caster: Level I: Primal (Fauna)
+Signature: Looks(Eccentric) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+Your body is never finished. Wild magic from your environment seeps into you, reshaping your flesh in unpredictable ways - sometimes useful, often inconvenient, always changing. You have learned to work with whatever mutations present themselves, turning bodily betrayal into advantage when possible and enduring the rest with grim acceptance. Others fear or distrust you because they cannot predict what you will become next; you have made peace with being a spectacle, a curiosity, and occasionally a threat.
+
+Cantrips:
+- Your skin briefly hardens like bark against one blow.
+- You grow temporary webbing between fingers for swimming or climbing.
+- Your eyes glow faintly green, letting you see in dim light momentarily.
+- You exhale a puff of noxious smoke that stings nearby eyes temporarily.
+- Your bones creak and shift, making you slightly taller or shorter as needed.
+- You grow temporary quills along your arms for scratching or gripping.
+
+1) Gift and Curse (COMBAT +CON)
+When you use a mutation in a fight or dangerous situation, roll+CON.
+ WIN: Your mutation gives you exactly what you need - describe the advantage it provides.
+ HIT: You gain the advantage but your mutation's curse activates too; describe both effects.
+ MISS: The curse overwhelms; take Harm 1 and your opponent strikes you first.
+
+2) Unpredictable Anatomy (THEMATIC +WIS)
+When your body betrays you at a bad moment, roll+WIS to make use of it anyway.
+ WIN: Turn the betrayal into an advantage - describe how it helps you.
+ HIT: You make use of it but create a new complication for yourself or others nearby.
+ MISS: The betrayal causes real trouble; take Harm 1 or drop and lose something important.
+
+3) Adapt or Die (EXPLORATION)
+You can survive in harsh environments that would kill unmutated creatures. When you enter such an environment, describe how your mutations help you cope AND what new discomforts they create. The GM must honour both aspects of your adaptation.
+
+4) Attention Magnet (RISK +DEX)
+When your mutations draw unwanted attention from predators or enemies, roll+DEX.
+ WIN: You evade or deflect the threat entirely without further incident.
+ HIT: You escape but leave something behind or attract a second, lesser threat.
+ MISS: The threat closes in; take Harm 2 and it moves to attack you immediately.
+
+5) Social Awkwardness (SOCIAL +CHA)
+When you try to interact socially while your mutations are obvious, roll+CHA.
+ WIN: You charm or distract them despite your strange appearance.
+ HIT: They accept you but notice something unsettling; gain a Clue about their true reaction.
+ MISS: They recoil in fear or disgust; one of them draws a weapon or calls for help against you.
+
+6) Embrace the Change (MAGIC +INT)
+When you deliberately push your body to mutate further in a crisis, roll+INT.
+ WIN: Your body adapts perfectly - describe the new mutation and its specific benefit.
+ HIT: You gain a useful mutation but it comes with an unexpected drawback; describe both.
+ MISS: The mutation goes wrong; take Harm 2 and your body changes in a way that hinders you significantly.
+

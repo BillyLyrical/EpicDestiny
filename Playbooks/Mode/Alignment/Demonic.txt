@@ -1,0 +1,41 @@
+[II] Demonic | Heart: 3
+Caster: Level II: Eldritch (Pact, Curse)
+Signature: Looks(Imposing) Background(Outsider) Drive(Ambition) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+A creature of infernal origin or pact-bound corruption, the Demonic thrives on temptation, decay, and the slow unraveling of order. They bargain in souls, brand their victims with curses that fester like wounds, and unleash hellfire when words fail. Patient hunters who enjoy watching mortals choose their own ruin, they pose as grand architects of fate while remaining bound by Hell's petty hierarchies - middle-management demons whose elaborate schemes often collapse due to mortal stubbornness or divine interference at the worst possible moment.
+
+Cantrips: Summon a small flame that burns cold; whisper directly into someone's ear from across the room; make your shadow move independently for an instant; cause a fresh wound to fester slightly; briefly appear as something else (glamour); smell fear on those nearby.
+
+1) Infernal Pact (Social +CHA)
+When you offer a deal or bargain in exchange for someone's soul or service, roll+CHA.
+ WIN: They accept your terms; you gain their loyalty or the resource promised.
+ HIT: They accept, but choose one: they twist the terms subtly in their favour; the pact draws unwanted attention from divine forces; you must fulfil a costly obligation first.
+ MISS: They see through your deception and your infernal nature is revealed to all present.
+
+2) Hellfire Wrath (Combat +STR)
+When you unleash your demonic fury in battle, roll+STR.
+ WIN: Deal Harm 3 and choose one: flames spread to nearby foes (Harm 1 each); the fire leaves a lingering curse; enemies flee in terror.
+ HIT: Deal Harm 2, but the flames rage out of control - allies or the environment take Harm 1.
+ MISS: Your fury consumes you; you take Harm 2 and your demonic nature becomes obvious to everyone nearby.
+
+3) Corrupting Presence (Thematic +WIS)
+Your mere presence tempts those around you toward their basest desires. Any NPC within sight of you who faces a moral choice or temptation may be influenced by the GM to act against their better judgement, especially when stressed, weary, or already compromised. They believe it is their own decision.
+
+4) Shadow Step (Exploration +DEX)
+When you teleport through shadows or the infernal plane, roll+DEX.
+ WIN: You reappear exactly where intended, unseen and unharmed.
+ HIT: You arrive, but choose one: in a dangerous or inconvenient location; disoriented (lose your next action); your passage draws attention from otherworldly beings.
+ MISS: You become lost between planes; the GM describes what you encounter before finding your way back.
+
+5) Mark of the Infernal (Magic +INT)
+When you brand someone with your demonic power, choose one effect at a cost:
+- They hear your whispers when alone (cost: they gain insight into your weaknesses)
+- Their will weakens against your commands (cost: divine forces take notice of the mark)
+- You can sense their location and emotional state (cost: they suffer Harm 1 as the brand burns)
+
+6) Apocalyptic Fury (Risk +CON)
+When you unleash your full demonic power in a catastrophic display, roll+CON.
+ WIN: Devastate the area - all foes take Harm 3, and you gain control of the situation.
+ HIT: Foes take Harm 2, but choose one: allies or innocents also take Harm 1; you are left weakened (take Harm 1); powerful enemies are drawn to the display.
+ MISS: Your fury spirals out of control - you become the target of the chaos and take Harm 3.
+

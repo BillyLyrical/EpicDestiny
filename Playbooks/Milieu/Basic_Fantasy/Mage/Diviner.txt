@@ -1,0 +1,50 @@
+[II] Basic Fantasy / Diviner | Heart: 2
+Caster: Level II: Illusion (Divination)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(None) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Diviner peers beyond the surface of things, reading omens in scattered bones and tea leaves, scrying into distant places through polished stones and still water. They know too much about what will be and not enough about how to change it. Their gift isolates them; they see threads of fate that others cannot perceive, warnings wrapped in riddles that no one wants to hear. The tragedy is simple: knowledge without power. They can tell you the ship will sink, but not how to save it - unless they roll for it, and even then, fate resists being told what to do.
+
+Cantrips:
+- Read tea leaves for minor omens of the hour
+- Cast dice that show luck rather than random numbers
+- Hold up a mirror to reveal one hidden face nearby
+- Light incense whose smoke spells a single brief word
+- Toss a coin that lands showing what you need to see
+- Whisper a question to an empty room and hear one word back
+
+1) Consult the Oracle (Magic +WIS)
+When you consult omens, cards, bones, or other divination tools to understand a situation, roll+WIS.
+ WIN: Ask the GM three questions from your oracle list; they answer truthfully.
+ HIT: Ask one question; the answer comes wrapped in metaphor you must interpret.
+ MISS: You receive a clear vision of something that has not happened yet and will not unless you act to bring it about.
+
+2) Scry Across Distance (Magic +INT)
+When you attempt to see or hear someone or something at a distance through your scrying apparatus, roll+INT.
+ WIN: See and hear clearly for as long as you maintain concentration.
+ HIT: Glimpse briefly what you seek, but they sense your attention and grow wary.
+ MISS: You see something else entirely - a vision that haunts you until the end of the session.
+
+3) Discern Enchantments (Magic +INT)
+When you try to detect or identify magic in an area or object, roll+INT and choose one:
+ WIN: Know what magic is present, its source, strength, and purpose.
+ HIT: Detect that magic exists but not its nature; it stirs and reacts to your probing.
+ MISS: You awaken dormant magic or attract the attention of something magical nearby.
+
+4) Foretell the Outcome (Magic +WIS)
+When you commit to predicting a specific future outcome for someone's planned action, choose one:
+- See what will happen if they proceed; they must tell you their plan first.
+- Warn them of danger ahead; you take Harm 1 from the stress of foresight.
+- Attempt to alter a minor detail of fate; the GM chooses how reality adjusts around your change.
+
+5) Impart Your Vision (Social +CHA)
+When you try to convince others of what you have seen or foreseen, roll+CHA.
+ WIN: They believe you and act on your warning or guidance accordingly.
+ HIT: They believe you, but one person among them doubts openly and voices their scepticism.
+ MISS: You are so convincing that they believe something you did not intend - a miscommunication that escalates the situation.
+
+6) Manipulate Fate's Threads (Magic +DEX)
+When you attempt to influence or alter what you have foreseen through quick, precise action with your tools, roll+DEX.
+ WIN: Your intervention changes the predicted outcome in a way you specify.
+ HIT: You change the outcome, but an unintended consequence arises that complicates matters.
+ MISS: Fate snaps back; the original prediction comes true and something worse happens as well.
+

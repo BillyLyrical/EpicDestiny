@@ -1,0 +1,49 @@
+[I] The Magician | Heart: 2
+Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A stage magician turned vigilante who fights crime with sleight of hand, hypnotic suggestion, and theatrical misdirection. Where others see ordinary objects, The Magician sees tools for wonder and deception. Every encounter is a performance, every adversary an audience to be manipulated into seeing what you want them to see rather than what actually exists.
+
+Cantrips:
+- Flash paper ignites in your palm, bursting into harmless flame and smoke
+- A coin vanishes from sight, reappearing anywhere within arm's reach
+- You produce a silk handkerchief of any colour from empty air
+- Cards fly from your fingers with razor precision, cutting threads or distracting eyes
+- A small mirror reflects light in blinding flashes at will
+- You make an object seem heavier or lighter than it truly is
+
+1) Now You See Me... (PERFORMANCE +CHA)
+When you vanish from plain sight using misdirection and theatrical flair, roll+CHA.
+ WIN: You disappear completely, repositioning anywhere within line of sight unseen.
+ HIT: You vanish but leave a trace - a dropped card, scarf, or flash of light marks your spot.
+ MISS: Your audience sees the trick fail; you're exposed and someone takes Harm 1 from your fumbling props.
+
+2) Smoke and Mirrors (MAGIC +INT)
+When you create an illusion to deceive observers, roll+INT.
+ WIN: The fabrication holds perfectly as long as you maintain it; gain a Clue about what the deceived value most.
+ HIT: The illusion works but one sharp-eyed observer notices something is wrong.
+ MISS: Your illusion collapses into obvious nonsense, revealing your position and intent to all present.
+
+3) The Hand is Quicker Than the Eye (STEALTH +DEX)
+When you pickpocket, plant evidence, or disarm someone through sleight of hand, roll+DEX.
+ WIN: Done seamlessly; they never notice until it matters.
+ HIT: You succeed but they feel a touch or see movement - suspicion lingers.
+ MISS: Your fingers are caught; the target seizes your wrist and demands explanation.
+
+4) Look Into My Eyes... (SOCIAL +WIS)
+When you use hypnotic suggestion on someone who is focused on you, roll+WIS. Choose one:
+ WIN: They obey a simple command or reveal an honest truth without resistance.
+ HIT: They comply but retain dim memory of being influenced; they'll recall it later with unease.
+ MISS: Their mind rebels violently - they snap awake angry and take Harm 1 from the mental strain.
+
+5) It's All in the Patter (PERFORMANCE)
+When you command a group's attention through charm, showmanship, or dramatic storytelling, you may choose one:
+- Distract them long enough for an ally to act unseen
+- Learn what they fear most by reading their reactions to your tale
+- Make them believe a small falsehood that will matter later in the scene
+
+6) The Escape Artist (RISK +DEX)
+When you wriggle free from restraints, bindings, or a physically tight predicament, roll+DEX.
+ WIN: You slip away unharmed and leave behind a mocking token - playing card, rose, or bow.
+ HIT: You escape but your clothes tear or you take Harm 1 in the struggle.
+ MISS: Your captor anticipated this; they tighten their grip and now know your methods.
+

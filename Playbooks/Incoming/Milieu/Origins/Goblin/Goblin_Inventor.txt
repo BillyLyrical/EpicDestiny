@@ -1,0 +1,37 @@
+[II] Goblin Inventor | Heart: 2
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Kit(Technical)
+
+A goblin inventor sees not objects but potential, a world of parts waiting to be recombined into something magnificent or at least explosive. They scavenge, tinker, and dream in gears, convinced that the next prototype will finally prove goblin ingenuity superior to all human craftsmanship. Their workshop is a graveyard of failed experiments, each one a lesson paid for in burns, shrapnel wounds, and the occasional sentient bolt of wood that wanders off at night.
+
+Cantrips: Make small object float briefly; create puff of coloured smoke; make something squeak loudly; temporarily make metal sticky; produce burst of sparks; make object roll on its own.
+
+1) Scrapheap Alchemy (Exploration +WIS)
+When you rummage through a pile of junk searching for useful parts, roll+WIS.
+ WIN: You find exactly the right components to build or repair something valuable.
+ HIT: You find usable parts, but they're cursed, stolen, or will cause one specific problem later.
+ MISS: You accidentally assemble a ticking hazard that explodes in 1d4 rounds, dealing Harm 2 to everyone nearby.
+
+2) Madcap Inspiration (Thematic)
+When you get a sudden flash of genius, you can immediately create a one-use invention. Describe what it does; the GM sets its cost - rare materials, explosive aftereffects, or unwanted attention. It works as described but always has one ironic flaw only revealed when used.
+
+3) Goblin Engineering (Crafting +DEX)
+When you tinker with an existing machine to improve it, roll+DEX.
+ WIN: You enhance it significantly - faster, stronger, or more reliable in a way that benefits your current situation.
+ HIT: It works better but only temporarily before breaking down or causing minor chaos.
+ MISS: You break it beyond repair and create a new hazard from the wreckage.
+
+4) Shiny-Shiny Magnet (Risk +CHA)
+When you spot something valuable amid danger and reach for it, roll+CHA.
+ WIN: You snatch it cleanly without consequence.
+ HIT: You get it but trigger a trap, alert enemies, or drop something important in the process.
+ MISS: You activate a cursed or explosive item that deals Harm 1 to you and creates a complication.
+
+5) Explosive Experimentation (Combat +INT)
+When you test an unproven invention in combat, roll+INT.
+ WIN: It works as intended, dealing Harm 3 to your target or creating a powerful tactical effect.
+ HIT: It works but is unstable - it also deals Harm 1 to allies or creates a lingering hazard.
+ MISS: It explodes in your face, dealing Harm 2 to you and everyone within arm's reach.
+
+6) Runaway Contraption (Thematic +STR)
+When you build a large complex machine, choose: rush it for speed or take time for stability. If rushed, roll+STR - on a WIN it works perfectly; on a HIT it functions but is uncontrollable; on a MISS it immediately falls apart catastrophically. If taking time, it works reliably but takes twice as long and attracts attention from anyone nearby.
+

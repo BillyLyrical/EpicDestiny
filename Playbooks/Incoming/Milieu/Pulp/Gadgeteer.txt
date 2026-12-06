@@ -1,0 +1,41 @@
+[II] Gadgeteer | Heart: 2
+Caster: Level I - Arcane (Transmutation)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical)
+
+The Gadgeteer is not a whimsical inventor in a fairy-tale workshop. They are a chaotic force of creation and destruction, dancing on the edge of madness and brilliance. Their inventions carry a piece of their soul, and every success comes with a shadow. The line between creator and creation blurs as they pursue knowledge to places best left unexplored - wonder and terror intertwined in brass, wire, and forbidden substances.
+
+Cantrips: Produce small flame from chemicals; create brief smoke or fog burst; generate loud distracting noise; make surface temporarily slippery or sticky; cause small object to levitate briefly; emit blinding flash of light.
+
+1) Reality Is My Workshop (Crafting +INT)
+When you improvise a gadget from random materials at hand, roll+INT.
+ WIN: The gadget works as intended. You gain a Clue about how it could be improved or repurposed.
+ HIT: It works but choose one: it only functions once; it has a dangerous side effect; it requires a rare resource to keep working.
+ MISS: The gadget backfires, dealing Harm 1 to you and destroying the materials. Something beyond the veil notices your meddling.
+
+2) The Clockwork Muse (Thematic)
+When you have time alone with your workshop and materials, you can design and build a new gadget without rolling. The GM tells you what it does and its one flaw or limitation. You may do this once per session.
+
+3) Tinker with the Forbidden (Risk +CON)
+When you incorporate mysterious or dangerous materials into your gadgets, roll+CON.
+ WIN: The gadget gains extraordinary power. It whispers dark ideas to you, but you can resist them for now.
+ HIT: The gadget works but choose one: it has a mind of its own; it corrupts those who use it; it attracts unwanted attention from otherworldly forces.
+ MISS: The materials react violently. You unleash something terrible into the world and take Harm 2.
+
+4) The Mad Inventor's Gambit (Combat +DEX)
+When you use a gadget in a high-stakes situation, roll+DEX.
+ WIN: The gadget performs beyond expectations. Your opponent is stunned or forced to retreat.
+ HIT: The gadget works but creates a new problem. Choose one: it alerts nearby enemies; it damages your position; it leaves you exposed.
+ MISS: The gadget fails spectacularly. You take Harm 1 and must scramble to deal with the fallout while your enemy presses their advantage.
+
+5) Eyes of the Maker (Exploration +INT)
+When you study a piece of technology or magic to understand its function, roll+INT.
+ WIN: You grasp its inner workings completely. You gain two Clues about how it operates and can replicate or improve it.
+ HIT: You learn something useful but incomplete. Gain one Clue, but the knowledge changes you in some fundamental way - the GM tells you what.
+ MISS: Your curiosity triggers a hidden mechanism or curse. Take Harm 1 and the GM reveals an unexpected danger.
+
+6) The Price of Genius (Narrative +CHA)
+When you push the limits of your creativity to solve a seemingly impossible problem, roll+CHA.
+ WIN: You achieve a breakthrough that changes everything. The situation is resolved in your favour, but at a cost to your sanity or humanity - the GM tells you what.
+ HIT: You find a solution, but it's temporary or requires a dangerous compromise. Choose one: it will fail soon; it puts someone else at risk; it opens a door that cannot be closed.
+ MISS: Your genius leads you down a dark path. You create something monstrous or self-destructive that now threatens everyone present.
+

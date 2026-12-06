@@ -1,0 +1,41 @@
+[I] Jungle Goblin | Heart: 1
+Signature: Looks(Ragged) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A Jungle Goblin is a small, ragged creature of the deep green places - part scavenger, part shaman, entirely chaotic. They survive by improvising solutions from junk, communing with weird jungle entities, and pretending to be bigger than they are. Every action is a gamble that could lead to glory or catastrophe, but that's exactly how goblins like it.
+
+1) Vine Swinger (Risk +DEX)
+When you swing through the jungle canopy on vines, creepers, or hastily braided hair rope, roll+DEX.
+ WIN: You soar like a leaf on the wind, landing exactly where you want, unseen and unheard.
+ HIT: You land in a heap but discover something useful: a hidden path, snake's nest full of eggs, or patch of hallucinogenic mushrooms.
+ MISS: You crash into something terrifying - a sleeping troll, wasp nest the size of a hut, or carnivorous plant that takes interest in you.
+
+2) Mushroom Whisperer (Magic +WIS)
+When you commune with the fungal spirits of the jungle, roll+WIS.
+ WIN: The mushrooms speak in riddles and rhymes, revealing secrets of the forest, location of hidden treasures, or weakness of your enemies. You gain a Clue.
+ HIT: The mushrooms are chatty but their advice is questionable - they might tell you to eat a glowing toad or lick a tree. Follow it for a Clue, ignore it at your peril.
+ MISS: The mushrooms are angry and send their spore warriors after you. Harm 1 from toxic spores as they chase you out of the grove.
+
+3) Stab 'n' Scatter (Combat +DEX)
+When you throw a handful of sharpened sticks, rocks, or stolen cutlery at your enemies, roll+DEX.
+ WIN: You hit your target and deal Harm 2.
+ HIT: You hit your target for Harm 1 but your weapon breaks, you accidentally hit an ally, or you reveal your position to everyone in the jungle.
+ MISS: You throw so wildly that you hit a beehive, waking the hive-mind wasps to swarm your position. Harm 1 from stings as they descend.
+
+4) Jungle Camouflage (Stealth +INT)
+When you cover yourself in mud, leaves, and enemy blood to blend into the jungle, roll+INT.
+ WIN: You become one with the foliage, invisible to all but the most keen-eyed observers.
+ HIT: You're mostly hidden but one part sticks out - your bright red hat, glowing eyes, or the fact you're still holding a smoldering torch.
+ MISS: You've accidentally camouflaged yourself as something terrifying - a venomous snake or carnivorous plant - and now the jungle itself is hunting you. Harm 1 from the first strike.
+
+5) Grotty Beast Rider (Social +CHA)
+When you attempt to tame and ride a wild jungle creature, roll+CHA.
+ WIN: The beast accepts you as its master for now and carries you swiftly through the jungle.
+ HIT: The beast lets you ride it but has its own agenda - chasing its favorite food or fleeing from a bigger predator. You arrive where it wants to go.
+ MISS: The beast decides you look delicious and tries to eat you instead. Harm 2 as it snaps at your ankles.
+
+6) Potion of Many Colours (Crafting +WIS)
+When you brew a concoction from jungle plants, animal parts, and your own spit, roll+WIS.
+ WIN: You create a potent potion with a clear effect - healing, poison, or turning your skin temporarily blue. Choose one.
+ HIT: The potion works but with a strange side effect - making you glow in the dark or giving you an uncontrollable urge to sing loudly.
+ MISS: The potion explodes, creating a cloud of colourful smoke that attracts every predator in the area. Harm 1 from the blast as they close in.
+

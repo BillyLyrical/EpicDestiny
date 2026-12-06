@@ -1,0 +1,41 @@
+[I] Grave Robber | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A professional tomb-plunderer who treats death as a business transaction gone slightly wrong. They make their living by stealing from the dead while maintaining gallows humour about the whole enterprise, treating corpses like old friends and curses like minor inconveniences. Their shovel is both tool and sceptre, and they believe every grave holds either treasure or a joke - usually both.
+
+1) Shovel Diplomacy (Social +STR)
+When you attempt to negotiate with a tomb guardian or curse using your trusty shovel as leverage, roll+STR.
+ WIN: The guardian backs down completely; it yields its position and reveals one Clue about the tomb's layout.
+ HIT: Choose 1: the guardian is only temporarily appeased and will return; you damage something valuable in the process; other tomb dwellers take notice of your intrusion.
+ MISS: The guardian becomes enraged, attacks immediately, and calls for reinforcements from deeper in the tomb.
+
+2) Grave Misstep (Risk +DEX)
+When you accidentally trigger a trap or curse while looting a tomb, roll+DEX.
+ WIN: You turn the trap to your advantage; it backfires on nearby enemies dealing them Harm 1 and you gain one Clue about the tomb's mechanisms.
+ HIT: Choose 1: you lose something valuable (loot, tool, or dignity); the trap creates a new complication blocking your path; other tomb dwellers are alerted to your presence.
+ MISS: The trap overwhelms you; take Harm 2 and your allies must rescue you from its effects.
+
+3) Necro-Negotiations (Social +CHA)
+When you attempt to barter or reason with the undead, roll+CHA.
+ WIN: Your charm works; the undead agree to your terms completely and provide one Clue about what they guard.
+ HIT: Choose 1: the undead demand a steep price for cooperation; your allies are horrified by your methods; the undead misinterpret your offer and take dangerous action.
+ MISS: The undead become hostile, attack you immediately, and warn other nearby undead of your presence.
+
+4) Cursed Loot (Magic +WIS)
+When you claim a cursed or haunted item from a tomb, roll+WIS.
+ WIN: You harness the item's power without suffering its curse; it becomes a reliable tool for future use.
+ HIT: Choose 1: the curse affects you in a minor but annoying way; the item attracts unwanted attention from other tomb dwellers; the item's power is unstable and may backfire later.
+ MISS: The curse overwhelms you; take Harm 1 and the item becomes difficult to rid yourself of without help.
+
+5) Grave Humor (Performance +CHA)
+When you use dark humor or sarcasm to defuse a tense situation, roll+CHA.
+ WIN: Your humor works perfectly; tension dissipates completely and everyone present gains confidence for their next action.
+ HIT: Choose 1: someone takes offense and becomes hostile; your joke reveals a hidden truth or secret; the tension returns as soon as laughter fades.
+ MISS: Your humor falls flat; the situation escalates, everyone becomes more agitated, and you look foolish.
+
+6) Tomb Raider's Luck (Exploration +DEX)
+When you rely on sheer luck to escape a dire situation in a tomb, roll+DEX.
+ WIN: Your luck holds; you escape unscathed and gain one valuable item or Clue from the chaos.
+ HIT: Choose 1: you lose something valuable during your escape; your escape creates a new problem for those following you; other tomb dwellers notice your departure.
+ MISS: Your luck runs out; take Harm 2 and find yourself in an even more dire situation than before.
+

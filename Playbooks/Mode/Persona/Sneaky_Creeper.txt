@@ -1,0 +1,40 @@
+[I] Sneaky Creeper | Heart: 1
+Signature: Looks(Unassuming) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Sneaky Creeper lives in the gaps between people's attention, gathering secrets and betraying trust with equal skill. They want to know everything while revealing nothing, to be indispensable yet replaceable at will. Their tragic flaw is a compulsive need to test loyalty - their own and others' - through constant betrayal and redemption cycles that leave everyone exhausted and suspicious.
+
+Cantrips: Pick any lock with a hairpin; forge signatures or documents; alter posture and gait to blend into crowds; make yourself look older or younger by several years; disguise your voice completely; leave no footprints in soft ground.
+
+1) Listen at Keyholes (Stealth +DEX)
+When you eavesdrop on private conversations or search for secrets in someone's belongings, roll+DEX.
+ WIN: You learn the truth and remain undetected. Gain 2 Clues about what you overheard or found.
+ HIT: You learn something useful but leave a trace - a dropped pin, scuff mark, or your scent on their papers. The GM tells you what clue you left behind.
+ MISS: Caught red-handed. Your target knows you're snooping and takes immediate action against you.
+
+2) Wait for the Perfect Moment (Risk +INT)
+When you deliberately delay acting to betray someone at the worst possible time, roll+INT.
+ WIN: Your timing is flawless. Strike now with devastating effect - deal Harm 3 or force your target to make a terrible choice.
+ HIT: Good timing but not perfect. Deal Harm 2 and your former ally realises exactly how you planned this. They remember.
+ MISS: You waited too long. The moment passes, your target escapes or prepares, and now they're watching for your betrayal.
+
+3) Fix Them with Your Gaze (Social +CHA)
+When you stare someone down until they squirm, roll+CHA.
+ WIN: They crack completely. They reveal a secret, back down from their position, or do exactly what you want.
+ HIT: They're unsettled but dig in. They'll avoid eye contact with you forever and warn others about your "creepy stare." Gain 1 Clue about their fears.
+ MISS: Your intense gaze comes across as something else - lust, madness, or a medical condition. They call for help or flee screaming.
+
+4) Become the Furniture (Stealth)
+You can always blend into crowds, offices, or public places by making yourself utterly unremarkable. No roll needed - you simply stand there until someone notices you, which may never happen. While doing this, you can observe and gather information but cannot act without breaking cover.
+
+5) Seed a Rumour (Social +INT)
+When you plant a carefully crafted lie or half-truth for others to spread, roll+INT.
+ WIN: The rumour takes root exactly as intended. Choose: turn two factions against each other, make someone paranoid about a specific threat, or create an opening for your next move.
+ HIT: The rumour spreads but mutates - it becomes bigger, stranger, or more damaging than you planned. Gain 1 Clue about how it's changing.
+ MISS: Someone traces the rumour back to you. They know you started it and they're angry.
+
+6) Try to Be Loyal (Thematic +CON)
+When you genuinely attempt to stick by someone despite your nature, roll+CON.
+ WIN: For once, you don't betray them. You stand firm when it would be easier to switch sides. They notice and trust you - truly trust you.
+ HIT: You hold out but at a cost. Take Harm 1 from the strain of fighting your instincts, or reveal one of their secrets to someone else (your nature wins partially).
+ MISS: Your loyalty breaks exactly as expected. But this time it's worse - you betray them in front of everyone, making it impossible for either of you to pretend otherwise.
+

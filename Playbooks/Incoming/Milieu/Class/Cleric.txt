@@ -1,0 +1,40 @@
+[II] Cleric | Heart: 3
+Caster: Level II: Divine (Restoration, Banishing)
+Signature: Looks(Polished) Background(Clerical) Drive(Devotion) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Medical)
+
+You stand between the mortal world and the divine, channeling power you do not fully understand through rituals older than memory. Your faith is both shield and chain; every miracle demands proof of worthiness, and your deity watches for doubt as keenly as it rewards devotion. You heal wounds, banish unholy things, and speak with authority that makes kings uneasy - yet you remain mortal, fallible, and perpetually in need of grace.
+
+Cantrips: Light a candle without flame; purify water or food; create minor healing salve; sense direction to nearest holy place; mute sounds briefly; warm cold hands or chill hot ones.
+
+1) Prayer for Guidance (Thematic +WIS)
+When you kneel before your deity's symbol and pray for direction or favor, roll+WIS.
+ WIN: You receive a clear answer and tangible sign of favor relevant to your situation.
+ HIT: You receive a cryptic answer or minor favor, but your deity tells you what it would have you do next.
+ MISS: Your prayer brings a misleading omen or sign of disfavor; your deity demands something specific before speaking again.
+
+2) Channel Divine Power (Magic +WIS)
+When you cast a spell granted by your deity, roll+WIS.
+ WIN: The spell works as intended and you retain access to it.
+ HIT: The spell works, but choose one: lose the spell until next communion; draw unwanted attention from nearby creatures; take Harm 1 from channeling strain.
+ MISS: The spell goes wrong in a way reflecting your deity's domain, or your deity intervenes directly in an unexpected manner.
+
+3) Turn the Unholy (Combat +CHA)
+When you brandish your holy symbol and call on divine power to repel undead or evil creatures, roll+CHA.
+ WIN: All such creatures within sight flee from you or are destroyed by radiant light.
+ HIT: One creature of your choice flees; others may resist with a roll or attack someone else instead.
+ MISS: The creatures are unaffected or emboldened; one advances on you with renewed vigor.
+
+4) Healing Touch (Recovery +CON)
+When you lay hands on someone wounded and channel divine healing through your own body, roll+CON. On a 10+, pick two. On a 7-9, pick one. On a miss, your deity picks for you.
+ - Heal them of 1d8 damage
+ - Remove one condition afflicting them
+ - They gain temporary vigor (next attack against them deals Harm 1 less)
+ - It costs you Harm 1 from the effort
+ - They must remain still and vulnerable during healing
+
+5) Preach to the Flock (Social +CHA)
+When you preach to a group of people, roll+CHA. On a 10+, gain hold 3. On a 7-9, gain hold 1. On a miss, the mob turns on you. Spend hold to: bring people forward to you; make them surrender precious things; unite them to fight for you; drive them into frenzy of joy, sorrow, or rage; send them quietly back to their lives.
+
+6) Divine Intervention (Narrative)
+When you are in dire need and have already prayed for guidance this scene, call on your deity for direct intervention. Choose one: immediate but small aid (heal Harm 1 or deal Harm 1 to one enemy); delayed but greater aid (the GM describes what arrives later); costly aid (you gain the boon you need but must fulfill a specific demand from your deity).
+

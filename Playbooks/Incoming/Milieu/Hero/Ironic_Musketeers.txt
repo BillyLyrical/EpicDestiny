@@ -1,0 +1,41 @@
+[I] Ironic Musketeers | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Combat)
+
+The Ironic Musketeer lives by the code "all for one, one for all" but cannot resist proving they are the finest of the bunch. They treat every encounter as a stage for personal glory while genuinely depending on their comrades. Their wit is sharp, their swordplay elegant, and their sense of honour both genuine and absurdly rigid - leading them into duels over slights no one else noticed.
+
+1) All For One (Social +CHA)
+When you pledge loyalty or throw yourself into protecting a friend in danger, roll+CHA.
+ WIN: You shield them completely; they owe you a lasting favour.
+ HIT: You protect them but take Harm 2 yourself, or your intervention draws unwanted attention.
+ MISS: Your loyalty backfires - you wound the friend you meant to save (Harm 1) and expose both of you.
+
+2) One For All (Performance +DEX)
+When you seize a moment to display your individual flair or make a bold statement, roll+DEX.
+ WIN: You command attention with panache; everyone remembers this.
+ HIT: You stand out, but reveal too much about yourself or provoke a rival's jealousy.
+ MISS: Your grand gesture falls flat; you look foolish and lose face before witnesses.
+
+3) En Garde (Combat +STR)
+When you challenge someone to a duel or engage them in formal combat, roll+STR.
+ WIN: You defeat or disarm your opponent cleanly.
+ HIT: You hold your own but take Harm 2, or your weapon is damaged.
+ MISS: You are beaten or humiliated; your opponent presses their advantage.
+
+4) Touche (Social +INT)
+When you use wit or sarcasm to insult, provoke, or unnerve someone, roll+INT.
+ WIN: You wound them with words; they react as you intend.
+ HIT: You annoy or amuse them and draw their attention, but gain no real advantage.
+ MISS: Your barb backfires - they grow confident or furious and lose all respect for you.
+
+5) Riposte (Combat +WIS)
+When you read your opponent's move and counter it with cunning audacity, roll+WIS.
+ WIN: You exploit their opening perfectly, gaining a decisive advantage in the fight.
+ HIT: You counter effectively but expose yourself to a follow-up attack or trade blows.
+ MISS: Your counter fails; you overextend and leave yourself open (Harm 2).
+
+6) Feint (Stealth +DEX)
+When you use deception or creativity to trick or surprise someone, roll+DEX.
+ WIN: You deceive them completely; they act on your false premise.
+ HIT: You fool them, but a flaw in your scheme arouses suspicion or leaves an opening.
+ MISS: Your ruse is seen through; your intentions are revealed and you lose the element of surprise.
+

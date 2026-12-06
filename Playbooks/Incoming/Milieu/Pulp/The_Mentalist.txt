@@ -1,0 +1,41 @@
+[II] The Mentalist | Heart: 2
+Signature: Looks(Polished) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A performer who reads people like open books, the Mentalist sees through every mask and pretence. He claims a "gift" of psychic insight but it is really acute observation, psychology, and nerve. He charms his way into rooms, manipulates suspects into revealing their secrets, and orchestrates elaborate schemes that turn enemies against each other. His greatest weapon is making people believe what he wants them to see - including himself.
+
+1) Cold Read (Social +WIS)
+When you study someone closely and deduce details about their life, roll+WIS.
+ WIN: You learn a genuine secret or vulnerability they hide from everyone. They are stunned by your accuracy.
+ HIT: You uncover something true but minor, or something impressive that is slightly wrong. Their reaction tells you which.
+ MISS: Your read is entirely off and you say it aloud. They feel exposed and insulted, not impressed.
+
+2) The Long Con (Narrative +CHA)
+When you set up an elaborate scheme to manipulate events over time, roll+CHA.
+ WIN: Your con unfolds perfectly. You gain a Clue about your mark's deepest fear or desire that you can exploit later.
+ HIT: The con works but leaves a thread for someone sharp to follow. Name who might notice and how.
+ MISS: Your scheme collapses prematurely. Your mark confronts you with proof they see through it all.
+
+3) Charm Offensive (Performance +CHA)
+When you use wit, charm, or theatrical flair to disarm someone, roll+CHA.
+ WIN: They are completely won over. They agree to your request and feel it was their own idea.
+ HIT: They soften but demand something in return - a favour, information, or personal concession.
+ MISS: Your performance strikes them as insincere or mocking. They withdraw and become guarded around you.
+
+4) Puzzle Solver (Exploration +INT)
+When you connect disparate clues into a coherent picture, roll+INT.
+ WIN: The solution clicks into place. You understand the full pattern and gain a Clue about what happens next.
+ HIT: You solve part of it but realise there is another layer you have not seen yet. Describe what eludes you.
+ MISS: Your theory is wrong in a fundamental way. You have been following false leads deliberately planted for you.
+
+5) Mind Games (Risk +WIS)
+When you psychologically pressure someone by playing on their fears, guilt, or desires, roll+WIS.
+ WIN: They crack under the pressure and reveal what you want to know or do what you need.
+ HIT: You get a reaction but it is not what you expected - anger instead of fear, defiance instead of submission.
+ MISS: Your probe backfires. They turn your words against you, exposing your own insecurity or motive.
+
+6) The Jane Gambit (Combat +DEX)
+When you make a bold, theatrical move that puts you in physical danger to create an opening, roll+DEX.
+ WIN: Your audacity works. You gain the tactical advantage and everyone present is too stunned to react immediately.
+ HIT: You achieve your goal but take Harm 1 from the risk. The moment passes quickly; act now or lose it.
+ MISS: Your gamble fails spectacularly. You are exposed, vulnerable, and everyone sees you have been caught out.
+

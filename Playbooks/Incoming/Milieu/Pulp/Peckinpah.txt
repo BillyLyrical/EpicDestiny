@@ -1,0 +1,42 @@
+[I] Peckinpah | Heart: 3
+Signature: Looks(Ragged) Background(Outlaw) Drive(Duty) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A man caught between loyalty and betrayal, violence and redemption, as the old world dies. You know what must be done even when it costs everything you love. Every choice leaves a scar; every victory tastes like loss. The badge weighs heavy, but someone has to wear it.
+
+1) The Old Ways Die Hard (Thematic +WIS)
+When you refuse to adapt your code or betray your principles despite pressure:
+ WIN: Your resolve holds firm; take a Clue about what truly matters here.
+ HIT: You hold fast, but someone important sees you as obsolete or stubborn.
+ MISS: Your rigid loyalty blinds you to the real threat; you're caught off guard (Harm 1).
+
+2) Blood on the Sand (Combat +STR)
+When you fight with savage desperation, trading blows until one of you breaks:
+ WIN: You overwhelm your foe; they fall or flee.
+ HIT: You win but take Harm 2 yourself in the exchange.
+ MISS: Your violence backfires; an ally is hurt (Harm 1) or you're disarmed and exposed.
+
+3) A Man's Gotta Do (Risk +CHA)
+When you must betray a friend for duty, choose one consequence to accept:
+ - They understand why but never forgive you.
+ - You do it cleanly; they never know it was personal.
+ - You confess afterward, accepting their hatred openly.
+Then roll+CHA. On 10+, your choice plays out as intended. On 7-9, the betrayal is clumsier or more exposed than planned. On 6-, your friend turns on you immediately with full knowledge of what you did.
+
+4) The Last Gunfight (Thematic +DEX)
+When you walk into a confrontation you know you'll lose but face anyway:
+ WIN: You stand tall until the end; take a Clue about what comes after this.
+ HIT: Your defiance holds, but the confrontation leaves you wounded (Harm 2).
+ MISS: Your courage crumbles under pressure; you're humiliated or captured.
+
+5) The Weight of the Badge (Social +INT)
+When you assert authority over those who once called you friend:
+ WIN: They accept your command, grudgingly but completely.
+ HIT: They obey for now, but resentment simmers beneath the surface.
+ MISS: Your authority is challenged openly; someone refuses to back down and others watch.
+
+6) The Ballad of Pat Garrett (Narrative +CON)
+When you pause amid action to reckon with what you've done and its cost:
+ WIN: You find clarity about your path forward; take a Clue.
+ HIT: You understand the toll, but it weighs heavily on you (Harm 1).
+ MISS: Regret overwhelms you; you hesitate at a critical moment, losing your advantage.
+

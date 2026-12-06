@@ -1,0 +1,38 @@
+[I] Old Burnt-Out Cop | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Duty) Weapon(Light) Armour(Light) Mobility(Vehicle) Kit(Subterfuge, Combat)
+
+The Old Burnt-Out Cop has seen too much and cares about too little, yet still shows up to work every day. Years on the force have left them cynical, jaded, and physically worn down, but their experience is unmatched. They navigate bureaucracy with weary expertise, cover for fellow officers out of loyalty rather than idealism, and push through exhaustion when a case demands it. Their body betrays them at inopportune moments, their drink habit has grown worse, and they've long since stopped believing in justice - but they still know how to get results, even if every victory costs something.
+
+1) Seen It All (Exploration +WIS)
+When you rely on your years of experience to assess a situation, roll+WIS.
+ WIN: You immediately understand what's going on and how to handle it. Gain a Clue about the true nature of the threat.
+ HIT: You get a gut feeling that's mostly right, but it comes with a painful memory or doubt. The GM tells you one thing you're wrong about.
+ MISS: Your jaded perspective blinds you. You miss something critical and the situation worsens. Take Harm 1 from stress or shock.
+
+2) Red Tape (Social +INT)
+When you navigate bureaucracy to get what you need, roll+INT.
+ WIN: You cut through the red tape like a pro. Get exactly what you came for, but it leaves a bitter taste in your mouth.
+ HIT: You get what you need, but you have to call in a favour or make a deal you'll regret later. The GM tells you the cost.
+ MISS: The system chews you up and spits you out. You're left empty-handed and someone higher up takes notice of your failure.
+
+3) Blue Line Loyalty (Social +CHA)
+When you cover for a fellow cop or bend the rules to protect the job, choose one:
+- Keep the secret clean, but take Harm 1 from guilt and stress.
+- Let someone suspect; gain a Clue at the cost of future leverage.
+- Frame it as an accident by destroying useful evidence.
+
+4) Calloused Hands (Combat +STR)
+When you use brute force or intimidation to get results, roll+STR.
+ WIN: You get what you want through sheer presence or force. The target yields completely.
+ HIT: It works, but you take a hit - physically, emotionally, or professionally. Take Harm 1 or the GM tells you the professional cost.
+ MISS: Your actions escalate the situation. Things spiral out of control and now everyone's involved.
+
+5) One Last Case (Risk +CON)
+When you're exhausted, injured, or otherwise at your limit but refuse to stop working the case, declare it and continue functioning normally for one scene without rolling. At the end of that scene, take Harm 3 and must rest or face collapse.
+
+6) Seen Too Much (Thematic +WIS)
+When the weight of your experience becomes too much to bear, choose one:
+- Drink to forget; wake with no memory but one dream Clue.
+- Confide in someone, gaining their loyalty but exposing your vulnerability.
+- Bottle it up; take Harm 1 but keep your composure.
+

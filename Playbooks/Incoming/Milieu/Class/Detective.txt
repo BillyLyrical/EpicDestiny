@@ -1,0 +1,34 @@
+[I] Detective | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Justice) Weapon(Light) Armour(None) Kit(Subterfuge)
+
+The private investigator operates in the grey zone between law and custom, solving problems that official channels ignore or manufacture. Armed with nothing but observation, persistence, and a talent for reading people, they navigate a world where truth is buried under layers of convenient fiction. Their methods are unglamorous - tailing suspects, poring over documents, asking uncomfortable questions at inconvenient times - but their results speak for themselves. They see patterns others miss, motives hidden behind respectable facades, and the human weakness that drives every crime from petty theft to grand conspiracy.
+
+1) Elementary (Exploration +INT)
+When you examine clues or evidence to deduce what happened, roll+INT.
+ WIN: Your deduction reveals something important and useful; gain a Clue.
+ HIT: Your logic is sound but incomplete; you learn something true but miss the bigger picture.
+ MISS: You draw a confident but wrong conclusion that misdirects your investigation.
+
+2) Just One More Thing (Social +CHA)
+When you press someone with pointed questions or uncomfortable observations, roll+CHA. On a WIN, choose two; on a HIT, choose one:
+- They reveal what you want to know
+- You learn their true motive or agenda
+- You gain leverage over them for later use
+On a MISS, they lie convincingly and now suspect your intentions.
+
+3) Hard-Boiled (Thematic +WIS)
+When pressure - fear, pain, temptation, or exhaustion - would make you back down, you can choose to dig in deeper. Accept Harm 1 to yourself, or let your momentary lapse cost someone else nearby (they take Harm 1 or lose their position). You keep functioning, but the toll is real and visible.
+
+4) Gumshoe (Risk +WIS)
+When you investigate a place or situation, searching for what's hidden or out of place, roll+WIS. On a WIN, ask three; on a HIT, ask one:
+- What happened here and who was involved?
+- What is hidden or out of place?
+- Who knows or controls something important here?
+On a MISS, you find something interesting but not what you wanted - the GM tells you what it is.
+
+5) Private Eye (Stealth +CHA)
+When you track or follow someone through their own territory, roll+CHA. On a WIN, you shadow them unseen and learn where they're headed. On a HIT, you keep up but they sense something's wrong; they'll take precautions against you. On a MISS, they spot you and turn the tables - now they're watching you instead.
+
+6) Case Closed (Narrative +INT)
+When you lay out your case against the culprit - the evidence, the deductions, the unassailable logic of what happened - roll+INT. On a WIN, your case is airtight; they confess or are convicted beyond doubt. On a HIT, you prove what happened but it's messy and incomplete; you must parley for full satisfaction. On a MISS, your case falls apart under their scrutiny and they walk free, possibly with a smirk.
+

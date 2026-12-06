@@ -1,0 +1,44 @@
+[II] Charlatan | Heart: 2
+Signature: Looks(Imposing) Background(Clerical) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Charlatan is a silver-tongued zealot who builds power through performance, belief, and the exploitation of faith. Like Elmer Gantry, they know their truths are manufactured yet crave genuine connection from those they manipulate. Every success creates new vulnerabilities to exposure, betrayal, or the weight of their own grandiose promises. They thrive on spectacle and audience response, turning crowds into instruments of their ambition while constantly risking the collapse of their carefully maintained facade.
+
+1) Fire and Brimstone (Social +CHA)
+When you address a gathered crowd with passionate preaching, roll+CHA.
+ WIN: The crowd is moved to immediate action; they give what you ask or do as you command.
+ HIT: They are stirred but demand a sign or proof of your authority before committing fully.
+ MISS: Your words fall flat or backfire; the crowd turns skeptical and hostile toward you.
+
+2) Claim Divine Intervention (Magic +INT)
+When you improvise a miracle, omen, or divine sign to bolster your cause, roll+INT.
+ WIN: The sign is undeniable; all present accept it as genuine and your authority grows.
+ HIT: Most believe the sign, but one sharp-eyed observer questions its authenticity.
+ MISS: Your trick is exposed as fraud; your credibility crumbles before the assembled crowd.
+
+3) Read the Congregation (Exploration +WIS)
+When you study a group to find their fears, desires, and vulnerabilities, roll+WIS.
+ WIN: You gain deep insight into what will move them; choose 2 below.
+ HIT: You learn something useful about the group, but your scrutiny makes someone wary of you.
+ MISS: You misread the situation entirely and act on false assumptions that prove costly.
+Choose 2 (on WIN): know their leader's weakness, identify who can be swayed, learn what they fear most, discover hidden rivalries among them, find out what they hide from outsiders.
+
+4) The Altar Call (Performance)
+When you create a moment of mass emotional response through physical performance or spectacle, choose 1:
+- Kneel in prayer; all pause to reflect on their souls.
+- Shout and gesture wildly; every eye turns toward you instantly.
+- Walk among them touching shoulders; those touched speak aloud.
+- Cry out in anguish or ecstasy; tears flow or fervour rises.
+
+5) Seduce with Truths and Lies (Thematic)
+When you manipulate someone's emotions, loyalties, or affections through intimate words, choose 1:
+- Tell them what they want to hear; trust grows but expectations rise.
+- Reveal a half-truth about yourself; intrigue mixes with suspicion.
+- Promise something grand; commitment comes with future demands.
+- Whisper secrets in their ear; bond forms but may spread beyond you.
+
+6) Maintain the Facade (Risk +CHA)
+When challenged on your authority, exposed as a fraud, or forced to defend your claims before others, roll+CHA. If already under scrutiny from a previous failed move, take Harm 1 first.
+ WIN: You deflect the challenge entirely; your critics are silenced or converted.
+ HIT: You weather the challenge but must make a concession that limits your future actions.
+ MISS: Your cover is blown; you lose face and authority before everyone present.
+

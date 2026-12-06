@@ -1,0 +1,48 @@
+[II] Burgler | Heart: 2
+Caster: Level I: Arcane (Spatial)
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A godling of larceny who treats every theft as prayer. You steal not just objects but essence itself - memories, years of life, courage, luck - leaving hollow ache where substance once lived. Your pinkie fits any lock (but aches after); your shadow lifts small coins when stretched under moonlight. The debt accumulates: robbed vaults rebuild around your loot, ghosts remember what you took, and your own darkness develops tastes of its own. You are building toward the Final Heist - stealing something impossible like a god's true name - but each theft makes you less human and more like the empty space you leave behind.
+
+Cantrips
+- Skeleton Key: Your pinkie finger fits any lock, though it aches afterward.
+- Pocket of Holding: Your coat conceals one extra item impossibly well.
+- Moth's Touch: Silks and papers do not rustle when you handle them.
+- Coin's Misdirection: A flipped gold piece briefly transfixes onlookers.
+- Rat's Pact: Rodents bring you shiny trinkets, often cursed.
+- Moonlight Noose: Your shadow can lift small objects when stretched just right.
+
+1) Divine Pickpocket (Stealth +DEX)
+When you lift something unnoticed from someone's person or immediate grasp, roll+DEX.
+ WIN: It is yours without a trace; they never know.
+ HIT: You get it but leave behind a clue - your card, a hair, or their favourite coin vanishes instead.
+ MISS: They catch your hand and now everyone in the room knows you are a thief; Harm 1 from their grip.
+
+2) Shadow's Bargain (Magic +CHA)
+When you steal something intangible from someone - their warmth, a memory, or their nerve - roll+CHA. Choose your theft:
+- Warmth: reduce your Harm by 1d8; they age visibly one year
+- Memory: ask the GM what they cherish most in mind; it becomes yours
+- Nerve: they lose all caution around one danger you name
+On a 7-9, you take it but they feel the absence as a hollow ache. On a 6-, they lose it and gain a fresh dread of you personally.
+
+3) Lockbreaker's Whisper (Crafting +INT)
+When you persuade a lock, safe, or mechanism to open without tools, roll+INT.
+ WIN: It yields silently; no trace of your visit remains.
+ HIT: It opens but not quietly - an alarm sounds, or it unlocks for everyone nearby too.
+ MISS: The mechanism jams shut permanently and now something inside stirs awake; Harm 1 from its surprise.
+
+4) Ghost Step (Exploration +WIS)
+When you need to move through guarded space unseen, you may step sideways into the shadows between moments. Choose one consequence that follows you:
+- Your footsteps echo half a mile away, drawing distant attention
+- You leave behind your shadow, which lingers and watches
+- Time skips forward ten minutes for everyone but you; you age accordingly
+
+5) Fortune's Filch (Narrative +CON)
+When you cheat luck itself to reverse a roll you just witnessed, roll+CON while standing exposed where all can see your trick.
+ WIN: The roll reverses; fate bends to your theft.
+ HIT: It works but the debt comes due - next time you face pressure, your hands shake and your words stumble noticeably.
+ MISS: Luck snaps back violently; Harm 2 and the original bad outcome worsens beyond repair.
+
+6) The Perfect Mark (Social +INT)
+When you have studied a target long enough to know what they value most, you may approach them carrying that thing or its promise. They must acknowledge your gift before you can make your ask. If they do, they owe you one favour of modest scope. If they refuse the gift outright, they reveal their true weakness in their irritation.
+

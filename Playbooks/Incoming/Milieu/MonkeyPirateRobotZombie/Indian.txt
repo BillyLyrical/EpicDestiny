@@ -1,0 +1,41 @@
+[II] Woodland Scout | Heart: 2
+Signature: Looks(Unassuming) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Survival)
+
+A nimble wilderness expert who reads nature like a book, speaks to animals with grumpy familiarity, and turns sticks and vines into clever tools. The Woodland Scout moves through forests as if born there, spotting dangers before they strike and crafting solutions from whatever grows nearby. Their playful approach masks genuine survival wisdom honed by years of living close to the land.
+
+1) Eagle Eye (Exploration +WIS)
+When you scan the wilderness for signs of danger or opportunity, roll+WIS.
+ WIN: You spot exactly what's coming - ambushes, tracks, secret paths, or hidden resources; gain a Clue about the situation.
+ HIT: You notice something important but it notices you too; name one clue and one new threat facing your party.
+ MISS: You misread the signs badly; describe a false trail that leads your party into genuine trouble.
+
+2) Animal Chat (Social +CHA)
+When you attempt to communicate with or influence animals, roll+CHA.
+ WIN: They understand you perfectly and act as requested if it suits their nature; gain useful information from them.
+ HIT: They get the message but demand a favour first; name what they want before helping your party.
+ MISS: Your words come out wrong in animal ears; an animal nearby reacts hostilely to your party, taking Harm 1 from its attack.
+
+3) Trick Arrow (Combat +DEX)
+When you fire a non-lethal trick arrow at a target, roll+DEX.
+ WIN: The arrow hits exactly where intended - tangling foes, triggering mechanisms, or delivering payloads as desired.
+ HIT: It works but the arrow bounces or rolls somewhere awkward; describe the unintended consequence for your enemies.
+ MISS: You miss entirely and the arrow vanishes into the undergrowth; your target gains confidence against you.
+
+4) Nature's Toolbox (Crafting +INT)
+When you craft a tool, trap, or device from natural materials in seconds, roll+INT.
+ WIN: Your creation is clever and perfectly functional for its intended purpose throughout the scene.
+ HIT: It works but looks ridiculous or attracts curious animals; describe the oddity that complicates matters slightly.
+ MISS: The materials snap or fail at the worst moment; you take Harm 1 from flying debris or a collapsing structure.
+
+5) Silent Moccasin Sprint (Stealth +DEX)
+When you move unseen through wilderness terrain, roll+DEX.
+ WIN: You're a ghost - no one hears or sees you until you choose to reveal yourself at the perfect moment.
+ HIT: You're quiet but leave behind a trace; describe what gives your position away eventually to pursuers.
+ MISS: Something loud happens as you move; everyone nearby turns to look at the noise you made, spotting you immediately.
+
+6) Treehopper (Risk +STR)
+When you leap between branches, cliffs, or other elevated surfaces, roll+STR.
+ WIN: You stick the landing with style and maintain momentum for your next action without pause.
+ HIT: You make it but a branch breaks or you knock something loose; describe what falls and who it affects.
+ MISS: You miss your target entirely; take Harm 2 from the fall unless someone catches you or breaks your descent.
+

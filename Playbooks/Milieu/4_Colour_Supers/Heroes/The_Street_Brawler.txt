@@ -1,0 +1,38 @@
+[I] The Street Brawler | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Combat)
+
+A hardened fighter raised in the slums, using raw strength, improvised weapons, and sheer toughness to take down foes. No fancy gadgets - just fists, fury, and the knowledge that pain is only a reminder you're still alive. They speak best with their hands, hit first, and let the streets provide whatever weapon is needed. Every fight leaves its mark, inside and out, but they keep swinging because one day they'll swing and miss for good.
+
+1) Dirty Fighter (COMBAT +STR)
+When you use the environment to gain an advantage in a fight - throwing dirt, smashing bottles, kicking them into walls - roll+STR.
+ WIN: You deal Harm 2 and they're staggered; their next attack misses unless they move first.
+ HIT: Choose one: deal Harm 1, or they drop something useful, or you gain momentary cover.
+ MISS: Your improvised tactic backfires - you take Harm 1 from your own weapon or the environment.
+
+2) Unbreakable (RISK +CON)
+When you take damage and refuse to fall, roll+CON.
+ WIN: The harm is reduced by one step. You keep moving.
+ HIT: You shrug it off for now but mark that you're limping or favouring a wound; next time you take damage this scene, add one to the Harm.
+ MISS: The blow rattles you more than expected - you're dazed until the end of your next turn and drop whatever you were holding.
+
+3) Improvised Weapon Master (CRAFTING +DEX)
+When you grab something nearby to use as a weapon, roll+DEX.
+ WIN: It's deadly in your hands - treat it as a proper close weapon dealing Harm 2 with the forceful quality.
+ HIT: It'll do the job but it's unwieldy - deal Harm 1 and on your next turn you must either keep using it at -1 to your roll or discard it.
+ MISS: It breaks or backfires - you take Harm 1 from the weapon itself and it's ruined.
+
+4) Fearless Rush (RISK +CHA)
+When you charge into danger without a plan, roll+CHA.
+ WIN: You barrel through - gain armour 1 against the immediate threat and reach your target before they can react.
+ HIT: You make it but leave yourself open - take Harm 1 from the environment or opposition as you close.
+ MISS: You crash headfirst into trouble - you overshoot, stumble over debris, or trigger an alarm; take Harm 2 and everyone nearby now knows you're there.
+
+5) Streetwise Reflexes (COMBAT +DEX)
+When you are caught off-guard by an attack, roll+DEX.
+ WIN: You twist out of the way - avoid the worst of it entirely.
+ HIT: You take the hit but turn it into an opportunity - deal Harm 1 back to your attacker as they overextend.
+ MISS: You're wide open - the attack lands with extra effect; add one to the Harm dealt to you.
+
+6) Cornered Animal (THEMATIC)
+When you are below half your Heart and make an attack, you may choose to fight like a cornered animal - deal +1 Harm but take Harm 1 yourself from overextending. The pain of your own wound fuels the next strike; if you're still below half Heart after this attack resolves, you may use this move again on your next attack. Rage blinds better than blood, and fury makes you strong and stupid in equal measure.
+

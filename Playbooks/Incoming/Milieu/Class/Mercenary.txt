@@ -1,0 +1,38 @@
+[II] Mercenary | Heart: 3
+Signature: Looks(Ragged) Background(Military) Drive(Ambition) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+A professional who sells their sword to the highest bidder, viewing every engagement as a transaction and every ally as temporary. They fight with ruthless efficiency but lack genuine loyalty, betraying employers when profit demands it while maintaining a code of honour about payment and contracts. Their greed drives them toward treasure and advantage, yet they possess an instinct for survival that keeps them alive through situations that would kill less experienced fighters.
+
+1) For Hire (Social +CHA)
+When you offer your services to someone for a price, roll+CHA.
+ WIN: You secure the contract with favourable terms; payment is upfront and objectives are clear.
+ HIT: You get the job but choose one: lower your fee, accept vague objectives, or create an obligation to them.
+ MISS: They insult your professionalism, offer half-price, or hire a rival instead.
+
+2) Shoot First (Combat +DEX)
+When you attack someone before they can react, roll+DEX.
+ WIN: Deal Harm 2 and choose one: target is stunned, disarmed, or drops something valuable.
+ HIT: Deal Harm 1 but the target also strikes back for Harm 1.
+ MISS: You miss entirely; the target gains a free attack against you this round.
+
+3) No Loyalty (Thematic +WIS)
+When you betray or abandon someone for your own benefit, roll+WIS.
+ WIN: Your betrayal succeeds cleanly; they are distracted, weakened, or exposed to danger.
+ HIT: You succeed but choose one: suffer Harm 1, cause collateral damage to innocents, or create a lasting enemy.
+ MISS: Your treachery is discovered before it takes effect; you face their wrath directly and immediately.
+
+4) Dirty Fighting (Combat +STR)
+When you fight with underhanded tactics using an improvised tool instead of your proper weapon, your next attack this scene deals Harm 2 if it hits. If it misses, the target mocks your inelegance and gains a Clue about your methods that they may share with others.
+
+5) Greed (Risk +INT)
+When you act on your desire for money or treasure, roll+INT.
+ WIN: You obtain what you seek plus something unexpected of value; no one notices your acquisition.
+ HIT: You get the treasure but choose one: suffer Harm 1, lose something valuable in the process, or attract unwanted attention from a powerful figure.
+ MISS: You gain nothing; instead you lose something of worth to a thief, trap, or rival who now possesses it.
+
+6) Survival Instinct (Exploration +CON)
+When you escape from a dangerous or hopeless situation, roll+CON.
+ WIN: Escape safely and with style; choose one: rescue someone along the way, leave something behind to hinder pursuers, or emerge completely unscathed.
+ HIT: Escape barely; choose one: suffer Harm 1, lose something valuable, or create a complication for those you abandoned.
+ MISS: You fail to escape; capture, injury, or death approaches as your pursuers close in on you.
+

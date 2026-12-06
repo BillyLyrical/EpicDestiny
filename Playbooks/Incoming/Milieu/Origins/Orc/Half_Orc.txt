@@ -1,0 +1,38 @@
+[I] Half-Orc | Heart: 3
+Signature: Looks(Imposing) Background(Outsider) Drive(Protection) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+The Half-Orc stands between two worlds, never fully accepted by either humans or full-blooded orcs. This hybrid warrior carries the strength and ferocity of orcish blood alongside human cunning and adaptability. They prove their worth through action rather than words, enduring hardship that would break lesser folk and fighting with a savage intensity that inspires awe and fear in equal measure. Their loyalty, once earned, is absolute - but betrayal cuts deeper than any blade. The Half-Orc seeks not conquest or glory for its own sake, but the simple dignity of being judged by deeds rather than bloodline.
+
+1) Bridge Two Worlds (Social +CHA)
+When you use your mixed heritage to connect or mediate between groups that distrust each other, roll+CHA.
+ WIN: They reach genuine understanding; both sides trust you more.
+ HIT: Understanding is reached but one side resents the compromise; they eye you warily.
+ MISS: The tension erupts into open conflict worse than before; both blame you.
+
+2) Savage Onslaught (Combat +STR)
+When you abandon caution and fight with raw, unrestrained fury, roll+STR.
+ WIN: Deal Harm 3 to your target; they are shaken or flee.
+ HIT: Deal Harm 2 but take Harm 1 from overextending; or damage something nearby.
+ MISS: You lose control - deal Harm 1 to an ally and your enemy gains advantage.
+
+3) Endure and Advance (Risk +CON)
+When you push through pain, exhaustion, or injury that would stop others, roll+CON.
+ WIN: Ignore all current harm effects; continue as if unharmed this scene.
+ HIT: Continue functioning but take Harm 1 at the end of the scene.
+ MISS: You collapse under accumulated strain (take Harm 2).
+
+4) Blunt Truth (Social +WIS)
+When you cut through pretense or lies with direct, honest words, roll+WIS.
+ WIN: They hear and accept your truth; deception is exposed.
+ HIT: The truth emerges but they are offended; tension rises between them.
+ MISS: Your bluntness reads as insult; you make an enemy or cause a scene.
+
+5) Prove My Worth (Performance +DEX)
+When you demonstrate skill in competition, trial, or public test to earn respect, roll+DEX.
+ WIN: You succeed impressively; gain reputation and a tangible reward or position.
+ HIT: You succeed but at personal cost (take Harm 1 or lose gear); respect is grudging.
+ MISS: You fail publicly; your reputation suffers as someone else takes the spotlight.
+
+6) Loyal to the End (Thematic)
+When you pledge yourself to someone or something, declare what you will do for them and what would betray your trust. While loyal: when they are in danger, you may act first without rolling. If they break your declared condition, you may abandon them instantly - no consequences, but the bond is severed forever.
+

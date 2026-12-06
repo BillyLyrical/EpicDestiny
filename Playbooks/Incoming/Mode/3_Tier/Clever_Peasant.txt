@@ -1,0 +1,41 @@
+[II] Clever Peasant | Heart: 2
+Signature: Looks(Unassuming) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Clever Peasant rises from lowly station through wit rather than force, trading in stories, bargains, and folk wisdom. Where others see only dirt and drudgery, you perceive the hidden patterns of power - how a well-timed jest can topple a lord, how a simple knot can bind a spirit, how enduring pain for another creates debts that outlast death. Your cleverness is both your greatest weapon and your most dangerous vulnerability; every solution breeds new complications, every bargain carries hidden costs, and those you outwit remember long after the laughter fades.
+
+1) The Peasant's Bargain (Social +CHA)
+When you strike a deal with someone above your station, roll+CHA.
+ WIN: They honour the bargain for now. Choose one: they pay fairly but word spreads of your cleverness; or they pay in favours or secrets instead of coin.
+ HIT: They twist the deal to their advantage. Choose one: they demand more before paying (labour, risk, humiliation); or they pay but someone powerful takes offence.
+ MISS: They cheat you outright and you have no recourse but vengeance.
+
+2) A Penny's Worth of Wit (Risk +INT)
+When you use simple everyday items to solve a grand problem, roll+INT.
+ WIN: Your solution works for now. Choose one: the trick only delays danger (it will return worse); or someone important notices and either admires or resents you.
+ HIT: Your trick works but at a cost. Choose one: sacrifice something precious (a tool, hope, friend's trust); or create a new problem (broken bridge, furious noble, cursed trinket).
+ MISS: Your cleverness was your undoing - the problem worsens because of you.
+
+3) The Humble Shield (Recovery +CON)
+When you endure suffering to protect another, roll+CON.
+ WIN: You bear the pain. Choose one: earn an enemy who wanted them harmed; or the saved one owes you but may resent the debt. Take Harm 1.
+ HIT: You suffer dearly. Choose one: lasting wound (physical or social); or the one you saved must make a hard choice to help you in return. Take Harm 2.
+ MISS: Your sacrifice goes unnoticed or is mocked. Take Harm 3 and they forget what you did for them.
+
+4) The Fox's Feint (Stealth +CHA)
+When you distract or mislead a powerful foe, roll+CHA.
+ WIN: They take the bait. Choose one: they will realise soon and be furious; or you must commit to the lie in a way that binds you (false allegiance, vow, disguise).
+ HIT: They suspect something. Choose one: they demand proof of your honesty (dangerous tests await); or they let you go but mark you for later.
+ MISS: They see through you instantly and now have your full attention.
+
+5) The Soil's Secret (Exploration +WIS)
+When you call upon folk wisdom or peasant lore to uncover a hidden truth, roll+WIS.
+ WIN: The land speaks. Choose one: the truth is useful but knowing it is dangerous; or knowledge comes with a duty (to act, warn, keep silent). Gain 1 Clue.
+ HIT: The truth is partial or twisted. Choose one: answer requires risky action to confirm; or an old spirit takes notice of your prying. Gain 1 Clue but they know you asked.
+ MISS: The land keeps its secrets and resents your asking. Lose 1 Clue if you have any; otherwise take Harm 1 from the land's displeasure.
+
+6) The Last Laugh (Social +WIS)
+When you mock or humiliate a foe to undermine their power, roll+WIS.
+ WIN: Their authority wavers. Choose one: their allies begin to doubt them (but now they hate you); or you must keep up the ridicule or lose the advantage.
+ HIT: They retaliate. Choose one: strike back publicly (violence, arrest, slander); or pretend to laugh along but plot something worse.
+ MISS: Your mockery reveals your fear and they crush you for it. Take Harm 2 from their response.
+

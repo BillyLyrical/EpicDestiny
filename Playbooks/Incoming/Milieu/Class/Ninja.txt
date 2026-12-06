@@ -1,0 +1,41 @@
+[I] Ninja | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Duty) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The ninja operates in shadows, accomplishing tasks that must remain unseen. Patient and precise, they blend into crowds, slip past guards, and strike when least expected. Their art is one of invisibility - the perfect mission leaves no trace, no witness, no knowledge that anyone was ever there. Yet this dedication to anonymity carries its own tragedy: the ninja's greatest successes are those no one will ever know about or credit them for.
+
+1) Vanish into Shadows (Stealth +DEX)
+When you slip away from notice or hide in plain sight, roll+DEX.
+ WIN: You disappear completely; no one perceives your presence or departure.
+ HIT: You vanish but leave a trace - perhaps your sleeve caught on something, or you dropped a coin that clatters across the floor. Someone notices and frowns.
+ MISS: Your attempt draws attention in the most unfortunate way - maybe you sneeze, trip over your own feet, or step into a patch of light. Someone spots you and calls out.
+
+2) Infiltrate (Exploration +INT)
+When you sneak past guards or into a secured location, roll+INT.
+ WIN: You enter undetected and can reach any point inside the premises.
+ HIT: You get in but encounter something unexpected - an extra guard patrol, a locked inner door, or someone already waiting within.
+ MISS: You are discovered; the place is now on alert and you must fight your way out or flee.
+
+3) Shadow Strike (Combat +DEX)
+When you attack from concealment or surprise, roll+DEX.
+ WIN: You deal Harm 2 to your target before they can react or call for help. Clean and professional.
+ HIT: You deal Harm 1 but expose yourself - perhaps your blade clinks against their armour, or they twist away just enough to see you. Now they know what you look like.
+ MISS: Your strike misses entirely in a humiliating way - maybe you misjudge the distance, or your target happens to be looking that way at that exact moment. Everyone nearby sees you fail.
+
+4) Smoke and Mirrors (Risk)
+You carry tools of misdirection - smoke bombs, flash powder, noisemakers, decoys, and tripwires. When you deploy one to escape or confuse your enemies:
+- Thick smoke blinds all within sight for the scene but also obscures your own vision.
+- A loud crash draws attention from a specific direction you choose.
+- You leave behind a convincing trail leading away from your actual path.
+
+5) The Code (Thematic +CON)
+When you act according to your honour, loyalty to your master, or the demands of your mission - even at personal cost - roll+CON.
+ WIN: You accomplish your duty with dignity; gain a Clue about your target's vulnerabilities or earn lasting respect from those who witness it.
+ HIT: You fulfil your obligation but at sacrifice - take Harm 1, incur a debt you will have to repay, or make an enemy of someone whose company you once enjoyed.
+ MISS: Your attempt brings shame in the most public way possible; you fail in your duty and must answer to your master while everyone watches.
+
+6) Disguise (Social +CHA)
+When you disguise yourself as someone else or blend into a crowd, roll+CHA.
+ WIN: You fool everyone present; no one recognises you or suspects your true identity. You are now that person.
+ HIT: You convince most people but one individual senses something is wrong - perhaps your accent slips, or you forget a detail about the role. They watch you closely.
+ MISS: Your disguise fails in an embarrassing way - maybe your wig falls off, or you address someone by the wrong name. Someone identifies you as an impostor and raises the alarm.
+

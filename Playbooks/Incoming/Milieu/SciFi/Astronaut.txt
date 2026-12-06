@@ -1,0 +1,41 @@
+[II] Astronaut | Heart: 3
+Signature: Looks(Polished) Background(Military) Drive(Duty) Weapon(Improvised) Armour(Exotic) Mobility(Vehicle) Kit(Technical)
+
+The Astronaut is a test pilot who learned to fly where nothing lives, selected for nerve and training alike. They project calm while their heart hammers against their ribs, knowing the public sees only the suit and not the man or woman inside. Every mission is a performance of competence under mortal danger, and they have learned to make fear look like focus.
+
+1) Right Stuff Composure (Thematic +WIS)
+When you must appear unfazed while everything around you goes wrong, roll+WIS.
+ WIN: You project absolute calm; everyone nearby believes the situation is under control. Gain a Clue about what is truly failing beneath the surface.
+ HIT: Your composure holds but choose one: your hands shake visibly to anyone watching closely, or you miss an important detail in the chaos.
+ MISS: Something breaks through - a slip of tongue, a momentary panic. Someone notices you are not as steady as you seem.
+
+2) Jury-Rig in Vacuum (Crafting +INT)
+When you repair critical ship systems with whatever is at hand under time pressure, roll+INT.
+ WIN: The fix holds. The system works as needed for the mission and you have parts left over.
+ HIT: It works but choose one: it will fail again soon if not properly repaired, or the jury-rig creates a new minor problem elsewhere on the ship.
+ MISS: Your repair makes things worse. The system fails completely and you have used up your spare parts trying.
+
+3) Step Into the Void (Risk +DEX)
+When you venture outside the ship for a dangerous EVA task, roll+DEX.
+ WIN: You complete the task safely and return to the airlock with time to spare.
+ HIT: You finish the job but take Harm 1 from exposure or accident, or your suit is damaged and needs repair before re-entry.
+ MISS: Something goes wrong in the vacuum. Take Harm 2 and you are stranded outside until someone else comes for you.
+
+4) Lead From the Cockpit (Social +CHA)
+When you rally your crew or mission team to push through a critical moment, roll+CHA.
+ WIN: They move as one unit, executing your plan with precision. Choose two: they work faster, make fewer mistakes, or ignore their own discomfort and fear.
+ HIT: They follow you but choose one: someone questions your judgement openly, morale dips after the immediate crisis passes, or one person falls behind.
+ MISS: Your leadership falters publicly. The crew fractures into competing factions of blame and recrimination while the situation worsens.
+
+5) Gut Check (Risk +CON)
+When you make a split-second call on instinct alone while under extreme stress, roll+CON.
+ WIN: Your instincts are right. Act immediately on your decision with full confidence.
+ HIT: Your gut is mostly right but you are missing something important. Make your decision and take Harm 1 from the strain of pushing through uncertainty.
+ MISS: Your instincts betray you in that moment. You make the wrong call and must deal with the consequences as they unfold around you.
+
+6) Overview Effect (Thematic +WIS)
+When you witness something that puts your current troubles in cosmic perspective, roll+WIS.
+ WIN: You gain profound clarity about what truly matters. Choose one: abandon a petty goal, forgive someone who wronged you, or commit to a larger purpose beyond yourself.
+ HIT: The vision comes but it is unsettling - you see both the beauty and fragility of everything. Gain a Clue about a deeper truth, but take Harm 1 from the emotional weight.
+ MISS: The perspective overwhelms you. Everything seems meaningless for a moment. You freeze or withdraw while others carry on without you.
+

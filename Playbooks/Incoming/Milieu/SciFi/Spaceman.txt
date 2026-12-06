@@ -1,0 +1,38 @@
+[II] Spaceman | Heart: 3
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Exotic) Armour(Superior) Mobility(Vehicle) Kit(Technical)
+
+You've seen things no one back on Earth will believe, and you're not above embellishing the details. Your spacesuit is your second skin, your ship an extension of your body, and your reputation - carefully cultivated through tall tales and genuine exploits alike - precedes you across the systems. You live by your wits, your intuition honed by near-death experiences in the void, and your ability to charm anyone into believing whatever story serves the moment. But the past has a way of catching up, even light-years from where it started.
+
+1) Trust Your Suit (Risk +CON)
+When you depend on your spacesuit to keep you alive in hostile conditions... roll+CON.
+ WIN: The suit holds; you're safe, if uncomfortable.
+ HIT: The suit saves you but takes damage - choose one feature that fails temporarily (oxygen, comms, heating).
+ MISS: The suit gives out where it matters most - take Harm 2 and describe the failure (cracked visor, frozen joints).
+
+2) Push the Envelope (Combat +DEX)
+When you execute a daring manoeuvre in your ship or vehicle... roll+DEX.
+ WIN: Flawless execution; you gain a clear tactical advantage and everyone watches in awe.
+ HIT: You pull it off but at a cost - take Harm 1 from G-forces or lose something valuable to the void.
+ MISS: The manoeuvre goes spectacularly wrong - take Harm 2 and the GM describes the disaster (spinning out, engine failure).
+
+3) Read the Stars (Exploration +INT)
+When you assess a situation involving space, physics, or the unknown... roll+INT.
+ WIN: You understand it fully and gain a Clue about how to exploit it.
+ HIT: You learn something useful but also disturbing - the universe is stranger than you thought.
+ MISS: Your understanding is wrong - you act on false information and create a problem for yourself (miscalculated trajectory, misunderstood signal).
+
+4) Spin the Tale (Social +CHA)
+When you dazzle someone with your space stories or credentials... roll+CHA.
+ WIN: They're convinced and do what you want within reason; your reputation grows.
+ HIT: They believe you but want something in return, or notice one detail that's off - they'll remember this.
+ MISS: They see through the tale - you lose face and they react negatively to you (laugh, sneer, call security).
+
+5) Gut Feeling (Risk +WIS)
+When you act on a hunch about danger or opportunity... roll+WIS.
+ WIN: Your intuition is spot-on; you gain a clear advantage that surprises everyone.
+ HIT: You're right but the situation is more complex than expected - choose one complication (hidden enemy, trap, time pressure).
+ MISS: Your gut is wrong - you overlook something critical and it costs you Harm 1 or worse.
+
+6) Past Catches Up (Thematic)
+Your old enemies, debts, and rivals follow you across systems. When pressed in a difficult moment, your reputation can be leveraged against them - but doing so escalates the situation permanently. The GM will introduce complications from your past at fitting moments.
+

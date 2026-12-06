@@ -1,0 +1,41 @@
+[II] Prince Myshkin | Heart: 2
+Signature: Looks(Unassuming) Background(Outsider) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+The returned idiot, plain-faced but with startling eyes that see too much truth. You approach the world with unguarded empathy, speaking honest perceptions that wound and heal in equal measure. Your goodness is not weakness but a burden you choose to carry; each act of compassion risks making things worse, yet you cannot help trying. People project their desires onto you, manipulate your trust, and then are transformed by your presence whether they wish it or not. You suffer fits of silence - epileptic absences where the world drops away and something older stirs within you.
+
+1) Speak Plain Truth (Social +WIS)
+When you approach someone with unguarded empathy and speak your honest perception of them, roll+WIS.
+ WIN: Your sincerity disarms them; they reveal a hidden truth about their pain or act with unexpected kindness toward another.
+ HIT: They hear you but misunderstand; choose one - they feel exposed and defensive, or they exploit your openness to manipulate you.
+ MISS: Your honesty wounds them deeply; they lash out in cruelty and you suffer Harm 1 from the emotional blow.
+
+2) Bear Their Weight (Risk +CON)
+When you take on another's suffering or burden as your own, roll+CON.
+ WIN: You absorb their pain without breaking; they are relieved and you gain a Clue about the source of their trouble.
+ HIT: You carry it but at cost; choose one - suffer Harm 1 from the strain, or become entangled in their problems yourself.
+ MISS: The weight crushes your composure; you suffer Harm 2 and they see your vulnerability, which they may exploit.
+
+3) Make Peace Between Enemies (Social +CHA)
+When you try to mediate a conflict or heal a broken relationship, roll+CHA.
+ WIN: You bring temporary peace; both parties yield something of value and the immediate tension breaks.
+ HIT: Your intervention complicates things; choose one - you unintentionally take sides and alienate someone, or you become entangled in the conflict yourself.
+ MISS: Your actions make things worse; the conflict escalates and both parties turn their frustration on you.
+
+4) See the World As It Is (Thematic)
+When confronted with harsh reality that shatters your idealism, choose one:
+ - Withdraw emotionally, becoming guarded and distant from others.
+ - Lash out in anger, betraying your ideals publicly.
+ - Accept it fully; take Harm 1 but gain a Clue.
+
+5) Retreat Into Yourself (Recovery +CON)
+When you withdraw from the world to protect yourself from further pain, roll+CON.
+ WIN: You find peace and clarity; when you re-emerge, you can reconnect with renewed purpose.
+ HIT: Your retreat comes at cost; choose one - lose touch with someone who cares about you, or grow bitter and resentful.
+ MISS: Consumed by isolation; your retreat becomes permanent until something drastic forces you back out.
+
+6) Leave Something Behind (Narrative +CHA)
+When you depart a situation or person, leaving your mark on them, roll+CHA.
+ WIN: Your goodness inspires lasting change; they carry forward compassion that will grow without you.
+ HIT: Your legacy is complicated; choose one - they remember you but romanticise your pain, or your actions have unintended consequences shaping their future.
+ MISS: They forget you entirely; the world moves on without understanding what you offered them.
+

@@ -1,0 +1,40 @@
+[I] Sideshow Bob | Heart: 2
+Signature: Looks(Eccentric) Background(Underworld) Drive(Revenge) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+An escaped convict of erudite tastes and theatrical ambition, perpetually hatching elaborate schemes to murder that smirking boy in the yellow shirt. Your grand plans are inspired by opera, Shakespeare, and high culture - yet they consistently unravel through your own hubris, an overlooked detail, or some ignominious petty mishap involving rakes. You possess genuine brilliance, but it is forever undermined by your need to gloat, your disdain for lowbrow reality, and the tragicomic gap between your soaring aspirations and Springfield's crude, chaotic truth.
+
+1) Erudite Machinations (Planning +INT)
+When you hatch an elaborate scheme inspired by high culture - opera, literature, politics - roll+INT.
+ WIN: Your plan unfolds with cunning brilliance, catching your foes off guard and granting you a decisive advantage.
+ HIT: Your plot works, but your love of sophistication leaves a clue or gives your adversaries time to react.
+ MISS: Your scheme is foiled by an overlooked detail or your own theatrical ego.
+
+2) Catlike Revenge (Risk +WIS)
+When you pursue vengeance with single-minded focus - especially against that smirking boy in the yellow shirt - roll+WIS.
+ WIN: Your obsession brings you closer to your target, and you gain a temporary upper hand.
+ HIT: You make progress, but your fixation exposes you to danger or distraction.
+ MISS: Your vendetta blinds you to an obvious trap or leads to comic misfortune involving rakes.
+
+3) Highbrow Disdain (Social +CHA)
+When you use your intellect and snobbery to belittle or manipulate those of lesser culture, roll+CHA.
+ WIN: Your wit and vocabulary cow your audience, causing them to hesitate or defer.
+ HIT: You impress some, but others are annoyed or suspicious.
+ MISS: Your arrogance backfires, and you're mocked, ignored, or outmaneuvered by the masses.
+
+4) Theatrical Flair (Performance +CHA)
+When you perform - recite Shakespeare, sing Gilbert & Sullivan, deliver a dramatic monologue - to distract or captivate, roll+CHA.
+ WIN: Your performance holds everyone spellbound, buying you time or opening an escape route.
+ HIT: You hold the spotlight, but someone uses the distraction for their own ends.
+ MISS: Your theatrics become your undoing; you're caught mid-aria or soliloquy.
+
+5) Master of Disguise (Stealth +DEX)
+When you attempt to infiltrate, impersonate, or escape using a disguise, roll+DEX.
+ WIN: Your transformation is flawless - no one suspects a thing.
+ HIT: You pass at a glance, but someone notices a telling detail: your voice, your feet, or your hair.
+ MISS: Your disguise unravels at the worst possible moment, exposing your plot.
+
+6) Tragic Hubris (Thematic)
+When you're moments from success but feel compelled to gloat or deliver a triumphant speech, choose one:
+- Gloat freely: Gain a Clue about your enemy's weakness, but they get one free action against you before you can react.
+- Roll+WIS to savor victory with dignity: WIN (10+) you indulge yourself and still secure the advantage; HIT (7-9) you gloat but give them a narrow opening or escape route; MISS (6-) your monologue is cut short by an ignominious interruption that costs you the moment.
+

@@ -1,0 +1,41 @@
+[II] Architecture Astronaut | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(None) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+The Architecture Astronaut soars into the stratosphere of abstraction, crafting grand visions of systems that exist more in theory than practice. They perceive patterns everywhere and speak with compelling confidence about elegant solutions, yet their designs often lack technical depth or practical grounding. Teams are initially dazzled by their intellectual audacity, only to discover later that the architect has ascended so high they have forgotten how things actually work. The higher they go, the less oxygen remains for substance.
+
+1) The Grand Vision (Social +CHA)
+When you present an abstract, high-level design for a system or project to stakeholders, roll+CHA.
+ WIN: Your vision captivates them completely. They commit resources and defer all practical questions until later. You gain their full backing.
+ HIT: They are inspired but uneasy. Choose 1: they demand a timeline you cannot guarantee; they approve but assign a skeptical overseer; they fund it but expect results impossibly soon.
+ MISS: Your abstraction rings hollow. A stakeholder publicly asks how it actually works, and you have no answer. You lose their confidence and funding is withdrawn or delayed.
+
+2) Patterns in Everything (Exploration +INT)
+When you examine a complex system to identify underlying patterns or abstractions, roll+INT.
+ WIN: You perceive the elegant structure beneath the chaos. The GM tells you one profound insight that simplifies the entire problem.
+ HIT: You see a pattern, but it is incomplete. The GM tells you what aspect you have missed - acting on this alone will cause trouble later.
+ MISS: Your pattern is wrong. You confidently assert an abstraction that does not exist, and someone who understands the system points out your error publicly.
+
+3) Abstract to the Point of Oblivion (Performance +WIS)
+When you explain a concept at such a high level that details become irrelevant, roll+WIS.
+ WIN: Your audience is so dazzled by the intellectual elegance that they accept it without question. You gain their trust and deference.
+ HIT: They are impressed but confused. They will go along with your direction, but one of them will need to consult an expert before committing fully.
+ MISS: Your abstraction is so detached from reality that someone in the audience openly yawns or checks their watch. Your credibility takes a visible hit.
+
+4) The Ivory Tower (Thematic)
+When you dismiss practical concerns as mere "implementation details," you may choose 1:
+- Assert that the team can figure out the execution themselves, gaining time to focus on higher-level thinking but risking resentment from those who must build it.
+- Declare a logistical problem irrelevant because your vision transcends such limitations, which may be true - or catastrophically false.
+- Refuse to engage with criticism of your design's impracticality, maintaining your composure while the tension in the room grows palpable.
+
+5) Theoretical Perfection (Crafting +INT)
+When you insist on a theoretically perfect solution rather than a workable compromise, roll+INT.
+ WIN: Your elegant solution works flawlessly - for now. The GM describes how it solves the immediate problem with beautiful efficiency.
+ HIT: It works, but at a cost. Choose 1: it requires resources that do not exist yet; it is so complex only you can maintain it; it will fail under conditions you have not anticipated.
+ MISS: Your pursuit of perfection creates more problems than it solves. The solution is so impractical that implementing it causes Harm 1 to the project timeline or team morale.
+
+6) Oxygen Deprivation (Risk +CHA)
+When you push an abstraction so far that it borders on meaninglessness, roll+CHA.
+ WIN: Your audacious leap of faith inspires genuine innovation. Someone in your audience has a breakthrough idea sparked by your grand gesture.
+ HIT: Your abstraction is intriguing but useless as stated. However, it prompts someone to ask the right question - the GM gives you one Clue about what actually matters.
+ MISS: You have gone too far up. The room falls silent, then someone says, "But what does that mean?" You are exposed as having lost touch with reality entirely.
+

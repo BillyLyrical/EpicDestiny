@@ -1,0 +1,49 @@
+[II] Basic Fantasy / Beguiler | Heart: 2
+Caster: Level I: Illusion (Charm)
+Signature: Looks(Unassuming) Background(Elite) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge, Influence)
+
+The Beguiler weaves themselves into the fabric of others' lives through enchantment and artifice, infiltrating families, clans, and palaces not by force but by becoming indispensable. They exploit trust, twist perceptions, and manipulate emotions while remaining hidden in plain sight, craving genuine connection yet achieving only hollow dependency. Their power lies in insidious magic and psychological warfare - the slow unraveling of minds and the careful construction of webs from which no one escapes unnoticed.
+
+Cantrips:
+- A whisper that lingers in someone's ear, repeating your words when you are gone
+- Make a small object seem more valuable or desirable to one person
+- Cause a brief moment of forgetfulness in a single target
+- Create an illusion of a familiar face appearing briefly to comfort or alarm
+- Make your voice carry authority beyond its natural weight for a short time
+- Leave a subtle mark that only you can see, for tracking purposes
+
+1) The Honeyed Tongue (Social +CHA)
+When you use charm or flattery to manipulate someone's decision, roll+CHA.
+ WIN: They act exactly as you desire, convinced it is their own idea.
+ HIT: They comply but demand proof of your sincerity first - give them something genuine or lose the advantage.
+ MISS: Your words ring hollow; they see through you and turn on you with contempt.
+
+2) Whispering Shadows (Magic +WIS)
+When you use magic to plant doubt or fear in someone's mind, roll+WIS.
+ WIN: They are consumed by paranoia shaped by your influence, acting as you desire.
+ HIT: They are affected but their will fights back - they resist partially or lash out blindly at a target of your choosing.
+ MISS: The fear rebounds onto you; take Harm 1 and become the target of their terror.
+
+3) Mask of Many Faces (Stealth +DEX)
+When you adopt a false identity or disguise to infiltrate a group or location, roll+DEX.
+ WIN: You blend in seamlessly; no one questions your presence and you gain access as desired.
+ HIT: Your disguise holds but requires effort - avoid close scrutiny or lose something important to maintain the act.
+ MISS: Your facade crumbles under pressure; you are revealed and must flee or face consequences.
+
+4) The Serpent's Embrace (Thematic)
+When you exploit someone's trust to gain access to their secrets or resources, choose one:
+- They confide in you completely and you gain what you seek, but they become suspicious of your motives later
+- You gain a Clue about their deepest secret, but must give them something valuable in return
+
+5) Puppeteer's Strings (Social +INT)
+When you subtly manipulate someone's emotions or desires without being noticed, roll+INT.
+ WIN: They act as you desire, believing it to be their own choice; no trace of your hand remains.
+ HIT: They comply but the manipulation leaves a trace - someone notices your influence or they realise later and seek revenge.
+ MISS: They break free entirely and turn on you with renewed determination to thwart you.
+
+6) Curse of Dependency (Risk +CON)
+When you make someone reliant on your presence or approval, enduring their growing attachment, roll+CON.
+ WIN: They become deeply attached; their actions are shaped by your influence and they protect you instinctively.
+ HIT: They grow dependent but unstable - they become possessive of you or resent their reliance, creating tension.
+ MISS: Their dependency twists into obsession; take Harm 1 as they become a danger to themselves and others around them.
+

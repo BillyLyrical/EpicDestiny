@@ -1,0 +1,35 @@
+[II] Trained by Master | Heart: 3
+Signature: Looks(Polished) Background(Elite) Drive(Devotion) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Combat)
+
+A disciple carrying forward a martial tradition, forever measuring themselves against an absent or departed master. They move with practiced economy, speak in measured tones, and seek worthy opponents to test their growth. Their training is both gift and burden - it gives them skill but also expectations they may never fully meet, and the ghost of their teacher's approval haunts every strike.
+
+1) Master's Technique (COMBAT +DEX)
+When you execute a martial technique your master perfected, roll+DEX.
+ WIN: You strike with flawless precision. Deal Harm 2 and choose one: disarm them, knock them prone, or position yourself advantageously.
+ HIT: Your technique lands but betrays its source. Deal Harm 1; they recognise the style and may counter it later.
+ MISS: You overcommit to the form. Take Harm 1 from their response and your weapon or stance is compromised.
+
+2) Prove Yourself (RISK +STR)
+When you challenge someone stronger, older, or more experienced than you, roll+STR.
+ WIN: You overcome them through sheer will. They must yield something concrete - respect, a position, an item, or information.
+ HIT: You match them but cannot break them. They acknowledge your skill grudgingly and remember who bested their expectations.
+ MISS: You are defeated publicly. Accept one term they impose or retreat in shame; word of your failure spreads.
+
+3) The Way of the Master (THEMATIC +WIS)
+When uncertainty clouds your path, your training provides structure. Ask the GM one question about the situation's underlying pattern; they answer truthfully but cryptically. Alternatively, take Harm 1 to see through a specific deception or illusion affecting you right now.
+
+4) Secrets of the Order (SOCIAL +CHA)
+When you reveal insider knowledge, credentials, or connections from your training, roll+CHA.
+ WIN: Those who understand are impressed and grant you access, trust, or leverage. Gain one Clue about their operations.
+ HIT: Some believe; others grow suspicious. You gain what you seek but mark yourself as a potential threat to certain parties.
+ MISS: Your knowledge is outdated, false, or reveals something damaging about your order. Lose face and any advantage you sought.
+
+5) Break Form (COMBAT)
+When pressed beyond what your trained techniques can achieve, abandon form entirely for raw, personal violence. Deal Harm 2 to one target but take Harm 1 yourself and remain exposed until the end of the scene. You cannot use Master's Technique again this scene.
+
+6) Teach What You Know (NARRATIVE +INT)
+When you instruct others in your techniques or analyse an opponent's style, roll+INT.
+ WIN: Your insight is sharp and useful. Gain two Clues about improving your own skill or exploiting a weakness present.
+ HIT: You learn something valuable but also reveal your own methods. Gain one Clue; the GM notes what you exposed for later use.
+ MISS: Your analysis is wrong or incomplete. You waste time and may adopt a flawed understanding that hinders you.
+

@@ -1,0 +1,38 @@
+[Tier I] Drunken Master | Heart: 2
+Signature: Looks(Eccentric) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Combat)
+
+The Drunken Master fights like a man who has fallen down stairs - all elbows, knees, and desperate flailing. But the fall is calculated; each stumble conceals a strike, each sway misdirects the eye. They drink not to forget but to remember the Tao in motion: water flows downhill, wine flows uphill into the belly of the wise. Their philosophy is simple - if you cannot predict your own next move, neither can your enemy.
+
+1) Staggering Strike (COMBAT +DEX)
+When you use your drunken movements to deliver an unpredictable attack, roll+DEX.
+ WIN: Your strike lands where no one expected it. Deal Harm 2 and choose one: your enemy is stunned for a moment, or you land in a position of advantage.
+ HIT: You hit but overextend. Deal Harm 1 and choose one: your enemy is momentarily dazed, or you gain a better position.
+ MISS: Your strike sails past and you stumble forward, leaving yourself open to a counterattack.
+
+2) Drunken Feint (SOCIAL +CHA)
+When you use drunken antics to confuse or mislead enemies, roll+CHA.
+ WIN: They believe exactly what you want them to see. Choose two: they attack empty air, they turn their backs momentarily, or an ally gains a clear opening.
+ HIT: You fool them but not completely. Choose one: they hesitate before attacking, or they focus on you while ignoring others.
+ MISS: Your antics look genuine rather than calculated - you appear truly drunk and vulnerable to all around you.
+
+3) Bottle to the Head (COMBAT +STR)
+When you improvise a weapon from whatever is nearby, roll+STR.
+ WIN: The improvised weapon strikes true. Deal Harm 2 and choose one: it shatters leaving your enemy bleeding, or you retain your grip for another swing.
+ HIT: You hit but the weapon is unreliable. Deal Harm 1 and choose one: the weapon breaks after this strike, or your grip slips momentarily.
+ MISS: The improvised weapon fails - it breaks on impact or flies from your hand, leaving you empty-handed.
+
+4) Philosophical Quip (NARRATIVE)
+When you deliver a drunken but profound piece of wisdom mid-fight, choose one: your allies act with renewed purpose this round, your enemies pause to consider your words and lose their initiative, or you perceive the flow of battle clearly (gain a Clue about enemy positions or weaknesses).
+
+5) Drunken Dodge (RISK +CON)
+When you use unpredictable movements to avoid harm, roll+CON.
+ WIN: You flow around the attack like water. Avoid all harm and choose one: you land in a better position, or your movement creates an opening for an ally.
+ HIT: You dodge but at a cost. Avoid the harm but choose one: you stumble into something else (Harm 1), or you end up further from your allies.
+ MISS: Your dodge fails - the attack connects and you go flying, landing hard (Harm 2).
+
+6) Master's Gambit (RISK +CHA)
+When you risk everything in a bold audacious move to turn the tide of battle, roll+CHA.
+ WIN: Your gambit succeeds spectacularly. Choose two: an enemy is defeated or driven off, your allies gain a decisive advantage, or the moment becomes legendary among those who witness it.
+ HIT: It works but at great personal cost. Choose one: you achieve your goal but suffer Harm 2, or you succeed but draw the attention of something worse.
+ MISS: Your gambit fails catastrophically - you are exposed, humiliated, and vulnerable to everything around you.
+

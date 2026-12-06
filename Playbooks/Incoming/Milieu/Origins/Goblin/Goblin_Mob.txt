@@ -1,0 +1,43 @@
+[I] Goblin Mob | Heart: 1
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A horde of goblins acting as a single character, surviving through numbers, cunning, and relentless opportunism. Individually fragile and crude, together they form a clever, chaotic force that overwhelms foes with swarming attacks, outsmarts them with traps and tricks, and scavenges value from anything discarded. They move as one mind but think in petty, immediate desires - loot, safety, mischief - creating trouble wherever they gather while maintaining fierce loyalty to the pack.
+
+Cantrips (learn one per level):
+- Spark a small fire with flint and scrap metal
+- Make an object briefly glow or shimmer to distract
+- Cause a sudden loud bang from a hollow container
+- Make your voice echo as if many are speaking
+- Temporarily make something taste foul or bitter
+- Create a brief puff of smoke or dust
+
+1) Swarm Attack (COMBAT +STR)
+When your mob swarms a larger or stronger foe, roll+STR.
+ WIN: You overwhelm them; deal Harm 2 and choose one: immobilise them, take something from them, or avoid their counterattack.
+ HIT: You deal Harm 1 but lose some of your number (GM tells you how many) or damage something important nearby.
+ MISS: They repel or crush part of your mob; they deal Harm 2 to you and gain the advantage.
+
+2) Goblin Trick (RISK +INT)
+When you use a trick, trap, or clever scheme to fool or hurt someone, roll+INT.
+ WIN: It works as intended and you retain the trick for later use.
+ HIT: It works but choose one: lose the trick until found again, draw unwanted attention, or take Harm 1 from your own contraption.
+ MISS: The trick backfires; it harms you or an ally for Harm 2 instead of the target.
+
+3) Pack Chant (SOCIAL +CHA)
+When your mob chants together to boost morale or intimidate enemies, roll+CHA.
+ WIN: You inspire yourselves and frighten foes; they hesitate or yield ground.
+ HIT: You gain courage but choose one: attract unwanted attention, expose yourself to danger, or make an enemy of someone nearby.
+ MISS: Your chanting bores or offends everyone present; they turn against you or mock you openly.
+
+4) Scavenge and Improvise (EXPLORATION +WIS)
+When searching for useful items among scraps and refuse, you always find something of value. Describe what your mob uncovers and how it might be used. The GM may impose one drawback or curse on the item, but you keep it regardless.
+
+5) Sneak as One (STEALTH +DEX)
+When your mob tries to move unseen past someone watching for you, roll+DEX.
+ WIN: You pass without being noticed and gain a tactical advantage.
+ HIT: You remain hidden but choose one: leave a trace behind, lose something important in the process, or end up in a more dangerous spot than before.
+ MISS: They spot your mob; they now know you are there and can prepare for you.
+
+6) Trouble Magnet (THEMATIC)
+When danger or conflict arises simply because your mob is present, you may call on this move once per scene. Choose one: use the commotion to slip away unnoticed, turn the threat's attention onto someone else nearby, or rally your mob into a frenzy that deals Harm 1 to all enemies in range.
+

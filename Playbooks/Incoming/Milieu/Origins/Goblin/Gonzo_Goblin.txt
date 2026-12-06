@@ -1,0 +1,38 @@
+[II] Gonzo Goblin | Heart: 3
+Signature: Looks(Eccentric) Background(Underworld) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Augmented) Kit(Technical)
+
+A goblinoid Hunter S. Thompson who sees the dungeon as a garbage-filled playground where rules are for suckers and reality is whatever you can convince yourself of while intoxicated on questionable substances. This gonzo adventurer declares himself ruler of places he has never visited, builds dangerous contraptions from scrap, hijacks wild creatures as mounts, and swindles gullible NPCs into buying useless junk as if it were treasure. His philosophy: embrace the madness, set something on fire, and laugh maniacally as the kingdom burns - because in the end, having fun matters more than anything else, even survival itself.
+
+1) Fear And Loathing In The Mushroom Forest (RISK +CON)
+When you consume a questionable substance found in the dungeon (rotten mushrooms, glowing moss, or the sweat of a terrified halfling), roll+CON.
+ WIN: Choose three: temporary Heart 2; glimpse of reality's true shape for an hour; immune to fear and reason; your vomit deals Harm 1 to anyone in melee range.
+ HIT: Choose two from above. The substance also makes you paranoid - the GM names one person who seems hostile to you until proven otherwise.
+ MISS: You gain only one benefit, and the substance warps your perception badly. The GM describes a terrifying vision that convinces you of something false but compelling for an hour.
+
+2) The Great Goblin Swindle (SOCIAL +CHA)
+When you attempt to sell a useless or dangerous item as valuable, roll+CHA.
+ WIN: The buyer pays handsomely and believes your story completely. You gain their trust and a Clue about what they value most.
+ HIT: They buy it, but will discover the truth soon. Mark that one NPC now holds a grudge against you and may seek revenge later.
+ MISS: They see through the swindle instantly. The buyer attacks you with Harm 2 and shouts for help - others nearby take notice.
+
+3) Ride The Lightning Bug (EXPLORATION +DEX)
+When you attempt to tame or hijack a wild creature as your mount or tool, roll+DEX.
+ WIN: The creature obeys your commands for an hour and moves with surprising speed and agility under your direction.
+ HIT: It obeys, but is unstable - the GM will call on you to make another DEX check when things get rough, or it may bolt at a critical moment.
+ MISS: The creature turns on you immediately, dealing Harm 2 as it attacks. It now regards you as its primary prey and will pursue you relentlessly.
+
+4) The Goblin King's Gambit (NARRATIVE +CHA)
+When you declare yourself the rightful ruler of a place you have never been, roll+CHA.
+ WIN: The locals are too confused or intimidated to argue. At least half obey your orders as if they were law for an hour.
+ HIT: They demand proof of your claim. You must produce some token, document, or perform some ritual - the GM tells you what will satisfy them temporarily.
+ MISS: Your audacity offends them deeply. They seize you and prepare to execute you publicly unless someone intervenes or you escape quickly.
+
+5) Mad Science On A Budget (CRAFTING +INT)
+When you cobble together a dangerous contraption from scrap and junk, roll+INT.
+ WIN: The device functions exactly as designed for the duration of the scene, however horrifying or unconventional its operation may be.
+ HIT: It works, but is unstable - after one use it will fail catastrophically unless someone repairs or replaces it before then.
+ MISS: The contraption explodes immediately, dealing Harm 2 to everyone within arm's reach, including yourself. The wreckage is useless.
+
+6) The Last Laugh (THEMATIC)
+When you are killed, your body detonates in a shower of glitter, fireworks, and toxic fumes. Everyone within arm's reach suffers Harm 2 and is blinded for the next round. Your consciousness persists as sentient mold growing on the nearest wall - you can still speak and observe, but no one takes your words seriously unless they have reason to suspect otherwise.
+

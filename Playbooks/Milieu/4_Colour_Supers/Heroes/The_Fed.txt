@@ -1,0 +1,35 @@
+[II] The Fed | Heart: 2
+Signature: Looks(Unassuming) Background(Ellite) Drive(Duty) Weapon(Light) Armour(Light) Mobility(Vehicle) Kit(Subterfuge, Technical)
+
+The Fed is the government's hand in the shadows - professional, resourced, and perpetually deniable. You carry federal authority like a loaded weapon, using it to open doors, pressure targets, and justify whatever means are necessary. Your real power lies not in your badge but in what you can requisition, who you know, and how cleanly you can make problems disappear. Every operation leaves a paper trail you must manage; every success creates new enemies who will exploit any slip. You believe in the system even as you constantly operate outside it, sacrificing assets and bending truth to maintain order that exists only on official documents.
+
+1) Official Channels (Social +CHA)
+When you invoke federal authority to pressure someone into compliance, roll+CHA.
+ WIN: They comply completely and back down without further resistance.
+ HIT: They obey but resent it, or report your overreach up the chain of command.
+ MISS: They refuse outright and take legal or political action against you.
+
+2) Black Budget Requisition (Permission)
+You can requisition specialised gear, vehicles, or technical support from agency stock once per session. It arrives within an hour but is logged in official records and traceable to your office. If audited, you must explain its use with a plausible cover story.
+
+3) Deniable Asset (Stealth +DEX)
+When you operate outside the law to achieve a result without direct ties, roll+DEX.
+ WIN: Success with no witnesses or traceable connections back to you.
+ HIT: You succeed but leave a clue that could link you if investigated thoroughly.
+ MISS: Your cover is blown; someone directly identifies you as responsible.
+
+4) Interagency Intel (Exploration +INT)
+When you leverage federal databases, informants, or surveillance networks for information, roll+INT.
+ WIN: You uncover critical intel with the full picture and context.
+ HIT: You get what you need but so does someone else who might act on it first.
+ MISS: The intel is stale, wrong, or a deliberate feed designed to mislead you.
+
+5) Controlled Burn (Thematic)
+When the situation demands sacrifice, declare what operation, asset, or position you are willing to lose. You gain one Clue about the larger threat and your superiors accept the loss as necessary. However, whatever you sacrificed is gone permanently, and those affected will remember who ordered it burned.
+
+6) Silent Warrant (Combat +CON)
+When you bypass due process to make a decisive move against a target, roll+CON.
+ WIN: Clean execution; target neutralised without complication or witness.
+ HIT: You get your man but leave evidence, anger superiors, or catch an innocent in the crossfire.
+ MISS: Target escapes or fights back effectively; you have exposed yourself legally and take Harm 1.
+

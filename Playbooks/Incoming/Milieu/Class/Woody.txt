@@ -1,0 +1,50 @@
+[II] Woody | Heart: 2
+Caster: Level I: Illusion (Sonic)
+Signature: Looks(Ragged) Background(Rural) Drive(Rebellion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+Woodie is a wandering folk singer who carries the stories of ordinary people in his songs and his guitar case. He travels from town to town, singing about land and labour, comfort and rebellion. His music heals wounds and stirs revolutions; his guitar has broken bones as well as strings. Wherever he goes, workers hear their struggles reflected back at them - and bosses hear the warning.
+
+Cantrips:
+- Hum a melody that calms an angry animal or frightened child
+- Project your voice so all in the room hear you clearly
+- Create the illusion of backup singers joining your performance
+- Sing a note sharp enough to crack thin glass or ice
+- Whistle a tune that draws attention from blocks away
+- Play a chord that fills listeners with sudden nostalgia
+
+1) This Land Is Your Land (Social +CHA)
+When you sing a song about your land to people who know it, roll+CHA.
+ WIN: They choose two - stand together against a threat, share food or shelter, reveal a local secret, join your cause, or forget their grievances for now.
+ HIT: They choose one.
+ MISS: They choose one but also argue among themselves about whose fault things are.
+
+2) This Machine Kills Fascists (Combat +STR)
+When you swing your guitar at an oppressor, roll+STR.
+ WIN: Deal Harm 2 and they drop their weapon or back off in fear.
+ HIT: Deal Harm 1 but your guitar takes a dent or crack that affects its sound.
+ MISS: Deal Harm 1 but they grab your guitar and threaten to break it over their knee.
+
+3) Hard Travellin' (Exploration +CON)
+When you travel on foot through unfamiliar territory, roll+CON.
+ WIN: You arrive safely and find a place to rest without trouble.
+ HIT: You arrive but are hungry, thirsty, or tired - pick one.
+ MISS: You arrive injured (Harm 1) and realise you have been walking in circles for hours.
+
+4) Union Maid (Social +WIS)
+When you speak up for workers against their bosses, roll+WIS.
+ WIN: The workers stand firm together and the boss backs down completely.
+ HIT: The workers stand firm but the boss calls in guards or replacement scabs.
+ MISS: The workers hesitate and the boss fires one of them as an example to the rest.
+
+5) Hobo's Lullaby (Recovery +CHA)
+When you sing a song of comfort to weary people, roll+CHA.
+ WIN: They recover from Harm 1 or forget their troubles long enough to sleep peacefully.
+ HIT: They feel better but fall asleep at an inconvenient moment.
+ MISS: The song reminds them of worse times and they grow bitter instead of comforted.
+
+6) Bound for Glory (Performance +INT)
+When you perform a heroic tale in public, roll+INT.
+ WIN: Your audience is moved; gain a Clue about local power structures or earn lasting goodwill from influential listeners.
+ HIT: They are impressed but someone powerful takes offense at your story's message.
+ MISS: You stumble through the tale and lose their respect entirely - they walk out.
+

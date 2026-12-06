@@ -1,0 +1,35 @@
+[II] Mountebank | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The mountebank lives by performance and deception, turning every encounter into a stage for their latest con. They charm marks with silver-tongued wit, vanish through clever escapes, and maintain a web of underworld contacts who owe them favours or fear their reputation. Their grand schemes often backfire in tragicomic ways - leaving clues to their identity, betraying allies, or boring their audience into throwing rotten vegetables. Yet when all seems lost, the mountebank reveals one final trump card: a master plan so elaborate it turns defeat into ambiguous victory at personal cost.
+
+1) The Con (Social +CHA)
+When you try to swindle someone out of their money or valuables, roll+CHA.
+ WIN: You get what you want and get away clean.
+ HIT: You get it but choose one: betray someone you care about; leave a clue leading to your identity; make a powerful enemy who wants revenge; lose something valuable to you.
+ MISS: You get nothing and they know you are cheating them now - they react badly.
+
+2) The Show (Performance +CHA)
+When you perform a show or spectacle to entertain or distract a crowd, roll+CHA.
+ WIN: You captivate them and choose one: they forget what they saw; their cheers mask other sounds; they part with coins willingly; they believe whatever you tell them while watching.
+ HIT: You entertain them but choose one complication from above.
+ MISS: You bore or offend them - rotten vegetables fly and you are barred from performing here for a week.
+
+3) The Escape (Risk +DEX)
+When you try to get out of a tight spot, roll+DEX.
+ WIN: You get away safely and choose one: leave no one behind; attract no unwanted attention; lose or damage nothing; owe no one a favour.
+ HIT: You get away but choose one complication from above.
+ MISS: You do not get away - your pursuers close in and you take Harm 1 from the struggle.
+
+4) The Disguise (Stealth)
+When you use costumes and makeup to disguise yourself, you can convincingly imitate another person or conceal your own identity. Someone who knows the target well may notice something is wrong with your behaviour or mannerisms. Your disguise holds as long as you maintain the character's posture and speech patterns.
+
+5) The Contact (Social +INT)
+When you contact someone from your underworld network for information, favours, or resources, roll+INT.
+ WIN: They have what you need and will help for a reasonable price.
+ HIT: They have it but want something big in return - name the favour now.
+ MISS: They do not have what you need, or worse, they sell you out to your enemies.
+
+6) One Last Job (Narrative)
+When you are trapped in a desperate situation with no way out, once and only once in your career, reveal how this was all according to your unforeseen master plan. The tables turn - your comrades achieve victory through your hidden arrangements. But your fate is left ambiguous: you were last seen wrestling the villain off a ledge, or accidentally shot by your own allies at the last second. You will return, but not today.
+

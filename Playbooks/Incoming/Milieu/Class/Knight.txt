@@ -1,0 +1,35 @@
+[II] Knight | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Ridden) Kit(Combat)
+
+A knight lives by a code they cannot always keep, wearing honour like polished armour that cracks under real pressure. They issue challenges, swear oaths on their true name, and defend those who cannot defend themselves - all while balancing debts, obligations, and the petty jealousies of court life. Their grand ideals constantly collide with inconvenient reality: the oath broken by hunger, the duel lost to a trick, the noble birth revealed as forgery. Yet when everything fails, they still ride forward, lance lowered.
+
+1) Knight's Honor (Thematic +WIS)
+When you act according to your code of honor or swear an oath on your true name, roll+WIS.
+ WIN: You uphold it fully. Gain a Clue about someone present and earn lasting respect from those who share your values.
+ HIT: You uphold it but face a consequence: a debt is called in, a rival takes note, or temptation arises to break another rule of your code.
+ MISS: You act dishonorably or hypocritically. Your reputation suffers; someone exposes you or turns against you publicly.
+
+2) Knight's Challenge (Social +CHA)
+When you formally challenge someone to a duel, contest, or trial of skill, roll+CHA.
+ WIN: They accept on your terms and yield to the outcome without complaint.
+ HIT: They accept but set harsh conditions, choose dangerous weapons, or ensure witnesses who will judge you severely.
+ MISS: They refuse mockingly, or a greater rival steps forward to challenge you instead.
+
+3) Shield Wall (Combat +CON)
+When you defend someone or something from harm with your shield and body, roll+CON.
+ WIN: You hold the line completely. Your ward takes no Harm; you may counterattack for Harm 2.
+ HIT: You protect them but take Harm 1 yourself, expose your position to others, or damage your shield beyond repair.
+ MISS: You fail to protect your ward. They take Harm 2 and you take Harm 1 from the strain.
+
+4) Splintering Lance (Combat +STR)
+When you charge into battle on horseback with lance lowered, declaring you will break through at any cost, roll+STR.
+ WIN: You deal Harm 3 to your target and pin them or knock them from their feet.
+ HIT: You deal Harm 2 but your lance splinters, your mount is endangered, or you overshoot into danger yourself.
+ MISS: You are unhorsed or thrown off course. Take Harm 2 and lose your advantage in the fight.
+
+5) Noble Blood (Social)
+When you leverage your noble status or lineage to gain access or command obedience from those of lower rank, you succeed but must choose one consequence: you owe a favor to someone of higher standing, you attract unwanted attention from rivals, or you make an enemy among those you slighted.
+
+6) Aura of Courage (Thematic)
+Allies who can see and hear you may use your Will save against fear instead of their own. This has no effect if you are currently afraid. When you face something that frightens you, describe it honestly to the table.
+

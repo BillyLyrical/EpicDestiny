@@ -1,0 +1,35 @@
+[II] Guile Hero | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Guile Hero wins by making others do the work for them. They never meet force with force; instead they arrange situations where enemies defeat themselves, allies stumble into advantage, and every confrontation becomes a game of wits they've already begun winning before it starts. Their schemes are elaborate tapestries of misdirection, each thread carefully placed days or weeks ahead. But wit is fragile - one overlooked detail, one person thinking independently, and the whole construction collapses into farce.
+
+1) Silver Tongue (Social +CHA)
+When you fast-talk, persuade, or deceive someone with charm rather than facts, roll+CHA.
+ WIN: They believe you completely and act accordingly for at least an hour.
+ HIT: Choose one: they believe you but want something in return; they're convinced but will test you later; they go along while watching your every move.
+ MISS: They see through it and turn your words against you, using them to justify a harsher stance or expose you to others nearby.
+
+2) The Trojan Gambit (Risk +INT)
+When you set up an elaborate trap, ambush, or ruse requiring preparation, roll+INT.
+ WIN: Your scheme unfolds perfectly; describe how your opponent walks into it and gains the upper hand.
+ HIT: Choose one: your opponent adapts to part of the plan but not all; the scheme works but costs you something valuable you didn't expect to lose; a third party witnesses and now knows your methods.
+ MISS: Your plan backfires spectacularly, leaving you exposed while your opponent gains both advantage and contempt for your efforts.
+
+3) Read the Room (Exploration +WIS)
+When you take a moment to observe social dynamics before acting, gain one Clue about who holds real power, whose words are hollow, or what unspoken rule governs the situation. You may spend this Clue later in the scene to act with perfect timing or address someone exactly as they wish to be addressed.
+
+4) Escape Artist (Stealth +DEX)
+When you slip out of a tight spot using wit rather than speed or strength, roll+DEX.
+ WIN: You vanish cleanly, leaving pursuers baffled and arguing among themselves about what happened.
+ HIT: Choose one: you escape but leave behind something important; your exit draws unwanted attention from someone powerful nearby; you must take a humiliating shortcut that costs you dignity if not safety.
+ MISS: Your escape attempt fails and makes things worse - you're now trapped in a more confined or exposed position than before, with fewer options remaining.
+
+5) The Long Con (Narrative +CHA)
+When you commit to a long-term scheme spanning multiple sessions, choose your payoff and declare what you'll sacrifice if it unravels. When the scheme reaches its climax, gain one Clue about how to secure maximum benefit from your investment. If discovered prematurely, suffer your declared sacrifice immediately.
+
+6) Achilles' Heel (Combat +INT)
+When you study an opponent to find their critical weakness before engaging them, roll+INT.
+ WIN: You discover a fatal flaw; describe exploiting it and deal Harm 3 directly.
+ HIT: Choose one: you find a weakness but exploiting it costs you Harm 1; you learn their fear rather than physical vulnerability, gaining leverage for later; they sense your scrutiny and become more cautious, negating future attempts against them.
+ MISS: You misjudge entirely - the "weakness" is bait, and acting on it leaves you open to a devastating counterattack dealing Harm 2.
+

@@ -1,0 +1,43 @@
+[I] Barney | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A lovable, down-and-out barfly perpetually dancing with self-destruction and fleeting redemption. You drink to forget, to remember, to face the world - or to escape it entirely. Your wisdom comes soaked in cheap liquor, your courage purchased by the glass. Each morning brings a new hangover and an old truth: you will drink again because it is the only way you know how to be alive.
+
+1) Liquid Courage (Risk +CON)
+When you drink to face something that frightens or daunts you, roll+CON.
+ WIN: You act with bold confidence; the fear does not stop you and you gain a Clue about handling it.
+ HIT: You act boldly but your nerves show as reckless swagger; pick one: Harm 1 from overreaching, or someone notices your true fear.
+ MISS: The drink makes you bolder than wise; you do something humiliating that gives your opponent the upper hand and Harm 1.
+
+2) Bottom of the Glass (Thematic +CHA)
+When you hit rock bottom and stare into the abyss, roll+CHA. On a WIN pick two, on a HIT pick one:
+- A stranger offers genuine help with no strings attached
+- You remember something important that changes your situation
+- Someone takes pity and gives you what you need right now
+- The despair passes and you find yourself able to try again
+- You spot an opportunity hiding in the wreckage
+
+3) Barstool Philosophy (Social +WIS)
+When you impart drunken wisdom to a fellow patron, roll+WIS.
+ WIN: Your ramblings strike home; they gain real insight and owe you their gratitude.
+ HIT: Your advice is half-baked but useful; however, it comes with an unintended consequence of your making.
+ MISS: Your words are incoherent or cruel; you alienate them and they remember the insult.
+
+4) Drunken Master (Combat +CON)
+When you attempt a feat of skill or strength while heavily intoxicated, roll+CON.
+ WIN: Your drunkenness enhances your abilities; you succeed spectacularly without mishap.
+ HIT: You succeed but your actions are messy and destructive to surroundings or bystanders.
+ MISS: You fail catastrophically, taking Harm 2 from your own clumsiness and giving everyone a story to tell.
+
+5) The Relapse (Narrative)
+When you fall off the wagon after a period of sobriety, choose one:
+- Indulge without losing control; gain temporary confidence but owe someone a favour
+- Spiral into a bender; lose track of time and responsibilities but discover something hidden
+- Relapse publicly; embarrass yourself before those who believed in you but gain their pity
+
+6) Morning After (Recovery +INT)
+When you wake up after a night of debauchery, roll+INT.
+ WIN: You piece together enough to avoid immediate consequences and salvage something useful from the wreckage.
+ HIT: You remember fragments; there is a complication waiting for you but you know how to deal with it.
+ MISS: You have no memory of the night; someone else must tell you what happened, and they will not be kind about it.
+

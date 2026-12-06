@@ -1,0 +1,38 @@
+[I] Paranormal Investigator | Heart: 2
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Kit(Technical, Esoteric)
+
+The Paranormal Investigator dives headfirst into the unknown armed with unreliable gadgets, half-baked theories, and a knack for stumbling into the supernatural at exactly the wrong moment. They want to prove what others dismiss as crackpot fantasy, yet their methods are anything but scientific - an EMF detector that picks up static, a spirit box tuned to talk radio, and contacts who may be more dangerous than whatever they're investigating. Their grand ambitions constantly collide with petty reality: the flashlight flickers despite fresh batteries, theories sound brilliant until tested, and luck arrives wrapped in bewildering coincidence rather than clean salvation.
+
+1) It's Probably Haunted (Exploration +INT)
+When you use your EMF detector or spirit box to scan for supernatural activity, roll+INT.
+ WIN: Clear reading - the GM tells you what entity is present and its intentions.
+ HIT: Misleading reading - you get a Clue but it points in the wrong direction initially.
+ MISS: Your gadget goes haywire, attracting something malevolent that notices you.
+
+2) Half-Baked Theory (Thematic +WIS)
+When you propose a wild theory about the phenomenon you're investigating, roll+WIS.
+ WIN: Surprisingly accurate - the GM reveals a key weakness of the entity.
+ HIT: Partially correct - you gain a Clue but your confidence blinds you to one detail.
+ MISS: Completely wrong; acting on it puts an ally in immediate danger (Harm 1).
+
+3) Jury-Rigged Solution (Crafting +DEX)
+When you use a homemade device to confront the supernatural, roll+DEX.
+ WIN: Your gadget works perfectly and does exactly what you intended.
+ HIT: It works but has unintended side effects - choose: it breaks after this use or attracts attention.
+ MISS: Backfires spectacularly, causing Harm 1 to you or an ally and destroying the device.
+
+4) Fringe Contact (Social +CHA)
+When you call on a contact from the paranormal underworld for help, roll+CHA.
+ WIN: They show up with exactly what you need - information, tool, or favour.
+ HIT: They help but demand something in return that complicates your situation.
+ MISS: Your contact is unavailable or worse - they're behind the trouble you face.
+
+5) Strange Luck (Narrative)
+When you're about to fail or die with no good options left, invoke your bizarre luck. Trade a Clue or piece of gear for a miraculous escape described by the GM. The fortune always comes wrapped in something odd - reversed gravity for three seconds, every clock stopping at once, or a talking pigeon giving directions.
+
+6) Obscure Lore (Exploration +WIS)
+When you draw on forbidden texts to identify a supernatural entity, roll+WIS.
+ WIN: You recognize it and know its strengths, weaknesses, and how to banish it.
+ HIT: You recognize it but your knowledge is incomplete - gain a Clue with a warning from the GM.
+ MISS: You misidentify it entirely; you act on false assumptions that escalate the threat.
+

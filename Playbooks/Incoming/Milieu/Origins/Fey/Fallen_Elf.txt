@@ -1,0 +1,47 @@
+[II] Fallen Elf | Heart: 2
+Caster: Level II: Domain (Eldritch)
+Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Fallen Elf is a creature of shadow and sorrow, a pale raven-haired being suffused with death's essence. Terrible and beautiful in equal measure, they cavort in moonlight driven by resentment for their cursed existence. Dark kings and queens in empty courts, they command through presence rather than words, yet fear the humble touch of cold iron which strips them bare. To encounter a Fallen Elf is to face gothic horror itself - tragic, malevolent, and utterly unforgettable.
+
+Cantrips:
+- Flicker into shadow for a moment of concealment
+- Make your eyes glow faintly to unsettle or signal
+- Cause a small object to rust or decay slightly
+- Whisper words that echo unnaturally in silence
+- Create a brief chill that makes skin crawl
+- Leave behind a single black feather where you stand
+
+1) Touch of the Void (Magic +WIS)
+When you channel shadow to harm or hinder an enemy, roll+WIS.
+ WIN: Deal Harm 3 and they are paralyzed with dread until they act.
+ HIT: Deal Harm 2 but the shadow lingers on you; take Harm 1.
+ MISS: The void recoils; deal no harm and your enemy gains a Clue about your nature.
+
+2) Moonlit Madness (Performance +CHA)
+When you cavort and spasm in moonlight before others, roll+CHA. On success choose two: enemies flee in panic, allies gain courage to act boldly, you learn a hidden truth or weakness, your presence becomes unforgettable.
+ WIN: Choose two effects from the list above.
+ HIT: Choose one effect but reveal a glimpse of your true unhinged nature.
+ MISS: Your madness consumes you; you lose control and lunge at the nearest figure, friend or foe.
+
+3) Crow-Beaked Shadow (Stealth)
+You can always blend into darkness to hide or ambush. In shadow, you are invisible until you choose to reveal yourself or act against someone who can see. Bright light or cold iron nearby negates this.
+
+4) Iron's Bane (Risk +CON)
+When you must act while cold iron touches you or hangs near within arm's reach, roll+CON.
+ WIN: You resist its effects but are weakened; take Harm 1 and cannot use your magic until the iron is removed.
+ HIT: The iron's touch cripples your magic entirely for the scene and you take Harm 2.
+ MISS: You are helpless against the iron; it seizes control of your limbs and you must act against your will, harming an ally or revealing yourself to enemies.
+
+5) Shining Eyes (Exploration +INT)
+When you fix your shining eyes on someone or something to discern its true nature, roll+INT.
+ WIN: You see through all deception and illusion present; gain a Clue about the true nature of what you observe.
+ HIT: You see the truth but it is fragmented or unsettling; gain half a Clue (the GM tells you one aspect).
+ MISS: Your gaze falters and you are blinded by false visions for the rest of the scene.
+
+6) Dark Court's Majesty (Social +CHA)
+When you assert your authority as dark sovereign over those who recognize your legend, roll+CHA only if they openly defy or mock you.
+ WIN: They kneel and grant you what you demand.
+ HIT: They comply but mark you for betrayal; one among them will strike when your back is turned.
+ MISS: Their defiance is justified - you have overreached and must surrender an item of personal value or reveal a secret shame to restore order.
+

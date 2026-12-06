@@ -1,0 +1,38 @@
+[II] Bandit | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+The bandit lives by stolen coin and broken promises, operating in the grey space between outlaw and entrepreneur. They maintain a network of contacts, lead a ragged gang of fellow miscreants, and follow a personal code of honour they are always tempted to violate for quick profit. Every deal carries the risk of betrayal - given or received - and every escape is temporary until the next job presents itself. The bandit's tragedy lies in their inability to trust anyone while depending on everyone; their comedy in pretending this precarious existence constitutes a life of dignity and purpose.
+
+1) Underworld Contacts (Social +CHA)
+When you reach out to your network of thieves, fences, and informants for information, favours, or supplies, roll+CHA.
+ WIN: They provide what you need promptly at fair terms.
+ HIT: They have it but demand something substantial - a favour owed, a cut of future profits, or sensitive details about your operations.
+ MISS: Your contact has been compromised or killed; they refuse to deal until you resolve their problem first.
+
+2) Pack Alpha (Narrative +WIS)
+When you assert authority over your gang of bandits during a raid, dispute, or planning session, roll+WIS.
+ WIN: They follow your lead without question and execute your plan effectively.
+ HIT: They comply but grumble; one ambitious thug threatens to challenge your leadership unless rewarded handsomely soon.
+ MISS: A faction openly defects or stages a coup attempt during the operation, splitting your forces at the worst moment.
+
+3) Double Cross (Risk +CHA)
+When you betray someone who has placed their trust in you for personal gain, roll+CHA.
+ WIN: You secure the advantage and leave no trace connecting you to the betrayal.
+ HIT: You get what you wanted but they deduce your involvement; they vow revenge immediately.
+ MISS: Your scheme unravels - they anticipated it, turn it back on you, or expose you publicly before escape.
+
+4) Dirty Fighting (Combat +DEX)
+When you attack with ambush tactics, traps, cheap shots, or environmental advantages, roll+DEX.
+ WIN: You deal Harm 2 and choose one: disarm them, knock them prone, blind them momentarily, or create an opening for an ally.
+ HIT: You deal Harm 1 but they land a retaliatory strike dealing Harm 1 to you before recovering.
+ MISS: Your trick backfires - you expose yourself and they gain the tactical advantage, dealing Harm 2 to you.
+
+5) Live by the Code (Thematic)
+You adhere to a personal bandit code of honour. When you sacrifice immediate profit to uphold it, gain a Clue about someone's hidden agenda or vulnerability. When you break your code for greed, take Harm 1 and whoever you wronged learns your real name - they can expose you to any authority or rival who matters.
+
+6) Vanish into Shadows (Stealth +DEX)
+When you slip away from pursuers through crowded streets, dark alleys, or familiar terrain, roll+DEX.
+ WIN: You disappear completely and can reappear anywhere in the district unobserved.
+ HIT: You escape but must abandon something valuable - gear, loot, or a wounded companion left behind.
+ MISS: They corner you; your pursuer deals Harm 2 and now knows exactly where to find you next time.
+

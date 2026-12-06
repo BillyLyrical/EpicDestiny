@@ -1,0 +1,48 @@
+[II] Ars Ancestra | Heart: 2
+Caster: Level II (Domain: Divine (Restoration, Blessing))
+Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The bone-keeper tends the hearth where ancestors sleep in their jars and skulls. You consult severed heads for advice on love and war, kindle flames that ward against ill spirits while exposing your lies to judgement at dawn, and channel the voices of long-dead warriors through your own throat. The dead are not servants but elders - wise, jealous, protective, demanding constant tribute in blood, secrets, and vows kept. Every consultation costs something; every blessing carries obligation. You live between two worlds owing debts to both, trailing ghosts that remember your name, your promises, and your failures with equal clarity.
+
+Cantrips:
+- Preserve a small token against decay for one day
+- Make a candle flame burn blue and cold
+- Speak briefly in an old relative's voice
+- Cause bones to rattle as if someone approaches
+- Make food taste of ash or honey at will
+- Write a message visible only when held to fire
+
+1) Ask the Skull (Thematic +WIS)
+When you consult a preserved ancestor's head or relic for advice on love, danger, or duty, roll+WIS.
+ WIN: The ancestor speaks clearly - warning, blessing, or riddle with true answer.
+ HIT: They answer but demand token of respect: drop of blood, secret, or vow to uphold their name.
+ MISS: The skull answers in a voice not your ancestor's; it knows something about you that even the dead should not know.
+
+2) Light the Ancestral Flame (Magic)
+When you kindle a hearth-fire or candle in honor of your dead, they ward your home against ill spirits and intent for the night. But the ancestors watch closely - any lie, betrayal, or cowardice committed within the flame's light will be remembered and judged at dawn.
+
+3) Speak Through Severed Tongue (Social +CHA)
+When you channel an ancestor's voice through your mouth to deliver prophecy, judgment, or command, roll+CHA. On a WIN choose two; on a HIT choose one:
+- Kings listen and oaths are sworn
+- Hidden truths are revealed to all present
+- Your words carry weight that endures beyond the moment
+- The ancestor speaks their own urgent message through you
+
+4) Summon the War-Dead (Combat +CHA)
+When you call your lineage's fallen warriors to stand beside you in battle, roll+CHA.
+ WIN: Their spirits rally - courage, skill, or tactical insight flows to you and your allies.
+ HIT: They come but draw death's attention; after the fight you must bury a piece of yourself (memory, scar, year of life) to send them home.
+ MISS: The war-dead arrive confused and angry at being woken; they turn on whoever seems weakest.
+
+5) Mend a Broken Line (Narrative +INT)
+When you perform ritual to heal rift between living kin, invoking ancestors as witness, roll+INT.
+ WIN: Family reconciles, if only for a moment of genuine peace.
+ HIT: Peace is made but ancestors now hold you responsible for keeping it; fail and their blessing turns to curse.
+ MISS: The ritual exposes the deepest shame each party hides from themselves; the rift widens into open contempt.
+
+6) Walk the Ancestral Road (Exploration +CON)
+When you journey into the realm of honored dead, roll+CON.
+ WIN: You find the ancestor you seek and return with their wisdom or blessing intact.
+ HIT: You reach them but the road changes you - old scar, archaic mannerism, or forgotten name on your lips returns with you.
+ MISS: An ancestor mistakes you for a long-lost relative and claims you as kin; you must live up to their expectations or be cast out into the forgetting.
+

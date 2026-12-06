@@ -1,0 +1,35 @@
+[I] The Corporation | Heart: 2
+Signature: Looks(Polished) Background(Trade) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Vehicle) Kit(Influence)
+
+The Corporation is a low-level supervillain operating through shell companies and corporate front organisations, using the tools of white-collar crime to achieve petty goals with grand delusions of importance. They are not a mastermind but a thug in a suit who believes they run the world while actually managing a small office building and a handful of underlings. Their evil is mundane - lawsuits, bribes, PR spin - yet they dress it up as cosmic villainy, attending board meetings like war councils and treating quarterly earnings reports as omens of doom.
+
+1) The Memo (Thematic)
+You may issue a company memo that binds everyone in your organisation to follow a specific directive. The fiction must support this as plausible corporate communication.
+
+2) The Firing Squad (Risk +DEX)
+When you send your underlings to deal with someone, roll+DEX.
+ WIN: They eliminate the threat without drawing attention.
+ HIT: They get the job done but leave evidence or witnesses.
+ MISS: They fail and bring the problem back to your doorstep.
+
+3) The Pension Fund (Social +CHA)
+When you try to buy someone's silence or cooperation, roll+CHA.
+ WIN: They take the money and do as you ask.
+ HIT: They accept but extract concessions first.
+ MISS: They refuse the bribe and report it publicly.
+
+4) The Shareholder Meeting (Performance +INT)
+When you need to mobilise your organisation for a major effort, roll+INT.
+ WIN: Everyone pitches in enthusiastically and effectively.
+ HIT: Most participate but some hold back or sabotage subtly.
+ MISS: Key players refuse to cooperate openly.
+
+5) The Legal Department (Risk +WIS)
+When you use lawsuits to crush an opponent, roll+WIS.
+ WIN: They are bankrupted by legal fees and lose everything.
+ HIT: They are financially strained but survive, vowing revenge.
+ MISS: The lawsuit backfires and exposes your own vulnerabilities.
+
+6) The Executive Suite (Thematic)
+You may retreat to your private office during any crisis, where you are safe from immediate harm and can plan your next move without interruption. The fiction must support this as plausible executive sanctuary.
+

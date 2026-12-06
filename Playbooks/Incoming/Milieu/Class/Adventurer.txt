@@ -1,0 +1,41 @@
+[II] Adventurer | Heart: 2
+Signature: Looks(Striking) Background(Outsider) Drive(Curiosity) Weapon(Light) Armour(Light) Mobility(Ridden) Kit(Survival)
+
+The adventurer is a bold explorer whose exploits mix genuine skill with fortunate accidents, swashbuckling confidence with occasional clumsiness. They venture where others fear to tread, fight with theatrical flair, and charm their way out of trouble - but every triumph carries a seed of embarrassment, obligation, or ironic cost. Their reputation precedes them, drawing both allies and enemies into their wake.
+
+1) Venture Into Unknown Places (Exploration +WIS)
+When you explore unfamiliar territory or uncharted ruins, roll+WIS.
+ WIN: You find something valuable and learn its true significance.
+ HIT: You discover something useful but choose one: it is guarded by something hostile, it carries a curse or obligation, or it draws unwanted attention from nearby watchers.
+ MISS: You stumble on something dangerous that finds you first; take Harm 1 and the GM tells you what it wants from you.
+
+2) Hunt for Treasure (Risk +INT)
+When you search for hidden wealth, lost artefacts, or buried secrets, roll+INT.
+ WIN: You locate exactly what you seek plus one additional prize of your choice.
+ HIT: You find what you want but choose one: someone else was looking too and they are nearby, the treasure is booby-trapped (take Harm 1 to claim it), or it proves a forgery worth less than expected.
+ MISS: You uncover something buried that should have stayed hidden; it stirs and the GM tells you what emerges from the dust.
+
+3) Fight with Flair (Combat +DEX)
+When you engage in combat with style, showmanship, and theatrical daring, roll+DEX.
+ WIN: Deal Harm 2 to your foe and choose one: disarm them completely, stun them for a moment of confusion, or impress onlookers who now favour you over your enemy.
+ HIT: Deal Harm 1 but choose one: you expose yourself (lose a layer of armour), lose your footing and must recover before acting again, or offend someone watching with your antics.
+ MISS: You miss entirely and look foolish; your foe deals Harm 1 to you and gains the upper hand in the exchange.
+
+4) Slay a Monster (Combat +STR)
+When you confront a beast, monster, or creature of ruin head-on, roll+STR.
+ WIN: Kill or subdue it completely; loot its corpse or lair as you wish without further trouble.
+ HIT: You kill it but choose one: take Harm 2 from the struggle, lose something valuable to it (GM's choice), or wound yourself badly enough that you will bear a permanent scar.
+ MISS: The monster overpowers you; take Harm 3 and the GM tells you how it defeats or imprisons you before your companions can intervene.
+
+5) Charm Someone (Social +CHA)
+When you use your wit, reputation, or allure to win someone over to your cause, roll+CHA.
+ WIN: They do what you want and genuinely like you for it; they will remember this favourably and speak well of you.
+ HIT: They comply but choose one: they expect something in return later, they harbour private doubts about your character, or they attach strings to their agreement that bind you.
+ MISS: They reject you openly and resentfully; word of your failure spreads among those who matter, damaging your reputation locally.
+
+6) Lucky Break (Thematic)
+When desperate circumstances threaten to undo your adventure entirely, declare what lucky coincidence saves you and pay one price from the list below. The GM must honour both the luck and the cost.
+- You find exactly what you need where it should not be; but someone else notices and remembers seeing you there.
+- Your enemy stumbles or hesitates at the crucial moment; but they recover and become more cautious toward you henceforth.
+- A familiar face appears to help at just the right time; but you now owe them a favour of their choosing, to be called in later.
+

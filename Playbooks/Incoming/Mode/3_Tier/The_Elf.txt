@@ -1,0 +1,41 @@
+[II] The Elf | Heart: 2
+Signature: Looks(Striking) Background(Outsider) Drive(Duty) Weapon(Light) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Elf is a dream-walker and memory-keeper shaped by twilight realms and ancient pacts. Ageless yet alien, they listen to the wind for hidden truths, move through spaces like mist, and remember what mortals have forgotten. Their gifts - weaving glamour from moonlight, singing fires back to life, tasting history in a drop of water - come at prices measured in memories, promises, and the attention of unseen things. They hold thresholds between worlds not out of heroism but duty, knowing that when the old ways fade, something older and hungrier stirs awake in their place.
+
+1) Whisper to the Wind (Exploration +WIS)
+When you pause to listen to the breeze through leaves, stone cracks, or city alleys for hidden truth, roll+WIS.
+ WIN: The wind tells you one true thing - a lie nearby, a hidden path, or approaching danger by moonlight.
+ HIT: You hear something true but the wind demands payment: give up a memory, reveal your name to strangers, or promise to return here.
+ MISS: The wind lies to you with convincing detail, or brings only silence that feels like mourning - take Harm 1 from exposure.
+
+2) Step Without Sound (Stealth +DEX)
+When you move through natural or built spaces with intent to go unseen by those who would notice you, roll+DEX.
+ WIN: You pass like mist - no one notices your presence and you may reposition yourself freely among them.
+ HIT: You slip by but leave a trace: a bent fern, lingering scent of pine, or echo someone might follow later.
+ MISS: You are seen, or worse felt as shadows recoil from you - the watcher now knows exactly where you stand.
+
+3) Remember What Was (Thematic +CON)
+When you touch an object or place steeped in age or sorrow to learn what happened there before, roll+CON.
+ WIN: You see a full vision of a past moment tied to it and the GM reveals one secret about this place.
+ HIT: You glimpse a fragment - enough to know sorrow or joy once lived here but details blur; ask one question.
+ MISS: The memory overwhelms you as your own; you must flee or fight as that person did for the rest of this scene.
+
+4) Weave a Minor Glamour (Magic +CHA)
+When you shape illusion from moonlight, shadow, or breath to deceive or distract those around you, roll+CHA.
+ WIN: The illusion is perfect and lasts until disbelief breaks it; no one needs to roll to sustain your deception.
+ HIT: It holds but only briefly or for one target - choose whether it affects everyone momentarily or one person fully.
+ MISS: The glamour twists and reveals a truth you hid; a creature of the unseen world notices you and moves closer.
+
+5) Sing the Hearth-Flame (Performance +WIS)
+When you sing an old song over a dying fire to restore warmth and comfort to those gathered around it, roll+WIS.
+ WIN: The flame leaps back bright; all who sit by it feel safe, fed, and briefly free of sorrow for this scene.
+ HIT: The fire returns but burns blue or speaks in riddles - one person gains comfort while another gains a burden.
+ MISS: The fire dies screaming or ignites something else in the dark nearby that now stirs awake and hungry.
+
+6) Taste the Seasons in a Drop (Risk +INT)
+When you drink water from a stream, wine at a feast, or blood from a wound to learn its origin, roll+INT.
+ WIN: You know its full history - where it came from, who touched it last, and what truth it carries within.
+ HIT: You sense one single truth about it ("this was blessed," "this is stolen") but the taste lingers uncomfortably.
+ MISS: The taste awakens a hunger you cannot name; drink again within an hour or take Harm 1 from thirst.
+

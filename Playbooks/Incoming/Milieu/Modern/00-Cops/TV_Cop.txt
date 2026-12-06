@@ -1,0 +1,41 @@
+[I] TV Cop | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Justice) Weapon(Light) Armour(Light) Mobility(Vehicle) Kit(Subterfuge)
+
+The TV Cop is always performing, playing to an invisible camera and audience of witnesses who validate their heroic deeds. They swing between menace and empathy as needed, investigating crimes with theatrical flair while cutting corners to get results before the news cycle moves on. Their badge gives them authority, but it's their ability to read people and situations that truly saves the day - or dooms them when they misjudge. Every case is a chance to prove themselves worthy of the spotlight, even as protocol and bureaucracy conspire to keep them in the shadows.
+
+1) Bad Cop (Combat +STR)
+When you put on your menacing face and use threats or violence to get what you want from a suspect or witness, roll+STR.
+ WIN: They comply completely. Choose one: they fear you, respect you, or owe you a favour.
+ HIT: They comply, but choose one: they resist subtly, retaliate later, or report you to your superiors.
+ MISS: You go too far in your performance. Harm 1 to yourself or an innocent bystander, and word gets out about your brutality.
+
+2) Good Cop (Social +CHA)
+When you play the understanding friend, using empathy and patience to draw information from someone, roll+CHA.
+ WIN: They open up completely. Choose one: they trust you, like you, or volunteer useful information unprompted.
+ HIT: They open up somewhat, but choose one: they lie about something important, withhold a key detail, or ask for a favour in return.
+ MISS: You misread their emotions entirely. They become hostile or suspicious of your motives and shut down.
+
+3) Detective (Exploration +INT)
+When you have a moment of inspired insight while examining evidence, connecting disparate details into a coherent theory about the case, roll+INT.
+ WIN: Your theory is correct. Ask the GM one specific question about the case and receive a truthful answer that reveals a crucial fact you didn't know before.
+ HIT: Your theory is mostly right. Ask one question, but choose one: your understanding is incomplete, someone overhears your conclusion, or you realise how dangerous the culprit truly is.
+ MISS: Your insight is wrong. You pursue a false lead while the real truth remains hidden from you.
+
+4) Undercover (Stealth +DEX)
+When you infiltrate a criminal organisation or hostile environment by assuming a convincing false identity, roll+DEX.
+ WIN: You blend in perfectly and gain access to what you need without arousing suspicion.
+ HIT: You mostly blend in, but choose one: someone watches you warily, your cover is thin and requires constant maintenance, or you encounter unexpected trouble while inside.
+ MISS: Your cover is blown. You're exposed as a cop and must fight, flee, or negotiate your way out of the situation.
+
+5) Backup (Narrative +WIS)
+When you call for backup from colleagues during a difficult situation, trusting their judgement to arrive at the right moment, roll+WIS.
+ WIN: They arrive in time and do exactly what you need them to do professionally.
+ HIT: They arrive in time, but choose one: they're outnumbered by the opposition, outmatched in skill or equipment, or bring their own complications to the situation.
+ MISS: They're delayed or unavailable when you need them most. You face the situation alone while it worsens.
+
+6) Rookie (Risk +CON)
+When you take a reckless risk that goes against protocol or common sense to prove yourself as a cop, roll+CON.
+ WIN: You pull it off brilliantly and impress someone important in the department. They remember your boldness favourably.
+ HIT: You pull it off, but choose one: you hurt yourself (Harm 1), damage expensive equipment or property, or anger a superior who values procedure over results.
+ MISS: You fail spectacularly in front of witnesses. Harm 2 to yourself and your reputation as a competent cop is damaged.
+

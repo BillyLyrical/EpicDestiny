@@ -1,0 +1,35 @@
+[II] Rocket Scientist | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical, Scholarly)
+
+A brilliant engineer of the golden age of rocketry, pipe perpetually lit and slide rule always at hand. You see the world in terms of forces, trajectories, and elegant solutions waiting to be built. Your workshop is a graveyard of exploded prototypes and half-finished masterpieces, each one a step toward your grand vision of flight.
+
+1) Slide Rule Calculations (Exploration +INT)
+When you use your slide rule and scientific knowledge to solve a complex technical problem, roll+INT.
+ WIN: You devise an elegant solution that works perfectly.
+ HIT: Your solution works but requires rare materials or has an unintended side effect - the GM tells you which.
+ MISS: Your calculations are wrong; the problem escalates into something dangerous, and you gain a Clue about what went wrong.
+
+2) Build Prototype (Crafting +DEX)
+When you construct a working prototype of your design under time pressure, roll+DEX.
+ WIN: Choose 3: it works perfectly, it is sturdy, it is compact, it uses common materials, you finish ahead of schedule.
+ HIT: Choose 1 from above.
+ MISS: The prototype fails in an embarrassing way; everyone sees the flaw, and you take Harm 1 from the mishap.
+
+3) Test Fire (Risk +CON)
+When you ignite your rocket or engine for its first test run, roll+CON.
+ WIN: It performs exactly as calculated; you learn everything you need to know.
+ HIT: It works but something unexpected happens - choose: it is louder than expected, it leaves a trail of smoke, it attracts attention from the wrong people.
+ MISS: Catastrophic failure; your creation explodes or malfunctions spectacularly, dealing Harm 2 to everyone nearby including yourself, and you lose all materials invested in it.
+
+4) Secure Funding (Social +CHA)
+When you pitch your project to potential backers or patrons, you can always secure funding by offering something valuable in return. Choose what you give up: a share of future profits, credit for the invention, exclusive rights to use it, or your personal reputation as collateral. The backer is satisfied and provides the resources you need.
+
+5) Pipe-Smoking Insight (Thematic +WIS)
+When you pause to smoke your pipe while contemplating a stubborn problem, and someone asks what you have figured out, you have had an insight that cuts through the confusion. State it clearly; it must be true but may be unsettling or inconvenient. The person asking cannot dismiss it without good reason.
+
+6) Overengineer (Crafting +INT)
+When you build something elaborate and powerful, far beyond what is strictly necessary, roll+INT.
+ WIN: Your creation is a masterpiece that outperforms all expectations; anyone who sees it recognises its brilliance.
+ HIT: It works brilliantly but has one major flaw of the GM's choice - perhaps it is fragile, temperamental, or requires constant maintenance.
+ MISS: You have built something magnificent and useless; it does not solve your actual problem, though others may find it impressive.
+

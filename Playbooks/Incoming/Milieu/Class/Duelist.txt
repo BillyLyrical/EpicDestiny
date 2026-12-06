@@ -1,0 +1,38 @@
+[I] Duelist | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Combat)
+
+The duelist lives for the formal contest - the measured exchange of steel where honour is weighed against skill. They challenge openly, fight by code, and perform their violence as spectacle before witnesses who must approve. Every duel is both combat and theatre; every victory risks greater pride, every defeat costs more than blood. The duelist seeks not merely to win but to be seen winning properly, by the right rules, with the right weapon, against a worthy foe.
+
+1) Challenge to Arms (Social +CHA)
+When you formally challenge someone to a duel or accept one, roll+CHA.
+ WIN: They accept and must reveal their weapon or stance first.
+ HIT: They accept but impose a condition - fight at disadvantageous time, place, or with restricted weapons.
+ MISS: They refuse publicly and humiliate you; someone else steps forward to challenge them instead.
+
+2) Read Your Foe (Risk +INT)
+When you face a new or worthy opponent before combat begins, roll+INT.
+ WIN: Ask the GM one question about their fighting style, weakness, or history and act on it immediately.
+ HIT: Ask one question OR gain an opening to strike first; not both.
+ MISS: You misjudge them completely; they exploit your assumption for Harm 1 before you can react.
+
+3) Parry and Riposte (Combat +DEX)
+When you deflect an opponent's attack in a duel and immediately counter, roll+DEX.
+ WIN: Deal your weapon's harm and avoid their damage entirely.
+ HIT: Deal your weapon's harm but take Harm 1 from their strike.
+ MISS: You miss your riposte; they land their full attack for Harm 2 and gain the upper hand.
+
+4) Flourish of Steel (Performance +CHA)
+When you perform a daring or flashy maneuver with your weapon in front of witnesses, roll+CHA.
+ WIN: Choose 2: gain advantage over current foe, win favour of important spectator, learn useful detail about situation.
+ HIT: Choose 1 from above.
+ MISS: You expose yourself to danger or ridicule; an opponent exploits the opening for Harm 1.
+
+5) Duelist's Code (Thematic +WIS)
+When you strictly follow the rules and etiquette of formal combat, roll+WIS.
+ WIN: Choose 2: learn opponent's weakness, gain spectator support, prevent outside interference.
+ HIT: Choose 1 from above.
+ MISS: Your rigid adherence to form becomes predictable; your opponent exploits it for Harm 1 and you must yield initiative - they act before you next.
+
+6) Named Blade (Crafting/Permission)
+When you forge or customise your own weapon for formal combat, give it a name and choose one quality: in duels your first successful strike with it deals Harm 2 regardless of weapon type; it conceals a secondary function that surprises opponents when revealed; its distinctive appearance or sound is recognisable to all who know duelling tradition.
+

@@ -1,0 +1,41 @@
+[II] Brute | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Protection) Weapon(Heavy) Armour(Heavy) Mobility(Foot) Kit(Combat)
+
+The Brute is the wall others hide behind, a mountain of muscle who solves problems by breaking them. They charge where clever folk hesitate, take hits meant for everyone else, and threaten with violence that usually works. But their power comes at a cost: they make noise, attract attention, break valuable things, and often cannot tell when to stop. Beneath the menace lies fierce loyalty; the Brute protects friends with reckless devotion, inspiring courage through sheer stubborn presence while creating chaos in their wake.
+
+1) Unstoppable Charge (COMBAT +STR)
+When you charge into danger to reach someone or something specific, roll+STR.
+ WIN: You plow through opposition, deal Harm 2 to anything in your path, and reach your goal.
+ HIT: You reach your goal but choose one: take Harm 1, leave something behind, or create a racket that draws attention.
+ MISS: Something worse than what you charged at stops you; it deals Harm 2 to you.
+
+2) Tough as Nails (RISK +CON)
+When you endure physical harm that would drop others and refuse to fall, roll+CON.
+ WIN: You stand firm, reduce the harm by 1, and your steadiness gives an ally a clear opening.
+ HIT: Reduce the harm by 1 but the wound lingers; take Harm 1 at the scene's end.
+ MISS: Take full harm and must tend to yourself before acting again.
+
+3) Menacing Presence (SOCIAL +CHA)
+When you use your size, strength, or reputation to make someone do what you want, roll+CHA.
+ WIN: They comply immediately or flee in fear.
+ HIT: They comply but demand something in return or hold a lasting grudge.
+ MISS: They stand up to you and call for backup or reveal they are armed and protected.
+
+4) Bend Bars (EXPLORATION +STR)
+When you use pure strength to break through an obstacle, roll+STR.
+ WIN: Choose 3: it is quick, quiet, damages nothing valuable, can be repaired easily, reveals something hidden.
+ HIT: Choose 2 of those options instead.
+ MISS: You break the obstacle but also damage something valuable nearby or attract unwanted attention.
+
+5) Loyal Stand (SOCIAL +WIS)
+When you stand by your friends in a moment of need, roll+WIS.
+ WIN: Choose two: protect someone from harm, inspire courage to act, gain a favour owed to you, learn something important.
+ HIT: Choose one instead.
+ MISS: Your loyalty blinds you; an enemy exploits your trust and deals Harm 1 to you or one of your allies.
+
+6) Berserk Fury (COMBAT +CON)
+When you fight with reckless abandon, giving up control for power, roll+CON.
+ WIN: Deal Harm 2 to your target; they are shaken and must act defensively next turn.
+ HIT: Deal Harm 1 but take Harm 1 yourself from overextension.
+ MISS: You lose control and attack the nearest target, friend or foe, dealing Harm 1 to them.
+

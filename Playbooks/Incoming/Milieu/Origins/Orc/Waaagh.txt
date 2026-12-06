@@ -1,0 +1,38 @@
+[II] Warhammer Waagh Orc | Heart: 4 (Heavy bruiser built to absorb serious punishment)
+Signature: Looks(Imposing, Ragged) Background(Outsider) Drive(Ambition) Weapon(Improvised, Heavy) Armour(Light) Mobility(Foot) Kit(Combat, Survival)
+
+The Warhammer Waagh Orc is a creature of chaotic momentum and unrelenting aggression. Driven by the thrill of battle and the collective power of the Waagh, these orcs find joy in smashing what is orderly and static. They charge first, ask questions never, improvising weapons from scrap and roaring to inspire terror or camaraderie. Their ingenuity is crude but effective, their endurance born of ignoring pain until it's too late, and their greed for loot insatiable. Yet beneath the bluster lies a tragicomic gap: grand ambitions of conquest constantly collide with petty squabbles, broken junk-weapons, and the risk of friendly fire. The Waagh empowers them, but their own chaos can derail it, turning glory into ruin in an instant.
+
+1) Waagh! (COMBAT +STR)
+When you lead or join a charge into battle, roaring to inspire your fellows and terrify foes, roll+STR.
+ WIN: Your charge breaks the enemy line. All enemies in the path take Harm 2 and must retreat or be trampled (GM decides).
+ HIT: Your charge stumbles but still hits. Enemies in the path take Harm 1. Choose one: an ally is trampled (Harm 1), you break through into unknown territory, or a powerful enemy survives and marks you for death.
+ MISS: The charge collapses. Enemies deal Harm 2 to you and any allies caught with you. You are surrounded or exposed.
+
+2) Junk Weapon Mastery (CRAFTING +INT)
+When you fashion or wield a weapon from scrap, junk, or found objects in combat, roll+INT.
+ WIN: Your improvised weapon strikes true. Deal Harm 2. It holds together, surprising everyone including you. You gain a Clue about the enemy's weakness from how they react to your crude attack.
+ HIT: Your weapon works but is unstable. Deal Harm 1. Choose one: it breaks after this strike, it backfires and injures you (Harm 1), or its noise draws a new threat closer.
+ MISS: The weapon explodes or shatters in your hands. You take Harm 2 and drop whatever you were holding.
+
+3) Tough as Nails (RECOVERY)
+When you are hurt but need to keep moving or fighting, you can choose to push through the pain. Ignore all Harm currently affecting you until the end of the scene. At that point, take all the ignored Harm at once plus an additional Harm 1 for the strain on your body.
+
+4) Biggest and Meanest (SOCIAL +CHA)
+When you roar, bluster, or assert your dominance over someone smaller, weaker, or less committed, roll+CHA.
+ WIN: Your roar silences the room. The target does exactly what you demand, trembling with fear.
+ HIT: Your roar makes them flinch and comply, but they hate you for it. Choose one: they will betray you when the chance arises, they spread rumours about your cruelty, or they challenge a bigger orc to back them up later.
+ MISS: You sound like a dying goat. The target laughs in your face and taunts you. Everyone nearby hears and laughs openly.
+
+5) Loot! (EXPLORATION +WIS)
+When you scavenge for weapons, armour, shiny things, or useful items after a fight or in a new location, roll+WIS.
+ WIN: Your eyes gleam as you spot the good stuff. You acquire one valuable item of your choice (GM approves). It is ready for immediate use.
+ HIT: You grab something shiny and promising. Acquire an item, but choose one: it's too heavy to carry far, it's broken and needs repair, or it belongs to someone powerful who will come looking for it.
+ MISS: In your greed, you miss the obvious danger. While looting, you are ambushed or trapped by a new threat (GM describes).
+
+6) Berserk Fury (RISK +STR)
+When you lose yourself in the thrill of battle, fighting without thought or fear until something kills you or you kill everything, roll+STR.
+ WIN: Bloodlust takes over. You deal Harm 3 to your primary target and Harm 1 to every other enemy within reach. Your allies see this and press their advantage (GM gives them an opening).
+ HIT: You swing wildly, hitting everything in sight. Deal Harm 2 to your primary target and Harm 1 to all others nearby, friend or foe. Choose one: you accidentally kill a wounded ally, you smash through a wall or door into unknown territory, or you collapse from exhaustion immediately after.
+ MISS: Rage blinds you completely. You deal Harm 2 to the nearest creature (GM decides if it's friend or foe) and stand frozen for a moment, vulnerable to any attack.
+

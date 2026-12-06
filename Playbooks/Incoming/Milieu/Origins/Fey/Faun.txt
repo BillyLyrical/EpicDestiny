@@ -1,0 +1,50 @@
+[II] Fey Faun | Heart: 2
+Caster: Level II: Primal (Flora, Fauna), Illusion (Glamour)
+Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Armour(None) Mobility(Augmented) Kit(Esoteric)
+
+Fey Fauns are enigmatic sylvan beings dwelling in liminal spaces between dreams and reality. With goat-like lower bodies and lithe ethereal upper halves, they weave mischief and wonder in equal measure. Guardians of forgotten groves and keepers of ancient secrets, fauns challenge the boundaries of the psyche through enchanted music, moonlit dance, and capricious bargains. Their presence blurs the line between civilised and wild, leading mortals into surreal encounters that reveal hidden truths or unravel sanity entirely. Beware their pipes, for their melodies can enchant, terrify, or awaken something primal within.
+
+Cantrips:
+- Play a tune that makes flowers bloom or wither at will.
+- Step sideways into shadow and reappear elsewhere nearby.
+- Whisper a secret that echoes in someone's mind for days.
+- Turn your breath into mist that obscures vision briefly.
+- Make an object seem heavier or lighter than it truly is.
+- Summon a small goat-like familiar to carry messages.
+
+1) Pipes of the Unconscious (Social +CHA)
+When you play your enchanted pipes before listeners, roll+CHA. On a 10+, choose two effects. On a 7-9, choose one. On a miss, the music awakens something darker than intended.
+ WIN: A listener reveals a hidden memory or desire; a creature falls into trance; primal forces stir to aid you; the melody exposes a shadowy truth about yourself.
+ HIT: Choose one effect from above.
+ MISS: The pipes summon a ravenous hunger that fixates on you, pursuing until sated.
+
+2) The Hollow Dance (Risk +DEX)
+When you dance in moonlight or beneath stars to thin the veil between worlds, roll+DEX. On a hit, step into the Dreaming or pull something through. On a miss, the dance consumes you.
+ WIN: You cross cleanly and return as desired, bringing what you sought.
+ HIT: The veil tears unevenly; what emerges is twisted or incomplete, but usable.
+ MISS: You lose yourself in the labyrinth of your own psyche, trapped until someone finds you.
+
+3) Capricious Bargain (Social +WIS)
+When you offer a deal or favour to a mortal, roll+WIS. On a hit, they accept and terms hold. On a miss, the bargain binds you instead.
+ WIN: They accept; terms are clear and binding on both parties.
+ HIT: They accept, but terms carry ambiguous consequences that surface later.
+ MISS: The bargain binds you to fulfil their deepest unspoken desire, however dark or self-destructive it proves.
+
+4) Mask of the Other (Thematic)
+When you don a mask or adopt another persona, choose one consequence:
+- Become someone else entirely for a scene, but forget something about yourself when it ends;
+- Gain their traits and abilities, but they learn your deepest fear;
+- The mask fuses slightly - keep one of their traits permanently but lose an original one.
+
+5) Thorned Revelry (Performance +CON)
+When you revel in chaos or mischief to expose hidden truths, roll+CON. On a hit, your antics fracture illusions. On a miss, the revelry spirals beyond control.
+ WIN: Your chaos reveals a concealed truth without lasting harm to anyone.
+ HIT: The revelation comes at cost - someone is hurt or a bond breaks.
+ MISS: You become the target of the very chaos you unleashed, suffering Harm 2 as it turns on you.
+
+6) The Waking Dream (Magic +INT)
+When you blur the line between dream and reality to reshape your surroundings, roll+INT. On a hit, bend the world to your will. On a miss, the dream becomes nightmare.
+ WIN: You reshape reality around you as desired, stable and lasting.
+ HIT: The dream twists unpredictably; you must confront a manifestation of your own subconscious before it solidifies.
+ MISS: Trapped in a nightmare version of reality until you face your deepest fear directly.
+

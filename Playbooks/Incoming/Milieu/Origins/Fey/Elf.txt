@@ -1,0 +1,50 @@
+[Tier II] Elf | Heart: 2
+Caster: Level II: Primal (Flora), Arcane (Abjuration)
+Signature: Looks(Striking) Background(Outsider) Drive(Protection) Weapon(Light) Armour(None) Mobility(Foot) Kit(Esoteric, Survival)
+
+An elf of ancient lineage, proud and graceful beyond mortal comprehension. You remember when forests covered the world and humans were still learning to speak. Your haughty superiority offends mortals but commands awe; your magic draws on elder arts older than their gods. Yet for all your wisdom, you remain isolated by your own pride, creating resentment wherever you go until forced to reveal the true power of your kind.
+
+Cantrips:
+- Light or snuff a flame with a gesture
+- Make a small object float briefly
+- Create a puff of smoke or spark
+- Whisper unheard to someone nearby
+- Cause a plant to grow or wilt slightly
+- Produce a brief, clear musical tone
+
+1) Graceful Step (Risk +DEX)
+When you evade danger or move with elven grace under pressure, roll+DEX.
+ WIN: You slip past harm entirely and gain a better position.
+ HIT: You avoid the worst but choose one: you end up exposed, you leave something behind, or you make noise that draws attention.
+ MISS: You are caught or struck for Harm 2 and your composure cracks visibly.
+
+2) Elder Arts (Magic +WIS)
+When you draw on elven magic beyond ordinary spellcasting, roll+WIS. On a hit, pick effects from the list below; on a miss, the GM picks one and it backfires into immediate trouble for you.
+ WIN: Pick 2 effects.
+ HIT: Pick 1 effect, but choose one complication: it draws unwanted attention, the magic lingers as visible shimmering light, or you take Harm 1 from strain.
+Effects: sense nearby magic and its source; become invisible in natural surroundings until you attack; contact a nature spirit for one truthful answer; form a telepathic bond with one creature you touch; ask one question about your surroundings and get an honest answer; send a whispered message to someone you know well.
+
+3) Ancient Lore (Exploration +INT)
+When you recall or share elven knowledge of history, magic, or the world, roll+INT.
+ WIN: You learn or reveal something genuinely useful and current.
+ HIT: You learn or reveal something interesting but choose one: it is outdated by centuries, it is obscure and not widely known, or it might be slightly inaccurate.
+ MISS: You recall something confidently false that misleads everyone present, including yourself.
+
+4) Haughty Command (Social +CHA)
+When you assert elven superiority to cow or command someone, roll+CHA.
+ WIN: They yield to your authority and do as you wish without question.
+ HIT: They comply but choose one: they resent you deeply, they mock you behind your back, or they begin plotting against you.
+ MISS: They defy you openly and insult your heritage in front of others.
+
+5) Elven Shot (Combat +DEX)
+When you loose an arrow with precision and elven skill, roll+DEX.
+ WIN: Your arrow strikes true and you choose one: it pierces armour or hits a vital spot, it strikes a second target or object nearby, or you remain hidden after shooting.
+ HIT: Your arrow connects but your position is revealed to all who watch.
+ MISS: Your shot goes wide and you take Harm 1 from exposure or return fire.
+
+6) Song of Silver (Performance +CHA)
+When you sing an elven song to stir a specific emotion in those who hear you, roll+CHA. Emotions include wonder, fury, grief, courage, calm, joy, clarity, or fellowship.
+ WIN: All who hear you feel that emotion powerfully and choose two: they must act on it right now, you are not left drained by singing, or you may exclude up to your level people from its effect.
+ HIT: They feel the emotion but choose one: you are left emotionally drained and weak, everyone's attention focuses on you while you sing, or some nearby creatures resist and remain unaffected.
+ MISS: Your song backfires - those who hear you feel a contrary emotion or turn their attention hostilely toward you.
+

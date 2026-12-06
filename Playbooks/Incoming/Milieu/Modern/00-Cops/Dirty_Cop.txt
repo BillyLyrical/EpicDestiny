@@ -1,0 +1,41 @@
+[I] Dirty Cop | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(None) Kit(Subterfuge)
+
+You wear the badge but answer to no one. The law is a tool you wield, not a code you live by - bend it, break it, or bury it depending on what gets results. You move between precinct hallways and backroom deals with equal ease, always three steps ahead of Internal Affairs and two steps behind your next mark. Your authority is real but your loyalty is for sale; every favour granted builds a ledger that could sink you all at once.
+
+1) Dirty Deeds (Risk +DEX)
+When you do something illegal or unethical to get what you want, roll+DEX.
+ WIN: You succeed without leaving any trace or evidence behind.
+ HIT: You succeed but choose one: someone saw you, someone knows your involvement, or someone now has leverage over you.
+ MISS: You are caught red-handed and reported to Internal Affairs immediately.
+
+2) Hard Boiled (Exploration +INT)
+When you use street smarts or underworld contacts for information or favours, roll+INT.
+ WIN: You get what you need plus a useful Clue or favour owed to you.
+ HIT: You get what you need but choose one: it costs money, time, or reputation with your contacts.
+ MISS: You receive bad information that leads you astray entirely.
+
+3) Crooked Cop (Social +CHA)
+When you use your badge or authority to manipulate, coerce, or extort someone, roll+CHA.
+ WIN: They comply and choose one: unaware they were played, hold no grudge, or owe you a favour.
+ HIT: They comply but choose one: resent being played, will seek revenge later, or now have something on you.
+ MISS: Your authority is publicly challenged and temporarily revoked by superiors.
+
+4) Plant Evidence (Thematic +WIS)
+When you need to frame someone for a crime, roll+WIS.
+ WIN: You plant convincing evidence at the scene that will stick in court.
+ HIT: You leave some evidence but insufficient for conviction - more work needed.
+ MISS: Sloppy evidence is left behind that Internal Affairs can trace back to you.
+
+5) Good Cop, Dirty Cop (Social +INT)
+When interrogating a suspect while playing both roles, roll+INT.
+ WIN: The suspect tells you everything you want to know completely.
+ HIT: They reveal some information but demand a deal or favour in return first.
+ MISS: The suspect clams up entirely and refuses further cooperation from anyone.
+
+6) Do You Feel Lucky? (Combat +STR)
+When confronting a dangerous foe with your gun drawn, roll+STR.
+ WIN: You intimidate them; choose one: they back down, surrender, or tell you what you want.
+ HIT: You intimidate them but choose one: they shoot first, escape momentarily, or call for backup.
+ MISS: Your shot misses entirely or your gun jams at the worst possible moment.
+

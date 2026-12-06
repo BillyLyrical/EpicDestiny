@@ -1,0 +1,36 @@
+[I] Drunken Master | Heart: 2
+Signature: Looks(Eccentric) Background(Outsider) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Combat)
+
+The Drunken Master fights through apparent impairment, turning stumbling into strategy and babbling into insight. They drink not to escape reality but to perceive its hidden patterns - the truth that sobriety filters out. Their power lies in paradox: they are most dangerous when least coordinated, wisest when speaking nonsense, and bravest when terrified. Enemies underestimate them until the bottle is empty and the damage is done.
+
+1) Bottoms Up (Recovery +CON)
+When you down a strong drink to recover from fatigue or injury, roll+CON.
+ WIN: The burn restores you; heal two wounds worth of Harm and feel sharp for the moment.
+ HIT: You recover but pay a price; heal one wound worth of Harm and choose one: become dependent (need another drink before next scene), vomit publicly, or see double briefly.
+ MISS: The drink overwhelms you; take Harm 1 and pass out until someone shakes you awake.
+
+2) Drunken Fist (Combat +DEX)
+When you fight while unsteady on your feet, using your swaying as misdirection, roll+DEX.
+ WIN: Your unpredictable movements confuse your foe; deal Harm 3 and they must spend their next action recovering balance or repositioning.
+ HIT: You land a good blow but lose footing yourself; deal Harm 2 and choose one: fall prone, hit something else nearby for Harm 1, or expose an ally to attack.
+ MISS: Your swing goes wild; you miss entirely and take Harm 1 from your own momentum or an opponent's counter.
+
+3) Drunken Wisdom (Thematic +INT)
+When you're drunk enough to speak without filter, you can say one blunt truth that everyone present must acknowledge as accurate, even if they dislike it. This does not persuade them to agree with you; it forces recognition of a fact they would rather ignore. Use this once per scene.
+
+4) Drunken Stunt (Risk +WIS)
+When you attempt something reckless while drunk, trusting your impaired instincts over careful planning, roll+WIS.
+ WIN: Your drunken courage carries you through; accomplish the stunt and gain a Clue about the situation that sober observation would have missed.
+ HIT: You succeed but at a cost; accomplish the stunt and choose one: take Harm 2, lose something valuable, or attract unwanted attention from someone powerful.
+ MISS: Your instincts betray you; fail the stunt and take Harm 3 or find yourself in a worse position than before.
+
+5) Drunken Charm (Social +CHA)
+When you use humour, song, or boisterous charm to win over someone while drunk, choose one:
+- Make them laugh and lower their guard; they reveal something they would normally keep secret.
+- Impress them with your boldness; they agree to help you but expect equal boldness in return.
+- Distract them completely; they focus on entertaining themselves rather than whatever task occupied them before.
+In all cases, if you sober up before the scene ends, they realise how drunk you were and feel deceived.
+
+6) Drunken Bond (Social +STR)
+When you share your drink or tell your story to someone who accepts it from you, you form a temporary bond. Until the scene ends, that person treats you as a friend: they will help you if asked, defend you in argument, and believe your word over others'. If you betray this trust before the scene ends, they remember forever and become a lasting enemy.
+

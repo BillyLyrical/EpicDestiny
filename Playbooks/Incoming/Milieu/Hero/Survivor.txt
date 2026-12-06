@@ -1,0 +1,39 @@
+[II] Survivor | Heart: 3
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The Survivor has stared down death more times than anyone should, and lived. They crawl out of ruins, scavenge from wreckage, and make do with scraps when everything else fails. Their body carries the map of their ordeals - scars that glow in danger, bones hardened by pain, a mind that refuses to break. They know how to find food where none exists, shelter where there is only open sky, and tools from discarded junk. But survival has a cost: they trust instincts over words, keep moving when stopping would be easier, and sometimes leave people behind so they can live another day. The next catastrophe is always coming, and the Survivor needs to be ready for it.
+
+1) Defy Death (Risk +CON)
+When you endure hardship or defy death, roll+CON.
+ WIN: You survive and overcome the challenge.
+ HIT: You survive but choose one: suffer Harm 2, lose something important to you, or owe someone a debt they can call in later.
+ MISS: The hardship breaks through your defences; you suffer Harm 2 and lose something important to you.
+
+2) Scavenge (Exploration +INT)
+When you search for useful items or resources in a dangerous or abandoned place, roll+INT.
+ WIN: You find what you need and more.
+ HIT: You find what you need but choose one: it is damaged, it is scarce, or it attracts unwanted attention.
+ MISS: You find nothing useful and attract unwanted attention.
+
+3) Improvise (Crafting +DEX)
+When you use an item or tool in an unconventional way to solve a problem, roll+DEX.
+ WIN: It works as intended and you can use it again.
+ HIT: It works but choose one: it breaks after use, it has a side effect, or it draws attention to you.
+ MISS: It fails spectacularly and causes Harm 1 to you or someone nearby.
+
+4) Survivor's Instinct (Risk +WIS)
+When you act on your gut feeling about danger in an unfamiliar situation, roll+WIS.
+ WIN: Ask the GM two questions from this list: What is the biggest threat here? What is the best way out? What is not what it seems? Who or what is in control?
+ HIT: Ask one question.
+ MISS: You ask one question but your instinct misleads you; the answer you get is wrong.
+
+5) Alone or Together (Social +CHA)
+When you help someone in need by sharing resources or protection, roll+CHA. On a 10+, they become loyal to you and will risk themselves for you later. On a 7-9, they are grateful but their loyalty is fragile; fail them once and it is gone. On a miss, they suspect your motives and keep their distance.
+When instead you act alone against the group's interests to save yourself, roll+CHA. On a 10+, you succeed without blame. On a 7-9, you succeed but someone resents you or gets hurt. On a miss, you fail and face their combined wrath.
+
+6) Scars Tell Stories (Thematic +WIS)
+When you reveal a scar or story from your past that relates to the current situation, roll+WIS.
+ WIN: You gain insight or inspiration that helps you or your allies; ask the GM one question about the situation and get a truthful answer.
+ HIT: You gain the insight but also expose a weakness or vulnerability that enemies can exploit.
+ MISS: Your past comes back to haunt you; an old enemy, debt, or trauma resurfaces at the worst possible moment.
+

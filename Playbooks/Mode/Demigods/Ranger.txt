@@ -1,0 +1,47 @@
+[III] Ranger Unbound | Heart: 3
+Caster: Level II: Primal (Flora, Fauna)
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Survival)
+
+You have walked every road and slain every beast that could be found. Now the spirits of the wild claim you as their sovereign, an unseen guardian for all who journey beyond the horizon. Your humanity slips like sand through clenched fists; each victory over the world binds you deeper to it until you can no longer tell where you end and the wilderness begins. You are both its master and its last prey.
+
+Cantrips:
+- Footfall of the Ghost Stag: your steps leave no trace, not even in snow or mud.
+- Carrion's Kiss: rot or renew a handful of organic matter with a touch.
+- Hound's Bargain: a local beast brings you a small gift in exchange for a favour owed.
+- Veil of Mists: a thin fog obscures you when you stand still.
+- Thorn-Tongue: your words prickle and sting, leaving splinters in the mouths of liars.
+- Blood Compass: a drop of your blood always points toward the greatest danger nearby.
+
+1) Paths Unwalked (Exploration +WIS)
+When you step beyond the known world into uncharted territory, roll+WIS. On a 10+, choose 3; on a 7-9, choose 2:
+ WIN: You arrive unseen by those who hunt you; the land offers aid such as food or shelter; you leave no trail for spirits to follow; you glimpse a hidden truth of this place.
+ HIT: Same choices but only two apply; the wilderness guides you truly yet not where you intended.
+ MISS: The land reshapes itself against you; arrive somewhere dangerous and take Harm 1 from exposure or ambush.
+
+2) Sovereign of Beasts (Social +STR)
+When you command the loyalty of a wild creature, roll+STR. Name its service such as scout, guardian, or mount.
+ WIN: It obeys without question for the scene; no debt is incurred.
+ HIT: It obeys but demands a favour in return or you owe it protection until fulfilled.
+ MISS: The creature turns on you; take Harm 2 and it leads others of its kind to your position.
+
+3) Arrow of the Unseen (Combat +DEX)
+When you loose a shot at an enemy, roll+DEX. On a hit, choose one effect: pierce any barrier or illusion; strike a target you cannot see but have marked; leave no wound, only a curse or blessing.
+ WIN: Your chosen effect applies and the arrow deals Harm 3.
+ HIT: Your chosen effect applies but the arrow deals only Harm 2.
+ MISS: The arrow strikes true yet transforms the target; they survive changed in some unsettling way.
+
+4) The Road Claims Its Own (Risk)
+When you deliberately let an enemy flee into the wilderness, they vanish from mortal sight forever. The land gifts you a token of their fate such as a whisper, relic, or fleeting vision. You may ask the GM one question about what happened to them; the answer is true but strange and long-remembered by the earth itself.
+
+5) Veil of the Threshold (Social +CHA)
+When you stand between civilization and the unknown, roll+CHA. On a 10+, choose 2; on a 7-9, choose 1: none may pass without your leave; the unseen becomes visible to all present; the land echoes your will, amplifying your voice across miles.
+ WIN: Both chosen boundaries hold firm for the scene.
+ HIT: One boundary holds but something slips through that you did not anticipate.
+ MISS: The unseen emerges uninvited and hostile; take Harm 1 from its sudden presence.
+
+6) Hunter's Apotheosis (Magic +CON)
+When you consume the heart of a worthy kill, roll+CON to absorb its essence.
+ WIN: Gain a fleeting aspect of its nature such as speed or glare until dawn; your humanity remains intact.
+ HIT: You gain the aspect but become less human; describe one animal trait you now possess permanently for the scene.
+ MISS: The essence overwhelms you; take Harm 2 and you must hunt again before resting or lose your own heart to the wilds.
+

@@ -1,0 +1,49 @@
+[II] Professional Dungeoneer | Heart: 3
+Signature: Looks(Polished) Background(Trade) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Technical)
+
+You treat dungeon delving as a trade, not an adventure. While amateurs romanticise the ancient evil and forgotten glory below, you see plumbing problems, structural hazards, and billing opportunities. Your contracts are ironclad, your equipment is top-grade, and your reputation precedes you through every guild hall and tavern in the realm. But dungeons do not respect invoices or professional courtesy - they are chaotic, ancient places where time bends and logic fails. Still, you show up on time, file your reports, and collect your pay. Because someone has to do this work properly.
+
+Cantrips (learn 1 per level):
+- Light any torch or lamp instantly
+- Sharpen a blade or tool temporarily
+- Create a small noise to distract or signal
+- Temporarily mend minor damage to gear
+- Sense nearby magic within ten feet
+- Make yourself briefly harder to notice
+
+1) Professional Equipment (CRAFTING +INT)
+When you deploy your professional gear to handle a dungeon problem - picking locks, disarming traps, scanning for magic, or any technical task - roll+INT.
+ WIN: You solve it cleanly and gain an advantage for what comes next (choose one: save time, conserve resources, or position yourself favourably).
+ HIT: You solve it but at a cost (choose one: gear takes damage, you lose time, or you create a new minor problem).
+ MISS: Your equipment fails in a revealing way - the dungeon exploits your reliance on tools. Take Harm 1 and face an unexpected complication.
+
+2) Dungeon Sense (EXPLORATION +WIS)
+When you enter unfamiliar dungeon territory and trust your instincts about direction and danger, roll+WIS.
+ WIN: You identify three key features of the area (safe route, major hazard, opportunity).
+ HIT: You accurately identify one feature but misjudge another aspect - the GM tells you what you missed.
+ MISS: Your sense is led astray by something in the dungeon. You trigger a trap, encounter an unexpected creature, or become disoriented.
+
+3) Professional Reputation (SOCIAL +CHA)
+When you leverage your standing among dungeoneers with clients, contacts, rivals, or even dungeon inhabitants who know of your work, roll+CHA.
+ WIN: You get what you want and enhance your reputation further (choose one: make a friend, impress someone important, or secure future business).
+ HIT: You get what you want but create an obligation or enemy (choose one: owe a favour, make an enemy, or take on extra responsibility).
+ MISS: Your reputation backfires - someone uses your name to demand more from you or turn others against you.
+
+4) Dungeon Fighter (COMBAT +STR)
+When you fight a dungeon creature using your professional combat skills and experience, roll+STR.
+ WIN: You land a decisive blow that inflicts Harm 2 and gain something from the encounter (choose one: avoid damage, loot something valuable, or position yourself for escape).
+ HIT: You win but at a cost (choose one: take Harm 1, lose equipment, or give up an advantage).
+ MISS: The creature exploits your professional confidence. Take Harm 2 and it gains the upper hand in the fight.
+
+5) Professional Contract (NARRATIVE +WIS)
+When you invoke or negotiate the terms of your work - with clients, team members, or even when making deals with dungeon entities, roll+WIS.
+ WIN: You secure favourable terms that protect you and advance your goals (choose one: better pay, more protection, or greater freedom).
+ HIT: You get fair terms but with a hidden cost or limitation (choose one: less pay, reduced protection, or restricted options).
+ MISS: The contract binds you in an unexpected way. You take on new obligations that complicate your current situation.
+
+6) Dungeon Scavenger (RISK +DEX)
+When you search for loot, supplies, or useful items in the dungeon, roll+DEX.
+ WIN: You find something valuable and gain insight into the dungeon's nature (worth 1d10 x 10 gold coins or a useful item).
+ HIT: You find something but it comes with a drawback (choose one: cursed, heavy/bulky, fragile, or attracts attention).
+ MISS: Your searching triggers something - a trap, guardian creature, or structural collapse. Take Harm 1 and deal with the consequence.
+

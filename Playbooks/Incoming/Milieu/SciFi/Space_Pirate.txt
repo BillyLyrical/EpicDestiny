@@ -1,0 +1,43 @@
+[II] Space Pirate | Heart: 3
+Signature: Looks(Striking) Background(Underworld) Drive(Ambition) Weapon(Heavy) Armour(Light) Mobility(Vehicle) Kit(Subterfuge)
+
+A dashing rogue who raids merchant convoys, outwits imperial patrols, and lives by their own code of honour. Whether hero or villain depends on which side you're standing when they arrive - but everyone agrees they make the galaxy more interesting. Their ship is their home, their crew their family, and every heist a chance to prove themselves the most notorious pirate in known space.
+
+Cantrips:
+- Static Burst: Create distracting electromagnetic noise for 10 seconds
+- Grease Trap: Make surfaces slippery with synthetic lubricant
+- Smoke Screen: Generate dense obscuring smoke cloud
+- Quick Weld: Fuse metal pieces together temporarily
+- Signal Jammer: Block communications within short range
+- Flash Bang: Produce blinding light and deafening sound
+
+1) Boarding Action (COMBAT +STR)
+When you lead your crew in a daring raid onto an enemy ship or facility, roll+STR.
+ WIN: Your boarding party overwhelms resistance like wolves descending on wounded prey. Deal Harm 2 to the target's defences and secure whatever you came for without losing anyone. The galaxy will hear about this one.
+ HIT: You get what you want but at a cost - choose one: take Harm 1 from the firefight, leave behind a wounded crewmate needing evacuation, or alert nearby patrols to your presence with your noisy entrance.
+ MISS: The boarding fails spectacularly. Your enemies capture or kill one of your crew and you must retreat empty-handed while under fire, your grand plan reduced to panicked flight.
+
+2) Daring Escape (RISK +DEX)
+When you pull off a dramatic escape from danger - hot pursuit, collapsing structure, or closing trap - roll+DEX.
+ WIN: You vanish into the void leaving your pursuers grasping at smoke and mirrors. They'll never find you again unless they get lucky, and even then it'll be too late.
+ HIT: You escape but choose one: abandon valuable loot behind you in your haste, leave a trail of clues for determined trackers to follow, or suffer Harm 1 from the ordeal as debris tears at your ship.
+ MISS: Your escape route collapses or is cut off by enemy fire. You're trapped with your enemies closing in and must fight or surrender - no more running away this time.
+
+3) Pirate's Charm (SOCIAL +CHA)
+When you use your reputation, wit, or swagger to talk your way into a deal, past guards, or out of trouble, roll+CHA.
+ WIN: They're completely taken in by your performance. You get exactly what you want and they remember you favourably as the charming rogue who made their dull day interesting.
+ HIT: You achieve your goal but choose one: they demand an unusual personal favour later (and will remind you constantly), you must reveal a genuine secret about yourself that could be used against you, or your cover story contains a flaw someone might notice if they look closely enough.
+ MISS: Your charm backfires - they see through you completely and now distrust not just you but anyone associated with you. Worse, they start spreading the word about how easily you were exposed.
+
+4) Sticky Fingers (STEALTH +INT)
+When chaos erupts around you - firefight, explosion, panic - you can slip something valuable from sight into your possession without rolling. The item must be small enough to conceal and within arm's reach during the confusion. If anyone specifically watches for theft or searches you thoroughly afterwards, they'll discover what you took.
+
+5) Crew's Loyalty (THEMATIC)
+Your ragtag crew follows you because they believe in your vision of glory - or fear what happens if they don't. When morale wavers after a setback or when facing impossible odds, you can rally them by making a personal sacrifice: spend an hour sharing your own rations and supplies equally among all hands, publicly admit fault for the failure before everyone present, or put yourself forward as bait to draw enemy fire away from them. Once rallied this way, they'll push through any obstacle for one more scene before exhaustion sets in - but they won't forget what you did for them.
+
+6) Pirate's Gambit (NARRATIVE +WIS)
+When you risk everything on a bold, audacious move that could change the entire situation - betting your ship, reputation, or life itself on one desperate throw of the dice - roll+WIS.
+ WIN: Your gamble pays off magnificently. You gain a decisive advantage that turns defeat into victory and your legend grows larger than ever before. The stars themselves seem to smile upon you today.
+ HIT: The gambit works but at terrible cost - choose one: lose your most prized possession permanently (and everyone knows which it was), incur a debt to someone dangerous who will collect eventually with interest, or make an enemy of someone powerful enough to hunt you across systems for the rest of your days.
+ MISS: Your bold move fails catastrophically. You've exposed yourself completely and now face consequences far worse than if you'd played it safe - humiliation, ruin, possibly death itself staring back at you from the wreckage of your ambition.
+

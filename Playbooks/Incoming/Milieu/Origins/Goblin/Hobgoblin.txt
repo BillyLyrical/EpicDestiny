@@ -1,0 +1,41 @@
+[II] Hobgoblin | Heart: 2
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Light) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+Hobgoblins are small, ugly, and universally underestimated - which is precisely how they prefer it. They survive not through strength or beauty but through cunning cruelty, rallying lesser goblins into swarms while taunting their enemies into mistakes. Every hobgoblin dreams of commanding respect from those who look down on them, yet achieves this through backstabbing, dirty tricks, and manufactured fear rather than genuine worthiness. Their authority is a performance maintained through constant vigilance; the moment they slip, the horde turns or the superiors laugh. They are perpetual underdogs playing at being warlords, always one clever scheme away from either triumph or exposure.
+
+1) Vicious Taunt (Social +CHA)
+When you insult, demean, or belittle an enemy to provoke them into action, roll+CHA.
+ WIN: They're enraged or demoralised; deal Harm 1 as they falter, and you may act first against them.
+ HIT: Choose one - they focus their fury on you alone, they retaliate with a clumsy attack, or they plot revenge but hesitate now.
+ MISS: They laugh at your taunt or ignore it entirely; someone nearby takes offence to your words instead.
+
+2) Backstab (Combat +STR)
+When you strike an unaware or distracted enemy from concealment, roll+STR.
+ WIN: Deal Harm 3 and catch them completely off guard.
+ HIT: Choose one - deal Harm 2 but reveal yourself, deal Harm 2 but suffer Harm 1 from a counter-strike, or leave your weapon lodged in them dealing Harm 1.
+ MISS: You miss entirely; they're now fully alert and someone else notices the attack.
+
+3) Dirty Tricks (Risk +INT)
+When you use underhanded methods to gain an advantage over opponents, roll+INT.
+ WIN: You outsmart them completely; they're confused and you may act freely while they recover.
+ HIT: Choose one - you offend someone important watching, cause collateral damage that draws attention, or succeed but leave a trace of your involvement.
+ MISS: Your trick backfires; the person you tried to deceive now has leverage over you.
+
+4) Goblin Horde (Narrative +WIS)
+When you rally your hobgoblin allies or summon goblins to swarm foes, roll+WIS.
+ WIN: They overwhelm your enemies, who must flee or face defeat.
+ HIT: Choose one - they cause chaos affecting everyone including you, they disobey a key order of yours, or they'll demand payment for their services later.
+ MISS: The horde turns on you or flees in panic; you're left exposed to your foes.
+
+5) Cunning Escape (Stealth +DEX)
+When you use deception and guile to slip away from danger, roll+DEX.
+ WIN: You vanish under cover of darkness or distraction, leaving no trace.
+ HIT: Choose one - leave something important behind, get separated from your allies, or attract unwanted attention as you flee.
+ MISS: Your escape is spotted; your pursuers now know exactly where you're headed and move to intercept.
+
+6) Command Respect (Social)
+When you assert authority over subordinates or inferiors who question you, choose one:
+- They obey immediately but grumble and plot behind your back.
+- You demonstrate authority through violence; deal Harm 1 to one who questions you most.
+- They comply publicly but sabotage your plans privately when you're not watching.
+

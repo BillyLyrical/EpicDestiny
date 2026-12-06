@@ -1,0 +1,41 @@
+[I] Feral Elf | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+Feral Elves are the wretched, untamed outcasts of the elven world - more akin to rats or goblins than their elegant kin. Small, stinky, and wild, with sharp teeth, matted hair, and a knack for surviving in the most hostile environments, they breed rapidly into chaotic, squabbling packs that scavenge, steal, and fight their way through life. Despite their pitiable appearance, they possess genuine cunning and adaptability that their refined kin lack. To encounter a Feral Elf is to face a whirlwind of chaos - as dangerous as it is pitiable, as clever as it is foul. They prove that survival belongs not to the graceful but to those willing to be small, numerous, and utterly unkillable.
+
+1) Scavenger's Nose (Exploration +WIS)
+When you sniff out food, treasure, or danger in a ruined or wild area, roll+WIS.
+ WIN: You find exactly what you need plus something useful - an extra ration, hidden trap location, or trinket worth trading.
+ HIT: You find it, but it's guarded by something small and vicious, spoiled, or leaves a trail back to your camp.
+ MISS: You attract the attention of something that was hiding better than you are; it now knows where you are.
+
+2) Swarm Call (Social +CHA)
+When you call upon your kin for aid in a desperate moment, roll+CHA.
+ WIN: A swarm of feral elves descends on your problem - overwhelming enemies or solving the issue through sheer numbers and chaos.
+ HIT: They come, but they're unruly - they'll help but also scavenge whatever's nearby and argue about who gets what.
+ MISS: Your kin are too busy breeding or fighting among themselves; you hear their squabbling but no one arrives.
+
+3) Rat's Cunning (Thematic +INT)
+When you devise a sneaky, underhanded plan that plays to your wretched nature, roll+INT.
+ WIN: Your plan works flawlessly - enemies are outmaneuvered and you gain the upper hand with no loose ends.
+ HIT: It works, but requires a risky compromise or leaves something valuable behind as evidence of your passage.
+ MISS: The plan backfires spectacularly; your enemies see through it and now know exactly how small-minded you are.
+
+4) Stink of Survival (Risk +CON)
+When you unleash your natural stench to repel, distract, or mark territory, roll+CON.
+ WIN: Your odor is so foul that enemies gag, flee, or become incapacitated; allies remain unaffected by their own resilience.
+ HIT: It works on enemies but your allies also suffer - they take Harm 1 from the fumes while nearby.
+ MISS: Your stench attracts something worse - a predator drawn to the smell of weakness and decay.
+
+5) Feral Frenzy (Combat +STR)
+When you lash out in a wild, uncontrolled attack driven by pure instinct, roll+STR.
+ WIN: You deal Harm 3 to your target but are left exhausted and vulnerable for a moment.
+ HIT: You deal Harm 2 but also strike something or someone you didn't mean to - choose what else takes Harm 1.
+ MISS: You lose control completely; attack the nearest creature, friend or foe, dealing it Harm 2 while taking Harm 1 yourself.
+
+6) Eyes in the Dark (Stealth +DEX)
+When you navigate or hunt in complete darkness where others would be blind, roll+DEX.
+ WIN: You move effortlessly, spotting hidden dangers and prey; you gain a Clue about what lurks nearby.
+ HIT: You find your way but disturb something lurking in the shadows - it stirs but hasn't noticed you yet.
+ MISS: You become hopelessly lost or stumble into a trap; take Harm 1 and something in the dark takes notice of your clumsiness.
+

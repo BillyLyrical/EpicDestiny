@@ -1,0 +1,44 @@
+[II] Fairy Godmother | Heart: 2
+Caster: Level II: Arcane (Transmutation, Illusion)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Kit(Esoteric)
+
+The Fairy Godmother is not a kindly old lady but an ancient weaver of fate who deals in enchantments that always carry a price. Her magic transforms and elevates, yet every gift conceals a hidden cost - time limits, fragile illusions, wishes granted with ironic twists. She sees mortals as children playing with forces they cannot comprehend, doling out tests and trials disguised as blessings. Beneath her benevolent smile lies the cold wisdom of one who has watched countless stories unfold and knows that beauty and truth are rarely the same thing. Her wand does not create; it rearranges, trading one problem for another more elegant one.
+
+Cantrips:
+- Sparkle of Hope: Create a momentary burst of joy or inspiration that fades into longing.
+- Charm of the Ball: Enchant clothing to draw attention, but also unwanted scrutiny and jealousy.
+- Dust of Dreams: Induce a vision or dream that is unsettling and hard to interpret.
+- Song of the Nightingale: Summon a beautiful melody carrying an undercurrent of sadness.
+- Light of the Moon: Provide magical illumination that reveals hidden dangers or secrets.
+- Thread of Fate: Mend a torn object or bind a wound with faintly glowing thread.
+
+1) Wand of Wishes (Narrative +CHA)
+When you grant a wish with a wave of your wand, roll+CHA.
+ WIN: The wish is granted exactly as intended but carries a subtle unintended consequence - the GM describes one small ironic twist that will matter later. You gain a Clue about what that twist is.
+ HIT: The wish is granted but flawed or incomplete in a specific way you choose from: it affects only part of what was wished for; it works but draws unwanted attention; it succeeds at a cost to someone nearby who takes Harm 1.
+ MISS: The wish backfires spectacularly - the GM chooses one: the wisher gets exactly what they asked for in the worst possible way; something else entirely happens that creates immediate danger (Harm 2 to nearest person); or your wand cracks and you lose it until repaired.
+
+2) Bibbidi-Bobbidi-Boo (Magic +INT)
+When you transform someone or something with a spell, roll+INT.
+ WIN: The transformation is flawless and reveals a hidden truth about the subject to you as a Clue. You choose its specific nature within reason.
+ HIT: The transformation works but is unstable - it will revert at an inconvenient moment determined by the GM, or it affects something else nearby as well in a minor way.
+ MISS: The spell goes awry grotesquely - the subject becomes a hybrid of what you intended and something random (GM decides), taking Harm 1 from the magical stress.
+
+3) Midnight's Toll (Thematic)
+When you impose a time limit or condition on your magic to make it stronger, state the deadline clearly. The magic works perfectly until then, but when the time comes, everything reverts instantly and everyone affected must immediately deal with the sudden change - no gradual transition, no warning. If anyone is caught unprepared, they take Harm 1 from the shock of reversal.
+
+4) Glass Slipper's Test (Social +WIS)
+When you set a test or trial to prove someone's worthiness, roll+WIS.
+ WIN: The test reveals their true nature and deepest flaw to you as a Clue. They must face it honestly for the first time.
+ HIT: The test works but is harsher than intended - they pass but are humiliated, or fail but learn something valuable about themselves that they resent knowing.
+ MISS: The test backfires - their flaws are magnified rather than revealed, and they become more entrenched in their worst tendencies. They take Harm 1 from the psychological strain.
+
+5) Veil of Enchantment (Performance +CHA)
+When you cloak someone or something in an illusion of beauty or grandeur, roll+CHA.
+ WIN: The illusion is flawless and convinces everyone who sees it. You learn one dark truth hidden beneath the surface as a Clue.
+ HIT: The illusion works but is fragile - one specific person or event will see through it (GM chooses), or it requires constant maintenance from you.
+ MISS: The illusion falters catastrophically, revealing not just reality but something worse than reality - everyone affected takes Harm 1 and the GM describes what horrifying glimpse they had.
+
+6) Whispers of the Stars (Exploration)
+When you consult the heavens for guidance or insight, choose your price: a memory you forget forever; a truth about yourself you must accept; or a favour owed to fate that will be called in later. The stars speak clearly and give you one specific Clue about what you asked, but their wisdom is always tinged with melancholy - they know how all stories end.
+

@@ -1,0 +1,38 @@
+[II] Celtic Warrior | Heart: 3
+Signature: Looks(Imposing) Background(Rural) Drive(Protection) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Combat, Survival)
+
+A fierce frontier warrior bound by ancient codes of honour that both elevate and trap them. They seek glory in battle but must prove their worth through oaths that can undo them. Their loyalty to comrades is absolute yet their pride makes them vulnerable to manipulation through those very bonds. They speak like bards but fight like farmers with spears, caught between grand heroic self-image and the muddy reality of frontier warfare.
+
+1) Cétach Charge (COMBAT +STR)
+When you lead a spear charge against an enemy line or formation, roll+STR.
+ WIN: You break through; enemies in your path take Harm 2 and must retreat or fall.
+ HIT: Your strike is true but momentum carries you past - deal Harm 1 to all in path, or stop at one target for Harm 3.
+ MISS: Your charge is met head-on; you take Harm 2 from shields and spears thrust back at you.
+
+2) Fianna Bond (SOCIAL +CHA)
+When you rally your comrades before a fight or stand beside them under pressure, roll+CHA.
+ WIN: They move as one; each ally gains an opening against their foe this scene.
+ HIT: They are inspired but divided - pick two allies who coordinate perfectly while the rest act alone.
+ MISS: Your words fall flat; one comrade questions your leadership openly to everyone's ears.
+
+3) Geis Bound (THEMATIC +WIS)
+When you swear a geis, an oath binding your honour and fate, roll+WIS.
+ WIN: The geis takes hold; state it clearly. Until fulfilled, you cannot be surprised or caught off-guard.
+ HIT: You are bound but the terms twist slightly in ways you will discover later.
+ MISS: The geis forms around something unintended; the GM names a restriction that will test you severely.
+
+4) Féth Fíada (EXPLORATION)
+You can track any creature or person through wilderness terrain given fresh signs. You know when prey is near, when hunters watch, and which paths lead to water or shelter. This takes time but never fails if the trail exists.
+
+5) Cuileann's Mending (RECOVERY)
+When you tend wounds in the field with herbs, poultices, and steady hands, choose:
+- Spend an hour binding your own wounds; reduce Harm by 1.
+- Bind a comrade's wounds; they reduce Harm by 1 but must rest until tomorrow.
+- Apply a bitter draught to stave off infection; the wounded person takes no further Harm from their injuries today but suffers Harm 1 from the medicine itself.
+
+6) Dorchú Reading (RISK +INT)
+When you read the signs of the land - bird flight, wind direction, animal behaviour, weather patterns - roll+INT.
+ WIN: You gain a Clue about what lies ahead or what danger approaches.
+ HIT: You sense something but it is ambiguous; the GM gives you two possible interpretations, one true.
+ MISS: You misread the signs entirely and walk into exactly what you hoped to avoid.
+

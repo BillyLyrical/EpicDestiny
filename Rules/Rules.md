@@ -142,20 +142,17 @@ When the crew reaches safe harbour at the end of a job, expedition, or session a
 * **Compare Notes:** Play a short scene with another character exploring clashing or aligning Milieus or Modes to establish a shared pact, secret, or vulnerability.
 
 
-
----
-
 ### Quick Scaling Note for Crowd & Tier III Domain Play
 
 * **Crowd Classes:** Treat **Strain** as group cohesion or momentum when a mob, crew, or gang acts together; when a Crowd **Snaps**, the group scatters, panics, or loses discipline for the scene.
 * **Tier III Domain Play:** Scale **Strain** to faction unrest, command fatigue, or stretched reserves; scale **Clues** to intelligence dossiers, informants, and long-range plots; and scale **Close the Chapter** to seasonal lulls, garrison rotation, and diplomatic resets between campaigns.
 
 
-============================
+---
+
+# Heart and Harm
 
 Here is a sketch of two simple, interchangeable wound systems for *Epic Destiny* - one built around **Dungeon World-style HP** and the other around **Modern Conditions** - both wired straight into your **Heart (1-5)** track, **Harm (1-5)** ratings, **armour**, and **tags**, with zero extra roll bloat. A campaign picks one before play starts.
-
----
 
 ## Shared Foundation (Both Systems)
 
@@ -181,8 +178,6 @@ This option keeps things familiar for players coming from classic fantasy or OSR
 * **Heart & 0 HP:**
 * Whenever you drop to **0 HP**, mark **1 Heart** lost, reset your HP pool to full (or clear back up above zero), and describe how you stay standing - or go down hard if the hit came with a lethal tag.
 * If you lose your **last Heart** (down to 0 Heart), you are **Out of the Action / Dying** - your fate rests on the fiction, allies' moves, or a last-gasp choice rather than an automatic instant death.
-
-
 * **Armour & Tags in Action:** Heavy plate or shields give `armour 1` or `armour 2`; a `heavy` or `worn` armour tag might mean it slows you down or can be **Ablated / Ruined** to block a big blow (`4-5 Harm`).
 
 ---
@@ -210,14 +205,12 @@ This option ditches big HP pools and tracks damage directly through **Heart (1-5
 * Pick **Option B (Modern Conditions)** if you want injuries to read like a story - *Limping*, *Bleeding*, *Rattled* - with sharp consequences in noir, thriller, sci-fi, or gritty campaigns.
 
 
-===============
-
-
-Here is how **Crowd** classes (mobs, crews, gangs, retinues) and **Tier III Domain** play (strongholds, factions, supply lines, armies) map onto both the **Dungeon World HP** and **Modern Conditions** wound systems in *Epic Destiny*, using the shared **Heart (1-5)** track, **Harm (1-5)** ratings, **armour**, and **tags**.
-
 ---
 
+
 ## Core Scaling Principle (Both Wound Systems)
+
+Here is how **Crowd** classes (mobs, crews, gangs, retinues) and **Tier III Domain** play (strongholds, factions, supply lines, armies) map onto both the **Dungeon World HP** and **Modern Conditions** wound systems in *Epic Destiny*, using the shared **Heart (1-5)** track, **Harm (1-5)** ratings, **armour**, and **tags**.
 
 At wider scale, you do not track every guard or cobblestone. Instead, the **Heart (1-5)** track represents collective staying power or institutional resilience, **Harm (1-5)** measures the severity of a blow against the group or holding, and **armour / tags** represent shields, fortifications, riot gear, supply lines, or morale traits.
 
@@ -278,14 +271,14 @@ At wider scale, you do not track every guard or cobblestone. Instead, the **Hear
 | **Domain + Conditions** | Institutional/strategic resilience | Attaches domain tags (*Supply Pinch*, *Unrest*) + Heart loss | Strategic collapse; rivals gain leverage/ground | Political intrigue, cold wars, fractured realms |
 
 
-============================
+---
 
+# Tags
 
 Here is a compact tag kit for version 1 of *Epic Destiny* that works identically across **Dungeon World HP** and **Modern Conditions**, and scales cleanly from lone operators to **Crowds** and **Tier III Domains**.
 
 Tags stay short, descriptive, and actionable - they shape fictional positioning, modify **Harm (1-5)** or **Strain**, or give the GM clear leverage without turning combat into a spreadsheet.
 
----
 
 ## Weapon & Attack Tags
 
@@ -337,7 +330,6 @@ In **Modern Conditions**, conditions are the primary fallout of **Harm (1-5)** a
 | **Hazard** | `dangerous`, `tight`, `volatile`, `ongoing` | Drives positioning, **Harm**, or **Strain** | Drives positioning, conditions, or **Strain** |
 
 
-========================
 
 
 

@@ -1,0 +1,38 @@
+[I] Scholar | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Scholarly)
+
+The scholar pursues truth through relentless study, armed with books, notes, and an encyclopaedic memory that serves them well in libraries but poorly at parties. They illuminate hidden facts while remaining blissfully unaware of social subtleties, delivering brilliant insights wrapped in awkward delivery. Their greatest strength - knowing too much - becomes their liability when truths prove inconvenient or embarrassing to those around them.
+
+1) Pore Over Evidence (Exploration +WIS)
+When you examine or study something closely for clues or hidden meaning, roll+WIS.
+ WIN: You notice something important and ask the GM one question about it; they answer truthfully.
+ HIT: You notice something important but the GM asks you a question in return; you must answer truthfully.
+ MISS: You notice something dangerous or disturbing that draws unwanted attention to your investigation.
+
+2) Recite from Memory (Thematic +INT)
+When you spout lore or recall facts about a subject to inform or impress, roll+INT.
+ WIN: The GM tells you something interesting and useful; gain 1 Clue.
+ HIT: The GM tells you something interesting but not obviously useful; you must figure out how to apply it.
+ MISS: You confidently state something that seems true but is actually false, embarrassing yourself or misleading others.
+
+3) Consult the Archives (Risk +CON)
+When you research a topic by reading through books, scrolls, or documents, roll+CON.
+ WIN: You gain accurate, useful information and identify a practical application; gain 1 Clue.
+ HIT: You gain useful information but choose one: it takes longer than expected, draws unwanted attention, or comes with a cost or condition.
+ MISS: You find false or misleading information, or trigger a trap hidden in the material (take Harm 1).
+
+4) Deliver a Lecture (Social +CHA)
+When you teach or explain something to someone who needs to understand it, roll+CHA.
+ WIN: They grasp it fully and are impressed; they owe you a favour or become loyal to your cause.
+ HIT: They understand but choose one: they're bored by parts, skeptical of your sources, or demand something in return for your instruction.
+ MISS: You explain it poorly or condescendingly; they feel offended or hostile toward you.
+
+5) Ingenious Solution (Crafting +INT)
+When you devise a plan, solution, or invention to solve a problem, roll+INT.
+ WIN: Your solution works perfectly and elegantly addresses the issue at hand.
+ HIT: It works but choose one: it's complicated or risky, temporary or unstable, or has an unintended side effect.
+ MISS: Your solution fails miserably or backfires horribly, making the situation worse than before.
+
+6) Awkward but Earnest (Social)
+When you approach someone with genuine curiosity rather than calculation, they will answer your questions honestly even if wary of others. If you try to be clever or manipulative instead, roll+CHA: on 10+ you succeed; on 7-9 you get what you want but reveal something embarrassing about yourself; on a miss you offend them and lose their trust permanently.
+

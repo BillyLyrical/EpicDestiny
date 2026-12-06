@@ -1,0 +1,49 @@
+[II] Franken Orc | Heart: 4
+Signature: Looks(Eccentric, Exotic) Background(Outsider) Drive(Survival) Weapon(Heavy) Armour(Exotic) Mobility(Augmented) Kit(Medical)
+
+A Frankenstein abomination of an orc, you've had your body rebuilt from the spare parts of fallen enemies, beasts, and worse. Each graft makes you stronger but also more alien - a twitching, leaking patchwork that fights with limbs not quite yours and sees through eyes that weep constantly. You endure the pain because it's the only way to survive in this world, even if it means becoming something your former comrades would spit on. Your body is a monument to orcish ingenuity and desperation stitched together with sinew thread and hope.
+
+Cantrips (graft abilities):
+- Stitch a wound shut with sinew thread to recover Harm 1.
+- Make one grafted eye glow red to signal allies across distance.
+- Cause a limb to twitch and spasm, distracting an enemy for a moment.
+- Secrete corrosive slime from tentacle grafts dealing Harm 1.
+- Grow temporary bone spikes along your arms for defense.
+- Release a foul stench that repels small creatures and insects.
+
+1) Grafted Fury (COMBAT +STR)
+When you swing your stitched-together limbs at a foe, roll+STR.
+ WIN: Deal Harm 3 and grapple another enemy with a spare limb.
+ HIT: Deal Harm 2 but one graft spasms, striking an ally or yourself for Harm 1.
+ MISS: Your limbs tangle; take Harm 2 as the grafts tear at each other in frustration.
+
+2) Beast Legs (RISK +DEX)
+When your animal grafted legs urge you to bolt or charge beyond reason, roll+DEX.
+ WIN: Move through any terrain and strike first in the next exchange.
+ HIT: You move with terrifying speed but overshoot, ending up exposed.
+ MISS: The beast part takes over; you charge at whatever seems most threatening for Harm 2 to it or yourself.
+
+3) Patchwork Endurance (RECOVERY +CON)
+When you're bleeding out and need to keep fighting, roll+CON.
+ WIN: Stitch yourself back together; recover from all Harm this scene.
+ HIT: You hold together but one graft fails - lose a limb's function or attract scavengers.
+ MISS: Your body begins to unravel; take Harm 3 as the GM describes which part gives way first.
+
+4) Many-Eyed Sight (EXPLORATION +WIS)
+When your cluster of grafted eyes strain to see what others miss, roll+WIS.
+ WIN: Gain a Clue about hidden dangers, secrets, or paths ahead.
+ HIT: You see too much - gain the Clue but also a vision that haunts you.
+ MISS: The eyes weep and scream; take Harm 1 and lose sight as ichor blinds you.
+
+5) Monstrous Presence (SOCIAL +CHA)
+When you confront someone with your stitched-together horror, roll+CHA.
+ WIN: They yield to your presence, revealing what they know or backing down.
+ HIT: They're shaken but hold their ground; one of your grafts reacts to them unpredictably.
+ MISS: Your appearance triggers panic - they attack or flee screaming, and your own body parts seem to agree with the fear.
+
+6) Feed the Grafts (THEMATIC +CON)
+When you consume raw flesh to keep your modifications alive, roll+CON.
+ WIN: Your grafts settle; choose one to function perfectly until next fed.
+ HIT: The grafts are satisfied but demand more soon; they'll fail within 24 hours without feeding.
+ MISS: The hunger spreads; take Harm 1 and must feed again within an hour or your body begins consuming itself.
+

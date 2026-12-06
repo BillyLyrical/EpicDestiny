@@ -1,0 +1,50 @@
+[II] Crusader | Heart: 4
+Caster: Level I: Divine (Blessing)
+Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Martial) Armour(Heavy) Mobility(Foot) Kit(Combat)
+
+The Crusader fights not merely with steel but with conviction, carrying the weight of divine mandate on their shoulders and in their sword arm. They see the world through the lens of sacred conflict - every battle a chapter in the eternal struggle between light and darkness, order and chaos. Their faith is both shield and weapon, inspiring allies to stand firm while reducing enemies to ash before holy fire. Yet certainty breeds its own perils: oaths made in passion become chains, declarations of evil provoke wars, and prayers unanswered test even the sturdiest soul. The Crusader must balance zeal with wisdom, knowing that heaven's signs are often subtle and human judgement frequently flawed.
+
+Cantrips (learn 1 per level):
+- Warm cold hands or feet
+- Light a candle without match
+- Purify a cup of water
+- Mend a torn cloth
+- Silence a noisy object for a moment
+- Make food taste slightly better
+
+1) Pray for Sign (Thematic +WIS)
+When you kneel in prayer before a decision or crisis, asking your deity to guide you...
+ WIN: A clear sign arrives - a voice, vision, or event that reveals the right path. Gain a Clue about what to do.
+ HIT: The sign is ambiguous; it could mean two things. Describe both possibilities and choose which to follow.
+ MISS: Silence from above. Take Harm 1 (spiritual doubt) and your next prayer this session must be made in public, where all can hear.
+
+2) Holy Strike (Combat +STR)
+When you strike an enemy with righteous conviction, channeling faith into your blow...
+ WIN: Deal Harm 3 to the target. If you've previously declared them evil or they bear a known mark of opposition to your faith, deal Harm 4 instead.
+ HIT: Deal Harm 2 but your holy symbol or blessed weapon suffers a visible flaw - describe it (cracked hilt, tarnished cross, etc.).
+ MISS: Your fervor makes you reckless; you swing past them and take Harm 1 from their counter-attack.
+
+3) Righteous Fury (Risk +CON)
+When struck down in battle or facing certain death...
+ WIN: Divine fire ignites within you. Rise immediately, deal Harm 2 to your nearest enemy, and press on as if unharmed for the rest of this encounter.
+ HIT: Deal Harm 1 but your fury blinds you - attack whoever stands closest, friend or foe (GM decides who that is).
+ MISS: The weight of mortality crushes you; take Harm 2 and collapse, needing aid to stand again.
+
+4) Rally the Faithful (Social +CHA)
+When you inspire allies with words of faith before a challenge...
+ WIN: Choose 3: each ally heals Harm 1, no one fears what comes next, all act in perfect unison for this task, or your words reach beyond the group to draw aid.
+ HIT: Choose 2 but your impassioned speech draws unwanted attention from nearby enemies or authorities.
+ MISS: Your rhetoric falls flat; an ally openly questions your leadership and voices doubt to everyone present.
+
+5) Swear Oath (Narrative +INT)
+When you swear a solemn oath before witnesses, binding yourself by divine law...
+ WIN: Until fulfilled or broken, when you act upon the oath describe how heaven aids you - the GM must honor it as a concrete benefit in the fiction.
+ HIT: Same benefit but also take on a visible burden - a mark, scar, or token that reminds all of your vow and its weight.
+ MISS: The oath escapes your lips unformed; take Harm 1 (shame) and must swear again when circumstances permit.
+
+6) Declare Evil (Social +WIS)
+When you gaze into someone's eyes and pronounce judgement on their soul...
+ WIN: You perceive their true nature clearly. Gain a Clue about what they hide or plan, and those who hear your declaration take notice.
+ HIT: You sense something wrong but cannot name it; the person becomes defensive and openly hostile toward you.
+ MISS: You misjudge them entirely - they're innocent or even good. Take Harm 1 (guilt) and must publicly acknowledge your error.
+

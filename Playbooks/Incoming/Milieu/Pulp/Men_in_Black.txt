@@ -1,0 +1,41 @@
+[II] Men in Black | Heart: 2
+Signature: Looks(Polished) Background(Military) Drive(Duty) Weapon(Exotic) Armour(Light) Mobility(Vehicle) Kit(Technical,Subterfuge)
+
+A Men in Black agent is a government operative tasked with monitoring alien activity on Earth and keeping the existence of extraterrestrials secret from the general public. Armed with advanced gadgets, memory-erasing technology, and an unshakeable sense of duty, they blend bureaucratic procedure with extraordinary combat capability. They work in pairs, relying on their partner's skills while maintaining a carefully curated image of ordinary authority. Their greatest challenge isn't defeating aliens - it's making sure nobody ever knows the encounter happened at all.
+
+1) Neuralyzer (Thematic +CHA)
+When you use a memory-erasing device on someone who witnessed something they shouldn't have, roll+CHA.
+ WIN: You can implant any new memory you choose in their mind.
+ HIT: You can only implant a vague or generic memory - the GM decides what it is.
+ MISS: The device malfunctions; they remember more vividly than before and become suspicious of everyone around them.
+
+2) Alien Expert (Exploration +INT)
+When you consult your knowledge about an alien species, technology, or custom, roll+INT.
+ WIN: The GM tells you something interesting and useful about it.
+ HIT: The GM tells you something interesting but not directly applicable to your current problem.
+ MISS: Your information is outdated or wrong; the GM tells you a fact that misleads you.
+
+3) Undercover (Stealth +DEX)
+When you blend in with a crowd, group of aliens, or unfamiliar social setting, roll+DEX.
+ WIN: You move around unnoticed and can gather any information available to those present.
+ HIT: You remain unnoticed but attract the unwanted attention of one person who watches you closely.
+ MISS: Someone spots you as an outsider; they call out your presence to others nearby.
+
+4) Intimidate (Social +STR)
+When you use your authority, badge, or weapons to compel someone into compliance, roll+STR.
+ WIN: They do exactly what you want and ask no questions.
+ HIT: They comply but demand something in return or make a note to report/escape later.
+ MISS: They resist openly or draw their own weapon; the situation escalates immediately.
+
+5) Gadgeteer (Risk +WIS)
+When you deploy a specialized gadget or device to solve an immediate problem, roll+WIS.
+ WIN: It works perfectly as designed and impresses at least one observer.
+ HIT: It achieves its purpose but with an unexpected side effect that complicates matters.
+ MISS: The gadget malfunctions catastrophically, creating a new problem worse than the original.
+
+6) Partner (Social +CHA)
+When you rely on your partner's skills during a tense situation where timing is critical, roll+CHA.
+ WIN: Your partner acts at exactly the right moment; their action succeeds beyond expectation and creates an opening for you.
+ HIT: Your partner helps but makes one noticeable error that draws attention to both of you.
+ MISS: You misjudge your partner's capabilities or intentions; they act against what you needed, putting you both in danger.
+

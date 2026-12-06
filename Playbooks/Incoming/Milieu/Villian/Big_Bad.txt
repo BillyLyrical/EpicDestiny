@@ -1,0 +1,40 @@
+[III] Big Bad | Heart: 4
+Signature: Looks(Imposing) Background(Ellite) Drive(Ambition) Weapon(Exotic) Armour(Heavy) Mobility(Vehicle) Kit(Influence)
+
+You are the shadow that falls across the world, the force of corruption and domination that heroes must ultimately confront. Whether fallen champion, tyrant ascendant, or harbinger of chaos, you manipulate events from behind velvet curtains while your minions do the dirty work. Your grand schemes reshape nations and destinies, yet petty betrayals and inconvenient truths constantly threaten to unravel your carefully constructed web of power. You believe yourself indispensable to the world's fate - for better or worse - and you will burn everything down before admitting otherwise.
+
+1) Corrupt The Pure (Social +CHA)
+When you tempt or manipulate someone into serving your cause by appealing to their deepest desires, roll+CHA.
+ WIN: They fall under your influence with genuine conviction and do your bidding faithfully.
+ HIT: They agree to help but choose one: demand something in return, their actions draw unwanted attention, or they secretly plot against you.
+ MISS: Your attempt backfires; they become your most determined enemy and reveal your involvement to those nearby.
+
+2) The Puppetmaster (Thematic +INT)
+When you manipulate events from behind the scenes through proxies, schemes, and carefully placed agents, roll+INT.
+ WIN: Your plan unfolds perfectly; heroes are caught in your web and you gain a Clue about their next move.
+ HIT: Your plan works but choose one: heroes uncover a clue about your involvement, your minions question your leadership, or the plan takes longer than expected to unfold.
+ MISS: Your manipulation is exposed; heroes now know you are behind it and are one step closer to stopping you.
+
+3) Raise The Stakes (Narrative +WIS)
+When you escalate a situation to make it more dangerous for everyone involved, including yourself, roll+WIS.
+ WIN: You gain control of the situation; everyone must react to your escalation and heroes are forced onto the defensive.
+ HIT: Your escalation works but choose one: you draw unwanted attention from powerful forces beyond your control, you alienate an ally who defects, or heroes find a way to turn part of it to their advantage.
+ MISS: Your escalation spirals out of control; you scramble to survive the fallout and take Harm 1 from the chaos you unleashed.
+
+4) Unleash The Horde (Combat +STR)
+When you send your minions or forces to attack, intimidate, or overwhelm a target, roll+STR.
+ WIN: Your forces overwhelm the target; they must retreat, surrender, or suffer Harm 2 from your assault.
+ HIT: Your attack succeeds but choose one: your forces take heavy casualties and are weakened for future engagements, heroes gain valuable intel about your plans from survivors, or your attack draws attention from a powerful third party who now watches you.
+ MISS: Your forces are defeated; your enemies are emboldened and you lose a significant portion of your available strength.
+
+5) Twist The Knife (Social +CHA)
+When you exploit a hero's known weakness, failure, or emotional vulnerability in conversation or confrontation, choose how much pressure to apply without rolling.
+Apply light pressure: You wound their confidence; they hesitate before acting and must spend a Clue to recover their resolve.
+Apply heavy pressure: You break their spirit temporarily; they take Harm 1 from the psychological blow but gain +1 forward against you specifically as they rally their anger.
+This move cannot be used on someone who has never failed or shown weakness in your presence.
+
+6) The Final Gambit (Thematic +INT)
+When all other schemes have failed and you commit to your ultimate plan, weapon, or revelation that will reshape the world, describe what it is and its personal cost to you.
+If heroes interrupt before completion: Your gambit fails catastrophically; they gain a decisive advantage and you are exposed at your most vulnerable moment.
+If heroes cannot stop it in time: The world trembles before your power; impose one major change on the campaign setting that favours your cause, but accept one permanent personal cost or limitation as the price of this transformation.
+

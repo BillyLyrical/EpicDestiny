@@ -1,0 +1,41 @@
+[II] Ars Apprentice | Heart: 2
+Caster: Level I: Arcane (Evocation)
+Signature: Looks(Unassuming) Background(Academic) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+You were never meant to know these secrets. But you watched, listened, and stole pages from the grimoire when your master slept. Now magic stirs in your bones along with dread of discovery. Every spell you cast is theft; every triumph risks exposure. You hunger for power while pretending incompetence, building a foundation of stolen knowledge that could make you equal to - or greater than - those who taught you nothing but how to serve.
+
+Cantrips: Light a candle without match; mend torn paper with whispered word; chill spilled wine back to liquid; make your shadow briefly detach and wave; cause ink to write one line on its own; summon faint smell of ozone when lying.
+
+1) Mimic A Master's Spell (Magic +INT)
+When you cast a spell you have only seen your master perform, roll+INT.
+ WIN: It works as intended. No one suspects the source.
+ HIT: It works but with a flaw - louder, brighter, or leaves a trace another mage would notice. Choose which.
+ MISS: The spell backfires or fizzles. Your master felt the disturbance and is now watching you more closely.
+
+2) Snoop In The Sanctum (Stealth +DEX)
+When you search your master's private chambers for secrets, roll+DEX.
+ WIN: You find something useful - a reagent, cipher, or half-finished spell - and escape unseen.
+ HIT: You get what you came for but leave a clue: displaced book, smudged sigil, or lingering scent of your perfume.
+ MISS: You are caught or nearly so. Your master sets a trap, ward, or familiar to follow you.
+
+3) Lie About Your Abilities (Social +CHA)
+When you conceal your true magical knowledge from your master, roll+CHA.
+ WIN: They believe you and offer a new superficial task, buying you time.
+ HIT: They do not fully believe you but choose not to press. Extra chores or restricted library access result.
+ MISS: They see through you with disappointment, not anger. They begin subtly testing you from now on.
+
+4) Improvise With Scraps (Crafting +INT)
+When you cobble together a magical solution from stolen knowledge and scraps, choose one consequence:
+- It works now but frays later, failing at the worst moment unless stabilised with time and risk
+- It is unstable and dangerous to bystanders within arm's reach
+- It draws attention with unnatural sparks, chills, or whispers only animals hear
+
+5) Overreach Beyond Training (Risk +CON)
+When you cast a spell far beyond your formal education, roll+CON.
+ WIN: The magic obeys you. For a moment, you feel like your master's equal.
+ HIT: It works but drains you - take Harm 1 or the magic leaves a permanent mark on body or soul.
+ MISS: The spell consumes you. You survive but your master now knows exactly how much you have stolen. And they are coming.
+
+6) The Grimoire's Price (Permission)
+When you possess a stolen grimoire or artifact, you may consult it for arcane knowledge beyond your training once per session. Each consultation requires time alone with the item and leaves you vulnerable - if discovered during this study, take Harm 2 and the item is confiscated by whoever finds you.
+

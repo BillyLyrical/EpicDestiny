@@ -1,0 +1,43 @@
+[II] The Munchkin | Heart: 3
+Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Technical)
+
+The Munchkin is a power-gamer incarnate, obsessed with optimization, rule exploitation, and stacking advantages to create an absurdly overpowered character. They approach every situation as a puzzle to be solved through min-maxing, treating allies as accessories to their build and encounters as obstacles to be cheesed rather than experienced. Their tragicomic flaw is sacrificing genuine connection and spontaneity for hollow victory - they win everything but enjoy nothing, forever calculating the next advantage while missing the adventure itself.
+
+Cantrips:
+- Detect Magic Items (sense nearby enchanted objects)
+- Mending (repair minor damage to gear)
+- Light (illuminate dark areas)
+- Prestidigitation (minor magical tricks and effects)
+- Identify (learn properties of an item)
+- Mage Hand (manipulate objects at a distance)
+
+1) Rules Lawyer (SOCIAL +INT)
+When you cite an obscure rule or exploit a technicality to gain advantage in a dispute or encounter, roll+INT.
+ WIN: Your interpretation stands - you bypass the challenge entirely or gain a decisive edge that everyone must accept.
+ HIT: You win on the letter of the law but choose 1: your allies feel cheated; the ruling creates an awkward precedent; someone vows to find a counter-rule later.
+ MISS: Your citation is challenged and found wanting - you lose face, the dispute turns against you, and everyone now watches for your next legalistic attempt.
+
+2) Item Hoarder (THEMATIC)
+You carry an absurd collection of magic items, potions, and gear. When facing any challenge, declare a relevant item from your hoard that trivializes one aspect of it - the GM must accept this but may impose one complication: the item is nearly consumed; using it attracts attention; or another party member claims rightful ownership.
+
+3) Min-Max Build (RISK +WIS)
+When you've prepared specifically for a known type of threat, roll+WIS.
+ WIN: Your build is perfect - you overcome the threat with barely any effort and emerge essentially unscathed.
+ HIT: You succeed but choose 1: your specialized gear takes damage; your approach leaves you open to an unexpected secondary threat; your allies feel redundant.
+ MISS: The threat proves immune or resistant to your optimized strategy - you're caught flat-footed, take Harm 2, and must improvise without your prepared advantages.
+
+4) One-Man Army (COMBAT +STR)
+When you charge into a fight against multiple foes, intending to handle it alone, roll+STR.
+ WIN: You mow through the opposition effortlessly - deal Harm 3 to each foe and they break or flee.
+ HIT: You dominate but choose 1: take Harm 2 from their combined attacks; your allies get caught in the crossfire (Harm 1); you exhaust yourself and must rest before the next fight.
+ MISS: The numbers overwhelm you - take Harm 3, drop one item of your choice, and your foes press the advantage while your allies scramble to help.
+
+5) Cheese the Encounter (EXPLORATION +DEX)
+When you use an unconventional shortcut or game-breaking tactic to bypass a challenge, roll+DEX.
+ WIN: Your cheese works perfectly - you skip the entire encounter and gain whatever reward it would have offered.
+ HIT: You bypass most of it but choose 1: you miss a Clue that was hidden in the encounter; your shortcut creates a new minor problem elsewhere; someone notices your cleverness and takes note.
+ MISS: Your tactic backfires spectacularly - you trigger the challenge prematurely, take Harm 1, and now face it without your element of surprise.
+
+6) Party Accessory (SOCIAL +CHA)
+You treat party members as extensions of your build. When entering a situation, assign each ally a specific role that synergizes with your plan. Each ally who accepts may act first in the encounter but must follow your lead - if they deviate or fail, you lose one item from your hoard to cover the mistake.
+

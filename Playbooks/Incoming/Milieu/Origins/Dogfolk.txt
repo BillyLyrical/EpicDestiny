@@ -1,0 +1,38 @@
+[I] Dogfolk | Heart: 2
+Signature: Looks(Imposing) Background(Rural) Drive(Duty) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A dogfolk is a loyal, instinct-driven creature who thrives in the company of their pack. They possess keen senses and fierce physical abilities but are prone to distraction by base urges and trivial stimuli. Their greatest strength - unwavering loyalty - can also become their undoing when exploited or misdirected. Dogfolk face constant prejudice from more "civilised" races, learning to endure slights with dignity while keeping a watchful eye on those who underestimate them.
+
+1) Pack Tactics (COMBAT +CHA)
+When you fight alongside your allies as a pack, roll+CHA.
+ WIN: You move as one creature; deal Harm 2 and choose one: knock them down, disarm them, or pin them against the wall.
+ HIT: The pack fights well but loses focus; deal Harm 1 and choose one: take Harm 1 yourself, attract unwanted attention from nearby creatures, or chase after a trivial distraction for a moment.
+ MISS: The pack scatters in confusion; you take Harm 1 and your allies must act separately this turn, each pursuing their own instinct.
+
+2) Keen Nose (EXPLORATION +WIS)
+When you track by scent or sniff out a secret, roll+WIS.
+ WIN: You find what you're looking for and gain a Clue about it that no one else would notice.
+ HIT: You find it but something more interesting catches your nose; gain the Clue but describe a stronger, more compelling smell that pulls at your attention.
+ MISS: You follow the wrong trail entirely; spend time on a false lead while the real target gets away or the secret remains hidden.
+
+3) Loyal Bond (SOCIAL)
+When you swear fealty to someone or something, choose one consequence of your loyalty: they gain your protection in combat but must provide for your basic needs; they may command your services once per day but owe you a favour in return; or you pledge to complete a specific task and gain their trust. Breaking your oath costs you Harm 1 and the respect of anyone who witnessed it.
+
+4) Fierce Bite (COMBAT +STR)
+When you attack with your teeth or claws, roll+STR.
+ WIN: You deal Harm 2 and choose one: knock them down, tear something from them, or make them bleed badly enough to slow them.
+ HIT: You sink in but they fight back; deal Harm 1 and choose one: take Harm 1 yourself, lose your grip as they wriggle free, or attract unwanted attention with the noise.
+ MISS: You miss and overextend; you take Harm 1 from their counterattack and find yourself in a worse position than before.
+
+5) Dog's Life (RISK +CON)
+When you face the hardships or prejudices of being a dogfolk, roll+CON.
+ WIN: You endure it with quiet dignity; act normally despite the situation and gain respect from those who notice your composure.
+ HIT: You endure but it costs you pride; choose one: take Harm 1, swallow your anger at an insult, or accept a lesser position than you deserve.
+ MISS: The prejudice breaks through your patience; you react impulsively - bark, snap, or flee - and this gives your enemies an opening they immediately exploit.
+
+6) Howl at the Moon (THEMATIC +WIS)
+When you howl to summon your pack or signal for help, roll+WIS.
+ WIN: Your pack arrives or someone who can help takes notice; describe who responds and why they come.
+ HIT: Someone hears but it's not ideal; they arrive late, are reluctant to help, or want something in return before they act.
+ MISS: You attract the wrong attention; something or someone unwanted comes investigating your howl - a predator, a rival pack, or worse.
+

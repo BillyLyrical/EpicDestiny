@@ -1,0 +1,35 @@
+[II] The Shattered Mountain | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Devotion) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+You are the storm that breaks upon the shore, the unyielding force that cracks stone and bone alike. They call you beast, demon, god of war, but beneath the rage there is only the echo of a man who once believed in honour. The path of destruction is all that remains to you. Will you find redemption in the wreckage, or will the weight of your tetsubō crush what little soul you have left?
+
+1) The Weight of Heaven (COMBAT +STR)
+When you strike a foe with your tetsubō, roll+STR.
+ WIN: You crush through their defences. Deal Harm 3 and choose one: send them sprawling prone, break their weapon or limb, or shake the earth so nearby foes must brace or take Harm 1.
+ HIT: The blow lands but the strain rattles your bones. Deal Harm 2 to your target; you take Harm 1 from the recoil.
+ MISS: Your swing overshoots or catches stone instead of flesh. You take Harm 2 and your tetsubō is lodged fast, giving enemies a clear opening.
+
+2) Unstoppable Surge (RISK +CON)
+When you sprint into battle roaring like a raging kami, roll+CON.
+ WIN: You plow through their ranks unimpeded. Deal Harm 2 to every enemy in your path and emerge on the far side unhurt.
+ HIT: You crash through but take the brunt of their retaliation. Deal Harm 1 to each enemy you pass; your armour is breached (take Harm 2).
+ MISS: Your charge stumbles or is cut off. You deal no harm, take Harm 3, and find yourself surrounded by enemies who now have the advantage.
+
+3) Bloodied, Unbroken (RECOVERY)
+When you are reduced to zero Heart, instead of falling you may enter The Last Stand for three turns. During this time you cannot die; your attacks deal Harm 4 ignoring armour. When the fury fades, if you took a life in this state you awaken broken but alive with Harm 3. If not, death takes you without ceremony.
+
+4) Grip of the Oni (RISK +STR)
+When you seize a foe with bare hands, roll+STR.
+ WIN: You hold them immobile; their strength is nothing to you. Choose one: crush them for Harm 4, hurl them until they strike something hard (Harm 3), or break their spirit so they must flee or surrender on their next turn.
+ HIT: You have them but their allies seize the moment. Your chosen effect happens, but you take Harm 2 from their friends' attacks.
+ MISS: They wriggle free or your grip slips. You take Harm 1 and find yourself exposed to a counterattack.
+
+5) Echoes of the Fallen (NARRATIVE +WIS)
+When you stand amidst the carnage of your fury, roll+WIS.
+ WIN: The faces of the dead whisper clearly. Ask the GM one question: Who among these did not deserve their fate? What legacy have I burned into the earth? How will this slaughter return to haunt me? You receive a true answer and gain 1 Clue.
+ HIT: The visions are fragmented but real. You learn something unsettling about your deeds; take Harm 1 from the weight of it.
+ MISS: Their sorrow overwhelms you. You see only faces, not answers, and must spend your next turn steadying yourself against despair.
+
+6) The Last Sunset (THEMATIC)
+When you accept that death is your only atonement, name one foe you will not slay or one battle you will not fight. Your tetsubō grows heavy with purpose; each blow carries less force but more meaning. When you finally fall it will be as a man, not a monster. If you die upholding this vow your name is remembered in song. If you break it, you become the oni they always feared.
+

@@ -1,0 +1,49 @@
+[I] The Escaped Experiment | Heart: 2
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical)
+
+A victim of unethical experimentation, you carry a single subtle enhancement - perhaps enhanced pain tolerance, perfect memory, or night vision - but at a psychological and physical cost. Your body is altered, unstable, haunted by what was done to it. You are hunted by those who created you, and every use of your gift reminds you that the experiment never truly ended; it merely changed location.
+
+Cantrips:
+- Pain Suppression Tattoos: Faded symbols dull agony when pressed; each use risks addiction.
+- Improvised Stimulant Syringe: Adrenaline cocktail grants burst of energy but accelerates deterioration.
+- Thermal-Proof Gloves: Grip searing metal or freeze-locked doors; fingertips stay numb for hours.
+- Mnemonic Trigger Object: Small item jogs perfect recall of a specific memory when touched.
+- Subdermal Tracker Jammer: Crude implant disrupts surveillance tech; causes migraines when active.
+- Restraint Fracture Technique: Dislocate your thumb to slip cuffs; it never heals quite right afterward.
+
+1) Unnatural Instincts (COMBAT +WIS)
+When you rely on your unnatural enhancements in a crisis, roll+WIS.
+ WIN: Your altered physiology gives you the edge - describe how you surpass human limits and gain a clear tactical advantage over your opponent.
+ HIT: It works, but choose one: it drains you physically (take Harm 1), triggers traumatic flashbacks that cloud your focus for a moment, or leaves obvious evidence of your condition for anyone watching.
+ MISS: Your enhancements betray you - your body seizes or spasms uncontrollably, leaving you exposed and unable to act while your opponent presses their advantage.
+
+2) Scars That Remember (RECOVERY +CON)
+When you push through pain or damage that would break a normal person, roll+CON.
+ WIN: You endure - shrug off the injury entirely or convert the pain into sharp focus for what comes next.
+ HIT: You survive, but pick one: your scars flare with phantom pain (take Harm 1), you dissociate briefly and lose track of time, or your body reacts unpredictably in a way that draws attention from nearby observers.
+ MISS: The damage triggers a catastrophic episode - your nervous system overloads and you collapse, taking Harm 2 from the strain as your altered physiology fails to cope.
+
+3) Laboratory Reflexes (STEALTH +DEX)
+When you escape confinement or evade recapture by those hunting you, roll+DEX.
+ WIN: You slip free effortlessly - vanishing without a trace and leaving your pursuers grasping at empty air with no idea where you went.
+ HIT: You break loose, but choose one: you leave behind evidence of your passage for them to follow, your movements are erratic and noticeable to anyone nearby, or you're forced to harm someone innocent in the process (they take Harm 1).
+ MISS: They anticipated your methods - the trap closes tighter, they secure you with stronger restraints designed specifically for your abilities, and now they know exactly what to expect from you.
+
+4) Borrowed Senses (EXPLORATION +INT)
+When you use your enhanced senses to detect hidden threats or secrets, roll+INT.
+ WIN: You notice everything - the flicker of a lie, the scent of gun oil, the hum of surveillance tech. Gain a Clue about what's concealed and how it connects to larger patterns.
+ HIT: You detect the target, but pick one: you're overwhelmed by sensory noise that distracts you from other dangers, you fixate on irrelevant details and miss something important nearby, or the act leaves you vulnerable to attack while focused inward.
+ MISS: Your senses flood with wrong input - you experience a vivid hallucination that convinces you of something false for a moment, leading you astray and wasting precious time.
+
+5) The Breaking Point (RISK +CON)
+When you push your enhancements to their absolute limit in desperation, roll+CON.
+ WIN: You achieve something superhuman - describe the extraordinary feat - but mark a permanent psychological or physical toll that will affect you later as a lasting change to your condition.
+ HIT: You succeed, but choose one: you black out and lose time (when you wake, the situation has changed in ways you didn't anticipate), your body rebels violently after the fact (take Harm 2), or bystanders witness something unnatural about you that they'll remember.
+ MISS: You lose control completely - your enhancements spiral into a malfunction that harms those around you; everyone nearby takes Harm 1 as your body convulses and releases stored energy uncontrollably.
+
+6) They Made You For This (SOCIAL +CHA)
+When you confront someone tied to your past as an experiment subject, roll+CHA.
+ WIN: You unnerve them - they hesitate, confess something important about what was done to you, or flee from your presence in genuine fear of what you've become.
+ HIT: They react, but pick one: they call for backup immediately and try to regroup, they attempt to manipulate you with half-truths about your condition, or they reveal unsettling knowledge about you that shakes your confidence in your own identity.
+ MISS: They've been waiting for you - and they're prepared with something specific designed to counter what you are, turning the confrontation into a trap rather than an encounter.
+

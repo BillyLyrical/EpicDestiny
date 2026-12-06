@@ -1,0 +1,38 @@
+[II] Scarlet Pimpernel | Heart: 2
+Signature: Looks(Unassuming, Polished) Background(Elite) Drive(Protection, Rebellion) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge, Combat)
+
+The Scarlet Pimpernel is a master of disguise and deception, using wit and elegance to outmanoeuvre tyrants and save the innocent from certain death. Beneath his frivolous exterior lies a calculating strategist who thrives on risk and theatricality, turning every rescue into a grand performance. His greatest strength is also his weakness: he cannot resist showing off, often putting himself in danger for the sake of style over substance. Yet it is this very flamboyance that confounds his enemies, who underestimate him as merely a fop rather than a deadly adversary.
+
+1) Theatrical Misdirection (Social +CHA)
+When you use a disguise, prop, or performance to distract or mislead your enemies, roll+CHA.
+ WIN: Your ruse is flawless; they are completely fooled and act as you intended.
+ HIT: They are distracted, but one sharp-eyed observer remains suspicious (GM gives a Clue about their doubt).
+ MISS: Your performance falls flat; they see through it and become more alert to your presence.
+
+2) Elegant Parry (Combat +DEX)
+When you defend yourself in swordplay with style and precision, roll+DEX.
+ WIN: You deflect the attack and create an opening for a counterstrike without taking harm.
+ HIT: You parry successfully, but the force of the blow staggers you (take Harm 1).
+ MISS: Your guard is broken; your opponent lands a solid hit (take Harm 2) and gains the initiative.
+
+3) Witty Retort (Social +CHA)
+When you use sarcasm or clever banter to undermine an opponent's confidence, roll+CHA.
+ WIN: They are rattled and hesitate, giving you a clear advantage in the situation.
+ HIT: They are momentarily flustered, but recover quickly; however, they reveal a hint of their true feelings (GM gives a Clue).
+ MISS: Your joke falls flat or offends them unnecessarily; they become more determined to oppose you.
+
+4) Insightful Observation (Exploration)
+When you take time to study people and their interactions, you gain one Clue about their true intentions or hidden agendas. However, doing so requires you to reveal a personal detail about yourself that they can use against you later (GM specifies what).
+
+5) Grand Gesture (Risk +CON)
+When you perform a bold, theatrical act to draw attention away from others or create an escape route, roll+CON.
+ WIN: Your gesture succeeds perfectly; everyone's focus is on you, and those you're protecting slip away unnoticed.
+ HIT: You attract significant attention, but not quite enough; some still notice the others (GM specifies how many).
+ MISS: Your act backfires spectacularly; it draws even more scrutiny to the group as a whole.
+
+6) Acrobatic Assault (Combat +STR)
+When you combine acrobatics with your swordplay to launch a surprise attack or evade multiple foes, roll+STR.
+ WIN: You strike from an unexpected angle and land a decisive blow before they can react.
+ HIT: Your attack catches them off guard, but they manage to block it; however, you've gained a positional advantage.
+ MISS: Your leap is clumsy; you miss your target entirely and land in a vulnerable spot (take Harm 1).
+

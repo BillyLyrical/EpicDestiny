@@ -1,0 +1,49 @@
+[I] Tourist | Heart: 2
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+The Tourist approaches every situation as a sightseeing opportunity, armed with an outdated guidebook, a fanny pack of kitsch souvenirs, and the unshakeable conviction that their wrong information is right. They photograph everything, mispronounce local words loudly, board random transport with cheerful abandon, and accidentally discover secrets while looking for postcards. Their superficial observations reveal profound truths; their getting lost leads to places no one else finds. The tragedy: they will never truly belong anywhere, always observing from outside, collecting but never possessing.
+
+Cantrips:
+- Produce a complimentary pamphlet about anything
+- Make your voice echo slightly louder in any room
+- Cause a single foreign coin to appear
+- Briefly make yourself look like you belong anywhere
+- Create the sound of a camera shutter that distracts one person
+- Make an object seem more valuable than it is for 10 seconds
+
+1) Guidebook Gospel (Thematic +WIS)
+When you insist your outdated guidebook is accurate about a place or person, roll+WIS.
+ WIN: Your wrong info accidentally helps. The "King Burger" reference makes locals laugh and open up, revealing what's really going on. Gain 1 Clue.
+ HIT: You're hilariously wrong but gain a consolation souvenir that proves useful later (a map of the old city layout).
+ MISS: You offend everyone present by mispronouncing everything and stating flatly incorrect facts. They turn cold or hostile toward you.
+
+2) Selfie Prophecy (Exploration +INT)
+When you photograph something suspicious or noteworthy, roll+INT.
+ WIN: Later review reveals hidden clues in the photo (a ghost, a symbol, someone watching). Gain 1 Clue and describe it to the GM.
+ HIT: You accidentally capture the solution but your thumb is in it, or the flash alerts someone nearby. Choose one.
+ MISS: The photo captures something embarrassing about you that others see, or the camera breaks spectacularly.
+
+3) Fanny Pack of Holding (Crafting +DEX)
+When you rummage for the perfect tourist item to solve a problem, roll+DEX.
+ WIN: Produce exactly what's needed from your collection of kitsch (giant novelty pencil becomes lever).
+ HIT: Find something almost right that requires creative use (sunblock becomes glue, postcard becomes signal).
+ MISS: You produce an item that makes things worse or draws unwanted attention (a loud souvenir horn, a flag of the wrong nation).
+
+4) Souvenir Smackdown (Combat +STR)
+When you swing a kitschy souvenir as a weapon, roll+STR.
+ WIN: Deal Harm 2. The snow globe shatters on their head in satisfying fashion.
+ HIT: Deal Harm 1, but the souvenir breaks spectacularly into confetti or shards that distract everyone nearby.
+ MISS: You miss and the souvenir flies away, possibly hitting someone else or revealing something hidden where it lands.
+
+5) Backwards Map Walk (Risk +CON)
+When you navigate while holding maps upside-down or reading them wrong, roll+CON.
+ WIN: Arrive faster by "shortcut" that turns out to be genuinely efficient (through 3 gift shops that connect underground).
+ HIT: Reach destination but in the wrong district, country, or time period somehow. You're close but not quite right.
+ MISS: You end up somewhere dangerous and unfamiliar with no way back except through it.
+
+6) Hop-On-Hop-Off Luck (Social +CHA)
+When you board random transportation without knowing where it goes, roll+CHA.
+ WIN: It takes you exactly where needed, even if absurd (llama cart to the castle). You also meet someone useful aboard.
+ HIT: Wrong vehicle but you make new friends en route who know something valuable. Gain 1 Clue from them.
+ MISS: The transport breaks down or is intercepted, stranding you with strangers who have their own agenda.
+

@@ -1,0 +1,50 @@
+[I] Cook | Heart: 2
+Caster: Level I: Primal (Flora)
+Signature: Looks(Eccentric) Background(Trade) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+The Cook sees the world as a kitchen waiting to be used. Every encounter is an opportunity for creation or destruction through flavour, texture, and heat. They carry their artistry in wooden spoons and secret spices, turning fights into food fights and conversations into tasting menus. Their grand artistic pretensions constantly collide with slapstick reality - they dream of Michelin stars while slipping on banana skins.
+
+Cantrips:
+- Warm a cold meal to perfect temperature instantly
+- Make stale bread taste fresh for one hour
+- Cause a single drop of sauce to splatter at will
+- Identify if food is poisoned by one sniff
+- Make a small dish appear slightly larger
+- Remove the burnt smell from anything
+
+1) The Nose Knows (Exploration +WIS)
+When you identify ingredients, poisons, or hidden flavours by smell alone, roll+WIS.
+ WIN: You know exactly what it is and its properties, including any concealed additions.
+ HIT: You identify it correctly but inhale something irritating - Harm 1 from pepper, smoke, or fumes.
+ MISS: You declare confidently that it needs more salt, even if it is seawater or poison.
+
+2) Kitchen Philosophy (Social +CHA)
+When you share cooking advice as metaphor during a tense moment, roll+CHA.
+ WIN: Your stew metaphors inspire everyone present; they gain clarity and resolve to act boldly.
+ HIT: The advice works but distracts everyone with sudden hunger; they must eat or wait.
+ MISS: Someone takes your metaphor literally and begins arguing about recipe technique instead.
+
+3) Pan Attack (Combat +STR)
+When you wield cookware as a weapon in close combat, roll+STR.
+ WIN: You strike true, dealing Harm 2 and leaving the foe buttery-slick and disoriented.
+ HIT: Your blow connects for Harm 1 but your pan gets stuck on their head or a doorknob.
+ MISS: You miss entirely and knock over something valuable; it shatters or spills everywhere.
+
+4) Garnish on the Fly (Crafting +DEX)
+When you quickly decorate, prepare, or finish something edible under pressure, roll+DEX.
+ WIN: A masterpiece emerges that heals Harm 1 to whoever eats it within one minute.
+ HIT: It looks terrible but tastes amazing - or vice versa; choose which applies.
+ MISS: You create an edible disaster; the first person to taste it suffers Harm 1.
+
+5) Ballet of the Burnt Tongue (Risk +CON)
+When you dodge, weave, or dance while carrying hot pans, pots, or trays, roll+CON.
+ WIN: You move with graceful precision, avoiding all spills and burns completely.
+ HIT: You stay upright but kick over a bucket of something wet; everyone nearby gets soaked.
+ MISS: Hot liquid splashes onto you for Harm 2 and your cargo goes flying.
+
+6) The Loaded Lunge (Movement +INT)
+When you sprint while overloaded with ingredients, dishes, or supplies, roll+INT.
+ WIN: Perfect balance maintained; you arrive intact even with twelve eggs balanced on your head.
+ HIT: You reach your destination but trail pasta, confetti, or broken crockery behind you as evidence.
+ MISS: Your load topples; everything breaks or spoils and you face Harm 1 from falling debris.
+

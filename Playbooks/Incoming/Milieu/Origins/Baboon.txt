@@ -1,0 +1,32 @@
+[I] Baboon | Heart: 3
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+The Baboon is a sapient primate who thinks in terms of troop hierarchy, musk-marked territory, and grooming politics. Crude but cunning, they fashion weapons from bones and sticks while scheming to climb the social ladder. Their grand ambitions - to be recognised as intelligent, civilised beings - constantly collide with their animal nature: the need to assert dominance through roaring and posturing, the petty rivalries over rank, the compulsive hoarding of shiny trinkets and food scraps. They are simultaneously noble in their pack loyalty and ignoble in their territorial squabbles, forever caught between their higher reasoning and their lower instincts.
+
+1) Alpha's Roar (Social +CHA)
+When you assert dominance over a group or rival through roaring, posturing, or display of rank, roll+CHA.
+ WIN: They submit to your authority; one gives up what they're hiding or guarding.
+ HIT: They obey but watch for weakness; one openly plots against your claim.
+ MISS: A bigger threat notices your challenge and comes to test your strength personally.
+
+2) Troop Tactics (Combat +WIS)
+When you coordinate an assault with allies, barking orders and directing the pack's attack, roll+WIS. Choose 1:
+- Strike together: Deal Harm 3 to the target.
+- Overwhelm: Target flees or faces Harm 4.
+- Pin and pick: Restrain one foe; ally strikes them held.
+
+3) Primal Reflexes (Risk +DEX)
+When danger strikes unexpectedly - an ambush, falling debris, a sudden charge - roll+DEX. On a WIN you dodge entirely, landing in a better position. On a HIT you take Harm 1 but avoid the worst; you're off-balance but still standing. On a MISS you're knocked down and exposed; your attacker gets a clear shot at you for Harm 2.
+
+4) Tool-Savvy Brute (Crafting +STR)
+You fashion weapons and tools from bones, sticks, stones, and scrap metal. When you need an improvised tool or weapon in a pinch, you have one ready - crude but functional. If the GM would normally call for a roll to find or make something basic, you automatically succeed with your version.
+
+5) Pungent Presence (Social +CON)
+When you use your natural musk to intimidate or repel others, roll+CON. On a WIN they're overcome by stench and back off or flee in disgust. On a HIT they tolerate it but are visibly repelled; one reveals their contempt openly. On a MISS the smell attracts something worse - predators, rivals, or scavengers drawn to the scent of weakness.
+
+6) Scavenger's Cunning (Exploration +INT)
+When you rummage through refuse, ruins, or enemy camps for useful items, choose 1:
+- Search thoroughly; find what you need, lose an hour.
+- Search quickly; GM tells you if anything valuable is near.
+- Pick a specific item; find it or uncover a Clue about the place instead.
+

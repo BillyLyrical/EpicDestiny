@@ -1,0 +1,49 @@
+[II] Redcap | Heart: 3
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Heavy) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Redcap is not merely a monster but a hunger given flesh - the shadow that lurks in every creature's desire to inflict pain and watch it squirm. Small, hunched, and clad in rags stained crimson with the blood of its victims, this fiend from the Anglo-Scottish borderlands proves that malice need not be large to be absolute. Its cap must remain red or it withers; its iron-shod boots clank with the rhythm of inevitable doom. Yet for all its sadistic grandeur, the Redcap is petty and desperate, forever chasing the next victim to sustain its waning vitality - a cosmic predator reduced to scavenging in ruins and shadows, cackling at its own mortality even as it feeds on others' terror.
+
+Cantrips:
+- Bloodletting Pinch: Draw a bead of blood from any living creature within reach.
+- Cap of Shadows: Your cap briefly becomes invisible, hiding your face in darkness.
+- Iron Taste: Make anything touched taste of rust and old blood for an hour.
+- Whispering Cackle: Send a faint laugh echoing from anywhere nearby.
+- Grey Touch: Age and wither a small plant or piece of wood instantly.
+- Blood Trail Sense: Follow the scent of fresh blood for up to an hour.
+
+1) Bloodsoaked Cap (Recovery +CON)
+When you dip your cap in the blood of a fallen foe, roll+CON.
+ WIN: Recover Harm 2. The blood tells you something true about the dead - gain a Clue they carried to their grave.
+ HIT: Recover Harm 1. But the dead man's fear transfers to you; describe one thing that now terrifies you until you face it or forget it.
+ MISS: The blood rejects you, splattering your eyes. Take Harm 1 and lose sight of something important in the scene - the GM tells you what you missed.
+
+2) Iron-Clad Cruelty (Combat +STR)
+When you strike a foe with your iron-shod boots or heavy weapon, roll+STR.
+ WIN: Deal Harm 3. Your blow is so brutal they drop whatever they hold and stagger back, giving you clear footing.
+ HIT: Deal Harm 2. But the impact jars your bones; take Harm 1 as well.
+ MISS: You swing wild and overbalance. The foe gets a free strike at you or escapes your reach entirely - GM chooses which fits best.
+
+3) Cackle of the Damned (Social +CHA)
+When you laugh maniacally to unnerve enemies, roll+CHA.
+ WIN: Choose one enemy - they freeze in terror, unable to act until someone speaks to them or strikes them first.
+ HIT: Two enemies hesitate and exchange worried glances; pick one who acts last this round as they second-guess themselves.
+ MISS: Your cackle echoes too loudly, drawing attention from somewhere worse nearby. The GM tells you what stirs in the dark.
+
+4) Shadow of the Borderlands (Stealth +DEX)
+When you melt into shadows to ambush or escape, roll+DEX.
+ WIN: You vanish completely. No one can see or track you until you choose to reappear, and your next attack catches them off guard with devastating impact.
+ HIT: You're hidden but not silent - a faint cackle or rustle gives away your general direction. Enemies know something is near but not where.
+ MISS: Your hiding spot betrays you immediately. Someone spots you and calls out, ruining the surprise.
+
+5) Curse of the Redcap (Magic +WIS)
+When you mark a foe with your blood-soaked touch, roll+WIS.
+ WIN: They bear your mark now. The next time they face danger, panic seizes them - they act on instinct rather than reason as the GM describes.
+ HIT: They're marked but aware of it. When danger comes, they'll try to find you first before dealing with the threat.
+ MISS: Your blood smears on your own hand instead. You feel their fear reflected back at you - take Harm 1 as dread overwhelms you momentarily.
+
+6) Rust and Ruin (Thematic +INT)
+When you defile a weapon, tool, or object with your touch, roll+INT.
+ WIN: It corrodes instantly into useless scrap. If someone was holding it, they drop it in disgust or pain.
+ HIT: It weakens but remains functional for now - the next time it's used under stress, it breaks as the GM decides when.
+ MISS: The corruption spreads to something you value instead. Choose an item on your person that rusts and fails.
+

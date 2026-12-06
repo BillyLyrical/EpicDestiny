@@ -1,0 +1,38 @@
+[II] Odysseus | Heart: 2
+Signature: Looks(Unassuming) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+The much-enduring, many-wiled survivor who turns every setback into a story and every story into a weapon. You thrive on ambiguity, deception, and layered truths, navigating between honesty and guile, loyalty and self-preservation. Your cunning is your sword; your tales are your shield. Where others see ruin, you see material for the next scheme - and where schemes fail, you find seeds for greater ones yet to come.
+
+1) Read Between the Lies (Social +WIS)
+When you study someone's words or behaviour to uncover hidden motives, roll+WIS.
+ WIN: You see through their facade. Name one truth they're hiding and one lie they believe about you.
+ HIT: You glimpse their secret but they notice your scrutiny. They grow suspicious of you, or you must reveal a small truth of your own to maintain trust.
+ MISS: You misread them entirely. They learn what you're looking for and adjust accordingly, gaining an advantage over you.
+
+2) Spin a Plausible Tale (Narrative +CHA)
+When you invent a story to get out of trouble or into favour, roll+CHA.
+ WIN: They believe you completely. Choose two: explain your presence, gain temporary status, distract from companion's misstep, make them overlook an important detail, create opening for later action.
+ HIT: They buy it mostly. Choose one effect above, but name a consequence your story creates that you must uphold or face exposure.
+ MISS: The tale unravels and you're exposed as a liar. They take concrete action against you, but the story lingers in their minds - gain a Clue about exploiting what you said later.
+
+3) Scavenge the Wreckage (Exploration +INT)
+When you search ruins, camps, or shipwrecks for useful gear or clues, roll+INT.
+ WIN: You find something valuable - exactly what you need right now. Describe it and its immediate use.
+ HIT: You find something useful but flawed. It's cursed, broken, or tied to a past you'd rather forget. Name the complication.
+ MISS: Your search disturbs something better left alone. A threat awakens or notices your presence.
+
+4) Test the Waters (Risk +DEX)
+When you probe a social situation for danger or opportunity before committing, roll+DEX.
+ WIN: You map the room. Name one ally, one threat, and one hidden leverage point available to you.
+ HIT: You sense the currents but acting on them will force you to reveal your hand too soon. Choose what you learn - ally, threat, or leverage - but announce your interest openly.
+ MISS: Your probing is clumsy. Someone notices you sizing up the situation and confronts you about it directly.
+
+5) Barter with Half-Truths (Social +CHA)
+When you haggle using charm, bluff, or veiled threats instead of coin, roll+CHA.
+ WIN: You get what you want and they think they got the better deal. Name what you acquire.
+ HIT: The deal's struck but they'll call in a favour later, or your reputation takes a hit with someone who values honesty. Choose which.
+ MISS: They see through your half-truths and walk away. You lose both the item and any goodwill you had with them.
+
+6) Endure the Unendurable (Recovery)
+Permission: When pain, exhaustion, or despair would stop you, press on without resting. Ignore one instance of Harm until the scene ends, then take it back plus Harm 1 for the strain. If used while already ignoring Harm, you collapse and your enemies gain a clear opening against you.
+

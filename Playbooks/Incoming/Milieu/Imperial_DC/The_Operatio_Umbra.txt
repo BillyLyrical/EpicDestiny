@@ -1,0 +1,41 @@
+[III] The Operatio Umbra | Heart: 2
+Signature: Looks(Unassuming) Background(Ellite) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge, Influence)
+
+You are the man who knows where the bodies are buried because you put them there. The Senate smiles for the crowds while you handle what needs handling in the shadows of power. Just remember: when the music stops, you're the one without a chair. They need you until they don't, and then you become another problem to be solved.
+
+1) Plausible Deniability (Social +INT)
+When you structure an operation so it cannot be traced back to your patron, roll+INT.
+ WIN: The operation succeeds and the trail burns behind you. Your patron owes you a Favour.
+ HIT: It works, but choose one: a loose end remains that could unravel later; or the operation succeeds at higher cost than planned.
+ MISS: The operation fails and the trail leads directly back to your patron.
+
+2) The Bagman's Burden (Social)
+When you deliver hush money, kompromat, or threats to silence a problem, you gain Leverage over them. Choose one cost:
+- They resent it and will look for payback when you're vulnerable.
+- Someone else notices the transaction and files it away.
+- You must provide additional proof of your authority, exposing yourself.
+
+3) Burn Notice (Risk +WIS)
+When you activate a deep-cover asset or sleeper agent, roll+WIS.
+ WIN: The asset performs flawlessly and remains secure for future use.
+ HIT: The asset delivers, but choose one: they are compromised and must be extracted or eliminated; or the operation attracts unwanted attention from rivals.
+ MISS: The asset fails and is exposed to everyone involved.
+
+4) The Cleaner's Art (Narrative +CON)
+When you cover up a scandal, crime, or accident, roll+CON.
+ WIN: The incident disappears - no traces, no questions asked.
+ HIT: The cover-up holds, but choose one: it requires an additional sacrifice such as a fall guy; or a rival intelligence faction notices your handiwork.
+ MISS: The cover-up fails and creates a bigger scandal than the original problem.
+
+5) Backchannel Diplomacy (Social)
+When you negotiate with criminals, spies, or enemies off the books, you secure a temporary alliance or valuable intel. However, choose one consequence:
+- They demand a future Favour in return, to be called at their convenience.
+- Your own side finds out and disapproves of your methods.
+- The deal expires when formal channels resume, leaving both sides exposed.
+
+6) The Labyrinth Clause (Narrative +INT)
+When you get caught but have prepared contingencies, roll+INT.
+ WIN: You redirect blame seamlessly - another takes the fall entirely.
+ HIT: You escape consequences, but choose one: a piece of damaging evidence remains hidden... for now; or you owe a major Favour to whoever helped bury it.
+ MISS: Your contingency fails and you are exposed along with your patron.
+

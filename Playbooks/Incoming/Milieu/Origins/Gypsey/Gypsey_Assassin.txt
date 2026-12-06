@@ -1,0 +1,50 @@
+[II] Sly Gypsy Assassin | Heart: 2
+Caster: Level II: Eldritch (Necromancy, Curse, Pact)
+Signature: Looks(Exotic) Background(Outsider) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A shadow with a smile and a blade dipped in superstition. The Sly Gypsy Assassin treats murder as sacrament and business, striking deals with Death itself while keeping meticulous ledgers of blood debts owed and collected. They kill with whispers, curses, and the quiet certainty of a knife slipped into darkness at precisely the wrong moment. Every death is a transaction; every victim leaves something behind - a ghost, a debt, or a secret that clings to the assassin like candle smoke.
+
+Cantrips:
+- Whisper a curse making teeth ache for an hour
+- Make a coin vanish into your palm from thin air
+- Read last words spoken by any dead thing you touch
+- Cause a candle to burn blue and reveal one hidden face
+- Make your shadow move independently for a moment
+- Speak briefly in the voice of someone recently deceased
+
+1) Blade in Shadow (Stealth +DEX)
+When you leave a blade buried in your victim's shadow, roll+DEX.
+ WIN: They die at midnight - no mark, no scream, just cold stillness.
+ HIT: They die but their ghost knows your face and will seek you out.
+ MISS: The blade finds someone else; the wrong person dies tonight.
+
+2) Death's Ledger (Social +CHA)
+When you kill someone who owes you nothing and offer it to Death as payment, roll+CHA.
+ WIN: Death accepts like a grocer taking coin and grants you one favour - delay your own demise or summon a ghost for aid.
+ HIT: Death takes the life but now you owe a debt; name what you'll pay later.
+ MISS: Death rejects the offering; the victim rises as an undead thing that hunts you specifically.
+
+3) Blood Contract (Risk +CON)
+When you seal a contract with a drop of your blood, roll+CON.
+ WIN: The target is marked - they cannot harm you until the contract is fulfilled or broken.
+ HIT: The pact holds but the blood whispers secrets to anyone who listens closely enough.
+ MISS: They break the pact immediately; their fate becomes yours to command, for better or worse.
+
+4) Perfect Silence (Exploration +INT)
+When you kill without sound, witness, or trace, roll+INT.
+ WIN: The death is so perfect it's as if they never existed at all.
+ HIT: The body vanishes but their absence screams; everyone notices something vital is missing.
+ MISS: You vanish instead; the streets begin to forget you too, one person at a time.
+
+5) Poisoned Promise (Magic +WIS)
+When you poison a drink, blade, or promise, roll+WIS.
+ WIN: The venom works flawlessly - slow and agonising or swift and clean, your choice.
+ HIT: It works but the poison lingers in you until the next moon; take Harm 1.
+ MISS: You kiss them after dosing and they die happy, haunting you sweetly forevermore.
+
+6) Stolen Life (Recovery +CHA)
+When you return from the dead, roll+CHA.
+ WIN: You wake alive but missing something - a shadow, memory, or reflection; choose which.
+ HIT: You return but Death sends a hunter to correct the mistake and collect what's owed.
+ MISS: Your soul is forfeit; you become an undead thing bound to serve Death's will directly.
+

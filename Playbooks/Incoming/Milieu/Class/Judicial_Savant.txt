@@ -1,0 +1,41 @@
+[III] Judicial Savant | Heart: 2
+Signature: Looks(Ragged) Background(Clerical) Drive(Justice) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+A penniless ascetic who preaches the Unspoken Law, that primal social contract beneath all written statutes. You carry a beggar's bowl and a dog-eared copy of local bylaws, defending justice through rhetoric or steel as circumstances demand. You must abide by every law yourself - no hypocrites may wield this power - yet you hold authority over those who break them. Your word can become precedent; your voice can summon mobs. But the mob obeys only until it finds its own will, and fabricated laws crumble when specialists examine them.
+
+1) Pauper Prophet (Social +WIS)
+When you publicly invoke the spirit of law against one defying its letter, roll+WIS.
+ WIN: Your conviction pins them; they must yield to your demand or flee the scene.
+ HIT: They concede but expose a minor legal transgression you have committed yourself.
+ MISS: They turn your invocation back on you, citing a statute that condemns your action.
+
+2) Legal Gibberish (Social +CHA)
+When you spout dense legal jargon to assert an interpretation of law, roll+CHA.
+ WIN: All present accept your ruling as binding; even sceptics nod along.
+ HIT: They agree, but one specialist quietly notes the flaw for later challenge.
+ MISS: Someone produces actual documentation contradicting you before everyone assembled.
+
+3) Pitchforks and Torches (Narrative +CHA)
+When you spend an hour rallying a mob against perceived injustice, roll+CHA.
+ WIN: The mob forms and follows your specific instructions with fervour.
+ HIT: They form but interpret your rhetoric in an unexpected, unruly direction.
+ MISS: The mob turns on you or attracts powerful enemies who crush them both.
+
+4) I Am Justice (Thematic +INT)
+When you make a public example of the guilty to establish new precedent, roll+INT.
+ WIN: Your word becomes part of the Unspoken Law; all must henceforth abide by it.
+ HIT: The precedent holds but creates unintended legal consequences elsewhere in the city.
+ MISS: The example backfires; your cause is discredited and the guilty party gains sympathy.
+
+5) Unyielding Resolve (Risk +CON)
+When you endure hardship or punishment in the name of justice, roll+CON.
+ WIN: You stand unscathed; witnesses are inspired to join your cause.
+ HIT: You endure but suffer Harm 1 or lose something important to you.
+ MISS: Your resolve falters publicly; you are disgraced and left vulnerable.
+
+6) Spirit of the Law (Thematic +WIS)
+When you invoke the spirit of law to shield yourself or another, roll+WIS.
+ WIN: The law shields you from harm; attackers must withdraw or face legal consequence.
+ HIT: Protection holds but demands a sacrifice - confess a fault or uphold an onerous principle.
+ MISS: The law turns against you, citing your own hypocrisy and leaving you exposed.
+

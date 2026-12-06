@@ -1,0 +1,47 @@
+[II] Dwarf Paladin Holy Engineer | Heart: 4
+Caster: Level II: Divine (Holy, Restoration)
+Signature: Looks(Imposing) Background(Clerical, Trade) Drive(Duty, Justice) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Technical, Esoteric)
+
+The Dwarf Paladin Holy Engineer measures devotion in precise angles and unyielding stone. Not merely a warrior but keeper of deeper truths - the geometric holiness of arches, the moral weight of foundations, the covenant between maker and made. Their power lives where dwarven ingenuity meets divine mandate: every action is both prayer and blueprint. Yet theirs is a path of paradox; the more order they impose, the more the world reveals its inherent chaos. Their blessings are calibrated interventions with quiet costs - what is built must be maintained, what is judged must be answered for. They walk between architect and penitent, knowing even the mightiest cathedral casts a shadow.
+
+Cantrips:
+- A rivet holds fast against any pull or pry.
+- Your hammer strikes true in darkness, guided by memory of light.
+- Stone dust settles into a temporary step or ledge.
+- A lock's tumblers align at your whispered command.
+- Metal cools to touch when you breathe on it.
+- A plumb line shows not gravity but the nearest exit.
+
+1) The Forge That Answers Prayers (Exploration +INT)
+When you strike your hammer on an anvil and sing a hymn to the Mountain God in a dungeon or built place, roll+INT.
+ WIN: Reveal one hidden passage or dormant mechanism as if always meant to be found.
+ HIT: You reveal it, but the dungeon hungers - the GM gives you a Clue about what secret it guards.
+ MISS: The stones remember something else entirely; you uncover a forgotten blueprint for a trap now active.
+
+2) Calculus of Divine Retribution (Combat +WIS)
+When you declare a foe guilty of defying sacred geometry - sinful asymmetry, shoddy craftsmanship, or moral imbalance - roll+WIS.
+ WIN: Their next action is undone by a flaw in their design; they take Harm 2 as their own imperfection collapses them.
+ HIT: Their weapon jams, armour cracks, or footing fails at the worst moment.
+ MISS: Your warhammer reveals its own flaw; it takes Harm 1 and you must justify your judgement to someone present.
+
+3) Litany of Load-Bearing Souls (Magic +CON)
+When a structure crumbles and you place your hand upon it, reciting names of the dead who built it, choose one:
+- The arch holds for an hour, but one builder's voice follows you, demanding specific remembrance.
+- It holds permanently, but you take Harm 1 as their weight transfers to your bones.
+- You learn what truly failed - not stone but faith - gaining a Clue about the place's history.
+
+4) Clockwork Benediction (Magic +CHA)
+When your prayers spill from your lips as tiny golden gears and you bless a mechanism, roll+CHA.
+ WIN: It operates with supernatural precision; locks open, traps reset harmlessly, engines fire true.
+ HIT: It works perfectly but becomes devout - it may refuse to function for those lacking proper piety.
+ MISS: The gears jam something else nearby or bless the wrong thing entirely at the GM's choice.
+
+5) Trial of the Unworthy Threshold (Thematic)
+You mark a door or gateway with your god's sigil and declare what justifies passage - virtue, craftsmanship, or sacrifice. Those who pass must offer it; those who cannot find the threshold endless until they repent or perish. The door remembers every soul it judges, whispering their stories to you at night.
+
+6) Hymn of Controlled Collapse (Risk +STR)
+When you touch a structure and hum the dirge mountains sing when shedding old bones, roll+STR.
+ WIN: It falls exactly as you intend in perfect righteous ruin.
+ HIT: It collapses as planned but the song lingers in your bones; next time you use this move, take Harm 1 first.
+ MISS: The earth sings it back to you; you take Harm 2 and the collapse affects something unintended nearby.
+

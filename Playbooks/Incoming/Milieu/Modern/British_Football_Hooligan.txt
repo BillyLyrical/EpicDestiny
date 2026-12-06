@@ -1,0 +1,41 @@
+[I] British Football Hooligan | Heart: 3
+Signature: Looks(Imposing) Background(Underworld) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+You live for the terraces, the pint, and the sacred ritual of firm life. Football is pretext; brotherhood is religion. You wear your colours like armour, chant until your throat bleeds, and fight not for glory but because someone from another ground looked at you wrong. Your world is small - a patch of concrete near the pub, the walk to the stadium, the escape route home - but within it you are king. The tragedy: you'll die defending territory that means nothing to anyone else.
+
+1) Chant of the Faithful (Social +CHA)
+Lead your firm in a chant to intimidate rivals or steel nerves before trouble. roll+CHA.
+ WIN: Rivals hesitate, back off, or reveal their position. Your firm stands shoulder-to-shoulder, unshaken.
+ HIT: The chant works but draws attention - police arrive, rival reinforcements show up, or you insult a neutral party now hostile to you.
+ MISS: The chant falls flat; your own firm snickers at you and the rivals laugh openly, pressing forward with renewed confidence.
+
+2) Pint-Fueled Rampage (Combat +CON)
+Charge into a fight after drinking enough to forget your name. roll+CON.
+ WIN: You smash through opposition, dealing Harm 3 to one target and forcing others back in terror of your drunken fury.
+ HIT: You deal Harm 2 but stumble, drop something important, or accidentally strike an ally for Harm 1.
+ MISS: You overextend; a rival catches you off-balance and deals you Harm 2 while your firm watches helplessly.
+
+3) Firm Loyalty (Risk +CHA)
+Put yourself between a firm member and harm during a fight or confrontation. roll+CHA.
+ WIN: The threat breaks off or retreats; the firm member owes you their life and will follow your lead today.
+ HIT: You take Harm 1 shielding them, but they're safe and the firm sees your devotion - they'll rally to protect you next time.
+ MISS: You fail to block the blow; both you and the firm member take Harm 2, and someone in the firm whispers about your weakness.
+
+4) Match Day Madness (Thematic +INT)
+Create a diversion or chaos during a match to help your firm's plans. roll+INT.
+ WIN: Your scheme works perfectly - the distraction gives your crew exactly what they need, unnoticed by everyone else.
+ HIT: It works but police spot you, expensive property is damaged requiring compensation, or play stops entirely with everyone staring at you.
+ MISS: The chaos backfires on your firm; rivals exploit it and gain advantage while you scramble to cover your tracks.
+
+5) Scarf of Power (Combat +STR)
+Swing, choke with, or brandish your team scarf in a fight. roll+STR.
+ WIN: The scarf wraps around a rival's throat or face; they take Harm 2 and drop whatever they're holding.
+ HIT: You deal Harm 1 but the scarf tears or gets caught on something, leaving you momentarily entangled.
+ MISS: Your swing misses wildly; the scarf flies from your hands to land at a rival's feet who snatches it up in mockery.
+
+6) Post-Match Escape (Stealth +DEX)
+Flee from police or rival firm after causing trouble. roll+DEX.
+ WIN: You vanish into the crowd, leaving pursuers grasping at empty air. Your firm follows your trail to safety.
+ HIT: You escape but lose something - wallet, scarf, gear - or leave one firm member behind to be caught.
+ MISS: A hand grabs your collar; you're hauled out of the crowd and face arrest or a beating from whoever caught you.
+

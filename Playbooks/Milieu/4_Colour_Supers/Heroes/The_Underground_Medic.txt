@@ -1,0 +1,35 @@
+[I] The Underground Medic | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Medical,Subterfuge)
+
+The Underground Medic operates where official medicine won't go: back-alley clinics, abandoned buildings, the spaces between the city's watchful eyes. You've seen what happens when bodies are discarded like trash, and you refuse to let it happen on your watch. Your knowledge of anatomy runs deeper than healing - you know exactly how much force breaks a bone, which nerve cluster stops a heart, where to cut for silence. Those you save owe you their lives; those you fight against fear what you might do with that same knowledge. The blood on your hands never quite matches the scrubs, no matter how hard you scrub.
+
+1) Anatomical Precision (Combat +INT)
+When you study a foe in combat to find their weak points, roll+INT.
+ WIN: You identify two vulnerabilities. Choose two: your next attack strikes true and deep; they're dazed and clumsy on their next action; you see how they'll move next and can position yourself advantageously.
+ HIT: You find one vulnerability. Choose one above.
+ MISS: You misread them. They exploit your study, dealing Harm 1 to you as you fumble.
+
+2) Field Triage (Recovery +WIS)
+When you stabilise a dying ally without proper tools, roll+WIS.
+ WIN: They stabilise and recover enough to move and act again.
+ HIT: They stabilise but are weakened - they can barely stand and will need real rest soon.
+ MISS: You stop the immediate bleeding, but something deeper is wrong. The GM tells you what's still killing them.
+
+3) Black Market Connections (Social +CHA)
+When you seek out illicit medical supplies or underground information, roll+CHA.
+ WIN: You get exactly what you need, no strings attached.
+ HIT: You get it, but choose one: it's stolen and heat follows; it costs more than expected; you owe a favour to someone dangerous.
+ MISS: You're set up. What you receive is wrong or tainted in some way the GM will reveal.
+
+4) Combat Triage (Combat)
+When you step between an attacker and your wounded ally, the attacker must deal with you first before reaching them. You absorb any Harm they would have dealt until they move on or you're knocked aside. This doesn't require a roll - it's what you do when someone threatens those under your care.
+
+5) Know the Streets' Pain (Exploration)
+When you examine wounds, injuries, or illnesses on someone, you learn not just how they were hurt but who or what likely caused it - a specific weapon, a gang's signature style, a particular toxin. The GM tells you something useful or dangerous about their attacker or condition.
+
+6) Makeshift Solutions (Crafting +DEX)
+When you improvise a medical or chemical tool from available materials, roll+DEX.
+ WIN: It works exactly as intended.
+ HIT: It works, but choose one: it's unstable and might fail later; anyone watching can tell you cobbled this together; it has an unintended side effect the GM will describe.
+ MISS: It backfires on you or your patient, dealing Harm 1 to whoever's closest.
+

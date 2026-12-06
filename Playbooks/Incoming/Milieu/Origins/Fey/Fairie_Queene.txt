@@ -1,0 +1,51 @@
+[III] Faerie Queene | Heart: 3
+Caster: Level II: Divine (Holy, Blessing)
+Signature: Looks(Striking) Background(Elite) Drive(Duty) Weapon(Martial) Armour(Light) Mobility(Ridden) Kit(Influence)
+
+You are the living allegory, a sovereign figure whose very presence imposes order on chaos. Your virtue is not private piety but public performance - a radiance that compels loyalty and exposes corruption alike. You move through the world as both judge and spectacle, your every gesture weighted with symbolic meaning. The crown you wear is heavy; it demands constant vigilance against the rot that creeps toward all ideals.
+
+Cantrips:
+- Light of Virtue: Summon a radiance that reveals hidden truth but blinds those who look directly at it.
+- Whisper of Ancients: Hear cryptic guidance from past heroes, each word demanding interpretation.
+- Grove's Peace: Create a small area of calm that attracts wandering creatures seeking refuge.
+- Blade's Purpose: Imbue your weapon with righteous intent, making it glow faintly gold.
+- Veil of Metaphor: Speak in symbols; allies understand while enemies hear only poetry.
+- Crown's Command: Assert authority with a gesture that makes lesser beings pause and listen.
+
+1) Virtue's Radiance (Social +CHA)
+When you embody a virtue to inspire or protect others, roll+CHA.
+ WIN: Your virtue shines brightly, bolstering allies and driving back darkness. Those who oppose you falter under its weight.
+ HIT: Your virtue inspires, but its light is fleeting. Choose: it fades soon, or it draws the attention of those who would corrupt it.
+ MISS: Your virtue is twisted into something harsh. An ally feels judged rather than uplifted and withdraws their support.
+
+2) Quest of the Unseen Path (Exploration +WIS)
+When you embark on a quest to uphold justice or truth, roll+WIS.
+ WIN: The path is clear, guided by signs and portents. You gain 1 Clue about your destination's nature.
+ HIT: The path is fraught with peril; the signs are cryptic. You reach your goal but arrive exhausted (Harm 1).
+ MISS: The path leads you astray into a labyrinth of doubt. You lose track of time and must reorient yourself before continuing.
+
+3) Blade of the Divine (Combat +STR)
+When you wield your weapon in the name of a higher cause, roll+STR.
+ WIN: Your strike is true and devastating. Deal Harm 3 to your foe; their spirit breaks as well as their body.
+ HIT: You succeed, but the cost is high. Deal Harm 2, yet your cause is questioned by onlookers who see only violence.
+ MISS: Your blade falters at the crucial moment. Your foe strikes back (Harm 2) and your faith wavers visibly.
+
+4) Veil of Allegory (Magic +INT)
+When you cloak your actions in symbolism or metaphor, roll+INT. Choose one:
+- Speak a riddle that confounds enemies but guides allies to the truth.
+- Perform a ritual gesture that masks your true intent from prying eyes.
+- Frame an event as myth, shaping how witnesses remember what occurred.
+On a 10+, your allegory works perfectly. On a 7-9, it succeeds but is misunderstood by one party involved. On a miss, your symbolism backfires, revealing more than you intended.
+
+5) Sanctuary of the Grove (Recovery +CON)
+When you create a place of refuge or healing, roll+CON.
+ WIN: The sanctuary is a bastion of peace and renewal. All within recover from Harm 1 and feel renewed purpose.
+ HIT: The sanctuary works but its protection is temporary. It will be breached when the next major threat arrives.
+ MISS: The sanctuary is corrupted by outside influence. Those within feel unease rather than comfort, and one among them harbours ill intent.
+
+6) Crown of Sovereignty (Social +CHA)
+When you assert your authority over a group or territory, roll+CHA.
+ WIN: Your rule is just and recognised. Followers are loyal; rivals acknowledge your position without further contest.
+ HIT: Your authority is recognised but resented. You gain compliance, yet one faction plots against you in secret.
+ MISS: Your rule is openly questioned. A challenger steps forward to dispute your claim, forcing immediate confrontation or retreat.
+

@@ -1,0 +1,46 @@
+[I] The Priest | Heart: 3
+Signature: Looks(Unassuming) Background(Clerical) Drive(Justice) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A street-level holy warrior who believes God works through fists as well as prayers. Boxed at the seminary, he learned that some sins require more than absolution - they require a two-fisted shepherd willing to wade into the gutter and drag the guilty out by their collars. His faith is not theoretical; it is tested daily against the concrete reality of back-alley violence, corrupt officials, and wolves wearing respectable faces. He protects his flock with the same hands that administer last rites, finding grace in the swing of a weighted crucifix and redemption in the crack of knuckles against a crook's jaw. The diocese frowns on his methods, but the desperate love him - until they realise he expects them to fight back too.
+
+Cantrips:
+- The Holy Roller: A weighted stole or crucifix that doubles as an improvised weapon.
+- Sanctuary: A hidden safehouse in the church basement, known only to the faithful.
+- The Rite of Shadows: Confessionals used for covert meetings and info drops.
+- Communion of the Streets: A network of informants among the homeless and desperate.
+- Bible Toss: Distract with a flung scripture, then close the distance.
+- The Exorcist's Stance: A boxer's guard paired with a whispered prayer - unsettlingly effective.
+
+1) By This Cross I Shield You (COMBAT +CON)
+When you interpose yourself between harm and the innocent, roll+CON.
+ WIN: You absorb the blow without Harm. The attacker hesitates, shaken by your conviction - they must declare their next action before anyone else acts.
+ HIT: You take Harm 1 but the attacker falters. Choose: they drop one item they carry, or they reveal what they are really after this moment.
+ MISS: You take Harm 2 and the attacker presses on, emboldened by your sacrifice - they gain a clear opening against whoever you were protecting.
+
+2) Confess Your Sins (SOCIAL +WIS)
+When you look into someone's eyes and demand the truth under pressure, roll+WIS.
+ WIN: They reveal their deepest secret or current lie. You may press for one more specific detail.
+ HIT: Choose one: they confess a minor sin that implicates them, or they blurt out a true fact but immediately try to strangle you with it.
+ MISS: They tell you something true about themselves that infuriates you - and now everyone nearby hears it.
+
+3) The Word on the Street (EXPLORATION)
+When you tap your network of parishioners for information, choose what you sacrifice to learn it quickly: your anonymity (someone sees you asking), your time (you must attend to their needs first), or your dignity (they make demands before speaking). You learn the truth within one scene.
+
+4) A Shepherd's Wrath (COMBAT +STR)
+When you strike a blow for justice against someone who has wronged others, roll+STR.
+ WIN: You land a crushing hit dealing Harm 2. Your conviction unnerves them - they must flee or face you alone, abandoning their allies' support.
+ HIT: You deal Harm 1 but they lash out in desperation, striking back at you for Harm 1 before your next action.
+ MISS: You miss and overcommit. They strike you for Harm 2 and seize control of the engagement - they choose your next position or constraint.
+
+5) Blessing in the Dark (RECOVERY +CHA)
+When you offer comfort or aid to someone desperate, roll+CHA.
+ WIN: Remove one condition from them (frightened, exhausted, wounded). They find genuine hope and will follow your lead for this scene.
+ HIT: You ease their suffering but they ask something difficult of you in return - name the favour now.
+ MISS: Your words fall flat or make things worse. They take Harm 1 from despair and turn on you with renewed hostility.
+
+6) Unshakable Faith (RISK +CON)
+When you endure torture, terror, or despair that would break others, roll+CON.
+ WIN: You withstand it completely and your resolve hardens into something visible - your tormentor wavers and must explain themselves to you.
+ HIT: You endure but it leaves a mark. Take Harm 1 or reveal a new vulnerability about yourself that anyone listening can exploit later.
+ MISS: It breaks through your faith momentarily. Your tormentor learns one true thing about your doubts, fears, or past failures.
+

@@ -1,0 +1,38 @@
+[II] Tabaxi Monk | Heart: 2
+Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+A tabaxi who has taken up monastic discipline, wrestling constantly with the tension between feline wildness and spiritual stillness. Their body craves chase, pounce, and play while their training demands patience, focus, and inner peace. They move through the world with predatory grace wrapped in meditative calm, always stretching, grooming, or settling themselves before action. To outsiders they seem inscrutable - half-lidded eyes watching everything, sudden bursts of activity followed by languid rest. Their combat style mixes deadly precision with unsettling playfulness that makes opponents feel hunted rather than merely fought.
+
+1) Pounce and Play (COMBAT +DEX)
+When you engage an opponent in unarmed combat, roll+DEX.
+ WIN: You strike with perfect timing; deal Harm 2 and they're off-balance.
+ HIT: Deal Harm 1 but choose: your playfulness enrages them or you overextend yourself.
+ MISS: Your playful approach backfires; take Harm 1 and they gain the initiative.
+
+2) Nine Lives of Patience (RISK +WIS)
+When you wait for the perfect moment to act, roll+WIS.
+ WIN: You see the opening no one else could; describe it precisely.
+ HIT: You spot an opportunity but choose: act now with a flaw or keep waiting at risk of losing it entirely.
+ MISS: Your patience becomes obsession; you miss something important happening around you.
+
+3) Stretch Before Striking (PERMISSION)
+Before any action, you may take a moment to stretch, groom, or settle yourself. You gain a concrete advantage the GM must honour - better footing, clearer focus, or a more comfortable position. This cannot be denied by circumstances unless physically impossible.
+
+4) The Litter Protects Its Own (SOCIAL +CHA)
+When someone you've bonded with is threatened, roll+CHA.
+ WIN: Your protective presence makes them hesitate; they back down or reveal their weakness.
+ HIT: You shield your companion but choose: expose yourself to danger or push them into a worse position.
+ MISS: In your zeal to protect, you make things worse for everyone involved.
+
+5) Sunbeam Meditation (RECOVERY +CON)
+When you find warmth and stillness to recover, roll+CON.
+ WIN: You restore your body completely; describe how you feel renewed.
+ HIT: You recover but choose: remain vulnerable while resting or wake up before fully healed.
+ MISS: Something disturbs your meditation at the worst possible moment; take Harm 1.
+
+6) Chase the Impossible (EXPLORATION +WIS)
+When curiosity drives you to pursue a lead others would abandon, roll+WIS.
+ WIN: You discover something no one else could find; gain a Clue and describe it.
+ HIT: You find something but choose: claim it for yourself or share it at personal cost.
+ MISS: Your pursuit leads you astray into genuine danger; take Harm 1 from whatever you've attracted or stumbled upon.
+

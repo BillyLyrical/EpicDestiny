@@ -1,0 +1,44 @@
+[II] High Elf | Heart: 2
+Caster: Level I: Arcane (Abjuration)
+Signature: Looks(Striking) Background(Outsider) Drive(Curiosity) Weapon(Light) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+An elf of the old blood, carrying centuries of memory in a body that barely ages. You move through mortal affairs with measured grace and ancient perspective, your innate magic woven into every gesture. Humans see beauty; dwarves see arrogance. Both are right. Your greatest enemy is not any rival but time itself - or rather, your peculiar relationship to it.
+
+Cantrips:
+- Speak in a voice that carries across great distances without effort
+- Make flowers bloom or wither at will within arm's reach
+- See in near-total darkness as if by daylight
+- Move silently even on gravel or broken glass
+- Recall any conversation you've had, word for word
+- Bend light slightly to make yourself appear taller or more imposing
+
+1) Ancient Lore (Exploration +INT)
+When you consult your memory of forgotten things - old names, lost places, ancient grudges - roll+INT.
+ WIN: You learn something true and useful that no mortal alive knows.
+ HIT: You learn it, but also recall a detail that troubles you or reveals a connection to present danger.
+ MISS: Your memory is clouded by age; you're confident in what you say, but it's wrong or outdated.
+
+2) Elven Grace (Thematic +DEX)
+When you must move with precision under pressure - dodging, balancing, or performing some delicate task while threatened - roll+DEX.
+ WIN: You accomplish it flawlessly, as if time slowed for you alone.
+ HIT: You succeed but your composure cracks; someone notices a flicker of strain or fear.
+ MISS: You stumble or fumble in a way that exposes you to Harm 1 or gives your enemy an opening.
+
+3) Weave Enchantment (Magic)
+When you pour your innate magic into an object, place, or person over hours or days - not casting but infusing - choose one trade-off:
+- It lasts for years, but the process leaves you weakened (Harm 1).
+- It works quickly and subtly, but will fade within a month unless renewed.
+- It binds deeply to your target's essence; they cannot remove it, but neither can you.
+
+4) Assert Your Standing (Social +CHA)
+When you make clear to someone - usually a mortal - that they are dealing with an elf of consequence and should behave accordingly, roll+CHA.
+ WIN: They recognize your standing immediately and adjust their attitude or actions.
+ HIT: They acknowledge it but resent it; you've gained compliance but made an enemy.
+ MISS: They don't care or mock you openly; your centuries of dignity mean nothing to them.
+
+5) Fey Allure (Performance)
+Your beauty and presence carry a fey quality that captivates and disorients mortals. When you choose to charm someone, they are entranced for as long as you maintain eye contact or physical proximity - but during this time, you cannot act against them or deceive them; your allure demands honesty in its own strange way.
+
+6) Bind Through Custom (Narrative)
+When you establish an ancient custom, oath, or ritual binding between parties - a handshake sealing fate, a gift creating obligation - the GM must honour its terms for everyone bound by it. Breaking such bonds brings real consequences to all involved, determined by the nature of the bond itself. You may invoke one such binding per session to compel action or prevent betrayal.
+

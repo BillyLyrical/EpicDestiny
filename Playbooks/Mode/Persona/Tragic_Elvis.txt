@@ -1,0 +1,41 @@
+[I] Tragic Elvis | Heart: 2
+Signature: Looks(Striking) Background(Elite) Drive(Survival) Weapon(None) Armour(None) Mobility(Vehicle) Kit(Influence)
+
+The King of Rock 'n' Roll, past his prime but still commanding the stage through sheer force of will and habit. You move between opulent isolation at your mansion and the fluorescent glare of Vegas hotels, numbing yourself with pills and pastries while delivering night after night of familiar songs to audiences who love you but no longer need you. Your manager controls your schedule, your finances, and increasingly your sense of self-worth. Yet when you step into the spotlight, something ancient stirs - a ghost of the boy from Tupelo who once shook the world with his hips and his voice.
+
+1) The Show Must Go On (PERFORMANCE +CHA)
+When you perform for an audience, roll+CHA.
+ WIN: You command the room; they are spellbound and will remember this forever. Gain a Clue about what truly moves them.
+ HIT: They enjoy it, but choose 1: your voice cracks at the climax; you forget lyrics and improvise badly; afterwards you feel emptier than before.
+ MISS: The audience's reaction stings - boos, silence, or worse, polite applause that means nothing. Take Harm 1 from the humiliation.
+
+2) Pills and Pastries (RECOVERY +CON)
+When you reach for medication or food to steady yourself, roll+CON.
+ WIN: You find your footing; clear one instance of fatigue or pain.
+ HIT: Temporary relief, but choose 1: jittery and unable to sit still; drowsy and slow to react; gain weight that shows under your clothes.
+ MISS: The dose backfires - you are sick, wired into panic, or crash entirely. Take Harm 1.
+
+3) The Colonel's Orders (SOCIAL +INT)
+When you try to outmaneuver those who manage your life, roll+INT.
+ WIN: You slip the leash; do what you want without them knowing or caring.
+ HIT: You get your way, but choose 1: they notice and will retaliate later; you must grovel publicly while scheming privately; you spend money you lack to buy their silence.
+ MISS: They see through you completely. New contracts bind your schedule; you lose control of your earnings or creative choices for months.
+
+4) Hound Dog Echoes (THEMATIC +WIS)
+When you confront how far you have fallen from your prime, roll+WIS.
+ WIN: You accept it with grace; this knowledge steadies you. Gain a Clue about what still matters to you.
+ HIT: The truth hits hard but you endure; choose 1: you lash out at someone nearby; you retreat into yourself for hours; you book one more mediocre gig because "it is something."
+ MISS: You cannot face it. You lie to yourself and everyone else, doubling down on delusion. Take Harm 1 from the stress of maintaining the fiction.
+
+5) The Jumpsuit Chafes (RISK +DEX)
+When your failing body is pushed beyond its limits, roll+DEX.
+ WIN: You push through; accomplish what is needed despite the ache and weight.
+ HIT: You manage it, but choose 1: your heart pounds dangerously for minutes after; you need to sit down immediately; tomorrow will be worse than today.
+ MISS: Your body betrays you - stumble, collapse, or seize up at the worst possible moment. Take Harm 2.
+
+6) One More Time (NARRATIVE +STR)
+When you pour everything remaining into a final desperate effort to recapture your glory, roll+STR.
+ WIN: For one transcendent moment, the old magic returns. Your performance becomes legendary - people will quote it for years. Anyone present owes you a debt they cannot ignore.
+ HIT: You almost reach it; choose 1: you exhaust yourself completely and can do nothing else today; someone sees how close you came and now expects more; you injure your voice or body (Harm 1).
+ MISS: The effort breaks something - your confidence, a relationship, or your health. Take Harm 2 and lose whatever advantage prompted this desperate move.
+

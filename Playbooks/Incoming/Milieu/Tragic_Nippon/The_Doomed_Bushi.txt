@@ -1,0 +1,38 @@
+[II] The Doomed Bushi | Heart: 3
+Signature: Looks(Polished) Background(Military) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+The Doomed Bushi walks the razor's edge between duty and desire, bound by honour yet cursed by fate. Your blade sings the dirge of your destiny - you fight not to live but to die well, to leave behind a name that outlasts the cherry blossoms. The code of bushido is your compass, but fortune blows cold and cruel against you. When at last you fall, the earth itself will weep... yet whether your name endures or scatters like petals on the wind remains unknown even to the kami.
+
+1) Mercy of the Fallen (Social +CHA)
+When you spare a foe who has shown themselves unworthy of death, roll+CHA.
+ WIN: They kneel and swear fealty to you or your lord.
+ HIT: They accept mercy but their eyes betray resentment; they will remember this debt.
+ MISS: Your mercy is seen as weakness by onlookers; one among them openly questions your judgement.
+
+2) Elegy of the Duel (Combat +DEX)
+When you challenge a foe to single combat and both accept, roll+DEX.
+ WIN: Your blade finds its mark before theirs; deal Harm 3 and end the fight.
+ HIT: You wound them (Harm 2) but they draw blood from you too (Harm 1).
+ MISS: Their strike lands first (Harm 3 to you); you may still return a blow (Harm 1).
+
+3) Cherry Blossom Stand (Risk +CON)
+When you stand alone against foes who outnumber you and accept that you will die, roll+CON.
+ WIN: You fell at least two before your end; the rest break and flee.
+ HIT: You fell one foe (Harm 5) but take Harm 3 from their combined assault.
+ MISS: They overwhelm you quickly (Harm 4); none are slain, only wounded.
+
+4) Unfinished Oath (Narrative)
+When you die before fulfilling your sworn oath, your spirit remains bound to the mortal world until the oath is completed by yourself or another. You may appear to those who knew you once per day as a pale, cold presence that chills the air and dims lights. If someone else completes your oath within thirty days, your spirit passes on in peace. Otherwise, after sixty days, you become a restless yurei haunting the place of your death.
+
+5) The Crane's Choice (Social +WIS)
+When you choose personal bonds over your sworn duty, roll+WIS.
+ WIN: Your lord learns of it and nods in silent understanding; the matter is dropped.
+ HIT: Word reaches your superiors; they tolerate it but watch you more closely now.
+ MISS: An enemy discovers your divided loyalty and uses it to turn those you love against you.
+
+6) Black Sun Meditation (Exploration +INT)
+When you sit in meditation and ask the kami about your fate, roll+INT.
+ WIN: You learn one truth about what lies ahead; knowing it lets you prepare or accept it.
+ HIT: The vision comes but twisted - you see a possible future, not the certain one.
+ MISS: The kami show you something worse than death itself; take Harm 1 from the revelation.
+

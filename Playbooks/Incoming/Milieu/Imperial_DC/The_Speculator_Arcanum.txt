@@ -1,0 +1,41 @@
+[III] The Speculator Arcanum | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(None) Armour(Light) Mobility(Vehicle) Kit(Influence)
+
+The Senate wields power, but you wield their secrets. While they posture and debate, your algorithms whisper who will fall, who will rise, and - most importantly - who will pay. You do not need a dagger when you have a backdoor. Your office is the modern Palatine Hill: glass towers humming with servers that dream in binary augury.
+
+1) The Palatine Algorithm (Risk +INT)
+When you leverage surveillance data to manipulate an election, market, or scandal, roll+INT.
+ WIN: The outcome unfolds exactly as your models predicted; your contract gets renewed and a rival firm folds.
+ HIT: It works, but a hacker, journalist, or rogue AI notices the tampering and begins digging.
+ MISS: Your prediction is catastrophically wrong; you lose face, capital, and a key client to competitors.
+
+2) Quid Pro Data (Social +CHA)
+When you trade classified intelligence for political favours, roll+CHA.
+ WIN: The deal seals in shadows; your stock price ticks upward and the favour arrives promptly.
+ HIT: The exchange happens, but a spook or senator develops buyer's remorse and demands more later.
+ MISS: They take your data and vanish; you have nothing to show for it except their contempt.
+
+3) The Black Box Defence (Thematic +WIS)
+When you obfuscate your tech's capabilities in hearings or audits, roll+WIS.
+ WIN: Regulators leave baffled, muttering about trade secrets; no further scrutiny follows.
+ HIT: They back off for now, but one stubborn bureaucrat begins subpoenaing your interns and servers.
+ MISS: A regulator understands the system better than you do and exposes a critical flaw publicly.
+
+4) The Predictive Purge (Risk +DEX)
+When you preemptively sideline a rival using risk-assessment data, roll+DEX.
+ WIN: They are quietly reassigned or discredited before they even plot against you; no one suspects foul play.
+ HIT: They are neutralised, but their allies smell a setup and begin watching your other operations.
+ MISS: Your target anticipates the move and turns it back on you with greater force.
+
+5) The Sibyl's Firewall (Magic +INT)
+When you bury incriminating data in layers of encryption, roll+INT.
+ WIN: The truth is entombed; investigators declare it lost in the dataset and move on.
+ HIT: It is hidden, but the decryption key exists somewhere - a loose thread waiting to be pulled.
+ MISS: Someone cracks the encryption immediately and releases everything at once.
+
+6) The Omniscient Lobbyist (Social +CON)
+When you use behavioural analytics to tailor bribes to a politician's psyche, roll+CON.
+ WIN: They are compromised before they even know it; their votes align with your interests permanently.
+ HIT: It works, but they enjoy the attention too much and become an unpredictable liability.
+ MISS: The bribe backfires spectacularly; they feel insulted and actively work against you.
+

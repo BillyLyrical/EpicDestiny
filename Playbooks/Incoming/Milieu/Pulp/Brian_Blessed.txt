@@ -1,0 +1,41 @@
+[I] Brian Blessed | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Standard)
+
+A towering figure of booming voice and boundless energy, this archetype commands attention through sheer audacity. Whether bellowing declarations to crowds or charging into battle with a roar, they live larger than life itself - sometimes too large for the world around them. Their grand gestures inspire allies and unnerve enemies alike, but their reckless boldness often creates as many problems as it solves.
+
+1) Thunderous Declaration (Social +CHA)
+When you make a bold proclamation that demands attention from everyone present, roll+CHA.
+ WIN: They listen and take your word as fact. You gain leverage in what follows.
+ HIT: They listen, but one person openly doubts or challenges you. Name them.
+ MISS: Your words provoke the wrong reaction - someone takes offence, draws a weapon, or calls for guards.
+
+2) Unstoppable Force (Combat +STR)
+When you charge headfirst into danger without regard for risk, roll+STR.
+ WIN: You smash through whatever stood in your way. Choose one enemy to take Harm 3.
+ HIT: You get through but crash into something unexpected - take Harm 1 and the GM describes what you hit.
+ MISS: Your momentum betrays you. Take Harm 2 and you are left exposed or trapped.
+
+3) Booming Laughter (Performance +CHA)
+When you laugh in the face of danger to unnerve your foes, roll+CHA.
+ WIN: Enemies hesitate, giving your allies a clear opening against them.
+ HIT: Your laughter unnerves them but draws attention from elsewhere - something new notices you.
+ MISS: They are insulted rather than intimidated. One enemy attacks you immediately with greater ferocity (Harm 2).
+
+4) Commanding Presence (Social +WIS)
+When you take charge of a chaotic situation and rally others, roll+WIS.
+ WIN: Everyone falls in line behind your plan. You direct their actions for the rest of the scene.
+ HIT: Most follow, but one person pursues their own agenda contrary to yours. Name them and what they do differently.
+ MISS: Your leadership fractures the group - two factions form and argue while danger closes in.
+
+5) Swashbuckling Flourish (Risk +DEX)
+When you perform a daring feat to impress or intimidate, roll+DEX.
+ WIN: You execute it perfectly, gaining a clear tactical advantage. Describe your position of strength.
+ HIT: It works but leaves you vulnerable - take Harm 1 and the GM names what threatens you now.
+ MISS: The flourish goes wrong in front of everyone. Take Harm 2 and you are humiliated or disarmed.
+
+6) Heart of a Lion (Recovery +CON)
+When you endure physical or emotional hardship through sheer will, roll+CON.
+ WIN: You shrug it off completely, emerging stronger. Recover one level of Harm.
+ HIT: You endure but at a cost - take Harm 1 and describe what breaks your composure momentarily.
+ MISS: Your bravado fails. Take Harm 2 and you must admit defeat or retreat openly.
+

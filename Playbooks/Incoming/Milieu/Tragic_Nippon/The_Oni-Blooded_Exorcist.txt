@@ -1,0 +1,41 @@
+[II] The Oni-Blooded Exorcist | Heart: 3
+Signature: Looks(Striking) Background(Outsider) Drive(Duty, Devotion) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+You walk the razor's edge between purity and corruption, a hunter who bears the taint of what you slay. Your blade is consecrated, yet your hands are never clean. The villages whisper your name with gratitude and dread. When the lanterns gutter out and the fog rolls in, you stand alone, knowing each monster you kill leaves its shadow upon your soul - an indelible mark that grows with every victory.
+
+1) Blood-Seal Banishment (Magic +CON)
+When you draw a forbidden blood-seal to bind or banish a spirit, roll+CON.
+ WIN: The seal holds; the creature is bound or banished. But the mark burns itself onto your flesh forever - describe it.
+ HIT: Choose one: the seal works imperfectly (it returns at midnight), or it demands a sacrifice (your blood, a memory, an innocent's life).
+ MISS: The seal backfires; the creature is enraged and now knows your true name. It will hunt you specifically.
+
+2) Prayer-Frayed Blade (Combat +DEX)
+When you strike a supernatural foe with your inscribed weapon and let its prayers fray, roll+DEX.
+ WIN: Deal Harm 3 to the foe. One prayer fades from the blade - describe which.
+ HIT: Deal Harm 2, but two prayers fade instead; the blade grows heavier in your hands.
+ MISS: You deal no harm; a prayer vanishes and the blade shudders violently, nearly slipping from your grip.
+
+3) Oni's Whisper (Risk +CHA)
+When you surrender to your cursed talisman's influence in battle, roll+CHA.
+ WIN: Channel its fury; you strike with supernatural speed and strength this fight. Afterward, purify yourself or the talisman claims a piece of your mind - describe what you forget.
+ HIT: Deal brutal damage to your foe, but attack indiscriminately - strike them and an ally alike for Harm 1 each.
+ MISS: The mask laughs; it takes control. You wake surrounded by corpses you do not remember killing, including someone important.
+
+4) Moonlit Vigil (Exploration +WIS)
+When you spend a night in a haunted place without fleeing, roll+WIS.
+ WIN: The spirits reveal a secret - a weakness, hidden truth, or plea for help. Gain a Clue.
+ HIT: You survive, but the darkness leaves its mark - a nightmare, phantom wound (Harm 1), or a yokai's unwanted favour.
+ MISS: You are claimed; something follows you back into the waking world and will not leave.
+
+5) Last Rite of Separation (Thematic +WIS)
+When you kill something that was once human and perform a ritual to lay its soul to rest, roll+WIS.
+ WIN: It finds peace, and you gain a fleeting vision of its life - insight against its kind. Gain a Clue.
+ HIT: The ritual works, but its sorrow lingers in your dreams; you see it every night until you atone somehow.
+ MISS: The spirit refuses to go; it clings to you instead, whispering complaints and demands forevermore.
+
+6) Hunter's Eclipse (Narrative)
+When you die in battle against a supernatural foe, or when you deliberately embrace your curse to save another, choose one:
+- You rise as a vengeful wraith bound to hunt monsters eternally; the line between you and them blurs with each kill.
+- Your death seals away a great evil, but your name is erased from history - no one remembers you existed.
+- You pass your curse to another; they hear the whispers you once did, and you finally find peace.
+

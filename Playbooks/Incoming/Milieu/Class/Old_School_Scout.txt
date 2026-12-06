@@ -1,0 +1,39 @@
+[II] Old School Scout | Heart: 3
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The Old School Scout is a solitary survivor who reads the world through signs, scents, and subtle disturbances. Patient to the point of obsession, they move where others cannot see, strike from positions no one expects, and endure what would break lesser folk. They trust terrain over tactics, instinct over instruction, and the wild over civilisation. Their greatest strength is also their flaw: they can track anything but often lose sight of why they started following in the first place.
+
+1) Read the Signs (Exploration +WIS)
+When you study tracks, scents, or disturbed ground for clues about who or what passed through, roll+WIS.
+ WIN: Ask up to three questions from the list below and learn the answers.
+ HIT: Learn one answer, but the signs reveal something unsettling that was not there before.
+ MISS: You misread the signs entirely; the GM tells you what actually happened here, which is worse than you feared.
+Questions: Who or what was it? How many were there? When did they pass? Where are they headed? What were they carrying or hiding?
+
+2) Step Into Shadow (Stealth +DEX)
+When you move to hide or remain unseen in terrain that offers cover, roll+DEX.
+ WIN: You become effectively invisible; enemies cannot detect you unless you choose to reveal yourself.
+ HIT: You are hidden but must stay perfectly still, and you leave behind one trace of your presence.
+ MISS: Something spots you - not an enemy, but something that was not supposed to be there at all.
+
+3) Make Use of the Ground (Combat +INT)
+When you use terrain features to gain a tactical edge in combat, roll+INT.
+ WIN: You create a significant advantage and your next attack deals Harm 2 instead of Harm 1.
+ HIT: You gain a minor advantage, but the terrain becomes unstable or damaged for everyone nearby.
+ MISS: Your manipulation backfires; you or an ally take Harm 1 from the environment itself.
+
+4) Speak to Beasts (Social +CHA)
+When you try to communicate with or command a wild animal, roll+CHA.
+ WIN: The beast understands and obeys your request for the duration of the scene.
+ HIT: The beast helps but is skittish; it will bolt if threatened or if its own needs are ignored.
+ MISS: The beast misunderstands completely and does something unexpected that complicates matters.
+
+5) Keep Going (Risk +CON)
+When you push your body past the point where others would collapse, choose one:
+- Travel for an extra day without rest; take Harm 1.
+- Resist poison, disease, or extreme weather; take Harm 1 if it is particularly potent.
+- Fight on despite wounds; ignore your current Harm until the end of the scene, then take Harm 2.
+
+6) Ask the Wild (Thematic)
+When you need nature itself to intervene, offer something of genuine value - your blood, a treasured possession, or a binding promise. The wild grants one boon appropriate to what you gave: healing for blood, protection for possessions, guidance for promises. But remember what you owe; if you ask again without paying first, the wild will take from you instead of giving.
+

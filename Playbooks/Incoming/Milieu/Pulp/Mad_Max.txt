@@ -1,0 +1,41 @@
+[II] Wasteland Driver | Heart: 3
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Vehicle) Kit(Survival)
+
+A lone wanderer of the scorched wastes who survives on instinct, scavenged tech, and a battered vehicle. They have seen civilisation crumble and learned to trust only themselves and the open road. Where others see ruin, they see opportunity - in every wreck lies parts, in every settlement lies trade, and in every enemy lies a lesson.
+
+1) Lone Wolf (Risk +DEX)
+When you act alone in a situation where company would be noticed or targeted, roll+DEX.
+ WIN: You accomplish your goal unseen and unharmed.
+ HIT: You succeed but choose one: attract unwanted attention; leave something valuable behind; make a deal with someone nearby.
+ MISS: Someone spots you and attacks; take Harm 1 from their strike.
+
+2) Road Warrior (Combat +CON)
+When you drive your vehicle in a chase or combat, roll+CON.
+ WIN: You manoeuvre skillfully, avoiding obstacles and enemies while positioning yourself advantageously.
+ HIT: You succeed but choose one: take Harm 1 from debris; make a hard choice about who to save; face a new threat emerging from the wreckage.
+ MISS: Your vehicle crashes or stalls at a critical moment; take Harm 1 and an enemy gets a free attack on you.
+
+3) Scavenge the Wastes (Exploration +WIS)
+When you search for resources in the wasteland, roll+WIS.
+ WIN: You find something useful and valuable that others would kill for.
+ HIT: You find something useful but choose one: it is damaged or contaminated; it is scarce and will run out soon; a rival scavenger appears to claim it.
+ MISS: You find nothing but attract the attention of a wasteland predator or armed raider.
+
+4) Wasteland Know-How (Thematic +INT)
+When you jury-rig a solution from scrap or apply wasteland survival wisdom, roll+INT.
+ WIN: You succeed and gain a Clue about the situation.
+ HIT: You succeed but choose one: it has an unexpected side effect; the solution is unstable or temporary; someone notices what you are doing.
+ MISS: Your knowledge proves wrong or outdated; take Harm 1 from the failure.
+
+5) Read the Wastes (Social +WIS)
+When you encounter a strange creature or faction in the wasteland, roll+WIS.
+ WIN: You identify them and understand their motives and weaknesses.
+ HIT: You identify them but choose one: they are more powerful than expected; they are more secretive than expected; they seem friendlier than they really are.
+ MISS: You misjudge them completely; they attack or betray you without warning.
+
+6) Enter the Settlement (Social +CHA)
+When you enter a wasteland settlement or community, roll+CHA.
+ WIN: You gain access to their resources and services and make allies or friends.
+ HIT: You gain access but choose one: pay a price or follow an unwelcome rule; prove yourself through a task; deal with an enemy or rival within.
+ MISS: They bar the gates and prepare to fight you off as an intruder.
+

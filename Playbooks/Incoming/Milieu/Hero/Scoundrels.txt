@@ -1,0 +1,41 @@
+[I] Scoundrel | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge, Influence)
+
+A scoundrel wins through wit, charm, and elaborate schemes rather than brute force. They live by their wits in a world that rewards cunning over honesty, always performing for an audience even when alone. Their greatest fear is not death but being seen as foolish or ordinary - the ultimate indignity for someone who deals in illusions of grandeur.
+
+1) Silver Tongue (Social +CHA)
+When you charm, flatter, or seduce someone with smooth talk and good looks, roll+CHA.
+ WIN: They are smitten and do what you want without question.
+ HIT: They are interested but ask for something in return - name it or the GM does.
+ MISS: They see through you completely and mock your efforts to everyone nearby.
+
+2) The Long Con (Risk +INT)
+When you run a scheme, scam, or elaborate swindle on someone, roll+INT.
+ WIN: You pull it off perfectly and get everything you wanted.
+ HIT: It works but choose one: leave a trail of clues, make an enemy who knows your name, or attract unwanted attention from above.
+ MISS: Your mark catches on mid-scheme and turns the tables on you publicly.
+
+3) Clean Getaway (Stealth +DEX)
+When you slip away from a sticky situation or hot pursuit, roll+DEX.
+ WIN: You vanish without a trace; your pursuers are left grasping at air.
+ HIT: You escape but choose one: abandon something valuable behind you, run straight into fresh trouble, or owe someone a favour to cover for you.
+ MISS: They catch you mid-escape; you take Harm 2 from the scuffle before being hauled away or forced to bargain.
+
+4) Spot the Mark (Thematic +WIS)
+When you scan a crowd or gathering for someone worth swindling, roll+WIS.
+ WIN: You identify a perfect mark with clear vulnerabilities; gain 2 Clues about them.
+ HIT: You find a potential mark but they are guarded or connected to someone dangerous; gain 1 Clue.
+ MISS: You pick on the wrong person - they are connected to someone powerful who now knows your name and is not amused.
+
+5) Grand Entrance (Performance +CHA)
+When you make a dramatic appearance, show off your style, or command attention through flair, roll+CHA.
+ WIN: Everyone is dazzled; they remember this moment and treat you with respect or envy.
+ HIT: You catch someone's eye but also offend another - choose who notices favourably and who bristles.
+ MISS: Your performance falls flat into a spectacle of embarrassment that everyone will recall.
+
+6) Two Against the World (Social +INT)
+When you coordinate with your partner in crime to execute a scheme together, roll+INT.
+ WIN: You move as one mind; the plan unfolds flawlessly and you both get what you want.
+ HIT: It works but choose one: you argue bitterly afterward, make a costly mistake that nearly ruins it, or discover you wanted different things all along.
+ MISS: Your partnership fractures in the moment - betrayal, panic, or mutual blame derails everything.
+

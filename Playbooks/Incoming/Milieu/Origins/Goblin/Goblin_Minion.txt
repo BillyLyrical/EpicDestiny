@@ -1,0 +1,49 @@
+[I] Goblin Minion | Heart: 1
+Signature: Looks(Ragged) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+You are the lowest rung of the goblin hierarchy, small and cruel with dreams too large for your skull. You scavenge crumbs from your boss's table, betray anyone who stands between you and survival, and plot in whispers to usurp those above you - all while terrified of being eaten yourself. Your ambitions are grand but your body is fragile; you compensate with cunning, poison mushrooms, and the mythical name of the Goblin King himself. Every moment is a climb or a fall, and everyone around you wants your spot.
+
+Cantrips:
+- Grow a temporary extra arm to hold two weapons or tools at once
+- Make yourself smell like rotting meat to confuse predators or attract scavengers
+- Turn your lower half invisible for a moment of surprise
+- Perfectly mimic another creature's voice for up to one minute
+- Cause small objects within reach to float and then drop on someone's head
+- Make both your eyes glow red with inner fire to frighten the timid
+
+1) Crumbs of the Boss's Table (Stealth +DEX)
+When you scavenge or steal something from your boss's hoard while they're distracted, roll+DEX.
+ WIN: You snag something valuable unnoticed - a shiny trinket, half-eaten turkey leg, or sliver of magic. The GM tells you what it is and how it might impress or bribe others.
+ HIT: You get something but it's cursed, booby-trapped, or actively being missed. Choose one: the item screams when touched, your boss knows you took it, or it's actually a mimic that wants to eat you.
+ MISS: Caught red-handed. Your boss demands cruel punishment - lose a finger (Harm 2) or must eat something truly vile to prove loyalty (your choice).
+
+2) Squeal Like a Pig (Social +CHA)
+When you betray a fellow minion to save your own skin, roll+CHA.
+ WIN: Boss is amused by your cunning and rewards you with scrap of power - rusty dagger or pat on head that grants authority over one other goblin. The betrayed is punished horribly.
+ HIT: Boss sees through lies but admires audacity. You avoid punishment, but the betrayed minion now hates you and plots revenge (they gain a Clue about your weakness).
+ MISS: Betrayal backfires spectacularly. Boss turns on you AND the other minions rally against you. You're target of their collective cruelty - take Harm 1 from each nearby goblin (max 3).
+
+3) Dreams of the Throne (Narrative +INT)
+When you secretly plot to usurp your boss, roll+INT.
+ WIN: You concoct devious plan that might actually work. Gain hidden advantage - map of boss's weaknesses or secret alliance with rival faction. GM tells you the specific leverage.
+ HIT: Plan is half-baked but has potential. Must first complete dangerous task to prove worth - stealing dragon's tooth, seducing troll, or similar (GM sets the task).
+ MISS: Plotting discovered. Boss decides to make example of you. Thrown into Pit of Despair where you must fight for life or become cautionary tale (take Harm 3 and lose all current leverage with goblin hierarchy).
+
+4) The Goblin King's Shadow (Magic +WIS)
+When you invoke the name of the mythical Goblin King to intimidate or inspire, roll+WIS.
+ WIN: Shadows deepen, air grows cold. Fellow minions cower, even boss hesitates. You gain temporary authority over other goblins for this scene.
+ HIT: Goblin King's name stirs something ancient and terrible. Gain fleeting advantage (GM tells you what), but shadows begin whispering back - you owe debt to unseen powers that will collect later.
+ MISS: Goblin King hears you and is not pleased. Curse falls upon you, other goblins shun you as bad luck. Must perform grotesque ritual to lift curse (GM describes it) or take Harm 1 each scene until done.
+
+5) Feast on Fear (Combat +STR)
+When you terrorize a weaker creature to assert dominance, roll+STR.
+ WIN: You break their spirit completely. They become your thrall, obeying every command until they find way to escape or betray you.
+ HIT: You scare them but not enough to break them. They'll obey for now but are plotting revenge. Also draw unwanted attention from something bigger and meaner nearby.
+ MISS: Attempt backfires. Creature turns tables, you're the one cowering in fear. Must flee or suffer humiliation (take Harm 1 and lose face - no goblin will respect you until you do something bold).
+
+6) The Crown of Mushrooms (Risk +CON)
+When you ingest something strange and possibly magical to gain power, roll+CON.
+ WIN: Substance grants bizarre temporary boon - grow wings, breathe fire, become invisible (GM chooses appropriate effect for situation). Lasts this scene but may have side effects.
+ HIT: Gain minor benefit but at cost. Choose one: hallucinate wildly (see things that aren't there), body mutates unsettling way (describe it), or attract attention of malevolent spirit.
+ MISS: Substance is toxic, cursed, or alive. Suffer horribly - vomit spiders, grow second head that insults you, or become enslaved to thing that created substance (GM chooses). Take Harm 2.
+

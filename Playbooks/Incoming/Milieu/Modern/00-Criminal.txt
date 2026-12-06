@@ -1,0 +1,46 @@
+[II] Milieu | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge, Influence)
+
+The Milieu is a professional inhabitant of other people's worlds. They move through boardrooms, brothels, barracks and ballrooms with equal ease, adopting the manners, speech and dress codes of each without losing their own cool detachment. What they gain in every setting - information, favour, access - they carry to the next, building a web of temporary alliances that no single faction can map or control. Their tragedy is simple: they can be anyone except themselves, and after enough performances the original person may have faded entirely.
+
+Cantrips:
+- Produce a convincing document on demand
+- Make your voice carry exactly as far as needed
+- Create a momentary distraction with sound or light
+- Smooth wrinkles from clothing instantly
+- Make any key fit any lock for one attempt
+- Cause a single item to appear worn and aged
+
+1) Inhabit Any World (Social +CHA)
+When you enter a new social setting and must blend in or make an impression, roll+CHA.
+ WIN: You are accepted as one of them; gain a Clue about their inner workings.
+ HIT: They accept you but notice something slightly off; they watch you more closely.
+ MISS: Your performance falters; someone calls you out as an outsider and you must explain yourself or leave.
+
+2) Read the Room (Exploration +WIS)
+When you assess a group's dynamics, tensions and hidden agendas, roll+WIS.
+ WIN: You learn two Clues about who holds power, what they want and where the cracks are.
+ HIT: You learn one Clue but your scrutiny is noticed by someone important.
+ MISS: You misread the situation entirely; you assume the wrong person matters or the wrong tension exists.
+
+3) Exploit the Code (Social +INT)
+When you use a group's rules, etiquette or traditions against them to gain advantage, roll+INT.
+ WIN: You achieve your aim and they accept it as proper procedure; no one questions it.
+ HIT: You achieve your aim but create a precedent that could be used against you later.
+ MISS: Your manipulation is exposed as improper; the group turns on you in outrage.
+
+4) Leave No Trace (Stealth +DEX)
+When you depart any situation, you can make it appear as though you were never there. You take nothing that identifies you and leave no impression on those who remain. However, if you need to return to the same milieu within a week, this move cannot be used again against them.
+
+5) The Right Person at the Wrong Time (Risk +CHA)
+When you insert yourself into a critical moment between others to change its outcome, roll+CHA.
+ WIN: You redirect events exactly as intended; those involved remember your intervention favourably.
+ HIT: Events shift in your direction but you take Harm 1 from the chaos or someone else takes credit.
+ MISS: Your insertion makes things worse; you take Harm 2 and the situation escalates beyond control.
+
+6) Identity Debt (Thematic +INT)
+When you need to assume a specific identity for an extended operation, choose one cost:
+- You must abandon all previous identities and contacts permanently.
+- The real person whose life you are borrowing will eventually surface and demand their place back.
+- Each day in the new identity erodes your memory of who you actually are; after seven days, roll+WIS or lose track of your true name and history.
+

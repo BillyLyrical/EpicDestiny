@@ -1,0 +1,38 @@
+[III] The Funeral Consul | Heart: 2
+Signature: Looks(Unassuming) Background(Elite) Drive(Ambition) Weapon(None) Armour(Light) Mobility(Foot) Kit(Influence)
+
+You are Jake Sullivan, Consul Moratorium - all the charm of a funeral director applied to the machinery of state. You do not smile; you calculate. Diplomacy is just eulogy for living nations, and your monotone disarms where swords fail. The empire decays, but at least under your watch the paperwork remains flawless. You achieve power not through brilliance but through the strategic application of boredom, procedure, and patient decay.
+
+1) The Bureaucrat's Gambit (SOCIAL +INT)
+When you drown a crisis in subcommittee hearings and interagency memos, roll+INT.
+ WIN: The issue suffocates under procedure - gain Temporary Resolution.
+ HIT: It works, but choose one: the delay makes the eventual explosion worse; or a junior staffer leaks your stalling tactics.
+ MISS: The paperwork backfires - the crisis escalates publicly and you are named responsible for the confusion.
+
+2) The Pallbearer's Pact (SOCIAL +CHA)
+When you broker a deal so boring no one objects, roll+CHA.
+ WIN: The terms slip through unnoticed - your enemies realise too late.
+ HIT: It passes, but choose one: the loopholes benefit someone else's faction; or you had to sacrifice a pet project to grease the wheels.
+ MISS: Someone finds the deal interesting after all - it becomes controversial and you must defend it publicly.
+
+3) The Gray Man Doctrine (THEMATIC)
+You may let louder voices take credit for your successes or blame for your failures without losing your position. When you do, gain Plausible Deniability: one rival's attempt to pin responsibility on you fails, but your influence erodes slightly - the next time someone assesses your power, they underestimate you by one step.
+
+4) The Funeral Dirge Briefing (PERFORMANCE +CON)
+When you deliver bad news in monotone to soften the blow, roll+CON.
+ WIN: The room accepts catastrophe as mere 'challenges' - no panic ensues.
+ HIT: They buy it, but choose one: your detachment becomes a meme that undermines future briefings; or the smartest person in the room sees through you and begins planning around you.
+ MISS: Your monotone reads as contempt - the audience feels insulted and their morale drops visibly.
+
+5) The 'Strategic Patience' Ploy (RISK +CON)
+When you outlast a rival through sheer stamina for drudgery, roll+CON.
+ WIN: They resign in despair - you inherit their portfolio.
+ HIT: They break first, but choose one: the unresolved problem festers; or you are now stuck with their mess.
+ MISS: Your patience reads as indecision - both you and your rival lose standing, and a third party moves in to claim the position.
+
+6) The Obituary Draft (NARRATIVE +WIS)
+When your caution has made you politically irrelevant, roll+WIS.
+ WIN: You pivot to a quiet corporate board seat - the rewards of being forgotten. Gain a Clue about who will rise next.
+ HIT: You exit, but choose one: your legacy is 'competent but uninspiring'; or history will footnote you as 'present during the decline.'
+ MISS: Your obituary is written by someone else - and it is unkind.
+

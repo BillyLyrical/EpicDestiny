@@ -1,0 +1,41 @@
+[I] Hafling Gypsy | Heart: 2
+Signature: Looks(Unassuming) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Hafling Gypsy lives by a simple creed: everything is negotiable, every kindness is an investment, and no deal ends clean. Part charming rogue, part grifting poltergeist, they leave lighter purses, broken promises, and furious villagers in their wake - but also a network of debts owed that stretches across the known world. They are not free spirits following the road; they run from every obligation they have ever created while creating new ones at every turn. Their wit is sharp, their word is flexible, and their enemies are legion - but so are their opportunities.
+
+1) The Road Provides (Risk +CHA)
+When you scrounge, steal, or swindle a meal from someone unwary, roll+CHA.
+ WIN: You feast and they never notice anything missing.
+ HIT: You eat well but they will remember your face; mark that a debt is owed to them.
+ MISS: The meal was cursed, poisoned, or belongs to someone dangerous who demands it back now. Take Harm 1 or face their claim immediately.
+
+2) A Pocket Full of Fortunes (Magic +WIS)
+When you tell someone's future for coin or favor, roll+WIS.
+ WIN: They believe you completely; choose whether your fortune is ominously true or creatively false and they act accordingly.
+ HIT: They believe it too much and become obsessed with preparing for what you said; mark that they owe you a favor for the insight.
+ MISS: You accidentally predict their death accurately and they hold you responsible; mark that they want your blood as payment.
+
+3) The Invisible Handshake (Social +INT)
+When you bargain or trade with someone outside your kind, roll+INT.
+ WIN: The fine print favors you; you get the better end without them realizing until it is too late.
+ HIT: It seems fair to both parties, but in your tongue "fair" means something different; mark that a misunderstanding will surface later.
+ MISS: They know the old tricks and counter with their own; pledge an item or favor as collateral to avoid worse terms.
+
+4) Horse Thief's Holiday (Stealth +DEX)
+When you acquire a mount, wagon, or vehicle that is not yours, roll+DEX.
+ WIN: It is yours long enough to matter; no one notices it is missing until you are far away.
+ HIT: You get it but with baggage; choose: haunted by its previous owner's regrets, stolen from someone powerful, or pregnant if animal. Mark the complication.
+ MISS: The owner is right behind you and brought family; take Harm 2 from their pursuit or abandon the mount to escape.
+
+5) The Dance of the Seven Lies (Performance +CHA)
+When you fast-talk your way out of trouble with a web of contradictions, roll+CHA.
+ WIN: They are too confused by your story to argue; you slip away clean.
+ HIT: It works for now but mark that they will piece together the truth later and be angrier than before when they do.
+ MISS: They do not believe you because they remember you from last time; take Harm 1 from their retaliation or flee at a disadvantage.
+
+6) Never Truly Gone (Narrative +CON)
+When you return to somewhere you have previously swindled, scorned, or left owing, roll+CON.
+ WIN: They have forgotten about you or pretend to; you are welcome back as if nothing happened.
+ HIT: They remember and want reparations; pay a debt, give up an item, or perform a service to settle the account.
+ MISS: They have been waiting for your return with something prepared specifically for you; take Harm 3 from their trap or scheme.
+

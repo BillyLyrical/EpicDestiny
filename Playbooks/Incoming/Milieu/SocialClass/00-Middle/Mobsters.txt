@@ -1,0 +1,38 @@
+[II] Mobster | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(Light) Kit(Influence)
+
+The Mobster sees themselves as a Renaissance operator of crime - part businessman, part diplomat, part artist arranging human affairs like chess pieces. In reality, they're usually managing petty disputes over parking spots and protection money while pretending it's all part of some grand design. Their power is real but borrowed; their authority rests on everyone else believing in the fiction that they control things rather than merely surviving them.
+
+1) Call In a Favor (Social +CHA)
+When you leverage your network of debts, connections, and underworld reputation to get something done, roll+CHA.
+ WIN: You get what you want, plus the person owes you one back.
+ HIT: You get it, but choose: you owe someone else now, you've used up a key connection, or word gets out about who's pulling strings.
+ MISS: The favor comes with an unexpected price - Harm 1 from an "accident," a rival shows up uninvited, or the person betrays you to their boss.
+
+2) Squeeze Them (Social +INT)
+When you apply calculated pressure to someone by understanding what they truly fear losing, roll+INT.
+ WIN: They give in completely and fear crossing you again. You gain a Clue about their vulnerabilities for future use.
+ HIT: They comply, but choose: they'll snitch if things go south, they do it half-heartedly leaving loose ends, or they mark you as someone to watch.
+ MISS: They dig in and call in their own muscle - Harm 2 to you from a surprise attack by their associates.
+
+3) Make It Look Natural (Risk +DEX)
+When you arrange for someone's death or injury to seem like fate rather than foul play, roll+DEX.
+ WIN: The job is done cleanly. No one suspects anything, and you gain leverage over whoever was watching them.
+ HIT: They're hurt or killed, but choose: there's a witness who saw something odd, the method leaves a traceable pattern, or their associates start looking for responsible parties.
+ MISS: The target survives and knows it was personal. Harm 1 to you from the botched attempt as they fight back.
+
+4) Cut a Deal (Thematic +WIS)
+When you negotiate terms between parties who don't trust each other, you set the conditions. Both sides must accept or walk away. If accepted, the deal stands until broken - and when it is, everyone involved knows exactly who reneged. You always get a cut: money, information (1 Clue), or future obligation from both parties.
+
+5) Spin It (Narrative +CHA)
+When you shape the story about what happened, who's responsible, or what really matters in the underworld, roll+CHA.
+ WIN: Everyone accepts your version as truth. Rivals hesitate, allies rally, and you control the narrative going forward.
+ HIT: Most believe you, but choose: one sharp-eyed person doubts it publicly, you must keep reinforcing the story with more lies, or an old contradiction resurfaces.
+ MISS: Your story collapses under scrutiny. Someone produces proof of what really happened, and your credibility takes Harm 1 as people stop taking you seriously.
+
+6) Disappear into the Organization (Stealth +DEX)
+When you need to vanish using your network's safe houses, aliases, and escape routes, roll+DEX.
+ WIN: You're gone completely. No one can find or reach you until you choose to reappear elsewhere.
+ HIT: You escape, but choose: you leave behind something valuable (gear, documents, a person), you emerge in a less favorable location, or your absence itself draws attention.
+ MISS: The route is compromised. Caught between pursuers and the organization's own people who don't recognize your alias - Harm 2 from the confusion.
+

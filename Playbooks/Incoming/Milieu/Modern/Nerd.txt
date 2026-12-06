@@ -1,0 +1,41 @@
+[I] Nerd | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+A brilliant but socially awkward specialist whose deep esoteric knowledge and obsessive focus make them invaluable yet perpetually misunderstood. They crave connection and acceptance but sabotage it with nervous overthinking, grandiose intellectual posturing, and an insatiable hunger for forbidden truths that isolate them further. Their greatest strength - knowing too much - is also what makes them vulnerable to ridicule, exploitation, and the dark allure of knowledge beyond their grasp.
+
+1) Esoteric Expertise (Exploration +INT)
+When you draw on your deep knowledge of an obscure subject to solve a problem or impress someone, roll+INT.
+ WIN: You recall precise, useful information and gain 1 Clue about the situation's deeper context.
+ HIT: You find something useful but choose one: it comes off as weird and off-putting; the info is incomplete; your enthusiasm makes you oblivious to social cues.
+ MISS: Your knowledge backfires - you reveal something dangerous or come across as a pompous know-it-all, and someone nearby takes offence.
+
+2) Obsessive Tinkering (Crafting +WIS)
+When you spend time working on a project or solving a technical problem with intense focus, roll+WIS.
+ WIN: You create something impressive or solve the problem flawlessly, gaining 1 Clue about how it could be improved or misused.
+ HIT: You succeed but choose one: unintended flaw or side effect; consumes a rare resource; you neglect other responsibilities while absorbed.
+ MISS: Your tinkering goes wrong - Harm 1 to yourself from the mishap, and your creation is ruined or backfires.
+
+3) Awkward Advance (Social +CHA)
+When you try to express feelings or connect with someone romantically or socially despite your nerves, roll+CHA.
+ WIN: Your awkwardness is endearing; they respond positively and you gain 1 Clue about what they truly want.
+ HIT: They appreciate the effort but choose one: you say something embarrassing; they misinterpret your intentions; unwanted attention or ridicule follows.
+ MISS: Your advance backfires spectacularly - humiliation, rejection, and now everyone nearby knows about it.
+
+4) Dark Curiosity (Risk +CON)
+When you indulge your hunger for forbidden knowledge or power that others would avoid, roll+CON.
+ WIN: You gain what you seek and 1 Clue about its deeper implications, but now something unsettling lingers in your mind.
+ HIT: You succeed but choose one: terrible cost attached; physical or mental scar remains; something dark now notices you.
+ MISS: Your pursuit consumes you - Harm 2 to yourself as the knowledge/power overwhelms your grasp of reality.
+
+5) Nervous Energy (Combat +DEX)
+When you channel your anxiety and overthinking into quick, precise action under pressure, roll+DEX.
+ WIN: Your nervous energy makes you unnaturally fast or accurate; deal Harm 2 to your target or achieve your goal with flair.
+ HIT: You succeed but choose one: come across as jittery or unstable; unintended consequences ripple out; you exhaust yourself afterward (Harm 1).
+ MISS: Anxiety overwhelms you - you freeze, fumble, or make a critical mistake that puts everyone at risk.
+
+6) Lonely Genius (Thematic +INT)
+When you isolate yourself to focus on your work or studies, cutting off distractions and people, roll+INT.
+ WIN: You achieve a breakthrough or remarkable result and gain 1 Clue about a profound truth no one else knows.
+ HIT: You succeed but choose one: isolation damages an important relationship; the breakthrough has a dark side; you neglect your health (Harm 1).
+ MISS: Your isolation leads to catastrophic failure or crushing loneliness - Harm 1 to yourself and your work is ruined.
+

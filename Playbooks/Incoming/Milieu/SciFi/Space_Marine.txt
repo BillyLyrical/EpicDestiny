@@ -1,0 +1,49 @@
+[II] Space Marine | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Duty, Devotion) Weapon(Heavy) Armour(Superior) Mobility(Augmented) Kit(Combat, Technical)
+
+A genetically enhanced super-soldier clad in powered armour, wielding explosive weaponry and bound by fanatical loyalty to the Emperor. You fight as part of an elite brotherhood, combining overwhelming firepower with disciplined squad tactics. Your body is augmented, your faith unshakable, and your bolter speaks with thunderous authority against all enemies of mankind.
+
+Cantrips:
+- Ignite a signal flare visible across vast distances
+- Purify contaminated water with chemical tablets
+- Patch wounds using stim-injections from your medkit
+- Jam nearby enemy communications with electronic pulse
+- Brace yourself against sudden impacts or pushes
+- Scan enemy armour for structural weak points
+
+1) Bolter Fire (Combat +DEX)
+When you fire your bolter at a target, roll+DEX.
+ WIN: Deal Harm 3; the explosive round shreds their gear or cover.
+ HIT: Deal Harm 2 but recoil throws off your aim for follow-up shots.
+ MISS: The round misfires or explodes harmlessly; take Harm 1 from backblast.
+
+2) Power Armour Resilience (Risk +CON)
+When you push through wounds, toxins, or harsh environments, roll+CON.
+ WIN: You shrug it off and keep fighting at full capacity.
+ HIT: You endure but your armour's power cell drains noticeably.
+ MISS: Your systems falter; take Harm 2 and move at half speed until repaired.
+
+3) Squad Tactics (Social +WIS)
+When you coordinate with allied marines in combat, choose one:
+- An ally gets a clear shot at your chosen target.
+- You and an ally reposition safely from enemy fire.
+- Your next attack on their target deals Harm 1 more.
+
+4) For the Emperor (Thematic +CHA)
+When you rally yourself or others through faith in dire moments, roll+CHA.
+ WIN: Nearby allies gain renewed purpose; each may take one additional action this scene.
+ HIT: Your speech stirs them but reveals your position to enemies.
+ MISS: Your fervor rings hollow; an ally doubts and hesitates at a critical moment.
+
+5) Close Quarters Knife Work (Combat +STR)
+When you engage in brutal melee with your combat knife, roll+STR.
+ WIN: Deal Harm 3 and pin or disarm your opponent.
+ HIT: Deal Harm 2 but they land a cutting blow on your armour first.
+ MISS: You overextend; take Harm 2 and drop to one knee.
+
+6) Armour Systems (Technical +INT)
+Your power armour's integrated systems provide constant advantages:
+- Communicate with any allied marine within line of sight or through relay beacons.
+- Filter out toxins, radiation, and extreme temperatures without penalty.
+- Scan for hidden threats, traps, or structural weaknesses in your environment.
+

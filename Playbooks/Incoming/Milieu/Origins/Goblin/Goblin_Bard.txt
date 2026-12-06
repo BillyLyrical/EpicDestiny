@@ -1,0 +1,44 @@
+[II] Goblin Bard | Heart: 2
+Caster: Level I: Illusion (Sonic)
+Signature: Looks(Ragged) Background(Underworld) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A goblin bard is a ragged, sharp-eyed performer who carries the weight of underfolk history in their croaking voice and bent spine. They sing songs that work too well, revealing truths nobody wanted to hear at prices nobody expected to pay. Their art is genuine magic wrapped in petty irony - every ballad succeeds but always costs something small and real: a forgotten name, an exposed shame, an awakened hunger in the dark.
+
+Cantrips:
+- Hum a tune that makes small objects rattle or vibrate
+- Sing a note so high it cracks thin glass or pottery
+- Whistle to attract the attention of birds or small animals
+- Croak out words that echo unnaturally far into darkness
+- Throat-sing two tones at once, confusing listeners' sense of direction
+- Belt a chord that momentarily silences all other sound nearby
+
+1) Cacophonous Ballad (Performance +CHA)
+When you sing a song of goblin lore to inspire your companions in danger, roll+CHA.
+ WIN: Your allies gain boldness and cunning; they act first and find the cleverest path forward.
+ HIT: They are inspired but your song draws unwanted attention from nearby foes or stirs old grudges among them.
+ MISS: You awaken something ancient and hungry that was better left sleeping in the dark.
+
+2) Lament of Lost Things (Magic +WIS)
+When you sing a mournful dirge to find what has been lost, roll+WIS.
+ WIN: The song reveals the hidden location or fate of the lost thing clearly.
+ HIT: You learn where it is but also discover an unpleasant truth about why it was lost.
+ MISS: The lament summons the ghost of whoever last possessed it, demanding tribute before they will speak.
+
+3) Scrapheap Frenzy (Combat)
+When you fight while singing or chanting, your improvised weapon counts as one step better and you may make a second attack after dealing Harm to an enemy. Your song must be loud enough for everyone nearby to hear.
+
+4) Riddle-Song of the Moonlit Hag (Risk +INT)
+When you sing a riddle to confound or trap your foes, roll+INT.
+ WIN: They are bewildered and hesitate; you gain the advantage in whatever follows.
+ HIT: The riddle works but also confuses your allies or reveals your position to others.
+ MISS: You become trapped in your own logic loop, unable to remember why you started singing.
+
+5) Drinking Song of the Broken Crown (Social)
+When you lead a drinking song among companions after hardship, choose one:
+- They recover from Harm 1 each but forget an important detail of recent events.
+- They gain boldness against fear for the rest of the scene but become argumentative and petty.
+- You learn a secret one of them is keeping but they realise you know and grow cold toward you.
+
+6) Chaos-Chant of the Laughing Moon (Thematic)
+When you sing under moonlight while already wounded or desperate, the moon's madness flows through your song. Your next attack deals Harm 2 instead of Harm 1, but after it lands you must choose: flee in panic for a moment, or reveal a private shame to everyone nearby.
+

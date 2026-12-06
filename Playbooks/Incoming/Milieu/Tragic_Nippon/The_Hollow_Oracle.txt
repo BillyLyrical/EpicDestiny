@@ -1,0 +1,38 @@
+[I] The Hollow Oracle | Heart: 1
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(None) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The spirits whisper to you, but their voices are knives in your skull. You see the threads of fate, taste the lies on men's tongues, and wield the unseen like a cursed blade. The clans call you seer, witch, living ghost... but you know the truth. You are no prophet. You are a wound in the world, bleeding visions. And one day, the darkness you channel will swallow you whole.
+
+1) I See the Rot in You (Exploration +WIS)
+When you gaze into someone's soul and name their corruption, roll+WIS.
+ WIN: Their deepest shame or secret is laid bare to you. Gain a Clue about them.
+ HIT: You see something but it is fragmented. Choose one: push further and take Harm 1; let them twist the vision into a lie that misleads you.
+ MISS: You stare too deep. They learn your own hidden shame or secret instead.
+
+2) Borrowed Eyes of the Dead (Magic +INT)
+When you invoke a spirit to witness through your senses, roll+INT.
+ WIN: The dead show you exactly what you need - a hidden truth, distant event, or unseen path. Gain two Clues.
+ HIT: The vision comes but the spirit lingers. Choose one: it whispers lies into your dreams tonight; it demands a favour from you soon.
+ MISS: You open the wrong door. A hostile spirit steps through and attacks you for Harm 2.
+
+3) Kiss of the Hungry Ghost (Risk +CON)
+When you press your forehead to another's and force a vision upon them, roll+CON.
+ WIN: They experience the full weight of your prophecy. Choose one: they flee in terror; they reveal their deepest fear to you; they are broken and yield to your will.
+ HIT: The vision takes hold but choose one: it scars their mind forever, making them hostile to you; it rebounds into your own skull and you take Harm 1.
+ MISS: The connection fuses. You share their pain and memories until death severs the bond - they know everything you know now.
+
+4) Blood-Scribe's Bargain (Narrative +CHA)
+When you write a prophecy in your own blood, roll+CHA.
+ WIN: The words shape destiny. Name an event and it will come to pass, but pay the price immediately - lose a piece of gear or take Harm 1.
+ HIT: The future bends but the ink demands more. Choose one: a life is owed (not necessarily yours); the vision is true but incomplete, missing crucial detail.
+ MISS: The page laughs at you. The opposite occurs and everyone present knows it was your doing.
+
+5) The Crow's Laugh (Social +DEX)
+When you turn an enemy's omen or superstition against them, roll+DEX.
+ WIN: Their faith becomes their undoing. Choose one: a blessed weapon shatters in their hand; a holy symbol burns them for Harm 1; they hesitate, convinced of ill fortune.
+ HIT: It works but the gods notice. Choose one: you inherit their curse and take Harm 1; your blasphemy draws a vengeful spirit that stalks you tonight.
+ MISS: Their conviction strengthens. They gain confidence and act boldly against you without hesitation.
+
+6) One With the Storm (Magic)
+When you surrender your body to the spirits, choose what they do through you: fight like a demon (deal Harm 3 to one target); speak in tongues that compel all present to listen; or walk through walls for one scene. Then take Harm 1 and the GM chooses one: you attack a friend for Harm 1; you speak a terrible truth aloud; you forget an hour of your life. If you are already at Heart 0, you do not come back - the spirits keep what they found inside you.
+

@@ -1,0 +1,38 @@
+[II] Archeologist | Heart: 2
+Signature: Looks(Polished) Background(Academic) Drive(Curiosity, Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Scholarly, Survival)
+
+A dashing scholar-adventurer who trades lecture halls for lost ruins and dusty archives for sun-baked excavation sites. You combine genuine expertise in ancient cultures with a flair for dramatic action, always collecting artefacts of historical significance while maintaining an impeccable code of honour regarding fair play and debts owed. Your greatest enemy is not the trap or rival collector but your own tendency to overestimate what you know and underestimate what lies ahead.
+
+1) A Wealth Of Knowledge (Exploration +INT)
+When you draw on your expertise about ancient cultures, civilizations, or historical periods to make sense of a situation, roll+INT.
+ WIN: You understand something crucial that changes how everyone approaches this; the GM gives you a Clue and an opening no one else sees.
+ HIT: You grasp part of it but miss a key detail; the GM gives you a Clue but also reveals what you overlooked.
+ MISS: Your knowledge is outdated or wrong; you confidently state something false that others believe, creating a new problem for everyone.
+
+2) A Collectors Eye (Risk +WIS)
+When you examine an ancient artefact closely to determine its true nature and value, roll+WIS.
+ WIN: You identify its origin, worth, and any hidden features or mechanisms without disturbing it in any way.
+ HIT: You learn what it is but trigger a minor trap or wear out your tools in the process of examination.
+ MISS: You misidentify it entirely or activate a dangerous mechanism; take Harm 1 from the artefacts reaction to your handling.
+
+3) A Taste For Adventure (Risk +DEX)
+When you undertake a perilous journey to explore new, exotic, or uncharted terrain with companions, roll+DEX.
+ WIN: You and your party travel swiftly and safely, discovering something valuable or fascinating along the route itself.
+ HIT: Choose one: you arrive safely but slowly, losing time; or swiftly but with trouble, attracting unwanted attention en route.
+ MISS: A serious danger strikes during your journey; take Harm 2 and lose some supplies to the circumstances.
+
+4) A Dashing Hero (Performance +CHA)
+When you defy immediate danger with charm, grace, or theatrical style specifically to impress someone watching, roll+CHA.
+ WIN: You do what you set out to do and leave a lasting, favourable impression on your intended audience.
+ HIT: You succeed in the action but attract unwanted attention from someone else who notices your performance.
+ MISS: You fail the action entirely and make a fool of yourself; your audience laughs at rather than with you.
+
+5) A Gentlemans Honor (Social)
+When you appeal to shared codes of conduct, fair play, or honour in a tense situation involving multiple parties, all present must choose: honour the code or openly defy it before witnesses. Those who defy lose face immediately; those who honour gain your lasting respect and future favour when they need it most.
+
+6) A Resourceful Explorer (Crafting +STR)
+When you use your equipment, tools, or kit to overcome a physical obstacle or create an advantage in the field, roll+STR.
+ WIN: You succeed completely and conserve your resources for later challenges that may arise.
+ HIT: You succeed but use up some of your supplies or damage your gear irreparably in the process.
+ MISS: You fail and lose some of your resources; the GM takes one item from your kit as broken or lost.
+

@@ -6,7 +6,9 @@ Most Roleplaying games lock you into a single playbook and a single genre trope.
 
 Using crowdsourcing and LLM generation we can scale this modular combinatorial architecture across thousands of cross-cutting genre packs without losing structural rigour. The result is a deep library built on literary texture and human stakes, where mechanical combinations emerge naturally from the messy, specific details of who your character is and what they are willing to risk.
 
-The [Epic Destiny](https://lyrical.nx/games/epic_destiny/index.html) Website. Also found on [github](https://github.com/BillyLyrical/EpicDestiny).
+The [Epic Destiny](https://lyrical.nz/games/epic_destiny/index.html) Website.
+
+Also found on [github](https://github.com/BillyLyrical/EpicDestiny).
 
 Epic Dstiny is designed to work with [Epic Spark Tables](https://lyrical.nx/games/spark_tables/index.html) also on [github](https://github.com/BillyLyrical/SparkTables).
 
@@ -47,6 +49,13 @@ Epic Destiny is built to be crowdsourced and remixed. The entire project is host
 **Epic Destiny** assumes that LLMs are useful for creating content for RPG campaigns. LLMs have read everything and can spit it back at you if the format you want.  This allows a massive library of Fluff, we even supply usable, well tested prompts for you to generate your own classes, signatures, spells, bestiary etc.
 
 LLM content cannot be CopyRighted, ok cool, Epic Destiny is Creatve Commons licensed and designed to be crowd sourced, remixed and extended by it's players.
+
+## Reuse Rules
+
+Epic Destiny is roughly based on Dungoen world.
+
+You can Translate these Playbooks roughly into (Dungeon World)[https://www.dungeonworldsrd.com/] rules and it will prolly almost work.
+
 
 ### What We Are Looking For
 * **Class Modules:** New six-move playbooks adhering to the core structural template.

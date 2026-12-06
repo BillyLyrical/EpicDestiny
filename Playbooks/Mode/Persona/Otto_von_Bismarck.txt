@@ -1,0 +1,38 @@
+[III] Otto von Bismarck | Heart: 3
+Signature: Looks(Imposing) Background(Military, Elite) Drive(Ambition, Duty) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Influence)
+
+The Iron Chancellor operates on a simple principle: power is the only truth that matters. You balance rival factions like weights on a scale, never trusting anyone long enough to become vulnerable. Your grand speeches mask petty calculations; your noble posturing conceals a willingness to betray any ideal for a better deal. Every alliance you forge contains the seeds of its own destruction, and you know it - which is precisely why you keep forging them anyway.
+
+1) Blood and Iron (COMBAT +STR)
+When you use force or the threat of force to achieve your goals, roll+STR.
+ WIN: Your show of strength achieves the desired effect; enemies are cowed into submission.
+ HIT: Your threat works, but it creates new enemies or destabilises the situation - choose one.
+ MISS: Your bluff is called and the situation escalates beyond your control; you take Harm 1.
+
+2) Divide and Conquer (SOCIAL +INT)
+When you exploit divisions within a group to weaken your opponents, roll+INT.
+ WIN: You create chaos and infighting; enemies are too distracted to oppose you.
+ HIT: Your strategy works, but choose one: it creates unintended alliances or escalates tensions between factions.
+ MISS: Your meddling unites your enemies against you; they gain a Clue about your methods.
+
+3) The Iron Chancellor (THEMATIC +WIS)
+When you assert your authority to enforce your will upon subordinates or institutions, choose one:
+ - Issue an order that must be obeyed, but it breeds resentment and hidden resistance.
+ - Crush opposition decisively, but you become personally responsible for all consequences.
+ - Compromise with rivals, gaining their cooperation at the cost of your original objective.
+
+4) Realpolitik (NARRATIVE +CHA)
+When you make a pragmatic decision that sacrifices morals for power, roll+CHA.
+ WIN: Your decision achieves its intended effect and you gain a significant advantage.
+ HIT: Your decision works, but it comes with a cost - choose one: you lose the trust of your allies or create new problems elsewhere.
+ MISS: Your pragmatism backfires; you lose the trust of your allies and they gain leverage over you.
+
+5) Diplomatic Gambit (SOCIAL +DEX)
+When you negotiate a treaty or alliance to secure your interests, roll+DEX.
+ WIN: The agreement is favourable and strengthens your position against all rivals.
+ HIT: The agreement holds, but choose one: it requires concessions or creates hidden vulnerabilities.
+ MISS: Your gambit fails; you are left isolated and betrayed by those you trusted most.
+
+6) Cult of Personality (PERFORMANCE +CON)
+When you use your charisma and reputation to sway public opinion during a crisis, you may declare that the masses support your position - but only if you personally endure Harm 1 from the strain of maintaining the illusion. If you refuse the Harm, the crowd sees through you and turns hostile.
+

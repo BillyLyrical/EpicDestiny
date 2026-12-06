@@ -1,0 +1,50 @@
+[II] The Six-Armed Colossus | Heart: 4
+Caster: Level I: Divine (Blessing)
+Signature: Looks(Imposing, Exotic) Background(Clerical, Outsider) Drive(Ambition) Weapon(Heavy, Improvised) Armour(None) Mobility(Augmented) Kit(Combat, Esoteric)
+
+You are a minor deity of immense stature and even greater ego, standing ten feet tall with six arms that never cease their restless motion. Your power is raw and unrefined, manifesting in spectacular displays of strength and speed that often leave more wreckage than victory. You believe yourself destined for greatness, though your plans frequently unravel due to your own hubris or simple miscalculation. Yet, when all seems lost, your divine resilience and knack for turning blunders into triumphs keep you standing where lesser beings would have fallen.
+
+Cantrips:
+- Extra-Handy: Grow a seventh arm temporarily; it is clumsy and drops things.
+- Tower Toppler: Tap the ground to make a structure wobble precariously.
+- Cloud Stepper: Walk on air for three steps before gravity remembers you.
+- Divine Fumble: Drop something so it lands perfectly where needed by chance.
+- Thunder Clap: Slam hands together to create a deafening boom that startles foes.
+- Festive Hue: Change the colour of your skin or clothes for an hour.
+
+1) Six-Fisted Fury (Combat +STR)
+When you unleash a whirlwind of blows upon your foes, roll+STR.
+ WIN: Deal Harm 3 and choose two: disarm, knock prone, send flying.
+ HIT: Deal Harm 2 but leave yourself open; one foe may attack you before your next turn.
+ MISS: You overextend wildly; deal no harm and take Harm 2 from a counterattack.
+
+2) Titan's Stride (Exploration +CON)
+When you travel by leaping, climbing, or smashing through obstacles, roll+CON.
+ WIN: Cross the distance easily; you may smash through one obstacle or barrier as you go.
+ HIT: You make it across, but something breaks—your sandals, a wall, or an innocent bystander's cart.
+ MISS: You fail to cross and take Harm 1 from the fall or impact.
+
+3) Divine Overconfidence (Narrative +CHA)
+When you declare an impossible feat and attempt it with sheer bravado, roll+CHA.
+ WIN: The universe bends briefly to your will; you pull it off, though the GM decides the catch.
+ HIT: You fail spectacularly, but your audacity earns admiration or pity from onlookers.
+ MISS: Your audacity annoys a higher power or draws unwanted attention from a rival god.
+
+4) Godly Resilience (Recovery +CON)
+When you endure a hit that would flatten a mortal, roll+CON.
+ WIN: You shrug it off with a booming laugh and remain standing.
+ HIT: You take the hit but pride won't let you show pain; suffer a hidden wound that inflicts Harm 1 at the end of the scene.
+ MISS: You are knocked down and take Harm 2, but still claim it was part of your plan.
+
+5) Grasp of the Heavens (Combat +STR)
+When you seize something enormous and wield it as a weapon, roll+STR.
+ WIN: Swing it with divine might; deal Harm 3 to your target and one adjacent foe or object.
+ HIT: You succeed, but the object breaks or its owner demands it back immediately.
+ MISS: You drop it on yourself; take Harm 2 from the impact.
+
+6) "I Meant to Do That" (Social +INT)
+When you turn a humiliating failure into a seeming victory, roll+INT.
+ WIN: Your blunder becomes a legendary feat in the eyes of all who witness it.
+ HIT: It is convincing, but someone isn't fooled and won't let you forget it.
+ MISS: Your explanation insults everyone's intelligence; take Harm 1 from their reaction or forfeit your next action.
+

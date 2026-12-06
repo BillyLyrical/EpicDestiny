@@ -1,0 +1,41 @@
+[I] Old Salt | Heart: 2
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+A grizzled sea dog straight from Robert Louis Stevenson's pages, blending weathered wisdom with increasingly unreliable memory. The Old Salt tells tales that may be true but are certainly embellished, insists on superstitions nobody else believes, and teaches lessons through pain rather than patience. They remember everything twice - even things that happened before their birth - and attract the attention of old enemies who also refuse to die.
+
+1) I've Sailed These Waters Before (Social +WIS)
+When you share a tale of past voyages to guide the crew through danger, roll+WIS.
+ WIN: Your story reveals a hidden truth - the GM tells you one useful fact about your situation.
+ HIT: Your advice helps but dredges up an old enemy or regret - gain the fact but name something from your past that now stirs.
+ MISS: Your memory fails - the past was never that simple, and you mislead everyone including yourself.
+
+2) Salt in the Wound (Risk +CON)
+When you endure pain, poison, or curse with gritted teeth instead of seeking help, roll+CON.
+ WIN: You shake it off and growl a lesson from the experience - ignore Harm 1 this scene.
+ HIT: You survive but it leaves a mark - choose one: limp (Harm 1), phantom ache in an old wound, or muttered oath that draws attention.
+ MISS: The pain overwhelms your stoicism - take Harm 2 and must stop to rest.
+
+3) Back in My Day (Thematic +INT)
+When you insist on solving a modern problem with an archaic pirate method, roll+INT.
+ WIN: Your old-fashioned approach works shockingly well against contemporary foes.
+ HIT: It works but the crew exchanges worried glances - your solution creates a new social complication.
+ MISS: The method backfires spectacularly, proving why it was abandoned centuries ago.
+
+4) The Sea's Superstitions (Performance +CHA)
+When you insist on a bizarre nautical tradition to ward off misfortune, roll+CHA.
+ WIN: The crew humours you and the luck holds - nothing bad happens this scene.
+ HIT: They obey but the ritual has unexpected side effects - choose one minor complication from the GM.
+ MISS: The ritual fails and attracts exactly what it was meant to ward off.
+
+5) Ye Need a Proper Pirate's Touch (Social +STR)
+When you teach a greenhorn a harsh lesson through physical example, roll+STR.
+ WIN: They learn fast - they understand completely and can apply the skill immediately.
+ HIT: They learn but resent your methods - they know the skill but will oppose you at some point.
+ MISS: You injure them or teach the wrong lesson entirely - take Harm 1 from their retaliation.
+
+6) The Last of the Breed (Risk +DEX)
+When you face a relic of the true old ways - sea monster, ghost ship, lost treasure - roll+DEX.
+ WIN: You know its weakness and exploit it with flair, ending the threat decisively.
+ HIT: You recognize it but it recognizes you too - it has a claim on you from your past.
+ MISS: It remembers you and holds a grudge worse than you recalled - it will pursue you beyond this encounter.
+

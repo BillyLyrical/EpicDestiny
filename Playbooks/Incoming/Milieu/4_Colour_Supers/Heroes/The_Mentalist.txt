@@ -1,0 +1,47 @@
+[I] The Mentalist | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A charismatic manipulator who fights crime by getting inside people's heads rather than their bodies. You read microexpressions, construct elaborate fictions, and stage theatrical exposures of guilt - all while maintaining the illusion that you possess genuine psychic gifts. Your greatest strength is understanding human nature; your fatal flaw is believing you can predict what someone will do once you know what they want.
+
+Cantrips
+- Flash Hypnosis Ring: Spin a trinket to fix someone's attention for a moment of suggestion.
+- Pocket Psych Profile: Consult mini-dossiers on key figures and their behavioural tells.
+- Synthetic Blood Capsules: Pop a capsule to fake an injury convincing enough for a con.
+- Voice-Changing Earpiece: Mimic accents or impersonate voices well enough to fool briefly.
+- Psychic Flash Paper: Ignite dramatic flames that seem to divine a clue you already knew.
+- Distraction Pocket Watch: Toss a loud, glittering watch to buy seconds of vanished attention.
+
+1) Cold Read (Social +CHA)
+When you size someone up at a glance, roll+CHA. On a hit, ask 2; on a 10+, ask 3:
+ WIN: Ask any three questions from the list below.
+ HIT: Ask two questions from the list below.
+ MISS: You misread them entirely and act on false information they happily let you believe.
+- What is their biggest secret right now?
+- What do they think they are hiding from themselves?
+- How can I push their buttons most effectively?
+- What is their most exploitable weakness at this moment?
+
+2) Confidence Game (Narrative +INT)
+When you bluff your way into a place or past a person, roll+INT.
+ WIN: They believe you completely; you are in without suspicion.
+ HIT: Choose one - they are suspicious but let you pass for now, or you leave behind an unintended clue someone might notice later.
+ MISS: They see through the deception and react to it directly, not merely your cover story.
+
+3) Misdirection Play (Stealth)
+When you need to redirect attention or slip away, declare what distraction you create and what it costs you: a piece of gear sacrificed, a position abandoned, or a person exposed as the focus. The GM cannot make anyone notice you while your misdirection holds; when it ends, they may react to whatever you left behind.
+
+4) Psychological Pressure (Risk +WIS)
+When you manipulate someone into making a mistake through words, silence, or staged circumstances, roll+WIS.
+ WIN: They act against their own best interest in a way that helps you; they do not realise it until too late.
+ HIT: They resist but reveal something useful - a fear, a connection, or what they are truly protecting.
+ MISS: Your pressure backfires; they become more determined and alert to your methods, and someone else notices the interaction.
+
+5) Theatrical Revelation (Performance +CHA)
+When you stage a dramatic "psychic" insight or public exposure of guilt, roll+CHA.
+ WIN: The target is shaken into action - confessing, breaking down, or fleeing; everyone watching believes what they saw.
+ HIT: They are rattled but hold their composure publicly; privately, however, they are now desperate and unpredictable.
+ MISS: Your performance falls flat or seems rehearsed; the target laughs it off and your credibility with observers takes a hit.
+
+6) Grifter's Reflex (Thematic +INT)
+When caught completely off guard by an accusation, question, or sudden scrutiny, you automatically have a cover story ready that fits the situation. It holds unless someone actively investigates it later; if they do, you learn what specifically gave you away and gain a Clue about their methods.
+

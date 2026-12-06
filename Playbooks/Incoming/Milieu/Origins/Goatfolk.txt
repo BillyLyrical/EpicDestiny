@@ -1,0 +1,46 @@
+[II] Goatfolk | Heart: 4
+Signature: Looks(Imposing) Background(Rural) Drive(Survival) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The Goatfolk are proud, loud, and unshakeable - creatures of crag and pasture who meet the world with lowered horns and a bleat that echoes off stone. They charge where others hesitate, stand firm when all else yields, and draw strength from kin and the ancient earth beneath their hooves. Their bluster often masks genuine fear, but their stubbornness is real; they will break themselves against an obstacle rather than turn back, trusting that the land itself remembers those who refuse to fall.
+
+Cantrips:
+- A rumble in your chest startles small creatures within earshot.
+- Your hooves make no sound when you choose silence over stampede.
+- You can smell water a mile off, even underground.
+- A single bleat carries far enough to be heard across valleys.
+- You nudge a stone and it rolls downhill with unnatural speed.
+- For one moment, your legs carry you up any slope as if flat.
+
+1) Lower Your Horns (COMBAT +STR)
+When you fix your eyes on a foe, lower your head, and charge, roll+STR.
+ WIN: You slam into them for Harm 3; they fall prone, winded and dazed.
+ HIT: You strike for Harm 2 but the impact staggers you - choose to be off-balance or leave yourself open to one attack.
+ MISS: You miss your mark and crash into something else; take Harm 1 and describe what now blocks your path.
+
+2) Stand Like Stone (RISK +CON)
+When you dig in your hooves and refuse to yield, whether to force, fear, or persuasion, roll+CON.
+ WIN: You are immovable; whatever pressed against you breaks or gives way first.
+ HIT: You hold fast but it costs you - take Harm 1 or let the strain show as a visible tremor others can exploit.
+ MISS: Your stubbornness cracks something vital; take Harm 2 and admit aloud what you were truly afraid of losing.
+
+3) Find the Path Up (EXPLORATION +DEX)
+When you navigate treacherous terrain, scale cliffs, or pick your way through rubble, roll+DEX.
+ WIN: You move with sure-footed grace, finding the safest route and reaching your destination ahead of others.
+ HIT: You make it up but slowly; choose to leave a trail for pursuers or drop something you carry.
+ MISS: The ground betrays you - take Harm 1 and describe what catches your hoof as you slip.
+
+4) Bleat to the Herd (SOCIAL +CHA)
+When you call out to rally allies, intimidate foes, or assert dominance over a group, roll+CHA.
+ WIN: Your voice carries authority; allies are emboldened and enemies hesitate or yield ground.
+ HIT: You get your point across but at a cost - choose to exhaust yourself (take Harm 1) or have one ally misinterpret your call and act on their own.
+ MISS: Your bleat falls flat or draws the wrong attention; an unexpected party hears you and takes notice.
+
+5) Taste the Earth (RECOVERY +WIS)
+When you forage, rest in natural surroundings, or seek sustenance from the land itself, roll+WIS.
+ WIN: The earth provides abundantly - you find food, water, and healing herbs that restore your strength.
+ HIT: You find enough to get by but it is meagre; choose between nourishment now or something useful for later.
+ MISS: What you find is tainted or watched; take Harm 1 from what you consumed or attract the attention of a local predator.
+
+6) The Land Remembers (MAGIC)
+When you stand on ground you know well and call to the spirits beneath, the land stirs in response. You may ask it one question about what lies hidden here - a path, a danger, a treasure, or a truth. The earth answers through signs: the direction roots grow, stones that tremble, birds that wheel overhead. You gain 1 Clue, but mark that this place now knows you; next time you stand here, something stirs to greet or test you.
+

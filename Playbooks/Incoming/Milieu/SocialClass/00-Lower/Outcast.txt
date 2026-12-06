@@ -1,0 +1,41 @@
+[I] Outcast | Heart: 2
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+The world cast you out long ago, and you've learned to thrive in the cracks between places where no one looks. You scavenge what others discard, slip free from any grip that tries to hold you, and when pushed too far you rise up against those who think they're untouchable. Beneath your cynicism burns a desperate need for connection - someone to trust, to protect, to finally call family. Your past is a secret weapon and a festering wound; reveal it at the right moment and you hold power over anyone who knows. But redemption? That's a price you keep postponing, even as every choice drags you closer to paying it all at once.
+
+1) Scavenge What's Left (Exploration +WIS)
+When you search abandoned places, ruins, or forgotten corners for supplies, roll+WIS.
+ WIN: You find what you need plus something useful you didn't expect.
+ HIT: You find it but choose one: it's scarce, tainted, or guarded by something unwanted.
+ MISS: You find nothing and attract the attention of whatever lives there.
+
+2) Slip the Noose (Stealth +DEX)
+When you escape from capture, confinement, or someone trying to control you, roll+DEX.
+ WIN: You get away clean and choose one: take a hostage, leave a diversion, or grab something valuable.
+ HIT: You escape but choose one: abandon gear, run into fresh trouble, or owe someone a favour.
+ MISS: They catch you and now they know your name.
+
+3) Rise Up (Combat +STR)
+When you defy authority or challenge those in power through bold action, roll+STR.
+ WIN: You succeed and others join your cause; the authority wavers.
+ HIT: You succeed but choose one: suffer Harm 2, sacrifice something precious, or make a lasting enemy.
+ MISS: They crush you publicly and use it to tighten their grip on everyone else.
+
+4) Trust Someone (Social +CHA)
+When you open yourself to companionship despite your history of betrayal, roll+CHA.
+ WIN: You find genuine connection; they accept you as you are.
+ HIT: They accept you but choose one: it's dangerous for them, forbidden by others, or won't last long.
+ MISS: They reject you and tell someone else about your vulnerability.
+
+5) Unmask Yourself (Thematic +INT)
+When you reveal your true identity, origin, or hidden power to gain leverage, roll+INT.
+ WIN: You gain significant leverage; they owe you a debt or favour.
+ HIT: You gain leverage but they resent it and will seek revenge when convenient.
+ MISS: They expose something worse about you that you didn't know was known.
+
+6) Atonement (Recovery +CON)
+When you sacrifice yourself to make amends for past wrongs or save others, roll+CON.
+ WIN: You find redemption; the debt is paid and your conscience clears.
+ HIT: You atone but choose one: die in the process, lose something irreplaceable, or discover more sins to atone for.
+ MISS: Your sacrifice means nothing; the wrong remains and you're left with less than before.
+

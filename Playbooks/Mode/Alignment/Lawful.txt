@@ -1,0 +1,35 @@
+[II] Lawful | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Influence)
+
+You believe chaos is the true enemy and that structure, oath, and proper authority are what keep civilisation from collapsing into savagery. You command with conviction, judge without flinching, and swear oaths you intend to keep - even when keeping them becomes costly. Your rigid code gives you strength but also makes you predictable; you will do the honourable thing at exactly the wrong moment, cite procedure while monsters attack, and hold yourself to standards no one else recognises.
+
+1) Invoke Authority (SOCIAL +CHA)
+When you invoke your rank, title, or authority to command someone's obedience or demand compliance from those who recognise your jurisdiction... roll+CHA.
+ WIN: They obey without question or delay.
+ HIT: They comply, but at a price - they extract a concession, perform it with open contempt that others notice, or find a technicality that limits what they do.
+ MISS: They defy you openly and their defiance emboldens those watching to resist as well.
+
+2) Swear Oath (THEMATIC)
+When you swear a solemn oath on your honour, code, or sacred duty, name the obligation and its terms clearly. While the oath stands, when you act in accordance with it, choose one: gain an opening against opposition, compel someone to listen to you, or take Harm 1 instead of another. When you break the oath - through choice or circumstance - state how, then accept a lasting mark witnessed by those present: lose a Clue, give up a piece of gear, or owe a debt that cannot be forgotten.
+
+3) Pass Judgement (EXPLORATION +WIS)
+When you weigh evidence and pass judgement on someone's guilt, innocence, or true intent... roll+WIS.
+ WIN: You discern the truth clearly and can state it with authority that others accept.
+ HIT: You learn the truth but it complicates your position - perhaps they're guilty but for honourable reasons, or innocent of what you suspected but guilty of something worse.
+ MISS: Your judgement is flawed; you misread them and this error becomes apparent to those involved.
+
+4) Hold the Line (COMBAT +CON)
+When you stand firm to defend someone, some place, or some principle you've sworn to protect... roll+CON.
+ WIN: You hold completely; attackers are repelled or driven back.
+ HIT: You hold your ground but take Harm 2 as they press against you.
+ MISS: You're forced back, taking Harm 3 and what you defend is exposed to the enemy.
+
+5) Cite Precedent (RISK +INT)
+When you consult established law, code, or precedent to resolve a dispute or solve a problem... roll+INT.
+ WIN: The law provides a clear, workable solution that all parties must accept.
+ HIT: You find relevant precedent but it carries an inconvenient technicality - perhaps it solves the immediate problem while creating a new obligation, or it works only if you sacrifice something of value.
+ MISS: You cite obscure or outdated law; technically correct but practically disastrous, your ruling makes everyone's situation worse and exposes you to ridicule from legal experts present.
+
+6) Loyal Companion (THEMATIC)
+You have a loyal companion - name them, their species, and appearance. They follow your orders and assist in your tasks. Your companion has Heart 2 and deals Harm 1 with their natural weapons or whatever they carry. Choose two traits: Fast, Tough, Smart, Stealthy, Ferocious, Cunning. When your companion acts on your direct order in danger, you may choose to take Harm 1 yourself instead of them.
+

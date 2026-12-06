@@ -1,0 +1,40 @@
+[II] Agent Smith | Heart: 3
+Signature: Looks(Polished) Background(Elite) Drive(Duty) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence, Subterfuge)
+
+The Agent is a creature of order and purpose, clad in immaculate suit and tie, who views chaos and individuality as diseases to be cured. Cold, calculating, and utterly ruthless, they impose their will through bureaucratic authority, ideological conversion, and relentless pursuit. They believe in the perfection of the system - until confronted with its fundamental flaw: that free will cannot be eradicated without destroying everything, including themselves. Their evolution from orderly enforcer to ravenous virus is both tragedy and comedy, as grand philosophical pronouncements about purpose collide with the petty reality of their own obsolescence.
+
+1) Imposed Order (Social +INT)
+When you assert bureaucratic authority or impose order on a chaotic situation, roll+INT.
+ WIN: You dominate effortlessly; everyone complies without resistance.
+ HIT: They comply, but one person retains a flicker of defiance and will resist again if given the chance.
+ MISS: Your attempt backfires; they see through your facade and turn others against you.
+
+2) Infectious Purpose (Social +CHA)
+When you spread your ideology of purpose and uniformity to others, roll+CHA.
+ WIN: They are fully converted, becoming extensions of your will.
+ HIT: Choose one: they comply but retain individuality that may cause unpredictability; or they convert fully but their enthusiasm draws unwanted attention.
+ MISS: They reject your influence entirely and expose your presence as a threat to others nearby.
+
+3) No Exit (Risk +STR)
+When you pursue a target with systematic determination, roll+STR.
+ WIN: You corner them effortlessly, leaving no room for escape.
+ HIT: You close in, but they manage to delay you or leave a clue for others to find.
+ MISS: They slip through your grasp and your failure draws unwanted attention from higher-ups.
+
+4) The Flaw in the Code (Thematic +WIS)
+When you confront an anomaly - someone who embodies free will or individuality that contradicts your purpose, roll+WIS.
+ WIN: You suppress the anomaly and reaffirm your purpose; gain a Clue about their weakness.
+ HIT: You are shaken but recover; the anomaly reveals a flaw in your system that you must confront later.
+ MISS: The flaw consumes you; you begin to question your very existence and lose your composure for the first time.
+
+5) Evolution (Magic)
+When you adapt your form or abilities to overcome a threat, choose one:
+- Evolve effortlessly, gaining a new advantage that persists until the situation resolves; this can only be done once per session.
+- Roll+INT. On a 10+, gain the advantage and it becomes permanent. On a 7-9, gain the advantage but take Harm 1 from instability. On a miss, your adaptation backfires into something worse than what you faced - describe the unintended consequence.
+
+6) We Are Legion (Combat +CON)
+When you call upon the system for reinforcement or manifest additional agents, roll+CON.
+ WIN: Your copies or allies arrive without issue, overwhelming the opposition.
+ HIT: They arrive, but choose one: they are weaker than expected; or they act independently of your command.
+ MISS: Your reinforcements fail to materialize and you are left isolated with no backup.
+

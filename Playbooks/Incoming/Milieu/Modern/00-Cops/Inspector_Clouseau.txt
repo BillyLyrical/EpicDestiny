@@ -1,0 +1,41 @@
+[I] Inspector Clouseau | Heart: 2
+Signature: Looks(Eccentric) Background(Military) Drive(Duty) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The bumbling detective whose confidence vastly exceeds his competence, yet whose instinct for truth never fails. He stumbles through investigations creating chaos at every turn - knocking over priceless objects, offending witnesses, alarming suspects - but somehow always arrives at the right conclusion. His loyal assistant Cato watches helplessly as each case descends into farce, while romantic interests are simultaneously charmed and bewildered by his awkward grandeur.
+
+1) Follow The Thread (Investigation +INT)
+When you examine evidence or pursue a lead in your investigation, roll+INT.
+ WIN: You uncover a clear clue that points directly to the next step.
+ HIT: You find a useful clue but choose one: knock over something valuable causing Harm 1; offend someone nearby who could assist; attract unwanted attention from an observer.
+ MISS: Your pursuit creates new trouble - damage key evidence, alert the culprit to your presence, or injure yourself (Harm 2) in the process.
+
+2) Stumble Into Safety (Risk +DEX)
+When you face sudden danger or a physical threat, roll+DEX.
+ WIN: You avoid or overcome the danger through lucky timing or unexpected reflexes.
+ HIT: You escape harm but choose one: cause collateral damage to someone or something nearby; lose or damage something important to you; create a new minor threat for yourself or others.
+ MISS: The danger catches you - take Harm 2 and either drop something crucial, knock over an ally, or make the situation visibly worse for everyone present.
+
+3) Put On A Face (Stealth)
+When you need to blend in or pass as someone else, choose your approach:
+- Quick disguise: You look convincing enough for a brief encounter but must maintain perfect stillness and avoid close inspection.
+- Elaborate costume: You become genuinely unrecognisable but move awkwardly and cannot run or fight effectively while disguised.
+- Impersonation: You adopt another person's mannerisms and speech convincingly but must know something specific about them to sustain the ruse.
+
+4) Charm Through Chaos (Social +CHA)
+When you interact with someone attracted to you or whom you wish to charm, roll+CHA.
+ WIN: Your awkwardness reads as endearing; they warm to you and offer help or information willingly.
+ HIT: You connect but choose one: embarrass yourself with a clumsy gesture that makes them laugh; say something insensitive that stings beneath the surface; lose their attention to someone more polished nearby.
+ MISS: Your attempt backfires - they become genuinely annoyed, withdraw their interest entirely, or tell someone else about your approach in an unflattering way.
+
+5) Cato's Welcome (Thematic +WIS)
+When you enter your home or office and sense something amiss, roll+WIS.
+ WIN: You spot the trap or ambush set by your loyal but mischievous assistant and sidestep it entirely.
+ HIT: You notice the trap in time to avoid serious harm but choose one: fall into a minor version causing Harm 1; make a loud scene that draws attention; miss an important call or appointment while dealing with it.
+ MISS: The trap springs fully - take Harm 2 and either knock over something irreplaceable, injure your assistant accidentally, or be caught completely off-guard by whoever else is present.
+
+6) Lift It Clean (Risk +DEX)
+When you try to steal an object from someone's possession or secure location, roll+DEX.
+ WIN: You take the item and leave without detection; no one notices anything missing.
+ HIT: You get the item but choose one: drop something else in the process that clatters loudly; leave behind a trace like a fingerprint or fibre; attract the attention of someone who wasn't supposed to see you.
+ MISS: Your theft is discovered immediately - either you're caught red-handed, the item breaks when you grab it, or you trigger an alarm that brings everyone running.
+

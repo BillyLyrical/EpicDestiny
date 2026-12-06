@@ -1,0 +1,37 @@
+[I] Huckster | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A huckster deals in promises, cards, and the thin line between truth and performance. They pitch schemes to mark after mark, always one step ahead of exposure, relying on charm, sleight of hand, and a deck that seems to bend probability itself. Their cons are elaborate theatre; their magic is luck weaponised into art.
+
+Cantrips: Make a coin vanish and reappear in someone's ear. Cause dice to roll a chosen number once. Make a written contract seem more impressive than it is. Temporarily make someone forget what they were about to say. Jam or unlock any door lock for a moment. Make your voice echo as if from multiple directions.
+
+1) Shuffle the Deck (PERMISSION)
+Before you begin a scheme, con, or performance, you may arrange your cards in any order you like. You know exactly what each card will do when played, and no one else can see the arrangement until you reveal it. This permission lasts until the scheme concludes or you shuffle again.
+
+2) Read Their Hand (SOCIAL +WIS)
+When you study someone's mannerisms, words, or choices to discern their true intentions, roll+WIS.
+ WIN: You learn what they really want and one thing they're hiding from everyone else.
+ HIT: You learn what they really want, but they notice you studying them and become guarded.
+ MISS: You misread them entirely; they think you're the one bluffing and press their advantage.
+
+3) Deal the Cards (SOCIAL +CHA)
+When you make an offer, pitch a scheme, or present someone with a choice that favours you, roll+CHA.
+ WIN: They accept on your terms without suspicion.
+ HIT: Choose one - they accept but add a condition of their own; they accept but tell someone else about it first; they're intrigued but need time to think.
+ MISS: They reject the offer and insult you or your product in front of others.
+
+4) Sleight of Hand (STEALTH +DEX)
+When you palm, switch, pick pockets, or manipulate objects with your fingers while others watch, roll+DEX.
+ WIN: You succeed without anyone noticing.
+ HIT: Choose one - you succeed but leave a trace; one person notices but says nothing; it takes longer than expected and draws attention.
+ MISS: Someone catches you red-handed and demands an explanation.
+
+5) Play Your Trump (RISK +INT)
+When you reveal something you've been hiding - a card, fact, weapon, or ally - to turn the tide of a situation, choose one effect: it confuses your opponents; it impresses bystanders into supporting you; it gives you leverage over someone present. You may also take Harm 1 to gain an additional effect from this list.
+
+6) Joker's Wild (MAGIC +CHA)
+When you invoke the power of luck itself through your joker card, roll+CHA.
+ WIN: Choose two - probability bends in your favour; your enemies suffer a momentary misfortune; everyone present feels suddenly optimistic; you gain insight into what will happen next.
+ HIT: Choose one effect above, but someone or something else suffers an equal misfortune.
+ MISS: The luck backfires on you; take Harm 1 and something trivial but embarrassing ruins your moment.
+

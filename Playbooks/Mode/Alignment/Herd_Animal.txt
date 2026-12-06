@@ -1,0 +1,49 @@
+[II] Herdheart | Heart: 3
+Signature: Looks(Unassuming) Background(Military) Drive(Protection) Weapon(Light) Armour(Standard) Mobility(Foot) Kit(Survival)
+
+You are a creature of the group, drawing strength from your bonds with others. You are at your best when surrounded by your herd, pack, or community, and you will do whatever it takes to protect and strengthen those ties. Your instincts guide you, and your loyalty is unwavering - even when that loyalty costs you everything.
+
+Cantrips:
+- Whistle to summon nearby allies within earshot
+- Share a meal to restore Heart 1 to an ally
+- Howl to warn of danger within line of sight
+- Nudge an ally's attention to something important
+- Form a protective circle around the weak
+- Pass word silently through touch
+
+1) Safety in Numbers (RISK +WIS)
+When you stick close to your allies in a dangerous situation, roll+WIS.
+ WIN: You and nearby allies gain armour until separated.
+ HIT: Gain armour but your group becomes an obvious target.
+ MISS: You are exposed; take Harm 2 while others remain safe.
+
+2) Pack Tactics (COMBAT +STR)
+When you fight alongside an ally against a foe, roll+STR. Choose 1:
+- Deal your damage and push the foe back.
+- Deal your damage and give your ally an opening.
+- Take Harm 1 to deal double damage with your ally's help.
+
+3) Instinctive Awareness (EXPLORATION +WIS)
+When you rely on herd instincts to sense danger, roll+WIS.
+ WIN: Spot the threat and warn allies in time to avoid it.
+ HIT: Sense danger but it is already close; allies must react now.
+ MISS: Caught off guard; take Harm 1 and the threat strikes first.
+
+4) Follow the Leader (SOCIAL +CON)
+When you defer to a leader's plan in a tense situation, roll+CON.
+ WIN: Execute flawlessly, gaining a Clue about the situation.
+ HIT: Notice a glaring flaw; point it out or suffer its consequence.
+ MISS: The plan backfires on you specifically; take Harm 1.
+
+5) Protect the Weak (RISK +CON)
+When you put yourself between harm and a vulnerable ally, roll+CON.
+ WIN: You absorb the blow; your ally is unharmed.
+ HIT: You protect them but are left exposed or separated from the group.
+ MISS: They take Harm 2 while you take Harm 1.
+
+6) One of the Pack (THEMATIC +CHA)
+When you sacrifice yourself for the good of the group, roll+CHA.
+ WIN: Your sacrifice ensures their survival; your name lives on in herd lore.
+ HIT: You save them but they are left scarred or divided by your loss.
+ MISS: Your sacrifice is wasted; the group still suffers and blames themselves.
+

@@ -1,0 +1,35 @@
+[I] The Small Gang of Vigilantes | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Justice) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+You are not one hero but several, bound by loyalty and desperation to protect your streets from the rot that eats them. Your greatest weapon is each other; your greatest weakness is the same. You fight with whatever you can scavenge - bicycle chains, paint cans, duct-taped magazines for armour - because no one hands out grants to kids who dress up as crimefighters at night. The neighbourhood knows you exist but pretends not to, which keeps you alive and lets you work. You are amateur hour, but you show up when it matters.
+
+1) Swarm Them (COMBAT +CHA)
+When you coordinate your gang to attack a foe together, roll+CHA.
+ WIN: You break their formation and control the fight completely.
+ HIT: You gain the upper hand but they regroup or call for help.
+ MISS: Your coordination breaks down; they pick off one of you (that ally takes Harm 2).
+
+2) Street Eyes (SOCIAL +WIS)
+The neighbourhood watches and reports. When you need to know what is happening in your territory, someone tells you - a shopkeeper, street kid, or regular. You learn one true thing about recent activity, suspects, or movements. If pressed for details beyond that, roll+WIS: on 7+ they know more; on 6- the info is outdated or wrong.
+
+3) Makeshift Justice (CRAFTING +INT)
+When you fashion a trap, weapon, or tool from everyday objects, roll+INT.
+ WIN: It works exactly as intended.
+ HIT: It works but is crude - choose one: it is loud and draws attention; it only works once; it injures the user slightly (Harm 1).
+ MISS: It fails catastrophically, injuring you or your target unexpectedly (you take Harm 2).
+
+4) Just Kids Playing (STEALTH +CHA)
+You look harmless. When questioned about your presence or activities by civilians or low-level authorities, you can claim to be neighbourhood kids, friends hanging out, or ordinary residents. They believe you unless someone specifically points you out or you do something obviously criminal in front of them.
+
+5) Stand Together (SOCIAL +STR)
+When your gang confronts a target as a group, roll+STR.
+ WIN: They fold completely - surrender, flee, or spill their secrets.
+ HIT: They back down but one makes a call for backup or the cops arrive soon after.
+ MISS: They dig in and fight back harder; one pulls a weapon or they turn on each other unpredictably.
+
+6) Watch Their Back (RISK +CON)
+When you step in to protect a fellow vigilante from harm, roll+CON.
+ WIN: You take the blow for them; they are unharmed and you suffer Harm 1.
+ HIT: You save them but both get hurt (each takes Harm 2).
+ MISS: You fail to stop it; your ally takes Harm 3 and you are left exposed.
+

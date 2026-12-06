@@ -1,0 +1,37 @@
+[I] The Stalker | Heart: 2
+Signature: Looks(Unassuming) Background(Outsider) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Stalker fixates on a target and never lets go. Patient, obsessive, and eerily calm, they watch from the shadows, learning every habit and fear before beginning their slow campaign of psychological torment. They leave traces - whispers in empty rooms, unwanted gifts, signs that someone is always near. The goal is not merely to kill but to possess completely, to become the constant presence that unravels their prey's sanity until the final moment arrives. Low-powered and grounded, they rely on patience, knowledge, and terror rather than superhuman abilities.
+
+1) You Know Their Rhythm (Exploration +INT)
+When you spend time observing your target's daily patterns and habits, roll+INT.
+ WIN: You learn three details about their routine, vulnerabilities, or secrets. The GM tells you what they are.
+ HIT: You learn one detail, but your observation leaves a trace - a smudge on glass, a displaced object, or someone notices you watching.
+ MISS: Your target senses being watched and takes precautions that frustrate your plans. They now expect you.
+
+2) In Plain Sight (Stealth)
+You can blend into any environment where your target moves by adopting their mannerisms, clothing style, or social circle. No roll needed. The GM decides how long before someone notices something is wrong and what that means for your position.
+
+3) Whispers in the Dark (Social +CHA)
+When you speak to your prey from shadows, leave a recorded message, or otherwise communicate without showing yourself, roll+CHA. On a 10+, choose two. On a 7-9, choose one.
+ - They feel genuinely afraid for the first time.
+ - They reveal something about themselves in response (a fear, habit, or secret).
+ - You learn how they're coping with your attention.
+ - They take an action that puts them at risk because of what you said.
+On a miss, they respond in a way that reveals they understand more than you expected - perhaps they've been expecting this, or worse, they enjoy it.
+
+4) The Unwanted Gift (Thematic)
+When you leave something disturbing for your target to find, choose what it costs you: time (you must prepare it yourself over days), risk (it contains material that could identify you), or intimacy (it reveals how thoroughly you know them). Then describe the gift and its effect on them. The GM tells you how they react and what it changes in their behaviour.
+
+5) Nowhere Left to Run (Risk +DEX)
+When you corner your prey in a place they thought was safe, roll+DEX.
+ WIN: They're trapped and you have complete control of the situation. Describe how you close in.
+ HIT: You trap them, but not without exposing yourself - they see your face clearly, or someone else witnesses what's happening.
+ MISS: The place wasn't empty. Someone else is there, and now all three of you must deal with that.
+
+6) At Last (Combat +STR)
+When you reveal yourself for the final strike against your prey, roll+STR.
+ WIN: They're helpless before you. Describe how it ends.
+ HIT: You land your blow and they fall, but not before wounding you - Harm 2 to you as well as them.
+ MISS: In that moment of revelation, something changes in them. They find a strength or resource you never knew about, and now you're the one running.
+

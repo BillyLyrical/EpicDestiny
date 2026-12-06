@@ -1,0 +1,41 @@
+[III] Milieu | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+You are the indispensable operator who keeps power functioning through clean hands and dirty compromises. Every decision is made 'reluctantly', every betrayal wrapped in plausible deniability. The system demands blood - you ensure it stains someone else's shirt, never yours. Your tragedy is simple: to maintain your spotless reputation, you must orchestrate ever more elaborate deceptions until the fiction of your innocence becomes harder to sustain than the truth.
+
+1) I Find No Fault (Social +CHA)
+When you publicly distance yourself from an ugly but necessary action, roll+CHA.
+ WIN: The blame sticks firmly to your chosen scapegoat; they're ruined while you gain moral credit for your 'restraint'.
+ HIT: The blame shifts, but the public notices your theatrical reluctance - they demand you take stronger, bloodier action against the guilty party.
+ MISS: The blood splashes back on your tailored suit; everyone sees through your performance and one faction turns openly hostile.
+
+2) The Washing of Hands (Thematic +INT)
+When you structure a decision so the paperwork does the killing, roll+INT.
+ WIN: The victim is destroyed without your fingerprints; those who executed the order now owe you their silence.
+ HIT: The victim falls, but someone kept copies of the memos - they hold proof of your involvement and will use it eventually.
+ MISS: The bureaucracy rejects your elegant structure; the decision comes back to you personally and you must sign it with your own hand.
+
+3) The Mob's Will (Social +WIS)
+When you let popular outrage dictate your actions, roll+WIS.
+ WIN: The frenzy protects you from consequences while crushing your target completely.
+ HIT: You redirect the mob against a personal enemy, but they grow restless and demand more blood before settling down.
+ MISS: They turn on you when the next scandal hits; you must flee or offer them someone else immediately to survive.
+
+4) Caesar's Telegram (Thematic +INT)
+When you create an official record contradicting your real actions, roll+INT.
+ WIN: The paper trail saves you; it becomes the accepted truth in every archive and court.
+ HIT: It implicates someone more powerful than you - they're furious but can't prove otherwise without exposing themselves too.
+ MISS: Your own words become the indictment; the document is used against you by your enemies or superiors.
+
+5) The Useful Radical (Choice)
+When you need plausible deniability about a hardline action, choose one:
+- Fund a fringe critic to attack your policy publicly (they gain notoriety and may outgrow your control)
+- Leak the decision to a sympathetic journalist (the story runs but the source is exposed)
+- Let a subordinate voice opposition in committee (they're marked as disloyal by their peers)
+
+6) Ecce Homo (Choice)
+When the system demands a scapegoat, choose one:
+- Feed them a subordinate (they'll remember and plot against you from within)
+- Sacrifice a peer (dangerous but effective; they may retaliate through their network)
+- Offer yourself (you control the narrative of your sacrifice, but must step down temporarily)
+

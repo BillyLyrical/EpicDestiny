@@ -1,0 +1,41 @@
+[II] Exile | Heart: 3
+Signature: Looks(Ragged) Background(Elite, Outsider) Drive(Ambition) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Influence)
+
+Born to a hall you never entered, cast out before your claim could be made. You wander the roads between settlements, enduring what nobles never have, learning what they never will. Your blood remembers its place even as your body forgets how to sit at a high table. Every step toward home risks making the exile permanent; every act of defiance brings you closer to either your throne or your grave.
+
+1) Outcast's Greeting (Social +CHA)
+When you approach someone from your former home or faction, roll+CHA.
+ WIN: They help you or leave you alone without cost.
+ HIT: They help, but choose one: they ask for something in return, warn others about you, or hold a grudge against you.
+ MISS: They reject you and tell the nearest authority figure who you are.
+
+2) Hardship Borne (Risk +CON)
+When you endure deprivation or harsh conditions that would break ordinary folk, roll+CON.
+ WIN: You suffer no ill effects and gain a Clue about your surroundings from your experience.
+ HIT: You survive, but choose one: use up resources, attract unwanted attention, or make a difficult choice that costs you something valuable.
+ MISS: Take Harm 2 and the MC describes how it changes you for worse.
+
+3) Wanderer's Knowledge (Exploration +WIS)
+When you arrive in a new place after travelling some distance, roll+WIS.
+ WIN: You know something useful about it and can act on it immediately.
+ HIT: You know something interesting or dangerous, but choose one: not widely known, outdated, or inaccurate.
+ MISS: You know nothing true; the MC tells you what's actually there.
+
+4) Lone Action (Risk +DEX)
+When you act alone without relying on others for support or backup, roll+DEX.
+ WIN: You succeed and gain an advantage for later use.
+ HIT: You succeed but choose one: expose yourself to danger, leave someone behind, or miss an opportunity that presents itself.
+ MISS: You fail and must call for help from someone nearby.
+
+5) Defy Authority (Social +STR)
+When you openly oppose a tradition, law, or authority figure in front of witnesses, roll+STR.
+ WIN: You succeed and inspire others to follow your example.
+ HIT: You succeed but choose one: make an enemy, lose something important, or face a consequence later.
+ MISS: You fail and suffer the wrath of those in power; take Harm 1.
+
+6) The Return (Narrative)
+When you arrive at your homeland after exile, choose one:
+- Enter openly and face whatever reception awaits you - welcome, suspicion, or hostility.
+- Approach through back channels using old contacts, gaining a Clue about who supports you but risking discovery by enemies.
+- Send word ahead of your arrival, buying time to prepare but alerting everyone to your presence.
+

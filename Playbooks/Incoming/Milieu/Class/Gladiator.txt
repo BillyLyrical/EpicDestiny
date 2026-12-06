@@ -1,0 +1,38 @@
+[II] Gladiator | Heart: 3
+Signature: Looks(Imposing) Background(Underworld) Drive(Survival) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Combat)
+
+A slave who sells death as entertainment, the gladiator fights for applause while dreaming of freedom. Every bout is a performance, every wound a ticket to glory or the grave. They know the taste of sand and blood, the roar of crowds that love them today and will boo tomorrow. Their weapon is customised over years of slaughter; their body is both temple and commodity.
+
+1) The Crowd Roars (COMBAT +CHA)
+When you fight before spectators who know your name, roll+CHA.
+ WIN: You deal Harm 2 and the crowd's roar shakes your enemy; they must act first or flee.
+ HIT: You deal Harm 1 but a stray strike wounds an innocent spectator.
+ MISS: The crowd turns on you; someone throws something that deals you Harm 1.
+
+2) Blood Feeds the Beast (RISK +STR)
+When you kill an enemy in combat, roll+STR.
+ WIN: The killing surge heals your wounds; recover up to Heart in Harm.
+ HIT: You recover some but bloodlust makes you reckless; declare what you'll attack next and do so immediately.
+ MISS: You lose yourself entirely; attack the nearest living creature, friend or foe, dealing them Harm 2.
+
+3) Theatrical Strike (COMBAT +DEX)
+When you use a flashy dirty trick in combat, roll+DEX.
+ WIN: Deal your damage and choose: enemy is stunned, drops their weapon, or falls prone.
+ HIT: Deal your damage but the enemy gets a free strike at you.
+ MISS: You overreach; the enemy strikes you for Harm 1 and laughs.
+
+4) Stand Your Ground (RISK +CON)
+When you face overwhelming odds without backing down, roll+CON.
+ WIN: You hold firm and impress everyone present; gain a Clue about their respect or fear.
+ HIT: You stand but suffer Harm 1 from the pressure.
+ MISS: You break; stumble back and take Harm 2.
+
+5) Signature Weapon (PERMISSION)
+Your customised weapon is an extension of yourself. It has one special feature: spikes for gripping, hooks for pulling, or a chain for reach. You can wield it with either hand and never fumble it. When disarmed, you may immediately attempt to retrieve it once per scene without rolling.
+
+6) Break Free (STEALTH +DEX)
+When you escape bonds, cages, or confinement, roll+DEX.
+ WIN: You slip free quickly and quietly.
+ HIT: You escape but make noise or take time; your captors are alerted.
+ MISS: You fail and trigger a trap or alarm; they now know exactly where you are.
+

@@ -1,0 +1,49 @@
+[I] The Rugger | Heart: 4
+Signature: Looks(Imposing) Background(Underworld) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Combat)
+
+A hulking mass of taped knuckles and questionable decisions, the Rugger is justice delivered through sheer bloody-mindedness. Once a pub-league forward with cauliflower ears and a broken nose, now a vigilante who treats every alleyway fight like a championship final. He wins by being too stubborn to lose and too concussed to quit, charging in where gadgets and schemes fail because sometimes you just need someone big enough to take the hit and keep moving forward.
+
+Cantrips:
+- Tape Gauntlets: Layers of athletic tape that hide broken knuckles and add grip.
+- Mouthguard Comm: Muffled yelling into it somehow alerts your mates across town.
+- Boot Studs: For traction on wet pavement or kicking through doors. Mostly kicking.
+- Flask of Liniment: Smells like regret and menthol; 80% alcohol, burns but clears the head.
+- The Old Gumshield: Bite down hard to ignore concussive symptoms for a few crucial seconds.
+- Tactical Headbutt: You call it tactical. Medics call it CTE. Either way, it works.
+
+1) Ruck and Roll (COMBAT +STR)
+When you plow through a crowd or obstacle like a human battering ram, roll+STR.
+ WIN: You carve a clear path; anyone in the way takes Harm 2.
+ HIT: You break through but take Harm 1 from the impact or someone gets a cheap shot at you.
+ MISS: You crash into something unexpected - an ally, a wall, or worse.
+
+2) Blood Bin (RECOVERY +CON)
+When you deliberately take a brutal hit to protect an ally, roll+CON.
+ WIN: Your ally takes no harm; you shrug it off with a grin and keep standing.
+ HIT: Your ally is safe but you're bleeding visibly and take Harm 2.
+ MISS: You absorb the full force - something breaks and you're down for the count.
+
+3) Garryowen Gambit (COMBAT +DEX)
+When you hoist someone or something into the air with sheer lunatic strength, roll+DEX.
+ WIN: They land exactly where you intended; if it's an enemy they take Harm 2.
+ HIT: The trajectory is off - it lands somewhere dangerous but not quite right.
+ MISS: It comes back at you or one of your allies.
+
+4) Scrum Justice (SOCIAL +CHA)
+When you initiate a chaotic multi-person brawl and try to control the flow, roll+CHA.
+ WIN: You thrive in the chaos; your allies gain the upper hand while enemies hesitate.
+ HIT: It's anyone's game - friend and foe alike get tangled up in the violence.
+ MISS: The scrum turns on you or isolates you from your crew.
+
+5) Tape and Grit (RISK +WIS)
+When an injury would normally slow you down, tape it up and push through. Choose one:
+- Ignore the pain entirely until scene's end, then take Harm 2 as it catches up with you.
+- Function at reduced capacity (pick a stat to roll with -1) but avoid future harm from this injury.
+- Bite your gumshield and gain one extra action this turn, but risk concussion (GM decides).
+
+6) Post-Match Clarity (THEMATIC +INT)
+When you realize mid-fight that you have no plan, roll+INT.
+ WIN: You lean into the chaos; your unpredictability becomes a weapon and you gain a Clue about how to end this.
+ HIT: You improvise something that works but creates a new problem (e.g., throwing a trash can through the only escape route).
+ MISS: Your improvisation backfires spectacularly, making things worse for everyone including you.
+

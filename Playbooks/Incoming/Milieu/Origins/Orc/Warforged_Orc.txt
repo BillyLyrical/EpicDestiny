@@ -1,0 +1,35 @@
+[II] Warforged Orc | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Exotic) Mobility(Augmented)
+
+You are an orc who has replaced parts of your body with crude, rusted mechanical grafts - a jaw of grinding gears, a fist powered by hydraulic pistons, wings bolted from scrap metal. Each upgrade makes you stronger but more fragile, more powerful but closer to breaking down entirely. You're not building toward perfection; you're gambling that the next graft will save your life before the last one kills you.
+
+1) Ironjaw of the Scrap Titan (Risk +STR)
+When you bite down on something with your iron jaw to break it, crush it, or tear through it... roll+STR.
+ WIN: You destroy it completely.
+ HIT: You damage it significantly but your jaw locks shut - you can't speak or eat until someone pries it open for you.
+ MISS: Your jaw seizes and grinds itself - take Harm 1 and the object is only slightly damaged.
+
+2) Piston-Fist of the Bonebreaker (Combat +STR)
+When you swing your piston-fist at someone or something... roll+STR.
+ WIN: Choose one: crush their bones (Harm 3), smash through a barrier, or uppercut yourself and them into the air several feet.
+ HIT: You succeed but the piston jams - you can't use this move again until it's cleared by hand.
+ MISS: The piston explodes under stress - take Harm 2 and everyone within arm's reach takes Harm 1.
+
+3) Scrapwing Harness (Exploration)
+You can glide short distances using your bolted-on wings made from salvaged metal and leather. They're heavy and unwieldy - if you try to fly too far, carry too much weight, or attempt a complex maneuver in the air, roll+DEX or crash.
+
+4) Bloodfueled Heart Engine (Recovery +CON)
+When your heart engine runs hot and you push yourself past normal limits... roll+CON.
+ WIN: You surge forward with mechanical fury - take no Harm from this source until the scene ends.
+ HIT: You gain the power but the engine demands more fuel - drink blood now or take Harm 1 at the end of the scene.
+ MISS: The engine backfires violently - take Harm 2 and your next move is delayed as you cough up steam and blood.
+
+5) Ocular Cannon of the Mad Tinkerer (Combat +DEX)
+When you fire your ocular cannon at a target... roll+DEX.
+ WIN: A searing blast erupts from your eye, dealing Harm 3 to the target.
+ HIT: The blast hits but the cannon misfires slightly - take Harm 1 from steam burns and recoil.
+ MISS: The cannon explodes in your face - take Harm 2 and you're temporarily blinded (can't use this move again until the scene ends).
+
+6) Chainspine of the Warbound (Thematic)
+Your spine is a whirring, spiked chain mechanism. When you whip it out to attack... choose one: strike a single foe for Harm 2 but they can grab the chain and yank you toward them; or sweep at all nearby foes for Harm 1 each but the chain recoils and wraps around your own legs - you're immobilized until it's cut or unwound.
+

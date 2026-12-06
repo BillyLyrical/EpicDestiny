@@ -1,0 +1,38 @@
+[III] The Senator | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Vehicle) Kit(Influence)
+
+A Machiavellian schemer who wields power not through force but through influence, deception, and systemic corruption. The Senator operates from behind layers of deniability, manipulating media, law enforcement, and public opinion while remaining personally untouchable. Grand rhetoric masks petty venality; every relationship is a transaction, every loyalist a potential sacrifice.
+
+1) Backroom Deal (Social +CHA)
+When you leverage political favours or blackmail to get what you want from someone who can resist, roll+CHA.
+ WIN: They comply without suspicion or resistance.
+ HIT: They obey but demand something in return - name it, or the GM does.
+ MISS: They refuse and now know your hand; they will act against you soon.
+
+2) Poisonous Rhetoric (Performance +INT)
+When you turn a crowd or ally against an enemy with words alone, roll+INT.
+ WIN: The mob turns violently on your target.
+ HIT: They are swayed and hostile, but someone in the audience sees through you - gain a Clue about who.
+ MISS: Your rhetoric falls flat; the crowd mocks you and your target gains their sympathy.
+
+3) Plausible Deniability (Thematic)
+When you are implicated in a crime or scandal that could end your career, invoke your network. The GM must provide one way out: a scapegoat who takes the fall, buried evidence that exonerates you, or a legal technicality. But the scapegoat may talk later, the evidence may resurface, or the technicality may be challenged - the GM chooses which complication lingers.
+
+4) Legal Immunity (Narrative +CON)
+When you invoke your political office to avoid consequences from law enforcement or rivals, roll+CON.
+ WIN: The law backs off completely; they have no jurisdiction over you right now.
+ HIT: They relent for now, but the media or a rival faction takes notice - gain a Clue about who is watching.
+ MISS: Your immunity is challenged in court or public forum; you must appear and face scrutiny.
+
+5) Puppetmaster's Strings (Risk +CHA)
+When you manipulate someone into doing your dirty work without them knowing it is for you, roll+CHA.
+ WIN: They act exactly as you wish, unaware they are being used.
+ HIT: They carry out the task but suspect something is off - gain a Clue about what they have noticed.
+ MISS: They botch the job or turn on you; your manipulation backfires visibly.
+
+6) The Fourth Estate (Exploration +INT)
+When you use the media to spin a narrative that shapes public opinion, roll+INT.
+ WIN: Public opinion shifts decisively in your favour; your enemies face scrutiny.
+ HIT: It works, but a journalist digs deeper - gain a Clue about what they are investigating.
+ MISS: The story breaks against you; the truth lingers and your enemies exploit it.
+

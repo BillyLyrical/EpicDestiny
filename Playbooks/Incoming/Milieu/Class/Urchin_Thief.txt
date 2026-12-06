@@ -1,0 +1,38 @@
+[I] Urchin Thief | Heart: 1
+Signature: Looks(Unassuming) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+Small, quick, and overlooked, the Urchin Thief survives by being everywhere and nowhere at once. They turn trash into treasure, secrets into leverage, and crowds into cover. Never seen clearly, always one step ahead, they thrive in the shadows of the city where big folk fear to tread.
+
+1) The Pickpocket's Art (Stealth +DEX)
+When you lift something from someone's person or pocket while they are distracted or engaged with you, roll+DEX.
+ WIN: Item taken; no notice.
+ HIT: Item taken, but they suspect or you leave a trace (Clue for them).
+ MISS: Caught red-handed; item revealed, immediate confrontation.
+
+2) Slip Through the Cracks (Exploration +DEX)
+When you squeeze into a cramped space, climb a narrow ledge, or slip away from pursuers by vanishing into the city's underbelly, roll+DEX.
+ WIN: You are gone or through safely.
+ HIT: You make it but lose something small (coin, trinket) or leave a trace.
+ MISS: Stuck, caught, or drop something important.
+
+3) Whisper in the Ear (Social +CHA)
+When you distract someone with a clever remark, false promise, or sudden commotion to cover your own move, roll+CHA.
+ WIN: They are completely fooled; you get what you need.
+ HIT: They are distracted but suspicious; they will look back soon.
+ MISS: Backfires; they focus on you instead.
+
+4) The Urchin's Ear (Exploration +WIS)
+When you position yourself to overhear a conversation or watch a private exchange without being seen, roll+WIS.
+ WIN: You learn exactly what is said or done, gain Clue.
+ HIT: You get part of it, but they notice your presence (Clue for them).
+ MISS: Caught listening; hostile reaction.
+
+5) Snare and Spring (Risk +INT)
+When you rig a hasty trap, snare, or booby-trap from scraps to catch an intruder, animal, or pursuer, roll+INT.
+ WIN: Trap works perfectly; target caught or hindered.
+ HIT: Trap triggers but is weak or unstable; target escapes or it breaks.
+ MISS: Trap backfires on you or ally (Harm 1).
+
+6) Scavenge the Gutter (Thematic)
+When you rummage through refuse, rubble, or abandoned places for something useful, you can always find something, but choose one consequence: it is old or damaged, it attracts unwanted attention, or it belongs to someone else.
+

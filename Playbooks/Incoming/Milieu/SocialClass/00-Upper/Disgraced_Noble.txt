@@ -1,0 +1,33 @@
+[I] Disgraced Noble | Heart: 2
+Signature: Looks(Ragged) Background(Elite) Drive(Revenge) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+You were born to silk and silver spoons, then cast out into the gutter by scandal, betrayal, or your own hubris. Your name is mud in polite society, but you have learned that disgrace has its uses - people overlook the fallen, underestimate them, forget they still remember how things are done at the top. You move between worlds now: too refined for the streets, too tainted for the drawing rooms. Every favour costs something; every pretence risks exposure. But you have wit, nerve, and a talent for turning shame into leverage. The world may have discarded you, but you are not quite ready to be forgotten.
+
+1) The Weight of Scandal (Social +CHA)
+When you leverage your infamy to intimidate or manipulate someone, roll+CHA.
+ WIN: They comply with your demands, cowed by your reputation.
+ HIT: They comply but resent you; they will tell one person about this slight.
+ MISS: They see through your bluff and publicly mock your disgrace.
+
+2) Echoes of Elegance (Exploration +INT)
+When you call upon your former status to gain access or favour, roll+INT. On a WIN choose two; on a HIT choose one:
+- You are granted what you seek without question.
+- A minor official overlooks an irregularity in your behalf.
+- Someone of genuine importance notices and remembers you.
+On a MISS, your name is met with scorn; you are turned away and word of your attempt spreads.
+
+3) The Mask of Nobility (Thematic)
+You may always present yourself as if you still hold your former rank in casual social situations. When challenged on formal matters requiring proof, you must produce documentation or a witness, or the pretence collapses. While maintaining this mask, others treat you with deference appropriate to your claimed station.
+
+4) Shameful Secrets (Narrative +WIS)
+When you confess a dark secret to gain someone's trust, roll+WIS. On a WIN they open up in return and you learn something valuable about them. On a HIT they are moved but now hold power over you - the GM notes what leverage this gives them. On a MISS your confession backfires; they use your secret against you immediately.
+
+5) Beggar's Pride (Recovery)
+When you swallow your pride to beg for help or resources, you may choose one:
+- Demand nothing in return but accept whatever is offered, however little.
+- Specify exactly what you need and risk being turned away empty-handed.
+- Offer a future favour of unspecified value; the GM decides when it is called in.
+
+6) Scorned and Scarred (Risk +CON)
+When your disgrace makes you an unlikely suspect or target, roll+CON to deflect blame or attention onto someone else. On a WIN the suspicion shifts entirely away from you. On a HIT it shifts but you gain a new enemy who knows you engineered this. On a MISS you become the prime suspect and take Harm 1 from the stress of exposure.
+

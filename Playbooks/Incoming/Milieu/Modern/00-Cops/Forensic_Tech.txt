@@ -1,0 +1,39 @@
+[I] Forensic Technician | Heart: 2
+Signature: Looks(Unassuming) Background(Academic) Drive(Justice) Kit(Technical, Medical)
+
+The Forensic Technician works in the grey space between crime and justice, where bodies cool and evidence decays but truth persists if you know how to look. You have seen what people do when they think no one is watching - the blood, the broken bones, the desperate lies told with dying breaths. Justice is a myth sold to juries; your job is finding what actually happened, even when it makes everyone uncomfortable. You work late nights under fluorescent lights, drinking cold coffee and staring at slides, knowing that somewhere out there someone is laughing because you will never catch them. But tomorrow you will show up again anyway.
+
+1) Cold Eyes, Colder Truth (Exploration +INT)
+When you examine a crime scene for evidence, roll+INT.
+ WIN: You find crucial physical evidence and learn exactly what it proves. Ask the GM two questions about the scene.
+ HIT: You find something useful but it is incomplete or implicates someone in authority. The GM tells you what it suggests and who it might upset.
+ MISS: You contaminate the scene or overlook something obvious. The real perpetrator escapes suspicion because of your error, and you know it.
+
+2) Devil in the Details (Risk +DEX)
+When you spend hours analysing evidence in the lab with meticulous precision, roll+DEX.
+ WIN: A breakthrough detail emerges that cracks the case wide open. You identify exactly what happened and who did it.
+ HIT: You find something important but confirming it requires risky fieldwork or an uncomfortable alliance. The GM tells you what is needed.
+ MISS: Your analysis leads everyone down the wrong path. Precious time is wasted, the suspect gains ground, and your reputation suffers.
+
+3) Blood Tells Stories (Thematic +WIS)
+When you read bloodstain patterns or physical traces to reconstruct events, roll+WIS.
+ WIN: You accurately reconstruct the full sequence of what happened, including details no one else could know.
+ HIT: You get most of it right but one crucial detail is wrong. Everyone believes your reconstruction, including yourself.
+ MISS: You misread the evidence entirely and are now convinced of something false. The GM tells you what you believe and how dangerously wrong it is.
+
+4) Blood, Sweat, Cold Coffee (Risk +CON)
+When you push through exhaustion to meet a deadline on critical analysis, roll+CON.
+ WIN: You power through and deliver results on time. Your work is thorough and accurate despite the strain.
+ HIT: You get the job done but make a mistake with consequences or take Harm 1 from physical and mental strain. The GM tells you what went wrong.
+ MISS: You collapse under the pressure. Your failure jeopardizes the entire investigation, and someone important notices your weakness.
+
+5) Testify Under Fire (Social +CHA)
+When you defend your findings in court or under scrutiny from superiors, roll+CHA.
+ WIN: Your testimony is airtight. You expose the truth with surgical precision and everyone present understands it.
+ HIT: You hold your ground but the opposition finds a way to cast doubt on your work. You will need more evidence to be certain.
+ MISS: Your credibility is destroyed. The case is lost because of your failure, and you know you deserved it.
+
+6) Truth Nobody Wants (Narrative)
+When you present findings that contradict what everyone wants to believe...
+You gain a Clue about who is lying and why they are lying. But now they know you see through them, and they will not forget it.
+

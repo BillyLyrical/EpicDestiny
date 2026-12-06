@@ -1,0 +1,47 @@
+[I] Disneyland Fairy | Heart: 1
+Caster: Level I: Illusion (Glamour, Charm), Divine (Blessing)
+Signature: Looks(Striking) Background(Outsider) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Esoteric)
+
+Disneyland Fairies are radiant beings of pure enchantment, their delicate forms adorned in shimmering art deco-inspired gowns that glimmer like starlight. With wings of gossamer and eyes sparkling with mischief, they embody wonder and joy, flitting through the air on trails of pixie dust. Guardians of dreams and imagination, they use magic to inspire, heal, and bring light to darkness. Though playful and kind, they carry whimsical mischief, often granting wishes with a twist or leading mortals on delightful yet confusing adventures. To encounter one is to step into a world where every moment promises wonder - but rarely delivers exactly what was expected.
+
+Cantrips:
+- Flicker briefly invisible among bright lights or reflections
+- Make a small object float gently upward on invisible threads
+- Cause flowers to bloom instantly from bare soil or seed
+- Whisper a message only one chosen person can hear
+- Turn tears into tiny pearls that clatter like coins
+- Summon a momentary breeze carrying away smoke or scent
+
+1) Spark of Inspiration (Social +CHA)
+When you use your magic to inspire creativity or hope in someone, roll+CHA.
+ WIN: They gain renewed energy and a Clue about their path forward.
+ HIT: They are inspired but the magic fades quickly; they tell you what they truly want.
+ MISS: Your inspiration backfires - they become restless and turn on someone nearby in frustration.
+
+2) Pixie Dust Flight (Risk +DEX)
+When you sprinkle pixie dust to take flight or help others fly, roll+DEX.
+ WIN: You soar effortlessly; up to two allies join you safely in the air.
+ HIT: The flight is unstable - land within moments or those aloft too long take Harm 1 from falling.
+ MISS: The pixie dust misfires; everyone tumbles awkwardly, taking Harm 1 and drawing unwanted attention.
+
+3) Wish Upon a Star (Magic +WIS)
+When you call upon starlight to grant a small wish, roll+WIS.
+ WIN: Choose one - the problem is solved elegantly; someone gains genuine clarity about their heart's desire; or pure joy transforms the situation.
+ HIT: The wish is granted but with a whimsical twist - choose: it works temporarily before reverting; it attracts unwanted magical attention; or it fulfils the letter but not the spirit of what was wanted.
+ MISS: The starlight misfires, granting someone else's hidden wish instead and creating immediate conflict.
+
+4) Gleaming Glamour (Performance +INT)
+When you use your radiant beauty to dazzle or distract, roll+INT.
+ WIN: Your glow captivates all who see it; they are awestruck and unable to act against you momentarily.
+ HIT: Your glamour works but fades quickly; some resist and notice something artificial about you.
+ MISS: The glamour backfires - you appear ridiculous or unsettling, causing those nearby to recoil in confusion.
+
+5) Clockwork Whimsy (Crafting)
+Once per scene, when you have a moment's peace, create a small magical trinket from scraps and pixie dust. It functions perfectly but has one quirky flaw of your choice - it might sing off-key, change colour unpredictably, or only work backwards. The trinket brings genuine joy to whoever receives it and may prove useful in unexpected ways.
+
+6) Radiant Beacon (Magic +CHA)
+When you summon a burst of light to banish darkness or fear, roll+CHA.
+ WIN: The light drives back shadows completely; allies gain courage and a Clue about the source of the darkness.
+ HIT: The light shines brightly but draws attention from dark creatures lurking nearby who now know your position.
+ MISS: The beacon flickers weakly, revealing you as vulnerable while failing to dispel the darkness - Harm 1 from exposure or fear.
+

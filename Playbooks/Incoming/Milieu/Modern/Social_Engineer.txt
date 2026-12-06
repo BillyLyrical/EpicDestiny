@@ -1,0 +1,35 @@
+[II] Social Engineer | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge, Influence)
+
+The Social Engineer treats human interaction as a machine to be understood, wound up, and triggered. They study tells, craft personas for every occasion, and plant ideas that grow into actions they never directly took. Their schemes are elegant but fragile - one exposed thread unravels the whole tapestry. They thrive on the gap between what people appear to want and what they actually need, profiting from the difference while maintaining a web of mutual obligation that binds everyone involved.
+
+1) Survey the Terrain (Social +WIS)
+When you enter a social situation and take time to observe before acting, roll+WIS.
+ WIN: You learn each person's primary desire, one vulnerability, and who holds real power here. Gain 2 Clues about how to influence this group.
+ HIT: You learn two of the above but also notice someone watching you assess them - they suspect you're sizing up the room for your own purposes.
+ MISS: You misread a key player's motivation entirely. They act contrary to your expectations and gain an advantage over you.
+
+2) Don the Right Face (Performance +CHA)
+When you establish a persona tailored to a specific social context, state what identity you're assuming and what it grants you access to. This holds as long as you maintain consistent behaviour and don't claim knowledge or authority beyond reasonable bounds for that role. If challenged on details of your backstory, roll+CHA: on 10+ you improvise convincingly; on 7-9 they accept it but remain wary; on 6- they demand verification you cannot provide.
+
+3) Insert the Lever (Social +INT)
+When you identify someone's specific weakness and exploit it to gain information or compliance, roll+INT.
+ WIN: They reveal what you seek or do as you wish, believing it their own decision. No trace leads back to your influence.
+ HIT: You get what you want but leave a subtle clue - they'll remember feeling manipulated later, possibly connecting it to you when circumstances change.
+ MISS: Your chosen lever doesn't work; instead you expose yourself as probing at their vulnerabilities. They become guarded against all future approaches from you.
+
+4) Wind the Machine (Social +CHA)
+When you set up a situation where multiple people's desires and obligations interlock, roll+CHA. Choose two effects to establish: make someone trust another, create mutual suspicion between rivals, bind two parties through shared secret, position yourself as indispensable intermediary, or ensure someone owes a favour to another. On 10+ all take hold smoothly. On 7-9 one fails or produces an unintended side effect the GM specifies. On 6- your orchestration is detected by at least one party involved.
+
+5) Release the Tension (Risk +DEX)
+When you trigger multiple planted manipulations simultaneously for a decisive outcome, roll+DEX.
+ WIN: The chain reaction unfolds exactly as designed. You achieve your primary objective and can claim credit or vanish into the background as preferred.
+ HIT: Your scheme succeeds but one element fires prematurely or out of sequence, creating an additional complication that must be addressed immediately.
+ MISS: The mechanisms jam or collide. At least two parties turn their suspicion toward each other AND you, forcing you to improvise a new position in the room.
+
+6) When Gears Grind (Thematic +WIS)
+When your carefully constructed situation begins collapsing - someone sees through a deception, an alliance fractures unexpectedly, or your own mask slips - roll+WIS.
+ WIN: You salvage something valuable from the wreckage: a useful secret, a new ally among those disappointed, or leverage against whoever exposed you.
+ HIT: You escape personal blame but must sacrifice one of your established connections or abandon a long-term plan to preserve yourself.
+ MISS: The collapse reveals your hand completely. Everyone present now knows you engineered their interactions and can act on that knowledge against you.
+

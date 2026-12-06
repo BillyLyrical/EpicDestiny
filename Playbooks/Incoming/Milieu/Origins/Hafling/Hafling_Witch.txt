@@ -1,0 +1,44 @@
+[I] Hobbit Witch | Heart: 2
+Caster: Level I - Arcane (Curse, Transmutation)
+Signature: Looks(Unassuming) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A hobbit witch runs a small domain of hearth and hedge where every kindness carries teeth. She appears harmless - grandmotherly, doting, endlessly hospitable - but her gifts are debts and her meals are contracts written in gravy and crust. Her magic is petty, personal, and transactional: charms brewed from household scraps, curses muttered into dying fires, bargains struck over cups of tea. She wants nothing more than to be indispensable, to have everyone owing her something dear. The tragedy is that she only knows how to love through leverage; the comedy is that her grand witchy power manifests as a broom that sweeps on its own and knives that whisper when no one is listening.
+
+Cantrips:
+- A pinch of salt makes any lock stick for an hour
+- Humming while stirring reverses a minor mishap just occurred
+- A red thread tied around your wrist hides you from one pursuer
+- Spilling tea reveals where someone hid something small nearby
+- A match struck backwards shows the last person who entered a room
+- Singing to a wound makes it stop bleeding but ache forever
+
+1) Hobbit's Hospitality (Social +CHA)
+When you serve food or drink to a guest at your hearth, roll+CHA.
+ WIN: They eat their fill and are charmed - for the next hour they see you as harmless and doting, owing you a small favour.
+ HIT: The meal is delicious but they notice odd ingredients (a lock of hair, a whispered name in the gravy). They owe you a favour but watch you warily.
+ MISS: They bite into something living and now they owe you - but so do you to whatever was in the dish. Harm 1 to them from the shock.
+
+2) The Borrowing (Stealth +DEX)
+When you pocket a small, seemingly unimportant item from someone "for later," roll+DEX.
+ WIN: They don't notice and the object hums with potential - use it once for an advantage in any situation involving that person.
+ HIT: Choose one: they suspect but can't prove it; or the object is already changing hands mysteriously, giving you a Clue about their secrets.
+ MISS: They catch you red-handed and demand it back immediately - but it's already fused to your hand until sunset. Harm 1 from their reaction.
+
+3) A Pinch of Dread, A Dash of Luck (Magic +WIS)
+When you brew a small, wicked charm from household scraps, roll+WIS.
+ WIN: It works exactly as intended - a love potion that sticks too long, a luck charm that steals from others, or a hex that lingers just so.
+ HIT: It works but requires an unseemly ingredient (a child's tear, a stolen name, a drop of your own blood). Something else notices the transaction.
+ MISS: It works too well - now something old and hungry is watching you from the shadows of your kitchen. Harm 1 to yourself from the backlash.
+
+4) Pockets Full of Possibility (Permission)
+Your apron, coat, or waistcoat always has just the thing. When you produce an object that shouldn't be there - a rusty key, a vial of medicine, a love letter in someone else's hand - the GM tells you what it really is, who it actually belongs to, and why it's dangerous to give back. You may use it once before returning it or losing it forever.
+
+5) Hearth and Hollow (Risk +INT)
+When you ask your living home for help in a crisis, roll+INT.
+ WIN: The house obliges - a door locks against pursuers, the fire flares to blind an enemy, or the floorboards trap someone's foot. No cost.
+ HIT: It helps but demands payment - a memory, a dream, or a drop of blood from your thumb. Choose what you lose; it's gone forever.
+ MISS: The house wakes up hungry and takes more than asked for - Harm 2 to you as the walls press in and something inside gnaws at your ankles.
+
+6) The Witch's Tithe (Thematic)
+Magic always takes its due. When you cast a spell or work a charm beyond these moves, before rolling tell the GM what small precious thing you're willing to lose - a year of luck, the colour of your eyes, your shadow's loyalty. If you refuse to name a price, the GM names one for you and it will be worse.
+

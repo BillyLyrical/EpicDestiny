@@ -1,0 +1,50 @@
+[II] Cultist | Heart: 2
+Caster: Level II: Eldritch (Curse, Void)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The cultist communes with entities beyond human comprehension, performing rituals and consulting forbidden texts to glimpse cosmic truth. Their devotion is absolute but their understanding is limited - they serve masters who view humanity as ephemeral and expendable. Each act of communion draws them closer to transcendence and further from their own humanity, a trade-off they make willingly even as it costs them everything familiar. The grand cosmic truths they seek often arrive wrapped in riddles or accompanied by petty annoyances, yet the cultist persists, driven by faith that transcends reason itself.
+
+Cantrips:
+- Whisper words in alien tongue that confuse listeners for a moment
+- Cause minor object to writhe or pulse with unnatural life briefly
+- See glimpse of future through scrying pool of blood or water
+- Summon small cloud of foul-smelling, sanity-diminishing mist
+- Make your shadow move independently from you for brief instant
+- Speak directly into someone's mind as if voice comes from beyond
+
+1) The Stars Are Right (Thematic +WIS)
+When you gaze into the night sky and commune with cosmic forces, roll+WIS.
+ WIN: Ask one question about the Old Ones and receive clear answer.
+ HIT: Ask one question but answer comes wrapped in riddle or omen that may mislead.
+ MISS: You attract unwanted attention from beyond - describe how something notices you.
+
+2) The Call of Cthulhu (Magic +CHA)
+When you perform ritual to awaken slumbering god in his sunken city, roll+CHA.
+ WIN: Contact is made and you receive one boon: Harm 1 to enemy, Clue about their weakness, or they hesitate.
+ HIT: Contact is made but Cthulhu demands sacrifice - choose: Harm 2 to yourself, give up valuable item, or reveal secret.
+ MISS: Cthulhu is displeased and inflicts curse - GM chooses one: you suffer Harm 2, attract pursuer, or lose track of goal for this scene.
+
+3) The Horror Out of Time (Risk +CON)
+When you encounter creature or phenomenon that defies natural laws and sanity, roll+CON.
+ WIN: You resist horror and gain opening against it - describe how you exploit its nature.
+ HIT: You resist but suffer Harm 1 from strain of comprehension.
+ MISS: You succumb - choose one: flee in panic, freeze in place, faint, or frenzy and deal Harm 2 to nearest creature.
+
+4) The Necronomicon (Exploration +INT)
+When you consult forbidden tome of ancient lore and secrets, roll+INT.
+ WIN: You find what you seek and gain Clue about how to use it effectively.
+ HIT: You find it but at cost - choose one: incomplete information, corrupted by age, dangerous side effect, or costly requirement.
+ MISS: You unleash something terrible from book - GM describes what emerges and its immediate threat.
+
+5) The Dreamlands (Magic +DEX)
+When you enter deep sleep and project consciousness into realm of dreams, roll+DEX.
+ WIN: Explore freely for as long as needed, gaining one Clue or specific benefit in waking world.
+ HIT: Explore but face complication - choose one: hostile entity appears, lose something valuable, attract attention, or trouble waking up.
+ MISS: Trapped in nightmare - GM describes what haunts you and its immediate effect on your waking state.
+
+6) The Innsmouth Look (Combat +STR)
+When you reveal true nature as hybrid offspring of humans and Deep Ones, roll+STR.
+ WIN: Choose two: terrify enemies into hesitation, rally allies with alien presence, gain advantage in close combat by revealing claws and gills, or heal Harm 2 through regenerative ability.
+ HIT: Choose one of the above.
+ MISS: Choose one but also suffer cost - choose one: lose control and attack nearest creature, expose yourself to danger, alienate someone important, or attract unwanted attention from beyond.
+

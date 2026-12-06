@@ -1,0 +1,49 @@
+[II] Samurai | Heart: 3
+Signature: Looks(Polished) Background(Elite) Drive(Duty) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Combat)
+
+The samurai lives by a code older than memory, carrying honour in their spine and death in their scabbard. Every gesture is measured, every word weighted; they see the world as a series of obligations to be fulfilled with precision and grace. Their katana is not merely a weapon but an extension of their will - drawn only when words have failed, it speaks truths that cannot be unsaid. They move through life preparing for the moment they must die well, knowing that how one ends matters more than how long one lasts.
+
+Cantrips:
+- A flick of your wrist sends a coin spinning into any lock or hinge
+- Your presence makes candles gutter and shadows lengthen briefly
+- You can balance any small object on your blade's edge without it falling
+- Your voice carries exactly as far as you intend, no further
+- Blood from any cut smells like iron and old coins to you alone
+- You know the exact time by the position of shadows within one minute
+
+1) Draw And Strike (COMBAT +DEX)
+When you draw your katana and strike in one motion, roll+DEX.
+ WIN: Deal Harm 2 and choose: avoid harm yourself or leave them open to another attack.
+ HIT: Deal Harm 1 but the blade catches - your sleeve tears, you nick an ally, or lose balance.
+ MISS: Your strike misses entirely; your katana flies from your hand and someone else picks it up.
+
+2) Live By The Code (THEMATIC +WIS)
+When you act in accordance with your chosen virtue (Courage, Duty, Honour, Loyalty, or Wisdom), roll+WIS.
+ WIN: Gain a Clue about what truly matters here; the GM gives you an opening no one else sees.
+ HIT: You see clearly but your adherence offends someone present or closes a practical option.
+ MISS: In following the code you do something technically correct but socially disastrous - wrong bow, wrong formality, address by childhood name. Take Harm 1 from humiliation.
+
+3) Formal Challenge (SOCIAL +CHA)
+When you challenge someone to single combat by formal declaration, roll+CHA.
+ WIN: They accept on your terms; the fight begins with you having first strike.
+ HIT: They accept but impose one condition - public witnesses, specific weapon, or forfeit if they win.
+ MISS: They refuse and everyone present sees this as cowardice on their part... which means dishonour for you for challenging them.
+
+4) Unshakable Awareness (EXPLORATION +INT)
+You cannot be surprised while conscious. When assessing a situation, roll+INT.
+ WIN: Ask the GM three questions from the list and receive clear answers.
+ HIT: Ask one question; the answer is accurate but arrives too late to prevent something minor.
+ MISS: The GM asks you one question and answers it - revealing what you most needed not to know.
+
+5) Flurry Of Cuts (COMBAT +STR)
+When you unleash a rapid series of strikes, roll+STR.
+ WIN: Deal Harm 3 total; choose which target or body part receives each cut.
+ HIT: Deal Harm 2 but your arms tire - cannot attack again this round and are open to counterattack.
+ MISS: You overextend; deal no harm and take Harm 1 from a riposte or stumble.
+
+6) Cut Your Own Throat (NARRATIVE +WIS)
+When all else fails and honour demands an end, roll+WIS.
+ WIN: Die with dignity; choose one - inspire those watching, clear your name posthumously, or leave a final message remembered.
+ HIT: Die with dignity but at an awkward moment - during negotiations, in front of children, mid-sentence.
+ MISS: Your attempt is clumsy or interrupted; you live on in greater dishonour than before.
+

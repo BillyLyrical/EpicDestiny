@@ -1,0 +1,44 @@
+[III] Mephisto | Heart: 3
+Caster: Level II: Eldritch (Pact, Curse)
+Signature: Looks(Polished) Background(Outsider) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+The archetypal tempter who deals in souls and contracts. Mephisto appears as a charming, well-dressed gentleman offering exactly what mortals crave - knowledge, power, love, revenge - always at a price they cannot foresee. His gifts are genuine but his terms contain teeth that bite back eventually, even for him. He is bound by the logic of deals: he must offer real value to collect real souls, and every contract he signs binds himself as much as his prey. Patient beyond mortal comprehension, he waits centuries for the perfect moment when a clever human will finally sign away their eternity in exchange for something trivial.
+
+Cantrips: Summon quill and parchment for contracts; make your voice echo with unnatural authority; briefly show someone their own reflection aged or decayed; produce the smell of burning paper or brimstone; cause ink to appear on any surface as if written by hand; turn a candle flame blue and cold.
+
+1) Pact of Eternal Damnation (Thematic +CHA)
+When you offer a mortal a deal in exchange for their soul, roll+CHA.
+ WIN: The pact is sealed; they are bound to your will, their soul forfeit when the terms are met.
+ HIT: They agree, but the terms contain a flaw - choose: they may find an escape clause, or the soul is tainted and worth less.
+ MISS: The mortal sees through your deceit; your true nature is revealed and they refuse, gaining leverage against you.
+
+2) Veil of False Virtue (Social +CHA)
+When you disguise yourself as a figure of trust or authority to gain access or influence, roll+CHA.
+ WIN: Your guise is flawless; even the most skeptical are deceived by your benevolent appearance.
+ HIT: You appear convincing, but subtle flaws may be noticed under scrutiny - they sense something is wrong but cannot say what.
+ MISS: Your true form slips through; your malice is laid bare and those present react with horror or hostility.
+
+3) Gift of Hollow Promises (Magic +INT)
+When you bestow a boon, power, or wish upon a mortal, roll+INT.
+ WIN: The gift works exactly as promised, but carries a hidden curse or cost that will reveal itself later.
+ HIT: The gift is flawed; its consequences are immediate and obvious to the recipient.
+ MISS: The gift backfires catastrophically - choose: it turns against you, or it destroys something precious to both of you.
+
+4) Echoes of Despair (Magic +WIS)
+When you invoke the sorrow, regret, or buried shame of a mortal's past, roll+WIS.
+ WIN: They are overwhelmed by despair; they become paralyzed with grief or flee in terror from their own memories.
+ HIT: They are shaken and distracted, but their resolve hardens against your influence.
+ MISS: Their pain fuels defiance; they confront you with renewed fury and gain an opening to strike back.
+
+5) Flames of Perdition (Combat +STR)
+When you unleash hellfire to punish or destroy your enemies, roll+STR.
+ WIN: The flames consume them for Harm 3, leaving their bodies marked by your infernal power.
+ HIT: The fire rages but is indiscriminate; it threatens allies and the surrounding environment as well.
+ MISS: The flames turn on you, burning away your facade - take Harm 2 and your disguise or composure fails.
+
+6) Shadow of the Inferno (Stealth +DEX)
+When you step through the shadows to appear elsewhere, roll+DEX.
+ WIN: You vanish and reappear exactly where you intend, leaving no trace of your passage.
+ HIT: You arrive at your destination, but the journey leaves you weakened or disoriented - take Harm 1.
+ MISS: You become lost in the void between places; emerge somewhere unexpected and vulnerable to attack.
+

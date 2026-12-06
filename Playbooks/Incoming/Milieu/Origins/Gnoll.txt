@@ -1,0 +1,35 @@
+[II] Gnoll | Heart: 3
+Signature: Looks(Imposing) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Combat)
+
+Gnolls are hyena-like humanoids who thrive in packs, driven by hunger and a savage joy in the hunt. They are cunning predators who use coordinated attacks, eerie laughter to unnerve foes, and relentless fury to tear down anything that stands in their way. Their loyalty lies with the pack above all else, and they view the world as a place of prey and predator.
+
+1) Pack Tactics (COMBAT +STR)
+When you coordinate an attack with your packmates against a single target, roll+STR.
+ WIN: You deal Harm 3 and knock them prone or disarm them.
+ HIT: You deal Harm 2, but one of your packmates takes Harm 1 from the target's retaliation.
+ MISS: The target breaks free, dealing Harm 2 to you and scattering your pack.
+
+2) Hyena's Laugh (SOCIAL +CHA)
+When you cackle or jeer at a foe to unnerve them, roll+CHA.
+ WIN: They hesitate, giving you the opening to act first or forcing them to reveal their plan.
+ HIT: They're unnerved but lashing out; they deal Harm 1 to you before faltering.
+ MISS: Your laugh sounds pathetic; they mock you back and gain confidence (they act with renewed vigour).
+
+3) Savage Bite (COMBAT +DEX)
+When you lunge and clamp your jaws onto a target, roll+DEX.
+ WIN: You deal Harm 2 and pin them; they can't move until you release or are struck for Harm 2+.
+ HIT: You bite but they thrash; you deal Harm 1 and must let go to avoid taking Harm 1 yourself.
+ MISS: You miss your mark, leaving your throat exposed; the target deals Harm 2 to you.
+
+4) Keen Senses (EXPLORATION)
+When you follow a scent trail or listen for the heartbeat of prey, you gain a Clue about their location, strength, or weakness. However, your noise alerts them to your presence.
+
+5) Frenzied Fury (RISK)
+When you abandon caution and tear into enemies with wild, reckless strikes, you deal Harm 3 to each enemy within reach this turn, but take Harm 1 yourself at the end of the scene.
+
+6) Pack Leader (SOCIAL +INT)
+When you bark orders to your pack to accomplish a task, roll+INT.
+ WIN: They execute flawlessly, achieving the task quickly or with extra effect (your choice).
+ HIT: They succeed but argue amongst themselves; one gnoll does something slightly different than ordered.
+ MISS: Your leadership falters; two gnolls turn on each other in a squabble, delaying the task.
+

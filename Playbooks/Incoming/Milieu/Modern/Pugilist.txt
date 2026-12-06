@@ -1,0 +1,41 @@
+[II] Pugilist | Heart: 4
+Signature: Looks(Imposing) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Combat)
+
+You fight bare-knuckle in the shadows, building an empire of illegal rings where desperate men sell their bodies for dirty money. Your fists are iron, your stomach is stone, and you never go unconscious - only alive or dead. You scout new settlements for hidden clubs, hustle fighters into matches, and when you leave a ring in others' hands, they stop pretending it's secret.
+
+1) Iron Palm (COMBAT +STR)
+When you deliver a devastating bare-knuckle blow to an opponent, roll+STR.
+ WIN: Your fist connects with crushing force; deal Harm 3 and your opponent drops or flees.
+ HIT: You land a solid hit dealing Harm 2, but your hand takes Harm 1 or you're left open to a counterattack.
+ MISS: You swing wild and miss entirely; your opponent retaliates for Harm 2.
+
+2) Iron Stomach (RECOVERY +CON)
+When you're struck by a blow that should drop you, roll+CON to shrug it off.
+ WIN: You don't even flinch; the harm passes through you entirely with no damage taken.
+ HIT: You grunt and stagger but stay on your feet - take only Harm 1 instead of whatever it would have been.
+ MISS: Your body betrays you; take full damage plus an additional Harm 1 as old injuries flare up painfully.
+
+3) Scout the Ring (EXPLORATION +WIS)
+When you search for secret fight clubs in a new settlement, roll+WIS.
+ WIN: You locate a thriving underground club and gain entry plus a Clue about local power structures.
+ HIT: You find a club but it's run by dangerous people who mark you as an untrusted outsider.
+ MISS: Your search attracts the wrong attention; a rival club owner takes notice of you personally.
+
+4) Hustle a Fighter (SOCIAL +CHA)
+When you convince someone to step into the ring for a match, roll+CHA.
+ WIN: They agree eagerly; you collect admission money and gain leverage over them through their debt or pride.
+ HIT: They agree but demand a favour or a cut of the purse in return before stepping up.
+ MISS: They refuse publicly, humiliate you before the crowd, and now everyone knows you're desperate for fighters.
+
+5) Wrought of Blue Salt (THEMATIC)
+When you're about to take damage from something that isn't a weapon or magical object, declare yourself Wrought of Blue Salt and choose one:
+- The harm passes through you, but your body crystallises - become slower and more brittle (take +1 Harm next time struck).
+- You absorb the harm into your bones - take only Harm 1 regardless of severity.
+- You shatter the source of the harm (a falling object breaks, a blow rebounds), but the noise draws immediate attention.
+
+6) Kingpin's Shadow (NARRATIVE +CHA)
+When you establish a new secret fight club or leave one in others' hands, roll+CHA.
+ WIN: The club thrives under your vision; you gain steady income and loyal fighters who know their place.
+ HIT: The club succeeds but attracts the attention of local authorities or rival operators watching closely.
+ MISS: Your absence is felt immediately - the tyrants running it stop hiding, exposing your operation to everyone in the district.
+

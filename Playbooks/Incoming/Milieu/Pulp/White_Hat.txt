@@ -1,0 +1,38 @@
+[II] White Hat | Heart: 3
+Signature: Looks(Polished) Background(Rural) Drive(Justice) Weapon(Light) Armour(None) Mobility(Ridden) Kit(Survival)
+
+The clean-cut hero from the old TV shows, transplanted into a world that has moved on. You wear your morality like a white hat - visible, proud, and easily stained. Your code is simple, your draw is fast, and you always ride to help those who cannot help themselves. But the world no longer fits neatly into good and evil, and your rigid sense of honour sometimes makes enemies where none existed before. You are a relic who still works, a myth that walks and talks and bleeds when cut deep enough.
+
+1) Quick Draw Justice (COMBAT +DEX)
+When you draw your pistol to confront a foe in a showdown, roll+DEX.
+ WIN: Your draw is lightning-fast; disarm or incapacitate without bloodshed.
+ HIT: You are quick but exposed - the foe gets one shot back before falling.
+ MISS: Your hand hesitates; the foe draws first and deals you Harm 2.
+
+2) Stand Up for the Little Guy (SOCIAL +CHA)
+When you defend the innocent or stand up to a bully, roll+CHA.
+ WIN: Your courage inspires all present; they rally to your side immediately.
+ HIT: You win the moment but draw unwanted attention from local authorities.
+ MISS: The bully laughs you off and the innocent lose faith in you.
+
+3) Code of the West (THEMATIC +WIS)
+When you invoke your personal code of honour, choose one:
+ - Speak plainly to a group; they must answer honestly or face shame.
+ - Refuse an easy path; gain a Clue about the harder but truer way.
+ - Bind yourself to a promise; if broken, everyone nearby knows.
+
+4) High Noon Showdown (RISK +STR)
+When you face a villain in a climactic duel, roll+STR.
+ WIN: You outlast and outfight them; they yield or fall permanently.
+ HIT: You win but take Harm 3 and your reputation is questioned - was it fair?
+ MISS: The villain bests you publicly; you must flee or accept their terms.
+
+5) Trusty Steed (EXPLORATION +DEX)
+When you rely on your horse to navigate danger or escape pursuit, roll+DEX.
+ WIN: Your horse carries you swiftly and safely to your destination.
+ HIT: You arrive but the horse is exhausted; it needs rest before more use.
+ MISS: The horse stumbles or bolts; you take Harm 1 from the fall.
+
+6) White Hat Aura (SOCIAL +CHA)
+When others first learn of your reputation as a hero, they treat you with respect and offer aid - but expect you to live up to it. If you fail in their sight, word spreads quickly that the white hat is tarnished.
+

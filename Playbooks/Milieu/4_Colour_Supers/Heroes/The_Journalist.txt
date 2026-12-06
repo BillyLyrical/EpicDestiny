@@ -1,0 +1,46 @@
+[II] The Journalist | Heart: 2
+Signature: Looks(Unassuming) Background(Trade) Drive(Justice) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Journalist is a hero armed with truth - but in a world of masks and lies, the truth might be the most dangerous thing of all. They crusade against corruption through investigation, documentation, and publication, knowing that every exposé paints a target on their back while sources dry up when bullets fly. Their pen is mightier than most swords until they need one.
+
+Cantrips:
+- Burner phones linked to anonymous tipsters, destroyed after use
+- Voice mimicry device for short phrases and distractions
+- Hidden lapel camera with limited battery life
+- Encrypted blackmail dossier of secrets and leverage
+- Forged press credentials that somehow always work
+- Fake ticking bomb device to force confessions under pressure
+
+1) Press a Contact (Social +CHA)
+When you press a contact for information about corruption or crime, roll+CHA.
+ WIN: They give you a solid lead - name, location, or secret - and suffer no consequence.
+ HIT: They tell you something useful but are exposed. Expect retaliation against them or a favour demanded from you.
+ MISS: Your questions put them in immediate danger and the information is dangerously incomplete.
+
+2) Publish the Story (Narrative +INT)
+When you publish an exposé or leak damaging information to the public, roll+INT.
+ WIN: The truth spreads like wildfire. Your target's reputation takes a hit and allies turn on them.
+ HIT: The story lands but they know it was you. Expect direct retaliation within hours.
+ MISS: The story backfires - discredited, suppressed, or revealed as a plant meant to mislead everyone.
+
+3) The Record Speaks (Thematic)
+You document everything. When you need proof of something said or done within earshot, produce your notes or recording. Choose one: the evidence is undeniable and convinces anyone who examines it; or you gain a Clue about what really happened that even those present missed.
+
+4) Meet the Source (Exploration +WIS)
+When you meet a mysterious informant in a risky situation, roll+WIS.
+ WIN: They give you exactly what you need, no strings attached.
+ HIT: The information is good but they want something in return - now or later. Name it.
+ MISS: They are a trap, a liar, or already dead when you arrive. You learn which and why.
+
+5) Words as Weapons (Social +CHA)
+When you use your words to provoke, distract, or inspire someone in a tense moment, roll+CHA.
+ WIN: Your words cut deep. They hesitate, flee, or reveal something crucial they meant to hide.
+ HIT: You get under their skin but they lash out - physically at you or politically against your work.
+ MISS: You have made a powerful enemy who will not forget this slight.
+
+6) Just One More Question (Combat +STR)
+When you interrogate someone who does not want to talk, using physical presence and force of will, roll+STR.
+ WIN: They break. You get the truth and they will not cross you again.
+ HIT: They talk but will seek revenge or warn others before you leave.
+ MISS: They clam up, lie brilliantly, or someone intervenes violently on their behalf.
+

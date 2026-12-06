@@ -158,7 +158,7 @@ When you weave gathered **Clues** together to explain a mystery, conspiracy, or 
 
 ## Core Wilderness & Travel Moves
 
-### 1. Chart the Course *(Plan)*
+### 1. Plan
 
 When you plot a route through uncharted, hostile, or shifting terrain - or try to recover your bearings after getting lost - roll `2d6 + [Stat]`:
 
@@ -170,7 +170,7 @@ When you plot a route through uncharted, hostile, or shifting terrain - or try t
 
 
 
-### 2. Push the Pace *(March)*
+### 2. March
 
 When you force a march across rough ground or vast distances to beat a clock, outrun pursuit, or cover ground fast, roll `2d6 + [Stat]`:
 
@@ -182,7 +182,7 @@ When you force a march across rough ground or vast distances to beat a clock, ou
 
 
 
-### 3. Forage & Live Off the Land *(Survive)*
+### 3. Forage
 
 When you take time along the march to hunt, trap, find clean water, or harvest field remedies and raw materials, roll `2d6 + [Stat]`:
 
@@ -194,7 +194,7 @@ When you take time along the march to hunt, trap, find clean water, or harvest f
 
 
 
-### 4. Weather the Wild *(Endure)*
+### 4. Endure
 
 When the land itself turns against you - a sudden squall, a crumbling scree slope, a flash flood, or an unnatural mist - and you try to bring the party through intact, roll `2d6 + [Stat]`:
 
@@ -205,7 +205,8 @@ When the land itself turns against you - a sudden squall, a crumbling scree slop
 * The ordeal batters you; everyone marks **1 Strain** (or suffers **1 Harm** if unprotected).
 * **MISS:** The environment overwhelms your footing or shelter outright. The GM makes a hard move.
 
-### 5. Keep Watch *(Guard)*
+
+### 5. Guard
 
 When you stand guard over a camp, trail, or caravan while others rest or focus elsewhere, roll `2d6 + [Stat]`:
 
@@ -213,15 +214,13 @@ When you stand guard over a camp, trail, or caravan while others rest or focus e
 * **HIT:** You spot the threat just in time to sound the alarm before it strikes, though you are caught out of position, isolated, or forced to hold the line alone for the first exchange.
 * **MISS:** Something gets inside your perimeter unnoticed - or you fixate on a false alarm while the real danger closes in. The GM makes a hard move.
 
-### 6. Make Camp *(Rest)*
+### 6. Rest
 
 When you stop in the wild to pitch shelter, tend wounds, and catch sleep away from safe harbour, spend your supplies and roll `2d6 + [Stat]`:
 
 * **WIN:** You find solid ground and a quiet night; everyone clears **2 Strain** or recovers **1 Heart**, and you wake ready to move at first light.
 * **HIT:** You get an uneasy rest; everyone clears **1 Strain**, and the GM tells you what wears thin during the night (gear dampens, fire draws eyes, a rival closes the gap, or watch shifts leave someone ragged).
 * **MISS:** Your camp is compromised before anyone gets real rest - weather breaks the shelter, supplies spoil, or trouble finds you in the dark. The GM makes a hard move.
-
----
 
 
 ### Scaling to Tier III (Domain Play)
@@ -230,12 +229,12 @@ When leading an army, refugee column, or merchant train rather than a small part
 
 At Tier I and Tier II, the moves apply to a small party on foot or horseback. At Tier III, when you are moving an army, a refugee column, a royal progress, or a merchant fleet, the **fictional positioning** simply shifts up a level of scale:
 
-* **Chart the Course:** Plotting a campaign march, supply corridor, or sea lane across contested borders or unexplored territories.
-* **Push the Pace:** Force-marching legions or driving a convoy ahead of a rival's offensive or seasonal cutoff.
-* **Forage & Live Off the Land:** Living off the countryside, requisitioning grain/fodder from local towns, or securing water and timber for a host (with the classic Tier III political cost: stripping a province bare breeds local revolt).
-* **Weather the Wild:** Bringing an army or fleet through winter passes, monsoon seas, or blighted wastelands without losing the baggage train or scattering the vanguard.
-* **Keep Watch:** Screening your column with outriders, scouts, and pickets to prevent ambushes, night raids, or flanking manoeuvres.
-* **Make Camp:** Pitching a fortified marching camp, field hospital, or winter quarters to restore unit cohesion and tend the wounded.
+* **Plot:** Plotting a campaign march, supply corridor, or sea lane across contested borders or unexplored territories.
+* **March:** Force-marching legions or driving a convoy ahead of a rival's offensive or seasonal cutoff.
+* **Forage:** Living off the countryside, requisitioning grain/fodder from local towns, or securing water and timber for a host (with the classic Tier III political cost: stripping a province bare breeds local revolt).
+* **Survive:** Bringing an army or fleet through winter passes, monsoon seas, or blighted wastelands without losing the baggage train or scattering the vanguard.
+* **Guard:** Screening your column with outriders, scouts, and pickets to prevent ambushes, night raids, or flanking manoeuvres.
+* **Rest:** Pitching a fortified marching camp, field hospital, or winter quarters to restore unit cohesion and tend the wounded.
 
 ### The Only Tweaks Needed for Tier III
 
@@ -300,9 +299,8 @@ When you fortify a chamber, spike a heavy portal, or hold a narrow choke point i
 * Only one or two people get the benefit of the breather while the rest hold the door.
 * You burn through spikes, timber, wards, or ammunition to keep the breach sealed.
 * Whatever is outside is actively battering the barricade; when the moment ends, it breaks through in force.
-
-
 * **MISS:** The barricade fails immediately or traps you in a dead end with no second exit. The GM makes a hard move.
+
 
 ### Ransack the Hoard
 
@@ -325,16 +323,7 @@ When you make a desperate fighting retreat out of a collapsing, flooded, or over
 * You have to drop heavy loot, gear, or a vital tool to clear the exit.
 * Everyone marks **2 Strain** (or suffers **1 Harm** if out of Strain) from the brutal scramble.
 * One character is cut off, pinned, or dragged back at the threshold; someone has to risk turning back or leaving them behind.
-
-
 * **MISS:** The exit seals, collapses, or is blocked by the worst thing in the dark. The GM makes a hard move.
-
-
-=================
-
-Got it - single-verb names belong strictly to the Physical and Social/Mental arcs, while situational modules like **Urban & Intrigue** can use punchy multi-word phrases that fit city jobs, heists, underworld deals, and back-alley politics.
-
-Keeping the six-move dramatic arc structure - **casing the score -> working the street -> slipping the net -> trading leverage -> turning the screw -> vanishing into the fog** - and using **WIN / HIT / MISS** (with `MISS` left to the GM's turn based on fictional positioning), here is the full six-move **Core Urban & Intrigue Moves** set for *Epic Destiny*.
 
 ---
 
@@ -349,8 +338,6 @@ When you scout a target, district, safe house, or high-society gathering to map 
 * Who watches this place, and when do their habits slip?
 * Where is the real prize, leverage, or hidden threat kept?
 * What local rule, custom, or faction tension can we exploit here?
-
-
 * **HIT:** Ask one question from the list below, and the GM tells you what draws attention, burns time, or costs **1 Strain** while you watch.
 
 ### 2. Work the Street
@@ -413,21 +400,14 @@ When a job goes sideways in the city and you pull the crew out of sight, ditch t
 
 
 
----
-
 ### Crowd & Tier III Domain Scaling
 
 * **Crowd Classes:** With a **Crowd** (a street gang, dockers' union, cult cell, or claque), **Work the Street**, **Turn the Screw**, and **Vanish into the Fog** let you move as a collective mass - turning street numbers into intimidation, cover, or blockades, at the cost of group **Strain** (cohesion/morale) when things get messy.
 * **Tier III Domain Play:** Scale **Case the Score** to mapping a rival faction's network or city ward; **Broker the Deal** to treaties, trade monopolies, or protection rackets; and **Turn the Screw** to economic boycotts, political extortion, or street-level power plays where **Harm** hits faction assets, influence, or holdings.
 
 
-========================
-
-Since single-verb names belong strictly to the Physical and Social/Mental arcs, **Social & Faction Moves** can use punchy multi-word phrases suited to courts, guilds, councils, factions, and Tier III Domain play - while still working smoothly for smaller crews dealing with entrenched power.
-
-Keeping the six-move dramatic arc structure - **sounding the court -> building the web -> forging the pact -> shifting the balance -> calling in the debt -> weathering the backlash** - and using **WIN / HIT** outcomes (with **MISS** handed to the GM based on fictional positioning, **Heart & Harm**, **Strain**, **Clues**, and **Crowd** dynamics), here is the full six-move **Core Social & Faction Moves** set for *Epic Destiny*.
-
 ---
+
 
 ## Core Social & Faction Moves (6-Move Dramatic Arc)
 
@@ -440,8 +420,6 @@ When you read the pecking order, unspoken rules, or hidden allegiances of a cour
 * What old grudge, debt, or fault line is ready to split these people apart?
 * What unwritten rule or taboo will get someone ruined or thrown out if broken?
 * Who is playing a double game right now, and what do they stand to lose?
-
-
 * **HIT:** Ask one question from the list below, and the GM tells you what catches a sharp eye, costs time, or marks **1 Strain** while you feel out the room.
 
 ### 2. Build the Web
@@ -504,17 +482,12 @@ When political fallout, faction retaliation, public disgrace, or an alliance rup
 
 
 
----
-
 ### Crowd & Tier III Domain Scaling
 
 * **Crowd Classes:** When commanding or moving with a **Crowd**, **Build the Web**, **Shift the Balance**, and **Weather the Backlash** let a mob, guild, or street movement act as a political force - turning collective pressure into bargaining chips, while tracking group **Strain** as cohesion or restlessness.
 * **Tier III Domain Play:** At Tier III, these six moves become the spine of grand politics and campaign warfare. **Forge the Pact** governs treaties and coalitions; **Shift the Balance** tracks changing control over wards, trade lanes, or vassals; and **Weather the Backlash** handles counter-offensives, sanctions, or civil unrest where **Harm** hits domain holdings, influence, or forces.
 
-
-
-
-=====================
+---
 
 ## Core Downtime Moves
 
@@ -558,7 +531,7 @@ When you mix with locals, factions, patrons, guilds, or peers to build standing 
 
 When you spend treasure or spoils to unwind and live large - or indulge your genre's version of blowing through resources (wild parties, buying rounds for the house, lavish displays, laudanum dens, obsessive binges, or costly rituals) while hooking into a class move, **Mode**, or trait - state what you spend and roll `2d6 + [Stat]`:
 
-* **WIN:** You blow the loot in style and walk away lighter in pocket and heavier in spirit - clear **2 Strain** (or **1 Strain** and **1 Heart**), gain a friendly contact or story/rumour that shifts your standing, and count the splurge toward any table threshold for advancing a level or Tier (when your campaign genre supports living large or costly excess).
+* **WIN:** You blow the loot in style and walk away lighter in pocket and lighter in spirit - clear **2 Strain** (or **1 Strain** and **1 Heart**), gain a friendly contact or story/rumour that shifts your standing, and count the splurge toward any table threshold for advancing a level or Tier (when your campaign genre supports living large or costly excess).
 * **HIT:** You get the release, but choose one:
 * Clear **1 Strain**, and either burn an extra bit of treasure/spoils to keep the night rolling or take **1 Strain** on the morning after.
 * You make a friend, contact, or advancement tick, but pick up a messy complication, debt, or **Mode shift** along the way.
@@ -596,8 +569,6 @@ When you turn your downtime findings, contacts, spoils, or **Clues** into a conc
 
 ---
 
-=========================
-
 ## Core Domain Moves
 
 ### 1. Survey the Domain
@@ -609,8 +580,6 @@ When you assess borders, supply lines, crowd moods, trade lanes, or faction hold
 * Which faction, ward, or **Crowd** is ready to tip, revolt, or defect?
 * What resource, stronghold, or route holds the real leverage here?
 * What hidden threat, ambush, or rival plan is taking shape out of sight?
-
-
 * **HIT:** Ask one question from the list below, and the GM tells you what draws rival notice, burns time, or marks **1 Strain** (or domain **Strain**) while you scout.
 
 ### 2. Muster the Host
@@ -644,8 +613,6 @@ When your **Crowd**, force, or domain clashes head-on with a rival over territor
 * **WIN:** You take or hold the ground, inflict strategic **Harm** (casualties, damaged holdings, or lost leverage) on the enemy, and choose one:
 * You secure the position without leaving your lines exposed.
 * You shatter their momentum or capture key supplies/ground in the push.
-
-
 * **HIT:** You trade **Harm** and **Strain** across the front, and choose one:
 * You inflict more **Harm** than you suffer in return.
 * You claim or keep key ground despite the cost.
@@ -675,9 +642,6 @@ When you consolidate hard-won ground, bargains, or victory into lasting control,
 * A loose end or rival claim remains active, giving future trouble a clear handle.
 * Your new reach brings fresh obligations, borders to defend, or eyes watching your throne/turf.
 
-
-
----
 
 ### How Scale & Domain Fits With the Rest of Version 1
 

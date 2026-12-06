@@ -1,0 +1,32 @@
+[I] Goblin Filch | Heart: 1
+Signature: Looks(Unassuming) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A small, overlooked creature who proves their worth through cunning theft and clever traps. They hoard shiny things not for greed but as trophies of survival - each stolen item is proof they outsmarted someone bigger. Their schemes are grand in ambition but petty in execution, and they resent being dismissed as mere vermin.
+
+1) Pickpocket's Touch (Stealth +DEX)
+When you steal a small item from someone's person or immediate reach, roll+DEX.
+ WIN: You take the item unseen; they never notice it's gone.
+ HIT: You get the item but leave behind something of yours or attract one person's suspicion.
+ MISS: They catch your hand and now everyone nearby knows you're a thief.
+
+2) Snare and Spring (Risk +INT)
+When you set a trap, snare, or booby-trap to catch, delay, or harm an enemy, roll+INT.
+ WIN: The trap works perfectly as designed; the target suffers Harm 2.
+ HIT: The trap triggers but with unintended results - it catches something else, alerts others, or injures you for Harm 1.
+ MISS: Your own cleverness defeats you; the trap springs on you for Harm 2 and your enemies see how you operate.
+
+3) Vanish in Plain Sight (Permission)
+When cornered or caught, you can always slip away - but you must abandon something valuable to you: a stolen item, a weapon, or a piece of information that could help an ally later. The pursuers find what you left behind and follow it instead.
+
+4) Flash of Shiny (Social +CHA)
+When you distract someone by flashing a shiny object, trinket, or stolen treasure before their eyes, roll+CHA.
+ WIN: They're completely entranced; do anything for one round while they stare.
+ HIT: They notice but are delayed long enough for you to act; however, they remember what you showed them and may want it later.
+ MISS: The object isn't impressive enough or they see through the trick; your attempt makes them more alert, not less.
+
+5) Dirty Fighting (Combat +DEX)
+When you fight using underhanded tactics - throwing sand, biting, kicking shins, exploiting openings - choose one: gain the upper hand against a larger foe but leave yourself open to counterattack; wound an enemy for Harm 1 but make them furious and reckless; or escape the fight entirely but abandon any loot you were carrying.
+
+6) Hoard's Bounty (Conditional)
+When you have at least three stolen items on your person, you may spend one as a tool in any situation: use a coin to bribe, a lockpick to open, a trinket to distract, or anything else the fiction supports. The item is consumed or given away. If you have seven or more items, you may spend two at once for greater effect.
+

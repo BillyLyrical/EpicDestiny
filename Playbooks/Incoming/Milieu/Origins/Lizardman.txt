@@ -1,0 +1,49 @@
+[I] Lizardman | Heart: 3
+Signature: Looks(Exotic) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+A cold-blooded humanoid from the swamps, you navigate a warm-blooded world with reptilian patience and instinct. Your scaly skin marks you as other, but your keen senses and ancient wisdom make you invaluable in the right situations. You bask when you can, hunt when necessary, and remember everything - especially slights.
+
+Cantrips:
+- Shed loose scales to create a momentary shimmer of distraction
+- Secrete a mild venom that irritates eyes or wounds for Harm 1
+- Flatten your body to slip through narrow gaps temporarily
+- Emit an infrasonic rumble felt rather than heard by nearby creatures
+- Regenerate minor cuts and scrapes over the course of an hour
+- Sense temperature changes within thirty feet
+
+1) Cold-Blooded Advantage (Risk +CON)
+When you exploit your reptilian biology in a tense situation, roll+CON.
+ WIN: You gain a clear edge - choose to resist poison or disease, endure extreme heat or cold without harm, or hold your breath for an extended time while remaining alert.
+ HIT: You succeed but pay a biological price - become sluggish and slow until you find warmth, feel ravenous hunger that distracts you, or shed excess scales in embarrassment.
+ MISS: Your instincts override reason; you freeze like prey facing a predator, flee from the threat entirely, or attack the nearest moving thing with feral aggression dealing Harm 2 to it.
+
+2) Hiss and Posture (Social +CHA)
+When you intimidate or communicate through reptilian body language rather than words, roll+CHA.
+ WIN: Your display is unmistakable; your target yields, backs down, or reveals what they know from fear of your coiled readiness.
+ HIT: They understand your message but respond with their own posturing - a tense standoff begins where both must escalate or lose face publicly.
+ MISS: You misread the situation entirely; your display offends rather than impresses, you appear foolishly aggressive to onlookers, or you accidentally signal submission instead of threat.
+
+3) Tail Strike (Combat +DEX)
+When you lash out with your powerful tail in combat or use it as a tool under pressure, roll+DEX.
+ WIN: Your tail strikes true - deal Harm 2 and choose to knock them off balance, sweep their legs, or grab an object within reach.
+ HIT: You hit but lose your own footing, take Harm 1 from the recoil, or strike something unintended nearby that breaks or shatters.
+ MISS: Your tail whips past harmlessly, you overbalance and fall prone yourself, or you accidentally strike an ally for Harm 1 while missing your target entirely.
+
+4) Know the Mire (Exploration +WIS)
+When you navigate or survive in swampy, marshland, or wet terrain, roll+WIS.
+ WIN: You find exactly what you need - safe passage, fresh water, edible plants, shelter from weather, or a clear route forward without incident.
+ HIT: You succeed but attract attention - something large and hungry notices your presence, the mud slows everyone down significantly, or you stir up toxic vapours that irritate all present.
+ MISS: You become lost in featureless bog, sink to your waist in quicksand requiring rescue, or contract a swamp fever that leaves you weak and delirious for days.
+
+5) Heat-Sense (Risk +INT)
+When you track, detect, or perceive through thermal signatures rather than sight or sound, roll+INT.
+ WIN: You discern crucial information - locate hidden creatures or people, identify the freshest tracks, sense ambush positions, or distinguish living from dead matter clearly.
+ HIT: You gain useful perception but expose yourself - your focused attention makes you oblivious to other threats, you reveal your position by staring intently in one direction, or you detect something you wish you had missed.
+ MISS: Your senses deceive you; you follow a false trail set deliberately for you, mistake an inanimate object for a living creature, or fail to notice the real threat standing right beside you.
+
+6) Share the Old Ways (Social +STR)
+When you demonstrate lizardfolk culture, customs, or physical prowess to impress someone curious or respectful, roll+STR.
+ WIN: They are genuinely impressed and become an ally or friend who advocates for you among their own kind; you gain a lasting connection.
+ HIT: You impress them but also intimidate or disgust them slightly - they respect your strength yet keep their distance, viewing you as powerful but alien and potentially dangerous.
+ MISS: Your demonstration backfires completely; you appear crude and barbaric rather than cultured, injure yourself in the display for Harm 1, or offend deep-seated prejudices that turn them against you permanently.
+

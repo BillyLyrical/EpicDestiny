@@ -1,0 +1,46 @@
+[I] Kobold | Heart: 2
+Signature: Looks(Unassuming) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+Dragon-blooded but small, clever, and perpetually outmatched. You survive by setting traps from junk, fighting in coordinated packs, slipping through spaces too tight for others, groveling when necessary, and knowing exactly when to run. Your draconic heritage rarely shows - until everything goes wrong, at which point something ancient and terrible stirs beneath your scraggly hide.
+
+Cantrips:
+- Flicker a tiny flame into existence on your fingertip
+- Make yourself appear slightly smaller or less noticeable
+- Create a brief puff of smoke to obscure vision momentarily
+- Whistle in draconic tones that startle small creatures
+- Warm yourself or an object beyond normal body heat
+- Leave behind a faint sulfur smell that lingers
+
+1) Rig A Trap (Crafting +DEX)
+When you rig an improvised trap from junk, debris, and scavenged parts:
+ WIN: The trap works perfectly, catching its target or blocking passage as intended.
+ HIT: It works, but the GM chooses: it is noisy, obvious to careful inspection, or triggers slightly early.
+ MISS: You trigger it yourself or an ally does - Harm 1 to whoever springs it.
+
+2) Swarm Strike (Combat +WIS)
+When you and at least one ally coordinate attacks on a single target from different angles:
+ WIN: Your combined assault overwhelms them; deal Harm 2 to the target.
+ HIT: You land your blow but an ally is exposed or misses their opening - they take Harm 1 or you gain no advantage.
+ MISS: You get in each other's way; one of you takes Harm 1 and the target gets a free attack on someone.
+
+3) Slip Through (Stealth +INT)
+When you exploit your small size to squeeze through a space too tight for most creatures:
+ WIN: You pass through unnoticed and unharmed, emerging where you need to be.
+ HIT: You make it through but something catches on you - gear is snagged or torn, or you are slowed.
+ MISS: You get stuck; someone has to help pull you free or you take Harm 1 trying to force your way out.
+
+4) Grovel Well (Social +CHA)
+When you throw yourself at the feet of someone more powerful and beg for mercy or favour:
+ WIN: They spare you and grant a small boon - information, passage, or leniency.
+ HIT: They spare you but impose a condition or demand future service.
+ MISS: Your groveling insults them; they punish you harshly (Harm 1 or worse social consequence).
+
+5) Tactical Retreat (Risk +CON)
+When you call for a withdrawal and lead your group away from escalating danger:
+ WIN: Everyone gets clear to safety before the situation worsens.
+ HIT: Most escape but someone is left behind or something valuable is abandoned.
+ MISS: The retreat becomes a rout; panic spreads and one person takes Harm 2 in the scramble.
+
+6) Dragon Blood Surges (Thematic)
+Once per session, when you face death or your pack is about to be wiped out, your draconic heritage awakens. Choose one effect: grow scales that reduce the next Harm you take by 1; unleash flame dealing Harm 2 to one enemy or Harm 1 to all nearby enemies; or sprout wings and fly up to five metres to safety. Afterward, the strain costs you Harm 1.
+

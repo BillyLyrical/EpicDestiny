@@ -1,0 +1,32 @@
+[II] Trained by a Master | Heart: 3
+Signature: Looks(Eccentric) Background(Rural) Drive(Devotion) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Combat)
+
+You carry your master's teachings in every gesture, word, and strike. Bound by oath to uphold their values, you perform techniques with ritual precision while wrestling with the flaw they passed down alongside their wisdom. Your distinctive style marks you as both disciple and target; your inherited gift is a comfort and a chain. You seek to honour what was taught while discovering truths your master kept hidden - including perhaps why they trained you at all.
+
+1) Secret Technique (COMBAT +INT)
+When you unleash the devastating attack, powerful defence, subtle manipulation, or miraculous healing your master taught you in secret, roll+INT.
+ WIN: It works as intended and choose one: deal Harm 3, avoid all harm this turn, compel an NPC to hesitate and reveal their plan, or restore Harm 2 to yourself or an ally.
+ HIT: It works but with a cost - take Harm 1, expose your position to enemies, or the effect is delayed until next round.
+ MISS: The technique backfires spectacularly; you deal Harm 2 to yourself or an ally and your master's enemy (if present) learns how it works.
+
+2) Disciple's Oath (THEMATIC Permission)
+You have sworn an oath to uphold one value: justice, peace, knowledge, or freedom. When acting in accordance with your oath, you may declare a fictional advantage the GM must honour - such as finding cover where none seemed to exist, noticing a telltale detail, or striking when least expected. When acting against it, state how you betray your oath and the GM imposes one concrete setback: an NPC turns hostile, gear fails at a critical moment, or you lose a Clue you previously held.
+
+3) Master's Enemy (SOCIAL +CHA)
+When you confront your master's nemesis - rival master, corrupted student, dark lord, or monstrous beast - face to face and attempt to challenge them, persuade them, or learn their weakness, roll+CHA.
+ WIN: Choose one: they accept a formal duel on your terms, they reveal a genuine vulnerability you can exploit later, or they withdraw and swear off pursuit for now.
+ HIT: They offer you a deal - wealth, power, or knowledge - in exchange for mercy; accepting binds you to them, refusing enrages them into immediate attack.
+ MISS: They capture you or someone you care about, or worse, they learn your master's secret before you do and use it against you.
+
+4) Inherited Flaw (RISK Choice/Trade-off)
+Your master passed down a flaw alongside their wisdom: pride, greed, lust, envy, wrath, gluttony, or sloth. When facing pressure, choose to act on your flaw or resist it. Acting on it grants you immediate fictional advantage - boldness that stuns opponents, ruthlessness that closes deals, appetite that sustains you through ordeal - but attracts trouble: a rival takes note, an enemy gains leverage over you, or you alienate potential allies. Resisting it costs you the moment - you hesitate, miss your opening, or fail to press your advantage - but earns respect from witnesses who see your discipline and may later offer aid.
+
+5) Master's Riddle (EXPLORATION +WIS)
+When a situation echoes one of your master's cryptic riddles or teachings and you attempt to decipher its meaning for guidance, roll+WIS.
+ WIN: You gain clear insight that reveals a Clue about the current predicament - an NPC's true motive, a hidden path forward, or the key weakness in an enemy's scheme.
+ HIT: You receive a hint or partial clue that points in a direction but requires further investigation to confirm; you may pursue it now at your own risk.
+ MISS: You misinterpret the riddle entirely and act on false conviction, leading you astray into danger or causing you to overlook the obvious solution right before you.
+
+6) The Gift Remains (RECOVERY Conditional)
+When you are wounded, exhausted, or despairing and clutch your master's gift - weapon, armour piece, trinket, or loyal pet - remembering their trust in you, you may invoke this move once per session. Describe how the gift connects you to your master's presence. You immediately recover from one condition (wounded, shaken, or exhausted) and gain a moment of clarity that reveals either a Clue about your situation or a concrete opportunity for action that was previously hidden. However, the gift shows visible wear - a crack forms, metal dulls, trinket tarnishes - signalling to anyone who knows its significance that time is running out for both you and it.
+

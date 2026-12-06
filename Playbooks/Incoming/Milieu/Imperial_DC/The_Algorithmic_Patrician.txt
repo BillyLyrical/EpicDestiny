@@ -1,0 +1,35 @@
+[III] The Algorithmic Patrician (Disruptor Maximus) | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(None) Armour(Light) Mobility(Foot) Kit(Technical, Influence)
+
+A sandal-wearing prodigy from the silicon hills of Rome, you have convinced the Senate that your code can fix the Republic. Democracy is merely a bug awaiting your patch; corruption is legacy code in need of refactoring. You do not bribe politicians - you optimise them into obsolescence through opaque algorithms and venture capital equity. Your young acolytes worship you as architect of rational governance, while behind your back the old families laugh at your earnest disruption-speak. Every scandal becomes data for your next iteration; every failure is A/B testing on a civilisational scale. You genuinely believe you are saving Rome from itself, even as you accelerate its descent into algorithmic tyranny wrapped in startup culture.
+
+1) Disruptus Maximus (Social +INT)
+When you replace an established political process with your opaque optimisation algorithm, roll+INT.
+ WIN: The new system functions and you gain leverage over whoever benefits most from it.
+ HIT: It works, but name a faction - they have already found a way to game it in their favour.
+ MISS: The algorithm produces publicly embarrassing results; however, you gain a Clue about which faction secretly manipulates outcomes behind your back.
+
+2) Velox et Confringe (Risk +DEX)
+When you unleash an untested invention or policy onto the public, roll+DEX.
+ WIN: It works exactly as intended and impresses everyone watching.
+ HIT: Pick one: it is wildly profitable, or it does not collapse society entirely.
+ MISS: Enjoy your very own Volkswagen-style scandal; take Harm 1 from the immediate backlash.
+
+3) Pecunia Non Olet (Social +CHA)
+You may convert any political favour into equity in your enterprise. Name a senator or official and describe the synergy. They now own a share of your eventual downfall, but you gain their active support for one specific scheme. The GM determines what that share means when things go wrong - it will matter.
+
+4) The Meritocracy Myth (Social +INT)
+When you replace an experienced official with one of your brilliant young acolytes, roll+INT.
+ WIN: Your acolyte is installed and proves shockingly competent in their new role.
+ HIT: They fail spectacularly within days, but you successfully spin it as a strategic pivot.
+ MISS: Their incompetence is exposed as deliberate fraud, and the trail leads directly to your office.
+
+5) This Is Not Evil, It Is Scale (Thematic)
+When you deliberately discard ethical concerns in pursuit of growth, state what ethics you abandon and what advantage you seek. You gain that advantage immediately and mark a Clue about the inevitable consequence. When that consequence arrives later, spend that Clue to claim legacy systems corrupted your data - shifting blame entirely away from yourself.
+
+6) Homo Deus (Social +CHA)
+When you declare yourself the solution to a crisis you helped create, roll+CHA.
+ WIN: The masses cheer and grant you extraordinary powers to fix things your way.
+ HIT: They are suspicious, but you distract them with free bread, circuses, or both.
+ MISS: They realise you are just another tyrant with a slick interface; lose all current political support.
+

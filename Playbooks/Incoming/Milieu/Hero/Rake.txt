@@ -1,0 +1,41 @@
+[I] Rake | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Rake lives for pleasure, wit, and conquest - romantic, social, or intellectual. Dressed to impress and armed with a razor tongue, they navigate salons and gambling dens alike, turning every encounter into a game to be won. But their charm is a double-edged sword: each triumph breeds new enemies, each seduction creates obligations, and their reputation rests on the fragile foundation of others' good opinion. One scandal too many, one duel lost, or one debt unpaid, and the glittering world they've built collapses into ruin.
+
+1) Seduce (Social +CHA)
+When you try to charm or seduce someone into doing what you want, roll+CHA.
+ WIN: They fall for you completely and do as you wish without question.
+ HIT: They fall for you, but choose 1: a rival interferes; they demand more than you'll give; their affection draws unwanted attention.
+ MISS: They see through your charm and use it against you - mocking you publicly or leveraging your advance.
+
+2) Wit (Social +INT)
+When you insult, mock, or provoke someone with sharp words, roll+INT.
+ WIN: You leave them speechless and humiliated; onlookers are impressed by your cleverness.
+ HIT: They're stung but choose 1: they challenge you to settle it properly; they remember this for later revenge; their allies step in to defend them.
+ MISS: Your barb backfires - they land a devastating comeback or reveal an embarrassing truth about you instead.
+
+3) Gamble (Risk +WIS)
+When you bet on chance, take a calculated risk, or trust your luck in a tight spot, roll+WIS.
+ WIN: Fortune favours you; you win big and gain something valuable or useful.
+ HIT: You come out ahead, but choose 1: someone suspects you cheated; your winnings attract unwanted attention; you offend someone with your victory.
+ MISS: Your luck runs out - you lose more than you bet and now owe a debt that will be collected harshly.
+
+4) Scandal (Performance +CHA)
+When you do something outrageous or leverage your reputation as a rake, roll+CHA.
+ WIN: You gain fame and admiration; people talk about this for weeks to your benefit.
+ HIT: You become the talk of the town, but choose 1: you make an enemy of someone powerful; respectable society turns against you; authorities take notice.
+ MISS: The scandal backfires - instead of admiration, you're shunned or arrested, damaging your reputation lastingly.
+
+5) Duel (Combat +DEX)
+When you challenge someone to a one-on-one contest of skill or honour, roll+DEX.
+ WIN: You win decisively, humiliating or injuring your opponent while impressing all who watch.
+ HIT: You win, but choose 1: you're wounded as well; you lose something valuable in the process; your opponent's friends now regard you as an enemy.
+ MISS: You lose the duel - your opponent wounds you and claims victory before everyone present.
+
+6) Escape (Stealth +DEX)
+When you try to slip away from a dangerous or compromising situation unnoticed, roll+DEX.
+ WIN: You vanish without a trace; no one realises you've gone until it's too late.
+ HIT: You get away, but choose 1: you leave something valuable behind; you encounter someone worse on your way out; you owe someone a favour for helping you escape.
+ MISS: Your escape is spotted - pursuit begins immediately and the situation becomes more dangerous than before.
+

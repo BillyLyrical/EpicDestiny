@@ -1,0 +1,44 @@
+[II] Demented Apprentice | Heart: 2
+Caster: Level I: Arcane (Transmutation)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Kit(Technical)
+
+The Demented Apprentice is a brilliant but unstable creator whose manic curiosity drives them to experiment with dangerous forces. Their workshop is a graveyard of half-finished wonders and exploded prototypes, yet from this chaos occasionally emerges something truly extraordinary. They see potential in everything, especially things everyone else has discarded or feared. Their greatest gift - the ability to perceive connections no one else notices - is also their curse, as they cannot stop tinkering even when it would be wise to pause.
+
+Cantrips: Spark of ignition; animate small object briefly; alter surface texture temporarily; produce sudden loud noise; raise or lower temperature slightly; levitate tiny item for a moment.
+
+1) Chaotic Experimentation (CRAFTING +INT)
+When you tinker with dangerous or unstable forces to create something new, roll+INT.
+ WIN: Your experiment works. You create a functional artefact with one bizarre but harmless quirk that may prove useful later.
+ HIT: It works, but has an unintended side effect that will manifest at the worst moment. The GM tells you what it is and when it triggers.
+ MISS: Catastrophic failure. Harm 2 to yourself and everyone nearby, plus your creation becomes a new threat that must be dealt with before anything else.
+
+2) Unstable Genius (RISK +WIS)
+When you improvise a solution using whatever bizarre tools or knowledge you have on hand, roll+WIS.
+ WIN: Your improvised solution works perfectly for the immediate problem. You gain a Clue about how to improve it into something permanent later.
+ HIT: It works temporarily but creates an equally bizarre new problem that must be dealt with before moving on. The GM describes this new complication.
+ MISS: Your improvisation makes things worse. Harm 1 to yourself and you lose whatever tools or materials you used in the attempt.
+
+3) Accidental Masterpiece (MAGIC +CHA)
+When your creation achieves something utterly brilliant through sheer luck rather than design, roll+CHA.
+ WIN: Your creation does exactly what is needed in a way no one could have predicted. Everyone present is awed and you gain lasting reputation for genius.
+ HIT: It works impressively but has developed its own agenda. It will do something unexpected soon that may help or hinder depending on circumstances.
+ MISS: The creation turns on you or everyone nearby. Harm 2 to the nearest target and it flees or attacks before anyone can control it.
+
+4) Manic Inspiration (THEMATIC)
+When a sudden burst of inspiration strikes during a crisis, you may immediately act on it without rolling or planning. Your allies must choose one consequence before you begin:
+- They trust your vision and follow along blindly
+- They help restrain you until you can explain yourself clearly
+- They let you try but prepare to bail you out when it goes wrong
+
+5) Explosive Backfire (COMBAT +DEX)
+When your experiment or invention explodes, malfunctions, or otherwise goes haywire, roll+DEX.
+ WIN: You escape unscathed and the chaos somehow works in your favour, creating an opening for you or your allies to exploit immediately.
+ HIT: You avoid the worst of it but take Harm 1 and are left visibly singed, soot-covered, or missing something small like an eyebrow that everyone notices.
+ MISS: You take Harm 3 and the chaos spreads to everyone around you - they each take Harm 1 unless they can get away quickly enough.
+
+6) Madman's Charisma (SOCIAL +CHA)
+When you use your wild, unpredictable energy to charm or intimidate others, roll+CHA.
+ WIN: They are captivated or terrified by your madness and comply with your request without question or hesitation.
+ HIT: They are intrigued or unnerved but will want something in return or become suspicious later. You gain a Clue about what they will ask for when the time comes.
+ MISS: Your madness repels them completely. They see you as a dangerous lunatic and take immediate action to restrain or drive you off permanently.
+

@@ -1,0 +1,49 @@
+[III] Inbred Aristocracy | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+Centuries of intermarriage have left the Inbred Aristocracy physically frail and mentally peculiar, yet they maintain power through elaborate social rituals, strategic marriages, and ruthless plotting. Their world is one of lavish parties where deals are made over poisoned wine, duels fought with ceremonial weapons by men too weak to wield real swords, and inheritance disputes that could topple governments. They compensate for biological decline with cunning, charm, and an almost supernatural ability to exploit tradition and precedent against those who underestimate them.
+
+Cantrips (learn 1 per level in this Class):
+- Bloodwine: Drink heals Harm 1 but leaves copper taste for an hour.
+- Gilded Tongue: One sentence sounds like it comes from someone respected.
+- Family Portrait: Painting shows current scene at another family location.
+- Velvet Noose: Fabric tightens around target, dealing Harm 1 if not cut free.
+- Heirloom's Weight: Object you own becomes crushing heavy for one moment.
+- Inheritance Curse: Gift brings minor misfortune to recipient for a day.
+
+1) Bloodright (Social +CHA)
+When you invoke your noble blood or heritage to get what you want from someone of lower or equal station, roll+CHA.
+ WIN: You get it and they offer something extra unprompted - a favour, information, or gift.
+ HIT: You get it but choose one: offend a bystander who matters; reveal a family weakness (debt, scandal, illegitimacy); attract attention of a rival house.
+ MISS: They refuse and publicly question your claim or lineage, forcing you to back down or escalate.
+
+2) Inherit (Exploration +WIS)
+When you claim something that belongs to your family or ancestors - property, title, artifact, or debt owed - roll+WIS.
+ WIN: You get it in good condition and exactly as needed; any claims against it are settled in your favour.
+ HIT: You get it but choose one: damaged or deteriorated; comes with curse or obligation; someone else also claims it.
+ MISS: The claim is disputed successfully, or what you find is actively harmful - poisoned chalice, haunted estate, title carrying execution clause.
+
+3) Marry (Social +CHA)
+When you arrange or enter a marriage for political or financial gain, roll+CHA.
+ WIN: You gain significantly; your partner's family loses little and grumbles only privately among themselves.
+ HIT: Both sides gain but lose something - choose what they lose that might cause future trouble or resentment.
+ MISS: The match fails catastrophically - scandal erupts, engagement is broken publicly, or the partner's family retaliates immediately.
+
+4) Duel (Combat +DEX)
+When you challenge someone to a duel over honour or pride, or accept such a challenge, roll+DEX.
+ WIN: You win cleanly and gain their respect or exact your revenge; witnesses are impressed by your skill.
+ HIT: You win but choose one: take Harm 2 from the exertion; lose something valuable (weapon, heirloom); anger a powerful observer present.
+ MISS: You lose and must accept the agreed consequences - exile, marriage to opponent's choice, or public humiliation before all witnesses.
+
+5) Party (Performance +CON)
+When you host or attend a lavish party where deals are made and reputations shift, roll+CON.
+ WIN: You enjoy yourself, impress everyone important present, and learn valuable gossip or gain one Clue about local politics.
+ HIT: You enjoy yourself and please one important person but choose: embarrass yourself slightly; offend someone minor; drink too much and forget key details discussed.
+ MISS: Public embarrassment - scandal spreads through society pages, you offend the wrong person irrevocably, or become subject of mockery for weeks.
+
+6) Plot (Narrative +INT)
+When you scheme against someone who threatens your status or interests, roll+INT.
+ WIN: Your plan succeeds perfectly; no one suspects you and the target is ruined without knowing why.
+ HIT: Your plan works but choose one: an innocent gets hurt in the process; someone becomes suspicious of foul play; a rival takes advantage of the resulting chaos.
+ MISS: The plot is exposed as yours - everyone knows who orchestrated it and they are furious, mobilising against you openly.
+

@@ -1,0 +1,44 @@
+[II] Elf Aristocrat | Heart: 2
+Caster: Level II: Illusion (Glamour)
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+An ancient being who treats existence as a perpetual performance of refinement. You carry yourself with measured grace, speak in tones that suggest centuries of cultivation, and view mortals as amusing but transient creatures. Your magic is not studied art but inherited reflex - you wield glamour the way others breathe. Yet beneath the aristocratic veneer lies something childlike: genuine wonder at the world, a petulant sensitivity to slights, and a secret longing for connection that your posturing constantly thwarts. You create complications by turning simple matters into elaborate social dramas, and your pride often prevents practical solutions. When all pretense fails, you can become terrifyingly direct - the fairy-tale terror beneath the elegance finally revealed.
+
+Cantrips:
+- Create a perfect cup of tea from nothing
+- Make flowers bloom instantly in any vase
+- Speak any language fluently for one conversation
+- Light or extinguish any flame at will
+- Appear taller, younger, or more distinguished momentarily
+- Cause minor objects to float gracefully through the air
+
+1) Courtly Performance (Social +CHA)
+When you put on airs to impress, intimidate, or manipulate a room full of people, roll+CHA.
+ WIN: They are utterly captivated; choose one - they grant your request without question, reveal what they truly want, or turn against someone else in the room at your signal.
+ HIT: They admire your display but remain guarded; you gain their attention and goodwill but must still negotiate terms.
+ MISS: Your performance strikes them as affectation; they mock you openly or dismiss you entirely, and word of your failure spreads through their circle.
+
+2) The Weight of Lineage (Permission)
+When someone questions your authority, heritage, or right to be where you are, declare that your family name compels them to defer. They must either acknowledge your standing immediately or publicly insult your house - a choice they cannot ignore. This works once per encounter with any given person.
+
+3) Pushing Beyond Display (Magic +INT)
+When you abandon mere performance and channel genuine ancient power into your magic, roll+INT.
+ WIN: Your spell achieves its full intended effect and leaves everyone present shaken by what they witnessed; mark a Clue about the deeper nature of magic in this world.
+ HIT: The magic works but costs you composure - you are visibly drained or altered afterward, and observers notice something unsettling beneath your aristocratic veneer.
+ MISS: The power overwhelms your control; it achieves an unintended effect that benefits someone else or creates a new problem, while leaving you exposed to Harm 1.
+
+4) Social Capital (Choice)
+When you need influence where you have no natural standing, spend your reputation. Choose one:
+- Call on an old favour owed to your house; someone of importance intervenes on your behalf within the day.
+- Sacrifice dignity by flattering those above you; they grant access but remember your humiliation.
+- Invoke a scandal from someone's past that your family knows; they yield to avoid exposure, knowing you hold this over them.
+
+5) Grace Under Fire (Risk +DEX)
+When physical danger threatens your composure - an attack, fall, or sudden violence - roll+DEX.
+ WIN: You respond with effortless elegance that turns the threat into a display; you avoid all harm and position yourself advantageously while appearing untroubled.
+ HIT: You survive and maintain poise but at physical cost; take Harm 1 as bruises, torn clothes, or a cut that mars your appearance.
+ MISS: Your grace fails in the most humiliating way possible; you stumble, fall, or are struck visibly, taking Harm 2 and becoming the subject of ridicule from everyone watching.
+
+6) The Child Within (Conditional)
+When all pretense has failed and you are truly alone or defeated, drop your aristocratic mask entirely. Speak with childlike wonder and directness to whatever faces you - a monster, ancient spirit, or even yourself. It must respond honestly rather than through its own performance; it reveals one true thing about itself or the situation that no magic or social skill could have uncovered. Until you rest, any insult directed at you strikes deeper (Harm 1 becomes Harm 2).
+

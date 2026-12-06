@@ -1,0 +1,38 @@
+[II] Vagrant Viking | Heart: 3
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+A hardened explorer and storyteller who has lived among diverse peoples in the world's harshest places. The Vagrant Viking pushes physical limits, spins tales that blur truth and fiction, and forges bonds through shared hardship. Their reputation precedes them - sometimes as fact, sometimes as legend, always as a challenge to be tested.
+
+1) Spin a Yarn (Social +CHA)
+When you tell a tale of your adventures - whether true or not - to inspire, intimidate, or convince... roll+CHA.
+ WIN: They're captivated; choose 2: they believe completely, they're motivated to act, you gain their trust, they overlook one flaw in your story.
+ HIT: They're impressed but ask for proof or a favour in return. You must deliver or admit embellishment.
+ MISS: Someone calls it fiction; they doubt everything you say and look for the truth behind the tale. Your confidence wavers - did you make that part up?
+
+2) Endure the Hardship (Risk +CON)
+When you push through brutal conditions that would break ordinary folk... roll+CON.
+ WIN: You emerge unscathed, even energised by the ordeal.
+ HIT: You make it but take Harm 1 or lose a piece of gear to the elements.
+ MISS: The environment breaks something in you; take Harm 2 and the GM describes what fails first.
+
+3) Find Your Way (Exploration +WIS)
+When you navigate unfamiliar or hostile terrain by instinct... roll+WIS.
+ WIN: You reach your destination safely, discovering useful resources along the way.
+ HIT: You arrive but encounter a complication or take Harm 1 from the journey.
+ MISS: You're lost; the GM describes what finds you instead.
+
+4) Make Do (Crafting +INT)
+You can fashion tools, shelter, and provisions from natural materials. When pressed for time or resources, describe what you make and how it helps. The GM may call for a roll if conditions are extreme.
+
+5) Bond Through Shared Hardship (Social +CHA)
+When you forge a connection with someone through mutual suffering or adventure... roll+CHA.
+ WIN: They become a genuine ally who will aid you when called upon.
+ HIT: They're friendly but have their own agenda or need something first.
+ MISS: A cultural faux pas offends them; they withdraw or turn hostile.
+
+6) Live Up to the Legend (Thematic +STR)
+When someone tests your reputation with a physical challenge... roll+STR.
+ WIN: You triumph spectacularly; your legend grows and the challenger is humbled.
+ HIT: You succeed but at great personal cost; take Harm 2 or describe a lasting injury that will trouble you later.
+ MISS: You fail publicly; your reputation takes a hit and the challenger gains leverage over you. The story you'll tell about this one won't be pretty.
+

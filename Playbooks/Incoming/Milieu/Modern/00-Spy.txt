@@ -1,0 +1,35 @@
+[II] 00-Spy | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The 00-Spy operates in the space between truth and fiction, building identities like houses of cards that must never be seen to tremble. They trade in secrets as currency, viewing every person as a potential asset or liability waiting to be assessed. Their greatest weapon is not their sidearm but their ability to make anyone believe anything for exactly long enough to get what they need. Beneath the polished composure lies perpetual calculation - who knows what, who can be trusted (answer: no one), and which exit leads to survival versus exposure. They leave behind nothing but questions and carefully planted misdirections.
+
+1) Assume Identity (Social +CHA)
+When you adopt a false identity or cover story in a social situation, roll+CHA.
+ WIN: Your cover is flawless; NPCs treat you as genuine for the scene.
+ HIT: Cover holds, but you must maintain one specific detail consistently or risk exposure.
+ MISS: The identity has unexpected baggage - an obligation, enemy, or secret that complicates your position immediately.
+
+2) Read the Room (Thematic +WIS)
+When entering a new social situation or location for the first time, choose two: identify the most powerful person present; spot one useful exit or hiding place; detect who is lying or concealing something; notice one item of value or importance. No roll required - this is trained perception honed to instinct.
+
+3) Leave No Trace (Stealth +DEX)
+After performing an action that should be noticed, roll+DEX to erase evidence or shift blame.
+ WIN: No trace remains; observers believe nothing unusual occurred.
+ HIT: Evidence exists but points convincingly elsewhere - name the scapegoat.
+ MISS: Your efforts create more obvious traces than before, drawing heightened attention to yourself specifically.
+
+4) Leverage (Social +CHA)
+When you possess information about someone that could embarrass, endanger, or benefit them, present it and demand something in return. No roll required if the information is genuinely valuable to them; they must comply or face exposure. If contested, roll+CHA: on 10+ they yield completely; on 7-9 they comply but vow retaliation later; on 6- they reveal you know less than you claim and turn the tables.
+
+5) Contingency Plan (Risk +INT)
+When your primary scheme fails or is discovered, activate your backup plan by rolling+INT.
+ WIN: Your alternative unfolds smoothly, granting a new opening equal to what was lost.
+ HIT: Backup works but consumes a resource you intended for later - name it now.
+ MISS: The contingency backfires, creating a worse situation than the original failure and exposing your preparedness to observers.
+
+6) Connect the Dots (Exploration +INT)
+When examining multiple seemingly unrelated events, clues, or contacts, roll+INT to discern the hidden pattern linking them.
+ WIN: You identify the true connection and gain one Clue about the larger scheme at work.
+ HIT: Pattern emerges but implicates someone unexpected - possibly an ally or yourself.
+ MISS: You perceive a conspiracy where none exists, pursuing a false lead that wastes time and alerts real enemies to your attention.
+

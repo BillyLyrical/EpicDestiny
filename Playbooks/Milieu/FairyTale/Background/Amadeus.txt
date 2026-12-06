@@ -1,0 +1,50 @@
+[II] Amadeus | Heart: 2
+Caster: Level II: Illusion (Sonic)
+Signature: Looks(Eccentric, Striking) Background(Elite, Outsider) Drive(Ambition, Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence, Esoteric)
+
+The Amadeus treats existence as a stage and every encounter as an opportunity for transcendent performance. Part musical prodigy, part flamboyant showman, part brooding visionary, they channel genius and chaos into art that bends reality itself. Their eccentricity baffles opponents while their charm disarms allies; they crave recognition yet sabotage it with unpredictable behaviour. Every serious moment becomes a spectacle, every problem an invitation to improvise something magnificent - or catastrophically wrong.
+
+Cantrips:
+- Tune Fork: Create a resonant tone that shatters small glass objects or wakes the sleeping.
+- Echo Step: Leave behind an auditory echo of yourself for 10 seconds as you move away.
+- Silent Note: Make one sound completely inaudible to everyone but you.
+- Tempo Shift: Speed up or slow down your own movements for a single action.
+- Harmony Bind: Create a brief magical link between two objects through shared vibration.
+- Crescendo Flash: Produce a burst of light and sound that startles nearby creatures.
+
+1) Virtuoso Performance (Performance +CHA)
+When you play music to inspire, intimidate, or manipulate an audience, roll+CHA.
+ WIN: Pick 2: Audience gains courage for the scene; enemies hesitate before acting against you; you learn a secret someone in the crowd is hiding; your performance becomes the talk of the district by tomorrow.
+ HIT: Pick 1 from above, but a rival performer or jealous patron takes notice and plans to upstage you.
+ MISS: Your performance falls flat. The audience boos or wanders off, and someone mocks your talent loudly enough for everyone to hear.
+
+2) Purple Rainstorm (Magic +CHA)
+When you channel raw emotion into a dramatic performance that bends reality, roll+CHA.
+ WIN: Everyone present is swept up in your emotional wave. Choose: allies act with reckless bravery; enemies are overcome by sudden melancholy and lower their guard; or truth compels everyone to speak honestly for the rest of the scene.
+ HIT: The effect works, but you become emotionally transparent - anyone who knows you can read your true feelings and intentions until the end of the session.
+ MISS: The emotion overwhelms you instead. You take Harm 1 and must retreat from the performance, humiliated by your own vulnerability.
+
+3) Improvised Symphony (Magic +INT)
+When you create spontaneous music to solve a problem or shift circumstances, roll+INT.
+ WIN: Your improvisation magically alters reality to resolve the immediate situation in your favour. The GM describes how the music makes it happen.
+ HIT: The problem is solved, but your music reveals a hidden truth or secret that complicates matters for everyone present.
+ MISS: Your improvisation backfires. The situation worsens in an unexpected way, and you must take Harm 1 from the creative strain.
+
+4) Eccentric Genius (Social +INT)
+When you behave in bafflingly eccentric ways to confuse an opponent, roll+INT.
+ WIN: Your behaviour is so inexplicable that your opponent cannot predict or counter it. They must spend their next action trying to understand you rather than acting against you.
+ HIT: You baffle them, but they interpret your eccentricity as a deliberate insult and become personally determined to ruin you.
+ MISS: Your eccentricity reads as madness. The opponent loses respect for you entirely and treats you as irrelevant or dangerous - not worth negotiating with.
+
+5) Moonlight Sonata Smackdown (Combat +DEX)
+When you engage in a musical duel or public competition of skill, roll+DEX.
+ WIN: You triumph decisively. Your opponent concedes publicly, and you gain their respect plus one useful piece of information or favour from them.
+ HIT: You win, but choose: your victory creates a new bitter rival among the audience; or you must sacrifice something valuable to secure the win (name it now).
+ MISS: You lose the competition. Your reputation suffers, and your opponent gains leverage over you that they will exploit later.
+
+6) Prince's Prerogative (Social +WIS)
+When you have established yourself as a performer in someone's court or venue and invoke your artistic status to demand something unusual, roll+WIS.
+ WIN: They grant your demand because refusing would make them look petty or culturally ignorant. You gain whatever reasonable favour you requested.
+ HIT: They agree, but attach an embarrassing public condition to it that you must accept and fulfil.
+ MISS: They reject your demand with contempt, declaring you a pretender. Your standing in their court is ruined unless you can recover it through some other means.
+

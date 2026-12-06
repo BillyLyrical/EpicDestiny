@@ -1,0 +1,35 @@
+[II] Spaghetti Western Gunslinger | Heart: 3
+Signature: Looks(Unassuming) Background(Outsider) Drive(Survival) Weapon(Martial) Armour(None) Mobility(Ridden) Kit(Survival)
+
+You ride alone into towns where the law has failed and men are afraid to speak. Your name is whispered in saloons and written on wanted posters; you have become something more than a man - a story people tell themselves when they need hope or fear. Every bullet you fire adds weight to your legend, making you more famous but also more isolated. You seek not gold or glory but the quiet dignity of doing what must be done, even if it means riding into hell with nothing but your wits and your gun.
+
+1) Standoff (COMBAT +DEX)
+When you face an armed opponent in a tense standoff, roll+DEX.
+ WIN: They drop their weapon or back off before shots are fired.
+ HIT: You draw first and fire true, but they get a shot off too - take Harm 1.
+ MISS: Your gun jams or your hand shakes; they shoot at you - take Harm 2.
+
+2) Reputation Precedes You (SOCIAL +CHA)
+When you arrive somewhere known to your legend, roll+CHA.
+ WIN: Pick two: enemies hesitate, allies rally, bystanders clear the way, law looks away.
+ HIT: Pick one, but someone you wronged appears or a bounty is doubled.
+ MISS: Your legend works against you - blamed for something else or challenged publicly.
+
+3) Read the Wind (EXPLORATION +WIS)
+You can always sense when something is wrong in a town or situation. Ask the GM one question: Who's really in charge? What are they hiding? Where's the trouble brewing? You learn the truth, but now you're involved.
+
+4) One Against Many (COMBAT +CON)
+When you stand alone against multiple armed foes and refuse to yield, roll+CON.
+ WIN: You hold them off until help arrives or they retreat.
+ HIT: You survive but take Harm 2 and your weapon is destroyed.
+ MISS: They overwhelm you - take Harm 3 and drop your gun.
+
+5) The Code (THEMATIC +WIS)
+When you make a moral choice in front of witnesses, choose one: spare someone who doesn't deserve it or kill someone who does. You gain a Clue about their loyalties, but close off an option forever - they'll never forget what you did.
+
+6) Ride Into Legend (NARRATIVE +CHA)
+When you perform a bold deed meant to be remembered, roll+CHA.
+ WIN: Your legend grows; enemies fear your name in the next town.
+ HIT: It's remembered, but twisted - people expect more from you than you can deliver.
+ MISS: Forgotten entirely or remembered wrong - someone else takes credit.
+

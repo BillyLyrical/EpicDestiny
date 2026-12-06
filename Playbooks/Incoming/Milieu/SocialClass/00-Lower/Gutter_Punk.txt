@@ -1,0 +1,38 @@
+[I] Gutter Punk | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+You are a gutter punk: ragged, theatrical, and convinced of your own streetwise grandeur despite living off scraps and stolen moments. You perform dignity while scavenging trash, spin tall tales to mask empty pockets, and pinch what you need from anyone who looks away too long. Authority amuses you; pity infuriates you. You will survive anything - but not with grace, and never without owing someone or losing something precious along the way.
+
+1) Scavenge Worthiness (Exploration +WIS)
+When you search through refuse, abandoned places, or overlooked corners for something of value, roll+WIS.
+ WIN: You find exactly what you need - food, coin, a tool, or information others missed.
+ HIT: You find something useful, but choose one: it is spoiled or broken; someone else wanted it and now knows your location; you must trade away something of yours to claim it.
+ MISS: You waste time and energy finding nothing, and attract the attention of something that lives in the filth with you.
+
+2) Perform Dignity (Social +CHA)
+When you beg, posture, or present yourself as worthy despite your circumstances, roll+CHA.
+ WIN: They give you what you want - money, food, mercy - and treat you with genuine respect.
+ HIT: They give you what you want, but choose one: they pity you openly; they mock your performance while handing over the goods; they expect a favour in return.
+ MISS: They see through your act entirely and react with contempt or hostility.
+
+3) Pinch It (Stealth +DEX)
+When you steal something small from someone who is not watching closely, roll+DEX.
+ WIN: You take what you want and vanish without a trace.
+ HIT: You get the item, but choose one: someone notices your absence of it; a guard or owner begins searching; you leave behind a clue to your identity.
+ MISS: You are caught in the act with the stolen goods in hand.
+
+4) Spin the Tale (Social +CHA)
+When you tell a lie or half-truth to manipulate someone's understanding, roll+CHA.
+ WIN: They believe you completely and act accordingly.
+ HIT: They believe you, but choose one: they ask for proof before acting; they harbour private doubts that may surface later; they repeat your story to others, distorting it.
+ MISS: They see through your lie instantly and react with anger or betrayal.
+
+5) Rig the Odds (Risk +INT)
+When you cheat at a game, exploit a rule, or find a loophole in someone's system, roll+INT.
+ WIN: You gain the advantage you seek and no one suspects foul play.
+ HIT: You succeed, but choose one: an innocent party suffers for your trick; someone becomes suspicious of future dealings; a rival takes note and prepares to counter you.
+ MISS: Your cheat is exposed publicly and everyone involved knows it was deliberate.
+
+6) Gutter Instinct (Thematic)
+When you are caught, cornered, or facing certain Harm with no obvious escape, invoke your gutter instincts. Choose one: take Harm 1 instead of the full amount, but crawl away in shame before witnesses; escape entirely, but abandon everything you carry and owe a debt to whoever finds you later; survive by betraying someone nearby - name them and they take the blow meant for you.
+

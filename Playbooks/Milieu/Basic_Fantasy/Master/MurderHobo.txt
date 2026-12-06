@@ -1,0 +1,40 @@
+[II] MurderHobo | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Ambition) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A mercenary who treats every conflict as a business opportunity and every ally as temporary. The MurderHobo survives through greed, opportunism, and the willingness to loot bodies while arrows still fly. They build a web of debts owed and owing, charm their way into danger, then stab their way out richer than before. Their legend grows with each betrayal, attracting both fortune and increasingly desperate enemies who will stop at nothing to put them down permanently.
+
+1) Loot Mid-Chaos (Risk +DEX)
+When you grab valuables from a body or scene while danger still swirls around you, roll+DEX.
+ WIN: You pocket two valuable items and no one notices.
+ HIT: You get one item but someone sees you, slows your escape, or marks you for later.
+ MISS: Your hands close on something cursed, stolen from the wrong person, or wired to a trap. Take Harm 1.
+
+2) Underworld Network (Social +CHA)
+You know people who owe you and people you owe. When you need gear, information, or an escape route that money alone cannot buy, choose one:
+- Call in a favour; someone delivers what you need but now expects payment within the week.
+- Pay off an old debt; your local reputation clears and pursuers lose interest, but you part with something valuable.
+
+3) Sweet-Talk and Stab (Social +WIS)
+When you charm someone while planning their betrayal or demise, roll+WIS.
+ WIN: They trust you completely. You set the terms of their undoing and they walk willingly into it.
+ HIT: They are charmed but uneasy. Give them a token of good faith - real or forged - to keep them from digging deeper.
+ MISS: They see through your performance, or pretend not to while setting their own trap for you.
+
+4) Refuse the Mystical (Thematic +STR)
+When magic would save you but you choose grit, steel, and dirty tricks instead, roll+STR.
+ WIN: Your stubbornness pays off. The next magical effect targeting you fizzles against your will.
+ HIT: It works, barely. Take Harm 1 or break your weapon in the effort.
+ MISS: The gods laugh at your defiance. The magic backfires on you directly. Take Harm 2.
+
+5) Exploit the Chaos (Risk +DEX)
+When a battle, raid, or siege erupts and you see an opening for personal gain, roll+DEX. On a WIN, choose one:
+- Claim a war prize from the field and vanish unnoticed.
+- Turn two enemy factions against each other while you slip away.
+On a HIT, you get your prize but are now wanted as a war criminal in at least one more kingdom. On a MISS, you are caught in the crossfire or mistaken for an enemy commander. Take Harm 2.
+
+6) My Legend Precedes Me (Narrative +CHA)
+When you invoke your fearsome reputation to intimidate, manipulate, or open doors that should be shut, roll+CHA.
+ WIN: They fold. Give you what you want, step aside, or flee in genuine terror.
+ HIT: They are terrified but desperate enough to betray you later or summon something worse to stop you.
+ MISS: Your name triggers a prophecy, a massive bounty, or an ancient grudge you never knew existed.
+

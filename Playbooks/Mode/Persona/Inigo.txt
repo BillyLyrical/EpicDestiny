@@ -1,0 +1,41 @@
+[II] The Avenger | Heart: 3
+Signature: Looks(Striking) Background(Outsider) Drive(Revenge) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Combat)
+
+A man or woman who has spent years preparing for a single moment of reckoning. Their skill is real but narrow, honed by obsession rather than versatility. They move through the world with formal courtesy masking deep grief, treating vengeance as both art form and sacred duty. Everything they do serves the vow made long ago; all else is merely waiting.
+
+1) My Name Is Inigo Montoya (Social +CHA)
+When you formally introduce yourself to an adversary or potential ally, stating your name and purpose clearly, roll+CHA.
+ WIN: They understand exactly who you are and what it means; they yield ground, reveal information, or treat you with appropriate respect.
+ HIT: They recognise the weight of your words but test you - demanding proof of skill, knowledge, or resolve before taking you seriously.
+ MISS: Your declaration marks you as a target; word spreads quickly among those connected to your enemy, drawing unwanted attention and hostility toward you and anyone near you.
+
+2) I Have Waited Years for This (Combat +DEX)
+When you face an opponent you have specifically prepared to defeat through study or practice, roll+DEX.
+ WIN: Your years of preparation culminate in a single perfect moment; you defeat them decisively with no chance of retaliation.
+ HIT: You win but the fight drags on longer than your preparation anticipated; take Harm 2 from their final desperate strikes.
+ MISS: Despite everything you've done to prepare, they find an opening you never expected; they land a killing blow on you (Harm 4) before falling themselves or escaping wounded.
+
+3) The Six-Fingered Man (Exploration +WIS)
+When you follow a lead that might connect to your quarry - a name, location, or person of interest - roll+WIS.
+ WIN: You find solid evidence or a direct path forward; gain 2 Clues about their current location, plans, or vulnerabilities.
+ HIT: You discover something useful but at a cost - take Harm 1 from the pursuit, give up something valuable, or alert others to your search.
+ MISS: The lead proves false or deliberately misleading; you waste precious time and resources while your quarry grows more wary of being found.
+
+4) Prepare to Die (Combat +STR)
+When you have an opponent at your mercy and formally declare the end of your duel before delivering the killing stroke, roll+STR.
+ WIN: Your strike is clean, final, and honourable; they die understanding who killed them and why, with no chance for last-second retaliation.
+ HIT: You kill them but in their death throes they manage one final blow that wounds you (Harm 1).
+ MISS: In your formality you hesitate or miss your mark; they escape momentarily or turn the tables with an unexpected counterattack.
+
+5) A Vow Made Long Ago (Thematic +CON)
+When you push through physical exhaustion, injury, or mental weariness to continue pursuing your goal, roll+CON.
+ WIN: Your vow sustains you beyond natural limits; ignore all current Harm for this scene and press on with renewed clarity of purpose.
+ HIT: You continue but the strain shows - take Harm 1 from the effort and move at half speed until you rest.
+ MISS: Your body or mind gives out completely; you must stop and rest, losing valuable time while your quarry continues onward unimpeded.
+
+6) Honour in Death (Social +CHA)
+When you show respect to a defeated foe - burying them properly, speaking their name aloud, or acknowledging their skill - roll+CHA.
+ WIN: Those who witnessed this act grant you information, aid, or safe passage; your reputation for honour grows and opens doors that force alone could not.
+ HIT: They acknowledge your gesture but remain cautious; no immediate benefit accrues but no enmity is created either.
+ MISS: Your gesture is misread as mockery, pity, or weakness; those who saw it become hostile where before they were neutral or friendly.
+

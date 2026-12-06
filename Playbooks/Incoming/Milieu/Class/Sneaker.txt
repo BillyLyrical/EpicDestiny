@@ -1,0 +1,41 @@
+[I] Sneaker | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Survival) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Sneaker moves through the world like a draft under a door - felt but never seen. They prefer the long approach, the patient watch, the strike that arrives after everyone has stopped looking for it. Their art is not merely hiding; it is making themselves irrelevant until the moment they choose to matter. They thrive on information gathered from shadows and the power of appearing where no one expects.
+
+1) Shadowstep (Stealth +DEX)
+When you move silently through shadows or cover, roll+DEX.
+ WIN: You vanish completely. Move freely without detection and gain a Clue about your surroundings.
+ HIT: You remain hidden but choose 1: leave a trace of your presence, limit yourself to one path, or abandon an item to maintain stealth.
+ MISS: You are spotted by someone who should not matter - a rat, a child, a drunk guard. They know you are there.
+
+2) Backstab (Combat +STR)
+When you strike an unsuspecting foe from the shadows, roll+STR.
+ WIN: Deal Harm 3 and choose 1: vanish back into darkness, leave your foe disoriented, or gain a tactical advantage for your next move.
+ HIT: Deal Harm 2 but choose 1: your position is revealed, the attack draws nearby attention, or you must deal with the body immediately.
+ MISS: Your strike fails and you are left exposed to retaliation. Take Harm 1 from their reaction.
+
+3) Eyes of the Night (Exploration +WIS)
+When you rely on keen senses in darkness or to detect hidden threats, roll+WIS.
+ WIN: You see clearly and notice two details: traps, concealed creatures, escape routes, or signs of recent passage. Gain 1 Clue.
+ HIT: You notice something useful but choose 1: the information is incomplete, your senses are overwhelmed by something unsettling, or you draw a hidden threat's attention.
+ MISS: Your senses fail and you walk directly into danger. Take Harm 1 from whatever finds you.
+
+4) Silent Takedown (Risk +CON)
+When you attempt to incapacitate a target without alerting others, roll+CON.
+ WIN: The target is neutralised silently. Gain a Clue about them or their purpose.
+ HIT: The takedown works but choose 1: the target makes brief noise, you leave evidence behind, or you are physically drained and must rest before your next action.
+ MISS: The target raises the alarm. Everyone nearby now knows what is happening.
+
+5) Master of Disguise (Social +CHA)
+When you blend in or impersonate someone to avoid detection, declare one aspect of your identity you are hiding and one purpose for the disguise. You succeed without rolling, but the GM chooses one limitation: your disguise fails under close scrutiny, requires a specific item you must carry, or only works during certain hours. If challenged directly about your identity while disguised, roll+CHA.
+ WIN: Your story holds; they accept who you claim to be.
+ HIT: They believe you but remain suspicious and watch for inconsistencies.
+ MISS: They see through the disguise entirely.
+
+6) Ghost in the Machine (Thematic +INT)
+When you sneak past automated defences, magical wards, or mechanical traps, roll+INT.
+ WIN: You bypass the defences unnoticed and learn how they work. Gain 1 Clue about their design or purpose.
+ HIT: You succeed but choose 1: the defences are only temporarily disabled, you trigger a secondary alarm, or the effort leaves you mentally drained.
+ MISS: The defences activate fully against you. Take Harm 2 from their effects.
+

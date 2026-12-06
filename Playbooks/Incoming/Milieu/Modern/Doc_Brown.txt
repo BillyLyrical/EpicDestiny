@@ -1,0 +1,40 @@
+[II] Chrono-Engineer | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Vehicle) Kit(Technical)
+
+You are a brilliant inventor whose genius is matched only by your recklessness. You see solutions where others see problems, but your solutions always come at an unexpected cost to reality itself. Time bends around your experiments; causality groans under the weight of your ambitions. You inspire awe and terror in equal measure, talking fast and excitedly while building devices from scrap that should not work - until they do, spectacularly and dangerously. Your greatest gift is also your curse: you are always right about what is possible, but never about the consequences.
+
+1) Great Scott! Inspiration (Risk +INT)
+When you have a sudden brilliant idea to solve an impossible problem, roll+INT.
+ WIN: Your solution works perfectly and reveals something new about the situation.
+ HIT: It works but creates a side effect; name one concrete complication it causes.
+ MISS: Your idea backfires spectacularly, creating a worse problem and Harm 1 from the backlash.
+
+2) Flux Capacitor (Magic +WIS)
+When you manipulate time or temporal energy to achieve a goal, roll+WIS.
+ WIN: You succeed with no complications; time bends exactly as intended.
+ HIT: It works but creates a temporal anomaly; someone remembers differently or an object ages or reverts.
+ MISS: You lose control; something major shifts in the timeline and everyone notices immediately.
+
+3) Jury-Rigged Solution (Crafting +DEX)
+When you build a device from scrap materials under time pressure, roll+DEX.
+ WIN: Your invention works flawlessly and does exactly what is needed.
+ HIT: It functions but is unstable; it will fail at one critical moment or has limited uses.
+ MISS: It explodes or malfunctions catastrophically, dealing Harm 2 to nearby characters and destroying the materials.
+
+4) Eccentric Genius (Social +CHA)
+When you explain your plans or inventions to others with passionate conviction, roll+CHA.
+ WIN: They are inspired and contribute resources, effort, or expertise willingly.
+ HIT: They understand but are overwhelmed; they need convincing on one specific practical point.
+ MISS: They misunderstand completely and take a concrete wrong action based on their interpretation.
+
+5) Temporal Paradox (Exploration +WIS)
+When you encounter or deliberately create a paradox in the timeline, roll+WIS.
+ WIN: You stabilise it and gain a Clue about the timeline's true nature.
+ HIT: You contain it but it creates a new complication; someone is displaced or an event duplicates.
+ MISS: The paradox spirals out of control; a major historical fact changes and everyone must adapt.
+
+6) The Future Is Unwritten (Narrative)
+When you make a bold claim about what will happen or declare unproven technology as real, choose one:
+- State a specific prediction; when it comes true or fails to, gain a Clue about the timeline's fragility
+- Declare an invention that does not exist yet; everyone must treat it as real until proven otherwise, at which point you suffer Harm 1 social cost
+

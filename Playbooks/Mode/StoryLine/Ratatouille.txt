@@ -1,0 +1,35 @@
+[I] Ratatouille | Heart: 1
+Signature: Looks(Unassuming) Background(Outsider) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+A rat who dreams of cooking for humans, you must hide your form while revealing your talent. You puppeteer clumsy proxies into the spotlight, taste the truth in every ingredient, and risk exposure at every step to prove that greatness lives where no one expects it. Your ambition is vast; your body is tiny. The world despises what you are but hungers for what you can make.
+
+1) Puppet the Puppeteer (Social +CHA)
+When you secretly direct someone else's actions to achieve a goal, roll+CHA.
+ WIN: They act exactly as you intend, and no one suspects your hand. You gain 1 Clue about their capabilities or secrets.
+ HIT: They succeed but notice your influence; they demand an explanation or favour in return.
+ MISS: They rebel against your direction publicly, exposing the arrangement to onlookers who now distrust both of you.
+
+2) Taste the Truth (Exploration)
+You can identify any ingredient's quality, origin, and potential by tasting it. When assessing food or raw materials, state one true fact about them without rolling. If pressed for a second detail, roll+WIS: on 10+ learn it; on 7-9 learn it but the subject notices your scrutiny; on 6- you misjudge and they correct you with contempt.
+
+3) Cook Under Pressure (Crafting +DEX)
+When you create something under time pressure or while being watched, roll+DEX.
+ WIN: Your creation is flawless and exceeds expectations. The observer is impressed.
+ HIT: It succeeds but bears a telltale flaw that hints at your unusual methods; the observer grows suspicious.
+ MISS: You fumble catastrophically - spill, burn, or ruin key components. Take Harm 1 from heat or cuts as you scramble to recover.
+
+4) Stand Against Giants (Risk +STR)
+When you confront someone much larger or more powerful than yourself, roll+STR.
+ WIN: Your courage stuns them into pause; they yield ground or reconsider their stance toward you.
+ HIT: You hold your position but they press harder, pinning you down physically or socially until help arrives.
+ MISS: They crush your resistance effortlessly. Take Harm 2 and must retreat or submit to avoid worse injury.
+
+5) The Colony's Wisdom (Social +INT)
+When you need knowledge beyond your own experience, call on the collective memory of rats who have lived long in human spaces. Spend 1 Clue or take Harm 1 to learn one true fact about any building, person, or routine within earshot of your colony. On a spent Clue, the information arrives as fragmented whispers you must interpret; on taken Harm, it comes clear but leaves you weakened and alert to predators.
+
+6) Reveal Your Masterpiece (Performance +CHA)
+When you present your creation to judges, critics, or an audience whose opinion matters, roll+CHA.
+ WIN: They are moved beyond words. One declares their admiration aloud, granting you lasting favour or recognition.
+ HIT: They appreciate it but attribute the skill to someone else - perhaps your human proxy claims credit while you watch from hiding.
+ MISS: A critic savages your work publicly, finding fault that others then echo. Your reputation suffers and one observer begins investigating who truly made it.
+

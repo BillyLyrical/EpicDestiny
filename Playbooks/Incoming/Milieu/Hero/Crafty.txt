@@ -1,0 +1,26 @@
+[I] Crafty | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical)
+
+The world is full of discarded things waiting to be repurposed, and you see them all. Where others see trash, you see potential; where they see a locked door, you see three ways around it using items in your pockets. You narrate your own cleverness aloud because genius demands an audience, even if that audience consists only of the problem itself. Your contraptions are ugly but functional, held together by wire, tape, and sheer stubbornness. You believe any obstacle can be dismantled with patience and the right bent paperclip.
+
+1) MacGyver Moment (Crafting +INT)
+When you improvise a tool or device from scraps at hand to solve an immediate problem, roll+INT.
+ WIN: It works perfectly and lasts as long as needed.
+ HIT: It works but choose one: it is unreliable, noisy, or single-use only.
+ MISS: It fails spectacularly, drawing unwanted attention to your position.
+
+2) Slip the Noose (Stealth +DEX)
+When you use improvised tools and quick thinking to escape a physical bind or trap, roll+DEX. On a 10+, you are free, unnoticed, and keep everything on your person. On a 7-9, choose one: leave something behind, make noise that alerts nearby foes, or take Harm 1 from the struggle. On a miss, you are caught but gain a Clue about how the trap was set.
+
+3) Scavenge (Permission)
+You can always find useful materials in any environment without rolling. Once per scene, describe noticing and repurposing something others overlook - a loose bolt, frayed rope, broken glass - that provides a concrete advantage to your current task or problem.
+
+4) Pitch the Contraption (Social +CHA)
+When you sell someone on your invention, scheme, or improvised solution, roll+CHA. On a 10+, they are convinced and provide resources or support. On a 7-9, they agree but demand equity, credit, or control over how it is used. On a miss, they reject it harshly and mock you publicly to anyone listening.
+
+5) See the Wire (Exploration +WIS)
+When you study a complex problem long enough to find its elegant underlying solution, roll+WIS. On a 10+, you discover the simple path forward and gain a Clue about the system's weakness. On a 7-9, you find a solution but it is risky, costly, or requires unconventional thinking others may distrust. On a miss, you overthink it and waste valuable time missing the obvious answer.
+
+6) Finish the Job (Recovery +CON)
+When you push through exhaustion to complete your work before dawn or deadline, choose one: work all night and finish by morning but take Harm 1 from fatigue; skip meals to work faster but must eat soon or suffer Harm 2; ignore existing injuries to keep going, worsening them by 1. Your creation is done regardless of the cost you chose.
+

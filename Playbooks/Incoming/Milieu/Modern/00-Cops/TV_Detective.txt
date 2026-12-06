@@ -1,0 +1,38 @@
+[I] TV Detective | Heart: 2
+Signature: Looks(Unassuming) Background(Military) Drive(Duty) Weapon(Light) Armour(None) Mobility(Vehicle) Kit(Subterfuge)
+
+The rumpled investigator who stumbles into the killer's confidence, asks one more harmless question, and watches the whole edifice of lies collapse. You work by procedure but trust your gut; you carry a badge and a gun but prefer to let words do the killing. Your cases end not with a bang but with a quiet revelation that changes everything.
+
+1) Just One More Thing (Social +INT)
+When you press a suspect or witness with a seemingly innocuous final question, roll+INT.
+ WIN: They slip up, revealing a critical clue or contradiction. You gain 2 Clues.
+ HIT: They reveal something useful but become suspicious and hostile. You gain 1 Clue.
+ MISS: Your question tips them off; they cover their tracks and turn the interrogation against you.
+
+2) By the Book (Exploration +WIS)
+When you rely on procedure, evidence, or protocol to corner a suspect or solve a case, roll+WIS.
+ WIN: Your methodical approach pays off. You uncover key evidence that forces a confession or conviction. Gain 3 Clues.
+ HIT: You get what you need but it takes time and leaves you vulnerable to interference. Gain 2 Clues.
+ MISS: The rules backfire - evidence is tainted, the suspect walks, or your superior reprimands you publicly.
+
+3) Badge and Gun (Social +CHA)
+When you flash your badge or weapon to intimidate or gain compliance, roll+CHA.
+ WIN: They back down completely, giving you what you want without a fight.
+ HIT: They comply but resent it - they will look for a way to undermine you later.
+ MISS: Your authority is challenged and the situation escalates into violence. You take Harm 1.
+
+4) Gut Instinct (Risk +WIS)
+When you trust your intuition to make a leap of logic or spot something others miss, roll+WIS.
+ WIN: Your hunch is right. You uncover a hidden clue or connection that advances the case significantly. Gain 3 Clues.
+ HIT: Your instinct leads somewhere useful but puts you in danger or complicates things. Gain 1 Clue.
+ MISS: Your gut leads you astray, wasting time and resources on a dead end while the real culprit slips away.
+
+5) The Reveal (Narrative)
+When you have gathered at least 3 Clues pointing to the same culprit, you can bring everyone together for the dramatic exposure. State your accusation clearly. If correct, the case is solved - the culprit is arrested or forced to confess before witnesses. If wrong, they escape and you have exposed yourself as incompetent; lose all Clues on this case.
+
+6) Chase Scene (Combat +DEX)
+When you pursue a suspect or flee danger in a high-stakes chase, roll+DEX.
+ WIN: You gain the upper hand, closing the gap or escaping cleanly. The pursuit ends in your favour.
+ HIT: You keep up but it is close - take Harm 1 or lose something important in the process.
+ MISS: The chase goes badly wrong. You crash or are overtaken and take Harm 2.
+

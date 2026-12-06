@@ -1,0 +1,41 @@
+[II] Fascist Fantacist | Heart: 2
+Signature: Looks(Eccentric) Background(Military) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Influence)
+
+The Fascist Fantacist is a grandiose ideologue who believes themselves to be a world-historical figure while stumbling through reality in slippers and a shiny leather jacket. They spout bombastic rhetoric about order, destiny, and cultural supremacy, yet their schemes are crude, self-destructive, and often comically inept. What makes them dangerous is not their competence but their sheer delusional confidence - they genuinely believe their own propaganda and will drag everyone around them into their paranoid fantasies. Their rise is built on blunders that somehow work out, and their fall will be equally spectacular when reality finally catches up with their grandiose ambitions.
+
+1) Grandiose Proclamation (Social +CHA)
+When you deliver a bombastic speech or manifesto to rally support or intimidate opponents, roll+CHA.
+ WIN: Your words inspire fervent loyalty and fear. You gain a Clue about your audience's deepest fears or desires.
+ HIT: Your speech resonates but reveals a contradiction in your ideology that sharp-eyed listeners notice.
+ MISS: Your rhetoric is so absurd that even your supporters question your sanity, and one openly challenges you.
+
+2) Blundering Enforcement (Combat +STR)
+When you attempt to enforce your will through sheer force or intimidation rather than subtlety, roll+STR.
+ WIN: Your brute force works; enemies are cowed into submission without lasting resentment.
+ HIT: You succeed but your heavy-handed approach injures an innocent bystander (Harm 1), creating a new enemy.
+ MISS: Your blundering backfires spectacularly - you take Harm 2 and look foolish before everyone watching.
+
+3) Conspiracy Narrative (Social +INT)
+When you blame your failures on shadowy enemies or elaborate conspiracies to maintain credibility, roll+INT.
+ WIN: Your followers buy into your narrative completely; their loyalty is reinforced and they report one genuine threat.
+ HIT: Your theory holds but raises uncomfortable questions that make some followers paranoid about each other.
+ MISS: Your conspiracy theories are exposed as nonsense by someone who knows better, shattering your credibility with them.
+
+4) Cult of Personality (Thematic)
+You maintain an aura of grandeur that demands recognition. When you enter a new social situation, choose one:
+- Command immediate attention from all present, but they remember your eccentricities.
+- Inspire one person to become a devoted follower who will defend your reputation at any cost.
+- Intimidate one rival into backing down, but they'll seek revenge when you're not watching.
+
+5) Self-Sabotaging Scheme (Risk +WIS)
+When you pursue a grandiose but poorly thought-out plan to achieve your goals, roll+WIS.
+ WIN: Your plan somehow works despite its flaws; you achieve your goal and gain a Clue about an unexpected opportunity.
+ HIT: Your plan partially succeeds but creates new problems that expose your incompetence to those watching.
+ MISS: Your scheme collapses spectacularly, leaving you worse off than before and taking Harm 1 from the fallout.
+
+6) Paranoid Purge (Narrative +INT)
+When you accuse and eliminate perceived traitors or enemies within your ranks, roll+INT.
+ WIN: Your purge strengthens your control; you identify a genuine threat and remove it without collateral damage.
+ HIT: You eliminate some threats but also create new enemies by punishing the innocent among them.
+ MISS: Your paranoia spirals out of control; your followers turn against you and one reveals a secret about you.
+

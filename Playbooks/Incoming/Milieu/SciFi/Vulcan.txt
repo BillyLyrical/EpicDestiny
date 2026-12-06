@@ -1,0 +1,43 @@
+[II] Vulcan | Heart: 2
+Signature: Looks(Exotic) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+A Vulcan is a creature of logic who performs calmness as much as feels it. They suppress emotion to appear rational, analyse every situation for its essential truth, and believe that reason alone can solve any problem - until the moment their carefully constructed detachment cracks under pressure. Their telepathic gifts let them read minds but not hearts; they understand what people think while remaining baffled by why they feel.
+
+Cantrips: Calculate exact odds or distances instantly; probe surface thoughts of one nearby person for a moment; react with enhanced reflexes to a single threat; project calming presence that eases tension in a room; recall any recent event with perfect accuracy; execute one precise physical task flawlessly.
+
+1) Mind Meld (Magic +WIS)
+When you join hands with another and attempt to merge minds, roll+WIS.
+ WIN: You share thoughts perfectly. Gain a Clue about their deepest secret or true intention.
+ HIT: The meld works but you also absorb one of their irrational fears or desires. Describe it.
+ MISS: Their mind rejects yours violently. They take Harm 1 from psychic backlash and now distrust you completely.
+
+2) Logical Argument (Social +INT)
+When you reduce a complex situation to its logical essentials before others, roll+INT.
+ WIN: Choose 2: They must agree with your conclusion; they reveal a hidden assumption; you expose a contradiction in their plan; gain a Clue about the true cause of the problem.
+ HIT: Your logic is sound but socially devastating. Choose 1: They are right but humiliated; they attack your character instead of your argument; an ally feels betrayed by your cold analysis.
+ MISS: You miss the emotional truth entirely. Someone acts on feeling, not reason, and your plan fails because of it.
+
+3) Vulcan Nerve Pinch (Combat +DEX)
+When you precisely touch a pressure point to incapacitate someone, roll+DEX.
+ WIN: They collapse unconscious for up to one minute. No Harm is dealt.
+ HIT: They are stunned but not out. They can act once more before falling.
+ MISS: You miss the nerve cluster. They take no effect and are now wary of your approach.
+
+4) Emotional Suppression (Thematic +CON)
+When you feel emotion rising but must maintain composure, roll+CON.
+ WIN: You suppress it completely for the scene. No outward sign betrays you.
+ HIT: You hide it from others but feel it acutely yourself. It colours your judgement subtly.
+ MISS: The emotion erupts visibly - a tremor in your hand, a crack in your voice, tears. Everyone notices. At scene's end, the suppressed feeling returns doubled; describe how it manifests.
+
+5) Telepathic Suggestion (Magic +CHA)
+When you subtly implant an idea in someone's mind while maintaining eye contact, roll+CHA.
+ WIN: They adopt your suggestion as their own thought and act on it naturally.
+ HIT: They accept the suggestion but become suspicious of their own motives. They may investigate why they are doing this.
+ MISS: Your suggestion backfires - they adopt the opposite idea or become hostile to any further mental influence from you.
+
+6) Vulcan Resolve (Risk +STR)
+When you are wounded at Harm 3 or higher and must push through to complete one crucial task, roll+STR.
+ WIN: You function as if unharmed for that single task. When it ends, your wounds flare but you remain standing.
+ HIT: You complete the task but collapse immediately after from exhaustion and pain. Add Harm 1 from strain.
+ MISS: Your body gives out mid-task. All your wounds overwhelm you at once; add Harm 2 and fall where you stand.
+

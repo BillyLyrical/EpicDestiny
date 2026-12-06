@@ -1,0 +1,43 @@
+[II] Fighter | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+The Fighter is a warrior who has turned combat into both art and science. They seek glory not just in victory but in the manner of their fighting - every strike deliberate, every duel a statement. Bound by personal codes of honour yet pragmatic enough to adapt, they balance tactical precision with theatrical flair. Their signature weapon is an extension of themselves, honed through countless battles and worthy kills. In them, the ancient traditions of martial prowess meet the hunger for recognition; they fight not merely to survive but to be remembered.
+
+1) Master's Edge (COMBAT +STR)
+When you strike with your signature weapon in earnest, roll+STR.
+ WIN: Deal Harm 2 and choose one: disarm them, knock them prone, or leave them reeling.
+ HIT: Deal Harm 1 but choose one: your weapon takes damage, you overextend leaving yourself open, or they recover quickly.
+ MISS: You miss; the GM tells you what you hit instead and its consequence.
+
+2) Read the Field (EXPLORATION +INT)
+When you assess a battlefield or dangerous situation before acting, roll+INT.
+ WIN: Gain two Clues about the situation from the list below.
+ HIT: Gain one Clue from the list below.
+ MISS: You gain one Clue but it's misleading; the GM tells you what you think you've learned.
+Clues: enemy weakness, enemy strength, best approach, biggest threat, likely outcome if uninterfered with.
+
+3) Call to Arms (SOCIAL +CHA)
+When you challenge someone to a fair fight or single them out in combat, roll+CHA.
+ WIN: They accept and fight you one-on-one; no one else interferes until the duel ends.
+ HIT: They accept but choose one: they have backup waiting, they'll cheat, or they demand a prize.
+ MISS: They refuse or mock you; the GM tells you how this affects your standing with others present.
+
+4) Warrior's Code (THEMATIC)
+When you act according to your code of honour in a moment of pressure, declare what principle guides you and gain one benefit:
+- An ally sharing your code acts boldly next.
+- You learn something true about an opponent's character as you face them.
+- Someone watching is moved to respect or admire you; they'll remember this.
+But if you later break that principle, the GM may remind you of it at a critical moment.
+
+5) Battle Cry (NARRATIVE +WIS)
+When you charge into battle with a show of force - shout, roar, or dramatic entrance - roll+WIS.
+ WIN: Choose two: allies gain confidence and act boldly; enemies hesitate in fear; you become the obvious target; you inspire someone to join the fight.
+ HIT: Choose one from above but also take Harm 1 from overexertion or exposure.
+ MISS: Your cry falls flat or backfires; the GM tells you how this affects morale on both sides.
+
+6) Gladiator's Flourish (PERFORMANCE +DEX)
+When you fight for the entertainment of others, roll+DEX.
+ WIN: You win the fight and gain the crowd's favour; they'll remember your performance.
+ HIT: You win but choose one: take Harm 1, lose something valuable, or make an enemy in the crowd.
+ MISS: You lose the fight and the crowd's favour; the GM tells you how this affects your reputation.
+

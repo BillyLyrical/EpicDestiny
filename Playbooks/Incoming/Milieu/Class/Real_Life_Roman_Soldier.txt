@@ -1,0 +1,41 @@
+[Tier II] Legionary | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Martial) Armour(Heavy) Mobility(Foot) Kit(Combat)
+
+The Roman legionary lives by discipline, duty, and the weight of iron on their shoulders. They stand watch through endless nights, follow orders that make no sense, throw heavy spears at screaming enemies, and lock shields with brothers-in-arms when the missiles fly. Between battles they mend gear, dig trenches, and pray to gods who rarely answer clearly. This is not the life of heroes in marble statues; it is sweat, blood, sand in your food, and the constant grind of keeping order on the edge of the known world. But within this mundane existence lies something extraordinary: the power to hold back chaos itself, one disciplined step at a time.
+
+1) Vigilia (Risk +CON)
+When you stand watch through the long night, roll+CON.
+ WIN: You see everything - threats, omens, and truths hidden in darkness. Gain a Clue about what lurks or what will come.
+ HIT: You stay awake but the darkness plays tricks. You spot something real but also something false; tell the GM which is which after you react.
+ MISS: Sleep takes you at the worst moment. When you wake, something has happened - Harm 1 to you or a comrade, or an enemy is closer than it should be.
+
+2) Imperium (Social +CHA)
+When you carry out orders with perfect Roman discipline, roll+CHA.
+ WIN: Your obedience is flawless and inspiring. Those who watch take notice; gain leverage over one superior or inspire three comrades to act decisively.
+ HIT: You follow the letter of the order but not its spirit. The task is done, but someone important notices the gap between what was said and what you did - they will remember this.
+ MISS: In your zeal to obey, you misunderstand completely. Do as ordered, but it creates an absurd new problem for your unit that everyone will discuss for weeks.
+
+3) Pilum Throw (Combat +STR)
+When you hurl your weighted pilum at an enemy in the heat of battle, roll+STR.
+ WIN: The pilum strikes true and bends on impact, pinning its target. Deal Harm 2 and that enemy cannot effectively use their shield until they break free.
+ HIT: You hit but the pilum does not penetrate fully. Deal Harm 1; your weapon is lodged in them or their gear - pull it back at the cost of exposure (Harm 1 from them) or leave it and fight unarmed.
+ MISS: The throw goes wide or strikes something else entirely. Your pilum is gone, and whatever it hit reacts badly to being struck by Roman weaponry.
+
+4) Testudo (Combat +DEX)
+When you lock shields with your comrades to form the testudo against a hail of missiles, roll+DEX.
+ WIN: The formation holds perfectly. No one inside takes Harm from projectiles for this volley; you advance as one entity.
+ HIT: The shield wall forms but gaps appear under pressure. Those at the edges take Harm 1 from stray missiles, but the core is safe and you still advance.
+ MISS: Panic or miscoordination breaks the formation. Everyone in the testudo takes Harm 1, and you are exposed until you regroup (one more volley before you reform).
+
+5) Mars Ultor (Thematic +WIS)
+When you pray to Mars for vengeance or guidance before a hard choice, roll+WIS.
+ WIN: The god answers through signs in the world around you. Gain a Clue about what will bring victory and what will bring ruin; this insight is clear and actionable.
+ HIT: You receive an omen but it is ambiguous - a bird flies left, a coin lands on its edge, your comrade sneezes at just the wrong moment. The GM tells you three possible interpretations; one is true.
+ MISS: Mars hears you but his answer comes too late or in a form you cannot bear. You gain no guidance, and something small goes wrong - Harm 1 to yourself or a minor setback that reminds you of your mortality.
+
+6) Diligentia (Exploration +INT)
+When you attend to the tedious duties that keep the army functioning - mending gear, digging trenches, preparing rations - roll+INT.
+ WIN: Your diligence reveals something valuable hidden in plain sight. Gain a Clue about equipment flaws, supply issues, or enemy preparations that others overlook.
+ HIT: You complete the task competently but discover a problem that will need attention later. Note it down; it may become important when you least expect it - perhaps tomorrow, perhaps next year.
+ MISS: In your focus on the task, you miss something obvious or create a new problem. The gear breaks further, the trench collapses partially (Harm 1 to anyone nearby), or the rations are spoiled.
+

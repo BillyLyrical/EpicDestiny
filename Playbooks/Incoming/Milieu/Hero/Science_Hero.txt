@@ -1,0 +1,38 @@
+[II] Science Hero | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+The Science Hero is a brilliant, resourceful inventor-adventurer who solves problems through creative application of knowledge and improvised gadgets. Part mad scientist, part action hero, they approach every crisis as an experiment waiting to be conducted - with themselves often as the test subject. Their grand scientific visions frequently collide with messy reality, producing spectacular results alongside equally spectacular failures.
+
+1) MacGyver Moment (Crafting +INT)
+When you improvise a device or tool from scrap materials around you, roll+INT.
+ WIN: Your invention works perfectly and does exactly what you need. You gain a Clue about how to improve it further.
+ HIT: It functions but choose one: unstable and will fail after one use; requires a dangerous component that could hurt you (Harm 1); has an unintended side effect the GM describes.
+ MISS: Your invention backfires, dealing Harm 2 to you or someone nearby, and the materials are ruined.
+
+2) Blinded Them with Science (Social +CHA)
+When you use scientific jargon or complex reasoning to confuse or outwit an opponent, roll+CHA.
+ WIN: They're completely baffled. You gain a Clue about their plans or weaknesses while they hesitate.
+ HIT: They're confused but choose one: someone else nearby understands and becomes suspicious; your explanation accidentally reveals a secret; they misinterpret you and take dangerous action.
+ MISS: They see through your bluff entirely, gaining the upper hand in the situation.
+
+3) Two-Fisted Experimentation (Combat +DEX)
+When you combine physical force with scientific ingenuity in combat, roll+DEX.
+ WIN: Your scientific attack is devastating. Deal Harm 3 and gain a Clue about exploiting their weakness further.
+ HIT: You deal Harm 2 but choose one: your gadget breaks; you suffer Harm 1 from recoil or side effect; collateral damage creates a new problem nearby.
+ MISS: Your experiment fails catastrophically, dealing Harm 2 to yourself and leaving you vulnerable.
+
+4) Eureka! (Thematic +WIS)
+When you have a sudden flash of insight about a problem or situation, roll+WIS.
+ WIN: Your breakthrough solves the immediate problem completely. You gain two Clues about deeper implications.
+ HIT: Your insight works but choose one: it requires a rare component you lack; it reveals a hidden complication; implementing it demands a difficult sacrifice from someone nearby.
+ MISS: Your insight leads you astray, worsening the situation and costing everyone time or resources.
+
+5) Surely You're Joking (Performance)
+When you use wit or humor in a tense situation, you may turn awkward silence into an opening for conversation or negotiation. However, if the moment calls for gravity rather than levity, your attempt will backfire and irritate everyone present.
+
+6) Experimental Officer First Class (Narrative +INT)
+When you take charge of a chaotic or dangerous situation with scientific precision, roll+INT.
+ WIN: You bring order to the chaos. Everyone follows your lead effectively and you gain a Clue about optimising the outcome further.
+ HIT: Your leadership works but choose one: someone challenges your authority; your plan creates a new minor problem; maintaining control requires constant attention from you personally.
+ MISS: Your attempt to impose order fails, causing the situation to spiral worse than before.
+

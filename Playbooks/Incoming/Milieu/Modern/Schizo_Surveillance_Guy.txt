@@ -1,0 +1,41 @@
+[II] Schizo Surveillance Guy | Heart: 2
+Signature: Looks(Unassuming) Background(Trade) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical)
+
+You live in a cluttered apartment filled with surveillance equipment you have built and bought over decades. You are good at your job - too good, maybe. The last contract started like any other: bug an office building, record conversations, deliver the tape. But this time there is something different. Layers. People talking about people you do not know, doing things in places that do not exist on any map. And now they know you are listening. You replay the tapes constantly, searching for meaning in static and coughs and the tick of clocks. Your ex-wife says you have always been this way - obsessed with hearing what is not there. Maybe she is right. But this time... this time it is real.
+
+1) The Perfect Bug (Stealth +INT)
+When you plant a surveillance device or intercept a conversation, roll+INT.
+ WIN: You gather critical information without being detected. Gain a Clue about your target's plans.
+ HIT: You succeed but leave a trace - a loose wire, unfamiliar smell, momentary static. Your target may notice something is wrong later.
+ MISS: Your bug is discovered immediately. The target knows they are being watched and by whom. They take action against you right now.
+
+2) Paranoia Sets In (Exploration +WIS)
+When you suspect you are being watched or followed, roll+WIS.
+ WIN: You uncover concrete evidence of surveillance - a marked car, bug in your apartment, someone taking photos. Name what it is and who is behind it. Gain a Clue.
+ HIT: You find something suspicious but ambiguous - a man in a grey suit, unfamiliar phone number, door left ajar. It could be real or your imagination. The GM tells you which.
+ MISS: Your paranoia spirals. You accuse someone innocent of involvement, alienating a potential ally. They leave and may report back to whoever is actually watching you.
+
+3) The Tape Does Not Lie (Risk +INT)
+When you replay a recording or analyze data for hidden clues, roll+INT.
+ WIN: You uncover a critical detail everyone else missed - background voice, coded phrase, discrepancy in timing. This changes your understanding fundamentally. Gain two Clues.
+ HIT: You find something important but it raises more questions than answers. A name you do not recognize, location you cannot place, reference to someone dead. Gain one Clue and ask the GM one question about it.
+ MISS: You become obsessed with a meaningless detail - a cough, clock ticking, word repeated innocently. You waste time on this red herring while the real conspiracy moves forward.
+
+4) Breaking Point (Social +CHA)
+When you confront someone you believe is involved in the conspiracy, roll+CHA.
+ WIN: They reveal something crucial - willingly or under pressure. They break, confess, or slip up and say too much. Gain a Clue about their role.
+ HIT: They deny everything but their reaction confirms your suspicions - they flinch, look away, reach for their phone. You know you are right but have no proof. The GM tells you what they are hiding.
+ MISS: Your confrontation backfires spectacularly. They turn the tables on you, making you look like the lunatic. Someone else witnesses this and now doubts your sanity.
+
+5) The Walls Are Watching (Crafting +DEX)
+When you take extreme measures to secure your location or evade surveillance, roll+DEX.
+ WIN: You create a genuine safe zone - deadbolted doors, white noise generators, Faraday cage wiring. For the next scene, no one can bug or monitor you without rolling against you.
+ HIT: You block some surveillance but not all. You are safer than before but still exposed to at least one angle of observation. The GM tells you which way they are still watching from.
+ MISS: Your efforts only draw more attention. The elaborate security measures themselves become suspicious - why is this guy building a bunker in his apartment? Now everyone is looking at you, not just your target.
+
+6) Unraveling the Truth (Narrative +WIS)
+When you piece together the conspiracy and realise its full scope, roll+WIS.
+ WIN: You understand everything - who is involved, what they want, how far it goes. You can name the mastermind and their plan. Gain three Clues and describe the truth to the table.
+ HIT: You uncover the truth but it is too late to stop the immediate consequences. The deal is done, the person is dead, the money has moved. You know what happened but cannot change it. Gain two Clues about what comes next.
+ MISS: The truth shatters your perception of reality. Someone you trusted completely is involved - or worse, you yourself are part of the conspiracy without knowing it. Describe how this changes everything for you personally.
+

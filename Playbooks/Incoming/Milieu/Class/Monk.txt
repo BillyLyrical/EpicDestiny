@@ -1,0 +1,40 @@
+[II] Monk | Heart: 2
+Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+You follow a strict path of discipline to focus your inner strength. Your body is your temple and weapon; your vows are both shield and shackle. You seek worthy opponents not for glory but to test the limits of your training, yet you spare more than you slay - a habit that saves some lives and costs others.
+
+1) Martial Arts (COMBAT +DEX)
+When you attack an enemy with unarmed strikes or a monk weapon:
+ WIN: Deal Harm 2 and choose one: strike another enemy within reach, avoid their counterattack, or stun them until your next turn.
+ HIT: Deal Harm 2 but the enemy makes an attack against you.
+ MISS: You miss and the enemy attacks you twice.
+
+2) Hold to Your Vows (THEMATIC)
+When you hold to a vow despite cost or personal inconvenience, gain 1 Chi (max 3). When pressure forces you to violate your path's restriction, lose 1 Chi and take Harm 1. You cannot use Chi while wearing armour or carrying a shield.
+
+3) Flurry of Blows (COMBAT)
+When you spend 1 Chi after making an unarmed attack:
+ WIN: Your strikes flow like water - deal Harm 2 to every enemy within reach.
+ HIT: Choose one: your attack gains the forceful tag, or you strike two enemies for Harm 1 each.
+ MISS: You overextend; enemies within reach may attack you before you act again.
+
+4) Secret Techniques (MAGIC +WIS)
+When you use ki to disable an enemy with a secret technique, choose one effect and roll+WIS:
+ WIN: The effect takes hold as described.
+ HIT: The effect holds but spend 1 Chi or the enemy counters against you.
+ MISS: Your ki falters; take Harm 1 and the enemy gains advantage on their next attack.
+Effects: knock prone, push back, stun briefly, cripple a limb temporarily, pin in place, ignite with chi flame (spend 1 extra Chi).
+
+5) Way of Peace (SOCIAL +CHA)
+When you refuse to retaliate with violence and instead parley, defend, or aid another:
+ WIN: Your restraint disarms the situation; gain a Clue about their true intentions.
+ HIT: They lower their guard but remain wary; you may ask one question they must answer truthfully.
+ MISS: They see your mercy as weakness and press their advantage.
+When reducing an enemy to 1 HP instead of killing them, roll+CHA on your next parley with them.
+
+6) Insightful Words (THEMATIC +INT)
+When you give honest wisdom or advice to a receptive person:
+ WIN: They follow your counsel in whatever way benefits them most.
+ HIT: They heed your words only if you back them up and help them act on it.
+ MISS: Your insight strikes them as presumptuous; they turn away resentful.
+

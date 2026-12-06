@@ -1,0 +1,44 @@
+[III] City God | Heart: 3
+Caster: Level III: Divine (Domain)
+Signature: Looks(Imposing) Background(Clerical) Drive(Duty) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+A proud, possessive deity whose domain is a living city that resists being owned. You assert authority over districts, listen to the whispers of cobblestones and alleyways, bless mortals who serve you and curse those who betray your trust. Your power grows as you absorb more of the city's essence, but each gain costs something irreplaceable - and if you are not careful, you will lose yourself in its endless sprawl. You are both ruler and prisoner of your domain, forever balancing dominion against dissolution.
+
+Cantrips:
+- Lantern's Guidance: Streetlights brighten or dim at your whim.
+- Echo of the Bazaar: Overhear a conversation from elsewhere in the city.
+- Gutter's Gift: A rat, pigeon, or stray cat brings you a small item.
+- Facade's Veil: A building's appearance shifts to mislead viewers for a moment.
+- Chimney's Sigh: Summon a gust of wind carrying the city's scents.
+- Clocktower's Chime: Make time seem to slow or speed up for a heartbeat.
+
+1) These Streets Are Mine (Risk +WIS)
+When you assert divine dominion over a district of your city, roll+WIS.
+ WIN: The district bends to your will. Choose two: gain a temporary ally among its spirits; learn a secret about the area; shift it subtly to match your aesthetic.
+ HIT: Choose one of the above.
+ MISS: Something in the district resents your claim and acts against you - a trap springs, an enemy is alerted, or a landmark decays visibly.
+
+2) The City Whispers (Exploration)
+When you listen to the murmurs of your domain, the GM tells you one useful or ominous fact about the place - who passed through recently, what violence unfolded nearby, where power gathers. If you focus on a specific question before listening, gain a Clue relevant to that question.
+
+3) Blessing of Cobblestone and Ivy (Social)
+When you grant a mortal a boon tied to your city, choose one: they move like shadow in alleys; their strikes carry civic authority; or their words echo with divine resonance. When they betray your trust, the blessing becomes a curse - tell them how it manifests against them.
+
+4) Heart of the Metropolis (Recovery +CON)
+When you draw strength from your city's vitality, roll+CON.
+ WIN: Erase one debility or recover Harm 2. You glimpse a fleeting vision of the city's near future - describe what you see.
+ HIT: Erase one debility or recover Harm 1. The city takes something in return - lose a memory, watch a landmark decay, or owe a favour to an unseen force.
+ MISS: Recover nothing. Suffer Harm 1 and a landmark of your choosing within your domain crumbles into ruin - describe what falls.
+
+5) Pavement's Judgment (Social +CHA)
+When you pass sentence on one who has wronged your domain, name their crime and demand penance, roll+CHA.
+ WIN: They suffer your chosen consequence - the streets reject them, their voice fades in crowds, or their reflection shows their sins.
+ HIT: Your sentence takes effect but they gain a way to strike back at you later - describe how.
+ MISS: Your judgement is overturned by some higher authority within the city. The wrongdoer escapes and gains leverage over you.
+
+6) Civic Apotheosis (Magic +INT)
+When you absorb a piece of your city's essence to grow in power, roll+INT.
+ WIN: You gain a new divine ability tied to the city's nature - control over its rivers, the voice of its crowds, or command of its shadows. The city loses something but endures.
+ HIT: You gain the ability but a district of your city is abandoned by its inhabitants, who flee in terror - describe which district and why they fled.
+ MISS: You lose yourself in the city's sprawl. Take Harm 1 and until you perform a bold act that reasserts your individual identity, every time you use another move the GM adds one complication to your result.
+

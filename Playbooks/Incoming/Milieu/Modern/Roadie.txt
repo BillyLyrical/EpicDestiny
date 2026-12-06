@@ -1,0 +1,41 @@
+[I] Roadie | Heart: 2
+Signature: Looks(Unassuming) Background(Trade) Drive(Duty) Weapon(Improvised) Armour(None) Mobility(Vehicle) Kit(Technical)
+
+The roadie keeps the show on the road - hauling gear, driving through traffic, fixing broken equipment with duct tape and prayer. Invisible to the audience but essential to everyone backstage, they know every loading dock, service entrance, and backstage corridor in the city. Their loyalty is absolute but unromantic; they'll take a bullet for their crew without expecting thanks. The tragic irony: the person who makes everything possible gets no credit until something breaks, and then they're blamed.
+
+1) Load-In (Risk +STR)
+When you haul heavy gear, set up equipment under time pressure, or use brute force to get something physically done against resistance, roll+STR.
+ WIN: You do it quickly and efficiently. The setup is solid and secure, and you notice a detail about the weight or balance that gives you a Clue.
+ HIT: You manage it but choose one: you are winded and bruised (Harm 1), something in the load shifts or breaks slightly, or your effort draws the attention of someone who disapproves.
+ MISS: The weight wins. Gear crashes down causing Harm 2 to you or nearby objects, or the setup collapses at a critical moment.
+
+2) Sound Check (Performance +INT)
+When you adjust sound, lighting, atmosphere, or any technical aspect that affects how people experience an event, roll+INT.
+ WIN: You create the perfect mood. Everyone present feels its effect - tension eases, energy rises, or focus sharpens. You gain a Clue about the crowd's true feelings.
+ HIT: It works adequately but choose one: you have used up scarce power or supplies, your adjustments annoy someone who cares about authenticity, or you create an unintended distraction that reveals something hidden.
+ MISS: Technical disaster. The sound screeches, lights strobe wildly, or atmosphere sours completely. Someone important loses faith in the whole operation.
+
+3) Backstage Pass (Stealth +DEX)
+When you move through restricted areas unnoticed, eavesdrop on private conversations, or position yourself where you should not be seen, roll+DEX.
+ WIN: You are a ghost. In and out without trace, and you overhear or observe something valuable - gain a Clue about plans, secrets, or vulnerabilities.
+ HIT: You get what you need but choose one: you leave behind an item that could identify you, someone suspicious notices your presence later, or you miss a crucial detail while focused on escaping detection.
+ MISS: Caught red-handed. You must deal with whoever found you - they may inflict Harm 1, demand something from you, or expose what you were doing to others.
+
+4) Road Rage (Risk +DEX)
+When you drive recklessly through traffic, pursue or escape in a vehicle, or push transportation beyond its safe limits under pressure, roll+DEX.
+ WIN: You reach your destination exactly when needed. Choose two: avoid all harm, leave pursuers behind, arrive before expected, or terrify someone waiting.
+ HIT: You get there but choose one: the vehicle takes significant damage and will break down soon, passengers suffer Harm 1 from the ride, or you attract unwanted attention from authorities.
+ MISS: Crash and burn. Everyone in the vehicle suffers Harm 2, and the transport is destroyed or disabled.
+
+5) Fixer Upper (Crafting +INT)
+When you repair broken equipment, jury-rig a solution from scraps, or modify something to do what it was not designed for, roll+INT.
+ WIN: You make it work - better than before, even. The fix is solid and you understand the object deeply now; gain a Clue about its capabilities or history.
+ HIT: It is functional but choose one: it will fail again under stress (the GM notes when), it looks worse or more conspicuous than before, or you had to sacrifice another useful item to make this work.
+ MISS: You make it worse. The object fails catastrophically - if electrical or mechanical, it may cause Harm 1 to anyone nearby through sparks, explosion, or collapse.
+
+6) Loyal to the End (Thematic +CON)
+When you stand between someone you care about and danger, absorb a blow meant for them, or keep going when everyone else has fallen, roll+CON.
+ WIN: You protect them completely. They are safe while you take whatever comes - but you emerge unscathed through sheer stubbornness. They owe you a favour they cannot forget.
+ HIT: You shield them but choose one: you suffer Harm 2 yourself, you lose something valuable in the process, or they see your vulnerability and it changes how they treat you.
+ MISS: You fail to protect them. They suffer the full consequences of the danger, and you are left with the knowledge that your loyalty was not enough - a burden that weighs on you (the GM notes this).
+

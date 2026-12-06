@@ -1,0 +1,41 @@
+[III] Pontius | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Influence)
+
+The Prefect who administers, judges, and maintains order through law, force, and cultural superiority. You balance higher authority against local reality, caring more about procedure than truth, discipline than mercy. Your power lies in the weight of institution behind you - but institutions are brittle things that crack under their own weight when pushed too far.
+
+1) Issue Orders (Social +CHA)
+When you command, discipline, or sarcastically correct a subordinate, roll+CHA.
+ WIN: They do exactly what you say, promptly and without complaint.
+ HIT: They comply but choose one: they resent you openly, they delay subtly, or they report back to someone higher up.
+ MISS: They defy you in front of others; your authority is publicly questioned.
+
+2) Invoke the Law (Narrative +WIS)
+When you enforce or cite Roman law to resolve a dispute or seize advantage, roll+WIS.
+ WIN: The law bends to your interpretation; you gain clear legal advantage and everyone accepts it.
+ HIT: You win legally but choose one: the ruling is harsh on innocents, it creates a precedent that could bite later, or it angers a powerful faction.
+ MISS: Your citation is challenged successfully; you look ignorant of the law you claim to represent.
+
+3) Stand Fast (Combat +STR)
+When you fight with disciplined technique or intimidate through martial bearing, roll+STR.
+ WIN: You deal Harm 2 and choose two: avoid harm yourself, capture rather than kill, impress witnesses into submission, create an opening for your allies.
+ HIT: You deal Harm 2 and choose one of the above.
+ MISS: You take Harm 1; your discipline falters visibly and your position is compromised.
+
+4) Correct Their Latin (Social +INT)
+When you pedantically correct someone's grammar, pronunciation, or use of classical references, roll+INT.
+ WIN: They are shamed into respect or fear; they defer to your judgement on the matter at hand.
+ HIT: You educate them but choose one: they resent the correction, they mock you privately afterward, or they reveal an embarrassing secret about themselves in frustration.
+ MISS: You are wrong, or worse - they correct you back and everyone notices.
+
+5) Build for Eternity (Crafting +INT)
+When you apply Roman engineering to construct, repair, or fortify something substantial, roll+INT.
+ WIN: It is built as intended, sound and lasting; it functions perfectly under stress.
+ HIT: It works but choose one: it has a hidden flaw that may fail later, it required excessive labour or resources, or it can only be used in limited ways.
+ MISS: The structure fails catastrophically or produces something dangerous; describe the collapse or defect.
+
+6) Assess the Barbarians (Exploration +CHA)
+When you evaluate a foreign culture, people, or customs through your Roman perspective, roll+CHA.
+ WIN: You understand their motivations and weaknesses; you gain a Clue about how to deal with them effectively.
+ HIT: You understand them but choose one: your assessment offends local sensibilities, you reveal too much of your own knowledge, or you overestimate what can be achieved through Roman methods.
+ MISS: You fundamentally misunderstand them; their response surprises and disadvantages you.
+

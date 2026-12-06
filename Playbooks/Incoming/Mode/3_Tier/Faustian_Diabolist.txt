@@ -1,0 +1,50 @@
+[II] Faustian Diabolist | Heart: 2
+Caster: Level II: Eldritch (Necromancy, Pact)
+Signature: Looks(Polished) Background(Academic) Drive(Ambition) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+You are a gentleman scholar who buttons his waistcoat before summoning demons and cites peer-reviewed journals on necromancy. Your laboratory smells of formaldehyde and old parchment; your library contains books that breathe. You believe death is merely an administrative error that can be corrected with the right contract, the proper ritual, and sufficient intellectual rigour. Every success costs something - a memory, a year of life, a moral compromise - but you keep meticulous ledgers and consider yourself quite fair in your dealings with the abyss.
+
+Cantrips:
+- Summon a small flame that burns cold and smells of grave soil
+- Cause a dead bird to flutter briefly, croaking one word
+- Write in invisible ink that appears only under candlelight
+- Make your voice echo as if from an empty crypt
+- Bind a minor spirit to a coin for three minutes of service
+- Turn water into weak tea or vice versa at will
+
+1) I Have Calculated the Cost (Risk +INT)
+When you consult your grimoires or laboratory notes to prepare for danger, roll+INT.
+ WIN: You identify three vulnerabilities in the situation; name them and the GM must honour at least one as a concrete opening.
+ HIT: You identify two vulnerabilities but mark yourself with a specific weakness the opposition can exploit - the GM names it.
+ MISS: Your calculations are wrong; you prepare for the wrong threat entirely and the opposition gains a clear advantage over you.
+
+2) The Dead Are My Colleagues (Magic +WIS)
+When you commune with a corpse or restless spirit for information, roll+WIS.
+ WIN: They answer truthfully and clearly, giving you one solid Clue about your situation.
+ HIT: They answer but demand a favour - name what they want; if you refuse later, they reveal a secret of yours to someone inconvenient.
+ MISS: They lie to you deliberately and now know something private about you that they may share with others.
+
+3) A Proper Gentleman Never Breaks His Word (Social +CHA)
+When you invoke a prior pact or contract with an infernal entity to gain leverage, roll+CHA.
+ WIN: They grant your request without immediate cost; the fiction advances as you intended.
+ HIT: They grant it but extract a toll - lose one memory of personal importance OR age visibly by ten years (the GM chooses).
+ MISS: They twist your words; you get what you asked for literally but not what you wanted, and they note your failure in their ledger.
+
+4) Science Demands Sacrifice (Risk +CON)
+When you perform an experiment on a living or recently living subject to gain an advantage, roll+CON.
+ WIN: Gain a potent temporary effect - healing, enhancement, or insight - and document the results for future reference.
+ HIT: It works but the subject is maimed, haunted, or marked for doom; they (or their kin) will remember this.
+ MISS: The experiment backfires catastrophically; you take Harm 2 and the Academy or relevant authority hears of this failure.
+
+5) I Maintain Appearances (Social +DEX)
+When you attempt to pass unnoticed among the living despite your macabre nature or recent atrocities, roll+DEX.
+ WIN: You blend seamlessly; no suspicion falls upon you and you may act openly.
+ HIT: You pass but must leave behind a token of normalcy - a glove, pocket watch, or signed letter - that could later be traced to you.
+ MISS: Someone sees through you completely and begins investigating your true nature immediately.
+
+6) The Clockwork of the Soul (Magic +INT)
+When you dissect a metaphysical phenomenon to understand its mechanics, roll+INT.
+ WIN: You grasp its structure; name one way to disrupt, contain, or exploit it and the GM must honour this as valid.
+ HIT: You understand it but your meddling destabilises it - it grows stronger or spreads to affect someone you care about.
+ MISS: You trigger its wrath; it now knows your true name and will seek you out specifically.
+

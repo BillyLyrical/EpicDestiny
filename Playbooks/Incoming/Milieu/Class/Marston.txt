@@ -1,0 +1,35 @@
+[II] Marston | Heart: 3
+Signature: Looks(Ragged) Background(Outlaw) Drive(Redemption) Weapon(Martial) Armour(Light) Mobility(Ridden) Kit(Survival, Combat)
+
+A hardened gunslinger with a troubled past, seeking redemption in a lawless land. Cynical yet honourable, pragmatic yet loyal, you survive by your wits and your aim while trying to outrun the ghosts of what you have done. Every bounty brings more attention; every moral choice weighs heavier than the last.
+
+1) Dead Eye (COMBAT +DEX)
+When you enter a gunfight and focus your aim, roll+DEX.
+ WIN: You mark up to 3 targets; each falls to precise shots before they can react.
+ HIT: You mark 2 targets and take them down, but the strain leaves you exposed or an unmarked enemy opens fire.
+ MISS: Your aim wavers; one target escapes or wounds you (Harm 1) as you recover your focus.
+
+2) Survivalist (EXPLORATION +WIS)
+When you hunt, forage, or navigate harsh terrain, roll+WIS.
+ WIN: You find exactly what you need and gain a Clue about the area's dangers or resources.
+ HIT: You find something useful but attract attention, waste time, or discover an unexpected hazard.
+ MISS: You come up empty-handed or stumble into danger (Harm 1) while searching.
+
+3) Horse Bond (RISK +CHA)
+Your horse is loyal and responsive. When you rely on it for speed, escape, or a daring charge, you may act first in the scene without rolling. If the situation turns against you badly, your horse may spook or take Harm 1 instead of you.
+
+4) Bounty Hunter (RISK +WIS)
+When you track down a wanted criminal to capture them alive, roll+WIS.
+ WIN: You bring them in unharmed and collect the full bounty; no one interferes.
+ HIT: You capture them but their allies intervene, they resist violently, or the bounty is disputed.
+ MISS: The target escapes, dies, or someone else claims the bounty first.
+
+5) Duelist (COMBAT +DEX)
+When you challenge someone to a formal duel or quick-draw contest, roll+DEX.
+ WIN: You draw first and end it with a single clean shot; witnesses are impressed.
+ HIT: You win but the loser's friends take offence, escalating the situation beyond the duel itself.
+ MISS: Your opponent draws faster or you both miss; blood is drawn from one of you (Harm 1).
+
+6) Moral Compass (THEMATIC +CHA)
+When faced with a choice between honour and pragmatism, choose your path without rolling. The honourable path costs you something tangible (time, money, safety) but earns lasting respect or loyalty. The pragmatic path gives immediate advantage but creates a grudge, debt, or stain on your reputation that someone will remember.
+

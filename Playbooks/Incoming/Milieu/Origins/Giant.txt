@@ -1,0 +1,49 @@
+[Tier II] Giant | Heart: 5
+Signature: Looks(Imposing) Background(Rural) Drive(Connection) Weapon(Heavy) Armour(None) Mobility(Foot) Kit(Survival)
+
+A giant is a creature of immense appetite, both for food and for connection. They move through a world built for smaller things, constantly at risk of breaking what they touch or overwhelming those they mean to help. Their strength is undeniable but their gentleness is harder to prove; every careful gesture risks becoming another demonstration of power. Giants are lonely not because they lack friends but because friendship requires equality, and nothing stands equal to a giant. They seek companionship while terrified of their own shadow - literally and figuratively.
+
+Cantrips:
+- Speak so your voice carries over great distances
+- Stomp to crack stone or create tremors in the ground
+- Clap hands together to generate a gust of wind
+- Roar loudly enough to startle creatures within earshot
+- Laugh with such force that objects rattle and shake
+- Hum deeply to vibrate through walls and sense movement
+
+1) Bottomless Appetite (Recovery +CON)
+When you eat or drink to recover from harm, roll+CON.
+ WIN: You satisfy your hunger and heal Harm 2. The meal costs nothing unusual.
+ HIT: You heal Harm 1 but choose one: it's expensive; it's spoiled or unhealthy; someone else wanted it badly.
+ MISS: You devour everything in sight, healing Harm 1 but leaving the place empty. Someone important is angry.
+
+2) Careful Hands (Risk +DEX)
+When you handle something small or fragile without breaking it, roll+DEX.
+ WIN: You manage it perfectly. No damage to the object or your dignity.
+ HIT: You succeed but choose one: it's slow and awkward; you make a mess; someone watches in disbelief.
+ MISS: It breaks. Take Harm 1 from frustration or shards. The owner notices immediately.
+
+3) Colossal Smash (Combat +STR)
+When you attack a group with your fists, feet, or large weapon, roll+STR.
+ WIN: You deal Harm 2 to all of them and choose one: knock them down; create an opening for allies; avoid their counterattacks.
+ HIT: You deal Harm 1 to all but expose yourself to danger from one direction.
+ MISS: You swing wildly, dealing Harm 1 to the nearest target but missing the rest. They regroup against you.
+
+4) Towering Presence (Social +CHA)
+When you use your size to intimidate or impress someone, roll+CHA.
+ WIN: They do what you want and choose one: cower in fear; admire you openly; offer something valuable willingly.
+ HIT: They comply but choose one: they resent you deeply; they'll plot against you later; they mock you behind your back.
+ MISS: Your size offends or terrifies them into defiance. They rally others against you immediately.
+
+5) Gentle Giant (Social +WIS)
+When you show kindness to someone smaller or weaker than yourself, roll+WIS.
+ WIN: You win their genuine trust and gratitude. They'll help you when asked without hesitation.
+ HIT: They appreciate it but have a request or condition in return before they commit.
+ MISS: Your gesture comes across as patronising or threatening. They withdraw from you completely.
+
+6) Face the Greater (Risk +WIS)
+When you confront an enemy bigger or stronger than yourself, roll+WIS.
+ WIN: You find their weakness and deal Harm 2 to them while avoiding their best attack entirely.
+ HIT: You exploit their weakness for Harm 1 but take Harm 1 from their counterattack in response.
+ MISS: They overwhelm your strategy completely. Take Harm 2 and they gain the advantage in the fight.
+

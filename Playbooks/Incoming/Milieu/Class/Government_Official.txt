@@ -1,0 +1,38 @@
+[III] Government Official | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Duty) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+A bureaucrat who wields institutional power through paperwork, favours, and the careful balance of charm and threat. They believe in order above all else, even when maintaining it requires backroom deals and moral compromises. Their authority is real but fragile, dependent on perception and procedure rather than force.
+
+1) I'm From the Government, I'm Here to Help (Social +CHA)
+When you intervene in a situation under the guise of official authority, roll+CHA.
+ WIN: Your intervention succeeds and those involved trust your word. You gain one Clue about their true intentions or situation.
+ HIT: Choose one: they comply but resent you; your methods draw unwanted scrutiny from rivals; you must demand a favour in return for your help.
+ MISS: Your intervention backfires. The situation worsens, someone takes Harm 1 from your heavy-handed approach, and word reaches the wrong people about your involvement.
+
+2) Red Tape and Paper Trails (Risk +INT)
+When you use bureaucracy to delay, obstruct, or manipulate a situation, roll+INT.
+ WIN: Your maneuvering succeeds. You gain leverage over the outcome and one Clue about who else is involved behind the scenes.
+ HIT: Choose one: you alienate an ally; your actions draw attention from a rival or watchdog agency; the delay has unintended consequences that complicate matters further.
+ MISS: Your bureaucratic meddling is exposed as petty obstruction. You lose credibility, someone gains authority over you, and your plans are set back significantly.
+
+3) The Iron Fist in the Velvet Glove (Risk +WIS)
+When you enforce your will through a combination of charm and veiled threat, roll+WIS.
+ WIN: Your target complies willingly, believing it was their own idea. You maintain the appearance of benevolence.
+ HIT: Choose one: they comply but now fear or resent you; your allies question your methods; you leave behind evidence that could expose your coercion later.
+ MISS: Your attempt backfires. Your target rebels against you, exposes your tactics publicly, and turns others against you.
+
+4) The Public Trust (Narrative)
+You may invoke your official role to gain access to restricted areas, resources, or information without rolling, provided the fiction supports it. Each use creates a paper trail. If anyone later investigates your activities, they can trace these uses back to you and question your authority.
+
+5) The Backroom Deal (Social +CHA)
+When you negotiate a secret agreement or trade favours behind closed doors, roll+CHA.
+ WIN: The deal is struck to everyone's satisfaction (for now). Both parties benefit and the arrangement remains confidential.
+ HIT: Choose one: the terms are unfavourable or risky for you; the agreement is discovered by someone who shouldn't know; you owe a debt that will come due at an inconvenient time.
+ MISS: The deal falls apart publicly. You're left holding the bag, your reputation suffers, and both parties walk away angry.
+
+6) The Greater Good (Thematic +WIS)
+When you justify a morally questionable action by appealing to necessity or the greater good, roll+WIS.
+ WIN: Your reasoning holds up. You avoid immediate consequences and those who hear your justification accept it.
+ HIT: Choose one: your allies lose faith in your judgement; your actions inspire others to take similar liberties without consulting you; you sow seeds of doubt among those you lead.
+ MISS: Your actions are exposed as self-serving or hypocritical. Your authority is undermined, someone publicly challenges your moral standing, and you must answer for the discrepancy between your words and deeds.
+

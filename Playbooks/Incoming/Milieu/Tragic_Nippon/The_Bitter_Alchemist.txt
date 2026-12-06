@@ -1,0 +1,51 @@
+[II] The Bitter Alchemist | Heart: 2
+Signature: Looks(Ragged) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A once-great scholar, now a hollow-eyed wanderer chasing visions in the smoke of his own ruin. Your potions mend flesh and unravel minds; your powders ignite the air with ghostly fire. Each miracle drags you deeper into the abyss. Lords whisper your name with fear, peasants spit at your shadow. You are the architect of your own damnation, caught between the weight of Bushido and the sweet embrace of oblivion.
+
+Cantrips:
+- Brew a salve that mends Harm 1 to one creature.
+- Create a small burst of ghostly flame to light or distract.
+- Distill a draught inducing vivid dreams in one person for an hour.
+- Craft powder making surfaces slick as ice briefly.
+- Prepare incense masking scents and tracks from pursuers.
+- Mix a tonic temporarily heightening one drinker's senses.
+
+1) The Crimson Elixir (Risk +WIS)
+When you drink a draught brewed from your own blood and the essence of something fallen, roll+WIS.
+ WIN: Choose two below.
+ HIT: Choose one below.
+ MISS: The spirits take payment - a memory, a year of life, or a fragment of your soul (GM's choice).
+ Options: Your veins burn with unnatural strength; the dead whisper to you and you may ask the GM one question about unseen forces; you feel no pain and ignore the next Harm you take this scene.
+
+2) Falling Petal Distillation (Magic +INT)
+When you shatter your fragile glass orb of swirling poison, engulfing a small area in perfumed mist, roll+INT.
+ WIN: Choose - enemies within range take Harm 2 and are disoriented, or allies within range ignore their next wound this scene.
+ HIT: The mist is unpredictable; the GM decides randomly which creatures suffer and which benefit.
+ MISS: The mist clings to you. Take Harm 1 and see false shapes until cleansed by sacred rites.
+
+3) Ghost Lantern Addiction (Exploration +CON)
+When you inhale the fumes of crushed spirit-moss stolen from graveyards, roll+CON.
+ WIN: You perceive the unseen for a short while - spirits, curses, or hidden paths. The world grows duller when it fades.
+ HIT: The dead notice you. One spirit reaches out to either aid you or harm you (GM's choice).
+ MISS: A yōkai claims a piece of you. Lose something precious or gain a lasting debility.
+
+4) Bushido's Ruin (Social +CHA)
+When a samurai or priest demands your repentance or death for affronting the natural order, roll+CHA.
+ WIN: They see the tragedy in your eyes and hesitate. You may bargain with them or slip away.
+ HIT: They draw their blade, but you spot a crack in their resolve - an honour-bound weakness to exploit.
+ MISS: They strike without mercy. Take Harm 2 unless you resort to something monstrous.
+
+5) The Karma of Broken Formulas (Crafting +DEX)
+When you deploy a failed or abandoned alchemical creation in desperation, roll+DEX.
+ WIN: The side effect is contained. Your creation works mostly as intended.
+ HIT: The effect spirals beyond your control, but in the chaos you gain a Clue about a deeper truth.
+ MISS: Catastrophe. The land itself rebels against your tampering - take Harm 2 and something nearby is destroyed or corrupted.
+
+6) Last Poem of the Damned (Narrative +WIS)
+When you face death and choose to compose a final poem with dignity, roll+WIS.
+ WIN: Choose one below.
+ HIT: Your words are beautiful but the world is cruel. Your death is not yet assured, but something precious is lost forever.
+ MISS: The gods laugh at your verse. Your ending is petty, grotesque, or forgotten by all who witnessed it.
+ Options: A comrade finds strength to go on and ignores their next wound this scene; an enemy falters, moved by your fate, and hesitates or yields; your name is remembered and you gain a lasting reputation others will know of.
+

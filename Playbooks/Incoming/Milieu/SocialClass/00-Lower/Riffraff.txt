@@ -1,0 +1,41 @@
+[I] Riffraff | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+You are the dregs, the unwanted, the people who scavenge in the shadows of those above. You know the world is rigged against you, and you've learned to survive by being nasty, clever, and willing to do what others won't. Your victories are ugly, your alliances temporary, and your power borrowed from the misery around you.
+
+1) Scrape By (Risk +WIS)
+When you have to make do with scraps and wits to survive.
+ WIN: You turn nothing into something; it works, but it's ugly or temporary.
+ HIT: It holds together for now, but you owe someone or attract unwanted eyes.
+ MISS: The scraps bite back (take Harm 1) or the situation worsens beyond repair.
+
+2) Fight Filthy (Combat +DEX)
+When you strike where it hurts most to end a fight quickly.
+ WIN: Your opponent is down (Harm 2) and broken; they'll tell everyone how you did it.
+ HIT: You land a nasty blow (Harm 1), but they get a free shot at you or call for help.
+ MISS: You miss badly, exposing yourself to Harm 2 from them or an ally of theirs.
+
+3) Call In a Favour (Social +CHA)
+When you need someone who owes you or fears you to act.
+ WIN: The contact delivers exactly what you need; they'll collect later, but on their terms.
+ HIT: They help, but it's half-measures or comes with a humiliating condition.
+ MISS: The contact sells you out to the highest bidder (GM chooses who).
+
+4) Spot the Value (Exploration +INT)
+When you sift through the refuse of others for hidden worth.
+ WIN: You find a hidden gem or Clue worth its weight in gold; it's stolen property, though.
+ HIT: You find something useful but mundane, or a Clue that leads to more questions.
+ MISS: You disturb something sleeping or attract the attention of the owner (take Harm 1).
+
+5) Read the Alley (Social +WIS)
+When you assess who holds real power in a room or district.
+ WIN: You know exactly who to flatter, fear, or bypass; gain a Clue on their weakness.
+ HIT: You get a partial read; one person is hiding something deeper.
+ MISS: You misread the hierarchy entirely and offend the wrong person (they gain leverage over you).
+
+6) Specter's Breath (Magic +CHA)
+When you channel the collective desperation of those around you into a single burst of action.
+ WIN: You act with terrifying, unified purpose; your next attack deals Harm 3, but take Harm 1 from the strain.
+ HIT: You surge forward, dealing Harm 2, but afterwards you're drained and vulnerable (take Harm 1).
+ MISS: The collective anger turns on you or consumes you; you lash out at a friend (they take Harm 1) or collapse (you take Harm 3).
+

@@ -1,0 +1,50 @@
+[III] Decadent Roman Emperor | Heart: 3
+Caster: Level I: Divine (Blessing)
+Signature: Looks(Imposing) Background(Elite) Drive(Ambition) Weapon(Improvised) Armour(Light) Mobility(Ridden) Kit(Influence)
+
+You rule not by law but by spectacle, surrounding yourself with gold, guards, and grand gestures that mask a mortal terror of being forgotten. Your edicts shake provinces yet your paranoia shrinks your world to the palace walls; you demand worship while secretly fearing the augurs' verdicts. Every triumph risks exposure - the god-emperor is always one assassination attempt, one failed omen, one bankrupt treasury away from becoming merely a dead old man in expensive robes.
+
+Cantrips:
+- Summon a goblet of fine wine from thin air
+- Make your voice echo as if spoken by gods
+- Cause flowers to bloom momentarily in barren soil
+- Briefly illuminate darkness with golden light
+- Make a wound close superficially, not truly healed
+- Cause coins to rain briefly, then vanish
+
+1) Imperial Decree (Social +CHA)
+When you command someone to act or cease acting in your presence, roll+CHA.
+ WIN: They obey and gain something they value from doing so. Declare one specific obligation binding them further (GM approves scope).
+ HIT: Choose: they obey but resent it openly, or they comply while secretly planning otherwise.
+ MISS: Someone present declares you unfit to rule; a faction forms against you immediately.
+
+2) Praetorian Shield (Risk +DEX)
+When your guards confront an immediate threat to you, roll+DEX.
+ WIN: The threat falls; your Praetorians stand unbroken and the enemy flees in terror.
+ HIT: Choose: a trusted guard takes Harm 3, or the violence escalates beyond your control into open slaughter.
+ MISS: The assassin strikes true - take Harm 2 and lose one of your most loyal guards forever.
+
+3) Gilded Banquet (Social +INT)
+When you lavish wealth upon guests to win their favour or extract information, roll+INT.
+ WIN: You learn what you seek and they depart owing you a debt they cannot repay. Declare an Imperial Edict binding them.
+ HIT: Choose: the treasury bleeds dry for months, or one guest notices your desperation and files it away.
+ MISS: Your excess offends; two guests conspire against you before leaving the hall.
+
+4) Omen of Jupiter (Magic +WIS)
+When you invoke divine signs to justify your position or predict events, roll+WIS.
+ WIN: The omen is unmistakable and favours you; all present accept its authority without question.
+ HIT: Choose: the sign is ambiguous but usable by clever interpreters, or traditionalist priests question its authenticity publicly.
+ MISS: The omen contradicts you before the assembled crowd; the augurs declare against your rule.
+
+5) Martyr's Wound (Thematic +CON)
+When you reveal your suffering to those who doubt or oppose you, choose one:
+- Show them a physical wound and take Harm 1 now; they must acknowledge your sacrifice or face public shame.
+- Reveal a private grief; gain a Clue about their hidden fears but expose your own vulnerability forever.
+- Endure their mockery without flinching; they grow uneasy, but you may never speak of this again.
+
+6) Eternal Return (Narrative +CHA)
+When death or total defeat comes to you and all other options fail, roll+CHA once per session.
+ WIN: You transcend the moment; survive and emerge changed, gaining a Clue about your true fate beyond mortality.
+ HIT: Choose: someone you love dies in your place, or you survive forever marked - physically or spiritually altered.
+ MISS: Death comes as promised, but before it takes you, name your successor aloud - they inherit both your throne and one of your enemies.
+

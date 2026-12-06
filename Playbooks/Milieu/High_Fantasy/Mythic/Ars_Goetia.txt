@@ -1,0 +1,50 @@
+[III] High_Fantasy / Ars Goetia | Heart: 3
+Caster: Level III: Arcane (Runic)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Scholarly, Esoteric)
+
+The cunning thaumaturge who binds spirits, bargains with demons, and wields forbidden knowledge - not through raw power but precision, protocol, and perilous pacts. Every command creates debt; every victory binds you closer to the infernal hierarchy. You are both master and debtor, scholar and slave to the contracts you forge.
+
+Cantrips:
+- Trace a sigil that reveals hidden spiritual presence for one minute
+- Produce a small flame that burns without fuel or heat
+- Speak in a voice that echoes as if from great distance
+- Cause ink to flow from your fingertip for writing or drawing
+- Create a brief silence, as if sound itself has been bound
+- Make a coin appear in your palm, warm and freshly minted
+
+1) Consult the Grimoire (Exploration +INT)
+When you pore over your copy of the Ars Goetia to identify or understand a spirit's nature, roll+INT.
+ WIN: You learn its true name, sigil, and one vulnerability or desire. Gain a Clue about how to bind it effectively.
+ HIT: You gain that knowledge but the book demands a toll - ink bleeds into your skin forming a permanent mark, or you suffer a haunting whisper for a day.
+ MISS: The spirit's nature eludes you; instead you learn something about yourself that the spirit will exploit later. Take Harm 1 from psychic strain.
+
+2) Draw the Circle (Risk +WIS)
+When you prepare a ritual space to safely summon or contain a spirit of rank, roll+WIS.
+ WIN: The circle holds firm against any spirit up to Prince rank; it cannot cross without your leave for the duration of the scene.
+ HIT: The circle works but is fragile - one mistake, loud noise, or emotional outburst may break it. You must maintain absolute focus throughout.
+ MISS: The circle fails to form properly; the first spirit summoned will enter unbidden and claim something valuable from within the space.
+
+3) Command by True Name (Social +CHA)
+When you speak a spirit's true name to compel obedience in a moment of crisis, roll+CHA.
+ WIN: It obeys your command without resistance for the duration of the scene, acting exactly as you specify.
+ HIT: It obeys but twists your words - fulfils the letter but not the spirit, or demands a future favour that will cost you dearly.
+ MISS: The name slips from your memory at the crucial moment; the spirit laughs and gains leverage over you. Take Harm 1.
+
+4) Bind the Unwilling (Magic +INT)
+When you attempt to trap a rebellious or summoned spirit in a vessel, roll+INT.
+ WIN: The binding holds; the spirit is yours to command or imprison indefinitely within the chosen container.
+ HIT: It's bound but the vessel cracks - leaks power, begins whispering to others nearby, or weakens over time requiring constant maintenance.
+ MISS: The binding rebounds; you feel the spirit's imprisonment in your own body. Take Harm 2 and gain a permanent physical mark of the failed binding.
+
+5) Invoke Infernal Patron (Risk +CHA)
+When you call upon your patron spirit for aid in a dire moment, roll+CHA.
+ WIN: Your patron intervenes dramatically - saves your life, grants a boon, or smites your foe. The debt is noted but manageable.
+ HIT: It helps you but its price is immediate and steep - a year of your life, your voice for a day, or public humiliation before all present.
+ MISS: Your patron arrives but brings others with it; the situation escalates beyond your control as rival spirits take notice. Take Harm 1.
+
+6) Rewrite the Contract (Narrative +WIS)
+When you challenge the terms of your foundational pact with cosmic authority, roll+WIS.
+ WIN: You renegotiate your soul's price - perhaps even reclaiming it entirely. The old debt is voided and a new, favourable arrangement takes its place.
+ HIT: You alter the terms but the universe demands balance - someone you love takes your place in the contract, or your magic turns against you for a season.
+ MISS: The contract rewrites itself; you are now bound to serve rather than command. Your patron becomes your master. Take Harm 2.
+

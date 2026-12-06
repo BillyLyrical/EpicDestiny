@@ -1,0 +1,49 @@
+[II] Maori Warrior | Heart: 3
+Signature: Looks(Imposing) Background(Rural) Drive(Honour) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Combat, Esoteric)
+
+A warrior who carries the weight of whakapapa into every encounter, proving worth through bold display and ancestral connection. Power is validated through witness - the haka performed for an audience, combat as ritual, the invocation of legendary figures like Maui. The gap between mortal reality and ancestral glory drives both their greatest triumphs and most humiliating failures.
+
+Cantrips:
+- Call forth distant drum sounds to mask noise
+- Make your voice carry like wind through trees
+- Cause a small flame to appear in your palm
+- Sense the presence of nearby spirits
+- Make an object briefly glow with ancestral light
+- Cause a chill to pass over those who doubt you
+
+1) Haka (Performance +CHA)
+When you perform a haka to intimidate enemies or rally allies, roll+CHA.
+ WIN: Enemies are shaken; they must hesitate before acting against you and take Harm 1 from fear. Allies feel emboldened and act first.
+ HIT: They're unsettled but recover quickly; you gain the initiative in the encounter, but one enemy remains steady.
+ MISS: Your performance falters; enemies see through the display and one of them seizes the moment to strike at you (Harm 2).
+
+2) Patu Combat (Combat +STR)
+When you fight with your patu weapon in close combat, roll+STR.
+ WIN: Choose 2: deal Harm 3, disarm opponent, knock them prone, impress witnesses into silence.
+ HIT: Choose 1 from the list above.
+ MISS: Your swing is telegraphed; opponent strikes back (Harm 2) and gains a better position while you recover your balance.
+
+3) Legend of Maui (Magic +CON)
+When you invoke the spirit of Maui to accomplish something beyond mortal ability, roll+CON.
+ WIN: You gain one supernatural feat for the scene chosen by the GM from Maui's legends (fishing up land, snaring the sun, etc.).
+ HIT: You gain the feat but suffer a lasting debility described by the GM that persists until you rest.
+ MISS: The invocation backfires; you suffer the debility without gaining any power, and your connection to ancestors feels strained for days.
+
+4) Whakapapa (Exploration +INT)
+When you trace lineage or ancestral connections relevant to a current situation, roll+INT.
+ WIN: You uncover a hidden truth that gives you concrete leverage over the conflict at hand.
+ HIT: You learn something useful but it reveals your interest to those involved, who now watch you more closely.
+ MISS: The genealogy leads you astray; you discover a false connection that causes you to confront the wrong person while others notice your error.
+
+5) Mana (Thematic +WIS)
+When you draw on your mana to protect someone or something from harm through spiritual force, roll+WIS.
+ WIN: You succeed completely, and your action leaves a lasting mark respected by all who witness it.
+ HIT: You succeed but the effort diminishes your standing; someone notices your strain and files it away for later use.
+ MISS: Your mana falters publicly; you lose face and one person present openly questions your authority before others.
+
+6) Haka Powhiri (Social +CHA)
+When you perform a formal welcome haka for guests or newcomers, roll+CHA.
+ WIN: Guests are put at ease and regard you with deep respect; they owe you a favour of their choosing.
+ HIT: They're impressed but find your intensity slightly off-putting; one guest remains wary despite outward courtesy.
+ MISS: Your display comes across as aggressive; a guest feels insulted, withdraws their goodwill, and may speak ill of you to others.
+

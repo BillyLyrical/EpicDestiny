@@ -1,0 +1,46 @@
+[I] Mouse Elf | Heart: 1
+Signature: Looks(Unassuming) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A tiny, whiskered creature of elf-blood and mouse-quick reflexes. You live in the cracks between walls, behind cupboards, under floorboards - everywhere larger beings never look. Your world is one of discarded scraps, forgotten trinkets, and the constant threat of being stepped on or swatted like a pest. But you have something they don't: you can go anywhere, see everything, and slip away before anyone realises you were there. You prove your worth not through size but through cunning, courage, and an unshakeable belief that even the smallest creature matters.
+
+Cantrips:
+- Make a small object briefly glow or shimmer
+- Cause a faint squeaking noise from any direction you choose
+- Temporarily make yourself smell like cheese, bread, or old books
+- Create a tiny puff of smoke no larger than your fist
+- Make a dropped coin land exactly where you want it
+- Briefly animate a small stuffed toy or figurine to move on its own
+
+1) Small Enough to Slip By (Stealth +DEX)
+When you use your tiny size to sneak past someone or something that would notice a bigger creature, roll+DEX.
+ WIN: You pass completely unnoticed; they never know you were there.
+ HIT: They sense something small and quick but can't identify it; choose 1 - you leave behind a trace (a dropped trinket, a scuff mark) or they become wary of all small movements for the rest of the scene.
+ MISS: Something larger than them notices your passage instead - a predator, guard dog, or patrol that wasn't expecting anything at all.
+
+2) Scrap and Spark (Crafting +INT)
+When you fashion something useful from discarded bits, scraps, and forgotten odds-and-ends, roll+INT.
+ WIN: You create exactly what's needed; it works perfectly and looks convincing enough to fool anyone who glances at it.
+ HIT: It works but choose 1 - it's visibly cobbled together and fragile, it requires constant fiddling to keep functioning, or it has one amusing but harmless flaw (it hums, it smells of burnt toast, it occasionally sneezes).
+ MISS: Your creation malfunctions at the worst possible moment, drawing attention to you and your handiwork alike.
+
+3) Whisker Warning (Exploration +WIS)
+When you rely on your twitching whiskers and keen senses to detect danger or hidden things nearby, roll+WIS.
+ WIN: You perceive exactly what's there - the trap, the watcher, the concealed passage - with perfect clarity. Gain a Clue about it.
+ HIT: You sense something is wrong but can't quite pin down what; gain a Clue that's vague or misleading in one specific way.
+ MISS: Your senses pick up on something real but trivial (a draft, a distant squeak) while the actual danger remains hidden.
+
+4) Through the Cracks (Exploration)
+You can squeeze through gaps, grates, and openings too small for any creature larger than you. You fit where others cannot - behind walls, under floorboards, inside machinery. This is not a roll; it simply is. However, tight spaces slow you down. If anything sharp or sticky lies in the passage, you take Harm 1 as you squeeze past it.
+
+5) Tiny but Terrible (Social +CHA)
+When you deliberately make yourself noticed by someone much larger - to intimidate, impress, or simply assert your presence - roll+CHA.
+ WIN: They take you seriously; your words carry weight beyond your stature.
+ HIT: They acknowledge you but choose 1 - they patronise you slightly, they remember you with suspicion rather than respect, or their attention draws the gaze of others nearby.
+ MISS: They dismiss you entirely as insignificant; worse, someone else present takes advantage of your momentary exposure to make their own move.
+
+6) Scurry for Your Life (Risk +DEX)
+When you bolt from danger at top speed, using every scrap of agility and luck, roll+DEX.
+ WIN: You escape cleanly; the threat loses track of you entirely.
+ HIT: You get away but choose 1 - you drop something important in your haste, you wind up somewhere unfamiliar or inconvenient, or you attract the attention of something else while fleeing.
+ MISS: Something catches you mid-flight - not the original threat but something new that was waiting just out of sight.
+

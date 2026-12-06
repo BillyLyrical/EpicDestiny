@@ -1,0 +1,35 @@
+[II] Bestial | Heart: 3
+Signature: Looks(Exotic) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Augmented) Kit(Survival)
+
+You are part human, part animal - either by birthright or some alchemical accident that left you howling at the moon and craving raw meat. Your body betrays your civilized pretensions constantly: you growl when angry, sniff suspiciously at strangers, and occasionally catch flies mid-air without thinking. People either fear you or find you endearing; rarely do they take you seriously. But when the fight starts, those same animal traits become terrifying advantages - and your hunger for victory matches your hunger for food.
+
+1) Bestial Hunger (Thematic)
+You crave [flesh/blood/bones/eggs/honey]. When you indulge, heal 2 Harm but the GM reveals an unsettling truth about your surroundings or yourself. When you resist during danger, take +1 to your next roll but suffer Harm 1 from weakness - your body protests the denial.
+
+2) Savage Bite (Combat +STR)
+When you attack with teeth or claws, roll+STR.
+ WIN: Deal Harm 3 and choose one: inflict a bleeding wound (Harm 1 ongoing until treated), tear off a piece of them (they lose an item or function), or hold them in your jaws (they cannot act).
+ HIT: Deal Harm 2 but they fight back effectively, taking Harm 1 from you.
+ MISS: You miss and expose yourself; take Harm 2 from their counterattack.
+
+3) Beast Mode (Combat +CON)
+When you unleash primal fury in combat, roll+CON.
+ WIN: Deal +1 to all damage for the fight and enemies must act cautiously around you - they hesitate or back off when you approach.
+ HIT: Same as WIN but take Harm 2 from exhaustion when fighting ends.
+ MISS: You lose control; attack the nearest creature dealing Harm 3 before regaining yourself - friend or foe, it does not matter to your rage.
+
+4) Feral Senses (Exploration +WIS)
+When you use enhanced hearing, smell, or vision to perceive surroundings, roll+WIS.
+ WIN: Notice something important others miss and gain a Clue about it.
+ HIT: Notice something useful but it draws attention or danger; describe what you sense and the risk it brings.
+ MISS: Your senses are overwhelmed by irrelevant stimuli; take Harm 1 from sensory overload and lose track of your target temporarily.
+
+5) Pack Bond (Social +CHA)
+You share a bond with [animal companion/other bestials/pack]. When you and your bonded ally attack the same target in sequence, the second attack deals +1 Harm automatically without rolling. When your bonded ally is threatened, you can leap to their aid once per scene as a free action, arriving just in time to intervene fictionally.
+
+6) Pounce (Risk +DEX)
+When you charge an enemy or leap over obstacles using animal agility, roll+DEX.
+ WIN: Reach your target unimpeded and deal Harm 2 on arrival; if leaping, land safely wherever you aim.
+ HIT: Reach your target but stumble on landing, taking Harm 1; enemies can react to your approach.
+ MISS: Overshoot or slip; take Harm 2 and end up in a worse position than where you started.
+

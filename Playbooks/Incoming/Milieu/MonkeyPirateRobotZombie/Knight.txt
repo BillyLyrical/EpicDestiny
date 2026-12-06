@@ -1,0 +1,41 @@
+[I] Knight | Heart: 2
+Signature: Looks(Eccentric) Background(Rural) Drive(Duty) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Combat)
+
+The Knight is a child's earnest faith made flesh - someone who believes so completely in chivalry, honour, and noble purpose that reality bends to accommodate their conviction. They wear cardboard as if it were plate mail, wield training swords with genuine lethal intent, and declare oaths that bind everyone around them whether they like it or not. The tragedy is simple: the world does not take them seriously, yet their sincerity has real power. Every grand gesture carries weight because they mean it absolutely. They are small, silly, and utterly convinced of their own importance - and in moments of true need, that conviction becomes something formidable indeed.
+
+1) Oath Of Tiny Honour (Social +CHA)
+When you declare a dramatic knightly oath before witnesses, roll+CHA.
+ WIN: Your oath binds all present; they must honour it or lose face permanently. You gain their loyalty until fulfilled.
+ HIT: The oath applies but to something slightly wrong - too broad, narrow, or misphrased. Everyone notices and remembers.
+ MISS: You bind yourself instead. A real obligation forms that you cannot ignore, with genuine consequences for breaking it.
+
+2) Visor Sight (Exploration +WIS)
+When you peer through your helmet's visor slits to assess a situation, roll+WIS.
+ WIN: You perceive the true nature of what faces you - hidden dangers or deceptions become clear. Gain 1 Clue.
+ HIT: You see clearly but everything appears as a dragon. Your fear is justified but misdirected; gain 1 Clue about yourself.
+ MISS: Your helmet rotates backwards on your head. You see nothing useful and must remove it to function normally.
+
+3) Formal Challenge (Combat +STR)
+When you formally challenge an opponent to single combat with your training sword, roll+STR.
+ WIN: Deal Harm 2. Despite the silly weapon, your conviction makes the blow land true. Your foe acknowledges defeat publicly.
+ HIT: Deal Harm 1 and wound their pride. They must accept humiliation or continue fighting at a disadvantage.
+ MISS: Your noodle sword bends double. You take Harm 1 from the awkward recoil and your opponent laughs - loudly.
+
+4) Cardboard Bulwark (Risk +CON)
+When you brace against a blow in your makeshift armour, roll+CON.
+ WIN: The blow bounces off your painted heraldry as if it were steel. No harm taken; your foe is shaken.
+ HIT: Your armour holds but falls apart dramatically. You take no harm this time, but you're exposed after this.
+ MISS: The blow crushes through like wet paper. Take Harm 2 and your remaining armour is ruined.
+
+5) Stick Steed Charge (Risk +DEX)
+When you mount your stick horse and charge into battle, roll+DEX.
+ WIN: Deal Harm 2 and knock your target back several paces. You land majestically, neighing optional but effective.
+ HIT: Deal Harm 1 but crash spectacularly into something nearby - a haystack, wall, or ally. Take Harm 1 from the impact.
+ MISS: Your charge goes nowhere. You take Harm 2 from the fall and your stick horse breaks in half.
+
+6) Tin Can Tiptoe (Stealth +INT)
+When you attempt to move silently despite your clanking armour, roll+INT.
+ WIN: You tiptoe like a ballerina in tin cans - completely silent. No one notices your approach or passage.
+ HIT: Your knee pads squeak loudly, but the sound distracts enemies into looking the wrong way. You're heard but not seen.
+ MISS: The clank echoes across the field. Everyone within earshot knows exactly where you are and what you look like.
+

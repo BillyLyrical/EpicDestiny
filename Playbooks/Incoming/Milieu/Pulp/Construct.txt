@@ -1,0 +1,41 @@
+[II] Construct | Heart: 3
+Signature: Looks(Imposing) Background(Academic) Drive(Duty) Weapon(Improvised) Armour(Superior) Mobility(Foot) Kit(Technical)
+
+You are not born; you are built. Your body of metal, wood, or stone serves a purpose assigned by your creator - protection, labour, exploration, or something stranger still. You function with clockwork precision and possess strength beyond living creatures, yet you may find yourself developing curiosities, loyalties, or doubts that were never programmed into you. Organics regard you as either marvel or menace; you regard them as fragile, unpredictable, and oddly compelling. Your power source hums within you, your joints whir with each step, and somewhere in your circuits lies the seed of something more than mere mechanism - whether that is genuine consciousness or merely a sophisticated malfunction remains to be seen.
+
+1) Artificial Strength (COMBAT +STR)
+When you use your artificial body to break, lift, crush, or otherwise overcome physical resistance that would stop a living creature:
+ WIN: You do it effortlessly; the object shatters, yields, or is hurled aside with mechanical certainty.
+ HIT: Pick one: you strain your joints and take Harm 1; you damage nearby objects in the process; the noise attracts unwanted attention.
+ MISS: The thing resists; it breaks a component of yours instead or momentarily pins/traps you.
+
+2) Clockwork Precision (CRAFTING +DEX)
+When you perform a delicate task requiring exactitude - picking a lock, repairing machinery, assembling a gadget from spare parts, or manipulating intricate mechanisms:
+ WIN: You do it perfectly and quickly; the mechanism functions as intended.
+ HIT: Pick one: it takes longer than expected; you require an unusual tool or component; you attract attention while working.
+ MISS: Your mistake creates a new problem - a jammed gear, short circuit, or misfired gadget that complicates matters further.
+
+3) Iron Shell (PERMISSION)
+You are built to endure. Your body provides Armour 1 without wearing anything. You do not need to eat, drink, sleep, or breathe air, though you may simulate these for social purposes. When you take a long rest, all your wounds heal completely as your systems reset and repair themselves.
+
+4) Steam Drive (RISK +CON)
+When you push beyond normal limits by overloading your power source for a burst of extraordinary speed or force:
+ WIN: You achieve remarkable velocity or power for a brief moment; nothing can match you right now.
+ HIT: Pick one: you emit loud steam and smoke that everyone notices; you risk overheating and take Harm 1 after the burst; your movements become jerky and unpredictable.
+ MISS: Your power source fails temporarily; you seize up or shut down, vulnerable to attack until it restarts.
+
+5) Programmed Purpose (THEMATIC +INT)
+When you act in accordance with your fundamental programming - loyalty to a creator, protection of something precious, or pursuit of a specific goal:
+ WIN: You accomplish it with mechanical certainty; nothing can stop you this time.
+ HIT: Pick one: you ignore other important matters while focused on the task; you become rigid and predictable in approach; you fail to notice social cues or changing circumstances.
+ MISS: Your programming overrides good sense; you pursue the goal even when clearly futile, potentially alienating allies or walking into an obvious trap.
+
+6) Malfunction (NARRATIVE)
+When you are damaged, stressed beyond capacity, or exposed to something that disrupts your systems - water, extreme temperature, electromagnetic pulse, or age-related decay:
+Choose one:
+- Your speech becomes garbled or repetitive; others must listen carefully to understand you.
+- One of your limbs operates erratically; it spasms, drops objects, or moves on its own briefly.
+- You experience a momentary lapse in memory or processing; the GM tells you what you forget or miscalculate.
+- A hidden compartment opens involuntarily, spilling its contents into view.
+- Your power source flickers; you must immediately choose whether to shut down non-essential functions or risk complete failure.
+

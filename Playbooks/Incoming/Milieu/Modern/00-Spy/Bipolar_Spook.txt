@@ -1,0 +1,41 @@
+[II] Bipolar Ex-Spook | Heart: 2
+Signature: Looks(Unassuming) Background(Military) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A washed-up ex-CIA operative whose mind has fractured under the weight of too many secrets and too much truth. You see patterns where others see chaos - some real, some not. Your paranoia saved your life a dozen times; it's also cost you everything else. Now you navigate a world of shifting realities, Cold War ghosts, and hallucinations that sometimes reveal more than sober perception ever could. The trouble is knowing which is which, especially when the visions start telling you things about yourself.
+
+1) Paranoia Pays Off (Risk +WIS)
+When you act on a paranoid hunch or hallucination to avoid danger, roll+WIS.
+ WIN: Your paranoia proves justified; you dodge the threat entirely and gain a Clue about who set it up.
+ HIT: You avoid the immediate danger but your hunch exposes you to someone watching - they now know you're here.
+ MISS: Your paranoia leads you astray; you walk into an actual trap and take Harm 2.
+
+2) Schizoid Reality Shift (Social +INT)
+When you use your fractured perception to confuse or mislead others, roll+INT.
+ WIN: Choose two: they believe your fabrication completely; they argue amongst themselves about what happened; you slip away unnoticed; you learn one secret they're hiding.
+ HIT: Choose one of the above, but your confusion also affects an ally - they doubt their own memory or perception.
+ MISS: Your hallucinations overwhelm you; for a moment everyone sees through to your fractured mind and takes advantage.
+
+3) Cold War Tradecraft (Stealth +DEX)
+When you use old spy skills to sneak, eavesdrop, or plant evidence, roll+DEX.
+ WIN: Flawless execution; you accomplish your goal without a trace and gain a Clue from what you overhear or find.
+ HIT: You succeed but leave one telltale clue - a fibre, a smudge, a misplaced document that someone sharp will notice.
+ MISS: Your skills fail you; you're caught red-handed and must flee or face immediate Harm 1.
+
+4) Hallucinatory Insight (Exploration +WIS)
+When you consult your hallucinations for information or guidance about what's really going on, roll+WIS.
+ WIN: Your visions reveal a critical truth or hidden Clue, though it comes wrapped in unsettling imagery.
+ HIT: You gain useful information but suffer mental strain - take Harm 1 as reality and delusion blur together.
+ MISS: Your visions mislead you; you act on false information and waste precious time while the real threat grows.
+
+5) Double Agent's Gambit (Social +CHA)
+When you play both sides of a conflict to your advantage, roll+CHA.
+ WIN: Both sides trust you completely for now; you gain leverage over each faction and a Clue about their plans.
+ HIT: Your gambit works but requires a risky compromise - you must owe one side a favour or betray a small truth.
+ MISS: Your deception is exposed; both sides turn against you simultaneously and you take Harm 1 from the fallout.
+
+6) Trauma-Fueled Resolve (Recovery +CON)
+When you push through physical or mental strain to complete your mission despite everything breaking down around you, roll+CON.
+ WIN: Your resolve holds; you overcome the obstacle with grim determination and gain a Clue about what's really driving you.
+ HIT: You succeed but it takes a toll - take Harm 1 as old wounds reopen physically or mentally.
+ MISS: Your trauma overwhelms you; you're left incapacitated for a moment, lost in delusion while others move on without you.
+

@@ -1,0 +1,38 @@
+[I] The Alien Spy | Heart: 2
+Signature: Looks(Unassuming) Background(Outsider) Drive(Duty) Weapon(Improvised) Armour(None) Kit(Subterfuge, Technical)
+
+A calculating infiltrator from beyond Earth whose greatest weapon is their unnatural nature - and whose mission could unravel in chilling, body-horror-adjacent ways. They look human but would fail any medical exam; they mimic social cues while secretly analysing them as data points. Their grand interstellar purpose constantly collides with petty human details: the wrong slang term, an awkward handshake, developing unexpected sympathy for their targets.
+
+1) Uncanny Observation (Exploration +INT)
+When you study a person or scene with your alien senses to discern what lies beneath the surface, roll+INT.
+ WIN: Ask the GM three revealing questions about hidden motives, concealed objects, or unspoken truths.
+ HIT: Ask one question, but your scrutiny leaves subtle signs - a flickering light, lingering static charge, or a witness who feels unnaturally watched.
+ MISS: You perceive something disturbing that was not meant to be seen; the GM reveals a Clue you cannot unsee, and it haunts your mission.
+
+2) Perfect Mimicry (Social +CHA)
+When you imitate a voice, mannerism, accent, or skill you have observed in others, roll+CHA.
+ WIN: Your impersonation is flawless for a short time; no one detects the fraud.
+ HIT: It is convincing but contains an off detail - wrong slang, unnatural blinking pattern, or too-perfect memory that raises suspicion.
+ MISS: Your mimicry backfires; you adopt traits that make you seem more alien than human, drawing hostile attention.
+
+3) Biological Override (Risk +CON)
+When you push your body beyond human limits to endure, heal, or function without rest, roll+CON. On a 10+, choose two. On a 7-9, choose one.
+ - Operate without sleep, food, or air for a day.
+ - Ignore pain or injury for a scene.
+ - Your flesh mends visibly before witnesses' eyes, unnerving them.
+On a miss, your biology rebels: you suffer Harm 1 and exhibit an obvious non-human trait (extra joint, wrong number of teeth, skin discoloration).
+
+4) Hidden Tech (Technical +INT)
+When you deploy alien gadgetry concealed in everyday objects to bypass security or manipulate devices, roll+INT.
+ WIN: It works silently and leaves no trace.
+ HIT: It works but emits a strange signal, overheats visibly, or requires a risky manual adjustment that could be witnessed.
+ MISS: The tech malfunctions catastrophically - it reveals capabilities far beyond human technology, exposing your extraterrestrial origin to anyone nearby.
+
+5) Cold Calculus (Thematic +WIS)
+When you assess a situation with detached alien logic rather than human emotion, the GM reveals the most efficient path to your goal regardless of morality or social convention. You gain a Clue about the optimal solution. However, pursuing this path requires an act that will disturb onlookers or conflict with your own emerging sense of humanity - choose whether to follow efficiency or empathy.
+
+6) Sleeper Agent Protocol (Stealth +CHA)
+When you activate a deep-cover subroutine to blend into human society, choose one:
+ - Adopt a flawless cover identity for a scene, but lose track of time; when you "wake up," hours may have passed and you do not know what you did.
+ - Maintain perfect awareness throughout, but your cover has one glaring flaw that anyone paying close attention will notice immediately.
+

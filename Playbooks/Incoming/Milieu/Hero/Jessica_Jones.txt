@@ -1,0 +1,41 @@
+[II] Jessica Jones | Heart: 4
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+You were a superhero once - strong enough to punch through walls, fly short distances, and stare down aliens. Then things went wrong, your career ended in tragedy, and now you run a one-woman private investigation firm out of a cramped office above a launderette. You still have the strength but lost the cape, the confidence, and any belief that anyone can really save anyone else. You drink too much, sleep too little, and take cases nobody else wants because they involve people with powers who've done terrible things to each other. You're not a hero; you're just the person who shows up when it's already gone bad.
+
+1) Hardened Detective (Exploration +INT)
+When you dig into a case or press a source for the truth, roll+INT.
+ WIN: You uncover the key fact and gain one Clue about their weakness or motive.
+ HIT: You learn something useful but they realise you're onto them, or you owe someone a favour to keep digging.
+ MISS: Your source feeds you a convincing lie; you waste time chasing a dead end and they gain the upper hand.
+
+2) Punch First, Ask Questions Later (Combat +STR)
+When you throw yourself into a fight without planning how it ends, roll+STR.
+ WIN: You smash through the opposition and they back off or flee.
+ HIT: You land a decisive blow but take Harm 2 in return, or break something valuable nearby.
+ MISS: Your swing misses or gets caught; your opponent lands first with Harm 2.
+
+3) Haunted Resilience (Recovery +CON)
+When you push through injury, exhaustion, or a panic attack to keep going, roll+CON.
+ WIN: You shake it off and stand firm; others see you as unbreakable.
+ HIT: You endure but something cracks - Harm 1, or you snap at someone close to you.
+ MISS: The weight catches up; you collapse or freeze, and your opponent takes advantage with Harm 2.
+
+4) Street-Smart Instincts (Risk +WIS)
+When you trust your gut about a person, place, or deal before the facts are in, roll+WIS.
+ WIN: Your instinct is right and you gain one Clue about what's really going on.
+ HIT: You're mostly right but it costs - you offend someone important or walk into a trap you can see but not avoid.
+ MISS: Your gut betrays you; you misread them completely and they gain leverage over you.
+
+5) Reluctant Hero (Social +CHA)
+When you step up to help despite wanting nothing to do with it, roll+CHA.
+ WIN: People rally behind you and follow your lead without question.
+ HIT: They listen, but they see through your reluctance - someone calls you out or makes a note of your grumpiness.
+ MISS: Your attitude rubs them the wrong way; they refuse to cooperate and tell others not to trust you.
+
+6) Booze and Bad Decisions (Thematic +DEX)
+When you drink to steady your nerves, forget, or celebrate, roll+DEX.
+ WIN: The alcohol does its job - you feel better and gain one Clue about what you really want to do next.
+ HIT: You get the effect but pay for it - Harm 1 from a hangover or accident, or you say something embarrassing that sticks.
+ MISS: The drink gets the better of you; you black out and wake up somewhere inconvenient with no memory of what happened.
+

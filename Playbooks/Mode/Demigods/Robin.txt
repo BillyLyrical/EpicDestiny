@@ -1,0 +1,44 @@
+[III] Robin | Heart: 3
+Caster: Level I: Primal (Flora, Fauna)
+Signature: Looks(Ragged) Background(Outsider) Drive(Rebellion) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A revolutionary outlaw walking the knife's edge between human hero and wild god. You steal from tyrants to feed the desperate, mock kings to their faces, and lead the oppressed into hidden sanctuaries where the forest itself provides. But each act of rebellion makes you more mythic - your shadow grows antlers, children sing songs about deeds not yet done, and the line between beacon of hope and dangerous game blurs with every moonlit revel.
+
+Cantrips:
+- Endless Arrow: One arrow in your quiver always returns after firing
+- Hooded Shadow: Your hood obscures your face even in bright light
+- Stolen Kiss: Pluck a memory from someone's lips; they forget, you know
+- Fox's Cunning: Understand all languages for a moment but reply in riddles
+- Beggar's Gold: Coins you give away shine brightly but turn to leaves at dawn
+- Willow Step: Walk on water as long as you don't admit you're doing it
+
+1) Arrow of the Unjust (COMBAT +DEX)
+When you loose an arrow at a tyrant's symbol or representative, roll+DEX.
+ WIN: Your shot strikes true; choose one - their wealth visibly withers, their voice fails when giving cruel orders, or their shadow now points toward you always.
+ HIT: You strike but the curse is incomplete; pick two effects above at half strength.
+ MISS: The arrow misses and reveals your position to the tyrant's guards.
+
+2) Merry Jest (SOCIAL +CHA)
+When you mock a powerful figure to their face, roll+CHA.
+ WIN: Their authority crumbles - guards smirk, laws seem foolish, crown sits crooked; the insult takes physical form on them.
+ HIT: Authority is undermined but they retain dignity; choose one effect above.
+ MISS: Your jest falls flat and offends them deeply; they now have formal cause to arrest or execute you.
+
+3) The Greenwood's Welcome (EXPLORATION +WIS)
+When you lead the oppressed into the wilds, roll+WIS.
+ WIN: A hidden sanctuary appears where they are safe and fed - feasting hall, cave village, or floating island.
+ HIT: Refuge exists but something dangerous shares it; the group must face a threat together.
+ MISS: You've trespassed on an older god's domain; hostile forces emerge to claim you all.
+
+4) Puck's Bargain (THEMATIC)
+When you offer a deal to someone desperate, they must accept or refuse before you finish speaking. If accepted, both parties are bound by fae rules - lies become physical wounds (Harm 1 per lie), broken promises transform the oathbreaker in some fitting way. You gain a Clue about their deepest desire.
+
+5) Hooded Vanish (STEALTH)
+When you disappear into a crowd or forest, you're simply gone. Magical tracking fails unless they seek you for selfless reasons. While vanished, you may move to any location within sight and reappear there unseen.
+
+6) The Last Laugh (NARRATIVE +DEX)
+When you escape certain doom, roll+DEX to leave behind a mocking token - crown of brambles, noose that fits their neck, or defaced family crest.
+ WIN: They confront it and are so enraged they make a tactical error.
+ HIT: They are mocked but remain cautious; the insult lingers in their minds.
+ MISS: The token backfires and reveals something embarrassing about you instead.
+

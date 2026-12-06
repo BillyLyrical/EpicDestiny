@@ -1,0 +1,50 @@
+[II] Doctor | Heart: 3
+Caster: Level II: Arcane (Transmutation), Eldritch (Necromancy)
+Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Medical)
+
+A maestro of flesh and scholar of suffering, the Doctor wears their brilliance like a top hat - tall, imposing, and slightly askew. They heal with one hand and dissect with the other, never quite deciding which act pleases them more. Every cure they administer carries the seed of a greater malady; every patient becomes both beneficiary and experiment. Their arrogance is absolute: death itself is merely an unskilled surgeon making crude cuts where precision should reign.
+
+Cantrips:
+- Sterile Field: A gesture banishes filth and infection from any surface within arm's reach.
+- Bone's Whisper: Tap a rib or skull to learn the cause of death of whoever it belonged to.
+- Leech's Pact: Place a leech that absorbs poison or disease, transferring it into itself.
+- Hysteria's Visage: Flash your surgical tools to make the weak-willed faint or flee in terror.
+- Clockwork Pulse: Wind a key inserted in a patient's chest to restart their failing heart.
+- The Lancet's Lullaby: A scalpel's cut sings, soothing all pain into numbness for one hour.
+
+1) The Chirurgeon's Sovereign Hand (Risk +INT)
+When you perform a medical procedure beyond mortal skill on a living subject, roll+INT.
+ WIN: The patient is fully restored and gains one lasting boon of your choice - increased strength, immunity to disease, or enhanced senses.
+ HIT: They are healed but develop a side effect; the GM chooses from dependency on your treatments, physical mutation, or psychological change.
+ MISS: The procedure succeeds at terrible cost; the patient loses something vital such as memory, organ function, or years of life, and you gain Harm 1 from their suffering.
+
+2) Aesthetic Dismemberment (Combat +DEX)
+When you dismantle a living body with clinical precision in combat or to harvest parts, roll+DEX.
+ WIN: Choose two: no pain felt, perfect organ or limb extracted without killing them, subject remains conscious and coherent, wound does not bleed.
+ HIT: Choose one of the above; additionally the subject screams or bleeds profusely despite your skill.
+ MISS: You extract what you need but kill the subject; their body collapses into ruin as you work.
+
+3) The Grand Incision (Magic +WIS)
+When you cut open reality along surgical lines to glimpse its inner workings, roll+WIS.
+ WIN: Ask the GM three questions about the fundamental nature of whatever you examine; they must answer truthfully.
+ HIT: You see too much; ask two questions but something in the depths notices your intrusion and will seek you out.
+ MISS: The incision opens wider than intended; a thing from within reality crawls out, dealing Harm 2 to you and one other person nearby.
+
+4) Physician's Divine Arrogance (Social +CHA)
+When you declare a diagnosis with absolute authority over someone's body or fate, roll+CHA.
+ WIN: Their body obeys your prognosis; heal them completely, induce sleep, paralyse them, or make them believe anything about their condition.
+ HIT: They believe you but the cure is worse than the disease; they gain a new ailment alongside the relief.
+ MISS: Your authority cracks; they see through your confidence and turn on you with contempt or violence.
+
+5) The Elegant Vivisection (Exploration +INT)
+When you dissect a corpse to uncover its secrets, roll+INT.
+ WIN: The dead confess their truths to you; learn three facts about them, their death, or what they knew in life.
+ HIT: They whisper something they should not know; one true fact plus one prophetic warning about your own future.
+ MISS: The corpse animates briefly in rage at your intrusion, dealing Harm 1 to you before collapsing again.
+
+6) The Operative Theatre (Thematic +CHA)
+When you turn a space into your surgical domain for an extended procedure or experiment, roll+CHA.
+ WIN: The room obeys your will; tools appear as needed, light bends to illuminate perfectly, pain is optional for subjects, and time seems to slow.
+ HIT: The room cooperates but hungers for more; after the procedure it demands another subject or it will decay.
+ MISS: The space rejects you; instruments fail, lights flicker out, and your patient suffers unnecessarily while you fumble.
+

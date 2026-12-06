@@ -1,0 +1,38 @@
+[I] Soldier | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Martial) Armour(Heavy) Mobility(Foot) Kit(Combat)
+
+The Soldier is a veteran of pitched battle and long campaigns, shaped by drill, oath, and the shared burden of war. They fight not for glory but because someone must stand where others would fall. Their strength lies in discipline under pressure, loyalty to comrades, and the grim ability to endure what breaks lesser men. Yet every victory leaves its mark, and the weight of command and loss accumulates like scars on old iron.
+
+1) By The Book (Risk +INT)
+When you rely on drilled training to handle an unfamiliar or chaotic situation, roll+INT.
+ WIN: Your discipline cuts through confusion; you act decisively and gain a clear advantage over your opponents.
+ HIT: You respond correctly but rigidly; choose one: you succeed but leave yourself exposed, or you succeed but your allies must adapt to your method.
+ MISS: Doctrine fails against reality; the situation escalates and someone nearby takes Harm 1 from your misjudgement.
+
+2) Brothers In Arms (Combat +STR)
+When you fight shoulder-to-shoulder with a named ally, roll+STR.
+ WIN: You move as one; deal Harm 3 to your target and neither of you is harmed.
+ HIT: Your coordination holds but at cost; choose one: you take Harm 1, your ally takes Harm 1, or you deal only Harm 2.
+ MISS: The enemy breaks through your formation; both you and your ally take Harm 2.
+
+3) The Weight Of Command (Social +CHA)
+When you issue orders to others in a tense or dangerous moment, roll+CHA.
+ WIN: They follow without question and the situation improves for everyone involved.
+ HIT: They obey but pay a price; choose one: they take Harm 1 following your order, they succeed but resent you afterward, or they need more time than you have.
+ MISS: Your authority cracks; someone openly disobeys or misinterprets your command, worsening the situation.
+
+4) Hold The Line (Permission)
+When you declare you will not retreat and plant yourself against an advancing threat, no force can push you back until you take Harm 3. While holding, allies behind you are protected from that threat's direct attacks. You may choose to release your stance at any time.
+
+5) For King And Country (Thematic +WIS)
+When you invoke a shared oath, cause, or loyalty to rally others facing despair, roll+WIS.
+ WIN: Their spirits lift; they act with renewed purpose and one of them gains a Clue about what truly matters in this situation.
+ HIT: They are stirred but divided; choose one: some follow while others hesitate, they fight harder but question the cost afterward, or their loyalty is proven but at Harm 1 to themselves.
+ MISS: Your words ring hollow; someone reveals a doubt that spreads, and morale drops for everyone present.
+
+6) Scars Of War (Recovery +CON)
+When you push through physical or emotional trauma that would break others, roll+CON.
+ WIN: You endure without lasting damage; the pain passes and you continue as before.
+ HIT: You survive but it marks you; choose one: you gain a permanent scar or limp, you become harder to reach emotionally, or you need rest that others do not.
+ MISS: The trauma overwhelms you; you collapse or freeze, taking Harm 2 and requiring aid before acting again.
+

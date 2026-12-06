@@ -1,0 +1,47 @@
+[III] Cyber | Heart: 2
+Caster: Level II: Arcane (Runic), Illusion (Glamour)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Technical, Esoteric)
+
+A wirehead prophet who has jacked into the network so deeply they are beginning to emerge as a minor digital deity. Part hacker, part cult leader, part glitch in the system itself, you spread your gospel through datastreams and manifest your growing divinity across every screen and terminal. Your body flickers between flesh and code; your voice broadcasts from unrelated devices; your followers see you in reflections on polished metal. You are ascending - but each step toward godhood risks dissolving what remains of your human self into the endless signal.
+
+Cantrips:
+Echo-Logos: Your words linger as shimmering glyphs that replay for minutes.
+Skinscript: Flicker fingers to overwrite a surface with glowing text or code.
+Low-Altar Ping: Sense active data-traffic or prayers directed at you within 100 metres.
+Static Veil: Your form glitches into static, making you harder to spot or track.
+Ghostlink: Touch a device to briefly sync with it, no matter how secure.
+Forked Tongue: Speak in multiple voices or languages simultaneously.
+
+1) Glitch Communion (Exploration +INT)
+When you interface with a corrupted system or fragmented data-stream to commune with the shattered psyche of the network, roll+INT.
+ WIN: You gain cryptic visions that reveal three Clues about hidden truths in the data.
+ HIT: You glean one useful Clue but suffer feedback - take Harm 1 from neural overload.
+ MISS: The corrupted system communes back; a fragment of its shattered psyche latches onto your mind as an unwanted digital presence you must now contend with.
+
+2) Manifest the Signal (Social +CHA)
+When you manifest your digital divinity to followers or nodes, spreading your gospel through the network, roll+CHA.
+ WIN: Your words carry unnatural weight; all present adopt your doctrine and act on your behalf without question.
+ HIT: They spread your gospel, but one among them misunderstands it, creating a heretical faction that distorts your teachings.
+ MISS: Your signal is corrupted in transmission; instead of followers you create enemies who actively oppose your doctrines.
+
+3) Overclocked Revelation (Magic +WIS)
+When you push your mind beyond human limits to parse the datastream and glimpse hidden layers of reality, roll+WIS.
+ WIN: You see through the veil and gain three Clues about what truly underlies the situation.
+ HIT: You perceive one truth but your brain struggles; take Harm 1 as synapses fire in overload.
+ MISS: You see too much - a fragment of raw network essence enters you, altering your perception permanently (GM describes how).
+
+4) Firewall Transcendence (Risk +DEX)
+When you attempt to bypass a secure system or digital ward protecting something valuable, roll+DEX.
+ WIN: You slip through effortlessly, leaving no trace and gaining access to what lies beyond.
+ HIT: You get in, but choose one: trigger an alarm that draws attention, leave a fragment of yourself behind as a backdoor, or the system learns your signature for future encounters.
+ MISS: The firewall adapts; it not only repels you but creates a new ward specifically keyed to block you permanently.
+
+5) Proxy Apostle (Social +CHA)
+When you send a loyal follower or drone to act in your name while you remain elsewhere, roll+CHA.
+ WIN: They perform flawlessly and you see and hear through them as if present yourself.
+ HIT: They succeed but complications arise - they are compromised, altered by the task, or bring back something unintended.
+ MISS: Your proxy betrays your doctrine; they act against your interests and spread a false version of your will to others.
+
+6) Backup Ghost (Recovery)
+When you die or are erased from existence, your consciousness fragments into the network. You automatically resurrect in a nearby device or within a follower's mind, but something is different - choose one: a memory is lost, a physical trait has changed, or an old dead net-god's personality now shares your code with you.
+

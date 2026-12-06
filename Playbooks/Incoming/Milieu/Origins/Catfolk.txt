@@ -1,0 +1,41 @@
+[I] Catfolk | Heart: 2
+Signature: Looks(Exotic) Background(Underworld) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A solitary predator who moves through the world with quiet grace and insatiable curiosity. You investigate out of instinct rather than duty, approach danger from the shadows, and connect with others through subtle charm rather than force. Your independence is both your strength and your flaw - you can survive alone but sometimes choose to when connection would serve better.
+
+1) Curious Investigation (Exploration +INT)
+When you put yourself at risk to check something out, roll+INT.
+ WIN: You learn what's there and gain a Clue about it.
+ HIT: You learn what's there but the GM tells you how your curiosity gets you in trouble.
+ MISS: Both - you don't fully understand what you found AND you're in trouble because of it.
+
+2) Prowl Through Shadows (Stealth +DEX)
+When you move through darkness or shadows to approach unseen, roll+DEX.
+ WIN: You reach your destination unseen and gain a positional advantage.
+ HIT: You arrive unseen but choose one: you're out of position for what comes next, or something noticed you pass.
+ MISS: You're spotted and the GM tells you how the situation escalates.
+
+3) Claw and Bite (Combat +STR)
+When you attack with your natural weapons, roll+STR.
+ WIN: Deal Harm 2 and choose one: avoid harm yourself, impress a witness, or learn something about your target.
+ HIT: Deal Harm 1 but choose one: take Harm 1, lose your claws temporarily, or attract unwanted attention.
+ MISS: Your attack fails and you take Harm 1 from the counter-attack.
+
+4) Purr to Soothe (Social +CHA)
+When you purr to calm or charm someone, roll+CHA.
+ WIN: They're calmed and will do one thing to please you; they owe you a favour.
+ HIT: They're calmed but choose one: they ask for something in return, they need proof first, or they have a hidden agenda.
+ MISS: They're annoyed or suspicious and the GM tells you how this backfires socially.
+
+5) Catnap Anywhere (Recovery +WIS)
+When you take a short rest in any spot, roll+WIS.
+ WIN: Heal Harm 2 and choose one: clear a condition, gain an insight about your surroundings, or purr loudly enough to be heard.
+ HIT: Heal Harm 1 but choose one: attract unwanted attention, disturb someone's sleep, or shed fur everywhere.
+ MISS: You sleep too deeply and miss something important; the GM tells you what.
+
+6) Nine Lives (Thematic +CON)
+When you suffer a mortal wound (Harm 5), roll+CON.
+ WIN: Cheat death and heal to Harm 2; you feel renewed.
+ HIT: Cheat death but suffer a permanent scar or injury that the GM describes.
+ MISS: You die, but not before managing one last act - describe it.
+

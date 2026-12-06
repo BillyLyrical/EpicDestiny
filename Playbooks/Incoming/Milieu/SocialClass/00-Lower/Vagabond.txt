@@ -1,0 +1,41 @@
+[I] Vagabond | Heart: 2
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+The vagabond lives off the world's discards and tells grand tales of places they've never been. They camp anywhere, hitch rides from strangers, and vanish when things get sticky. Their stories blur truth until even they believe them - a performance of adventure to mask the squalor beneath. Freedom is everything; being tied down, owned, or needed terrifies them more than starvation.
+
+1) Scrounge (Risk +DEX)
+When you search for food or supplies among discarded things, roll+DEX.
+ WIN: Find what you need plus something unexpected of value.
+ HIT: Find it, but choose one: it's spoiled or cursed; you attract unwanted attention; you find less than expected.
+ MISS: You find nothing useful and suffer Harm 1 from exposure, injury, or a trap while searching.
+
+2) Hitchhike (Social +CHA)
+When you flag down a stranger to take you somewhere, roll+CHA.
+ WIN: They agree and choose one: offer you something else you need; tell you something important; become your temporary ally.
+ HIT: They agree but demand something specific in return that you must provide before or during the ride.
+ MISS: They refuse or betray you; suffer Harm 1 or lose something valuable to them.
+
+3) Vagabond's Freedom (Thematic +WIL)
+When someone tries to bind you - contract, oath, chain, order, or debt - roll+WIL.
+ WIN: Break free and choose one: gain an advantage or opportunity; attract the favour of someone important; learn a useful clue about your situation.
+ HIT: Escape but suffer Harm 1, lose something dear, or attract unwanted trouble.
+ MISS: They succeed in binding you to their terms; accept the obligation or face immediate consequences.
+
+4) Tall Tale (Performance +CHA)
+When you spin stories of past adventures to impress or manipulate listeners, roll+CHA.
+ WIN: Choose two: gain respect and admiration; secure an advantage or opportunity from them; learn information they possess.
+ HIT: Choose one only.
+ MISS: Your story backfires; they see through it, mock you openly, and distrust everything else you say.
+
+5) Up and Leave (Stealth +WIS)
+When you decide to vanish from a place entirely, roll+WIS.
+ WIN: You're gone yesterday; nobody knows where or how, and no one remembers you. Take something or someone important with you too.
+ HIT: You disappear but leave behind a debt, trouble, or obligation for someone else to deal with.
+ MISS: You're caught trying to leave or forced back by circumstances beyond your control.
+
+6) Vagabond's Eye (Exploration +INT)
+When you survey unfamiliar territory to orient yourself, roll+INT.
+ WIN: Ask the GM two questions from this list: What is the biggest threat here? What is the best way in or out? What is most valuable here? Who is in control? What is not what it seems? What is about to happen?
+ HIT: Ask one question only.
+ MISS: Ask one question but the GM lies to you or misleads you deliberately.
+

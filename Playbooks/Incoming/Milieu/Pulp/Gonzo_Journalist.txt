@@ -1,0 +1,41 @@
+[II] Gonzo Journalist | Heart: 2
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Vehicle) Kit(Subterfuge)
+
+The Gonzo Journalist plunges into every story personally, reporting from within the chaos with wild exaggeration and fearless excess. They consume drugs and alcohol to push past normal perception, embark on dangerous road trips, rally followers to their causes, and investigate conspiracies that powerful people want buried. Their writing creates both fame and enemies, and they always take risks for the sake of thrill and curiosity - buying the ticket and taking the ride no matter where it leads.
+
+1) Gonzo Journalism (Social +CHA)
+When you write about your experiences in a wild, exaggerated style for publication, roll+CHA.
+ WIN: Your article is a sensation. You gain a loyal fanbase and your reputation as fearless spreads. Choose one person or organisation mentioned - they must respond to you within the day.
+ HIT: Your article gains attention but also stirs up trouble. You gain some fame and make at least one enemy who will try to discredit or confront you.
+ MISS: You offend someone powerful or dangerous with your writing. They take immediate action against you, such as sending thugs, filing a lawsuit, or publicly denouncing you.
+
+2) Fear and Loathing (Risk +CON)
+When you consume copious amounts of drugs and alcohol to push past normal perception, roll+CON.
+ WIN: You enter a state of heightened awareness and creativity. Ask the GM one question about what is really going on - they must answer honestly. You gain 1 Clue.
+ HIT: You enter a state of paranoia and hallucination mixed with insight. Ask the GM one question but they may answer in a cryptic or misleading way. You still gain 1 Clue, though it may be hard to interpret.
+ MISS: You overdose or black out. Take Harm 2 and lose track of time - when you come to, something has changed without your knowledge.
+
+3) Savage Journey (Exploration +WIS)
+When you embark on a road trip with a companion toward some destination or goal, roll+WIS.
+ WIN: You reach your destination safely and have a memorable adventure along the way. Your companion gains a lasting bond with you and you both gain 1 Clue about what awaits at your destination.
+ HIT: You reach your destination but choose one: you lose something valuable (gear, money, or time), you attract unwanted attention from pursuers, or you alienate your companion who now distrusts you.
+ MISS: You get lost, stranded, or arrested along the way. Take Harm 1 and your companion must decide whether to wait for you or continue without you.
+
+4) Freak Power (Performance +CHA)
+When you rally people to your cause or ideology with a passionate speech or performance, roll+CHA.
+ WIN: You gain a large and enthusiastic following. Make one demand of them - they will comply immediately. They also spread word of your cause to others.
+ HIT: You gain a small but loyal following. Make one request of them - they will consider it seriously and likely agree unless doing so would cost them dearly.
+ MISS: You gain a hostile and violent opposition instead. A rival faction or group forms specifically to counter you, and they take immediate aggressive action.
+
+5) Strange Rumblings (Thematic +INT)
+When you investigate a mystery or conspiracy by following leads and connecting dots, roll+INT.
+ WIN: You uncover the truth and have proof to back it up. Gain 2 Clues about what is really going on, including who is responsible.
+ HIT: You uncover some clues but choose one: they are incomplete (you know part of the story), they are dangerous (someone notices you investigating), or they are false (a red herring that misleads you).
+ MISS: You uncover nothing useful or something worse - a clue that leads you deeper into danger. Take Harm 1 from the stress and exposure.
+
+6) Buy the Ticket, Take the Ride (Risk +DEX)
+When you take a risk for the sake of thrill or curiosity rather than necessity, roll+DEX.
+ WIN: You pull it off with style and flair. Impress someone important or gain something useful like an invitation, item, or piece of information.
+ HIT: You pull it off but choose one: you suffer Harm 1, you cause collateral damage that draws attention, or you create a complication that will trouble you later.
+ MISS: You fail spectacularly and face the consequences - public humiliation, injury (Harm 2), or losing something important in the attempt.
+

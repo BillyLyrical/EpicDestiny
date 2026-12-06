@@ -1,0 +1,41 @@
+[II] Reluctant Barbarian | Heart: 3
+Signature: Looks(Imposing) Background(Rural) Drive(Survival) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Combat, Survival)
+
+This warrior never wanted glory - they wanted to farm turnips in peace. Fate, dragons, and meddling gods conspired otherwise, forcing an axe into their hand and a scowl onto their face. Every heroic deed pulls them further from the simple life they crave, making their grumbling both funnier and more tragic with each victory. They fight well but complain worse, protecting everyone while pretending to resent it. Their competence is a curse: the better they perform, the more the world demands of them.
+
+1) Reluctant Fury (COMBAT +STR)
+When you are finally pushed too far and enter battle against your will, roll+STR.
+ WIN: Your pent-up rage terrifies foes - they hesitate or flee; deal Harm 2 to the nearest attacker.
+ HIT: You fight well but your heart's not in it - deal Harm 1, then after combat snap at an ally or break something valuable.
+ MISS: You freeze momentarily - take Harm 2 from the next attack against you.
+
+2) Stubborn Pacifism (RISK +WIS)
+When you try to avoid violence through stubborn annoyance rather than cleverness, roll+WIS.
+ WIN: They back off or you find a way out without bloodshed.
+ HIT: Choose one - reluctantly fight but take Harm 1 from grumbling distraction; or avoid the fight but they take something (or someone) you care about.
+ MISS: Fate ensures the fight finds you anyway, with reinforcements arriving to join it.
+
+3) The Land Remembers Me (EXPLORATION +WIS)
+When you return to a place you once called home, roll+WIS.
+ WIN: The soil, stones, or old neighbours offer aid - restore 1 Heart, gain useful advice, or learn a hidden truth.
+ HIT: You're welcomed but it's bittersweet - stay longer and you'll be tempted to abandon your quest for good.
+ MISS: Time has not been kind - ruin, corruption, or strangers now rule here; take Harm 1 from the shock.
+
+4) Cursed With Competence (NARRATIVE)
+When you succeed at something heroic despite your protests, fate tightens its grip. Choose one:
+- The people now expect more from you (gain a troublesome follower).
+- The gods nod in approval (a divine omen or burden appears).
+- Your old life feels further away (lose connection to home but resist nostalgia).
+
+5) "Fine, I'll Do It" (RISK +CON)
+When you take on a dangerous task while loudly expressing your displeasure, roll+CON.
+ WIN: Spite fuels you - complete the task successfully and they must pay you or owe you a favour.
+ HIT: You succeed but gain a Condition (Annoyed, Exhausted, or Regretful) that lasts until addressed.
+ MISS: The task overwhelms your grumbling resolve - take Harm 2 and the situation worsens for everyone.
+
+6) Call Out Their Filth (SOCIAL +CHA)
+When you publicly shame civilization's greed, cowardice, or hypocrisy, roll+CHA.
+ WIN: They crumble under your glare - choose one: they act rightly, fall silent, or turn on each other.
+ HIT: You expose them but gain an enemy who remembers; take Harm 1 from their retaliation later.
+ MISS: Your words bounce off - they mock you back and an ally distances themselves in embarrassment.
+

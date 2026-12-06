@@ -1,0 +1,47 @@
+[I] Leprechaun | Heart: 2
+Caster: Level I: Illusion (Charm, Glamour)
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+Small, cunning fey creatures who hoard gold and weave binding deals. They appear as ragged old men in buckled shoes but are ancient, greedy, and dangerously clever. Their promises are double-edged, their gifts cursed, and their laughter carries the weight of centuries of outwitting those larger than themselves. To deal with a leprechaun is to dance on the edge of ruin or fortune - never both at once, but always one or the other.
+
+Cantrips:
+- Make a coin appear in your palm from thin air
+- Cause a small object to vanish into mist
+- Create a puff of green smoke that obscures briefly
+- Make a lock click open as if by magic
+- Cause a person's shoes to feel suddenly heavy or light
+- Produce the sound of distant laughter or tinkling bells
+
+1) Gold-Bound Oath (Social +CHA)
+When you extract a promise from someone, binding it to your hidden gold, roll+CHA.
+ WIN: The oath is absolute; breaking it costs them dearly.
+ HIT: They are bound but will seek loopholes or revenge later.
+ MISS: The oath binds you as tightly as them, in ways you did not foresee.
+
+2) Cursed Gift (Crafting +INT)
+When you craft an object imbued with fey magic to give as a gift, roll+INT.
+ WIN: The recipient gains the boon you intended, unaware of the hidden curse.
+ HIT: The curse manifests immediately; they know you are responsible.
+ MISS: The curse strikes you first or the object is ruined beyond use.
+
+3) Vanishing Act (Stealth +DEX)
+When you disappear in a puff of smoke or mist to escape danger, roll+DEX.
+ WIN: You vanish without trace, leaving no clue to your whereabouts.
+ HIT: You disappear but leave behind a telltale sign or reappear inconveniently.
+ MISS: You are trapped mid-vanish or appear somewhere far more dangerous.
+
+4) Rainbow's End (Risk +DEX)
+When you lure someone on a chase toward the end of a rainbow, roll+DEX.
+ WIN: They are caught in your trap and you escape with your gold intact.
+ HIT: The chase works but they grow wise to your game or the rainbow leads somewhere perilous for both of you.
+ MISS: They catch you instead or the trap backfires spectacularly on you.
+
+5) Fey Bargain (Social)
+When you offer someone a deal that seems too good to be true, they must choose: accept and gain the stated benefit but owe you one favour of your choosing later, or refuse and suffer Harm 1 as the fey magic recoils back on them.
+
+6) Hoard's Heart (Magic +WIS)
+When you draw on the accumulated magic of your gold hoard to affect something beyond yourself, roll+WIS.
+ WIN: Your effect succeeds fully as described.
+ HIT: It works but your hoard visibly diminishes or attracts unwanted attention.
+ MISS: The magic twists, affecting you or someone else instead of your target.
+

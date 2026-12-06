@@ -1,0 +1,38 @@
+[III] The Quaesitor | Heart: 3
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+You do not hunt sinners; you manufacture them. Your robes of office conceal the knife, and your righteous indignation is a tool as sharp as any blade. The higher they stand, the harder you make them fall - on your terms, for your purposes. Remember this: no one emerges from the inquisition clean, least of all the accuser.
+
+1) The Fishing Expedition (Exploration +INT)
+When you launch an investigation with deliberately broad scope, roll+INT.
+ WIN: You uncover enough dirt to bury your target and gain leverage over their allies.
+ HIT: You find something, but choose one: it is not what you wanted; your methods draw uncomfortable scrutiny from oversight bodies.
+ MISS: The expedition yields nothing on your target, but exposes a vulnerability in your own position that enemies will exploit.
+
+2) Perjury Trap (Social +WIS)
+When you corner a witness into contradicting themselves under pressure, roll+WIS.
+ WIN: They perjure themselves spectacularly; their credibility crumbles before everyone present.
+ HIT: They slip up, but choose one: they realise the trap and immediately lawyer up; your own past inconsistencies resurface for others to examine.
+ MISS: They do not contradict themselves; instead they expose a fatal flaw in your case that undermines your authority.
+
+3) Moral Outrage as a Weapon (Narrative +CHA)
+When you frame your target's sins as an existential threat to society, roll+CHA.
+ WIN: The media and public turn on them like a pack of wolves; their world collapses overnight.
+ HIT: The narrative sticks, but choose one: it is so overblown that backlash begins to form; your own vices are now fair game for exposure.
+ MISS: The public laughs at the outrage; your target emerges more sympathetic and you look petty by comparison.
+
+4) The Expanding Probe (Thematic)
+You may always justify expanding an investigation beyond its original scope. When you do, the GM names what new territory you have opened and who now considers themselves a target of your inquisition. You gain access to their records, associates, and secrets - but they will not forget this transgression.
+
+5) Immunity for the Little Fish (Social +CHA)
+When you offer a deal to a subordinate to flip on their boss, roll+CHA.
+ WIN: They sing like a canary; your case tightens with damning testimony that cannot be ignored.
+ HIT: They cooperate, but choose one: they hold back the most damaging details for themselves; their testimony is shaky and will crumble under vigorous cross-examination.
+ MISS: They take your deal then betray you instead, feeding information to your target about your entire strategy.
+
+6) The Reckoning (Yours) (Risk +CON)
+When your past zealotry comes back to haunt you in the form of scrutiny or indictment, roll+CON.
+ WIN: You survive the examination; your reputation is tarnished but intact, and you may continue your work.
+ HIT: You weather the storm, but choose one: your allies abandon you to save themselves; you become a cautionary tale that weakens future inquisitors' authority.
+ MISS: The reckoning consumes you. You are removed from power, disgraced, and replaced by someone who will finish what you started - including investigating you.
+

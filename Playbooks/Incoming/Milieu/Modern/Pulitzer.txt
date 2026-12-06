@@ -1,0 +1,38 @@
+[II] Pulitzer | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld, Trade) Drive(Curiosity, Ambition) Weapon(Improvised) Armour(Light) Mobility(Foot, Vehicle) Kit(Subterfuge, Scholarly)
+
+A shadowrunner journalist who trades in secrets and spins truth into leverage. You dig up dirt on the powerful, manipulate media narratives to shape reality, and maintain a web of informants across the district. Your investigations expose corruption but also create enemies; every story you break makes someone rich or ruined. You know that information is currency and reputation is everything - until it isn't.
+
+1) Dig for Dirt (Exploration +INT)
+When you investigate a target, rummage through records, or pursue a lead on someone's hidden life, roll+INT.
+ WIN: You uncover a solid secret worth one Clue plus leverage over your target.
+ HIT: You find something useful but choose 1: the trail leads to a bigger fish; your snooping is noticed by a mid-level fixer; you learn a truth that complicates your own position.
+ MISS: Your investigation exposes you instead - someone discovers what you're digging for and moves first against you.
+
+2) Spin the Story (Social +CHA)
+When you pitch a story, manipulate media coverage, or shape public perception of an event, roll+CHA.
+ WIN: You control the narrative completely; your version becomes accepted fact across the district.
+ HIT: Your spin works but choose 1: a rival outlet runs a counter-story; your source demands more payment; the story attracts unwanted attention from authorities.
+ MISS: The story backfires - your target's PR machine outspins you and you look foolish in print.
+
+3) Burn a Source (Risk +WIS)
+When you have an informant at risk or need to sacrifice one contact to save another, roll+WIS.
+ WIN: You protect the valuable source while eliminating the liability; gain one Clue about your target's operations.
+ HIT: The source survives but is compromised - they'll be less useful next time and may demand protection money.
+ MISS: Your informant is caught or killed; you lose them permanently and their death draws attention to your network.
+
+4) Expose (Narrative +INT)
+When you publish damaging information, reveal a secret publicly, or drop evidence on someone's doorstep, roll+INT.
+ WIN: The exposure devastates your target - they must flee, resign, or pay you off handsomely within 24 hours.
+ HIT: Your target is damaged but not destroyed; choose 1: they retaliate against an associate of yours; the exposure reveals something embarrassing about you too; a bigger player steps in to protect them.
+ MISS: The exposure fails - your evidence is discredited, buried by lawyers, or proven forged.
+
+5) Go Undercover (Stealth +DEX)
+When you assume a false identity, blend into a new environment, or pose as someone else to gather information, roll+DEX.
+ WIN: Your cover is perfect; you gain access and can operate freely for the duration of the scene.
+ HIT: You maintain your cover but choose 1: you must act against your instincts; someone suspicious watches you closely; your disguise limits what you can do.
+ MISS: Your cover is blown - you're exposed as an imposter and must flee or fight your way out.
+
+6) Trade Secrets (Social +CHA)
+When you exchange information with another party, barter secrets for favours, or negotiate using knowledge as currency, make a deal without rolling. You gain one Clue or piece of leverage from the other party, but they learn something about you too - state what they discover and how it might be used against you later.
+

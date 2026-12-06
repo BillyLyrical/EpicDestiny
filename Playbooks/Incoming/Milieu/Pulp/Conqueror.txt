@@ -1,0 +1,41 @@
+[III] Conqueror | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Superior) Mobility(Ridden) Kit(Influence)
+
+You do not merely win battles; you remake the map itself. Where others see borders, you see lines to be erased and redrawn in your favour. Your armies march not for glory but for dominion, and every victory breeds new enemies who will one day rise against your throne. You lead from the front when it matters, intimidate when words fail, and never show mercy that might be mistaken for weakness. Yet each conquest demands a price: loyalty curdles into resentment, allies become rivals, and the weight of ruling grows heavier than the sword you wield to take power.
+
+1) Blood and Iron (COMBAT +STR)
+When you lead your forces into decisive battle against a rival army or warband, roll+STR.
+ WIN: You crush them. They flee or break, and you gain control of the field plus one Clue about their remaining strength or plans.
+ HIT: You win but choose one: your veterans suffer Harm 2 from exhaustion and wounds; your allies grumble that you risked too much; a surviving enemy leader escapes to rally again.
+ MISS: Your charge falters. The enemy breaks through your line, inflicting Harm 3 on your standard-bearer or second-in-command, and they seize the high ground.
+
+2) Divide and Conquer (SOCIAL +CHA)
+When you sow discord among rival factions, offering promises or exposing secrets to turn them against each other, roll+CHA.
+ WIN: They tear each other apart while you watch from safety. You gain two Clues about their internal weaknesses.
+ HIT: They fight but choose one: your agent is exposed and must flee; you have promised something you cannot deliver; one faction now knows you manipulated them.
+ MISS: They see through your scheme and unite against you, demanding an explanation or tribute to avoid war with you directly.
+
+3) Glory in the Fray (COMBAT +DEX)
+When you join the fighting personally at a critical moment, leading by example rather than command, roll+DEX.
+ WIN: Your presence turns the tide. The enemy wavers and your troops press forward, gaining ground they could not take alone.
+ HIT: You inspire them but choose one: you take Harm 2 from a lucky strike; your reckless charge leaves your flank exposed; you kill a foe who might have been useful alive.
+ MISS: Your boldness becomes rashness. An enemy warrior singles you out, inflicting Harm 3 and drawing your troops into a disorganized melee around you.
+
+4) Might Makes Right (SOCIAL +STR)
+When you confront someone with raw physical presence and unyielding will to force them to submit or back down, roll+STR.
+ WIN: They yield without further argument, doing as you demand in the moment.
+ HIT: They comply but choose one: they seethe with resentment that may boil over later; they obey while secretly plotting against you; their submission is brittle and may shatter under pressure.
+ MISS: Your display of force backfires. They match your intensity or call for backup, escalating the confrontation beyond your control.
+
+5) The Art of War (RISK +INT)
+When you study maps, reports, and terrain to devise a campaign strategy before committing forces, roll+INT.
+ WIN: You identify the enemy's fatal weakness and position your forces to exploit it. Gain one Clue about their supply lines or command structure.
+ HIT: Your plan has merit but choose one: it requires more troops than you have readily available; it will take weeks to execute, during which the enemy may adapt; success depends on a risky flanking maneuver through difficult terrain.
+ MISS: You misread the situation entirely. The enemy anticipates your move and sets an ambush, forcing you to abandon your preparations under fire.
+
+6) King of Kings (THEMATIC +WIS)
+When you formally claim a conquered territory, title, or throne as your rightful possession before witnesses, roll+WIS.
+ WIN: Your claim is recognized. The people accept your rule and you gain authority over the region's resources and levies.
+ HIT: You take control but choose one: rival claimants still lurk in the shadows; the local nobility grudgingly accepts you while withholding full cooperation; maintaining order will require a permanent garrison that drains your treasury.
+ MISS: Your proclamation is challenged openly. A pretender or faction leader disputes your right, sparking immediate unrest or civil war within the territory.
+

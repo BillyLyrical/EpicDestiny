@@ -1,0 +1,32 @@
+[I] Dealer | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+You run a corner of the city where deals are struck and debts collected. Your empire is built on trust, violence, and the careful management of appearances. Every transaction is a test of loyalty; every rival's smile hides a knife. You maintain order through calculated risk, strategic generosity, and the constant threat of force - knowing that your position rests on sand and the next betrayal could come from anyone, including yourself.
+
+1) Move Product (Social +CHA)
+When you close a deal or move product to a buyer, roll+CHA.
+ WIN: The transaction is clean. You gain payment plus one Clue about the buyer's connections or plans.
+ HIT: You get paid but choose one: the buyer shortchanges you slightly; word of the deal reaches a rival; the product quality disappoints.
+ MISS: The deal collapses. You lose the product and owe the buyer Harm 1 worth of trouble - they'll make your life difficult until satisfied.
+
+2) Run the Corner (Thematic +INT)
+You command authority in your territory. When you assert control over your crew or domain, choose one: demand loyalty from a wavering subordinate; set terms for a new arrangement with a local faction; discipline someone who broke protocol. They must comply or face immediate consequences you dictate.
+
+3) Read the Player (Exploration +WIS)
+When you study someone's motives or try to see through their act, roll+WIS.
+ WIN: You discern their true intention and gain one Clue about what they're hiding or planning next.
+ HIT: You sense something is off but must choose: press them directly (risking confrontation) or watch silently (losing initiative).
+ MISS: They fool you completely. They learn your assessment of them and can exploit it, gaining leverage over you in the current situation.
+
+4) Call a Debt (Social +INT)
+When you demand payment on an old favour or debt owed to you, roll+INT. On success choose one: they pay immediately; they reveal a secret under pressure; they introduce you to someone useful. On a miss, they refuse and publicly humiliate you - your reputation for collecting takes damage and others may delay their own payments.
+
+5) Lay Low (Stealth +DEX)
+When heat comes and you need to disappear, choose one: abandon your current operation but keep your life; leave behind a decoy or scapegoat who draws attention instead; pay someone substantial protection money to look the other way. You vanish from immediate pursuit but lose whatever you sacrificed.
+
+6) Play the Long Game (Narrative +CHA)
+When you lay groundwork for future advantage at present cost, roll+CHA.
+ WIN: Your scheme takes shape. Gain two Clues about how events will unfold and position yourself to profit when they do.
+ HIT: The setup works but exposes you - a rival or authority figure notices your maneuvering and begins counter-planning against you.
+ MISS: Your long-term play backfires spectacularly. You've invested in something that actively works against you, creating a new enemy or obligation you must now manage.
+

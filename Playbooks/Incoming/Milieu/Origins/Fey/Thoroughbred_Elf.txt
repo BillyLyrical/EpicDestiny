@@ -1,0 +1,50 @@
+[II] Thoroughbred Elf | Heart: 2
+Caster: Level II: Primal (Flora), Eldritch (Curse)
+Signature: Looks(Striking) Background(Elite) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A fading line of aristocratic elves who trace their blood to the first groves. They move through the world with ritualistic grace, invoking ancestral authority and striking bargains with things older than memory. Their power is real but costly - each display draws nearer to the consuming hunger that waits at the edge of their lineage's reach. Beautiful, proud, and slowly decaying.
+
+Cantrips:
+- Cause a flower to bloom or wither instantly
+- Make your voice echo as if from great distance
+- Turn your tears into small healing drops
+- Bind a thread of spider-silk that never breaks
+- Speak one word in the tongue of fae creatures
+- Make your shadow move independently for a moment
+
+1) Blood Of The Eternal Grove (MAGIC +CON)
+When you shed your own blood on soil older than living memory, roll+CON.
+ WIN: Choose 3: land awakens to your command; regain 2d6 HP as grove nourishes you; spirit of place emerges bound to your will; your blood blooms into cursed flower beautiful and poisonous.
+ HIT: Choose 1 from above.
+ MISS: The land drinks deeply. Take Harm 2 and something ancient in the soil now knows your name.
+
+2) Gilded Masquerade (SOCIAL +CHA)
+When you don a mask and assume a false identity among strangers, roll+CHA.
+ WIN: You are utterly unrecognizable. Your lies become truth for as long as the mask remains on your face.
+ HIT: Convincing, but the mask whispers secrets to those who look too closely. One person gains a Clue about your true nature.
+ MISS: The mask fuses to your skin. You must adopt its identity permanently or take Harm 2 trying to tear it free.
+
+3) The Hollow Crown (SOCIAL +INT)
+When you invoke the authority of your lineage before those who doubt you, roll+INT.
+ WIN: Your words carry the weight of centuries. All present must obey or flee - they cannot stand and resist.
+ HIT: Authority acknowledged, but your words twist into a curse that binds you as well. State a rule; everyone including yourself must follow it.
+ MISS: Your crown cracks audibly. The shadows of your ancestors rise to claim their due - take Harm 2 and owe one ancestor a task they will name later.
+
+4) Waltz Of Thorns (COMBAT +DEX)
+When you dance in the midst of chaos or danger, roll+DEX.
+ WIN: Your movements are a weapon. Choose two foes to strike or ensnare; each takes Harm 2.
+ HIT: Your dance entrances all who watch, but you must choose: take Harm 1 yourself or lose something precious from your person.
+ MISS: The dance consumes you. For one round you act according to the GM's direction as unseen hands guide your steps.
+
+5) Echoes Of The Silver Spire (MAGIC +WIS)
+When you sing or speak in the tongue of your ancestors, roll+WIS.
+ WIN: The echoes fill the air and reality bends to your will. State one change within sight and it occurs.
+ HIT: The echoes answer but are distorted; their power is unpredictable. Your change happens with a twist you did not intend - the GM names it.
+ MISS: The spire's voice consumes you. You are deafened and disoriented, taking Harm 1, and cannot hear your own words for the rest of the scene.
+
+6) The Unseelie Bargain (RISK +INT)
+When you strike a deal with a creature of the fae or the wild, roll+INT.
+ WIN: The deal is struck on your terms. The creature is bound to fulfill its end exactly as stated.
+ HIT: The deal is made, but the creature twists its meaning. You receive what you asked for but must pay a price you did not foresee - the GM names it.
+ MISS: The creature claims a piece of your soul. Take Harm 2 and the creature gains permanent leverage over you; state what they now own of you.
+

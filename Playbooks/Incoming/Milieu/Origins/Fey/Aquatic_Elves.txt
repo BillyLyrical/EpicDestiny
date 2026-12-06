@@ -1,0 +1,50 @@
+[II] Aquatic Elf | Heart: 3
+Caster: Level I: Primal (Elemental)
+Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+Children of the deep who walk between worlds, aquatic elves carry the ocean's memory in their bones. They sing to summon tides, grow coral into living armour, and trade promises with drowned things. On land they seem alien and graceful; in water they become something older than human civilisation. Their powers draw attention from both sea and shore, and every invocation of deep magic risks attracting creatures that hunger for surface flesh.
+
+Cantrips:
+- Create a small pool of fresh water
+- Make your voice carry over waves
+- Sense nearby bodies of water
+- Cause salt to crystallise briefly
+- Emit bioluminescent light from skin
+- Slow the growth of rust on metal
+
+1) Call the Deep's Attention (Performance +CHA)
+When you sing or chant to invoke oceanic power, roll+CHA.
+ WIN: The sea answers fully. Choose one: calm turbulent waters in a mile radius; summon a pod of dolphins or school of fish to aid you for an hour; lull all creatures within earshot into trance.
+ HIT: The sea answers but demands notice. Your chosen effect occurs, but something large and ancient stirs below the surface, watching you with interest.
+ MISS: You've called too loudly. A whirlpool forms nearby or a massive sea creature breaches, drawn to your song. It regards you as either prey or potential mate.
+
+2) Read What the Water Remembers (Exploration +WIS)
+When you immerse yourself in water and focus on its history, roll+WIS.
+ WIN: You perceive three clear memories held by this water - past events, creatures that swam here, secrets dissolved into it. The GM reveals specific details.
+ HIT: You perceive one memory clearly but the water's recollections overwhelm you. You gain a Clue about the present situation but suffer Harm 1 from psychic pressure of ancient thoughts.
+ MISS: The water shows you something it wishes to forget - a horror that sank here long ago. It rises in your mind vividly, and you must flee or face Harm 2 as it manifests briefly around you.
+
+3) Grow a Shell of Living Coral (Recovery +CON)
+When threatened, you can cause coral to erupt from your skin as armour. Roll+CON.
+ WIN: Dense coral plates form over vital areas. You gain Superior armour until the coral is broken or you submerge in seawater for an hour.
+ HIT: Coral grows but erratically. You gain Standard armour, but the growth itches and restricts movement - you move at half speed on land.
+ MISS: The coral grows too much. It encases part of your body, dealing Harm 2 to you as it fuses with flesh. You must find seawater within a day or the coral dies and sloughs off painfully.
+
+4) Move as Water Moves (Stealth +DEX)
+When swimming or moving through water while hiding, roll+DEX.
+ WIN: You become indistinguishable from the current itself. No creature can spot you unless they actively search with magic or exceptional senses.
+ HIT: You move unseen but create a disturbance. Creatures notice unusual currents or pressure changes and begin searching in your general direction.
+ MISS: Your movement creates a wake that announces your presence to everything within half a mile underwater. Predators turn toward the sound of you moving.
+
+5) Strike with the Weight of the Deep (Combat +STR)
+When you drive your trident into a foe, roll+STR.
+ WIN: The pressure of ocean depths concentrates in your strike. Deal Harm 3 and choose one: the wound bleeds seawater that stings and blinds; your target is pushed back ten feet by hydraulic force; the impact cracks their bones audibly.
+ HIT: Your strike lands with deep weight but you overextend. Deal Harm 2, but your trident sticks fast - you must spend a turn wrenching it free or abandon it.
+ MISS: The water pressure rebounds through your arms. You deal no harm and suffer Harm 1 as joints in your wrists pop under the strain of channelling abyssal weight.
+
+6) Trade Promises with Drowned Things (Social +CHA)
+When you bargain with sea creatures or drowned spirits, roll+CHA.
+ WIN: They accept your terms gladly. You gain their aid, information, or passage as agreed, and they hold no grudge if circumstances change later.
+ HIT: They agree but interpret your words literally and maliciously. The deal holds, but they'll exploit any ambiguity to their advantage within a week.
+ MISS: Offended by your offer, the creature or spirit declares you trespasser on their domain. They mark you for drowning - next time you enter water near them, they attack without warning.
+

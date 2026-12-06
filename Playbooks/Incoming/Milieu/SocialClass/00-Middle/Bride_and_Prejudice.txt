@@ -1,0 +1,40 @@
+[I] Bride and Prejudice | Heart: 1
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(None) Armour(Light) Mobility(Foot) Kit(Influence)
+
+You navigate the marriage market as a battlefield of wit, reputation, and calculated risk. Your sharp tongue disarms rivals; your keen eye reads every hidden motive in the assembly room. You balance cynical manipulation against a desperate hope for genuine connection, turning every ball, dinner party, and chance encounter into an opportunity to advance yourself while exposing the pretensions of others.
+
+1) Sharp Tongue, Sharper Wit (SOCIAL +CHA)
+When you use wit or charm to disarm, insult, or outmanoeuvre someone in conversation, roll+CHA.
+ WIN: Your words land perfectly; they yield ground or reveal what they meant to hide.
+ HIT: You gain the upper hand but offend a bystander who now watches you warily.
+ MISS: Your barb backfires; they turn your own words against you and the room notices.
+
+2) Navigate the Assembly (EXPLORATION +WIS)
+When you move through a social gathering to gather information or position yourself advantageously, roll+WIS. Choose up to three:
+ - Learn who is courting whom and why
+ - Discover a secret being whispered behind fans
+ - Place yourself where important people will notice you
+ - Identify the one person everyone is avoiding
+ - Find an ally among the guests
+
+3) Engineer a Match (SOCIAL +INT)
+When you manipulate expectations to bring two parties together or drive them apart, choose:
+ - Spend a Clue to arrange a meeting between specific individuals
+ - Give a Clue to learn which match would cause the most scandal
+ - Take Harm 1 to force an unwanted suitor into public embarrassment
+
+4) Speak Your Truth (THEMATIC +CHA)
+When you risk vulnerability by speaking your genuine feelings aloud, roll+CHA.
+ WIN: They cannot dismiss what you have said; trust or admiration forms instantly.
+ HIT: Your honesty resonates but leaves you exposed to their judgement for a moment.
+ MISS: They exploit your openness, using your words to wound or control you later.
+
+5) Discern Motives (EXPLORATION +WIS)
+When someone is being polite while meaning otherwise, you perceive the gap between their words and intent without rolling. State one thing they are hiding or one desire driving them. If wrong, take Harm 1 as your misreading costs you socially.
+
+6) Command the Dance Floor (PERFORMANCE +DEX)
+When you use grace, movement, or physical presence to captivate or distract during a social event, roll+DEX.
+ WIN: You hold complete attention; rivals fade into the background entirely.
+ HIT: You command focus but tire yourself; take Harm 1 from exertion and nerves.
+ MISS: Your performance falters publicly; someone seizes the moment to upstage you.
+

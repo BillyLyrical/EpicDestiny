@@ -1,0 +1,40 @@
+[I] Orc Minions | Heart: 2
+Signature: Looks(Ragged) Background(Military) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Combat)
+
+You are not one creature but many, a writhing mass of snarling faces and crude weapons that moves as a single mind. Each body is expendable; the swarm endures. You do not fight with skill or honour - you overwhelm through weight, sacrifice the weak to save the strong, and feed on whatever falls. There is no glory in your existence, only the grim arithmetic of attrition: how many must die so that some may live another day? Your enemies see a tide of green flesh and broken teeth, and they are right to fear it. Not because you are clever or brave, but because you never stop coming until either they or you are buried under the corpses.
+
+1) Throw Your Weight (COMBAT +STR)
+When you hurl your entire mass at a target to crush it through sheer numbers, roll+STR.
+ WIN: Deal Harm 3; they are trampled and pinned, unable to act until freed.
+ HIT: Deal Harm 2, but the crush is messy - one of your own takes Harm 1 in the tangle.
+ MISS: They break through the mass, cutting down three of your number (Harm 3) while scattering the rest.
+
+2) Sacrifice One (RISK +CON)
+When you deliberately send one of your number into danger to shield or draw fire from the group, roll+CON.
+ WIN: The sacrifice takes all the damage; the swarm is unharmed and gains a clear opening.
+ HIT: The sacrifice works, but seeing their comrade fall shakes the swarm - they fight with less cohesion until the next victory.
+ MISS: The sacrifice fails to draw it away; two of your number fall (Harm 2) and the target presses its advantage.
+
+3) Roar as One (SOCIAL +CHA)
+When you unleash a unified warcry, bellowing threats and displaying your numbers to intimidate or demoralise, roll+CHA.
+ WIN: They falter with fear; choose one: they drop their weapons, back off giving you ground, or reveal what they are afraid of.
+ HIT: They hesitate, but the noise draws unwanted attention - someone else comes investigating.
+ MISS: Your bluster rings hollow; they laugh and advance with renewed confidence, closing distance on you.
+
+4) Focus the Pack (COMBAT +DEX)
+When you coordinate your attacks to bring down a single target through synchronised strikes, roll+DEX.
+ WIN: Deal Harm 3 and leave them staggered and vulnerable to follow-up.
+ HIT: Deal Harm 2, but they manage to strike back at one of your number before falling (Harm 1).
+ MISS: Your coordination breaks; they dodge the combined assault and counter-attack, taking down two of your number (Harm 2).
+
+5) Feed on the Fallen (EXPLORATION)
+When you descend on a defeated foe or abandoned cache like vultures, choose one:
+ - Strip it clean quickly for loot and resources, leaving no trace of what happened here.
+ - Take your time examining the remains to gain a Clue about who they were or what killed them, risking interruption.
+
+6) Rally from Ashes (THEMATIC +WIS)
+When, after heavy losses, you must reform and continue despite dwindling numbers, roll+WIS.
+ WIN: The survivors snap back into formation with grim determination; they fight as if nothing happened.
+ HIT: They rally, but the memory of the dead weighs on them - they will need a quick victory or morale breaks.
+ MISS: Too many have fallen; the remaining orcs look to each other and begin to scatter, abandoning the cause one by one.
+

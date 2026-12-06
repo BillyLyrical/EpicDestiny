@@ -1,0 +1,49 @@
+[II] Frank | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Kit(Technical)
+
+You are a brilliant, eccentric scientist whose workshop smells of ozone and formaldehyde. You see the world as raw material waiting to be improved, stitched together, or animated with your own hands. Your creations amaze and terrify in equal measure - you cannot help yourself, for curiosity burns hotter than caution ever could. People either adore your vision or flee from your workbench; there is no middle ground.
+
+Cantrips:
+- Spark a small electrical arc to light or distract
+- Temporarily animate a dead object for one task
+- Heal a minor wound with salve and sutures
+- Create a brief fog of chemical smoke
+- Make an object appear heavier or lighter
+- Induce a momentary fit of coughing in anyone nearby
+
+1) Eureka! (CRAFTING +INT)
+When you make a breakthrough in your experiments or inventions, roll+INT.
+ WIN: Your creation works flawlessly and grants you a powerful new tool or ally. The GM tells you one moral dilemma it creates.
+ HIT: It works but is unstable or incomplete. Choose: it attracts unwanted attention, requires constant maintenance, or has an odd personality quirk.
+ MISS: Something monstrous emerges from your workbench. It moves toward the nearest living thing and deals Harm 2 to it.
+
+2) Patchwork Creation (RISK +CON)
+When you stitch together a living (or semi-living) being from spare parts, roll+CON.
+ WIN: Your creation is functional and loyal, bearing only minor scars of its origins.
+ HIT: It works but choose one: it rebels when stressed, breaks down under strain, or speaks in unsettling ways that frighten others.
+ MISS: The abomination turns on you immediately, dealing Harm 3 to you before collapsing into twitching parts.
+
+3) Mad Scientist's Charm (SOCIAL +CHA)
+When you use your eccentric brilliance to persuade or distract others, roll+CHA.
+ WIN: They are charmed by your vision and comply fully with your request.
+ HIT: They agree but demand something in return or grow suspicious of your methods.
+ MISS: Your enthusiasm reads as madness; they flee, call for help, or draw a weapon against you.
+
+4) Tinker's Gambit (COMBAT +DEX)
+When danger strikes and you improvise a solution from gadgets at hand, roll+DEX.
+ WIN: Your contraption works perfectly, neutralising the threat and giving you the upper hand.
+ HIT: It works but is fragile; it breaks after one use or leaves you exposed to a follow-up attack.
+ MISS: The gadget malfunctions spectacularly, dealing Harm 2 to you and igniting everything flammable within arm's reach.
+
+5) Body Horror (MAGIC +WIS)
+When you modify your own body or another's in a grotesque experiment, roll+WIS.
+ WIN: The modification succeeds, granting a clear new ability. You pay the physical cost willingly.
+ HIT: It works but causes permanent disfigurement or an unstable side effect that may flare up later.
+ MISS: The subject transforms into something hostile; it immediately attacks the nearest person for Harm 2.
+
+6) Obsession's Toll (THEMATIC)
+When you push yourself past exhaustion in pursuit of your work, choose one:
+- Work through the night for a Clue, but become sluggish tomorrow.
+- Ignore injuries to recover Harm 2 now; they reopen later today.
+- Finish your task early, but everyone nearby grows cold toward you.
+

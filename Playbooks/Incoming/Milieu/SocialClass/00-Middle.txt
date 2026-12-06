@@ -1,0 +1,46 @@
+[II] Milieu / 00-Middle | Heart: 2
+Signature: Looks(Unassuming) Background(Elite) Drive(Ambition) Weapon(None) Armour(Light) Mobility(Foot) Kit(Influence)
+
+The Milieu operates from within, embedded at the centre of institutions where real power flows not through action but position. They appear as mere functionaries - clerks, assistants, middle managers - yet they orchestrate events by controlling information, access, and procedure. Their domain is the office, the filing cabinet, the chain of command; their weapons are paperwork, precedent, and the right word at the right time. To oppose them directly is to miss the point entirely: they never fight, they simply make circumstances inevitable through bureaucratic artistry.
+
+Cantrips:
+- Always find a pen that works
+- Make any document look official
+- Summon a cup of coffee at will
+- Find the shortest line anywhere
+- Make your voice carry authority in meetings
+- Know exactly when someone is lying to you
+
+1) The Right Person In The Room (Social +CHA)
+When you leverage your position to gain access to someone important or a restricted place... roll+CHA.
+ WIN: You're introduced as if it's perfectly normal; they expect you.
+ HIT: Access granted, but now you owe them a favour or must maintain the fiction indefinitely.
+ MISS: They recognise you as an imposter and alert their security.
+
+2) Paperwork Of Power (Risk +INT)
+When you use regulations, contracts, or institutional procedures to trap someone... roll+INT.
+ WIN: The target is bound by the letter of the law; they must comply.
+ HIT: They're pressured but find a loophole; however, you gain leverage for later.
+ MISS: The paperwork backfires - now YOU'RE exposed to the regulation.
+
+3) Middle Management Magic (Thematic +WIS)
+When you orchestrate events by directing others without taking direct action... roll+WIS.
+ WIN: They do exactly what's needed, believing it was their own idea.
+ HIT: They act, but with a twist that complicates matters; however, the main goal is achieved.
+ MISS: They misunderstand or deliberately sabotage; now you must deal with the fallout personally.
+
+4) The Office Is Everywhere (Permission)
+At any time, declare your current location an extension of your office for one scene. You have access to files, communications, and supplies as if at your desk. This draws attention from those who know where your actual office is.
+
+5) Blame The Bureaucracy (Social +CHA)
+When you need to deflect responsibility or pin blame on someone else... roll+CHA.
+ WIN: The target accepts full responsibility; no one suspects foul play.
+ HIT: Blame is shifted, but the target now knows and will seek revenge.
+ MISS: Everyone sees through it; your credibility is damaged.
+
+6) Institutional Memory (Exploration +INT)
+When you need to know what happened before or find a precedent... Choose one:
+- Learn the truth about any past event within your organisation's records (cost: reveal this knowledge publicly).
+- Discover someone's hidden history or secret (cost: they learn you're investigating them).
+- Find a legal loophole to exploit (cost: it closes permanently after use).
+

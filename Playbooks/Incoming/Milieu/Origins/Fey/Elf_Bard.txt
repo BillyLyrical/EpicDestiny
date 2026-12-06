@@ -1,0 +1,41 @@
+[II] Elf Bard | Heart: 2
+Caster: Level II: Illusion (Charm), Eldritch (Necromancy)
+Signature: Looks(Striking) Background(Outsider) Drive(Curiosity) Weapon(Light) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Elf Bard knows that every story has a shadow side and every happy ending demands payment. Their art is not mere entertainment but a transaction with the dark - songs that heal also wound, charms that bind also enslave, truths revealed that cannot be unlearned. They walk between beauty and terror, creating and destroying in equal measure, forever chasing the next tale while paying the price in memories, sanity, or soul. Their lute is both instrument and weapon; their voice shapes reality but at a cost they alone must bear.
+
+Cantrips: Hum a tune that calms one creature for a moment. Make your voice carry across great distance briefly. Create a small illusion of light or sound lasting seconds. Charm one small animal to approach you willingly. Reveal whether someone nearby is lying when asked one question. Mend a minor tear in cloth or paper with song.
+
+1) The Ballad of Shadows (Performance +CHA)
+When you sing or play a melody that stirs the hearts of your allies, roll+CHA.
+ WIN: Choose two: allies can act without fear of one danger you name; you learn one secret or lie present in the room; your allies gain cover from ranged attacks until they move.
+ HIT: Choose one.
+ MISS: Your song awakens something ancient and forgotten; it is not pleased.
+
+2) The Lament of the Lost (Magic +WIS)
+When you play a dirge for the fallen or the forgotten, roll+WIS.
+ WIN: The spirits answer clearly; they grant you one piece of knowledge, protection from one threat, or a vision of what will happen next.
+ HIT: The spirits answer but demand immediate payment: forget one important fact, make a binding promise to someone present, or take Harm 1 as part of your soul is claimed.
+ MISS: The spirits rise in agitation; they manifest and each deals Harm 1 to the nearest living creature before fading back.
+
+3) The Dance of Thorns (Risk +DEX)
+When you move gracefully through danger, roll+DEX.
+ WIN: You slip past unharmed; thorny vines erupt from the ground, binding each enemy within reach in place.
+ HIT: You escape, but the thorns grow wild - anyone who moves through them takes Harm 1.
+ MISS: The thorns turn on you, binding you in place until someone cuts you free or you take Harm 2 struggling against them.
+
+4) The Mirror of Truth (Thematic +INT)
+When you use your art to reveal the true nature of a person or place, roll+INT.
+ WIN: You see through all illusions, lies, and disguises; you learn the raw truth about what you examine.
+ HIT: You see the truth but must immediately share one unsettling fact with everyone present, whether they want to hear it or not.
+ MISS: The mirror turns on you; you confront a hidden truth about yourself that you wish had stayed buried. Take Harm 1 as the revelation strikes home.
+
+5) The Curse of Beauty (Social +CHA)
+When you charm or beguile with your voice or appearance, roll+CHA.
+ WIN: They are enthralled; they will do as you ask for the duration of this scene.
+ HIT: They are captivated but their obsession becomes dangerous - they follow you even when it puts them at risk and grow jealous if you pay attention to anyone else.
+ MISS: Your charm backfires; one person present becomes obsessively fixated on you in a possessive, dangerous way that will follow you beyond this scene.
+
+6) The Eternal Refrain (Narrative)
+When you finish performing an epic tale or ballad that has captivated your audience, choose one small aspect of reality to change as if your story were true - a door appears where none existed, a wound closes, a lie becomes fact. However, the tale also brings one unintended consequence tied to its theme; state both the change and the consequence before anyone reacts. For example, singing of victory might summon an enemy who believes they have been defeated and come to finish the job.
+

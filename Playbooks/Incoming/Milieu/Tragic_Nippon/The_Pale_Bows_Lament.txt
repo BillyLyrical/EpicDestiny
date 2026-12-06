@@ -1,0 +1,49 @@
+[II] The Pale Bow's Lament | Heart: 2
+Caster: Level II: Divine (Purification)
+Signature: Looks(Striking) Background(Clerical) Drive(Devotion) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+Your arrows fly straighter than prayers. Your white robes are stained with the blood of the impure. The gods whisper secrets to you - not of mercy, but of the terrible clarity required to sever corruption from this world. You walk the razor's edge between shrine maiden and executioner, for sometimes purification requires a killing stroke. Each act of cleansing defiles you further; each arrow fired draws closer to your own final purification.
+
+Cantrips:
+- Light a sacred candle that burns without fuel for one hour
+- Purify a cup of water, making it safe to drink
+- Create a small ward of salt that repels minor spirits
+- Speak in the voice of an ancestor for brief counsel
+- Bind a wound with prayer, reducing Harm by 1
+- Summon a white crane that carries a message up to one mile
+
+1) Moon-Cut Arrow (Combat +DEX)
+When you loose an arrow blessed by moonlight at a foe, roll+DEX.
+ WIN: The shaft strikes true and glows with celestial fury - it pierces armour, banishes spirits, or pins foes to shadows. Deal Harm 3.
+ HIT: Choose one: the arrow finds its mark but the moonlight fades (Harm 2), or the glow lingers but your position is revealed to all nearby enemies.
+ MISS: The arrow shatters mid-flight - something unholy catches the fragments and returns them as Harm 1 to you.
+
+2) Ofuda's Burning Judgment (Magic +WIS)
+When you place a sacred paper talisman upon a person or object, roll+WIS.
+ WIN: It reveals corruption or purity, or binds or banishes a spirit as you intend. Gain a Clue about the target's true nature.
+ HIT: The ofuda works but either burns your fingers (Harm 1) or demands a personal sacrifice - hair, blood, or a cherished memory.
+ MISS: The paper blackens without burning - whatever you sought to purify now knows you and gains leverage against you.
+
+3) Dance of the Severing Cord (Performance +CHA)
+When you perform the sacred kagura dance to cut spiritual ties, roll+CHA.
+ WIN: Choose two: free someone from possession, sever a curse, reveal a hidden truth, or make onlookers weep with revelation.
+ HIT: The dance works but you must cut your own ties to something precious - a memory, relationship, or physical object of value.
+ MISS: You accidentally cut someone's life-thread - yours or another's. That person takes Harm 2 and loses one benefit they held.
+
+4) Blood Calls to Blood (Thematic)
+Your arrows never miss family blood. When you loose an arrow at someone sharing your lineage, known or unknown, choose one:
+- The shaft strikes with terrible certainty - deal Harm 3 and pin them in place
+- Learn one secret about your shared ancestry - gain a Clue, but the knowledge weighs on you (Harm 1)
+
+5) White Robe, Red Sleeves (Risk +CON)
+When you let yourself become defiled to gain an advantage, roll+CON.
+ WIN: Your arrows now harm the intangible - spirits, ghosts, concepts. Deal Harm 2 to any ethereal target for the rest of the scene.
+ HIT: Your purification magic fails until you atone - choose one: perform a ritual, confess a sin publicly, or endure Harm 2 as impurity takes root in your bones.
+ MISS: A dark kami offers power - take it and name your price. The kami will collect when least expected, demanding something precious from you.
+
+6) Final Purification (Narrative)
+When you embrace death to cleanse something truly abhorrent, roll+nothing.
+ WIN: Your life extinguishes the corruption completely - your shrine becomes sacred ground for generations. All nearby allies strike more effectively against that evil's remnants.
+ HIT: You die but the evil is only banished, not destroyed - it will return when your name is forgotten. Gain a Clue about where it will re-emerge.
+ MISS: You live - cursed to see your failure haunt the world forever. Take Harm 3 and the corruption spreads further than before.
+

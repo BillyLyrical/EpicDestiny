@@ -1,0 +1,41 @@
+[I] Pirate | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Transport) Kit(Combat)
+
+A swashbuckling scoundrel who lives by cutlass, charm, and the thrill of plunder. Pirates are flashy but fragile, grandiose in self-image yet prone to petty mishaps - their hats fly off, their pants rip, and they forget half their own exploits after a few tankards of rum. They create chaos wherever they go, turning simple transactions into dramatic confrontations and quiet moments into opportunities for theft or seduction.
+
+1) Sniff Out Plunder (Exploration +WIS)
+When you smell treasure or trouble on the wind, roll+WIS.
+ WIN: You know exactly what lies ahead - gold, monsters, or both.
+ HIT: You get a hunch with an inconvenient twist. The GM tells you one true thing and one false thing; guess which before acting.
+ MISS: Your nose leads you astray into an ambush or phantom prize while the real opportunity slips away.
+
+2) Talk Like a Corsair (Social +CHA)
+When you charm, lie to, or intimidate someone with pirate flair - dramatic gestures, cutlass brandishing, or sea shanty recitation included - roll+CHA.
+ WIN: They're swayed by your charisma or fear your reputation. You get what you want.
+ HIT: They're convinced, but only if you back it up with a bold public gesture that commits you further than intended.
+ MISS: Your performance falls flat. They laugh at you as a fraud and word spreads quickly among their associates.
+
+3) Flashy Duel (Combat +DEX)
+When you engage in a showy one-on-one fight where style matters as much as survival, roll+DEX.
+ WIN: You strike true and look mighty fine doing it. Deal Harm 2 while leaving your opponent humiliated.
+ HIT: You land a good hit (Harm 1), but your hat flies off, you drop something important, or expose yourself to someone else watching.
+ MISS: Your flourish goes wrong. You miss entirely, overbalance, and take Harm 1 while looking thoroughly ridiculous.
+
+4) Dig Through Your Pockets (Thematic +INT)
+When you rummage through pockets, belt pouches, and coat for just the right bit of pirate junk - rope, rum, a rusty key, or something stranger - roll+INT.
+ WIN: You find exactly what's needed, even if it makes no logical sense. The GM describes an item that solves your immediate problem.
+ HIT: You find something close enough to work, but it's cursed, sticky, alive, or otherwise troublesome. Use it and accept the complication.
+ MISS: Your pockets yield nothing useful - just old bones, sand, and a note from someone you've forgotten. Your situation worsens by one step.
+
+5) Stand Fast on Shaky Ground (Risk +CON)
+When rough terrain, rolling waves, or collapsing structures threaten to knock you down, roll+CON.
+ WIN: You're steady as a mast in a storm. Nothing moves you, and you can help someone else find their footing.
+ HIT: You stay upright, but knock into something (or someone) valuable. Choose what gets bumped, broken, or bruised.
+ MISS: Your feet betray you. You stumble or fall, taking Harm 1 and losing your grip on whatever you were holding.
+
+6) Board with Reckless Abandon (Risk +DEX)
+When you leap, swing from rigging, or charge onto a ship (or any moving target) with theatrical daring, roll+DEX.
+ WIN: You land like a legend, cutlass in hand. Immediately strike one opponent for Harm 1 before anyone else reacts.
+ HIT: You make it aboard, but clumsily - your pants rip, you crash into the rum barrel, or land awkwardly drawing everyone's attention.
+ MISS: Your bold leap fails spectacularly. You miss entirely, fall below, and take Harm 2 while being left behind as the ship sails on.
+

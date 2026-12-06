@@ -1,0 +1,41 @@
+[II] Centaur | Heart: 4
+Signature: Looks(Striking) Background(Rural) Drive(Survival) Weapon(Heavy) Armour(Light) Mobility(Augmented) Kit(Survival)
+
+Half-man, half-horse, wholly out of place in any civilised society. You think like a philosopher but move like prey; your mind plans while your body flees or charges without consultation. Walls offend you, enclosures terrify you, and the open plain calls to something older than reason. You eat too much, sleep standing up, and possess an instinctive contempt for anyone who has never felt hooves strike earth at full speed. Your tragedy is simple: you are intelligent enough to know what you want but animal enough to be unable to stop yourself from doing otherwise.
+
+1) Galloping Fury (COMBAT +STR)
+When you charge into battle, letting the horse half take over completely, roll+STR. You become unstoppable momentum, a living battering ram driven by instinct alone.
+ WIN: You smash through your target for Harm 3; they are knocked prone and cannot rise until their next turn.
+ HIT: You deal Harm 2 but choose one: you overshoot and crash (Harm 1 to yourself), or the impact stuns you momentarily, leaving you open.
+ MISS: The horse half misjudges; you trample an ally or obstacle instead, dealing them Harm 2 while your intended target watches, amused.
+
+2) Beast Tongue (SOCIAL +WIS)
+When you commune with a creature's mind rather than its words, roll+WIS. You do not hear speech; you feel their drives and fears directly, tasting their raw appetite.
+ WIN: You learn exactly what the creature wants and fears most, gaining leverage or insight worth 1 Clue.
+ HIT: You grasp their instinct but it floods your own mind - for a moment you think like them, losing human perspective entirely.
+ MISS: The creature's hunger overwhelms you; you feel its appetite as your own and must eat something immediately or take Harm 1.
+
+3) Hoofwork (EXPLORATION +DEX)
+When you read the ground beneath you to find paths through rough terrain, roll+DEX. Your hooves sense vibrations and textures invisible to others, mapping routes by touch alone.
+ WIN: You identify the safest route and any hidden dangers ahead, gaining 1 Clue about the area.
+ HIT: You find a path but it is slower or more exposed than ideal; choose one drawback from the GM.
+ MISS: Your hooves misread the surface; you stumble into concealed danger or trigger something best left undisturbed.
+
+4) Unbroken (RISK +CON)
+When someone tries to bind, chain, or dominate you physically or mentally, roll+CON. The wild part of you refuses submission absolutely.
+ WIN: You break free entirely; your bonds shatter or the compulsion snaps without trace.
+ HIT: You resist but the strain costs you Harm 1, or your escape draws unwanted attention from nearby watchers.
+ MISS: For a moment you submit - the chains hold or the will takes hold - before you snap back violently, lashing out at whoever bound you.
+
+5) Wind in the Grass (EXPLORATION +WIS)
+When danger approaches and you strain to sense it before others notice, roll+WIS. Your animal half perceives what your mind cannot yet process rationally.
+ WIN: You detect the threat's nature, direction, and distance precisely, gaining 1 Clue about what approaches.
+ HIT: You sense something is wrong but cannot identify what; everyone around you grows uneasy without knowing why.
+ MISS: False alarm - your instincts misfire and you react to nothing, wasting precious time or revealing your position to actual threats.
+
+6) Grazing Resilience (RECOVERY +CON)
+When you endure harm that would fell a lesser creature, roll+CON. Your body is built for surviving wounds that stop human hearts; pain is familiar but rarely fatal.
+ WIN: The harm passes through you; you feel it but it leaves no lasting mark on your form.
+ HIT: You survive but your form twists momentarily - bones crack and reset, skin tears and knits - unsettling those who watch closely.
+ MISS: The wound takes root in you; take the Harm and it festers, becoming harder to heal over time as infection sets in.
+

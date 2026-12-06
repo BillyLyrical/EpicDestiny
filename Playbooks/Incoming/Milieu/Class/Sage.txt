@@ -1,0 +1,48 @@
+[II] Sage | Heart: 2
+Caster: Level II (Eldritch)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly, Esoteric)
+
+A seeker of forbidden truths whose pursuit of knowledge edges ever closer to ruin. The Sage trades sanity, flesh, and relationships for glimpses into realities best left unknown, manipulating others with ancient wisdom while their own grand ambitions spiral toward inevitable downfall. Every revelation exacts its price; every victory brings them nearer to the void they worship.
+
+Cantrips:
+- Recall any fact you have ever learned with perfect clarity
+- Write in invisible ink that only you can read
+- Make a document appear centuries old and weathered
+- Sense when someone is deliberately lying to you
+- Glimpse one possible future outcome in tea leaves or coins
+- Speak one word of any language with native fluency
+
+1) Forbidden Lore (Exploration +INT)
+When you consult your vast knowledge of arcane, ancient, or obscure matters, roll+INT.
+ WIN: Recall precise information; gain a Clue about a hidden weakness or supernatural force at play.
+ HIT: The knowledge is cryptic or incomplete, and the mental strain deals Harm 1 to you.
+ MISS: Your seeking attracts unwanted attention; something ancient notices your curiosity.
+
+2) Whispers of the Void (Magic +WIS)
+When you meditate on forbidden knowledge or commune with entities beyond mortal comprehension, roll+WIS.
+ WIN: Gain profound insight into a secret truth that others cannot perceive.
+ HIT: The vision scars you physically or mentally; take Harm 1 and mark a lasting flaw.
+ MISS: The void gazes back at you; you lose track of time and reality, gaining a permanent corruption trait.
+
+3) The Price of Knowledge (Risk +CON)
+When you sacrifice something precious to gain forbidden power or understanding, roll+CON. On a WIN choose 2, on a HIT choose 1:
+ - The sacrifice grants you what you seek immediately
+ - You learn a truth that changes your perception forever
+ - An ancient entity takes notice and may aid you later
+ - Your body endures the strain without lasting damage
+
+4) Eyes of the Scholar (Permission)
+You can always study a person, object, or situation to gain a Clue about its secrets. This requires time and focused attention; while studying you are vulnerable to Harm 1 from any attack against you.
+
+5) Tragic Ambition (Narrative +CHA)
+When you pursue your dark agenda at great personal cost, roll+CHA.
+ WIN: You achieve your goal but must mark a new Tragic Flaw that will haunt you henceforth.
+ HIT: Success comes with unintended consequences; you lose something precious in the process.
+ MISS: Your ambition consumes you entirely; you are left broken, damned, or both.
+
+6) Subtle Manipulation (Social +INT)
+When you use your intellect and cunning to manipulate others through words, gifts, or carefully revealed truths, roll+INT.
+ WIN: They act exactly as you intend; gain leverage over them for future use.
+ HIT: They comply but demand something valuable in return that you must honour.
+ MISS: Your manipulation backfires spectacularly; they turn against you with renewed hostility.
+

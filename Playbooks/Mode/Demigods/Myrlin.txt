@@ -1,0 +1,50 @@
+[II] Myrlin | Heart: 2
+Caster: Level II: Arcane (Runic), Eldritch (Curse)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Norse Merlin walks the line between sage and fool, god and pawn. The weird clings to you - fate's threads tangle around your fingers whether you grasp them willingly or not. You carve runes that whisper madness, chant at gallows where the dead still murmur, and pose riddles older than the gods themselves. Each spell bends wyrd a little more, but each bending costs something: a memory, a mark on your body, the attention of jealous powers who notice when mortals meddle with destiny. You see doom clearly - perhaps too clearly - and must decide whether to warn others or simply watch the threads play out. The comedy lies in your grand prophetic postures collapsing under petty physical costs; the tragedy in knowing what's coming and being powerless, or choosing not to act, to stop it.
+
+Cantrips:
+- Raven's Tongue: Your words come out as croaks and prophecy.
+- Mead-Memory: Drink a thing's name to forget it - yours or another's.
+- Fenrir's Grin: Your shadow snarls when someone lies near you.
+- Frost-Fingered: Touch metal to make it weep with morning dew.
+- Bone-Rattle: Shake a tooth or knuckle to summon its owner's ghost for one question.
+- Skald's Curse: Hum a tune that sticks in the mind; next sleep they dream your choice.
+
+1) Wyrd-Weaver's Gambit (Magic +INT)
+When you twist fate with a reckless spell, roll+INT.
+ WIN: The strands of destiny obey. Choose two: time shudders and reverses one event; an enemy's luck turns to stone; you glimpse the next thread to pull.
+ HIT: They obey but unravel. Choose one above plus: the cost falls on another nearby; a raven laughs and a god takes notice; the magic lingers, staining the world grey.
+ MISS: The Norns cut a thread - yours. You age visibly or lose a memory of someone you love. The spell backfires in a way that serves fate's plan, not yours.
+
+2) Rune-Carved Spell (Magic +WIS)
+When you carve a spell into flesh, bone, or bark, roll+WIS. It holds power until the material rots.
+ WIN: The runes sing true and the magic takes hold as intended.
+ HIT: The magic works but the runes whisper madness to anyone nearby who reads them. They gain a Clue about your intent but suffer Harm 1 from psychic strain.
+ MISS: The runes carve themselves deeper than you meant, into your own hand. You take Harm 2 and the spell binds you as well as its target.
+
+3) Seiðr Sight (Exploration +CHA)
+When you peer beyond the veil of fate through seiðr trance, roll+CHA.
+ WIN: The spirits show you a clear truth about what lies ahead or hidden. You gain two Clues.
+ HIT: They show you dimly and demand payment. Choose one Clue plus: take their mark (a rotting eye, trembling hand); sacrifice a memory; misinterpret the omen slightly.
+ MISS: The spirits laugh and show you your own doom instead. You gain no Clues but everyone present sees your face go grey with knowledge of death.
+
+4) The Unfinished Riddle (Social +INT)
+When you pose Odin's unanswered riddle to a worthy foe, roll+INT.
+ WIN: They must answer truthfully or flee the conversation entirely. Their answer reveals a genuine weakness or secret.
+ HIT: They answer but the question digs deeper into your own mind. You learn their secret but forget something important about yourself - name of a friend, purpose of this journey, or why you fear them.
+ MISS: The riddle boomerangs. Your foe poses an even harder question to you and you must answer truthfully or flee.
+
+5) Blood-Scribed Oath (Magic +CHA)
+When you swear a binding vow with magic, roll+CHA.
+ WIN: The cosmos enforces the oath exactly as worded. Both parties are bound equally.
+ HIT: The vow holds but Loki's humour twists the terms slightly in an unexpected way that technically fulfils the letter but not spirit.
+ MISS: The vow binds you instead of your target. You take Harm 1 and must fulfil whatever obligation you tried to place on them.
+
+6) Gallows Chant (Performance +CON)
+When you chant spells where a man has died, roll+CON.
+ WIN: The dead lend their voice - the spell is stronger than normal and affects all within earshot equally.
+ HIT: The spell works but the dead also whisper secrets you didn't want to hear. You gain one unwanted Clue about someone's death or betrayal.
+ MISS: Something in the grave stirs and takes notice of you. A corpse, root, or bone shifts toward your position.
+

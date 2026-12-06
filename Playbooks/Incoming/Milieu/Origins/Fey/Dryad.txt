@@ -1,0 +1,47 @@
+[II] Dryad | Heart: 2
+Caster: Level I: Primal (Flora)
+Signature: Looks(Striking) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+A dryad is bound to her grove, her life intertwined with a single ancient tree. She moves through the forest as if it were an extension of herself, listening to its whispers and answering its calls. Mortals find her beauty enchanting but unsettling - she is too still, too patient, too aware of things that should not be known. Her powers grow from the wood around her, but each use draws her further from humanity and closer to something older, stranger, and less forgiving.
+
+Cantrips:
+- Cause a seed to sprout into a vine in seconds
+- Make a leaf rustle as if whispering secrets
+- Turn your skin bark-like for brief protection
+- Emit a faint bioluminescent glow like fireflies
+- Smell like rain on fresh soil at will
+- Bind two small objects with creeping moss
+
+1) Bound to the Grove (PERMISSION)
+You are bound to your tree. Within one mile of it, you may call upon its strength: once per scene, when you would roll a stat for a nature-related action, add +1 to that roll. Beyond one mile, you feel weakened and take -1 ongoing until you return. If your tree is harmed or felled, you take Harm 3 immediately.
+
+2) Whisper of the Wood (EXPLORATION +WIS)
+When you listen to the rustling of leaves or creaking branches for information, roll+WIS.
+ WIN: The forest reveals exactly what you seek - hidden paths, dangers, or intruders.
+ HIT: You learn something useful, but the whispers carry a haunting warning or unsettling truth about yourself.
+ MISS: The forest reveals a secret about you to someone nearby, or shows you a vision of your own decay.
+
+3) Fade into Green (STEALTH +DEX)
+When you blend into foliage to hide among trees and undergrowth, roll+DEX.
+ WIN: You vanish completely, becoming one with the forest; no one can perceive you without magic.
+ HIT: You are hidden, but choose one: you must remain perfectly still; your presence causes leaves to tremble; something else in the forest notices you instead.
+ MISS: You are spotted and your inhuman nature is revealed - bark-like skin, leaf-hair, or roots for feet.
+
+4) Fae Allure (SOCIAL +CHA)
+When you use your ethereal beauty to charm or beguile a mortal, roll+CHA.
+ WIN: They are captivated and act as you desire for the duration of the scene.
+ HIT: They are charmed, but choose one: the effect lasts only until they see blood; they become obsessively attached to you; your charm draws the attention of other fae or darker forces nearby.
+ MISS: Your allure backfires - they recoil in horror at your alien features and take Harm 1 from psychic dread.
+
+5) Withering Touch (COMBAT +STR)
+When you lay hands on a living creature to harm or corrupt it, roll+STR.
+ WIN: Your touch saps their vitality; they take Harm 2 and are weakened (-1 ongoing).
+ HIT: They take Harm 1, but choose one: the corruption spreads to plants around you, killing them; you draw a fragment of their life force into yourself, unsettling your spirit; your hand becomes visibly twisted and gnarled.
+ MISS: The touch rebounds - you take Harm 1 and the target is unharmed or even briefly healed.
+
+6) Haunting Melody (PERFORMANCE +CHA)
+When you sing or hum to influence emotions or creatures within earshot, roll+CHA.
+ WIN: Your melody weaves its magic perfectly, calming, inspiring, or ensnaring as you choose.
+ HIT: The melody works, but choose one: the effect is unpredictable and exaggerated; it attracts unwanted attention from something in the deep woods; you must continue singing to maintain it.
+ MISS: Your song summons something that was not there before - a creature, a memory, or a madness that takes Harm 1 psychic damage to resist.
+

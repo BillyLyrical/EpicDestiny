@@ -1,0 +1,52 @@
+[I] The Broken Boxer | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Combat)
+
+The Broken Boxer is a washed-up fighter whose shattered reputation haunts every corner of their district. Once they fought for crowds and glory; now they fight in empty rooms to protect people who will never know their name. Their body remembers every loss - the old injuries flare when they throw the perfect punch, the scars tell stories they would rather forget. But the ring taught them something no one else knows: how to keep standing when everything says fall. They move with a battered grace, reading opponents through years of taking hits and giving them back. Their honour is stubborn and outdated, leaving them vulnerable in a dirty world that does not recognise clean fighting anymore. Every victory costs them something they cannot get back, but one more round is all any of us have.
+
+Cantrips:
+- Battered gloves lined with scrap metal give +1 Armour against blunt attacks.
+- Feign exhaustion to lure an enemy into overextending; counter when they bite.
+- A hidden vial of smelling salts shakes off daze or stun once per fight.
+- Hand wraps conceal razor wire; add piercing 1 to one unarmed strike per fight.
+- A well-placed strike to the temple forces a CON roll or daze (-1 ongoing).
+- Exploit an opponent's arrogance by letting them think they have won, then takedown.
+
+1) I've Taken Worse (Risk +CON)
+When you stand your ground after taking a serious blow that should have dropped you, roll+CON.
+ WIN: You shake it off and land a punishing strike for Harm 2.
+ HIT: You stay on your feet but choose one: your next attack is sluggish, or an enemy gets a free shot at you.
+ MISS: Your legs buckle; take Harm 1 more as you fall.
+
+2) The Crowd's Still Watching (Performance +CHA)
+When you fight with theatrical flair to inspire allies or unnerve foes, roll+CHA. On a hit, choose options based on result.
+ WIN: Choose two.
+ HIT: Choose one.
+ - A foe hesitates, buying your ally time to act.
+ - An ally finds the courage to join the fray.
+ - You seize control of the scene's tempo and positioning.
+ MISS: You overplay it; an enemy seizes the opening you created for Harm 1.
+
+3) Counterpunch (Combat +STR)
+When you deliberately take a hit to set up a devastating counter, roll+STR.
+ WIN: Your counter lands true for Harm 2, ignoring their armour step-down.
+ HIT: You land your blow for Harm 1 but still take the full force of their attack.
+ MISS: You miss your opening entirely; take Harm 2 from their strike.
+
+4) Old Scars, New Lessons (Exploration +WIS)
+When you have been trading blows with an opponent long enough to study them, roll+WIS. On a hit, ask questions about their fighting style.
+ WIN: Ask two.
+ HIT: Ask one.
+ - What is their tell before they strike?
+ - Where do they guard least?
+ - How will they react when pushed back?
+ MISS: You misread them; they exploit your assumption for Harm 1.
+
+5) Not Today (Combat +DEX)
+When you intercept an attack meant for someone else, roll+DEX.
+ WIN: You block or redirect it completely; the target is unharmed.
+ HIT: You take the brunt but step down their damage by one level of Harm.
+ MISS: You take full damage and they still get through to your ally.
+
+6) The Last Round (Thematic)
+Once per scene, when you are exhausted, battered, and should be finished, trade Harm 2 for one more burst of fighting ability. No roll; the cost is certain. Use this when everything else has failed and there is no time left to recover.
+

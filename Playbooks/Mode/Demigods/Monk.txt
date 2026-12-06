@@ -1,0 +1,44 @@
+[III] Monk | Heart: 3
+Caster: Divine (Holy, Restoration)
+Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Esoteric)
+
+The Monk's Enlightenment walks the razor's edge between mortal and myth. Through decades of meditation they have shed their earthly form, ascending to become a demigod of discipline whose fists shatter mountains and whose wisdom guides seekers of truth. But enlightenment is not a destination - it is an unraveling. Each step toward perfection costs a fragment of humanity: memories fade, the body phases, time bends. Will they become a guiding light for all who wander, or vanish into the cosmos entirely, leaving only legends behind?
+
+Cantrips:
+1) Falling Petal - Descend any height without harm, landing light as a feather.
+2) Still Water - Your presence calms all violence in a small radius for a moment.
+3) Ghost Cup - Pour liquid from an empty vessel; it tastes of nothing but quenches thirst.
+4) Mountain's Patience - Stand unmoving for days, untouched by thirst or fatigue.
+5) Echo of the Bell - Your voice carries impossible distances when speaking in proverbs.
+6) Dewdrop Blade - A single drop of water becomes sharp enough to cut stone when wielded.
+
+1) Fist of the Unseen Master (COMBAT +WIS)
+When you strike with divine intent, roll+WIS.
+ WIN: Your blow transcends flesh. Choose 2: shatter armour or weapons as glass; leave no wound but a lingering truth written in pain; echo across space to hit another target you see; stagger the target's soul for your next attack.
+ HIT: Choose 1. The target sees a vision of their own death, giving them desperate clarity - they flee or fight with renewed fury.
+ MISS: Your strike passes through harmlessly. You remember every death you've witnessed, and one becomes real again in your mind - Harm 1.
+
+2) Path of the Thousand Steps (STEALTH)
+When you move with purpose, you exist in multiple places at once. Until you act violently, any attack against you misses because you were already somewhere else. Your shadow may detach to meditate under trees or scout ahead while you remain still. Animals bow as you pass; birds fall silent mid-song.
+
+3) Sutra of Binding (SOCIAL +CHA)
+When you speak a divine commandment as a single word ("Kneel," "Silence," "Remember"), roll+CHA.
+ WIN: The target obeys until dawn. They hear their own thoughts in your voice and cannot tell the difference between your words and their mind.
+ HIT: They obey for one minute, but remember it afterward with resentment or confusion about whose will moved them.
+ MISS: They obey instantly, but you forget a mundane thing - your own name for an instant, whether you've eaten today, or the colour of your robe. Choose which.
+
+4) One Hand Clapping (THEMATIC +WIS)
+When you perform an impossible action through focused will, roll+WIS. Describe your feat: walking on clouds, catching sunlight in your palm, making a bell ring without striking it.
+ WIN: Reality concedes. Your feat succeeds and leaves a permanent mark - flowers bloom where you stood, or dust settles into the shape of a prayer wheel.
+ HIT: It works for now, but something phases out to make room - your left shoe, the memory of your mother's face, or the ability to taste salt. The GM tells you what.
+ MISS: The universe hesitates, then rejects it. You are struck by Harm 2 and your body flickers like a dying candle; for a moment only an afterimage remains.
+
+5) Meditation of the Empty Mind (MAGIC +INT)
+When you sit in perfect stillness for an extended period, roll+INT.
+ WIN: Time bends around you. Hours pass in seconds or vice versa. You cannot be perceived unless you choose to be. When you rise, you know one truth about anyone who sought you during this time.
+ HIT: As WIN, but your reflection shows you as you were decades ago or will be centuries hence. You must accept which is real and live with it.
+ MISS: You lose track of time entirely. Days pass. Your body remains unmoving and untouched by thirst or fatigue, but the world has moved on without you; your footsteps no longer disturb dust, water, or snow.
+
+6) Enlightenment's Price (NARRATIVE)
+When you offer wisdom to a seeker, they gain concrete advantage in pursuing your guidance - the GM grants them a Clue or fictional opening. However, each time they use it, you lose a fragment of mortal connection: a memory, an emotion, or a physical sensation. You choose which when they first receive your wisdom. When all three are gone, you phase out of existence entirely, leaving only legends behind - but the seeker remembers everything you forgot.
+

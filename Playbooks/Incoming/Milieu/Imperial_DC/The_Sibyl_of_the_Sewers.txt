@@ -1,0 +1,38 @@
+[II] The Sibyl of the Sewers | Heart: 2
+Signature: Looks(Eccentric) Background(Underworld) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A wild-eyed scribe haunting Rome's back alleys and midnight taverns, you trade in secrets too dangerous for the Forum. The Senate calls you mad - until your prophecies come true. You don't break news; you carve it into walls at midnight with stolen chalk, spread it through slaves and street urchins who whisper it to senators' ears. Every truth costs you an enemy; every lie you sow grows teeth of its own.
+
+1) SCRAWL THE TRUTH (Narrative +WIS)
+When you publish a damning truth no one wants to hear - graffiti on monuments, forged broadsheets slipped into senatorial mailboxes, drunken rants at midnight taverns - roll+WIS.
+ WIN: It spreads like plague through the city. No one can trace it back to you.
+ HIT: Pick one: they suppress it violently and send men after you; or it spreads but you're branded a traitor by every faction involved.
+ MISS: They make an example of you publicly, and your next truth will be dismissed as revenge.
+
+2) THE EYE IN THE WALL (Exploration)
+You always know when you're being followed. The GM tells you which faction's agents are tailing you - Praetorian guards, senatorial thugs, foreign spies - but not why yet. You may ask one question about their appearance or numbers before they close in.
+
+3) WHISPER THE CONSPIRACY (Social +CHA)
+When you mention a conspiracy in mixed company, testing reactions with careful words, roll+CHA.
+ WIN: Someone panics and reveals a genuine clue, identifying a co-conspirator present in the room.
+ HIT: They notice you noticing. One person leaves the room to report back; you gain no information but know someone is involved.
+ MISS: The wrong person reacts - an innocent bystander confesses to something trivial while the real conspirators slip away unnoticed.
+
+4) THE BURNED ARCHIVE (Thematic)
+You maintain a hidden network of informants: slaves, clerks, disgraced priests, street urchins who trade whispers for scraps. When you need information they can provide, choose one:
+- Pay with a Clue you hold; receive clean truth from your best source.
+- Give up leverage over an informant (they owe you nothing more); receive truth mixed with one deliberate lie.
+- Demand everything now; the GM tells you which faction's agents are already watching your contacts and will move against them first.
+
+5) SOW THE OUTRAGEOUS LIE (Social +CHA)
+When you spread a lie so outrageous it becomes truth - through graffiti, forged letters, or carefully staged drunken rants - describe your method and roll+CHA.
+ WIN: The lie takes root in the public mind. The GM tells you which powerful figure actually benefits from believing it.
+ HIT: The lie spreads but attaches to the wrong target; a minor figure is ruined while the real beneficiary laughs behind their hand.
+ MISS: Someone exposes the lie before it takes hold, and your credibility as a truth-teller is damaged for a time.
+
+6) THE LAST SALUTATION (Risk +DEX)
+When you feel the knife at your throat - death approaching from an enemy who knows what you know - roll+DEX to slip away or strike first.
+ WIN: You escape or wound them badly enough that they retreat. Ask the GM which of your enemies fears what you know most; the answer is always worse than imagined.
+ HIT: You survive but at a cost: Harm 2, or you must abandon something valuable (gear, contacts, safehouse). Still learn who fears you most.
+ MISS: The knife finds its mark - Harm 3 and your enemy knows they got away with it. They'll come again bolder next time.
+

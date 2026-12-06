@@ -1,0 +1,41 @@
+[II] Artful Dodger | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Artful Dodger is a gutterborn trickster who survives through constant motion, clever lies, and an unshakeable belief in his own cleverness. He talks like a king but lives on crusts, claims innocence while lifting pockets, and protects younger urchins even as he will betray them to save himself. Every victory costs something - a debt owed, an enemy made, a piece of dignity left behind in the fog. He creates chaos wherever he goes, turning every tight spot into a performance where his wit is both weapon and shield. The streets remember those who dance upon them, and the Dodger intends to be remembered as more than just another thief - though whether legend or joke remains to be seen.
+
+1) Pick the Pocket, Not the Fight (Risk +DEX)
+When you lift something small from someone distracted - drunk, arguing, or gawking - roll+DEX.
+ WIN: You get it clean. No one notices. Gain a Clue about your mark's secrets or weakness.
+ HIT: You get it, but choose: a rival thief saw and wants a cut; the wrong item (trouble wrapped in lace); or the mark feels the tug but cannot spot you yet.
+ MISS: Caught red-handed. Take Harm 1 from the scuffle or be taken into custody.
+
+2) The Artful Dodge (Risk +DEX)
+When you twist away like smoke from being grabbed, struck, or cornered by force, roll+DEX.
+ WIN: Evade completely. Reposition to an advantageous spot - window, crowd, rooftop.
+ HIT: Escape, but choose: drop a stolen item; end up in a dead-end alley or brothel; or leave someone else exposed to the threat.
+ MISS: Caught or struck. Take Harm 1 and be taken, wounded, or publicly humiliated - your choice.
+
+3) Silver Tongue and a Loaded Smile (Social +CHA)
+When you use charm, lies, or street-smarts to talk past a guard, gatekeeper, or suspicious authority, roll+CHA.
+ WIN: They believe you completely. You pass through and learn one useful detail about the place or person.
+ HIT: They let you pass but choose: they are watching you now; you owe them a favour later; or your reputation takes a knock in their circles.
+ MISS: Your lie unravels publicly. You are detained, the place bars its doors to you, and word spreads of your failed pretensions.
+
+4) The Dodger's Code (Thematic +WIS)
+When you stick your neck out to protect a younger urchin from beating, arrest, or worse, roll+WIS.
+ WIN: You save them. They look up to you now - gain a devoted ally who owes you deep loyalty.
+ HIT: You save them, but choose: take the punishment yourself (arrest, injury, debt); flee the district with them; or betray another to do it.
+ MISS: They are taken from you. The guilt follows like a shadow, and the streets whisper your failure.
+
+5) The Great Distraction (Performance +INT)
+When you create a chaotic diversion - shouting "Fire!", starting a brawl, faking a nobleman's collapse - to cover escape or theft, roll+INT.
+ WIN: Perfect distraction. Everyone gets away clean. Turn the chaos to your advantage - steal from it or frame a rival.
+ HIT: It works, but choose: you are left behind; someone in your crew gets caught; or the authorities now have your name.
+ MISS: The plan backfires spectacularly. The diversion draws attention to exactly what you wanted hidden.
+
+6) King of the Ragged Court (Narrative +CHA)
+When you stand before a gathering of outcasts - thieves, beggars, runaways - and claim leadership through wit rather than force, roll+CHA.
+ WIN: They hail you as their shadow-king. Gain a network of eyes and ears across the district who will aid or inform for you.
+ HIT: They accept you, but choose: a rival immediately challenges your authority; they demand a dangerous task before true obedience; or the law takes notice of your rising power.
+ MISS: They turn on you. Cast out into the gutter, made a mockery of in songs and jokes that will follow you forever.
+

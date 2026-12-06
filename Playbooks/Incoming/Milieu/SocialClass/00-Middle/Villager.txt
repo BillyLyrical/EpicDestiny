@@ -1,0 +1,38 @@
+[I] Villager | Heart: 2
+Signature: Looks(Unassuming) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+You are a common villager thrust into adventure, but you're not totally clueless - you had a trade before leaving home. Your competence is unglamorous but real: years of practical work have made you reliable at your craft and attuned to the needs of ordinary people. You move through the world unnoticed, blending into crowds and gathering information from locals who trust someone so plain. When innocents are threatened, something in you stirs - a stubborn sense of justice that makes you step forward even when it means looking foolish. Your village is your anchor; as long as it stands, you have somewhere to return to and people who depend on you.
+
+1) Trade Skill (Crafting +INT)
+When you apply your trade knowledge to an unfamiliar problem or create something under pressure, roll+INT.
+ WIN: You succeed and produce something of genuine quality despite the circumstances.
+ HIT: You manage it, but choose one: it takes longer than expected, you use up valuable materials, or the result is functional but ugly.
+ MISS: Your attempt fails in a way that reveals your limitations to anyone watching.
+
+2) For Great Justice (Combat +WIS)
+When you get in the way of someone else coming to harm, roll+WIS.
+ WIN: You take the brunt of whatever would have affected them; they are safe and unharmed.
+ HIT: Same as 10+, but you fall down and look stupid doing it.
+ MISS: You both get hurt; take Harm 2 and so does whoever you were protecting.
+
+3) Inconspicuous (Stealth +DEX)
+When you want to blend into a crowd or find a hiding spot, roll+DEX.
+ WIN: No one takes notice of you; you disappear completely.
+ HIT: One person notices you, but they're not sure why or what to do about it.
+ MISS: Someone spots you and calls attention to your presence.
+
+4) Humble Appeal (Social +CHA)
+When you present your story to a highborn person, trying to win their favour through humble means, roll+CHA.
+ WIN: You impress them; choose one - they overlook something you've done or will do, give you assistance in coin/men/means, become your benefactor, or tell you something valuable.
+ HIT: They're moved but ask for something in return before helping.
+ MISS: They're insulted by your approach and treat you with contempt.
+
+5) Rumor Has It (Exploration +INT)
+When you spend a few hours in a civilized area listening at the ground, roll+INT.
+ WIN: The GM gives you a rumor about something or someone you've been searching for; gain 1 Clue.
+ HIT: The GM gives you a rumor about something that may be handy but isn't what you wanted.
+ MISS: You gain the ire of someone dangerous by prying too much.
+
+6) Good Dog (Thematic/Permission)
+You have a good dog, trained in your village. It can track a week-old trail by scent, detect if an area is obviously dangerous, and move stealthily. It isn't much of a fighter though - 3 Heart, no armour, deals Harm 1 when it bites.
+

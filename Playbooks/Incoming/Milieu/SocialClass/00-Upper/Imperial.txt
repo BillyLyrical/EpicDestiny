@@ -1,0 +1,41 @@
+[III] Imperial | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Ridden) Kit(Influence)
+
+Born to the upper rungs of empire, you carry both privilege and burden in equal measure. Your bloodline grants access but also expectation; your education opens doors yet chains you to protocol. You move through courts and councils with polished bearing, seeking advancement while maintaining appearances. The empire is your stage and your cage - its vast machinery elevates those who understand its rituals and crushes those who do not. Your pride is both armour and target, your connections both ladder and leash.
+
+1) Imperial Ambition (Social +WIS)
+When you seek to advance your position or status within the empire's hierarchy, roll+WIS.
+ WIN: You achieve your goal and gain a concrete benefit - promotion, appointment, or new authority.
+ HIT: You achieve your goal, but it comes with cost: a rival gains influence, you incur debt, or sacrifice something personal.
+ MISS: You fail and lose standing; someone else takes the position, and the GM names one way this diminishes your future prospects.
+
+2) Noble Birth (Social +CHA)
+When you reveal your noble lineage to impress or intimidate someone, roll+CHA. On a 10+, choose 2. On a 7-9, choose 1.
+ - They treat you with respect and deference
+ - They fear you and act cautiously around you
+ - You gain access to their inner circle or private information
+On a miss, they do not care about your status or resent you for it; the GM names one way this shows.
+
+3) Imperial Honor (Combat +STR)
+When you challenge someone to a duel for the sake of your honor, roll+STR. On a 10+, choose 2. On a 7-9, choose 1.
+ - You win and spare their life, demanding apology or submission
+ - You take their weapon or item as trophy
+ - You impress witnesses who will speak well of you
+On a miss, you lose the duel; they deal Harm 2 to you and the GM names one lasting consequence for your reputation.
+
+4) Imperial Favor (Risk +CHA)
+When you call upon the empire for help or resources beyond your personal reach, roll+CHA.
+ WIN: You get what you need and more - additional support, better quality, or faster delivery.
+ HIT: You get what you need, but it comes with cost: debt to repay, condition attached, or imperial scrutiny.
+ MISS: You get nothing; the empire is displeased and the GM names one way this manifests against you.
+
+5) Imperial Education (Exploration +INT)
+When you apply your imperial training to discern realities about politics, law, or custom, roll+INT. On a 10+, gain two Clues and the GM tells you one useful detail. On a 7-9, gain one Clue but the GM also reveals one complication. On a miss, gain no Clues; the GM reveals something false or dangerous about the situation.
+
+6) Imperial Tragedy (Narrative +WIS)
+When you face ruin because of your own choices - not bad luck, but your ambition or pride - roll+WIS. On a 10+, choose 2. On a 7-9, choose 1.
+ - You redeem yourself through sacrifice or atonement
+ - You leave behind a legacy that outlives your failure
+ - You inspire others with your example of dignity in defeat
+On a miss, you face it with despair; the GM names one way your tragedy becomes public knowledge.
+

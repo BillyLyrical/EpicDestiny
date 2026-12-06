@@ -1,0 +1,43 @@
+[I] Technician | Heart: 2
+Signature: Looks(Unassuming) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+The Technician is brilliant at understanding how things work but perpetually fiddling with gadgets and explaining technical details no one asked for. They see the world as systems to be analysed, repaired, or dismantled, often missing social cues while absorbed in their latest project. Their expertise is genuine but their confidence sometimes exceeds it, leading to grand pronouncements that collapse under scrutiny. Under pressure they become something else: capable of remarkable improvisation and occasional eruptions of "nerd rage" that surprise everyone, including themselves. They want desperately to be taken seriously as professionals rather than just the person who fixes things, yet their habits continually undermine that aspiration.
+
+1) Jury-Rig (Crafting +WIS)
+When you repair or modify a device using available parts and your technical knowledge, roll+WIS.
+ WIN: It works perfectly and will hold up under normal use.
+ HIT: It works but choose one: it is fragile and may break soon, it operates slowly, it makes unusual noise, it requires constant monitoring.
+ MISS: You make the situation worse; the device breaks completely or malfunctions at a critical moment.
+
+2) Reverse-Engineer (Exploration +INT)
+When you dismantle and study a foreign device to understand its workings, roll+INT.
+ WIN: You learn how it works and gain 2 Clues about its design, origin, or purpose.
+ HIT: You grasp the basics but gain only 1 Clue; choose one: you damage it during disassembly, you need more time to finish, you overlook a subtle detail.
+ MISS: You break a key component without understanding it; someone else must examine the wreckage to learn anything useful.
+
+3) Technobabble (Social)
+When you need to explain, justify, or cover your tracks using technical jargon, choose one:
+- Sound convincing to anyone who does not know better
+- Sound authoritative enough that superiors nod along
+- Sound complex enough that no one dares question the details
+If someone with genuine expertise examines what you have said within a day, they will spot any inaccuracies.
+
+4) Nerd Rage (Combat +CON)
+When pent-up frustration finally boils over and you lash out at whoever has been getting on your nerves, roll+CON.
+ WIN: You deal Harm 2 to them; they are shaken and everyone nearby takes notice.
+ HIT: You deal Harm 1 but choose one: you embarrass yourself publicly, you damage something valuable in the process, you alienate an ally who was watching.
+ MISS: You blow up but accomplish nothing; they laugh at you or turn it back on you, leaving you feeling worse than before.
+
+5) MacGyver Improvisation (Risk +DEX)
+When you need to create a tool, weapon, or solution from scraps under pressure, roll+DEX.
+ WIN: You make exactly what is needed, working perfectly for the task at hand.
+ HIT: You make something functional but choose one: it only works once, it is crude and unreliable, it attracts unwanted attention, it requires both hands to operate.
+ MISS: Your improvised creation fails spectacularly; you waste your materials and time while the situation worsens around you.
+
+6) Sabotage (Thematic +INT)
+When you have time to carefully sabotage a device so it fails later, choose how it will fail when next used:
+- It explodes or catches fire, dealing Harm 2 to anyone nearby
+- It gives wrong readings or information, misleading the user
+- It locks up completely at a critical moment, useless when needed most
+The sabotage will not be obvious until it triggers, but an expert examining the device might find traces of your work.
+

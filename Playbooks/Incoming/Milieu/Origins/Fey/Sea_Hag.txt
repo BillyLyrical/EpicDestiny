@@ -1,0 +1,51 @@
+[III] Sea Hag | Heart: 4
+Caster: Level III: Primal (Weather), Eldritch (Necromancy, Curse)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Sea Hag is a nightmarish fusion of fey malice and oceanic horror, a twisted crone whose glamour belies a cunning intellect and voice that whispers like the tide. She commands the sea's darkest powers, summoning storms, bending sailors' wills through bargains she knows they cannot honour, and raising the drowned dead as extensions of herself. Her lair, hidden in submerged grottos or shipwreck carcasses, reeks of salt and decay. To cross her is to invite a tempest of terror that leaves only madness and ruin - yet for all her cosmic power, she remains bound by petty vanity and the legalistic terms of her own pacts, a domain entity undone by her need to be seen as beautiful rather than feared as ancient.
+
+Cantrips:
+- Summon sea mist to obscure vision briefly
+- Make water taste of salt or fresh at will
+- Cause small waves to lap persistently at feet
+- Speak in the voice of wind over open water
+- Cover objects with instant barnacles and slime
+- Create sounds of distant ship horns or bells
+
+1) Glamour of the Fair Maiden (Social +CHA)
+When you appear before mortals in your chosen guise - young beauty, old crone, shipwreck survivor - roll+CHA.
+ WIN: They see exactly what you intend; approach, trust, or fear as desired.
+ HIT: They see your glamour but something troubles them; they act on instinct rather than reason.
+ MISS: Your glamour flickers and fails; for a moment they glimpse the barnacled truth beneath and recoil in animal terror.
+
+2) Bargain with the Drowned (Thematic +CHA)
+When you offer terms to someone desperate enough to listen, roll+CHA. On success choose how many:
+- They accept your bargain willingly
+- The terms bind them by fey law, not merely word
+- You gain a token of their soul for your collection
+- Their fate becomes tied to yours in some way
+On a miss they reject you and see the trap clearly; they will warn others.
+
+3) Curse of the Salt-Water Grave (Magic +WIS)
+When someone breaks faith with you or wrongs your drowned, lay a curse upon them. Roll+WIS.
+ WIN: They suffer constant visions of drowning; each day their body grows saltier and more brittle until they seek release from you alone.
+ HIT: The curse takes hold but gives them one way out - a path that leads back to your lair.
+ MISS: The curse rebounds; for an hour you taste brine in your own throat and see water closing over your head.
+
+4) Raise the Drowned Dead (Magic +INT)
+When you need servants or soldiers, call up those who died at sea. Roll+INT.
+ WIN: A horde of skeletal sailors rises from the depths, loyal to your command until dismissed.
+ HIT: They rise but are restless and hungry; they may turn on the living if provoked or if you show weakness.
+ MISS: Something older and hungrier answers your call instead - not the drowned dead but what waits beneath them.
+
+5) Stormcaller's Wrath (Risk +WIS)
+When you summon the fury of the sea against your enemies, roll+WIS. On success choose two:
+- Waves crash over the deck, sweeping men into the water
+- Lightning strikes the ship's mast and rigging
+- The wind howls so loudly no orders can be heard
+- A great wave lifts the ship onto its side
+On a miss the storm is wild; it cannot distinguish friend from foe.
+
+6) True Form Revealed (Thematic)
+When you abandon all pretence of glamour in confrontation, you become what you truly are: a massive barnacled horror with claws like crab legs and eyes like dead fish. Your blows deal Harm 3, but mortals who see your true form must flee or face you; they cannot simply stand by. You lose the ability to use Glamour or Bargain until the encounter ends.
+

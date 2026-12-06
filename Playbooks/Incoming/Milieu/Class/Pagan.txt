@@ -1,0 +1,50 @@
+[II] Pagan | Heart: 2
+Caster: Level II: Primal (Flora, Fauna)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Devotion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Pagan keeps faith with gods older than memory, spirits who dwell in stones, streams, and stars rather than temples or texts. Their magic is wild and untamed, drawn from the living world itself - powerful but capricious, demanding payment for every favour granted. In a world that has forgotten the old ways, the Pagan stands as both prophet and relic, inspiring devotion in some while drawing mockery from others. They walk a narrow path between reverence and ridicule, always risking everything on the hope that their gods still listen.
+
+Cantrips:
+- Summon a small flame without tinder or match.
+- Cause a seed to sprout instantly into a tiny plant.
+- Make your voice echo as if from far away.
+- Turn water in a cup briefly into wine (or vice versa).
+- Create the illusion of a bird singing nearby.
+- Warm yourself and others within arm's reach for a moment.
+
+1) Nature's Ally (RISK +WIS)
+When you call on the spirits of nature to aid you in a moment of need, roll+WIS.
+ WIN: The spirits answer and you choose one: they shield you from Harm 2, guide you safely through dangerous terrain, or mend your wounds (recover up to Heart points).
+ HIT: They help but demand payment - name what petty favour, sacrifice, or embarrassing secret you owe them and when you'll pay.
+ MISS: The spirits turn on you; take Harm 1 from their wrath as they mock your desperation before withdrawing for the rest of the scene.
+
+2) Pagan Ritual (THEMATIC +INT)
+When you perform a ritual to honour or appease your gods, roll+INT.
+ WIN: The gods bless you and you choose one: gain a boon (GM names it), receive a vision of what's coming, or attract a new follower to your faith.
+ HIT: They help but require something - name the sacrifice, risk, or obligation they impose on you.
+ MISS: You fumble the ritual; the gods are offended and may actively work against you until you make amends in some humiliating way.
+
+3) Wild Magic (MAGIC +CON)
+When you push your innate magic beyond careful ritual into raw force, roll+CON.
+ WIN: Your magic takes effect as intended and you choose one: it's subtle (unnoticed), lasting (persists beyond the scene), or harmless to bystanders.
+ HIT: It works but exposes you - take Harm 1 from the strain, reveal your position to enemies, or draw unwanted attention from those who fear such power.
+ MISS: The magic escapes your control; it strikes someone nearby for Harm 2 and leaves you drained, vulnerable, and possibly blamed for the mishap.
+
+4) Pagan Lore (EXPLORATION +DEX)
+When you consult your knowledge of the old ways to solve a problem or find your way, roll+DEX.
+ WIN: You learn something useful and relevant; take 2 Clues about the situation.
+ HIT: You gain insight but reveal something dangerous - name what forbidden or heretical truth comes to light that others may not want known.
+ MISS: Your knowledge is wrong or outdated for this context; you're misled and exposed as ignorant by those who know better, losing credibility.
+
+5) Pagan Pride (SOCIAL +STR)
+When you stand up boldly for your beliefs or traditions in the face of opposition, roll+STR.
+ WIN: You inspire others and choose one: gain a bond with an ally, earn a favour from someone powerful, or gain insight into their true intentions.
+ HIT: You make your point but create conflict - name who now resents you, suspects you, or is at odds with you because of your boldness.
+ MISS: Your grandstanding backfires; someone mocks your faith openly and others waver in their support, seeing you as foolish rather than brave.
+
+6) Pagan Bond (SOCIAL +CHA)
+When you share your paganism with someone curious or sympathetic, roll+CHA.
+ WIN: They embrace your faith and become a committed ally who will aid you at personal cost.
+ HIT: They're intrigued but challenged - name what about your beliefs confuses, offends, or tests them in some specific way.
+ MISS: They reject your faith harshly, perhaps converting others against you or revealing your beliefs to those who would persecute you for them.
+

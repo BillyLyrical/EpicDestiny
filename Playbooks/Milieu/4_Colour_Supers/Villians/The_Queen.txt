@@ -1,0 +1,49 @@
+[III] The Queen | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Queen rules her criminal domain with icy precision, blending regal authority with calculated cruelty. She never gets her hands dirty - instead she orchestrates from above, commanding subordinates, gathering secrets through high-society contacts, and cornering rivals through social and political maneuvering. Her power rests on the illusion of unshakable dominion maintained through favours, blackmail, public humiliation, and strategic sacrifice. Every move reinforces her throne while exposing the fragile web of loyalty beneath it.
+
+Cantrips:
+- Scepter's Secret: An ornate walking cane concealing a blade or toxin vial for discreet dispatches.
+- Crown Jewels: Stolen gems, each tied to a separate blackmail scheme against powerful figures.
+- Royal Guard: Impeccably dressed enforcers trained to kill without disturbing your gown.
+- Ballroom Trap: A high-society gala where all exits lock at your signal.
+- Decree Papers: Forged legal documents legitimizing your criminal enterprises and holdings.
+- Exile's Brand: A mark burned onto traitors, barring them from employment by any syndicate.
+
+1) Royal Decree (Social +CHA)
+When you issue an absolute command to a subordinate who must obey or face ruin, roll+CHA.
+ WIN: They execute your order flawlessly and report back the result.
+ HIT: They obey but demand a specific concession in return - name it now.
+ MISS: They refuse openly and someone present learns of your authority's limits.
+
+2) Crown's Favor (Thematic +WIS)
+When you bestow a meaningful gift, title, or opportunity on an underling to bind their loyalty, roll+WIS.
+ WIN: They gain the advantage and owe you one specific favour - call it when needed.
+ HIT: They gain the advantage but it draws unwanted attention from a rival faction.
+ MISS: The gift is intercepted or stolen before reaching them; your hand is revealed.
+
+3) The Court's Whispers (Exploration +INT)
+When you cultivate contacts in high society to gather secrets on a target, roll+INT.
+ WIN: You learn one concrete piece of leverage that could ruin them - name it.
+ HIT: You learn the secret but your mark now knows someone is watching them.
+ MISS: Your sources feed you a carefully constructed lie; waste time and alert your mark.
+
+4) Checkmate (Social +INT)
+When you corner a rival through social or political maneuvering with no escape, roll+INT.
+ WIN: They must concede one specific term of your choosing - name it now.
+ HIT: They concede but destroy something or someone else in their desperation.
+ MISS: They expose one of your vulnerabilities to everyone present; they dictate terms instead.
+
+5) Regal Dismissal (Performance +CHA)
+When you publicly humiliate or exile a disgraced ally to warn others, roll+CHA.
+ WIN: Witnesses fall into line from fear; the dismissed is finished and forgotten.
+ HIT: Fear spreads but one witness harbours silent resentment - mark them as future trouble.
+ MISS: Someone stands up for the dismissed; open defiance begins right here.
+
+6) The Queen's Gambit (Risk +WIS)
+When you sacrifice an ally, resource, or territory to gain strategic advantage, roll+WIS.
+ WIN: Gain one concrete advantage - redirect blame, force enemy action, or reveal hidden weakness.
+ HIT: You gain the advantage but the sacrifice costs more than expected; name the extra loss.
+ MISS: The sacrificed pawn fights back against you directly; your strategy is exposed to all.
+

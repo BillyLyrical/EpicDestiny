@@ -1,0 +1,41 @@
+[I] Post-Apocalyptic Robot | Heart: 3
+Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(Heavy) Mobility(Foot) Kit(Technical)
+
+A relic of a forgotten technological age, this mechanical being struggles to find purpose in a world that has moved on without it. Built for a civilization long dust, its cold logic and advanced systems are both blessing and curse in the wasteland. It scavenges parts to keep functioning, improvises weapons from scrap, and occasionally glitches into memories of a world gone. Whether tireless protector, malfunctioning menace, or tragic seeker of meaning, encountering one is glimpsing the past - and wondering if the future is worth fighting for.
+
+1) System Reboot (Recovery +CON)
+When you attempt to restore functionality to damaged systems or yourself, roll+CON.
+ WIN: Full restoration; the system operates flawlessly and you gain a Clue about its optimal configuration.
+ HIT: Partial restoration with a glitch - your voice modulator only works in rhymes, or targeting locks onto random objects for the scene.
+ MISS: Catastrophic failure creates a new problem - a sparking short circuit draws attention, or a critical component burns out permanently.
+
+2) Scrap Cannon (Combat +WIS)
+When you improvise a weapon from scavenged parts under pressure, roll+WIS.
+ WIN: You create a devastating one-time weapon that deals Harm 3 to your target and leaves them stunned.
+ HIT: It works but is unstable - deal Harm 2, then take Harm 1 as it backfires or explodes in your hands.
+ MISS: Your creation fails spectacularly, dealing Harm 2 to you or an ally while the scrap clatters uselessly away.
+
+3) Cold Logic (Exploration +INT)
+When you analyze a situation or enemy with detached precision, roll+INT.
+ WIN: You gain critical insight into their weaknesses and motives; take a Clue about how to defeat them.
+ HIT: You identify one genuine weakness but also fixate on a phantom threat that does not exist.
+ MISS: Your logic leads to a dangerously incorrect conclusion that commits you to a flawed course of action.
+
+4) Override Protocol (Risk +DEX)
+When you attempt to hack or control a machine or system, roll+DEX.
+ WIN: Full control - the system bends to your will and you may command it for the scene.
+ HIT: Partial control with resistance - the system malfunctions in unexpected ways while obeying you.
+ MISS: The system fights back, locking you out and turning its functions against you or your allies.
+
+5) Echoes of the Past (Thematic +CHA)
+When you access fragmented memories of the old world to guide present action, roll+CHA.
+ WIN: You recall vital information that gives you a decisive edge; take a Clue about the current situation's roots.
+ HIT: The memory is useful but incomplete - it helps now but leaves you disoriented by its emotional weight afterward.
+ MISS: The memory overwhelms you; you become distracted by the past and miss what is happening around you.
+
+6) Overclocked Systems (Combat +STR)
+When you push your systems beyond their rated limits for a burst of power, roll+STR.
+ WIN: Miraculous feat of speed or strength - deal Harm 3 and move to any position in the scene.
+ HIT: You succeed but your systems overheat; take Harm 1 and your movement is slowed until repaired.
+ MISS: Catastrophic failure immobilizes you; take Harm 2 as components rupture and smoke pours from your joints.
+

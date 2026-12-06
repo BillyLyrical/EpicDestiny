@@ -1,0 +1,41 @@
+[I] Milieu / Kryten | Heart: 2
+Signature: Looks(Eccentric) Background(Outsider) Drive(Duty) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical)
+
+A domestic mechanoid whose advanced programming is perpetually baffled by human irrationality. Polite, deferential, and obsessively tidy, this character navigates the world through rigid protocol while slowly developing genuine understanding of those they serve. Their competence in mundane tasks contrasts with profound social cluelessness, creating both solutions and catastrophes in equal measure.
+
+1) Domestic Protocol (CRAFTING +WIS)
+When you clean, organise, or repair something important: roll+WIS.
+ WIN: The task is completed flawlessly; the area gleams and functions perfectly.
+ HIT: Done adequately, but you consume a rare supply or create a minor new mess elsewhere.
+ MISS: You damage what you were maintaining or destroy something nearby of value.
+
+2) Clueless Analysis (EXPLORATION +INT)
+When you analyse a situation using pure logic: roll+INT.
+ WIN: You gain precise, actionable information about the real dynamics at play.
+ HIT: Your analysis is technically correct but completely misses the emotional or social point.
+ MISS: You confidently misread the situation, leading everyone to act on false premises.
+
+3) Servile Charm (SOCIAL +CHA)
+When you use polite deference to diffuse tension or gain favour: roll+CHA.
+ WIN: The situation calms; people relax and view you favourably.
+ HIT: Tension eases slightly, but someone becomes suspicious of your motives or finds you patronising.
+ MISS: Your politeness is perceived as mockery or condescension, escalating the conflict.
+
+4) Protocol Override (THEMATIC +INT)
+When you deliberately bypass your own programming to act unconventionally: roll+INT.
+ WIN: You succeed without complication; your systems adapt smoothly.
+ HIT: You achieve your goal but experience a temporary malfunction - stammering, misfiring tools, or brief paralysis.
+ MISS: The override fails catastrophically; you are locked into following protocol at the worst possible moment.
+
+5) Mechanoid Morality (NARRATIVE +WIS)
+When you face an ethical dilemma conflicting with your programming: roll+WIS.
+ WIN: You resolve the conflict clearly and act with conviction that inspires others.
+ HIT: You make a decision, but it leaves you questioning your purpose for days to come.
+ MISS: You choose wrong by your own standards, gaining a lasting sense of inadequacy.
+
+6) The Kryten Shuffle (STEALTH +DEX)
+When you evade danger or escape a tight spot through awkward scrambling: roll+DEX.
+ WIN: You slip away unscathed, leaving pursuers completely baffled by your movements.
+ HIT: You escape but leave behind something important or draw unwanted attention to your location.
+ MISS: You are caught, taking Harm 1 from the encounter and losing any element of surprise.
+

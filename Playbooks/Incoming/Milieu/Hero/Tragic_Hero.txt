@@ -1,0 +1,38 @@
+[II] Tragic Hero | Heart: 3
+Signature: Looks(Imposing) Background(Ellite) Drive(Ambition) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Influence)
+
+The Tragic Hero pursues greatness through bold action and dramatic sacrifice, driven by ambition, love, or a sense of destiny that demands more than ordinary life can offer. They confront fate head-on, embracing prophecy or defying it with equal passion, while their defining flaw - pride, jealousy, or relentless ambition - both elevates them and sows the seeds of their downfall. Their words carry weight in soliloquies that reveal truth to others even as they expose private fears; their deeds inspire awe but attract envy and enmity from those who cannot match their courage. They create complications wherever they go, escalating situations through overreach and irreversible commitments, yet they transform suffering into meaning and defeat into legacy. The comedy lies in their grand airs colliding with petty reality - noble speeches misunderstood, heroic efforts undermined by their own hubris, attempts to escape fate only fulfilling it - while the tragedy emerges when their greatest strengths become the instruments of their ruin.
+
+1) Hubris (Risk +CHA)
+When you overreach in pursuit of a grand goal, taking a bold risk that could make or break your destiny, roll+CHA.
+ WIN: You achieve your immediate objective spectacularly; everyone witnesses your triumph.
+ HIT: You succeed but at a cost: choose one - take Harm 2, alienate an ally, or attract a powerful enemy's attention.
+ MISS: Your overreach backfires catastrophically; you fail and suffer Harm 3, and one of your allies must cover for you or face blame.
+
+2) Fatal Flaw (Thematic +WIS)
+When you act on your defining flaw in a critical moment, roll+WIS.
+ WIN: Your flaw drives you to unexpected success; you gain an advantage that surprises everyone, including yourself.
+ HIT: You succeed but your flaw exposes you: choose one - reveal a secret about yourself, insult someone important, or neglect a vital detail that will matter later.
+ MISS: Your flaw destroys your position; you fail and must immediately make amends to someone you've wronged or accept their lasting resentment.
+
+3) Prophecy's Weight (Narrative)
+When you confront a prophecy, omen, or foretelling about yourself or your companions, choose to embrace it or defy it. If you embrace it, describe how you act in accordance with the prophecy; you gain Clue 1 about what lies ahead. If you defy it, describe how you actively work against the prophecy; you must take Harm 1 as fate resists your defiance, but you create an opening that could alter events.
+
+4) Soliloquy of Truth (Performance +CHA)
+When you speak your innermost thoughts aloud in a dramatic monologue, roll+CHA.
+ WIN: Your words cut through confusion; everyone present gains clarity about the situation, and you inspire them to act decisively.
+ HIT: You gain insight but expose yourself: choose one - reveal a private fear, attract unwanted attention from listeners nearby, or your speech takes so long that circumstances change against you.
+ MISS: Your words fall flat or are misunderstood; someone present takes offence or draws the wrong conclusion about you.
+
+5) Irony of Fate (Thematic +DEX)
+When events unfold in a way that contradicts your intentions, creating an ironic twist, roll+DEX.
+ WIN: You recognise the irony and exploit it; turn the situation to your advantage through quick wit or action.
+ HIT: You see the irony but cannot fully use it: choose one - point it out but not profit from it, profit but must admit fault publicly, or act on it but at personal risk (Harm 1).
+ MISS: The irony escapes you; you react to the surface situation and make things worse through your misunderstanding.
+
+6) Last Stand of Glory (Combat +CON)
+When you face overwhelming odds in a final, desperate effort to achieve something noble or protect what matters, roll+CON.
+ WIN: You prevail against all expectations; your stand becomes legendary, and those who witnessed it are forever changed.
+ HIT: You hold the line but pay dearly: choose one - suffer Harm 3, sacrifice an item of personal value, or a companion takes Harm 4.
+ MISS: Your last stand fails; you fall in battle or are captured, leaving behind only a memory of your effort.
+

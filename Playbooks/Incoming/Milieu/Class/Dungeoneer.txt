@@ -1,0 +1,38 @@
+[II] Dungeoneer | Heart: 3
+Signature: Looks(Ragged) Background(Trade) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The Dungeoneer is a seasoned explorer of subterranean horrors who believes that proper preparation can overcome any underground peril. Armed with an overstuffed pack of specialised gear, encyclopaedic knowledge of dungeon ecology, and an almost pathological suspicion of traps, they lead parties through darkness others fear to enter. Their meticulous planning often saves lives but their hoarding habits and trap-paranoia slow the group down; they carry three torches when one would suffice and examine every loose stone twice. Deep down they know no amount of preparation truly prepares you for what waits below - dungeons always surprise, even the most experienced delvers.
+
+1) Dungeon Delver (Exploration +WIS)
+When you explore unfamiliar ruins or subterranean passages, roll+WIS.
+ WIN: You discover a secret passage, hidden treasure, or crucial clue about the place.
+ HIT: You find something valuable but choose one: it is trapped, guarded by something hostile, or cursed in some way.
+ MISS: You find nothing of value, or you stumble into something that actively wants to kill you.
+
+2) Trap Expert (Risk +INT)
+When you carefully survey an area for traps before proceeding, roll+INT.
+ WIN: You identify every trap and its trigger; your party can move through safely.
+ HIT: You spot most traps but one remains hidden; when triggered it deals Harm 2 to whoever sets it off.
+ MISS: You completely miss a deadly trap; someone takes Harm 3 from an unexpected source.
+
+3) Torchbearer (Exploration)
+Your light sources - torches, lanterns, glowstones - never fail in darkness; they burn steadily until you choose to extinguish them or they are physically destroyed by an attack or environmental hazard. This reliability lets your party move confidently through pitch-black passages without constant vigilance over their illumination.
+
+4) Lore Keeper (Thematic +INT)
+When you consult your knowledge about a dungeon or its inhabitants before acting, roll+INT.
+ WIN: You recall a precise, useful fact that gives you a clear advantage.
+ HIT: Your memory is vague but choose one: you know where to find better information, you have a contact who knows more, or you share a personal connection to the subject.
+ MISS: You remember something confidently wrong; it misleads your party into a bad decision.
+
+5) Pack Rat (Exploration +WIS)
+When you rummage through your overstuffed pack for exactly what is needed, roll+WIS.
+ WIN: Pick two: found instantly, precisely the right item, high quality, still works after use.
+ HIT: Pick one from above.
+ MISS: You find nothing useful, or the item breaks when you try to use it.
+
+6) Dungeon Breaker (Combat +STR)
+When you smash through an obstacle with brute force or clever ingenuity, roll+STR.
+ WIN: You overcome the obstacle completely; it makes some noise but that is all.
+ HIT: You get through but make tremendous noise and choose one: damage your tool, hurt yourself for Harm 1, injure a nearby ally for Harm 1, or create a new problem like a collapsing wall section.
+ MISS: You fail to break through and the racket alerts something dangerous nearby.
+

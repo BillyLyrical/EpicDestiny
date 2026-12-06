@@ -1,0 +1,38 @@
+[II] Working Class | Heart: 2
+Signature: Looks(Unassuming) Background(Trade) Drive(Rebellion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical)
+
+You know the value of honest labour and the weight of being treated as expendable. Your hands can fix, build, or break anything; your tongue can stir up a roomful of workers into action or smooth over any social awkwardness with upper-class pretensions. You move between worlds - the shop floor and the boardroom, the strike line and the drawing room - never quite belonging to either, always fighting for recognition of your worth.
+
+1) Skilled Hands (Crafting +INT)
+When you use your trade skills to accomplish a task or solve a problem, roll+INT.
+ WIN: You do it well and efficiently, impressing anyone watching.
+ HIT: You succeed but choose one: it takes longer than expected, you need unusual materials, or your hands reveal your stress through minor mistakes.
+ MISS: You work automatically out of habit, producing something competent but not what was actually needed; the GM tells you what you made instead.
+
+2) Solidarity (Social +CHA)
+When you rally fellow workers to stand together against their employer or oppressor, roll+CHA.
+ WIN: They unite behind you and take bold collective action of your choosing.
+ HIT: They agree but choose one: they demand concessions first, some hold back secretly, or word reaches the employer immediately.
+ MISS: The attempt fractures along petty grievances; two factions emerge with opposing demands that have nothing to do with the original issue.
+
+3) Sabotage (Risk +DEX)
+When you damage or destroy something belonging to your oppressor without being caught, roll+DEX.
+ WIN: You do it cleanly and leave no trace.
+ HIT: You succeed but choose one: you leave subtle evidence, cause unintended collateral damage, or trigger an alarm that draws attention elsewhere.
+ MISS: You are discovered in the act; take Harm 1 from your hasty escape and the GM describes what you broke beyond your intention.
+
+4) Hold Out (Thematic)
+When you refuse to work until your demands are met, choose one:
+- Stand firm alone: You hold out indefinitely but bear all hardship yourself.
+- Bring others with you: They share the burden but must agree on terms first.
+- Make it public: Word spreads beyond the workplace; expect outside attention and intervention from parties unknown to you.
+
+5) Put On Airs (Social +WIS)
+When you act like someone of higher class or status to gain access, favour, or respect, roll+WIS.
+ WIN: You fool them completely and gain what you want.
+ HIT: They are fooled but choose one: they ask something in return, they suspect beneath the surface, or they offend you with their condescension.
+ MISS: They see through your act; take Harm 1 from their mockery or punishment for presuming beyond your station.
+
+6) Invisible to Power (Thematic)
+When someone of higher status dismisses you or fails to notice you, the GM must describe how this creates an opening for you - overhearing secrets, moving freely where others cannot, or being underestimated in a moment of conflict. You are beneath their gaze, and that is your advantage.
+

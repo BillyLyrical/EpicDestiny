@@ -1,0 +1,40 @@
+[I] Scoundrel | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The world is a rigged game and you play it better than anyone else. You are not evil, merely disillusioned - you have seen the hypocrisy, cruelty and absurdity behind every noble cause and decided the only honest response is to perform along with everyone else while keeping your wits about you. Your charm conceals a sharp eye for leverage; your lies protect truths too inconvenient to speak aloud. You survive by reading people, exploiting trust, and leaving before the bill arrives.
+
+1) A Rogue's Charm (Social +CHA)
+When you smile at someone who should know better, roll+CHA.
+ WIN: They want to believe you. They lower their guard and offer something useful - a drink, information, or they look away at the crucial moment.
+ HIT: They are charmed but suspicious. They will watch you closer unless you give them a reason not to.
+ MISS: Your charm curdles. They see through you and tell someone else what they have noticed.
+
+2) A Knack for Trouble (Risk +DEX)
+When you walk into a room full of strangers, roll+DEX. On a WIN choose three; on a HIT choose two; on a MISS the GM chooses one for you and tells you why it matters.
+- Spot the lie being told right now
+- Notice who is armed or dangerous
+- Find the easiest way out
+- Identify someone worth talking to
+- Sense which conversation is most important
+
+3) A Silver Tongue (Social +INT)
+When you lie to someone who wants to be lied to, roll+INT.
+ WIN: Your lie becomes more true than the truth. They will defend it and build plans around it.
+ HIT: They believe you but part of them knows. That part will come for you later - they now have leverage over you.
+ MISS: You are not convincing. Worse, you believe your own lie and act on it as if true.
+
+4) A Cunning Plan (Narrative +WIS)
+When you reveal a scheme you have been quietly setting up, roll+WIS.
+ WIN: It works exactly as intended. Everyone is surprised except you.
+ HIT: It works but someone else benefits more than you, or someone dies who was not supposed to. Your choice which.
+ MISS: The plan was someone else's trap all along. You were the bait and now they know your methods.
+
+5) A Debt Owed (Thematic)
+When someone you have helped or ruined shows up, declare what they owe you - silence, aid, information, or revenge on a third party. If the fiction supports it, they pay immediately. If not, they call your bluff and gain Harm 1 worth of leverage against you; they will expose you at the worst moment.
+
+6) A Familiar Face (Stealth +DEX)
+When you pretend to be someone you are not, roll+DEX.
+ WIN: You are better than the original. They believe you more than they ever believed themselves.
+ HIT: You are convincing until someone asks about a shared memory. Improvise or lose the disguise.
+ MISS: Someone knows and decides whether to expose you or use you - their choice, not yours.
+

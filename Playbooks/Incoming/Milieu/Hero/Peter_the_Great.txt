@@ -1,0 +1,41 @@
+[III] Peter the Great | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical)
+
+Peter the Great is an emperor who works with his own hands, a visionary builder who creates navies and cities from scratch while drinking most men under the table. He loves power but despises its ceremony, preferring to roll up his sleeves and labor alongside his people rather than sit on a throne. Insatiably curious about every craft and technology, he examines everything closely, takes it apart, and improves it - often with bawdy humor and a flask of vodka in hand. His grand ambitions collide constantly with his petty habits: the religious man tells lewd jokes, the refined drinker passes out in ditches, and the emperor who commands armies insists on working as a ship's carpenter. Through sheer willpower, curiosity, and refusal to accept tradition, he transforms everything he touches - for better or worse.
+
+1) Hands-On Leadership (Social +CHA)
+When you roll up your sleeves and work alongside your people instead of commanding from above, roll+CHA.
+ WIN: Your shared labor inspires them to accomplish something extraordinary beyond their normal capacity.
+ HIT: They succeed but become overly dependent on your presence; without you they hesitate or falter.
+ MISS: Your involvement causes confusion or injury; someone is hurt and morale drops sharply.
+
+2) Visionary Builder (Crafting +INT)
+When you conceive and begin constructing something grand - a ship, fortification, or city - roll+INT.
+ WIN: You create something that transforms the region; it stands as proof of your vision for years to come.
+ HIT: The project succeeds but requires a rare material or reveals a hidden truth about the land or people.
+ MISS: The construction fails spectacularly, wasting resources and attracting mockery from rivals.
+
+3) Bawdy Banter (Performance +CHA)
+When you use lewd humor or bawdy storytelling to defuse tension or win someone over, roll+CHA.
+ WIN: They're won over completely; the tension dissolves into shared laughter and goodwill.
+ HIT: Success but one person takes genuine offense and harbors quiet resentment toward you.
+ MISS: The joke backfires; someone is insulted deeply enough to become openly hostile.
+
+4) Drunken Resilience (Risk +CON)
+When you push through danger or exhaustion fueled by alcohol and sheer willpower, roll+CON.
+ WIN: You overcome the danger completely, staggering on when others would have fallen.
+ HIT: You survive but suffer Harm 1 from your own recklessness or collapse afterward.
+ MISS: The drink and exertion overwhelm you; you're incapacitated and vulnerable to Harm 2.
+
+5) Curiosity's Edge (Exploration +INT)
+When you examine something closely with your insatiable curiosity, taking it apart or studying its workings, roll+INT.
+ WIN: You discover a crucial flaw, secret mechanism, or innovative improvement that changes the situation.
+ HIT: You learn something valuable but it reveals information to others present as well.
+ MISS: Your examination triggers something dangerous - a trap springs, a mechanism jams, or you break something essential.
+
+6) Revolutionary Reform (Narrative +WIS)
+When you tear down old customs and impose new ways on your people, roll+WIS.
+ WIN: The reform takes root; your domain becomes stronger and more efficient under the new system.
+ HIT: The change succeeds but traditionalists plot against you in secret.
+ MISS: Your reforms are rejected violently; riots break out or key supporters abandon you.
+

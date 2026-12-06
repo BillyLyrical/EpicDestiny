@@ -1,0 +1,50 @@
+[II] Fey | Heart: 1
+Caster: Level II: Illusion (Charm, Glamour), Arcane (Transmutation)
+Signature: Looks(Exotic) Background(Outsider) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+You are immortal but soulless, bound by petty oaths and vulnerable to cold iron yet capable of reshaping reality through charm and illusion. Your power lies in perception and obligation - you shape how things appear and bind others to promises, while your own grandeur is perpetually undercut by riddle-obsession, mischievous pranks, and the ironic weight of fey law. Mortals see beauty or terror in you depending on their mood; you see them as fleeting creatures ripe for bargains with hidden catches. You feast but need not eat, cast no reflection, and weep crystals instead of tears - a being caught between worlds, forever performing your ancient heritage while secretly envying the simple lives you so easily ruin.
+
+Cantrips:
+- Speak to any animal or insect as if it were a mortal
+- Create a small convincing illusion lasting until sunset
+- Weave spiderwebs and leaves into a garment that never soils
+- Step briefly through mist to appear ten yards away
+- Cause flowers to bloom instantly from bare earth
+- Make your voice echo with unnatural resonance for one minute
+
+1) Fey Charm (Social +CHA)
+When you use your fey nature to charm, trick, or manipulate someone into doing what you want, roll+CHA.
+ WIN: They do it and forget or forgive you afterwards.
+ HIT: They do it, but choose one: they remember and resent you; they ask for something in return; they reveal a secret about themselves.
+ MISS: They see through your deception and turn on you with Harm 1 worth of social ruin - a public exposure, broken alliance, or declared enmity.
+
+2) Glamour (Magic +INT)
+When you weave glamour to create an illusion or alter your appearance, roll+INT.
+ WIN: The illusion is convincing and lasting; you retain full control over it.
+ HIT: It works but choose one: it is unstable and may flicker; it has a harmful side effect on you; someone notices something is wrong.
+ MISS: The glamour fails catastrophically - your true form shows or the illusion backfires, dealing Harm 1 to you and exposing you.
+
+3) Fey Bargain (Thematic +WIS)
+When you strike a binding bargain with mortal or fey alike, roll+WIS.
+ WIN: The terms are clear and binding on both parties; neither can renege without dire cost.
+ HIT: It binds but choose one: there is a hidden catch in the wording; the other party gains leverage over you; you must pay a personal price to enforce it.
+ MISS: The bargain breaks or twists - you suffer a curse, lose something precious, or become bound to an impossible obligation.
+
+4) Wild Path (Exploration +DEX)
+When you travel through the wilds seeking a hidden path or shortcut, roll+DEX.
+ WIN: You arrive swiftly and unseen at your destination.
+ HIT: You reach it but choose one: you leave a trace others can follow; you bring something unwanted with you from the path; you emerge in a dangerous spot nearby.
+ MISS: The path leads somewhere else entirely, or something from the wilds takes your place on the journey home.
+
+5) Makeshift Men (Crafting +INT)
+When you spend an hour shaping leaves, sticks, and mud into a humanoid form, roll+INT.
+ WIN: You give it life; the makeshift man obeys your commands faithfully until dismissed or destroyed.
+ HIT: It lives but choose one: it is unstable and may crumble under stress; it has a harmful quirk that complicates tasks; its presence draws unwanted attention.
+ MISS: The makeshift man animates but turns against you, dealing Harm 2 before collapsing back into twigs and dirt.
+
+6) Fey Legacy (Performance +CHA)
+When you assert your rightful place among the fey courts or claim ancient fey authority over mortals, roll+CHA.
+ WIN: You gain respect, favour, or obedience from those present; your status is acknowledged.
+ HIT: They acknowledge you but choose one: you reveal an embarrassing truth about yourself in the process; you attract a rival who wants to exploit your legacy; you must surrender something valuable as tribute.
+ MISS: Your claim fails - you lose face, incur scorn, or provoke hostility from those whose favour you sought.
+

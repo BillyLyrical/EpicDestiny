@@ -1,0 +1,41 @@
+[II] Jean Valjean | Heart: 3
+Signature: Looks(Unassuming) Background(Underworld) Drive(Redemption, Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+A former convict who stole bread and spent nineteen years in chains, now transformed by an act of unexpected mercy into a man of immense compassion and strength. He lives under assumed names, haunted by the past but driven to protect the innocent and stand against injustice. His journey is one of perpetual redemption - each good deed earning him not peace but deeper obligation, until his final sacrifice brings at last the grace he has spent decades pursuing.
+
+1) The Weight of Chains (RISK +CON)
+When confronted by someone who knows or suspects your past as convict 24601, roll+CON.
+ WIN: You endure their scrutiny without breaking; they move on unsatisfied.
+ HIT: You hold composure but choose: reveal a small truth to deflect suspicion, or take Harm 1 from the strain.
+ MISS: Your past catches up - they recognise you and now actively hunt you.
+
+2) Mercy Transforms (THEMATIC +WIS)
+When shown unexpected kindness or when you choose to show mercy to an enemy, roll+WIS.
+ WIN: The moment changes you; gain a Clue about what truly matters here.
+ HIT: You are moved but choose: accept the kindness and owe a debt, or reject it and remain bitter.
+ MISS: Bitterness wins - you push away the kindness and take Harm 1 to your spirit.
+
+3) New Face (SOCIAL +CHA)
+When assuming a new identity to escape your past, roll+CHA.
+ WIN: Your reinvention is complete; no one suspects your true history.
+ HIT: The identity holds but choose: sever ties with anyone who knew you before, or live under constant suspicion of exposure.
+ MISS: Someone sees through the mask - your deception unravels and you must flee immediately.
+
+4) Strength in Crisis (COMBAT +STR)
+When called upon to perform a feat of physical strength beyond normal limits, roll+STR.
+ WIN: You accomplish the impossible; describe it dramatically as onlookers gasp.
+ HIT: You succeed but take Harm 2 from exertion, or fail and take Harm 1.
+ MISS: Your body fails at the crucial moment; take Harm 3 and something important is lost.
+
+5) Stand Against Injustice (SOCIAL +INT)
+When confronting an injustice or standing against oppression before others, roll+INT.
+ WIN: You achieve justice in this instance; those who heard are moved to action.
+ HIT: You succeed but choose: make a personal sacrifice to uphold your principles, or draw the ire of powerful enemies.
+ MISS: Your efforts backfire - the injustice deepens and you have made yourself a target.
+
+6) Final Sacrifice (THEMATIC +WIS)
+When making a profound sacrifice for love or redemption, roll+WIS.
+ WIN: Your sacrifice brings peace; describe what is healed or saved by your giving.
+ HIT: The sacrifice has meaning but choose: be left physically broken, or let go of someone you love.
+ MISS: The sacrifice fails to achieve its purpose; you have given everything and gained nothing.
+

@@ -1,0 +1,50 @@
+[II] Cursed Healer | Heart: 2
+Caster: Level I: Divine (Restoration)
+Signature: Looks(Ragged) Background(Outsider) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Medical)
+
+They spit when you pass, yet whisper your name when the fever comes. Your hands mend flesh but carry death's touch - each act of healing defiles you further in the eyes of society. You walk the line between sinner and saint, your compassion a crime against the social order. The gods grant you power not despite your outcast status, but because of it; the more you are shunned, the greater your gift becomes.
+
+Cantrips:
+Mend a minor wound with a touch (Harm 1).
+Ease pain for one hour.
+Purify water or food from contamination.
+Sense disease within arm's reach.
+Bind a bleeding wound to stop flow.
+Calm fever for half an hour.
+
+1) Defiled Hands (Recovery +WIS)
+When you heal someone of higher social standing than yourself, roll+WIS.
+ WIN: They recover fully and owe you a debt they cannot ignore.
+ HIT: They recover, but choose one: the healing leaves a visible mark on them, or word spreads that an outcast touched them.
+ MISS: The illness transfers to you instead (Harm 2).
+
+2) Beggar's Bargain (Social +CHA)
+When you offer healing in exchange for something precious - a memory, heirloom, or secret - roll+CHA.
+ WIN: They accept your terms and receive full healing. You gain what you asked for.
+ HIT: They accept, but you learn they were lying about the value of what they're giving up.
+ MISS: They refuse and their condition worsens (Harm 1).
+
+3) Death's Apprentice (Exploration +INT)
+When you study a corpse or dying person to understand how they died, roll+INT.
+ WIN: Ask the GM three questions about their death; they answer two truthfully.
+ HIT: You learn something useful, but the dead person's spirit begins following you.
+ MISS: You absorb their final pain (Harm 1) and one of their mannerisms.
+
+4) Outcast's Immunity (Risk)
+When you voluntarily take on another person's corruption, disease, or spiritual defilement:
+- They are cured completely.
+- You suffer a lesser version of their affliction (Harm 1).
+- If this creates a new problem for you, gain a Clue about its source.
+
+5) Rat's Cunning (Stealth +DEX)
+When you use your low social status to avoid consequences or slip past notice, roll+DEX.
+ WIN: Your actions are beneath everyone's notice - authorities ignore you completely.
+ HIT: You escape punishment, but must endure humiliation or perform an unpleasant service.
+ MISS: They make an example of you (Harm 1 and public disgrace).
+
+6) Final Mercy (Narrative)
+When you help someone die with dignity, describe what comfort you provide. Then:
+- Their spirit becomes bound to aid you once in your hour of need.
+- You inherit one specific burden or unfinished task from them.
+- One person present must reveal a truth they've been hiding about the dying.
+

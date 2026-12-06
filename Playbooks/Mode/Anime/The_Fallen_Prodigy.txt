@@ -1,0 +1,38 @@
+[II] The Fallen Prodigy | Heart: 2
+Signature: Looks(Striking) Background(Elite) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+Once a star, now a comet streaking toward ruin. Their brilliance became their burden, and the weight of expectations cracked them open. Yet in their descent they burn brighter - beautiful, dangerous, and utterly unpredictable. They push beyond sane limits to prove their worth, showing flashes of former genius that leave observers awed and wary alike. Each triumph costs something; each gamble risks everything for a moment of glory.
+
+1) The Weight Of Genius (Risk +INT)
+When you push yourself beyond sane limits to prove your worth, roll+INT.
+ WIN: You achieve the impossible but suffer Harm 1 from the strain.
+ HIT: You succeed but choose one: alienate an ally or take Harm 1.
+ MISS: Your breakdown becomes a spectacle; everyone witnesses your unraveling.
+
+2) Flickering Star (Performance +CHA)
+When you show flashes of your former brilliance, roll+CHA.
+ WIN: You perform flawlessly, leaving observers in awe and wary of the cost.
+ HIT: You shine but your instability shows; someone questions if they can trust you.
+ MISS: Your brilliance is tainted by madness; the act reveals something unsettling about you.
+
+3) The Edge Of Self-Destruction (Risk +DEX)
+When you deliberately risk everything in a reckless gamble, roll+DEX.
+ WIN: Your gamble pays off but the GM tells you what terrible price your victory demands.
+ HIT: You succeed but innocents suffer or allies are endangered by your actions.
+ MISS: Your gamble fails and the collateral damage is worse than anyone expected.
+
+4) Ghost Of What You Were (Social +WIS)
+When someone compares you to your past self, roll+WIS.
+ WIN: You weaponize their nostalgia, manipulating their expectations to your advantage.
+ HIT: You either lean into the comparison for temporary favour or reject it violently, causing tension.
+ MISS: The memory paralyzes you; doubt creeps in and you hesitate at a crucial moment.
+
+5) Ashes Of Potential (Social +STR)
+When you confront someone who still believes in you, roll+STR.
+ WIN: Their faith reignites something in you; you gain a Clue about your own potential.
+ HIT: You push them away but their words linger; take note of their advice for later.
+ MISS: You hurt them deeply and the guilt stains your next victory.
+
+6) Eclipse (Thematic)
+Once per session, when you surrender to your darkest impulses, you may achieve one impossible feat through sheer destructive brilliance. In doing so, you become an NPC temporarily, acting under the GM's control until someone pulls you back from the abyss.
+

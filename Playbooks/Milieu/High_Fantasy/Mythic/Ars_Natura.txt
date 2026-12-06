@@ -1,0 +1,47 @@
+[II] High_Fantasy / Ars Natura | Heart: 3
+Caster: Level II: Primal (Flora, Fauna, Weather)
+Signature: Looks(Ragged) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+You are a mediator between humanity and the conscious, capricious spirits of the natural world. Through ritual, bargain, and sacrifice, you draw power from root, rain, and stone—not to command nature, but to ask it for aid in exchange for something of value. Your strength lies in patience, observation, and willingness to pay the price when the living world demands it.
+
+Cantrips:
+- Kindle a small, smokeless flame from dry leaves.
+- Cause a seed to sprout into a vine instantly.
+- Calm the agitation of a nearby animal.
+- Purify a cup of water with a pinch of salt.
+- Muffle your footsteps on gravel or twigs.
+- Sense the direction of the nearest flowing stream.
+
+1) Ask the Land What It Knows (Exploration +WIS)
+When you sit quietly and listen to the spirits of a place—tree, stream, or hill—for news or warnings, roll+WIS.
+ WIN: The land shares clear knowledge: tracks, recent events, or hidden paths. You gain 1 Clue.
+ HIT: You learn something useful—but the spirits ask for a gift in return: a song, a handful of salt, or a promise to right a wrong. Choose one to give now or owe later.
+ MISS: The land shares what it fears instead of what it knows. You gain 1 Clue about a lurking threat, but the spirits become agitated and hostile toward you.
+
+2) Heal with Root and Rain (Recovery +CON)
+When you use herbs, moss, or springwater to tend wounds or illness, channeling your own vitality into the remedy, roll+CON.
+ WIN: The patient recovers fully, body and spirit. They are restored to full Heart.
+ HIT: They heal—but the remedy draws vitality from you or the nearest plant. You take Harm 1, or a nearby tree/flower withers and dies visibly.
+ MISS: The healing backfires; the wound festers or the illness mutates into something stranger. The patient takes Harm 1 and gains a bizarre physical trait (e.g., bark-like skin, webbed fingers).
+
+3) Befriend a Beast (Social)
+You can approach any wild animal and it will tolerate your presence, provided you offer it a token of kinship or respect its territory. If you break this condition—by carrying iron near it, threatening its young, or failing to offer the token—it turns on you immediately.
+
+4) Command the Green (Combat +STR)
+When you call upon vines, roots, or thorns to entangle foes or raise a living wall, roll+STR.
+ WIN: The earth obeys precisely—binding foes firmly or raising an unbreakable barrier that lasts until dismissed.
+ HIT: It responds—but the growth is wild and hungry. Allies may be caught in the tangle, or the land demands repayment in blood (you take Harm 1) or silence (no one can speak for a minute).
+ MISS: The vegetation lashes out indiscriminately, harming friend and foe alike. Everyone nearby takes Harm 1, and the area becomes overgrown and difficult to traverse.
+
+5) Share the Wild Shape (Magic +WIS)
+When you lend your form to a beast or borrow theirs through deep spiritual communion, roll+WIS.
+ WIN: You shift seamlessly, gaining its senses and strengths without losing yourself. You retain full awareness and control.
+ HIT: The change works—but your human mind frays at the edges. You may forget your name for an hour or crave raw meat intensely; act on one instinctively.
+ MISS: Trapped in the beast's form until you suffer Harm 3 or the next new moon. While transformed, you lose track of time and distance; days may pass like minutes.
+
+6) Call the Sky-Spirits (Magic +CHA)
+When you coax the sky-spirits to change local weather—softening drought, cleansing a grove, or summoning storm—roll+CHA.
+ WIN: A cleansing rain falls where needed, or the storm breaks exactly as desired. The environment shifts favorably for your party.
+ HIT: Rain comes—but it is heavier than intended: a drizzle becomes a downpour, washing away more than filth (gear damaged, paths flooded). Or the storm brings unexpected lightning.
+ MISS: The sky-spirits take offense and unleash their wrath. A localized tempest forms, dealing Harm 1 to everyone exposed and scattering your group across the landscape.
+

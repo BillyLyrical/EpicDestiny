@@ -1,0 +1,45 @@
+[II] Anointed Knight | Heart: 3
+Caster: Level I: Divine (Blessing)
+Signature: Looks(Imposing) Background(Clerical) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Combat, Influence)
+
+Anointed Knights carry sacred oil in iron flasks, consecrating weapons, armour, and people before battle. They stand firm against overwhelming odds, heal wounds with ritual touch, and lead by example rather than command. Their faith is not abstract - it is poured out in drops of oil that burn bright against the darkness, marking them as living instruments of a cause larger than themselves.
+
+Cantrips: Light a candle that never burns down; make water taste like wine or vice versa; cause a bell to ring once without being struck; warm cold hands with your breath; make a small object float briefly; speak in a voice that carries farther than normal.
+
+1) Anoint (Magic +WIS)
+When you consecrate a weapon, armour, or person with holy oil, roll+WIS.
+ WIN: Choose two blessings from the list below; they last until broken or dispelled.
+ HIT: Choose one blessing.
+ MISS: The oil sputters and smokes; pick one blessing but it manifests inconveniently (the weapon glows like a torch, the armour squeaks with each step, the person smells of burnt sage for days).
+Blessings: cuts through mundane locks; deflects a single blow without harm; speaks to animals for an hour; draws no unwanted attention.
+
+2) Smite (Combat +STR)
+When you strike an enemy with your consecrated weapon, roll+STR.
+ WIN: Deal Harm 2 and choose one: they drop their weapon; they stagger back into cover; the blow leaves a mark that glows faintly for all to see.
+ HIT: Deal Harm 1 and choose one above.
+ MISS: You miss or glance off; the enemy takes no harm but you have revealed your position to others nearby who now turn their attention toward you.
+
+3) Stand Fast (Risk +CON)
+When you plant yourself between danger and someone or something you protect, roll+CON.
+ WIN: Nothing passes you unchallenged this scene; attackers must face you first before reaching what you guard.
+ HIT: You hold the line but take Harm 1 from the pressure of holding firm against forces that would crush you.
+ MISS: You are driven back a step; the thing you defend is exposed and takes Harm 1 while you scramble to recover your footing.
+
+4) Salve (Recovery +INT)
+When you apply holy oil to heal wounds or cure ailments, roll+INT.
+ WIN: The wound closes and pain fades; remove one condition from them entirely.
+ HIT: They feel better but the wound remains visible; remove one condition OR reduce their Harm by 1, your choice.
+ MISS: The oil stings and irritates; they gain no benefit and you have used up precious oil that cannot be replaced easily.
+
+5) Rally (Performance +CHA)
+When you speak or act to stir others to courage or action, roll+CHA.
+ WIN: Everyone who hears you acts with renewed purpose; pick one: they charge forward together; they stand firm despite fear; they sing a hymn that steadies their nerves for the rest of this scene.
+ HIT: Most are inspired but one person remains doubtful or sullen; choose your effect above anyway.
+ MISS: Your words fall flat or come out wrong; someone mocks you openly and others waver, losing heart at exactly the wrong moment.
+
+6) Command (Social +WIS)
+When you invoke divine authority to rebuke an enemy or compel obedience, roll+WIS.
+ WIN: They do as you command for the duration of this scene without question.
+ HIT: They comply but with visible resentment; they will look for a way out as soon as your attention wanders elsewhere.
+ MISS: Your authority is challenged openly; someone declares your words empty and others begin to doubt whether you truly carry any mandate at all.
+

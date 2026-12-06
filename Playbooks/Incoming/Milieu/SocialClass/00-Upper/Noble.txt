@@ -1,0 +1,41 @@
+[II] Noble | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Ridden) Kit(Influence)
+
+The Noble is a creature of birthright and burden, raised to command respect while secretly fearing irrelevance. They move through courts and common rooms alike with practiced grace, wielding privilege like a weapon and duty like a shackle. Their greatest strength - their name, their connections, their sense of honour - is also their undoing, for every favour called in creates a debt, every duel fought risks the family reputation, and every sacrifice made may go unnoticed by those who benefit. The Noble plays a long game of appearances, knowing that to slip even momentarily from the role expected of them is to invite ruin. Yet beneath the polished exterior lies a desperate need to matter beyond mere title, to prove worth through action rather than ancestry alone.
+
+1) Noble Birth (Social +CHA)
+When you reveal your noble lineage or status to someone who respects or fears it, roll+CHA.
+ WIN: They treat you with deference and offer a favour or gift.
+ HIT: They treat you with respect but ask for something in return.
+ MISS: They resent your arrogance and plot against you behind your back.
+
+2) Court Intrigue (Social +INT)
+When you manipulate, deceive, or blackmail someone at court, roll+INT.
+ WIN: They do what you want without suspecting your ulterior motives.
+ HIT: They do what you want but you must give them something first or expose yourself to danger.
+ MISS: They see through your scheme and turn the tables on you publicly.
+
+3) Dueling Honour (Combat +DEX)
+When you challenge someone to a duel or accept a challenge, roll+DEX.
+ WIN: You win the duel and choose one: humiliate them, injure them (Harm 2), or kill them.
+ HIT: You win the duel but choose one: you suffer Harm 1, lose something valuable, or make an enemy.
+ MISS: You lose the duel and face the consequences (Harm 3).
+
+4) Mark of Privilege (Social +WIS)
+When you leverage your family's resources and influence among people who respect the nobility to get something done, roll+WIS.
+ WIN: You make it happen without complication.
+ HIT: It can be done but choose one: you'll owe someone a favour, settle for less than wanted, draw unwanted attention, or accept strings attached.
+ MISS: You cannot get it or must pay a steep price (lose 50 silver coins or owe a major favour).
+
+5) Cutting Words (Social +CHA)
+When you viciously rebuke, mock, or taunt an NPC, roll+CHA.
+ WIN: They must either rush to attack you or lose the respect of their peers. You also learn a hidden truth about them - ask the GM one question and receive an honest answer.
+ HIT: They must either rush to attack you or lose the respect of their peers, their choice.
+ MISS: Your words fall flat; they mock you back and gain the admiration of onlookers while you suffer Harm 1 from embarrassment or a thrown object.
+
+6) Noble Obligation (Thematic +CON)
+When you sacrifice yourself for the sake of duty - to your family, liege, or people - roll+CON.
+ WIN: You endure the burden and emerge honoured; those who witnessed it owe you a lasting favour.
+ HIT: You bear the cost but choose one: you suffer Harm 2, lose something precious, or reveal a weakness others can exploit.
+ MISS: Your sacrifice is wasted or misunderstood; you suffer Harm 3 and those you served turn on you or forget your effort entirely.
+

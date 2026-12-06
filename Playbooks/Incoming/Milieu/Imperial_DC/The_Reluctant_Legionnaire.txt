@@ -1,0 +1,40 @@
+[III] The Reluctant Legionnaire | Heart: 3
+Signature: Looks(Polished) Background(Military) Drive(Duty) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+You carried the eagle standard for an empire you no longer recognise. They call you a hero, a statesman, a patriot - but you know the truth. You are the respectable face of unforgivable things. The marble bust will be polished, but the blood will never wash off. Your sterling reputation is both your greatest weapon and your most fragile possession; every lie you sell chips away at it, yet without it you are nothing.
+
+1) The Burden of Credibility (Social +CHA)
+When you leverage your sterling reputation to sell a lie, roll+CHA.
+ WIN: They believe you completely; gain a Clue about their true intentions.
+ HIT: It works, but choose one: your words are weaponized beyond intent, allies quietly distance themselves, or you must double down making the eventual fall worse.
+ MISS: The lie collapses immediately; take Harm 1 and lose credibility with one faction present.
+
+2) The Triumph You Did Not Want (Thematic)
+When you are paraded as moral justification for an immoral act, choose one:
+- Play along: gain Political Shield - avoid one consequence this scene.
+- Refuse: take Harm 1; powers that be mark you unreliable.
+
+3) The Ghost of the Via Sacra (Narrative +WIS)
+When you privately confess doubts to a fellow insider, roll+WIS.
+ WIN: They share their own sins; they must do one thing for you this session without complaint.
+ HIT: They agree but are recording you - they now know your weakness and may use it later.
+ MISS: Your moment of weakness becomes tomorrow's headline; take Harm 1 and lose standing with the public.
+
+4) The Optimate's Retreat (Social +INT)
+When you publicly distance yourself from a failing policy you once championed, roll+INT.
+ WIN: You escape the blast radius entirely; spin it as principled opposition or misplaced trust.
+ HIT: Partially successful - choose one: look like hypocrite, anger old patrons, or throw someone else under the chariot.
+ MISS: Your betrayal is too late; you are now the face of the disaster and must take Harm 2.
+
+5) The Honorius Gambit (Risk +CON)
+When you sacrifice a personal principle to maintain your influence, roll+CON.
+ WIN: You endure the compromise; the powerful regard you favourably and grant one request without debate.
+ HIT: They accept your sacrifice, but choose one: it costs you Harm 1, or next time you speak with moral authority you must acknowledge the compromise aloud.
+ MISS: The sacrifice is noticed as weakness; take Harm 2 and lose standing with both principle-holders and pragmatists alike.
+
+6) The Unwilling Standard-Bearer (Performance +CHA)
+When thrust into the spotlight to lend legitimacy to a corrupt cause, roll+CHA.
+ WIN: You command the room; they accept your terms for participation.
+ HIT: Choose one: refuse and become pariah; comply and gain Pillar of Salt for later use; speak truth that angers patrons.
+ MISS: You are trapped as face of the disaster; take Harm 1 and must attend the ceremony in full view.
+

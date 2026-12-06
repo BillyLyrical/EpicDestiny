@@ -1,0 +1,41 @@
+[II] Black Hat | Heart: 2
+Signature: Looks(Striking) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Ridden) Kit(Subterfuge)
+
+The Black Hat is the star of their own show - a theatrical outlaw who turns every crime into spectacle and every escape into legend. They taunt lawmen, set elaborate traps, and never miss an opportunity to gloat over defeated foes. But their greatest strength is also their undoing: they need an audience, they monologue when they should be shooting, and their elaborate schemes leave trails for clever pursuers to follow. The Black Hat wants to be remembered as the most cunning outlaw in the territory, even if that means taking risks that could hang them by morning.
+
+1) The Snarl (Social +CHA)
+When you try to intimidate or cow someone into submission, roll+CHA.
+ WIN: They back down visibly and do as you command.
+ HIT: They comply but gain resolve to fight back later; they remember this humiliation.
+ MISS: They laugh or sneer back at you; your reputation takes a hit in their eyes.
+
+2) Quick Draw (Combat +DEX)
+When you draw your weapon and fire in a tense standoff, roll+DEX.
+ WIN: You shoot first and hit your mark. Deal Harm 2 to your target.
+ HIT: You shoot first but miss; your opponent now has the opening to act against you.
+ MISS: Your gun jams or you fumble the trigger; take Harm 1 from their return fire.
+
+3) The Getaway (Stealth +DEX)
+When you make a daring escape from custody or a tight spot, roll+DEX.
+ WIN: You slip away cleanly, leaving your pursuers baffled and behind.
+ HIT: You escape but leave something valuable behind or draw unwanted attention to your hideout.
+ MISS: They catch you, but you manage to wound one pursuer (Harm 1) before being taken.
+
+4) Set the Trap (Risk +INT)
+When you lay an elaborate ambush or scheme against your enemies, roll+INT.
+ WIN: Your trap works perfectly; they're caught off guard and vulnerable to your attack.
+ HIT: The trap triggers but one enemy escapes or survives to warn their allies.
+ MISS: The trap springs early or on the wrong target; you've revealed your position to them.
+
+5) The Gloating Monologue (Performance +CHA)
+When you taunt, mock, or lecture a defeated or captured enemy, roll+CHA.
+ WIN: Your words strike fear and doubt into them; they hesitate, giving you an opening to act.
+ HIT: They listen but one of them spots the weakness in your plan while you're talking.
+ MISS: You talk too long; someone interrupts or takes advantage (they deal Harm 1 to you).
+
+6) The Calling Card (Thematic)
+When you leave your mark on a crime scene or send word of your deeds, choose one:
+- Leave a trail leading to your next mark (gain 1 Clue).
+- Make the town expect worse; they'll pay off or look away.
+- Draw a rival's eye; they'll come hunting you soon enough.
+

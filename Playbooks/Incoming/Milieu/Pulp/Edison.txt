@@ -1,0 +1,49 @@
+[II] Edison | Heart: 2
+Signature: Looks(Eccentric) Background(Trade) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical)
+
+A relentless inventor and carnival showman who turns every problem into an opportunity for invention, exploitation, or spectacle. Brilliant but unoriginal, they create through recombination rather than inspiration - stealing ideas, exaggerating results, and selling the dream while hiding the crude machinery beneath. Their lab is a circus tent of half-finished contraptions, failed experiments, and stolen patents, all driven by an insatiable hunger to be recognised as a genius even when the truth would reveal a mere tinkerer with excellent marketing instincts.
+
+Cantrips:
+- Spark flame with magnifying glass or chemical reaction
+- Create brief puff of smoke or steam for cover
+- Make loud mechanical noise to startle or signal
+- Temporarily illuminate area with phosphorescent powder
+- Produce convincing fake document or seal on the spot
+- Disguise yourself as different tradesman or performer
+
+1) Eureka Moment (Thematic +INT)
+When you have a sudden flash of inspiration to solve a problem or invent something new, roll+INT.
+ WIN: Your insight is revolutionary - you solve the problem or create something brilliant that works perfectly on first try.
+ HIT: It works but choose 1: requires rare/dangerous component; reveals hidden truth/secret; demands difficult sacrifice.
+ MISS: The insight leads you astray - the problem gets worse and everyone sees you scrambling to fix it.
+
+2) Carnival Pitch (Social +CHA)
+When you use your showman's charm to sell an invention or idea, roll+CHA.
+ WIN: Your pitch is irresistible - you gain a buyer/investor who believes everything you say without question.
+ HIT: They buy in but choose 1: has ulterior motives/demands; attracts unwanted attention from rivals/authorities; you accidentally reveal a hidden truth.
+ MISS: Your pitch falls flat - you're ignored or mocked and your reputation takes a lasting hit that will be hard to recover from.
+
+3) Steam-Powered Showstopper (Performance +DEX)
+When you unveil a flashy, steam-powered invention to dazzle or intimidate, roll+DEX.
+ WIN: It works perfectly - your audience is dazzled and intimidated exactly as intended by the spectacle.
+ HIT: It works but choose 1: unstable/temporary; creates new problem/complication; attracts unwanted attention from rivals/authorities who see through it.
+ MISS: The invention backfires spectacularly - everyone sees it fail, including those you wanted to impress or frighten most.
+
+4) Exploitation Engine (Social +WIS)
+When you use someone else's work or ideas to further your own goals, roll+WIS.
+ WIN: Your exploitation works flawlessly - you gain a significant advantage and no one suspects the true source.
+ HIT: It works but choose 1: original creator becomes hostile/demands compensation; attracts unwanted attention from rivals/authorities; you accidentally reveal a hidden truth about your methods.
+ MISS: You're exposed as a thief of ideas - everyone knows what you did and it will haunt you forever.
+
+5) Long Hours in the Lab (Risk +INT)
+When you push yourself to the limit to complete an invention or solve a problem, roll+INT.
+ WIN: Your hard work pays off - you complete your invention or solve the problem despite exhaustion and setbacks.
+ HIT: It works but choose 1: suffer Harm 1 from exhaustion; invention has significant flaw/drawback; attracts unwanted attention from rivals/authorities who see you working late.
+ MISS: The effort breaks you - you collapse from exhaustion and the work remains unfinished, possibly ruined by your desperate attempts.
+
+6) Vulgar Spectacle (Performance +CHA)
+When you create a flashy, over-the-top spectacle to distract or entertain, roll+CHA.
+ WIN: Your spectacle is unforgettable - everyone's attention is captured exactly as intended for the duration.
+ HIT: It works but choose 1: creates new problem/complication; reveals hidden truth/secret; attracts unwanted attention from rivals/authorities who see through the distraction.
+ MISS: The spectacle falls flat or becomes embarrassing - everyone sees it for what it is and laughs at you instead of being distracted.
+

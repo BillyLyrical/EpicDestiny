@@ -1,0 +1,32 @@
+[II] Mr Robot | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Rebellion) Weapon(None) Armour(None) Mobility(Foot) Kit(Technical)
+
+A brilliant but socially fractured hacker who sees the hidden architecture of power and exploits it through technical mastery, psychological manipulation, and relentless paranoia. You move between worlds - the sterile corporate networks you infiltrate and the gritty urban reality where your enemies live. Your greatest weapon is not code but understanding: how systems fail, how people break, how truth can be rewritten in a single keystroke.
+
+1) Zero-Day Exploit (Risk +INT)
+When you probe a system for vulnerabilities no one else knows about, roll+INT.
+ WIN: You find an unknown flaw and exploit it fully. Choose 2: gain complete access to the target data; plant a dormant backdoor for later use; leave no trace of your intrusion; discover something unexpected hidden in the system.
+ HIT: You exploit the vulnerability but choose 1: you leave a subtle digital footprint that could be traced; the system has an unusual quirk that complicates your work; someone monitoring the network notices anomalous activity.
+ MISS: Your probe triggers a defensive response. The system locks down, alerts its administrators, or worse - it begins tracing your connection back to your location.
+
+2) Social Engineering (Social +CHA)
+When you manipulate someone into giving you access or information through deception, roll+CHA.
+ WIN: They believe your story completely and provide exactly what you need without suspicion. You may also gain their trust for future contact.
+ HIT: They give you what you want but choose 1: they become slightly suspicious of your motives; they mention your request to a colleague or superior; the information comes with an unexpected condition or catch.
+ MISS: They see through your deception and react negatively - reporting you, confronting you directly, or taking steps to protect themselves against further approaches from you.
+
+3) Ghost in the Network (Stealth)
+You can slip into any network for basic reconnaissance without rolling. Browse files, read communications, map system architecture - all undetected. But if you attempt to alter data, install software, or remain connected beyond a short period, roll+INT: on 10+ you continue unseen; on 7-9 you must withdraw immediately or risk detection; on a miss your presence is discovered and countermeasures begin.
+
+4) Psychological Warfare (Social +WIS)
+When you leverage knowledge of someone's secrets, fears, or vulnerabilities to manipulate them, choose your approach: press them directly for immediate compliance but leave them aware they've been played; or plant a subtle suggestion that takes time to take root but remains untraceable back to you. In either case, roll+WIS. On 10+ your manipulation succeeds as chosen. On 7-9 it works but the target becomes more guarded against future attempts from anyone. On a miss they resist and may turn their attention toward discovering who is trying to manipulate them - potentially identifying you.
+
+5) The Big Hack (Risk +INT)
+When you orchestrate a major cyber-operation affecting multiple systems or high-value targets simultaneously, roll+INT. This is not routine infiltration but a coordinated strike that demands your full attention and skill.
+ WIN: Your operation succeeds across all targets as planned. You achieve your primary objective and may also secure one secondary benefit such as destroying evidence, framing another party, or extracting bonus data.
+ HIT: The operation largely succeeds but choose 1: one target system detects the intrusion and begins investigating; you must abandon a secondary objective to preserve the main result; the scale of the attack draws attention from unexpected quarters including law enforcement or rival hackers.
+ MISS: The operation fails catastrophically. Multiple systems detect the intrusion simultaneously, coordinated countermeasures are deployed against you, and your identity or location becomes known to those you attacked.
+
+6) Paranoia Protocol (Exploration +CON)
+When you maintain constant vigilance for threats to yourself or your operations - monitoring communications, checking for surveillance, verifying identities - roll+CON at the end of each day of sustained watchfulness. On 10+ you detect any attempts to trace, compromise, or ambush you during that period and can take preemptive action. On 7-9 you detect real threats but also become convinced of dangers that do not exist, potentially causing you to waste resources or act against innocent parties. On a miss the strain of constant vigilance overwhelms you: you either miss a genuine threat entirely or your paranoia spirals into debilitating anxiety that impairs all other activities until you rest and recover.
+

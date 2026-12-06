@@ -1,0 +1,49 @@
+[II] The Smuggler | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Vehicle) Kit(Subterfuge)
+
+A shadowy figure who moves anything - drugs, weapons, people - across borders, always staying one step ahead of the law. The Smuggler thrives in the spaces between jurisdictions, finding cracks in every system. Their power comes from knowing what moves where, who to pay off, and most importantly: what not to know. They deal in plausible deniability and hidden compartments, building empires on paper trails that lead nowhere. But one wrong bribe, one leak, one compromised exit - and the whole carefully constructed fiction collapses into ruin.
+
+Cantrips:
+- Quick-change vehicle plates for any make or model
+- Burner phone that self-destructs after a single call
+- Decoy documents authentic at a glance but worthless on inspection
+- Small hidden compartment concealed in any ordinary surface
+- Rapid disguise kit transforming appearance in minutes
+- Emergency exit route mapped for any building you enter
+
+1) Ghost In The System (Exploration +INT)
+When you exploit bureaucratic loopholes to move contraband past inspection, roll+INT.
+ WIN: Your shipment slips through unnoticed; gain a Clue about their procedures.
+ HIT: It passes but choose one: delayed by hours, partially discovered, or costs extra.
+ MISS: The paper trail leads directly to you; someone now knows your operation exists.
+
+2) The Right Palms Greased (Social +CHA)
+When you bribe or blackmail an official to look the other way, roll+CHA.
+ WIN: They cooperate fully and keep it secret from their superiors.
+ HIT: They cooperate but demand ongoing favours; note their name and price.
+ MISS: They take your money and turn you in anyway - you've been played.
+
+3) Hidden Compartments (Stealth +DEX)
+When you conceal something in plain sight for inspection, roll+DEX.
+ WIN: Undetectable to casual or thorough search alike.
+ HIT: Detectable only by expert scrutiny; there's a small but noticeable flaw.
+ MISS: Your hiding spot is obvious; the searcher finds it immediately and laughs.
+
+4) Underworld GPS (Risk +WIS)
+When you navigate through dangerous territory for your operation, roll+WIS.
+ WIN: You find the perfect route with no complications whatsoever.
+ HIT: You arrive but choose one: rival spotted you, roadblock ahead, or weather turns bad.
+ MISS: You walk right into trouble; an ambush or worse awaits at your destination.
+
+5) Plausible Deniability (Thematic +CON)
+When you create an alibi or cutout to shield yourself from exposure, roll+CON.
+ WIN: Your cover is airtight; no one can trace back to you through this.
+ HIT: It holds but requires maintenance; must periodically reinforce it at cost.
+ MISS: It unravels immediately under scrutiny; your true identity is exposed to all.
+
+6) The Art Of The Deal (Social +CHA)
+When you negotiate with dangerous clients or cartels, roll+CHA.
+ WIN: You get favourable terms and they're satisfied with the arrangement.
+ HIT: You compromise on something important; they feel slighted but accept it.
+ MISS: They feel cheated and want payback; trouble follows you long after the deal.
+

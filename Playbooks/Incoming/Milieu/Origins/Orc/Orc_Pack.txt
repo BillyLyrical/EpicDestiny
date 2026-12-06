@@ -1,0 +1,41 @@
+[II] Orc Pack | Heart: 3
+Signature: Looks(Imposing) Background(Underworld) Drive(Survival) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+The Orc Pack moves as one beast with many mouths, each orc a tooth in the jaw of the whole. They are not noble warriors but something older and hungrier - a folk-tale horde that drinks deep, fights dirty, and never leaves until the bones are picked clean. Their strength is their numbers; their doom is that every orc lost weakens them all.
+
+1) Pack Assault (COMBAT +STR)
+When you descend on a target as a roaring, chaotic mass of your pack, roll+STR.
+ WIN: You overwhelm them utterly, dealing Harm 3 and leaving them broken and terrified.
+ HIT: You deal Harm 2, but the gang's disorganisation causes infighting or collateral damage to one of your number.
+ MISS: The target rallies against you; the pack scatters in confusion and each orc takes Harm 1.
+
+2) Ale and Fury (RISK +CON)
+When you drink yourselves into a berserk rage before a fight, roll+CON.
+ WIN: The gang becomes a whirlwind of destruction, dealing Harm 3 and ignoring pain or fear.
+ HIT: The frenzy works but judgment is clouded - the pack may attack allies or stumble blindly into traps.
+ MISS: The gang collapses into drunken stupor, lying defenceless on the ground.
+
+3) Strip the Bones (EXPLORATION +DEX)
+When you ransack a place for valuables, roll+DEX.
+ WIN: You strip it clean, gaining valuable loot and resources from every corner.
+ HIT: You succeed but greed causes infighting; some of your number turn on each other over the spoils.
+ MISS: The place is not as defenceless as it seemed; the gang is caught off guard and takes Harm 1 each.
+
+4) War-Cry of Many Throats (SOCIAL +CHA)
+When you intimidate others with your pack's fearsome reputation, roll+CHA.
+ WIN: Your reputation precedes you; enemies hesitate or flee at the sight of so many green faces.
+ HIT: Your intimidation works but draws the attention of rivals or law enforcement who now eye you warily.
+ MISS: Your reputation backfires; enemies see you as weak and rally together to crush you.
+
+5) Circle and Tear (COMBAT +WIS)
+When you coordinate an attack to bring down a single target, roll+WIS.
+ WIN: You deal Harm 3 and leave your target vulnerable, surrounded and bleeding.
+ HIT: You deal Harm 2, but the target fights back savagely, taking out one of your number in return.
+ MISS: Your coordination fails; the target turns the tables and scatters your gang like leaves.
+
+6) The Dead March On (THEMATIC +WIS)
+When you call upon the spirits of your fallen comrades to aid you, roll+WIS.
+ WIN: They rise to fight beside you one last time, dealing Harm 2 to your enemies before fading.
+ HIT: They answer but their presence is fleeting; they demand a toll - your blood, your voice, or your memories.
+ MISS: The spirits are angered by your summons and turn on you, seeking to drag you into the afterlife with them.
+

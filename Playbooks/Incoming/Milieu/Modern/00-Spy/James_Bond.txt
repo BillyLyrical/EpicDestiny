@@ -1,0 +1,41 @@
+[II] Milieu / 00-Spy | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Duty) Weapon(Improvised) Armour(None) Mobility(Vehicle) Kit(Subterfuge)
+
+The 00-Spy operates at the intersection of elegance and violence, a Crown agent licensed to kill with style. They move through casinos, embassies, and villain lairs alike in tailored suits, relying on Q's gadgets, MI6's intelligence network, and their own charm to survive missions that should be impossible. Their greatest weapon is the performance itself - the confident posture, the perfectly mixed martini, the seductive smile that masks lethal intent. But beneath the bravado lies a fragile dependency: without their organisation, gadgets, or carefully constructed identities, they are merely another well-dressed man in over his head.
+
+1) License to Kill (Combat +DEX)
+When you formally declare an enemy as your target and move to eliminate them, roll+DEX.
+ WIN: Deal Harm 3 to your target. Their organisation now knows a 00 agent is active.
+ HIT: Pick one - deal Harm 2, or their allies freeze in intimidation but the target escapes, or deal Harm 3 but cause Harm 1 collateral damage to bystanders.
+ MISS: Your cover is blown; local authorities pursue you and your target receives advance warning of your methods.
+
+2) Gadget Master (Risk +INT)
+When you deploy one of Q's extravagant gadgets in a moment of crisis, roll+INT.
+ WIN: The gadget performs flawlessly; choose one - sever the lock with your laser watch, destroy the device with your explosive pen, locate the target via tracking bug, gain instant cover through disguise kit, or silently eliminate the guard with poison dart.
+ HIT: Pick one effect above, but the gadget draws unwanted attention from nearby observers or shows visible wear that marks it as unusual.
+ MISS: The gadget malfunctions - it deals Harm 1 to you, reveals your exact position to enemies, or destroys itself uselessly in a puff of smoke.
+
+3) Undercover (Stealth +CHA)
+When you assume a new identity and infiltrate an unfamiliar social setting, roll+CHA.
+ WIN: You blend seamlessly; gain access to sensitive locations and learn what you need without arousing suspicion.
+ HIT: Pick one - you gain full access but your cover is fragile (one slip exposes you), or you learn the critical information but must make a difficult promise to maintain their interest.
+ MISS: Your true identity is revealed, or the enemy catches you in the act of infiltration and detains you.
+
+4) 007 Reporting In (Social +WIS)
+When you contact MI6 for backup or intelligence at a critical moment, roll+WIS.
+ WIN: MI6 delivers exactly what you need - armed backup, vital intel, or extraction - perfectly timed to your situation.
+ HIT: Pick one - the support arrives but demands a favour in return that will complicate future missions, or the intelligence is accurate but incomplete (missing one crucial detail about your target).
+ MISS: MI6 sends the wrong assistance entirely, or someone within the organisation has deliberately fed you false information.
+
+5) Vodka Martini (Social +CHA)
+When you charm or seduce a specific person to gain their trust or cooperation, roll+CHA.
+ WIN: You win their genuine trust; they share what you need and believe in your sincerity.
+ HIT: Pick one - they trust you but expect a romantic commitment you may not want to honour, or they reveal the information but grow suspicious of your true motives as the evening progresses.
+ MISS: Your approach is rejected outright, or worse - they betray you to your enemies as a clumsy and obvious seducer.
+
+6) Shaken, Not Stirred (Exploration +WIS)
+When you order your signature drink at an unfamiliar establishment and use the ritual to read the room, roll+WIS.
+ WIN: As you sip your perfectly mixed martini, the bartender casually reveals valuable information about their clientele or recent goings-on that interests you.
+ HIT: Pick one - you learn what you need but attract the attention of someone who dislikes outsiders asking questions, or the information is accurate but your drink has been subtly laced (take Harm 1).
+ MISS: The establishment's owner recognises you as a spy; they alert their patrons and begin closing off access to everyone not on their list.
+

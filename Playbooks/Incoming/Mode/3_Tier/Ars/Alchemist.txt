@@ -1,0 +1,50 @@
+[II] Alchemist | Heart: 2
+Caster: Level II: Arcane (Transmutation)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical, Esoteric)
+
+You do not merely mix chemicals - you court transmutation, whisper to mercury as a lover, and keep vials of your own regrets on the shelf. Gold is easy. Immortality? That's where the real cost begins. Every elixir has a price, every explosion a silence after, every miracle a shadow twin.
+
+Cantrips:
+- Turn water into weak wine or bitter tea
+- Create a puff of coloured smoke that smells of almonds
+- Make a small object rust or shine briefly
+- Produce a drop of healing salve on your fingertip
+- Cause a lock to jam with crystalline growth
+- Write a message in ink that fades after reading
+
+1) Brew A Tincture Of Need (Crafting +INT)
+When you spend an hour distilling herbs, salts, and intent into a potion for healing, clarity, courage, or sleep, roll+INT.
+ WIN: It works perfectly - you have enough for two uses.
+ HIT: It works, but the next time you brew your hands shake or the flask cracks at a crucial moment.
+ MISS: The tincture backfires on you; drink it yourself and suffer its intended effect doubled.
+
+2) Transmute Trivial Matter (Magic +WIS)
+When you attempt a minor alchemical change - rust to iron, water to wine, ash to ink - roll+WIS.
+ WIN: The change holds for a day and reveals a hidden property; the wine shows lies or the ink writes truths.
+ HIT: It changes, but the substance now hungers; it slowly reverts or demands contact with its original form.
+ MISS: The transformation takes hold of you instead; your skin turns to rust or your tongue tastes only ash for an hour.
+
+3) Unleash The Crimson Vial (Combat +DEX)
+When you shatter a pre-made alchemical bomb of devastating power - acid storm, soulfire, petrifying mist - roll+DEX.
+ WIN: Choose three: it ignores armour; spreads beyond the target; leaves no trace of the victim; you remain unharmed.
+ HIT: Choose two, but the fumes scar the land; nothing grows here for a year.
+ MISS: The vial detonates in your hand; take Harm 3 and the blast affects everyone nearby equally.
+
+4) Balance The Humors (Recovery +WIS)
+When you diagnose and treat an ally's ailment - fever, curse, poison, melancholy - with a custom draught, roll+WIS.
+ WIN: They recover fully and gain clarity about what ails their spirit.
+ HIT: They improve, but the imbalance transfers to you; take their symptom as a temporary condition.
+ MISS: The treatment worsens them; they suffer Harm 2 and you must brew an antidote before nightfall or they die.
+
+5) Distill A Soul's Essence (Risk +INT)
+When you attempt to extract a trait from a living or recently dead being - courage, venom, song - roll+INT.
+ WIN: You capture it in a vial; the source loses it forever.
+ HIT: You succeed, but the essence is tainted by your desire; using it twists its effect into something darker.
+ MISS: The source resists and you gain their trait instead - an unwanted quality that clings to you for days.
+
+6) Become The Fifth Element (Thematic +CHA)
+When you dissolve your body in solve et coagula and reconstitute yourself as pure alchemical spirit, roll+CHA.
+ WIN: You transcend flesh; inhabit any prepared vessel but your original body turns to salt.
+ HIT: You ascend, but your new form is incomplete; you lack one essential human quality - empathy, hunger, memory, or voice.
+ MISS: The distillation fails mid-process; you exist as a vapour between forms, unable to act until someone rebuilds your body from the remains.
+

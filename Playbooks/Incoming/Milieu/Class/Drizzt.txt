@@ -1,0 +1,50 @@
+[II] Twilight Stalker | Heart: 3
+Caster: Level I: Primal (Fauna)
+Signature: Looks(Striking) Background(Outsider) Drive(Protection) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Combat, Survival)
+
+A dark-skinned elf who walks in the light, forever proving he is more than what others see. Trained by assassins yet devoted to protecting life, he dances between worlds - surface and underworld, shadow and sun - carrying the weight of a heritage he both honours and rejects. His dual scimitars sing with lethal grace; his astral panther companion flickers at the edge of reality. Wherever he goes, prejudice follows, but so does awe.
+
+Cantrips:
+- Step briefly into shadow to avoid one attack
+- Sense nearby creatures through earth or stone
+- Mend a minor wound with focused meditation
+- Cause a brief gust of wind to scatter debris
+- Make your eyes glow faintly in darkness
+- Track fresh footprints without seeing them
+
+1) Dance of the Blades (COMBAT +DEX)
+When you engage multiple foes in melee with your dual scimitars, roll+DEX.
+ WIN: You strike every foe for Harm 2 and they all take a step back, giving you clear footing.
+ HIT: Choose one: deal Harm 1 to each foe, leave yourself open to counterattacks from the nearest two, or exhaust yourself (take Harm 1).
+ MISS: Your dance falters; the closest foe strikes you for Harm 2 and your allies are drawn into the fray.
+
+2) Guenhwyvar's Summons (MAGIC +WIS)
+When you call upon your astral panther companion, roll+WIS.
+ WIN: Guenhwyvar appears fully formed at your side, ready to fight or aid as needed.
+ HIT: She arrives but her form flickers; choose one: she fades after one exchange, moves slowly, or cannot attack.
+ MISS: The summoning backfires; a hostile astral creature briefly manifests and strikes you for Harm 1 before vanishing.
+
+3) Twilight Stalker (STEALTH +INT)
+When you use shadows to move unseen or ambush a foe, roll+INT.
+ WIN: You remain completely hidden and gain the initiative against your target.
+ HIT: You stay hidden but must leave something behind - a dropped item, a disturbed object, or a momentary noise that draws attention elsewhere.
+ MISS: You are spotted immediately; your target takes defensive action before you can strike.
+
+4) Heart of the Outcast (SOCIAL +CHA)
+When confronted by prejudice or suspicion about your dark heritage, choose one:
+- Speak with quiet dignity; they must listen before judging.
+- Show your scars and wounds as proof of your trials; they see your suffering but remain wary.
+- Draw your scimitars and step into the light; they recognise your skill but fear what it means.
+
+5) Hunter's Instinct (EXPLORATION +CON)
+When you track a foe or navigate unfamiliar wilderness, roll+CON.
+ WIN: You find your target quickly and without complication.
+ HIT: You succeed but must choose one: leave a trail behind you, attract unwanted attention from local creatures, or expend valuable supplies.
+ MISS: You stumble into an ambush by local predators; take Harm 1 and your party must react.
+
+6) Legacy of Menzoberranzan (THEMATIC +STR)
+When you confront a foe or situation tied to your dark past, roll+STR.
+ WIN: You overcome the challenge and gain closure; describe what you learn about yourself.
+ HIT: You succeed but relive a moment of betrayal from your past; take Harm 1 and the GM describes what haunts you now.
+ MISS: Your heritage overwhelms you momentarily; you strike at an ally in madness for Harm 1 before recovering.
+

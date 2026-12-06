@@ -1,0 +1,41 @@
+[I] Cockney Villain | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+You are a Cockney villain - all bluster, wit, and sudden violence wrapped in working-class charm. You talk your way into places you should not be, insult your enemies with creative jabs, and when words fail you swing hard. Your schemes are clever but small-scale; your ambition is enormous but your reach is limited to the streets you know. You survive on cheek, cunning, and the willingness to do something proper naughty when pushed too far.
+
+1) Blag (Social +INT)
+When you lie, bluff, or charm your way out of a sticky situation, roll+INT.
+ WIN: You convince them completely; they do what you want.
+ HIT: They believe you but ask for something in return or grow suspicious.
+ MISS: They see through it and react badly - insulted, angry, or alerting others.
+
+2) Bob's Your Uncle (Risk +DEX)
+When you pull off a clever trick or scheme, roll+DEX.
+ WIN: It goes off without a hitch; you gain an advantage or reward.
+ HIT: It works but there is a complication - someone notices, or it costs more than expected.
+ MISS: It backfires spectacularly, exposing your plan and drawing attention to you.
+
+3) Cheeky Bastard (Social +CHA)
+When you insult someone with wit and style, roll+CHA.
+ WIN: They are stung and shaken; they hesitate while you act.
+ HIT: They are offended but you expose yourself to their retaliation or a witness takes note.
+ MISS: They laugh it off or hit back harder, turning the crowd against you.
+
+4) Proper Naughty (Combat +STR)
+When you do something violent or cruel, roll+STR.
+ WIN: You inflict terrible harm and intimidate your enemies into backing down.
+ HIT: You inflict harm but suffer Harm 1 yourself from their struggle or a bystander's intervention.
+ MISS: You lose control - striking too hard, missing entirely, or drawing a worse threat onto you.
+
+5) Blimey! (Exploration +WIS)
+When you act surprised or shocked to gauge a situation, roll+WIS.
+ WIN: Ask the GM one question about what is really going on; they answer honestly.
+ HIT: You can ask but they may lie or evade - though you gain a Clue regardless.
+ MISS: Your reaction reveals something you did not mean to - your knowledge, fear, or involvement.
+
+6) Oi! (Performance +CON)
+When you shout at someone to command their attention, roll+CON.
+ WIN: They stop everything and focus on you; the room goes quiet.
+ HIT: They hesitate and look at you briefly, but others remain distracted or annoyed.
+ MISS: They ignore you completely or react with hostility, turning heads against you.
+

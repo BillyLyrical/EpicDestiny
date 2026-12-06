@@ -1,0 +1,41 @@
+[II] Bull Headed | Heart: 4
+Signature: Looks(Imposing) Background(Outsider) Drive(Duty) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Combat)
+
+A minotaur leader who believes every problem can be solved by charging forward with horns lowered - or failing that, by appealing to ancient tribal wisdom. They inspire loyalty through sheer physical presence and unshakeable conviction, yet their mood swings from bovine calm to feral rage make them unpredictable even to themselves. They seek recognition as more than a beast, proving their worth through stubborn determination while remaining hopelessly ruled by instinct.
+
+1) Bull Rush (COMBAT +STR)
+When you charge into a group of enemies with your horns lowered, roll+STR.
+ WIN: You knock them all down and deal Harm 2 to each.
+ HIT: You knock some down and deal Harm 2 to one; choose - you take Harm 1, get stuck among them, or lose something carried.
+ MISS: You run into a trap, dead end, or obstacle that deals you Harm 2.
+
+2) Beast Within (RISK +CON)
+When you unleash your primal instincts in a moment of crisis, roll+CON.
+ WIN: You deal Harm 2 to your nearest enemy and ignore one condition affecting you.
+ HIT: You deal the harm but choose - you lose control for a moment, hurt someone nearby with Harm 1, or attract unwanted attention.
+ MISS: You become feral; everyone around you must deal with your attack first before doing anything else.
+
+3) Herd Mentality (SOCIAL +WIS)
+When you appeal to shared traditions and values of your people, roll+WIS.
+ WIN: They act as a unified force under your direction for the rest of the scene.
+ HIT: You gain their unity but choose - you offend outsiders present, must make a sacrifice, or reveal a weakness.
+ MISS: You cause internal conflict; they turn on each other or openly question your leadership.
+
+4) Stampede (SOCIAL +CHA)
+When you lead or join a mass movement of people or animals toward a goal, roll+CHA.
+ WIN: The group moves as one entity following your lead, ignoring obstacles and threats.
+ HIT: They follow but choose - they are reckless in their advance, slow to react, or too loud to remain hidden.
+ MISS: They turn against you or scatter in fear; the movement collapses into chaos.
+
+5) Horns of Dilemma (RISK +DEX)
+When you use your horns to pin, prod, or otherwise physically manipulate someone into compliance, roll+DEX.
+ WIN: They do what you want and don't hold a grudge.
+ HIT: They comply but choose - they ask for something in return, resent you openly, or suspect ulterior motives.
+ MISS: They resist and alert others to your intentions; you've made an enemy who will remember.
+
+6) Moo-d Swing (THEMATIC +INT)
+When you shift your mood or attitude drastically to adapt to a new situation, roll+INT.
+ WIN: You perceive a weakness or opportunity that others miss due to your changed perspective.
+ HIT: You gain the insight but choose - you confuse someone close to you, expose yourself to danger, or attract unwanted attention.
+ MISS: You lose yourself in the mood and act irrationally for the rest of the scene, alienating allies.
+

@@ -1,0 +1,45 @@
+[II] Dr Frankenstein | Heart: 2
+Caster: Level I: Arcane (Transmutation)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical, Medical)
+
+The Modern Prometheus stitches together life from death, driven by an insatiable hunger to prove that science can usurp nature itself. His laboratory reeks of formaldehyde and ambition; his creations range from the merely grotesque to the genuinely terrible. He manipulates others through their own appetites for discovery and power, yet remains profoundly alone - surrounded by things he made but never truly loved. Each experiment promises transcendence; each delivers something new to fear.
+
+Cantrips:
+Spark a dead battery or fuse back to life with galvanic current.
+Cause a wound to clot instantly with a paste of your own devising.
+Make an object appear heavier or lighter for a brief moment.
+Summon a small clay-and-wire construct that obeys simple commands.
+Preserve a specimen from decay for up to one day.
+Detect organic matter within walls or sealed containers.
+
+1) Create Creature (Crafting +INT)
+When you assemble a creature from dead or living parts and activate it, roll+INT.
+ WIN: It obeys your commands and has 3 tags of your choice.
+ HIT: It obeys but has 1 tag of the GM's choice.
+ MISS: It is hostile and unpredictable; take Harm 1 from its first attack.
+
+2) Igor's Errand (Social +CHA)
+When you send Igor to procure a specific component or information, roll+CHA.
+ WIN: He returns with exactly what you need.
+ HIT: He returns with something close enough, but it comes with a complication the GM names.
+ MISS: He returns empty-handed and brings unwanted attention to your lab.
+
+3) Modern Prometheus (Risk)
+When you use scientific knowledge or inventions to defy danger, act first before others react. Describe how your expertise gives you an edge, then take your action without rolling. This does not apply against truly alien or supernatural forces beyond science.
+
+4) Unleash Abomination (Combat +CON)
+When you command one of your creations to attack enemies, roll+CON. On a 10+, choose 3; on a 7-9, choose 2; on a 6-, choose 1 and the creation suffers Harm 2.
+ It strikes with devastating force (dealing Harm 3).
+ Enemies flee in terror or freeze in panic.
+ It shrugs off attacks that would wound lesser beings.
+ It targets only your specified foes, ignoring allies and innocents.
+
+5) Reanimate (Magic +WIS)
+When you touch a corpse or dying person and attempt to restore life, roll+WIS.
+ WIN: They are alive and stable, but bear a scar or flaw of your choice.
+ HIT: They are alive but unstable; they need immediate attention or will deteriorate.
+ MISS: They rise twisted and corrupted by your touch, hostile to all living things.
+
+6) Exploit Ambition (Social +WIS)
+When you appeal to someone's curiosity, ambition, or greed, choose one: gain their cooperation for the scene at the cost of revealing your true intentions; learn a secret they hold by promising them something you cannot deliver; or turn them against a rival by planting a carefully chosen suggestion.
+

@@ -1,0 +1,41 @@
+[I] Vagabond | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A master of movement, disguise, and subtlety who thrives in the margins of society. The Vagabond slips through cracks, gathers secrets, and uses wits, charm, and cunning to navigate a world of intrigue. They are wanderers, spies, and survivors - never quite seen, always watching.
+
+1) Eyes In The Shadows (Stealth +WIS)
+When you observe a situation or person closely without being noticed, roll+WIS.
+ WIN: You gather valuable information and remain unseen. The GM tells you what you learn.
+ HIT: You learn something useful but leave a trace - choose one: drop a clue to your presence, or someone notices you are watching.
+ MISS: You are spotted; those around you realise you are observing them and react accordingly.
+
+2) A Thousand Faces (Social +CHA)
+When you assume a disguise or false identity, roll+CHA.
+ WIN: You blend in seamlessly; no one questions your presence or story.
+ HIT: Your disguise holds but requires effort - choose one: avoid close scrutiny, or lose something important to maintain the act.
+ MISS: Your facade crumbles and you are exposed as an imposter by someone nearby.
+
+3) The Art Of Disappearing (Risk +DEX)
+When you slip away from a dangerous or unwanted situation, roll+DEX.
+ WIN: You vanish without a trace, leaving no clue to your whereabouts.
+ HIT: You escape but at cost - choose one: leave something behind, or attract attention as you go.
+ MISS: Your attempt fails; you are cornered and must face what you were fleeing.
+
+4) Whispers In The Dark (Exploration +INT)
+When you gather rumours or secrets from underworld contacts, roll+INT.
+ WIN: You learn valuable, actionable information. The GM tells you what you discover.
+ HIT: You hear something useful but it comes with strings - choose one: owe a favour to your contact, or they reveal your interest to others.
+ MISS: The information is false; you walk into trouble based on bad intel and gain Harm 1 from the resulting ambush or trap.
+
+5) Cunning Misdirection (Thematic +WIS)
+When you create a distraction or diversion to achieve your goal, roll+WIS.
+ WIN: Your ploy works perfectly and your target is none the wiser.
+ HIT: The distraction works but has unintended consequences - choose one: draw unwanted attention elsewhere, or create a new problem for yourself.
+ MISS: Your trick backfires; you are exposed in a compromising position and gain Harm 1 from the resulting confrontation.
+
+6) Light Fingers (Stealth +DEX)
+When you steal or plant something without being noticed, roll+DEX.
+ WIN: Your actions go unnoticed and you achieve your goal cleanly.
+ HIT: You succeed but leave a trace - choose one: drop a clue to what you took, or attract suspicion to yourself.
+ MISS: You are caught red-handed; the owner reacts with force and you gain Harm 2 from the struggle.
+

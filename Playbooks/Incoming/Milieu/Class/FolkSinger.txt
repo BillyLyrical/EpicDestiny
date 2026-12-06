@@ -1,0 +1,41 @@
+[I] Folk Singer | Heart: 2
+Signature: Looks(Ragged) Background(Rural) Drive(Rebellion) Weapon(None) Armour(None) Mobility(Foot) Kit(Influence)
+
+You carry songs like seeds in your pockets, planting them wherever you walk. Your guitar is worn smooth from travel and your voice cracks with earnest conviction that borders on self-importance. You believe truth can be sung into existence, that a well-timed ballad matters more than any weapon or law. People either lean in to listen or turn away in cynical disgust - rarely anything between.
+
+1) Ballad of Grievance (Social +CHA)
+When you sing about injustice to stir people to action, roll+CHA.
+ WIN: They rise together - pick two: confront their oppressors now; share what they know with each other; one steps forward as leader.
+ HIT: Moved but pick one: wrong target is blamed; authorities notice you specifically; enthusiasm fades by tomorrow unless fed again.
+ MISS: Backfires - pick one: people turn on each other in argument; enemies use your song to justify harsher measures; you're laughed out of the room.
+
+2) Truth in Verse (Narrative +WIS)
+When you tell a story that reveals what's really going on, roll+WIS.
+ WIN: The truth lands - pick two: someone confesses or breaks down; a secret is exposed to all present; listeners gain a Clue about deeper connections.
+ HIT: Heard but pick one: they doubt your source; the truth frightens them into silence; you reveal something about yourself too.
+ MISS: Unravels - pick one: someone proves you wrong publicly; you misread everything and look foolish; listeners dismiss all future stories from you.
+
+3) Harmony of Struggle (Social +CON)
+When you bring divided people together through shared song, roll+CON.
+ WIN: Common ground found - pick two: enemies cease hostilities; they pool resources or information; a lasting bond forms between groups.
+ HIT: Temporary peace but pick one: underlying grievances remain festering; unity depends on your continued presence; someone fakes along for their own ends.
+ MISS: Fractures them further - pick one: old wounds reopen violently; factions form around competing interpretations of your song; you're caught in the middle and take Harm 1.
+
+4) New Song for Old Times (Performance +INT)
+When you compose a new song to capture what's happening now, choose one:
+- It spreads fast but is shallow - everyone hums it but remembers nothing by week's end.
+- It's deep and true but slow to catch on - few hear it initially but those who do are changed permanently.
+- It names specific people and places - powerful locally but dangerous if the named find out.
+
+5) Carry the Tune (Exploration +DEX)
+When you travel between communities spreading songs and news, roll+DEX.
+ WIN: You arrive safely with your message intact - pick two: bring back a Clue from elsewhere; your song takes root in the new place; contact another singer or organizer.
+ HIT: Arrive but pick one: gear is stolen or damaged; delayed and miss what you came for; local authorities search you and find something incriminating.
+ MISS: Intercepted - pick one: captured or detained; songs are twisted before reaching their audience; lose track of where you're going and end up somewhere worse.
+
+6) Stand Up Singing (Thematic +STR)
+When you sing with such earnest conviction that dismissal becomes impossible, roll+STR.
+ WIN: Your presence commands attention - pick two: even enemies listen; your voice carries to everyone in range; no one can look away or change the subject.
+ HIT: They must hear you but pick one: intensity frightens some into leaving; exhaust yourself and cannot sing again today; earnestness reads as self-importance to cynics.
+ MISS: Conviction becomes a target - pick one: someone interrupts with mockery that sticks; passion reveals a personal weakness they exploit; take Harm 1 from the physical strain of being heard.
+

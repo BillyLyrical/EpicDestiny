@@ -1,0 +1,50 @@
+[II] Wild Berserker | Heart: 4
+Caster: Level II: Primal (Fauna, Flora)
+Signature: Looks(Imposing) Background(Rural) Drive(Survival) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The Wild Berserker is a Moon Druid/Barbarian who channels nature's untamed fury through animal transformation and primal rage. They embody the paradox of civilized healing power wielded with savage brutality, constantly balancing control against the beast within that threatens to consume them entirely. Every surge of primal force risks losing the person to the predator.
+
+Cantrips:
+- Shape a small stone into a throwing rock that flies true
+- Cause vines to briefly constrict an unwary foot
+- Make your voice carry like a wolf's howl across open ground
+- Heal a minor wound with saliva and moss applied quickly
+- Sense nearby predators by the tremor in the air
+- Grow temporary thick fur over exposed skin against cold
+
+1) Primal Fury (COMBAT +STR)
+When you enter a rage while in Wild Shape, roll+STR.
+ WIN: Your animal form becomes a whirlwind of claws and teeth. Deal Harm 3 to your target and all nearby enemies must flee or face you alone.
+ HIT: Choose one: You attack indiscriminately - deal Harm 2 to an enemy but also Harm 1 to the nearest ally; Your rage burns out after this turn; Your body strains under the power - take Harm 1.
+ MISS: The beast takes over completely. Describe your animal form's actions as if it were a separate creature hunting, not fighting for you.
+
+2) Unyielding Resilience (RECOVERY +CON)
+When you use druid healing or barbarian endurance to shrug off harm, roll+CON.
+ WIN: You heal rapidly and endure effortlessly. Clear Harm 2 and the GM must give you a concrete advantage in the next exchange - better footing, enemy hesitation, or an opening they cannot ignore.
+ HIT: Choose one: The healing drains your energy - you move slower until rest; Your endurance costs you - lose access to one ability until recovered; Your healing attracts unwanted attention from predators nearby.
+ MISS: Your body fails you. Take Harm 1 and suffer a debility the GM chooses that reflects physical exhaustion or injury.
+
+3) Call of the Wild (MAGIC +WIS)
+When you summon nature's allies to aid in battle, roll+WIS.
+ WIN: The creatures arrive swiftly and obey your commands. They turn the tide - the GM must describe how they decisively shift the fight in your favour.
+ HIT: Choose one: They are slow to act or only partially obey; Their presence disrupts the environment, causing collateral damage; They attract a larger, more dangerous predator to the scene.
+ MISS: The creatures fail to arrive or turn on you, becoming a new threat that must be dealt with immediately.
+
+4) Nature's Wrath (COMBAT +STR)
+When you channel elements or your animal form for a devastating attack, roll+STR.
+ WIN: Your attack is unstoppable. Deal Harm 3 and leave enemies reeling - they cannot act effectively until the next round.
+ HIT: Choose one: The effort exhausts you - take Harm 1; The attack damages the environment or puts allies at risk of Harm 1; You lose control of the power, causing unintended consequences the GM describes.
+ MISS: Your attack backfires. Deal Harm 2 to yourself or an ally instead of your target.
+
+5) Beast Within (RISK +WIS)
+When you tap into animal instincts for advantage, roll+WIS.
+ WIN: Your instincts sharpen completely. The GM must give you a Clue about the situation that no one else perceives - a weakness, escape route, or hidden threat.
+ HIT: Choose one: You become more beast than person, risking Harm 1 to allies; Your instincts lead you into danger, putting you in a precarious position; The transformation is unstable and risks losing control next time you act.
+ MISS: Your instincts overwhelm you. Describe your actions as purely animalistic - fleeing, hiding, or attacking whatever seems like prey, not considering strategy or allies.
+
+6) Endless Stamina (RECOVERY +CON)
+When you push your body beyond its limits to keep fighting, roll+CON.
+ WIN: You find a second wind. Clear Harm 1 and the GM must describe how your relentless advance forces enemies to reconsider their position - they yield ground or hesitate.
+ HIT: Choose one: You exhaust yourself - take Harm 1 after this turn; Your body strains under the effort - lose access to one ability until rest; Your relentless fighting draws a powerful enemy's attention to you specifically.
+ MISS: Your body gives out. Collapse and take Harm 2, unable to act until someone helps or you recover on your own.
+

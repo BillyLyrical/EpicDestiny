@@ -1,0 +1,41 @@
+[III] Barbarian Warlord | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+The Barbarian Warlord leads through savage charisma and battlefield dominance, claiming thrones by right of slaughter and ruling through the brutal calculus of power. They believe in the old ways - that strength should rule, weakness fall, and honour is proven in single combat. Yet every conquest carries its seed of undoing: holding power too long softens them, showing mercy invites betrayal, and their primal fury against sorcery leaves lasting marks. The warlord walks among refined courts as a wolf among sheep, extorting tribute through sheer presence while knowing that refinement often conceals greater cunning than brute force.
+
+1) Blood Crown (Social +CHA)
+When you claim a throne or position of authority by right of slaughter, roll+CHA.
+ WIN: Survivors kneel; gain temporary authority and resources from the defeated.
+ HIT: They submit but whisper of rebellion; choose to execute potential rivals now (gain loyalty through fear) or spare them (risk future betrayal).
+ MISS: Your claim is contested immediately; an outside challenger arrives claiming older right, and your warband's confidence wavers.
+
+2) Horde Unchained (Combat +STR)
+When you unleash your warband upon a weaker foe in open battle, roll+STR.
+ WIN: They break like storm tide; choose two: take no losses, claim rich plunder, terrify next foe into surrender.
+ HIT: They win but at cost; mark casualties among your warriors or the land is left too ruined to rule productively.
+ MISS: The weak prove unexpectedly fierce; they inflict Harm 2 on your warband and you must choose whether to press on or retreat (retreat marks cowardice in their eyes).
+
+3) Trial of Iron (Risk +DEX)
+When you offer a foe the chance to duel for dominion rather than slaughter them outright, roll+DEX.
+ WIN: They accept; fight with honour, victor takes all. If you slay them, their kin must swear fealty or die.
+ HIT: They cheat or refuse, proving unworthiness and justifying your wrath; gain Clue about their tactics or weaknesses.
+ MISS: The duel exposes you; they wound you (Harm 2) and the spectacle undermines your authority among followers who see you struggle.
+
+4) Scourge of Soft Lands (Narrative +INT)
+When you burn a city or settlement to teach a lesson to those who resist, roll+INT.
+ WIN: Message spreads; nearby settlements surrender without fight, saving bloodshed across the region.
+ HIT: They resist or beg mercy, testing your cruelty; gain Clue about their leadership but must decide whether to show mercy (risking defiance) or press on (gaining reputation for savagery).
+ MISS: Your lesson backfires; the burning inspires neighbouring settlements to unite against you rather than surrender.
+
+5) The Old Ways (Magic +CON)
+When you defy sorcery with primal fury, standing your ground against spells and curses, roll+CON.
+ WIN: Your will shatters their magic; spells fizzle, ghosts flee, curses rebound on the caster.
+ HIT: You resist but the effort leaves you marked - a bleeding scar, witch's brand, or lingering curse that grants GM one Clue about your vulnerability.
+ MISS: The sorcery overwhelms your fury; you suffer Harm 2 and the caster gains confidence, pressing their advantage.
+
+6) Wolf Among Sheep (Social +WIS)
+When you walk unarmed into a gilded court or refined society to assert dominance, roll+WIS.
+ WIN: They fear you enough to listen; extort tribute, demand fealty, or spark panic among them.
+ HIT: They underestimate you until it's too late; gain Clue about their secrets but must act quickly before they recover.
+ MISS: Their refinement conceals real power; they manipulate the situation socially, turning your presence into an embarrassment that costs you face and leverage.
+

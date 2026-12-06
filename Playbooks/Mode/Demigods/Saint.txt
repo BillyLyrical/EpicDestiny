@@ -1,0 +1,50 @@
+[II] Saint of Suffering | Heart: 3
+Caster: Level II: Divine (Restoration, Holy)
+Signature: Looks(Ragged) Background(Clerical) Drive(Devotion) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Medical, Esoteric)
+
+The Saint of Suffering walks a razor's edge between divinity and martyrdom, drawing power from agony endured for others. Through endless sacrifice they heal plagues, turn back invasions, and offer redemption where none seems possible. Their faith is so pure that their deity anoints them as a living saint - but each miracle exacts a toll, each healing demands fresh suffering. Will your sacrifice save the world, or will the world demand too much? The scars you bear are not wounds but blessings; the pain you carry is holy fire refining your soul toward something greater than mortal flesh can hold.
+
+Cantrips:
+- Tears of Healing: Your tears close wounds and soothe fevers in those you weep for.
+- Stigmata's Light: Your wounds glow faintly, providing warmth to nearby allies.
+- Penance Whisper: Speak a sinner's name; they feel a pang of guilt or dread.
+- Benediction of the Meek: Touch a weapon; its next strike subdues rather than kills.
+- Halo of Thorns: A crown of light and pain surrounds your head, deterring attackers.
+- Sanctified Blood: A drop of your blood purifies poison or tainted water.
+
+1) Martyr's Blessing (RECOVERY +CON)
+When you take another's pain into yourself, roll+CON.
+ WIN: You absorb their wounds, curses, or afflictions without harm. They are healed.
+ HIT: You take their suffering but it scars you visibly - Harm 1 and a permanent mark the GM describes.
+ MISS: The pain overwhelms you - Harm 3 and you're broken until you find absolution through prayer or rest.
+
+2) Miracle of the Unbroken (MAGIC +WIS)
+When you pray for divine intervention in a desperate moment, roll+WIS.
+ WIN: Your deity grants a miracle - choose one: heal all Harm in range; banish one foe; restore a dead ally to life; reveal a hidden truth; or smite an enemy with Harm 4.
+ HIT: The miracle comes with a price - a test of faith, sacrifice, or lingering divine demand the GM names.
+ MISS: The heavens are silent and the weight of unanswered prayer crushes you - Harm 1 and a Clue about what your deity truly wants.
+
+3) Atonement's Edge (SOCIAL +CHA)
+When you offer redemption to a sinner or monster, roll+CHA.
+ WIN: They are truly moved and change their ways for a time.
+ HIT: They resist but your words plant a seed of doubt - they hesitate in their malice.
+ MISS: They recoil in horror at the depth of your mercy or exploit it against you.
+
+4) The Weight of Compassion (RISK +STR)
+When you shoulder the burdens of the downtrodden, roll+STR.
+ WIN: You carry their sorrows without breaking and inspire them to rise above.
+ HIT: Their despair bleeds into you - Harm 1 but they find renewed hope.
+ MISS: You collapse beneath the weight and they turn on you for false hope.
+
+5) Divine Retribution (MAGIC +INT)
+When you call down judgment upon the wicked, roll+INT.
+ WIN: They are smote as you decree - Harm 3 or a fitting punishment.
+ HIT: The punishment fits but innocents may suffer too - choose who bears the cost.
+ MISS: Your wrath is misplaced and the guilty go free while an innocent takes Harm 2.
+
+6) Sanctified Flesh (RECOVERY +CON)
+When you are struck by a mortal blow, roll+CON.
+ WIN: Your body rejects death - you rise marked by a holy sigil, healed of all Harm.
+ HIT: You survive but part of you is now more divine than mortal - the GM describes the change.
+ MISS: You die but your spirit lingers bound by unfinished penance - return as a ghost or through resurrection with a geas.
+

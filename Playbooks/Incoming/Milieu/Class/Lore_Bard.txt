@@ -1,0 +1,50 @@
+[II] Lore Bard | Heart: 2
+Caster: Level II: Illusion (Sonic), Arcane (Evocation)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Influence)
+
+A half-elf performer and scholar who wields words as weapons, weaving mockery, inspiration, and arcane whispers into a tapestry of psychological warfare. They turn every encounter into entertainment, reading people's insecurities like open books and exploiting them with theatrical flair. Beneath the wit lies genuine curiosity about human nature and a desperate need to be heard.
+
+Cantrips:
+- Produce a burst of discordant noise that startles nearby creatures.
+- Create an illusory duplicate of yourself lasting a few seconds.
+- Make objects appear to float or drift as if weightless.
+- Speak in a voice that echoes unnaturally across distances.
+- Cause a target's hair to stand on end momentarily.
+- Generate a brief flash of coloured light from your fingertips.
+
+1) Cutting Words (Social +CHA)
+Undermine an enemy's confidence with a cutting remark timed to their moment of action, roll+CHA.
+ WIN: They fumble or hesitate; you gain the upper hand in the exchange.
+ HIT: Choose one: they're rattled but strike back at you personally, or your words draw hostile attention from nearby enemies.
+ MISS: Your barb misses its mark and they press forward with renewed fury against you.
+
+2) Inspire Allies (Performance +WIS)
+Rouse a companion with song, story, or rallying cry before they attempt something bold, roll+WIS.
+ WIN: They act with extraordinary courage; the GM grants them an opening of their choice.
+ HIT: Choose one: your words bolster them but leave you exposed to enemy attention, or they succeed but become overconfident and reckless afterward.
+ MISS: Your performance falls flat; they doubt themselves and hesitate at a critical moment.
+
+3) Vicious Mockery (Combat +INT)
+Lash out with a devastating insult that strikes both pride and flesh, roll+INT.
+ WIN: Deal Harm 2 to your target and they're shaken, giving you an opening for another attack.
+ HIT: Choose one: deal Harm 1 but they're distracted long enough for an ally to strike, or deal Harm 2 but they immediately retaliate against you.
+ MISS: Your mockery backfires; they laugh it off and deal Harm 1 to you in return.
+
+4) Tasha's Hideous Laughter (Magic +CHA)
+Weave a spell that reduces your target to helpless, uncontrollable laughter, roll+CHA.
+ WIN: They collapse into fits of laughter, unable to act until the scene changes or someone helps them.
+ HIT: Choose one: they laugh but can still move clumsily toward you, or the spell works fully but draws every nearby enemy's attention.
+ MISS: The magic fizzles; your target glares at you and takes a step closer with clear intent to harm.
+
+5) Dissonant Whispers (Magic +INT)
+Send psychic whispers into an enemy's mind that drive them mad with fear, roll+INT.
+ WIN: Deal Harm 1 and they flee in terror, running away from you and their allies alike.
+ HIT: Choose one: deal Harm 1 but the psychic backlash gives you a splitting headache (take Harm 1), or they stand frozen and vulnerable to attack.
+ MISS: The whispers bounce back into your own mind; take Harm 2 as fragments of alien terror assault you.
+
+6) Jack of All Trades (Exploration +WIS)
+Apply your vast, eclectic knowledge to a situation outside your speciality, roll+WIS.
+ WIN: You find an effective solution or gain valuable insight that advances the party's position.
+ HIT: Choose one: you solve it but cut corners that will cause trouble later, or you succeed but exhaust yourself (take Harm 1).
+ MISS: Your attempt reveals how much you don't know; you make the situation worse and lose face with your companions.
+

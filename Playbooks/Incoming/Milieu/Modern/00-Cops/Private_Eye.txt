@@ -1,0 +1,41 @@
+[I] Private Eye | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Justice) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Private Eye operates in the grey zone between law and chaos, hired by those who cannot or will not go to the police. You see through pretence to the rotten core beneath, and you have learned that everyone has a price - including yourself. Your office is small, your coffee is stale, and your cases always lead somewhere worse than where they started. But someone has to find out what really happened, even if no one wants to know.
+
+1) Gumshoe Work (Exploration +INT)
+When you investigate a scene for clues, roll+INT.
+ WIN: You uncover a solid clue that points clearly forward. Ask the GM one question about what you found.
+ HIT: You find a clue, but choose: it is incomplete (you need another lead), misleading (it points the wrong way), or noticed by someone who does not want it found.
+ MISS: You overlook something crucial - the GM reveals what you missed when it matters most. Or you are spotted snooping and must deal with whoever saw you.
+
+2) Hard-Boiled (Risk +CON)
+When you face danger or violence without flinching, roll+CON.
+ WIN: The danger passes over you like rain through an umbrella. You carry on, untroubled.
+ HIT: You take Harm 1 but stand your ground. Or you avoid harm entirely but everyone sees how close it came.
+ MISS: Take Harm 2 and the danger escalates - whatever threatened you now has your full attention, and not in a good way.
+
+3) Noir Instinct (Thematic +WIS)
+When you act on your cynical or pessimistic worldview, roll+WIS.
+ WIN: Your jaded eye spots what others miss. You gain a Clue and can use it immediately to your advantage.
+ HIT: You see through the pretence, but choose: you voice your insight (alienating someone) or keep it to yourself (losing the chance to act on it).
+ MISS: Your cynicism becomes self-fulfilling. Someone you distrusted was trustworthy, or you give up on something worth pursuing. The GM reveals what you lost faith in too soon.
+
+4) The Mark (Social +CHA)
+When you encounter a seductive or dangerous person who complicates your life, roll+CHA.
+ WIN: You see through their act and walk away clean - they get nothing from you.
+ HIT: They hook you, but choose your exit: give them something valuable (money, information, favour), let them think they won while you slip away, or accept Harm 1 to break free physically.
+ MISS: You are theirs now. The GM describes how they have ensnared you - financially, emotionally, or literally.
+
+5) Backroom Deal (Risk +WIS)
+When you make a deal with someone shady or powerful, roll+WIS.
+ WIN: The deal is struck fairly - rare in this town, but it happens. Both sides honour their end.
+ HIT: The deal goes through, but choose the catch: they get more than agreed, you owe them a future favour, or someone else finds out about the arrangement.
+ MISS: Double-crossed. You lose what you brought to the table and gain an enemy who knows your weaknesses.
+
+6) Pickpocket's Hands (Stealth +DEX)
+When you pick locks, lift pockets, or disable traps, roll+DEX.
+ WIN: Your fingers work like magic - lock opens, wallet transfers, trap clicks harmless. No one notices.
+ HIT: You get it done, but choose: you are seen by someone who should not know, you take Harm 1 from the mechanism, or you leave behind a trace (fingerprint, fibre, witness).
+ MISS: The lock jams, the pocket is empty, the trap triggers - your choice of failure, and now there is noise or attention.
+

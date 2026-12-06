@@ -1,0 +1,41 @@
+[III] Warlord | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Influence)
+
+You are a natural leader who turns chaos into organized force. Your voice commands loyalty, your eyes read the flow of battle before it happens, and your presence on the field changes everything. You build warbands from desperate souls and lead them to victories that echo through history - or at least until the next betrayal. Command is both your gift and your curse; you cannot help but see every situation as a campaign waiting to be won.
+
+1) Rally the Warband (Social +CHA)
+When you shout orders to your followers in crisis or before an assault, roll+CHA.
+ WIN: They surge into action as one, striking with coordinated fury that makes the enemy falter at the sight.
+ HIT: They move out but choose how - press forward recklessly for momentum or hold back waiting for clearer orders. You pick which.
+ MISS: One faction within your ranks hesitates or argues, and the enemy seizes the moment to strike at them first.
+
+2) Read the Battlefield (Exploration +INT)
+When you study an enemy formation, terrain, or conflict situation before committing forces, roll+INT.
+ WIN: You see three clear tactical openings or weaknesses. Name them and they are real.
+ HIT: You spot one solid weakness but also notice something unsettling about your own position that was not obvious before.
+ MISS: Your analysis is wrong in a way that matters - the enemy's true strength lies where you least expected it.
+
+3) Lead from the Front (Combat +STR)
+When you personally charge into battle to inspire and strike, roll+STR.
+ WIN: You smash through enemy lines, dealing Harm 2 to your target and causing nearby foes to stumble back in shock. Your warband follows with renewed ferocity.
+ HIT: You deal Harm 1 to your target but take Harm 1 yourself from the counter-attack. Your warband still rallies behind you.
+ MISS: You are cut off from your main force, taking Harm 2 and forced to fight your way back while your warband scrambles to reach you.
+
+4) Fortify the Position (Risk +WIS)
+When you organize defences or improve a strategic location under pressure, roll+WIS.
+ WIN: Your preparations are complete and effective. Anyone attacking this position must overcome significant obstacles - describe them.
+ HIT: The fortifications hold but at a cost - either they are incomplete in one area of your choice, or maintaining them requires constant attention from you personally.
+ MISS: A flaw in your planning is exploited; the enemy finds an unexpected way through and you must abandon part of your position.
+
+5) Demand Loyalty (Social +CHA)
+When you test or solidify the loyalty of those who follow you, roll+CHA.
+ WIN: Their devotion is absolute for now. They will risk everything for you without question.
+ HIT: They pledge loyalty but with an expectation - name one thing they want in return, and it must be granted eventually.
+ MISS: One among them harbours doubts or rival ambitions. You sense it but cannot yet identify who.
+
+6) Spring the Trap (Thematic +INT)
+When you execute a scheme or ambush you have prepared earlier, roll+INT.
+ WIN: The trap works perfectly. Your enemy is caught exactly as planned - describe their predicament.
+ HIT: The trap catches them but also reveals your hand; they now know more about your methods than before.
+ MISS: The trap fails to trigger properly and your enemy escapes with a warning that will make them harder to catch next time.
+

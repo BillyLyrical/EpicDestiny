@@ -1,0 +1,49 @@
+[II] Big Game Hunter | Heart: 3
+Signature: Looks(Imposing) Background(Outsider) Drive(Survival) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The Big Game Hunter is a weathered veteran of colonial expeditions, tracking great beasts across uncharted territories while haunted by what he has killed and done. He solves social problems with firepower, assumes he understands peoples he has merely exploited, and keeps a trophy room full of horrors that occasionally stir at night. His grand adventurer persona masks a man running from mortality through increasingly perilous exploits.
+
+Cantrips:
+- Leave no tracks behind you for one hour
+- Make your voice carry across great distances
+- See in near-total darkness for ten minutes
+- Cause minor wounds to heal (Harm 1) on yourself or another
+- Create an illusion of a large animal to frighten or distract
+- Know the true name of any creature smaller than a horse
+
+1) The Great White Hunter (COMBAT +STR)
+When you take on a dangerous beast or foe single-handedly, roll+STR.
+ WIN: Deal Harm 3 and choose one: enemies flee in terror; protect an ally from harm; destroy something important to them.
+ HIT: Deal Harm 2 but choose one: take Harm 1 yourself; cause collateral damage that alerts others; exhaust yourself (cannot use another Combat move this scene).
+ MISS: Your foe deals Harm 3 to you and gains the upper hand, dictating terms or position.
+
+2) Elephant Gun Diplomacy (SOCIAL +CHA)
+When you intimidate someone with your presence, reputation, or weaponry, roll+CHA.
+ WIN: They comply completely without question or resentment.
+ HIT: They comply but choose one: they plot revenge; reveal an embarrassing truth about you to others present; demand a favour in return.
+ MISS: They call your bluff and escalate - draw their own weapon, summon guards, or publicly humiliate you.
+
+3) The Colonialist's Burden (SOCIAL +INT)
+When you leverage knowledge of local customs, languages, or politics for advantage, roll+INT.
+ WIN: You secure full cooperation and valuable information from locals.
+ HIT: They help but choose one: they have a conflicting agenda; expect payment you cannot easily provide; a rival faction learns of your presence.
+ MISS: Your assumptions are wrong - locals see you as an enemy or fool, and word spreads quickly through their networks.
+
+4) Trophy Room of Horrors (RISK +WIS)
+When you use a relic or trophy from a past hunt to solve a current problem, roll+WIS.
+ WIN: The relic works perfectly, granting you a clear advantage in the situation.
+ HIT: It works but choose one: it attracts unwanted attention from something connected to what you killed; degrades after use; you must leave it behind as payment.
+ MISS: The relic backfires - take Harm 1 and it reveals your deepest fear about that hunt, or summons something tied to the creature's death.
+
+5) The Haunted Hunter (THEMATIC +CON)
+When you confront a memory, ghost, or consequence from your past directly, roll+CON.
+ WIN: You face it fully and gain clarity - learn something useful about your current situation.
+ HIT: You confront it but choose one: take Harm 1 as the memory manifests physically; become emotionally distant (cannot use Social moves until next scene); attract attention of nearby observers.
+ MISS: The memory overwhelms you - you relive it fully, losing track of present time and leaving yourself vulnerable to attack or capture.
+
+6) The Occultist's Gambit (MAGIC +INT)
+When you use forbidden knowledge or rituals to gain an edge beyond normal means, roll+INT.
+ WIN: The ritual works perfectly, granting a powerful advantage the GM describes fitting your intent.
+ HIT: It works but choose one: unintended side effects affect you; it costs something precious you own; occult forces notice your meddling and take note of your name.
+ MISS: The ritual backfires catastrophically - you attract something truly malevolent that now knows your location, name, and the weakness you sought to exploit.
+

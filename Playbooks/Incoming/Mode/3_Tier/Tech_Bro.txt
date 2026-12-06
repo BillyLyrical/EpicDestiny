@@ -1,0 +1,41 @@
+[II] Tech Bro | Heart: 2
+Signature: Looks(Eccentric) Background(Trade) Drive(Ambition) Weapon(None) Armour(None) Mobility(Foot) Kit(Technical)
+
+You are a programmer who doesn't understand the system you're building, but your code runs everything anyway. You thrive on chaos, automation, and the sheer audacity of shipping untested features to production. Your brilliance is matched only by your incompetence - you can solve any problem with enough copy-pasted code and caffeine, but you'll never know why it works or when it'll break. The system is always one bug away from collapsing, and that bug is usually yours.
+
+1) Stack Overflow Salvation (Risk +INT)
+When you copy code from the internet to solve a critical problem, roll+INT.
+ WIN: It works perfectly and you gain a Clue about how the system actually functions.
+ HIT: It works but introduces a hidden flaw - the GM notes one thing that will break later in an inconvenient way.
+ MISS: The code was malware or wrong; take Harm 1 and the original author (or their agent) now knows your name.
+
+2) Works On My Machine (Thematic +WIS)
+When you deploy something untested to production, choose one:
+- It runs flawlessly but only on your specific hardware; others must replicate your exact setup.
+- It works everywhere but introduces a hidden dependency the GM names that could fail at any moment.
+- It bricks the system for everyone except you; take Harm 1 and you're the only one who can fix it.
+
+3) Have You Tried Rebooting? (Recovery +DEX)
+When a critical system fails, roll+DEX to restart it under pressure.
+ WIN: The system comes back online instantly; everyone breathes again.
+ HIT: It reboots but the logs are wiped - you lose one Clue or piece of evidence that was available.
+ MISS: The reboot cascades into a worse failure; take Harm 1 and the GM chooses one other system to fail too.
+
+4) Automate Everything (Crafting +INT)
+When you write a script to handle a recurring task, choose one:
+- It runs perfectly but consumes resources - the GM names what it drains.
+- It works immediately but has no off switch; it keeps running until manually killed.
+- It automates more than intended; the GM chooses an extra thing it now does.
+
+5) It's a Caching Issue (Social +CHA)
+When you need to deflect blame for a system failure, roll+CHA.
+ WIN: You convince everyone it was infrastructure, not your code. They accept your explanation completely.
+ HIT: Most believe you but one person remains suspicious; the GM names who and what they'll do about it.
+ MISS: Your excuse backfires spectacularly; take Harm 1 and you're assigned to lead the post-mortem investigation.
+
+6) Ship It (Risk +WIS)
+When you push untested code live with a flippant "how bad could it go?", roll+WIS.
+ WIN: It works and somehow improves performance; you become a local legend among your peers.
+ HIT: It breaks something critical but exposes a greater hidden threat; the GM reveals one vulnerability in the system.
+ MISS: The outage makes headlines; take Harm 2 and you must flee to avoid accountability.
+

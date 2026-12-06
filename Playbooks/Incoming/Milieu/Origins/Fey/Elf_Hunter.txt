@@ -1,0 +1,43 @@
+[II] Feywild Hunter | Heart: 2
+Signature: Looks(Exotic) Background(Rural, Outsider) Drive(Survival, Revenge) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Survival, Subterfuge)
+
+You hunt the things that slip between worlds - the fey creatures that prey on mortals who wander too close to ancient woods. Trained in the old ways of tracking and bargaining, you move through forests as naturally as wolves do. But every deal with fey magic costs something, and over time your own humanity frays at the edges like worn rope. You are both guardian and predator, protector of settlements and hunter of those who would exploit them - including, eventually, yourself.
+
+Cantrips:
+- Speak to small animals for brief messages
+- Make a patch of moss glow faint green
+- Leave no footprints in soft ground
+- Summon one thorned vine to lash out once
+- Bend light so you appear as a tree trunk
+- Hear the thoughts of plants within arm's reach
+
+1) Whisper of the Verdant Veil (Stealth +DEX)
+When you blend into natural surroundings to hide or stalk, roll+DEX.
+ WIN: You vanish completely; no mortal eyes can detect you and you may move up to 30 feet without noise.
+ HIT: You are hidden but the forest betrays you with a rustle of leaves or bird's cry that draws attention.
+ MISS: The forest rejects you; your presence alerts something ancient and hungry nearby, which moves toward you.
+
+2) Thorned Arrow's Kiss (Combat +DEX)
+When you loose an arrow infused with fey magic at a target, roll+DEX.
+ WIN: Choose one: the arrow deals Harm 3 and ensnares them in vines; deals Harm 2 and curses them with bad luck for a day; or deals Harm 1 and their wounds bloom poisonous flowers that spread to nearby foes.
+ HIT: The arrow finds its mark but its magic is wild - pick WIN effect but it also affects you or an ally within 10 feet.
+ MISS: The arrow turns back on you; take Harm 2 from thorned wood whipping around your arm and the fey demand a sacrifice to restore balance.
+
+3) Eyes of the Moonlit Stag (Exploration +WIS)
+When you track a creature through wilds or the Feywild, roll+WIS.
+ WIN: You find your quarry and learn its deepest fear or secret weakness; gain 1 Clue about it.
+ HIT: You find the trail but it leads through a place of peril - describe what blocks the path before proceeding.
+ MISS: You become the hunted; something in the forest begins tracking you instead, closing distance each round.
+
+4) Veil Walker (Permission)
+You may step between the mortal world and the Feywild at twilight or dawn, or where ancient trees grow close together. Crossing takes one minute of standing perfectly still while humming an old tune. The GM decides what you find on the other side based on your intent and recent actions in both worlds.
+
+5) The Hunter's Bargain (Social +CHA)
+When you strike a deal with a fey creature, roll+CHA.
+ WIN: The deal is struck on your terms; the fey is bound to fulfill its end exactly as worded.
+ HIT: The deal is made but the fey twists its meaning in a way that technically satisfies them while costing you something unforeseen - name what they claim.
+ MISS: The fey claims a piece of your soul; you are marked as their pawn and must serve them when called, or lose 1 Heart permanently.
+
+6) Blood of the Hunt (Choice/Trade-Off)
+When you taste the blood of prey you've slain, choose one: gain a vision of its past, present, or future (ask GM one question); heal yourself by 2 Harm; or become more fey - your eyes glow and you can see into the Feywild for an hour but mortals find you unsettling. Each time you choose to become more fey, describe one physical change that persists.
+

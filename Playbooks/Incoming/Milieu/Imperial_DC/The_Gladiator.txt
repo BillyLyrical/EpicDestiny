@@ -1,0 +1,41 @@
+[III] The Wrestler | Heart: 4
+Signature: Looks(Imposing) Background(Underworld) Drive(Rebellion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+You crashed the Senate like a wrestler through a folding table. The elites sneer at your lack of polish, but sweat when you speak truths they buried. You are not here to play the game - you are here to flip the board and see where the pieces land. Every victory carries the seed of spectacle; every truth becomes a headline before it becomes law.
+
+1) The Shoot-From-The-Hip Senate Speech (Social +STR)
+When you derail decorum with blunt truth-telling in a formal chamber, roll+STR.
+ WIN: The chamber is too stunned to react - they must respond to your terms for the rest of the scene.
+ HIT: You land the blow, but choose: the press frames you as unhinged, or your allies pretend not to know you when reporters approach.
+ MISS: Your speech bores everyone into silence; a junior aide interrupts with procedural nonsense and the moment dies.
+
+2) Conspiracy Theory As Policy (Social +INT)
+When you float a fringe idea to expose hypocrisy among the powerful, roll+INT.
+ WIN: The ensuing chaos reveals real corruption - gain one Clue about their hidden dealings and they must cover it up in front of you.
+ HIT: It backfires; choose: you legitimise actual crackpots who now demand seats at the table, or your enemies use it to discredit all your future proposals for a week.
+ MISS: The theory collapses under scrutiny; someone produces documents proving you wrong and you must publicly concede.
+
+3) The Body-Slam Veto (Combat +CON)
+When you physically intimidate an opponent into backing down during negotiations, roll+CON.
+ WIN: They fold immediately and whisper to their colleagues - word spreads that crossing you has physical consequences.
+ HIT: It works, but choose: security escorts you from the premises before the deal is signed, or your staff begins hiding your protein shakes out of fear.
+ MISS: You overreach; they call for backup and you must retreat while taking Harm 1 from a shove or thrown object.
+
+4) The Third-Party Trapdoor (Social +WIS)
+When you exploit bipartisan gridlock to push your agenda through, roll+WIS.
+ WIN: Both sides need your vote - extract one major concession from each before they can proceed.
+ HIT: You are pivotal, but choose: they unite behind your back to screw you in the next term, or your base feels betrayed by your compromise and protests form outside.
+ MISS: They bypass you entirely with a side deal; you learn of it only after it is ratified and publicised.
+
+5) The Talk-Rogues' Redemption (Social +CHA)
+When you leverage celebrity to bypass traditional media and reach the people directly, roll+CHA.
+ WIN: Your message reaches millions unfiltered - gain direct connection with a faction that will support your next move without consultation.
+ HIT: It works, but choose: you accidentally amplify conspiracy theorists who now claim authority on the issue, or your soundbites get memed into irrelevance within hours.
+ MISS: The broadcast fails technically or is preempted by breaking news; you appear foolish and small against the real headlines of the day.
+
+6) The Grappling Hook Exit (Narrative +DEX)
+When you leave office in a blaze of controversy, roll+DEX.
+ WIN: You pivot to lucrative punditry before the fallout hits - secure a permanent platform where your voice still matters.
+ HIT: You escape, but choose: your legacy becomes what-if? memes rather than policy, or the machine erases your reforms within weeks of your departure.
+ MISS: They nail down your exit; you are barred from future political activity and must take Harm 1 from the stress of ruined plans.
+

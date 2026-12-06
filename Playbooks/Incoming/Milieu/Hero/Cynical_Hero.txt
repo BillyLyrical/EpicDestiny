@@ -1,0 +1,41 @@
+[I] Cynical Hero | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Justice) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Cynical Hero is a world-weary protagonist navigating a corrupt city of shadowy conspiracies, double-crosses, and moral ambiguity. They're a realist who knows the system is rigged but can't help trying to fight it - even if it's a losing battle. Their trench coat hides nothing; their fedora shades eyes that have seen too much. Whether unraveling a conspiracy, surviving betrayal, or staring into the abyss of despair, they're always one step from giving up but never quite do.
+
+1) Follow The Thread (Exploration +INT)
+When you investigate a mystery or follow a lead through the city's underbelly, roll+INT.
+ WIN: You uncover a crucial clue connecting to the bigger picture. Gain 2 Clues.
+ HIT: You find something but choose one: it puts you in immediate danger; it implicates someone you care about; it raises more questions than answers (gain 1 Clue).
+ MISS: Your investigation leads into a trap or dead end, and your enemies now know you're close.
+
+2) Trust No One (Social +WIS)
+When you suspect someone of lying to you or planning betrayal, roll+WIS.
+ WIN: You catch them in the act or uncover their true motives. They must reveal one secret to you.
+ HIT: You sense deception but cannot prove it yet. Choose one: they know you're onto them; you alienate a potential ally; you learn part of the truth and it's worse (gain 1 Clue).
+ MISS: Your paranoia blinds you - you accuse the wrong person or miss the real threat entirely.
+
+3) The Hard Way (Combat +STR)
+When you resort to violence or intimidation to get what you want, roll+STR.
+ WIN: You get what you want and they won't soon forget you. Choose one: leave them too scared to retaliate; gain valuable information or leverage; send a message to others who might cross you.
+ HIT: You get what you want but choose one cost: draw unwanted attention from law or rivals; injure an innocent bystander (Harm 1); leave behind evidence that could come back to haunt you.
+ MISS: Your attempt backfires - you're left worse off than before and they gain the upper hand.
+
+4) Smoke And Mirrors (Social +CHA)
+When you lie, bluff, or manipulate someone into believing your version of events, roll+CHA.
+ WIN: They believe you completely. You may establish one false fact as true in their mind for the scene.
+ HIT: They buy it but only for now. Choose one: they demand proof or collateral; the truth will emerge eventually (gain 1 Clue); your lie puts someone else in danger.
+ MISS: They see right through you and your credibility is shot - they treat everything you say as suspect.
+
+5) Bitter Resolve (Risk +CON)
+When you push through pain, exhaustion, or despair to keep going when all reason says quit, roll+CON.
+ WIN: You find a second wind. Ignore any penalties from harm or exhaustion for the rest of the scene and take one decisive action.
+ HIT: You push through but choose one cost: take Harm 1 as you overexert yourself; alienate or frighten someone who cares about you; lose something important in the process.
+ MISS: Your body or mind gives out at the worst possible moment - you're left helpless and vulnerable.
+
+6) The World Wins (Thematic +WIS)
+When you confront the futility of your struggle against a system too corrupt to fix, roll+WIS.
+ WIN: You accept the harsh truth and find a way to keep going. Gain 1 Clue about how the corruption truly works and take one meaningful action despite it.
+ HIT: You realize the odds are stacked but can't let go. Choose one: sacrifice something important to keep fighting; make a dangerous compromise to stay in the game; hurt someone close to you (Harm 1).
+ MISS: The weight of the world crushes you - you give up at this moment, retreating or surrendering.
+

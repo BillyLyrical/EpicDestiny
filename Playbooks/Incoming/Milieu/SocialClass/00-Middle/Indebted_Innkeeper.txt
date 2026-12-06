@@ -1,0 +1,39 @@
+[I] Indebted Innkeeper | Heart: 1
+Signature: Looks(Unassuming) Background(Trade) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+You run a place where strangers become regulars, where worn chairs and patched walls still offer shelter from the world. Your ledgers are always in the red, your creditors patient but persistent, yet you manage to keep the lights on through sheer stubbornness and an uncanny ability to make do with scraps. Every coin is counted twice, every meal stretched thin, every repair a temporary fix that somehow holds. You know everyone's business because they confide in you over their drinks, and you remember everything - who pays late, who tips well, who needs watching. Your establishment may be crumbling, but it endures through your relentless attention to detail and an almost supernatural talent for turning trash into treasure.
+
+1) Haggle for Every Penny (Social +CHA)
+When you negotiate a price or trade goods and services...
+ WIN: You get exactly what you want at a fair rate.
+ HIT: You save money but offend someone; they'll remember your stinginess next time.
+ MISS: They take advantage of you; you pay more than expected or give away too much in the exchange.
+
+2) Patch and Mend (Permission)
+When repairing, maintaining, or improvising with limited supplies...
+You can always fix something temporarily using scraps and ingenuity. However, the repair is visibly patchy and will fail under stress unless properly addressed later. You may also scavenge one useful item from discarded materials nearby.
+
+3) Stretch It Thin (Risk +CON)
+When you try to make limited resources last longer than they should...
+ WIN: The supplies hold out without issue.
+ HIT: They last, but quality suffers; people notice and complain or feel undernourished and unsatisfied.
+ MISS: Something gives way entirely; Harm 1 from exhaustion or spoiled food, or the resource is ruined.
+
+4) Face the Creditor (Choice +WIS)
+When dealing with someone who's owed money or demanding payment...
+Choose one:
+- Pay what you can and promise the rest later (they'll return for more)
+- Offer something of personal value instead of coin
+- Discover who else owes this creditor (gain a Clue about connections)
+- Stall by creating a distraction or false urgency
+
+5) Turn Trash to Treasure (Exploration +INT)
+When searching for useful items in unlikely places...
+ WIN: You find exactly what you need or something better.
+ HIT: You find something useful but it's damaged, incomplete, or someone else claims it.
+ MISS: You waste time and find nothing; or you disturb something that wasn't meant to be found.
+
+6) Create a Haven (Conditional)
+When you establish or maintain a place of rest, safety, or community...
+You can always make a space feel welcoming and secure through small gestures, attention to comfort, and personal touches. However, maintaining this atmosphere requires constant vigilance; if left unattended for more than an hour, the space begins to deteriorate (dust settles, things break, people grow restless).
+

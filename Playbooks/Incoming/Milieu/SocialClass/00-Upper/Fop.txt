@@ -1,0 +1,47 @@
+[I] Fop | Heart: 1
+Caster: Level I: Illusion (Glamour)
+Signature: Looks(Polished, Striking) Background(Elite) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Fop is a connoisseur of style and arbiter of taste, wielding fashion as both weapon and shield. They move through high society with effortless grace, their every outfit a statement, their every gesture calculated to impress. Beneath the polished exterior lies a keen mind for social manoeuvring, trend-spotting, and leveraging connections for personal gain. The Fop understands that appearance is reality - and they intend to be the most real person in any room.
+
+Cantrips (learn one per level):
+- Mending: Instantly repair a tear or remove a stain from any garment.
+- Glamour: Make an outfit appear more expensive or fashionable for one hour.
+- Scent: Fill the air with your signature perfume, masking other odours.
+- Mirror Image: Create a brief illusory duplicate wearing identical clothes to distract foes.
+- Feather Fall: Slow your descent when falling, allowing you to land gracefully on your feet.
+- Prestidigitation: Minor tricks - light candles, fold garments, polish shoes, or warm tea.
+
+1) Dressed To Impress (Social +CHA)
+When you use your attire or accessories to charm or impress someone, roll+CHA.
+ WIN: You win them over completely; they reveal a Clue or grant you an advantage.
+ HIT: You charm them, but attract the envy or ridicule of someone else present.
+ MISS: You repel them or embarrass yourself before everyone watching.
+
+2) Fashionable Connections (Permission)
+You maintain a network of fashionable contacts across the city. Once per scene, when you need access to an exclusive venue, person, or event, you can call in a favour from your connections without rolling - but you must name what you owe them afterward and how it will come due.
+
+3) Trend Gambler (Risk +INT)
+When you bet on the success of a fashion trend, designer, or accessory before it becomes popular, roll+INT.
+ WIN: You win big; your investment pays off handsomely and you look brilliant.
+ HIT: You profit, but draw suspicion from rivals who wonder how you knew.
+ MISS: The trend flops; you lose your stake and look foolish to everyone watching.
+
+4) Carouse In Style (Performance +DEX)
+When you mingle with fashionable crowds at parties or social events, roll+DEX.
+ WIN: You have a wonderful time and make a useful contact or discover valuable gossip.
+ HIT: You enjoy yourself but also make an enemy or create a complication for later.
+ MISS: You have a dreadful time and cause a scandal that everyone will discuss tomorrow.
+
+5) Fashion Faux Pas (Social +INT)
+When you critique or mock someone's appearance to gain social advantage, roll+INT.
+ WIN: They feel insecure and ashamed; you gain the upper hand in your interaction.
+ HIT: You annoy or amuse them and draw their attention, but they remain composed.
+ MISS: They become angry or more confident, and you lose their respect entirely.
+
+6) Fashion Victim (Recovery +CON)
+When you suffer harm or misfortune because of your fashion choices - a torn hem in a fight, rain ruining your coat, a scandalous exposure - roll+CON.
+ WIN: You endure it with grace and style; no one notices your discomfort.
+ HIT: You manage, but suffer a visible stain, tear, or disarray that marks you.
+ MISS: You lose an outfit or accessory entirely and take Harm 1 from the indignity.
+

@@ -1,0 +1,38 @@
+[III] Justiciar | Heart: 3
+Signature: Looks(Imposing) Background(Clerical, Elite) Drive(Justice) Weapon(Light) Armour(Standard) Mobility(Foot) Kit(Influence)
+
+You are judge, jury and executioner in a land that has forgotten the meaning of law. You travel from settlement to settlement settling disputes, weighing evidence and passing sentence with the solemn gravity of someone who genuinely believes they channel cosmic order through their rulings. The trouble is, you're just one person making arbitrary decisions while pretending otherwise - and everyone knows it, even if they nod along respectfully as you bang your gavel.
+
+1) The Gavel Falls (Social +CHA)
+When you pass final judgment on a dispute or crime, roll+CHA.
+ WIN: Your ruling stands as law. All parties accept it and comply; the matter is closed.
+ HIT: They accept your ruling but one party harbours resentment that will surface later. The GM tells you how.
+ MISS: Your judgment is rejected outright. One party draws a weapon or flees, escalating to violence.
+
+2) Weigh the Evidence (Exploration +INT)
+When you investigate a case and weigh competing claims, roll+INT.
+ WIN: Choose 3: learn who lied; identify the true culprit; discover what was really at stake; find physical proof; expose a hidden motive.
+ HIT: Choose 2.
+ MISS: You are misled by false evidence. The GM tells you what truth you missed and what fiction you believed.
+
+3) Sentence the Guilty (Risk +WIS)
+When you carry out a sentence of death or severe punishment, roll+WIS.
+ WIN: The sentence is carried out cleanly and swiftly. Order is restored; all witness the power of your law.
+ HIT: Justice is served but at cost. Choose 1: an innocent bystander takes Harm 2 in the confusion; the condemned utters a curse that will echo through taverns for years; your hands shake afterward and you must hide it.
+ MISS: The punishment backfires spectacularly. The condemned escapes, kills a witness or turns the crowd against you - taking Harm 3 as they flee.
+
+4) The Panoptic Gaze (Social)
+Once per session, when you establish authority over a community or group, declare that your watchfulness extends beyond your physical presence. From now on in this scene, anyone who would break your law must first roll+DEX to avoid being noticed by some unseen observer - a child playing, an old woman knitting, the wind itself. On a MISS they are caught red-handed and brought before you.
+
+5) Take the Bribe (Thematic +CHA)
+When you accept money or favours to influence your judgment, choose 1:
+ - Pocket gold equal to the dispute's value; rule in favour of the payer but word it as impartial justice.
+ - Gain a Clue about the payer's deeper schemes; in exchange, condemn them publicly and harshly.
+ - Bind a powerful ally to you forever; your ruling today creates an obligation they can never repay or forget.
+
+6) Rhizomatic Justice (Narrative +WIS)
+When you have established a network of informants, enforcers and allies across multiple settlements, and you call upon it to enforce your will beyond your reach, roll+WIS.
+ WIN: Your network acts as one body. They apprehend the target, deliver justice or crush opposition without your direct involvement.
+ HIT: The network acts but with its own agenda. Justice is served but not exactly as you intended. The GM tells you how it diverged.
+ MISS: A node in the network betrays you. Your informant becomes an enemy and reports your movements to those you seek to judge.
+

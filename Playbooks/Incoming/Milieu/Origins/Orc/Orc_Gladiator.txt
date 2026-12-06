@@ -1,0 +1,41 @@
+[II] Orc Gladiator | Heart: 4
+Signature: Looks(Imposing) Background(Underworld) Drive(Ambition) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+The Orc Gladiator is not a hero but a professional killer who performs for coins and cheers. Trained in the pit circuits, they understand that violence must be spectacular to matter - every wound dealt should make the crowd gasp, every blow absorbed should draw applause. They crave the roar of spectators more than victory itself, because without an audience their bloodshed means nothing. The tragedy is simple: the crowd's favour is fickle, and eventually they will demand your death as entertainment. You fight not for glory but to survive another day in the sand, knowing that retirement means obscurity or a noose.
+
+1) Blood-Soaked Showman (COMBAT +CHA)
+When you turn the tide of battle with a flashy, brutal move that makes the crowd gasp, roll+CHA.
+ WIN: The arena erupts. Your strike deals Harm 3 and your enemies falter, giving you clear advantage.
+ HIT: You land the blow for Harm 2, but your theatrics leave you exposed - an enemy strikes back for Harm 1.
+ MISS: Your grand gesture fails. The crowd jeers and pelt you with debris; take Harm 1 and an enemy seizes the opening.
+
+2) Ironhide Endurance (RISK +CON)
+When you endure a devastating blow in full view of the crowd, refusing to fall, roll+CON.
+ WIN: You shrug off the damage entirely and roar. Your allies gain heart; enemies hesitate before striking again.
+ HIT: You stay on your feet but are bloodied - take Harm 2. Still, your defiance stuns one enemy into hesitation.
+ MISS: The blow drives you to your knees for a moment. Take Harm 3 and two enemies swarm to finish you.
+
+3) The Crowd Must Be Fed (SOCIAL +CHA)
+When you play to the crowd between fights or during a lull, demanding their favour, choose one:
+- Demand gifts: They toss coins, weapons, or healing draughts into the arena at your feet.
+- Demand noise: Their roar drowns out enemy commands and signals for the rest of the scene.
+- Demand blood: Name an opponent; the crowd's jeers force that foe to reveal their weakness or strategy.
+
+4) Death-Defying Feat (RISK +DEX)
+When you attempt a risky, spectacular stunt in combat - leaping between foes, spinning on a blade's edge, catching a thrown weapon - roll+DEX.
+ WIN: You pull it off flawlessly. Deal Harm 2 to your target and gain a clear tactical position no enemy can contest.
+ HIT: The stunt succeeds but costs you - take Harm 1 from the effort or landing. Your target still takes Harm 2.
+ MISS: You stumble mid-feat. Take Harm 2 and an enemy strikes you while you're off-balance for another Harm 1.
+
+5) Champion's Resolve (COMBAT +STR)
+When you stand alone against overwhelming odds, with the crowd watching your last stand, roll+STR.
+ WIN: You fight with unmatched ferocity. Deal Harm 3 to each enemy that strikes you this round; they begin to back away.
+ HIT: You hold your ground and deal Harm 2 to one enemy, but exhaustion sets in - take Harm 1 ongoing until the fight ends.
+ MISS: Your resolve falters under the weight of so many foes. Take Harm 3 and an enemy disarms or binds you.
+
+6) Arena's Curse (THEMATIC +WIS)
+When you draw upon the dark energy of fallen gladiators, calling on their spirits to aid your final effort, roll+WIS.
+ WIN: The spirits grant you their strength. For this fight only, you deal Harm 3 with every successful attack and ignore the first Harm 2 you take.
+ HIT: The spirits answer but demand a toll - choose one: lose your voice for the rest of the day, forget a cherished memory, or bleed from your eyes until healed. You still gain their strength as above.
+ MISS: The spirits turn on you, seeking to claim your life as payment. Take Harm 3 and an enemy strikes you with unusual precision, dealing Harm 2 as the spirits reveal your position.
+

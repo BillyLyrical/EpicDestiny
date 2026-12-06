@@ -1,0 +1,41 @@
+[I] Burglar | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The burglar lives for the score - slipping into places where they don't belong, taking what's valuable, and vanishing before anyone notices. They're not just thieves; they're artists of infiltration who see locks as puzzles, guards as obstacles to be talked around, and every building as a system waiting to be exploited. Their greatest fear isn't getting caught - it's leaving without the prize.
+
+1) Break And Enter (Risk +DEX)
+When you use your tools to bypass a lock, trap, or security system:
+ WIN: You do it quietly and quickly, leaving no trace.
+ HIT: You get in but choose one: it takes longer than expected; it makes noise or mess; it triggers an alarm or alert.
+ MISS: The mechanism jams or breaks, dropping with a clatter that echoes through the building. Someone hears it.
+
+2) Loot And Scoot (Exploration +INT)
+When you search a place for valuables or clues while under pressure to leave:
+ WIN: You find something useful and pocket it without being noticed.
+ HIT: You find what you're looking for but choose one: someone sees you; someone starts chasing you; someone else claims it first.
+ MISS: You grab the wrong thing - worthless junk that draws attention when inspected.
+
+3) Smooth Talker (Social +CHA)
+When you lie to or deceive someone to gain access, information, or cooperation:
+ WIN: They believe you completely and do exactly what you want.
+ HIT: They buy your story but choose one: they demand concrete proof first; they ask for something in return; they set a condition you must meet.
+ MISS: They see through your con and laugh - not in a friendly way. Word spreads quickly.
+
+4) Quick Escape (Thematic +CON)
+When you bolt from danger or trouble, running for your life:
+ WIN: You slip away safely and cleanly, leaving no one the wiser.
+ HIT: You get away but choose one: you leave something valuable behind; you run straight into another problem; you owe someone a favour to cover your tracks.
+ MISS: Your escape route is blocked or collapses under you. Harm 1 from the fall or debris.
+
+5) Underworld Connections (Social +WIS)
+When you contact someone from the criminal underworld for information, gear, or assistance:
+ WIN: They help you and ask for nothing in return - impressed by your reputation.
+ HIT: They assist but choose one: they want a cut of your profits; they demand a favour later; they insist on knowing every detail of your plans.
+ MISS: You reach the wrong person - someone who remembers past slights or owes debts to your enemies.
+
+6) Dirty Tricks (Combat +DEX)
+When you use a cheap shot, distraction, or underhanded move in a fight:
+ WIN: You deal Harm 2 and choose two: stun them for a moment; disarm or knock them down; create an opening for an ally; slip away unnoticed.
+ HIT: You deal Harm 1 and choose one from the list above.
+ MISS: Your trick backfires - you slip, fumble your weapon, or expose yourself to a counterattack.
+

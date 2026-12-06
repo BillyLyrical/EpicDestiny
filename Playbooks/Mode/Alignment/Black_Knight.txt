@@ -1,0 +1,38 @@
+[I] Black Knight | Heart: 3
+Signature: Looks(Imposing) Background(Rural) Drive(Ambition) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Survival)
+
+A burly, uneducated knight from the backwoods, way down the totem pole but dreaming of climbing it. You solve problems with crude ingenuity and brute force, speak your mind in loud folksy declarations, and are not above a bit of petty villainy for personal gain. Yet beneath the greed and ambition lies genuine decency - you surprise yourself sometimes with unexpected kindness. Your journey is one of proving worth despite your station, even if your methods offend everyone above you.
+
+1) Charge Like a Bull (COMBAT +STR)
+When you barrel headfirst into danger because caution is for cowards, roll+STR.
+ WIN: You smash through unscathed; your foes are stunned and must react to you first.
+ HIT: You get through but take Harm 2 or knock yourself out of position - choose one.
+ MISS: You overshoot or stumble; take Harm 3 and an enemy gets a free attack on you.
+
+2) Jury-Rig It (RISK +CON)
+When you solve a problem with crude, improvised tools or brute ignorance, roll+CON.
+ WIN: Your hack works solidly and gives you a clear advantage the GM must honour.
+ HIT: It works but breaks something useful, offends someone important, or will not last - choose one.
+ MISS: It fails spectacularly; take Harm 1 and create a new problem for everyone nearby.
+
+3) Folksy Wisdom (PERFORMANCE +CHA)
+When you loudly declare your homespun wisdom in the middle of chaos, roll+CHA.
+ WIN: Your words cut through - allies know exactly what to do and enemies hesitate, giving your side the opening.
+ HIT: Your advice is painfully obvious or hilariously wrong but still shakes things up; one ally or enemy acts on it anyway.
+ MISS: Everyone ignores you or laughs; an enemy seizes the moment to act against you.
+
+4) Backwoods Bargain (SOCIAL +CHA)
+When you haggle using folksy charm and questionable ethics, roll+CHA.
+ WIN: You strike a deal heavily in your favour that they will honour.
+ HIT: They agree but with a catch - a future favour owed or an obvious flaw in the terms.
+ MISS: The deal collapses; they walk away angry and you have revealed what you wanted.
+
+5) Petty Ambition (THEMATIC)
+When you sacrifice decency for personal gain, choose one: betray a small trust for immediate advantage, swallow your pride to suck up to someone powerful, or do something villainously petty like steal from a beggar. The GM notes this; later they may offer you a chance at redemption - if you take it, replace this move with something nobler.
+
+6) Heart of Gold (NARRATIVE +WIS)
+When you show unexpected kindness to someone who scorns or wrongs you, roll+WIS.
+ WIN: They see your better nature; their attitude softens and they owe you a genuine debt.
+ HIT: They are still suspicious but your act lingers - the GM will remind you of this when it matters.
+ MISS: They mock your kindness openly; take Harm 1 from their contempt or retaliation.
+

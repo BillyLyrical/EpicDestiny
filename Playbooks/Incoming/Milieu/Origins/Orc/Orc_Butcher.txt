@@ -1,0 +1,46 @@
+[I] Orc Butcher-Surgeon | Heart: 4
+Signature: Looks(Imposing) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(Standard) Mobility(Foot) Kit(Medical, Survival)
+
+The Orc Butcher-Surgeon treats death as raw material to be worked into survival. Where others see corpses, they see resources: bones for tools, organs for rituals, meat for the pot, knowledge in the wounds. Their healing is crude stitching done with wire and sinew; their craft leaves scars on everyone involved, themselves included. They are not saviors but pragmatists who understand that every cut has a purpose and a price. In their world, the happy ending is simply surviving long enough to make use of what remains.
+
+Cantrips:
+- Sharpen any blade with a drop of blood for one use
+- Bind a minor wound with spider-silk thread from your kit
+- Preserve meat or organs against rot for one day
+- Read the cause of death from wounds on a fresh corpse
+- Make tools hum low to steady your hands while working
+- Call small scavengers (rats, crows) to gather around a body
+
+1) Bonecarver's Craft (Crafting +WIS)
+When you harvest bones or organs from a fallen foe, roll+WIS.
+ WIN: You extract something valuable - a weapon component, potion ingredient, or trophy that will serve you later.
+ HIT: You get what you need, but the work is messy and draws unwanted attention.
+ MISS: You damage the body beyond use, and the spirit of the fallen curses you with a lingering dread.
+
+2) Fleshstitch Savagery (Recovery +DEX)
+When you crudely stitch a wound closed in the heat of battle, roll+DEX.
+ WIN: The wound is sealed and the target can fight on without further complication.
+ HIT: The wound is closed but the stitches are painful and prone to tearing; if the target takes more Harm this scene, they may burst open again.
+ MISS: Your crude work causes further damage; the target takes Harm 1 from the stitching itself and the wound remains open.
+
+3) Bloodforged Tools (Magic +INT)
+When you use blood or viscera to enhance your surgical tools, roll+INT.
+ WIN: Your tools become unnaturally sharp and effective; they will not dull or break until the task is done.
+ HIT: The tools work well but develop a thirst - after each use, you must feed them a drop of fresh blood or they turn on their wielder.
+ MISS: The blood corrupts the tools; they snap or slip at the worst moment, dealing Harm 1 to whoever holds them.
+
+4) Scarred Resilience (Risk)
+When you take Harm 3 or more and choose to keep fighting rather than fall back, you survive the wound but it leaves a permanent mark - describe one lasting physical change such as a scar, limp, or twisted limb. You may continue acting despite the injury.
+
+5) Meatgrinder's Feast (Exploration +STR)
+When you butcher a fallen enemy for food or materials, roll+STR.
+ WIN: You gain a bounty of usable resources - fresh meat, good hide, or sturdy bone for tools.
+ HIT: You succeed but the process is so gruesome that it unnerves your allies; one of them must steady themselves or turn away.
+ MISS: The meat is tainted with something foul; anyone who eats it takes Harm 1 and sees visions of the creature's death.
+
+6) Carrion Surgeon's Insight (Exploration +CHA)
+When you study a corpse to learn its weaknesses, roll+CHA.
+ WIN: You gain valuable knowledge about the creature's anatomy and vulnerabilities that will help against others of its kind.
+ HIT: You learn something useful but the process leaves you haunted by the corpse's final moments; share this vision with one ally or keep it secret and bear it alone.
+ MISS: The corpse's spirit rises briefly to attack you, dealing Harm 1 before fading back into the rotting flesh.
+

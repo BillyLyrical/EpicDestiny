@@ -1,0 +1,41 @@
+[I] Peasant/Serf | Heart: 2
+Signature: Looks(Ragged) Background(Rural) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+The Peasant/Serf endures what others cannot imagine and survives by cunning rather than strength. You know the weight of hunger, the lash of overseers, and the particular cruelty of those who own everything while you own nothing but your wits. Your body is worn but your spirit - bitter as old wine - refuses to break. You move unseen among the powerful, building alliances in silence, planting seeds of trouble that will grow long after they have forgotten your name.
+
+1) Scrape By (Risk +CON)
+When you push your body to its limit to finish a task against the odds, roll+CON.
+ WIN: You get it done. Your body protests but holds together.
+ HIT: You finish, but choose one: Harm 1 from exhaustion; you attract an overseer's attention; something breaks in the process.
+ MISS: Your effort fails and costs you. Take Harm 2 or lose a tool/resource essential to your work.
+
+2) Invisible to Them (Stealth +DEX)
+When you use your low status to slip past notice of those above you, roll+DEX.
+ WIN: You move unseen among the powerful; they look through you entirely.
+ HIT: They glimpse you but dismiss you as unimportant - a servant, laborer, nobody. But one notices something odd about you.
+ MISS: Someone important takes note of you for the wrong reason. The GM names who and why.
+
+3) Know the Land (Exploration +WIS)
+When you rely on your intimate knowledge of local terrain, weather, or resources, roll+WIS.
+ WIN: You find exactly what you need - a hidden path, shelter from storm, edible plants, water source.
+ HIT: You locate it but something else finds you first, or the resource is tainted/contested.
+ MISS: Your knowledge fails you; the land has changed or you misread signs. Take Harm 1 and lose your way or advantage.
+
+4) Bind Together (Social +CHA)
+When you call on fellow peasants for aid, protection, or shared labor, roll+CHA.
+ WIN: They come through fully - food, shelter, hands to help, or a warning passed along.
+ HIT: They help but expect something in return later; the debt is real and remembered.
+ MISS: They turn away or worse - report you to avoid sharing your trouble.
+
+5) Bitter Seed (Thematic +INT)
+When you nurture resentment into a plan to undermine those above you, roll+INT.
+ WIN: Your scheme takes root. Authority stumbles over something you planted - false information, misplaced goods, sown discord.
+ HIT: It works but draws scrutiny toward your village or class generally; they will be watching for more.
+ MISS: The seed is discovered as yours. Take Harm 1 and face direct retaliation from those in power.
+
+6) Make Do (Crafting +DEX)
+When you fashion a tool, weapon, or fix from scraps and broken things at hand, roll+DEX.
+ WIN: You produce something serviceable that works when needed most.
+ HIT: It functions but is crude - choose one: it's loud/slow; it breaks after first use; it looks suspiciously homemade.
+ MISS: Your makeshift creation fails catastrophically at the worst moment. Take Harm 1 or lose whatever you were trying to accomplish.
+

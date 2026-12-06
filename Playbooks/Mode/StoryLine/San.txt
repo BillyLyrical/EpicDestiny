@@ -1,0 +1,36 @@
+[II] San | Heart: 3
+Signature: Looks(Striking) Background(Outsider) Drive(Protection) Weapon(Light) Armour(None) Mobility(Foot) Kit(Survival)
+
+Raised by wolves in the ancient forest, you are neither fully human nor beast but something older and fiercer. You protect what cannot defend itself, fight with claws and bow against iron and fire, and carry within you the terrible knowledge that both sides of every war deserve to live. Your body remembers the pack; your heart aches for the village you never knew.
+
+1) Wolf's Daughter (COMBAT +STR)
+When you howl and fight like the wolves who raised you, abandoning human restraint in battle, roll+STR.
+ WIN: You deal Harm 3 to one enemy; they must flee or face you alone.
+ HIT: You deal Harm 2 but take Harm 1 from exhaustion or a wound.
+ MISS: Your ferocity frightens an ally; they hesitate or turn on you momentarily.
+
+2) Defiant Protector (RISK +CON)
+When you stand between the forest and those who would destroy it, refusing to yield ground, roll+CON. On a WIN choose two, on a HIT choose one: deal Harm 2 to attackers, force them back a distance, gain position of advantage, wound one enemy badly enough to retreat.
+ MISS: The forest suffers - a sacred grove burns or a great beast falls; you take Harm 1.
+
+3) The Human Within (EXPLORATION +WIS)
+When confronted with your own humanity or the complexity of human nature, forcing yourself to see beyond wolf-instinct hatred, roll+WIS.
+ WIN: You gain a Clue about their true motivations and can speak in a way that reaches them.
+ HIT: You understand their pain but it wounds you; take Harm 1 as empathy becomes unbearable.
+ MISS: The truth overwhelms you; you must flee or collapse, unable to face what you have learned.
+
+4) Bond of Understanding (SOCIAL +CHA)
+When you choose to trust a human or former enemy despite everything, you form a bond neither can easily break. Choose the cost: they must risk their life for yours once, or you must forgive something unforgivable about them. The GM determines when the debt comes due.
+
+5) Sacrifice for the Forest (NARRATIVE +INT)
+When you give up something precious - your safety, your anger, even your place among wolves - to save the forest or someone you care about, roll+INT.
+ WIN: Your sacrifice achieves its purpose and leaves a lasting mark; the forest remembers and will aid those who remember you.
+ HIT: You succeed but lose what you sacrificed permanently; it cannot be recovered by any means short of divine intervention.
+ MISS: Your sacrifice is wasted - the thing you gave up dies with no result, and you must find something else to offer.
+
+6) Path of Coexistence (THEMATIC +CHA)
+When you stand between warring humans and forest spirits, speaking for both after having lived among each, roll+CHA.
+ WIN: You forge an agreement that holds; fighting ceases and both sides gain something real.
+ HIT: The truce forms but is fragile - one betrayal or insult will shatter it, and you know who will strike first.
+ MISS: Both sides reject your words as madness; they see in you only the enemy they already hate.
+

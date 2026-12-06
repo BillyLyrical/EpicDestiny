@@ -1,0 +1,38 @@
+[II] Medieval Urban Tradesman | Heart: 2
+Signature: Looks(Unassuming) Background(Trade) Drive(Ambition) Weapon(Improvised) Armour(Light) Kit(Influence)
+
+The medieval urban tradesman is a pillar of the city's economy and a schemer in its shadow markets. They haggle over every coin, maintain ledgers of debts owed and owing, and climb the social ladder one profitable deal at a time. Their hands are stained with dye, grease, or ink; their tongue is sharp as any blade. They know that reputation is everything - and that it can be manufactured as easily as sold.
+
+1) Haggle (Social +CHA)
+When you negotiate terms with someone who has something you want or vice versa, roll+CHA.
+ WIN: They agree to your terms completely.
+ HIT: They agree but demand a concession - choose one: lower price, longer payment term, personal favour owed, public acknowledgment of debt.
+ MISS: The deal collapses and they hold a grudge, telling others in the trade what transpired.
+
+2) Guild Pull (Social +WIS)
+When you call on your guild or trade network for assistance, roll+WIS.
+ WIN: You get exactly what you need with no strings attached.
+ HIT: You receive help but owe a favour that will be called at an inconvenient time by someone unpleasant.
+ MISS: Your standing is questioned publicly; a rival within the guild takes offence and makes it known to all.
+
+3) Master Hand (Crafting +INT)
+When you spend focused time creating or repairing something of value, roll+INT.
+ WIN: You produce work of exceptional quality that will impress anyone who sees it.
+ HIT: Good work, but it requires a rare material or extra time you may not have available.
+ MISS: The piece is flawed in a way that reveals your inexperience to discerning eyes.
+
+4) Street Eyes (Exploration +DEX)
+When you move through the city looking for opportunity or avoiding trouble, roll+DEX.
+ WIN: You find exactly what you're after and notice no one watching you.
+ HIT: You succeed but draw attention from someone who will remember your face and report it upward.
+ MISS: You walk into a situation not meant for you - debt collectors, rival guild enforcers, or city watch.
+
+5) Trade Tools (Combat +STR)
+When you fight using implements of your trade rather than proper weapons, roll+STR.
+ WIN: Your improvised weapon proves deadly; deal Harm 2 and gain the upper hand in the exchange.
+ HIT: You land a good blow but your tool is damaged or broken in the process of doing so.
+ MISS: Your weapon fails at the critical moment, leaving you exposed to Harm 1 from your opponent.
+
+6) Appearances (Thematic/Choice)
+When you need to project an image of success, wealth, or importance that you do not actually possess, choose one: impressive clothing on credit, retinue of hired servants, fine premises temporarily rented, expensive tastes displayed publicly. The fiction supports your pretensions for now, but someone will eventually notice the discrepancy and exploit it.
+

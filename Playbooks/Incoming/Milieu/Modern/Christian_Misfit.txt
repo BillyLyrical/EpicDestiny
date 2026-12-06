@@ -1,0 +1,50 @@
+[II] Christian Misfit | Heart: 2
+Caster: Level I: Divine (Blessing, Banishing)
+Signature: Looks(Eccentric) Background(Clerical, Outsider) Drive(Devotion, Rebellion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Influence, Esoteric)
+
+A devout but rebellious believer who sees the Endtimes approaching and responds with radical forgiveness, prophetic warning, and miraculous signs. You defy religious convention while clinging fiercely to faith, challenging authority in the name of higher truth. Your nonconformity makes you an outcast among believers and a target for those in power, yet your desperate compassion draws the cast-out to you. Every act of grace or warning carries personal cost, and your apocalyptic visions blur the line between prophecy and madness.
+
+Cantrips:
+- Speak briefly in tongues that calm frightened animals.
+- Cause a small wound to close with a touch and prayer.
+- Make a candle flame burn blue for one minute.
+- Sense when someone nearby is lying about their faith.
+- Produce a faint, warm light from your open palm.
+- Cause a single tear to fall from an unwilling person's eye.
+
+1) Turn the Other Cheek (Social +CHA)
+When you forgive someone who has wronged you in front of witnesses, roll+CHA.
+ WIN: They are overcome with shame; they reveal a secret or yield something valuable to you.
+ HIT: Choose one - they back off but remain hostile; your forgiveness costs you Harm 1 as they strike once more before stopping; they accept it but immediately test your limits again.
+ MISS: They see weakness, take what they want from you, and mock your faith openly to the witnesses.
+
+2) Fire and Brimstone (Social +CHA)
+When you preach the coming Endtimes to warn or intimidate a group, roll+CHA.
+ WIN: Your words shake them; one person confesses a hidden truth or takes decisive action based on your warning.
+ HIT: Choose one - they are shaken but angry, viewing you as a threat; your message is twisted into embarrassing gossip; you draw the attention of someone powerful who opposes your beliefs.
+ MISS: Your words fall flat; someone publicly ridicules you and others join in, leaving you isolated and humiliated.
+
+3) Radical Grace (Thematic +WIS)
+When you extend compassion to someone society has cast out at personal risk, roll+WIS.
+ WIN: They become a devoted ally who owes you their life; they reveal information only an insider would know.
+ HIT: Choose one - they are suspicious and test your sincerity before committing; your act puts you at odds with your community or allies; you must give them something valuable to prove your sincerity.
+ MISS: Your grace is rejected cruelly; the outcast turns on you, spreading word that you mocked them in disguise.
+
+4) Signs and Wonders (Magic +CON)
+When you push yourself to perform a miraculous act fuelled by desperate faith, roll+CON.
+ WIN: The miracle occurs as intended, inspiring awe in witnesses who now believe your message.
+ HIT: Choose one - the miracle happens but costs you Harm 2 as your body fails; it is incomplete or has an unintended side effect that complicates matters; sceptics witness it and immediately seek to discredit or exploit it.
+ MISS: The miracle fails spectacularly; you suffer Harm 1 and your faith is publicly shaken, giving enemies ammunition against you.
+
+5) Nonconformist Rebuke (Social +INT)
+When you challenge established authority or sacred tradition in the name of higher truth, roll+INT.
+ WIN: You expose hypocrisy or corruption; those who hear gain a Clue about the institution's secrets and some turn against their leaders.
+ HIT: Choose one - you face immediate retaliation from those in power; your words divide the community into blaming factions; you must make a personal sacrifice to prove your sincerity is genuine.
+ MISS: Your challenge backfires; you are branded a heretic or fool and ostracised by both sides alike.
+
+6) Endtimes Vigilance (Exploration +WIS)
+When you interpret current events as signs of the coming apocalypse, roll+WIS.
+ WIN: Your interpretation is eerily accurate; you gain a Clue about what is truly happening and how to prepare or exploit it.
+ HIT: Choose one - your vision is incomplete, missing a crucial detail that could trip you up; the knowledge fills you with dread, costing you Harm 1 as panic sets in; others dismiss your warnings as fanaticism, leaving you alone in your understanding.
+ MISS: Your interpretation is wildly wrong; you and those who trusted you prepare for the wrong threat, wasting time and resources while real danger approaches.
+

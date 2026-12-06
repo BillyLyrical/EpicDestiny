@@ -1,0 +1,47 @@
+[III] Paladin's Crusade | Heart: 4
+Caster: Level II: Divine (Holy, Banishing)
+Signature: Looks(Imposing) Background(Clerical) Drive(Justice) Weapon(Martial) Armour(Superior) Mobility(Ridden) Kit(Combat)
+
+The Eternal Blade walks the razor's edge between savior and zealot. Rain curves away from their shoulders as if avoiding royalty; at midnight, their armour whispers the names of everyone they have failed to save. They lead holy war against the abyss with unbreakable will, storming gates that should bar even gods - but each victory leaves a trail of golden vines on their weapons and sigil-birthmarks on children born near battlefields. Their divine purpose demands sacrifice from self and others alike; the crusade never ends, only escalates into something older and hungrier than justice.
+
+Cantrips:
+- Sigil's Light: Your touch leaves glowing holy symbols that repel minor spirits.
+- Doubt's Bane: Lies spoken near you manifest as faint smoke in the air.
+- Unseen Herald: Birds and winds spread word of your coming before arrival.
+- Bloodbound Oath: A drop of your blood seals promises; breaking them causes Harm 1.
+- Dawn's Edge: Your weapon glows with first light even underground, revealing hidden paths.
+- Guilt's Mirror: Your armour reflects sinners' faces as monstrous visages in conversation.
+
+1) The Unbroken Vow (Social +CHA)
+When you declare a holy cause to those around you, roll+CHA.
+ WIN: Your words become divine law within earshot - evil cannot ignore your challenge and allies cannot abandon the fight without facing their own shame.
+ HIT: Same as WIN but one ally wavers visibly or an enemy taunts you with a truth about your crusade's cost to innocents.
+ MISS: Your vow binds you too tightly - you must pursue this cause even when it conflicts with another's needs, and someone nearby points out the cruelty of that choice.
+
+2) Blade of the Covenant (Combat +STR)
+When you strike a foe sworn to darkness, roll+STR. On a hit, your weapon burns with celestial fire; choose two:
+ WIN: The wound cannot be healed by unnatural means; their wickedness becomes visible as burning brands; the strike echoes through their bloodline weakening kin.
+ HIT: Choose only one effect above, and your blade grows heavy with the weight of their sin - Harm 1 to yourself from the recoil of judgement.
+ MISS: The celestial fire ignites something within you - you deal Harm 3 to the foe but also Harm 2 to a nearby ally or innocent caught in the radiance of your wrath.
+
+3) March of the Righteous (Narrative)
+When you lead the faithful into battle, your footsteps leave glowing sigils. Allies who follow gain armour and ignore fear - but they must choose whether to act in accordance with your crusade's tenets or suffer Harm 1 from their own divided loyalty. You decide which tenet applies at each moment of doubt.
+
+4) Judgment Unflinching (Thematic +INT)
+When you gaze upon a soul to weigh its worth, roll+INT.
+ WIN: You see their sins as burning brands and may speak one secret truth that shatters their lies or redeems their heart - your choice.
+ HIT: Same as WIN but the truth wounds them deeply - Harm 1 from shame, and they remember this judgement forever with bitterness.
+ MISS: You see not their sin but your own reflection in their soul - a vision of what you will become if the crusade consumes you. The GM reveals one way your holy war has already corrupted an innocent life.
+
+5) Martyr's Favor (Risk +CON)
+When you take a wound meant for another, roll+CON.
+ WIN: The injury becomes a glowing scar; the saved person gains a Clue about the enemy's weakness, and your scar pulses with warmth that steadies nearby allies against fear.
+ HIT: Same as WIN but your blood now burns like holy water - Harm 1 to yourself each time you touch an object or person not devoted to the crusade until you cleanse it.
+ MISS: You absorb more than intended - the wound meant for them becomes yours, and their sin transfers to you as well. Harm 2 to yourself, and you must confess one of your own hidden failings aloud.
+
+6) The Final Charge (Combat +DEX)
+When you ride knowingly to your doom, roll+DEX.
+ WIN: Death itself hesitates. You fight unimpeded for one glorious hour; if you fall, your body cannot be corrupted and your ghost returns once to finish unfinished business.
+ HIT: Same as WIN but the charge leaves a trail of devastation - Harm 1 to all nearby allies and enemies alike from the force of your passage.
+ MISS: Death does not hesitate - it meets you halfway. You reach your destination but find yourself facing not the enemy you sought but something older that feeds on crusaders' certainty. The GM reveals what it wants from you.
+

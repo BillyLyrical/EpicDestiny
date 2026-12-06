@@ -1,0 +1,38 @@
+[II] Explorer | Heart: 3
+Signature: Looks(Ragged) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The Explorer is a renowned adventurer who ventures where maps end, scavenging resources from barren lands and daring death for the thrill of discovery. Their fame opens doors but also attracts envy; their boldness inspires followers yet invites betrayal. Every triumph carries a price - lost gear, wounded pride, or enemies gained - but they press on anyway, driven by an insatiable hunger to see what lies beyond the known world.
+
+1) Scavenge & Salvage (Exploration +INT)
+When you make do with scraps or scavenge for resources in harsh terrain, roll+INT.
+ WIN: You find or fashion exactly what you need, plus a useful surplus item.
+ HIT: You get what you need but it is scarce, flawed, or attracts unwanted attention.
+ MISS: You find nothing useful or something actively harmful; describe the disappointment.
+
+2) Chart the Unknown (Exploration +WIS)
+When you venture into unfamiliar territory to map or explore it, roll+WIS.
+ WIN: You safely chart the area and discover something valuable or historically significant.
+ HIT: You chart it but choose one: encounter a local danger, find ruins of past explorers, or attract the attention of territorial creatures.
+ MISS: You become lost or are ambushed; the terrain itself seems hostile to your presence.
+
+3) Daredevil's Gamble (Risk +DEX)
+When you attempt something recklessly bold that others would not try, roll+DEX.
+ WIN: You succeed spectacularly and impress witnesses or gain a tactical advantage.
+ HIT: You succeed but it costs you - Harm 1, damaged equipment, or your reputation takes a hit.
+ MISS: You fail dramatically; describe the humiliating or painful consequence in detail.
+
+4) Fame as Currency (Social +CHA)
+When you leverage your renown to influence someone who knows of your exploits, roll+CHA.
+ WIN: They grant you what you want eagerly, perhaps even offering additional aid.
+ HIT: They help but expect something in return - a favour owed, public credit, or access to your discoveries.
+ MISS: You meet someone who despises or envies your fame; they actively oppose or sabotage you.
+
+5) Iron Will to Endure (Recovery)
+When pain, exhaustion, or hardship would normally break you, you may choose to push through without rolling. Describe the lasting cost: Harm 1 that lingers, a lost possession, a visible mark of weariness others notice, or an enemy who sees your vulnerability.
+
+6) Lead from the Front (Narrative +STR)
+When you inspire others to follow you into danger or undertake a bold venture, roll+STR.
+ WIN: They trust your judgment completely and act decisively under your direction.
+ HIT: They follow but choose one: complain bitterly, demand compensation, or question your authority openly.
+ MISS: They refuse to follow or betray you at the worst possible moment; describe their treachery.
+

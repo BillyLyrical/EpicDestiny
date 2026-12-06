@@ -1,0 +1,38 @@
+[I] Moe | Heart: 2
+Signature: Looks(Ragged) Background(Trade) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Moe playbook captures the perpetually downtrodden bartender who wants to matter but actively ensures he doesn't. You fish for sympathy while pushing people away, deliver compliments that sting, and sabotage your own happiness before anyone else can disappoint you. Your bar is your kingdom and your prison - a place where everyone comes to escape their problems except yours. You create drama from nothing, turn kindness into obligation, and make simple interactions awkward. Yet beneath the bitterness lies someone who genuinely cares about his regulars, even if he'd never admit it.
+
+1) The Pity Party (Thematic +CHA)
+When you fish for sympathy or compliments from someone who knows your situation, roll+CHA.
+ WIN: They offer genuine support that actually improves your position.
+ HIT: They humour you politely; you learn something useful about their own troubles.
+ MISS: They mock you openly or walk away; take Harm 1 and they gain leverage over you.
+
+2) Backhanded Compliment (Social +INT)
+When you deliver a compliment laced with subtle insult, roll+INT.
+ WIN: Your barb lands perfectly; they're unsure whether to thank you or strike back, giving you the upper hand.
+ HIT: They catch the insult but are too polite to react; however, they remember it and hold it against you later.
+ MISS: Your passive-aggressiveness is obvious; they call you out publicly and you lose face with everyone present.
+
+3) Self-Sabotage (Thematic +WIS)
+When you intentionally undermine your own success or happiness, roll+WIS.
+ WIN: You sabotage yourself in a way that earns genuine sympathy or a second chance from someone important.
+ HIT: Your self-destruction works but leaves you worse off; however, you gain insight into what you truly fear.
+ MISS: Your attempt backfires and you accidentally succeed at what you were trying to ruin; now deal with the consequences of your own competence.
+
+4) Behind the Bar (Crafting)
+When you're in your own establishment or familiar haunt, you can always pour a drink for anyone present without them noticing until it's in their hand. You know what every regular is drinking before they order. When someone sits down looking troubled, you instinctively know which drink will make them talk - or shut up entirely.
+
+5) Moe's Tavern Special (Social +CHA)
+When you use your bar, drinks, or hospitality to manipulate or influence others, roll+CHA.
+ WIN: Your scheme works perfectly; they open up to you or do what you want without suspicion.
+ HIT: They comply but see through your manipulation and resent you; however, you gain a Clue about their real motives.
+ MISS: Your plan blows up in your face; they turn on you and everyone else takes notice of your failure.
+
+6) The Cry for Help (Performance +CON)
+When you make a dramatic but vague plea for attention or assistance, roll+CON.
+ WIN: Someone takes you seriously and offers genuine help that changes your situation for the better.
+ HIT: They humour you but don't really understand what you're asking for; however, their attempt reveals something useful about their character.
+ MISS: Your cry is ignored or misinterpreted entirely; take Harm 1 from the emotional blow and everyone present now sees you as pathetic.
+

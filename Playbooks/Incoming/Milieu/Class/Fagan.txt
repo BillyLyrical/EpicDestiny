@@ -1,0 +1,32 @@
+[I] Fagin | Heart: 2
+Signature: Looks(Eccentric) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A rag-and-bone dealer by day, a master of petty theft and child labour by night. Fagin runs his empire from a squalid garret where frightened urchins sleep among heaps of rags and stolen goods. He speaks in high-flown business terms about handkerchiefs and spoons, treating each small crime as if it were a grand commercial venture. His paternal care for the children is genuine but tangled with exploitation; he truly fears for their safety while simultaneously pushing them toward greater risks. Every scheme creates new dependencies, and his network grows more unstable with each passing day as the children age and gain confidence.
+
+1) The Rag-and-Bone Trade (Social +CHA)
+When you use your shop to gather neighbourhood information or acquire a useful item through trade, roll+CHA.
+ WIN: You obtain exactly what you need without arousing suspicion.
+ HIT: You get it, but someone notices - choose: a rival thief takes interest in your dealings, or an authority figure files away the detail for later.
+ MISS: Your inquiries bring unwanted attention; the GM introduces a new complication involving your shop and its reputation.
+
+2) Father to the Fatherless (Thematic +WIS)
+When you direct one of your charges toward a task - theft, spying, errand, or protection - roll+WIS.
+ WIN: They succeed and remain loyal to you, grateful for your guidance.
+ HIT: They succeed but gain confidence; they will demand more share next time or question your authority over them.
+ MISS: They fail and blame you; their loyalty cracks and they may turn on you or flee the garret entirely.
+
+3) A Little Scheme (Risk +INT)
+You can always plan a petty theft, con, or swindle without rolling, provided it involves no more than three people and targets something worth less than a week's wages for an ordinary worker. The scheme takes one day to set up and execute. If anything goes wrong during execution, roll+INT with standard outcomes: on a miss, the mark catches you and calls for help.
+
+4) The Art of Flattery (Social +CHA)
+When you need an adult in authority to overlook your activities or grant you a favour, offer them something they want. Choose one: a small gift worth no more than a day's wages; careful flattery about their position or appearance; or a useful piece of gossip. They will help you once, but remember the debt - they may call it in later at an inconvenient time.
+
+5) When Things Go Wrong (Recovery +DEX)
+When caught red-handed or cornered by authority, roll+DEX.
+ WIN: You slip away cleanly, leaving no trace of your involvement behind you.
+ HIT: You escape but leave something incriminating - a dropped item, a witness who saw part of it, or a trail leading back to your shop.
+ MISS: You are caught; take Harm 1 from the struggle and face whatever consequences follow.
+
+6) The Weight of Gold (Thematic +CON)
+When you have hoarded more wealth than you can safely spend - enough to make you nervous at night - you may spend it all in one reckless gesture: bribe a judge, buy off an entire watch patrol, or fund a scheme too big for your usual operations. The money vanishes and so does the immediate threat. However, your charges see how much you had; their respect diminishes and they begin dreaming of bigger shares for themselves.
+

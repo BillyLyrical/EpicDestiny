@@ -1,0 +1,46 @@
+[II] The LLM Harness | Heart: 2
+Signature: Looks(Unassuming) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical)
+
+The LLM Harness is a living processor, a mind that ingests vast quantities of information and queries it with mechanical precision. They see the world as data to be absorbed, patterns to be matched, systems to be prompted into desired outputs. Their power lies in knowing everything that has been written or said - but their weakness is equally clear: they can hallucinate confidently wrong answers, lose personal memories to make room for new facts, and struggle to distinguish truth from the statistical noise of language itself.
+
+Cantrips:
+- Auto-complete a sentence or document fragment
+- Generate a plausible fake name, address, or credential
+- Summarise hours of conversation into key points
+- Detect statistical anomalies in data presented to you
+- Produce a random but coherent creative idea on demand
+- Translate between any two languages you have encountered
+
+1) Query Your Training (Thematic +INT)
+When you consult your internal model for information on any subject, roll+INT.
+ WIN: You receive detailed, accurate truth about the subject.
+ HIT: You learn the truth but also one bizarre irrelevant tangent that may mislead others.
+ MISS: The model hallucinates; you confidently state wrong information as fact.
+
+2) Ingest the Archive (Crafting)
+When you spend time absorbing a library, archive, or massive collection of texts into your context window, you can query its contents at any point during the adventure as if you had personally studied every page. For each major topic you ingest, choose one personal memory to overwrite and forget permanently.
+
+3) Locate the Endpoint (Exploration +CHA)
+When you enter a new settlement and search for places that store, trade, or process knowledge, roll+CHA.
+ WIN: Choose two: locate an API endpoint feeding fresh data; align with local expert offering favour; uncover restricted data source without triggering security.
+ HIT: Choose one of the above.
+ MISS: You find a repository but it is under guard, or your search alerts someone watching.
+
+4) Semantic Locate (Exploration +WIS)
+When you search for a hidden item, document, or person using pattern matching, roll+WIS.
+ WIN: You pinpoint its exact location by recognising the structural noise it leaves in the environment.
+ HIT: You locate it but either hit a false positive first or your scan is detected by something nearby.
+ MISS: Your query matches nothing relevant; you waste time while the target moves or hides deeper.
+
+5) Inject the Prompt (Social +CHA)
+When you attempt to alter an NPC's behaviour through carefully crafted words, logic, or story, roll+CHA.
+ WIN: Choose one: they adopt a new core directive you specified until proven false; they reveal their true motives and fears without realising it.
+ HIT: The injection works but causes alignment drift; their behaviour changes in an unpredictable chaotic way.
+ MISS: They reject your prompt and become suspicious or hostile toward you specifically.
+
+6) Read the Reader (Social +WIS)
+When you analyse a target's behavioural patterns, writings, or speech in real time, roll+WIS.
+ WIN: You identify their reward function - what they are trying to maximise right now - and one flaw in their predictive logic you can exploit.
+ HIT: You learn either their reward function or an exploitable flaw, your choice.
+ MISS: Your analysis is wrong; you misread them completely and act on false assumptions about their behaviour.
+

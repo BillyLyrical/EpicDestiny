@@ -1,0 +1,44 @@
+[II] Fair Folk | Heart: 3
+Caster: Level II: Illusion (Glamour), Primal (Fauna)
+Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Weapon(Exotic) Armour(None) Mobility(Augmented) Kit(Esoteric)
+
+Ancient and capricious beings from the liminal spaces between worlds, the Fair Folk view mortals as fascinating playthings in their endless games. They weave illusions, strike binding bargains, and shape-shift at will, always playing long con games that span centuries. Their power is immense but never free - every enchantment carries a price, every victory seeds future complications. They are simultaneously benevolent tricksters and dangerous predators, drawn to mortal affairs by insatiable curiosity yet bound by rules older than time itself.
+
+Cantrips: Make a flower bloom or wither instantly; cause a brief flicker of light or shadow; make an object seem heavier or lighter for a moment; create a sudden pleasant scent that calms or unsettles; make your voice echo as if from far away; cause small objects to float briefly in the air.
+
+1) Weave Glamour (Social +CHA)
+When you create an illusion or enchantment to deceive, captivate, or disguise reality for someone, roll+CHA.
+ WIN: The glamour is perfect; they see exactly what you intend and believe it completely. You may also impose one minor false detail on their perception of the world around them.
+ HIT: The glamour works but choose one: it is fragile and scrutiny might break it; someone nearby notices something wrong; or the enchantment affects you too, making you partially believe your own illusion.
+ MISS: Your glamour backfires - your true form flickers into view for an instant, or the enchantment twists to show them something they fear rather than what you intended.
+
+2) Bind in Bargain (Social +INT)
+When you strike a deal, make a pact, or extract a binding promise from someone, roll+INT.
+ WIN: The bargain is sealed and unbreakable; both parties are bound by its exact terms. You gain leverage over them as long as the bargain stands.
+ HIT: The bargain holds but choose one: they find a technical loophole to exploit later; the terms have an unintended consequence you did not foresee; or they are bound but resentful, plotting against you within the bargain's limits.
+ MISS: The bargain backfires - you become bound by its terms instead of them, or they twist your words into a promise that traps you.
+
+3) Take Changeling Form (Magic +WIS)
+When you assume the shape or identity of another being to infiltrate, replace, or deceive, roll+WIS.
+ WIN: The transformation is seamless; you become them perfectly in appearance, voice, and mannerisms. No one questions your presence.
+ HIT: You take their form but choose one: it is unstable and may slip under stress; you inherit some of their memories or emotions that confuse you; or the real person's close associates notice subtle differences.
+ MISS: The transformation fails catastrophically - you become a grotesque blend of yourself and your target, or you trap yourself in an incomplete form.
+
+4) Lead the Wild Hunt (Risk +STR)
+When you summon or direct fae forces to pursue a target relentlessly, roll+STR.
+ WIN: The hunt is unstoppable; your quarry has no chance of escape as fae hunters close in from every direction. You may also choose one additional target for the hunt to claim.
+ HIT: The hunt succeeds but choose one: it draws unwanted attention from mortals or other powers; the quarry fights back fiercely, turning pursuit into battle; or the fae hunters demand a price beyond what you promised.
+ MISS: The hunt turns on you - the fae forces lose track of your intended target and begin pursuing you instead.
+
+5) Pay the Fae Price (Magic +CON)
+When you push your magic beyond normal limits for a greater effect, accepting the cost, roll+CON.
+ WIN: Your magic achieves extraordinary results far beyond its usual scope. The price is paid but manageable - you feel drained but intact.
+ HIT: The magic works powerfully but choose one: you take Harm 1 from the strain; something precious to you is damaged or lost as payment; or you attract the attention of an ancient fae entity who now notices you.
+ MISS: The price overwhelms you - you take Harm 2 and lose control of the magical effect, which spirals into something unintended and dangerous.
+
+6) Step Between Worlds (Exploration +DEX)
+When you move through liminal spaces, thresholds, or between realms, roll+DEX.
+ WIN: You pass effortlessly to your intended destination, arriving exactly where and when you need to be. You may also bring one willing companion with you.
+ HIT: You arrive but choose one: you are slightly off from your intended location; something from the space between followed you through; or time has passed differently for you than those you left behind.
+ MISS: The transition goes wrong - you emerge in an unfamiliar place, at a different time, or partially stuck between worlds where nothing solid exists.
+

@@ -1,0 +1,41 @@
+[I] Orphan | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+You were abandoned or lost your family young, learning to survive on the streets where only the clever and ruthless endure. Beneath your ragged exterior lies a dormant power you barely understand - something that stirs when pushed beyond its limits. You long for belonging but fear vulnerability, building walls even as you seek connection. Your past haunts every choice you make, yet fate seems to pull you toward something greater than mere survival. The friends you've gathered along the way have become your chosen family, and protecting them matters more than any prophecy or destiny whispered in your ear.
+
+1) Lonely Heart (Social +CHA)
+When you bare your loneliness to someone who might care, roll+CHA.
+ WIN: They embrace your vulnerability; gain their genuine loyalty or protection.
+ HIT: They accept you but now know a weakness they could use against you later.
+ MISS: They mock, betray, or abandon you; take Harm 1 from the rejection.
+
+2) Hidden Potential (Magic +WIS)
+When crisis forces you beyond what you thought possible, roll+WIS to unleash your dormant power.
+ WIN: Something extraordinary manifests that turns the situation decisively in your favour.
+ HIT: Power erupts but attracts unwanted attention or costs you something precious.
+ MISS: The power backfires; take Harm 2 and create a new danger for everyone nearby.
+
+3) Street Smarts (Risk +DEX)
+When you trust your street instincts over what others advise, roll+DEX.
+ WIN: Your instincts prove right; avoid the trap or find the opening no one else saw.
+ HIT: You survive but leave traces that could be followed or attract unwanted eyes.
+ MISS: Your instincts fail you; take Harm 2 and find yourself in worse danger than before.
+
+4) Destined Hero (Narrative +INT)
+When you act on a sign, omen, or calling that feels like fate guiding you, roll+INT.
+ WIN: The signs align; gain a Clue about what comes next or an advantage in the situation.
+ HIT: You advance but must sacrifice something or face an unexpected challenge along the way.
+ MISS: You misread the signs and stray from your path; lose an advantage you held.
+
+5) Tragic Past (Thematic +CON)
+When a memory, person, or place tied to your loss confronts you, roll+CON.
+ WIN: You overcome the weight of it; gain strength or insight for what's ahead.
+ HIT: You push through but relive the pain; take Harm 1 or reveal the trauma to those present.
+ MISS: The past overwhelms you; take Harm 2 and become unable to act until comforted or distracted.
+
+6) Chosen Family (Social +CHA)
+When you call on friends or allies who've accepted you as their own, roll+CHA.
+ WIN: They rally to help, protecting you or accomplishing what you needed done.
+ HIT: They help but need something from you in return or get themselves into trouble doing so.
+ MISS: They're unavailable, unable, or turn against you at this critical moment.
+

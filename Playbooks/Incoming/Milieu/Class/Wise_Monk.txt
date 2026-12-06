@@ -1,0 +1,44 @@
+[II] Wise Monk | Heart: 3
+Caster: Divine Level I (Restoration)
+Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The Wise Monk walks the path between violence and stillness, treating every fight as prayer and every wound as a lesson. They strike not from anger but compassion, breaking bodies to spare souls greater suffering later. Their discipline is absolute yet their mercy confounds allies and enemies alike - they will pause mid-battle to offer an opponent terms of peace, or carry a dying foe three miles to healing waters while arrows fly overhead. To the monk, harm and restoration are twin aspects of one truth: all things must be broken before they can be made whole again.
+
+Cantrips: Mend small broken objects; purify water or food; create flame without fuel; calm minor animals; sense true direction; illuminate dark spaces briefly.
+
+1) Flurry of Blows (COMBAT +DEX)
+When you unleash a rapid series of unarmed strikes on an enemy, roll+DEX.
+ WIN: You strike three times with devastating speed. Deal Harm 3; they're staggered and must act last this round.
+ HIT: You strike twice but leave yourself open. Deal Harm 2; choose one: the enemy counter-attacks you for Harm 1, or another nearby enemy moves to engage you.
+ MISS: Your strikes miss entirely. The enemy seizes your opening - take Harm 2 from their riposte and they act before you next round.
+
+2) Ki Strike (COMBAT +STR)
+When you channel all your inner energy into a single focused blow, roll+STR.
+ WIN: Your strike carries the weight of your entire being. Deal Harm 4; if they wear armour it cracks and fails against this attack.
+ HIT: The blow lands but exhausts your reserves. Deal Harm 3; choose one: you cannot use other combat moves until next round, or take Harm 1 from the strain.
+ MISS: You overextend in your strike. Fall prone taking Harm 2 as they trample your opening; deal no harm to them.
+
+3) Healing Meditation (RECOVERY +WIS)
+When you sit in meditation to mend wounds on yourself or an ally within arm's reach, roll+WIS.
+ WIN: Your spiritual focus knits flesh and calms the spirit. They recover from all harm up to Harm 3; any lingering conditions end.
+ HIT: The healing takes hold but costs you. They recover from harm up to Harm 2; take Harm 1 as their suffering transfers briefly to you.
+ MISS: Your meditation is broken by pain or distraction. Neither heals; instead the wound festers - they take an additional Harm 1 and must act last this round.
+
+4) Inner Peace (SOCIAL +CHA)
+When you speak words of calm to a hostile person, offering them a way down from their rage, roll+CHA.
+ WIN: Your presence stills their fury. They lower their weapons and choose one: reveal why they're angry, offer terms for peace, or turn on whoever provoked them.
+ HIT: They pause but remain wary. They'll hear you out but keep their hand on their weapon; if startled, violence resumes immediately. Gain a Clue about what would truly satisfy them.
+ MISS: Your words strike the wrong chord. Their anger doubles - they attack you first dealing Harm 2 before anyone else can react.
+
+5) Path of Enlightenment (THEMATIC +INT)
+When you teach someone a lesson about their situation, pointing out what they've failed to see, roll+INT.
+ WIN: Your insight pierces through their confusion. They understand the truth and act accordingly - choose one: abandon a futile course, recognise an ally in an enemy, or find courage to face what terrifies them. Gain a Clue about deeper truths at play.
+ HIT: They grasp part of it but resist the rest. They acknowledge your point grudgingly but cling to old ways; you've planted a seed that may grow later. Gain a Clue.
+ MISS: Your teaching comes across as condescension. They dismiss you and become more entrenched - if hostile, they now attack with renewed fervour dealing Harm 1 to you.
+
+6) Monk's Resolve (RISK +CON)
+When you push through pain, injury, or exhaustion to keep fighting or functioning, roll+CON.
+ WIN: Your discipline overrides your body's complaints. Ignore all harm up to Harm 3 for the rest of this scene and act with full capability as if unharmed.
+ HIT: You press on but it shows. Ignore harm up to Harm 2, but you must act last each round and any new harm you take is increased by 1.
+ MISS: Your body rebels against your will. Collapse momentarily - take Harm 2 from the strain and spend a full round recovering before acting again.
+

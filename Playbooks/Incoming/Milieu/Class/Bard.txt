@@ -1,0 +1,50 @@
+[II] Bard | Heart: 2
+Caster: Level I
+Signature: Looks(Polished) Background(Trade) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Bard shapes reality through art, weaving song, story, and jest into tools of power. They crave attention and mattering, believing their performances can move hearts and change outcomes. Yet they must constantly risk being ignored or mocked, their grand artistic vision colliding with petty audience reactions. Their talent lies in reading rooms, manipulating emotions, and turning entertainment into leverage - but when the music stops, what remains?
+
+Cantrips (learn one per level):
+- Soothing Hymn: An ally recovers from Harm 1.
+- Anthem of Courage: Clear fear or enchantment from one creature.
+- Countersong: Drown out a sound-based magical effect.
+- Battle Ballad: An ally's next attack deals +1 Harm.
+- Frightening Dirge: A creature feels sudden, sharp fear.
+- Discordant Blast: Stun and deafen an enemy briefly.
+
+1) Song of Courage (Performance +CHA)
+When you sing or play to inspire your allies before or during a challenge, roll+CHA.
+ WIN: Choose two allies who can hear you; they act boldly, ignoring fear for the rest of the scene.
+ HIT: One ally acts boldly, or all gain courage but you must keep performing to maintain it.
+ MISS: Your song falls flat; one ally is distracted or annoyed by your performance.
+
+2) Frightening Dirge (Performance +WIS)
+When you perform a haunting piece to unnerve enemies who can hear you, roll+WIS.
+ WIN: Choose an enemy; they flee, surrender, or beg for mercy - pick one.
+ HIT: The enemy is shaken and takes Harm 1 from fear, but remains focused on you.
+ MISS: Your dirge amuses or enrages them instead; they become more aggressive toward you.
+
+3) Bardic Lore (Exploration +INT)
+When you spout lore about someone or something you have heard tales about, roll+INT.
+ WIN: The GM tells you something true and useful about your subject.
+ HIT: The GM tells you something interesting; it is up to you to make it useful.
+ MISS: You recall a tale that seems accurate but is actually false or misleading.
+
+4) Tall Tales (Social +CHA)
+When you spend time trading gossip in a community, roll+CHA.
+ WIN: You learn of an opportunity nearby and can start a rumour that will spread like wildfire.
+ HIT: Either learn of an opportunity OR start a rumour - pick one.
+ MISS: Your rumour backfires, painting you or your allies in a bad light.
+
+5) Vicious Mockery (Combat +DEX)
+When you taunt or insult an enemy with words or music during combat, roll+DEX.
+ WIN: The enemy takes Harm 1 and makes a rash decision that exposes them - the GM describes how.
+ HIT: The enemy takes Harm 1 but becomes enraged and focused solely on you.
+ MISS: Your mockery falls flat; the enemy is unfazed or even amused at your expense.
+
+6) Vox Arcanus (Magic +INT)
+When you weave magic into your performance, choosing one of your known songs, roll+INT.
+ WIN: You achieve the song's magical effect as described.
+ HIT: The effect occurs but with a complication - it affects unintended targets, intoxicates you like wine, or draws unwanted attention. Pick one.
+ MISS: Your magical performance fails; the magic recoils and you take Harm 1.
+

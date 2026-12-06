@@ -1,0 +1,50 @@
+[II] Gambler | Heart: 2
+Caster: Level II: Illusion (Glamour, Divination)
+Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Gambler treats existence as one endless high-stakes game where rules are fluid and consequences divine. Every win makes you bolder, every loss more desperate, and the longer you play the more the game plays you. You bluff, cheat, read tells, and make deals with entities beyond mortal comprehension - always seeking the edge that turns fortune's wheel in your favour. But the house always collects eventually, and what you stake grows ever more precious until you are gambling not just possessions but memories, years of life, and finally your very soul.
+
+Cantrips:
+- Loaded Dice: They always land on your chosen number once per night.
+- Coin of Destiny: When flipped, it reveals a hidden truth (but never the same one twice).
+- Smoke and Mirrors: A flick of your wrist creates a brief, convincing illusion.
+- Poker Face: Your expression becomes utterly unreadable for a crucial moment.
+- Lucky Charm: A trinket that hums when fortune favours you (but screams when it does not).
+- Dead Man's Bluff: If you lie while holding your breath, it becomes briefly true.
+
+1) All In (Risk +CHA)
+When you stake something precious on a gamble, roll+CHA.
+ WIN: Fate favours you - claim your prize and force your opponent to reveal a secret or concede a point.
+ HIT: You win, but pay a price: choose one - lose a treasured possession, owe a favour to someone dangerous, or take Harm 1.
+ MISS: The house wins. You lose what you staked and your opponent gains leverage over you, naming a specific demand they will enforce.
+
+2) Stacked Deck (Stealth +DEX)
+When you cheat blatantly and dare anyone to notice, roll+DEX.
+ WIN: Your sleight goes unseen. The odds bend to your will and you gain a Clue about your opponent's next move.
+ HIT: It works, but someone almost catches you - they become suspicious and watch you more closely from now on.
+ MISS: You are caught cheating. Take Harm 1 and everyone present turns against you as your deception is exposed.
+
+3) Devil's Handshake (Social +WIS)
+When you make a bet with supernatural consequences, roll+WIS.
+ WIN: The terms are clear and binding on both sides. You gain exactly what was promised.
+ HIT: The deal holds, but the fine print has teeth - choose one: pay an unexpected toll later, the prize is flawed in some way, or a third party now claims a share.
+ MISS: The entity wins. You lose your bet and they take one of your memories, a year of your life, or the loyalty of someone you care about.
+
+4) Tells of the Divine (Exploration)
+When you study an opponent's face, hands, or mannerisms to read their tells, choose one:
+ - Gain two Clues about their current intentions and weaknesses.
+ - Force them to reveal one secret they are hiding from the group.
+ - Make them hesitate on their next action as doubt creeps in.
+
+5) Borrowed Luck (Magic +CHA)
+When you temporarily steal someone else's fortune to bolster your own, roll+CHA.
+ WIN: You absorb their luck. Your next attempt at anything before the end of the scene succeeds beyond expectation - describe how fortune favours you specifically.
+ HIT: You gain some of their luck - your next attempt before the end of the scene succeeds, but they also experience a stroke of good fortune that complicates matters for you.
+ MISS: You steal too greedily. They suffer a sudden misfortune (take Harm 1 or lose something valuable) and now pursue you with supernatural intensity to reclaim what you took.
+
+6) Final Bet (Risk +CON)
+When you gamble with your own life force against death itself, roll+CON.
+ WIN: You cheat death and come out stronger - recover all Harm and your opponent becomes afraid of you, avoiding confrontation henceforth.
+ HIT: You survive, but something else is collected in your place - choose one: age visibly by a decade, lose a sense permanently, or forget someone you love.
+ MISS: Death wins the bet. You die unless someone else takes your place on the table willingly.
+

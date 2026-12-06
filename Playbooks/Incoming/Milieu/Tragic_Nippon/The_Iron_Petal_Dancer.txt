@@ -1,0 +1,41 @@
+[I] The Iron Petal Dancer | Heart: 2
+Signature: Looks(Striking) Background(Elite) Drive(Duty) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Combat)
+
+Your war fans open like the jaws of a poised serpent - beautiful until the moment they strike. Trained in courts before battlefields, you learned that a killing stroke hides best behind a flirtatious flutter. Now you dance between worlds: too refined for warriors, too deadly for nobility. Let them laugh at your delicate weapons until the first blossom of blood appears.
+
+1) Whispering Steel Flourish (COMBAT +CHA)
+When you engage an opponent who underestimates your war fans, roll+CHA.
+ WIN: They realise their mistake too late. Deal them Harm 2 and take the advantage - position yourself, disarm them, or intimidate them at will.
+ HIT: Choose one: land a telling blow (Harm 1) but reveal your skill to onlookers, or feint convincingly but deal no damage this exchange.
+ MISS: Their mockery turns to rage. They abandon all courtesy and strike without warning - take Harm 1 now as they lunge at you.
+
+2) Courtier's Deadly Grace (SOCIAL +INT)
+When you use social decorum as a weapon, roll+INT.
+ WIN: Your words cut deeper than blades. Humiliate a rival publicly, expose their secret to all present, or turn two allies against each other - your choice.
+ HIT: You score your point but choose one: create a powerful enemy who remembers this slight, or compromise your own honour in the eyes of others.
+ MISS: Your elegance fails you. You commit a grievous faux pas that everyone notices - an enemy seizes on your mistake to gain leverage over you.
+
+3) Thousand Cherry Blossom Defense (COMBAT +DEX)
+When you deflect attacks with fan techniques, roll+DEX.
+ WIN: Turn their force against them. Choose one: redirect the attack to miss entirely, leave your attacker off-balance and open to your strike, or disarm them gracefully.
+ HIT: You avoid damage but choose one: your fan cracks (it breaks on the next heavy blow), or you stumble back into unfavorable positioning that exposes you to another threat.
+ MISS: The deflection fails. Their attack strikes something precious instead of you - a person beside you takes Harm 1, an important object is destroyed, or your pride is wounded as everyone watches.
+
+4) Dance of the Wounded Crane (THEMATIC)
+When you take a dramatic wound in combat, you may choose one:
+- Turn the injury into a performance that distracts all onlookers, giving you an opening to escape or reposition
+- Let blood stain your robes artistically, intimidating foes with your stoicism - they hesitate before striking again
+- Use the pain to enter a trance-like state: deal Harm 1 extra on your next attack but take Harm 1 more from all sources until you rest
+
+5) Last Poem of the Warrior (NARRATIVE +WIS)
+When you compose a death poem mid-battle, roll+WIS.
+ WIN: The words crystallise your resolve. Ignore the first Harm 1 you would take this scene as pain becomes distant, and enemies hesitate before striking such artistry - they lose their next attack against you.
+ HIT: The poem resonates with those who hear it. Choose one: inspire allies to press forward despite fear, demoralize foes so their next attack deals only Harm 1 regardless of weapon, or gain insight into your enemy's weakness.
+ MISS: The words fail you. Your legacy dies with an unfinished verse - take Harm 1 from the frustration as your concentration shatters and your enemy seizes the moment.
+
+6) Autumn Leaf Finale (RISK)
+When you sacrifice yourself in a whirlwind of fan strikes, roll+nothing.
+ WIN: Your final dance fells all nearby foes. Each takes Harm 2 as they die marveling at your beauty - but you fall too, taking Harm 3 from the exertion.
+ HIT: You take your enemies with you, but your fans shatter irreparably in the act. Nearby foes each take Harm 1, and you are left unarmed and wounded (Harm 2).
+ MISS: You merely wound yourself mortally. Take Harm 3 as spectators whisper about your failed poetry - your sacrifice achieved nothing.
+

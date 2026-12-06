@@ -1,0 +1,38 @@
+[II] Da Vinci | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical)
+
+A visionary artist and relentless inventor who straddles the line between creation and destruction. You seek beauty and truth with equal fervour, sketching masterpieces by day and war machines by night while concealing your discoveries in coded notebooks. Your genius draws powerful patrons into your orbit, but your half-finished promises and hidden agendas create complications that ripple through courts and workshops alike.
+
+1) Renaissance Visionary (Thematic +INT)
+When you use your unparalleled intellect to solve a problem or create something revolutionary, roll+INT.
+ WIN: Your creation or solution is flawless; gain a powerful advantage in the situation.
+ HIT: It works but comes with a cost - incomplete, unstable, or attracts unwanted attention from a rival.
+ MISS: Your vision backfires, causing Harm 1 to yourself and revealing a flaw in your genius to onlookers.
+
+2) Seeker of Beauty (Exploration +WIS)
+When you draw inspiration from the world around you to create art or uncover truth, roll+WIS.
+ WIN: You gain profound insight or create a masterpiece that inspires awe; take a Clue about what truly matters here.
+ HIT: Choose 1: your obsession consumes you for now, leaving you distracted; or you uncover a dark truth that unsettles those around you.
+ MISS: Your search leads you astray; you become disillusioned and lose track of your original purpose while others notice your absence.
+
+3) Inventor's Gambit (Crafting +INT)
+When you design and build a machine or device to solve a problem, roll+INT.
+ WIN: Your invention works perfectly and gives you exactly what you wanted; it impresses all who see it.
+ HIT: It works but has unintended consequences - choose 1: it requires a sacrifice of materials or time; or it draws the attention of someone dangerous.
+ MISS: The invention backfires, dealing Harm 2 to yourself or an ally and drawing unwanted scrutiny from authorities.
+
+4) Patron's Puppeteer (Social +CHA)
+When you play powerful patrons against each other with promises of unfinished masterpieces or secret inventions, choose 1:
+- Secure funding or protection now, but owe them a favour that will be called at an inconvenient time.
+- Learn what your rival patron is planning; take a Clue about their schemes and intentions.
+- Create tension between two factions; they turn their attention to each other instead of you for the moment.
+
+5) War Machine Architect (Combat +DEX)
+When you design or deploy a machine of war to achieve your goals, roll+DEX.
+ WIN: Your machine is devastatingly effective; gain the upper hand and force your enemies to retreat or surrender.
+ HIT: It works but creates a new problem - choose 1: it escalates the conflict beyond your control; or it destroys something valuable along with your target.
+ MISS: The war machine backfires, dealing Harm 3 to yourself or allies and leaving you exposed to counterattack.
+
+6) Coded Secrets (Thematic)
+Your notebooks contain encoded knowledge of anatomy, mechanics, and forbidden truths. When threatened with exposure or needing obscure information, consult them; the GM must provide what you need but you lose time and attention while doing so, leaving you vulnerable to interruption or attack.
+

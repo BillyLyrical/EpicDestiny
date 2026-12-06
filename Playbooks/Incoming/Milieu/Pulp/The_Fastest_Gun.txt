@@ -1,0 +1,35 @@
+[Tier II] The Fastest Gun | Heart: 2
+Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Combat)
+
+The fastest gun in the territory does not just shoot well; they shoot first. You have built a reputation on drawing before anyone else can blink, settling disputes with one clean shot to the vital spots. Your name opens doors and closes them; people either hire you or try to kill you, rarely anything in between. Speed is your gift and your curse: it wins duels but leaves no time for thought, and every man who has ever drawn against you has learned that lesson too late.
+
+1) One Shot, One Kill (COMBAT +DEX)
+When you aim for a vital spot with your gun, roll+DEX.
+ WIN: You inflict Harm 3 and they fall dead or incapacitated instantly.
+ HIT: You inflict Harm 2 but choose one: you expose yourself to return fire, you attract unwanted attention from bystanders, or you must reload before acting again.
+ MISS: Your shot misses the vital spot; they take Harm 1 and react immediately against you.
+
+2) High Noon (PERFORMANCE +WIS)
+When you face off against someone in a formal duel, roll+WIS.
+ WIN: You read their intentions perfectly and draw at the exact right moment; inflict your gun's harm before they can move.
+ HIT: You both draw simultaneously; exchange harm as you fire at each other in the same instant.
+ MISS: They feint or use some trick to make you draw early; take their harm before you get to act.
+
+3) Reputation Precedes Me (SOCIAL)
+When someone learns who you are or sees your distinctive guns, they react to your legend rather than the man standing before them. You may ask what they know or fear about you. However, your reputation also marks you: enemies seek you out specifically, and when you fall in combat, whoever kills you gains notoriety as well.
+
+4) Shoot First, Ask Later (RISK +CHA)
+When you fire at someone before they have had a chance to act or speak, roll+CHA.
+ WIN: You catch them completely off guard; inflict your gun's harm and they are stunned for a moment.
+ HIT: They are surprised but recover quickly; inflict your harm but they can still react this turn.
+ MISS: In your haste you misjudge the situation entirely - perhaps you shot at a decoy, an innocent bystander, or your own ally. The real target laughs.
+
+5) Two Guns Are Better Than One (COMBAT)
+You carry two guns and fight with both hands. When engaging multiple opponents or fighting at close range, you may fire one gun while blocking or threatening with the other. Your off-hand never hinders your shooting, and when you drop to zero Heart from gunfire, you fall to one knee firing instead of dropping entirely.
+
+6) Gun Fu (COMBAT +DEX)
+When an opponent closes within arm's reach of your drawn gun, roll+DEX.
+ WIN: You use the gun as a melee weapon, striking them for Harm 2 and knocking them back or disarming them.
+ HIT: You strike them for Harm 1 but choose one: you take Harm 1 in return, you waste a round of ammunition, or your gun is damaged and must be repaired.
+ MISS: They close the distance completely; they are now grappling you or striking at you with their own weapon while your gun is useless.
+

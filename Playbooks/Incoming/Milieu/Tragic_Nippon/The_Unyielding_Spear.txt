@@ -1,0 +1,38 @@
+[II] The Unyielding Spear | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+The earth trembles at your tread, the wind parts before your tip. You are the unmoving stone in the river of battle; where others dance, you stand. Where others strike, you pierce. But even mountains crumble - will your resolve outlast your body, or will the weight of your duty drive you into the ground like a broken shaft?
+
+1) Rooted in the Earth (Risk +CON)
+When you plant your spear and brace against a force that would move or knock you back, roll+CON.
+ WIN: You stand firm; the force breaks against you. The attacker takes Harm 2 from the impact.
+ HIT: You hold, but the strain cracks your bones. Take Harm 1.
+ MISS: Your stance shatters. You are thrown backward and drop your spear where it lodges in the ground.
+
+2) Dragon's Tail Sweep (Combat +STR)
+When you spin your spear to strike all foes within reach at once, roll+STR.
+ WIN: Your sweep strikes every enemy in range for Harm 3; they stagger back, giving you clear space.
+ HIT: You strike them for Harm 2, but one foe grabs the shaft as it passes - choose whether to let go or be pulled off-balance (Harm 1).
+ MISS: The spin carries you past your mark. An enemy seizes the spear's shaft; they now hold it and you are disarmed.
+
+3) The Spear's Judgment (Combat +DEX)
+When you thrust at a foe at the very limit of your reach, roll+DEX.
+ WIN: Your tip finds its mark for Harm 4; the enemy is pinned in place and cannot advance until freed or killed.
+ HIT: You strike for Harm 2, but your spear sticks fast - relinquish it or spend your next turn wrenching it free.
+ MISS: The foe sidesteps and yanks you forward into their midst, surrounded by their allies.
+
+4) Tide of Iron (Risk +CON)
+When you march forward with your spear leveled, forcing enemies to yield or be skewered, roll+CON.
+ WIN: None dare block your path; you carve through the battlefield unimpeded and choose which enemy to strike first for Harm 3.
+ HIT: One foe meets your charge - clash blades (opposed roll) to see who falls back.
+ MISS: You overextend. The enemy encircles you, and two foes strike before you can react (Harm 2 each).
+
+5) The Last Dike (Thematic +WIS)
+When you stand between your allies and annihilation, declaring no enemy shall pass, roll+WIS.
+ WIN: You become an immovable object; enemies must defeat you before reaching your allies, and they hesitate to try.
+ HIT: You hold the line for now, but your body pays the price - take Harm 2 as wounds open and your grip weakens.
+ MISS: Your resolve holds but your body breaks; a wound opens (Harm 4) and your spear slips from your fingers.
+
+6) Broken Shaft, Unbroken Will (Narrative)
+When you are disarmed or your spear shatters, snap the remnants into a jagged stake. Your attacks with this broken weapon deal Harm 3, but each blow you land or take breaks it further. When the last splinter falls from your hands, face your foes with bare fists - but none who witness your defiance will forget it.
+

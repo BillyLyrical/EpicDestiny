@@ -1,0 +1,43 @@
+[II] The Witch | Heart: 2
+Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Kit(Subterfuge, Esoteric)
+
+The Witch is a crime boss who rules through fear, superstition, and the careful curation of mystery. Her power lies not in genuine magic but in making others believe she possesses it - poisons disguised as potions, informants posing as spirits, sleight-of-hand presented as prophecy. She thrives on the gap between appearance and reality, exploiting human credulity to build her empire one whispered omen at a time.
+
+Cantrips:
+- A coin flips to land on whichever side you declare
+- Your shadow moves independently for an instant, startling observers
+- You produce a small flame from your fingertips that does not burn
+- An object falls or breaks at precisely the moment needed
+- Your voice seems to emanate from everywhere in the room at once
+- A lock clicks open as if by its own accord
+
+1) Brewing Trouble (Crafting +INT)
+When you concoct a poison, drug, or elixir to manipulate others, roll+INT.
+ WIN: It works exactly as intended with no trace left behind.
+ HIT: Choose one: it takes longer to work, has unintended side effects, or leaves trace evidence.
+ MISS: It backfires on you - Harm 1 and the target becomes suspicious of your methods.
+
+2) The Third Eye (Magic +WIS)
+When you read someone's fortune or fate to uncover their secrets, roll+WIS.
+ WIN: You learn a critical weakness or desire they hide from everyone else.
+ HIT: You learn something true but they sense your intrusion and grow wary.
+ MISS: You see only lies - the target deliberately misleads you and gains leverage over you.
+
+3) Hex and Honey (Social +CHA)
+When you offer a gift with hidden consequences, roll+CHA.
+ WIN: They accept eagerly; the hidden consequence takes effect as planned.
+ HIT: They are wary but take it anyway; the consequence is delayed or weakened.
+ MISS: They recognise the trick and turn on you publicly before anyone else.
+
+4) Coven's Call (Permission)
+You maintain a network of informants, acolytes, and stray animals that watch and report. Once per scene, declare what your coven has seen or heard within the district - the GM must provide one true piece of information or one useful lead. If pressed for details beyond this, your sources risk exposure.
+
+5) Keep Up the Act (Risk +DEX)
+When your mystical illusion is tested or you are caught performing a trick, roll+DEX.
+ WIN: You maintain perfect composure; observers are convinced of genuine power.
+ HIT: You pull it off but at a cost - Harm 1 to yourself, gear destroyed, or a telltale detail noticed by one sharp observer.
+ MISS: The illusion shatters momentarily; one observer becomes certain you are a fraud and will expose you.
+
+6) Witch's Bargain (Thematic)
+When you offer a deal with hidden strings attached, state what you want and what they think they are getting. They must accept or refuse based on the apparent terms only. If they accept, you gain what you wanted plus one Clue about their true intentions. If they refuse, you learn why - a genuine fear or obligation that matters to them.
+

@@ -1,0 +1,50 @@
+[III] Elf Lich | Heart: 3
+Caster: Level III: Eldritch (Necromancy, Curse)
+Signature: Looks(Striking) Background(Outsider) Drive(Survival) Weapon(Exotic) Armour(None) Kit(Esoteric)
+
+An ancient undead fey who chose immortality over life and now maintains a court of preserved curiosities while slowly consuming everything around them. They speak in riddles about time, treat death as an aesthetic choice, and view mortals as ephemeral treasures to be collected or consumed. Their beauty is artifice; their wisdom is loneliness stretched across centuries into something vast and hungry.
+
+Cantrips:
+- Cause a flower to bloom or wither instantly
+- Speak briefly with a corpse or skeleton
+- Create a brief illusion of yourself elsewhere
+- Make objects seem heavier or lighter at will
+- Summon a small swarm of insects or moths
+- Temporarily halt decay in something small
+
+1) Garden of the Unchanging (Magic +INT)
+When you cast a spell drawing on your undead fey essence, roll+INT. Your magic works through preservation and decay simultaneously.
+ WIN: Spell succeeds; choose one: it affects an additional target, or you gain a Clue about the natural order's weakness here.
+ HIT: Spell works but something nearby begins to wither - describe what decays as your magic takes hold.
+ MISS: Your magic accelerates decay instead of controlling it; take Harm 1 and the spell backfires on someone or something you care about.
+
+2) The Hollow Crown (Social +CHA)
+When you command mortals or lesser beings in your court, roll+CHA. They see not your rotting corpse but the idealized ruler they need.
+ WIN: They obey eagerly; one gains lasting loyalty and will defend your authority against any challenge.
+ HIT: They comply but their eyes show fear beneath the obedience; the GM reveals what they truly think of you privately.
+ MISS: The glamour fails for someone important; they see your true form and their reaction inspires others to doubt your rule.
+
+3) Feast on Ephemera (Risk +CON)
+When you consume the life force, memories, or essence of another to sustain yourself, roll+CON.
+ WIN: You are fully restored; take no Harm this scene and absorb one useful skill or memory from what you consumed.
+ HIT: Sustained but changed - describe one trait, habit, or memory from your meal that now clings to you uncomfortably.
+ MISS: The hunger takes over; you consume too much, killing your victim instantly and leaving yourself more empty than before. Something notices this waste of life.
+
+4) Mists of the Forgotten Glade (Stealth +WIS)
+When you veil yourself in fey mists to move unseen or escape notice, roll+WIS.
+ WIN: Perfectly concealed; no one perceives your presence until you choose to reveal yourself.
+ HIT: Hidden but the mists whisper your secrets aloud nearby; someone close by hears fragments of your private thoughts.
+ MISS: The mists betray you, revealing not just your location but your deepest fear to all who witness it.
+
+5) Song That Binds (Performance +CHA)
+When you sing or speak in the ancient tongue to enchant, compel, or bind others, roll+CHA.
+ WIN: Your words take hold; those affected must obey your command until you release them or they complete it.
+ HIT: They are enchanted but something old stirs in response to the song; describe what ancient thing now pays attention.
+ MISS: The song calls forth a vengeful spirit from your past - one you thought you had consumed long ago. It remembers.
+
+6) The Mirror's Verdict (Thematic +INT)
+When you confront the truth about yourself, your situation, or your path forward through introspection or divination, roll+INT.
+ WIN: Clear vision; gain 2 Clues about what is truly at stake and what must be done.
+ HIT: Truth revealed but painful; describe one harsh reality you now cannot unsee about yourself or your quest.
+ MISS: The mirror shows not truth but your deepest delusion as fact; you become convinced of something false that will guide your actions disastrously.
+

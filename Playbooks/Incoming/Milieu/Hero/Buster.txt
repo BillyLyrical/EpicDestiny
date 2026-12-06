@@ -1,0 +1,41 @@
+[I] Buster | Heart: 2
+Signature: Looks(Unassuming) Background(Trade) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The deadpan daredevil who turns every crisis into a performance. Busters maintain an expressionless stone face while the world collapses around them in slapstick chaos, improvising solutions from junk and debris, performing dangerous stunts for crowds that may or may not be watching, and pining after romantic interests hopelessly out of their league. Their grand heroic ambitions constantly collide with physical comedy and self-inflicted complications, yet they never break character - even when taking Harm 3 to the jaw while trying to impress a shopgirl.
+
+1) Stone Face (Thematic +WIS)
+When injured, embarrassed, or under intense scrutiny but you must keep your cool, roll+WIS.
+ WIN: You maintain perfect composure; gain a Clue from observing others' reactions to your stoicism.
+ HIT: You mostly hold it together but one detail slips - a twitch, stammer, or tear; someone notices and probes.
+ MISS: Your expression breaks completely; you reveal too much emotion or take Harm 1 from the stress of holding back.
+
+2) Stunt Master (Risk +DEX)
+When performing a daring physical stunt for an audience or under pressure, roll+DEX.
+ WIN: You pull it off flawlessly and everyone is impressed; gain a Clue about their true reactions.
+ HIT: You succeed but suffer Harm 1 or create a new complication that must be dealt with immediately.
+ MISS: You fail spectacularly, take Harm 2, and become the target of mockery or suspicion from onlookers.
+
+3) Slapstick Comedy (Performance +CHA)
+When using physical humor to defuse tension or distract someone hostile, roll+CHA.
+ WIN: Everyone laughs; hostility dissipates and you gain a Clue about their underlying feelings.
+ HIT: Some laugh but others are annoyed; one person turns on you or becomes suspicious of your motives.
+ MISS: You provoke anger or violence; take Harm 1 from the immediate backlash of your joke.
+
+4) Quick Thinking (Thematic +INT)
+When improvising a solution using whatever junk and debris is at hand, roll+INT.
+ WIN: Your improvised fix works perfectly and reveals a Clue about the situation's true nature.
+ HIT: It works but is unreliable or draws unwanted attention from someone who should not see it.
+ MISS: You create a new, worse problem that must be dealt with before your original issue.
+
+5) Chase Scene (Risk +CON)
+When pursuing someone or being pursued through obstacles and crowds, roll+CON.
+ WIN: You gain or lose ground as you wish; reach your destination safely without incident.
+ HIT: You maintain distance but encounter a significant obstacle or take Harm 1 from the exertion.
+ MISS: You fall behind, crash into something, or run into unexpected trouble; take Harm 2.
+
+6) Love Interest (Social +CHA)
+When interacting with your crush who is out of your league, roll+CHA.
+ WIN: You charm them and gain a genuine moment of connection or practical advantage from their favour.
+ HIT: You amuse them but embarrass yourself; they pity you slightly and tell a friend about the encounter.
+ MISS: You offend them or ruin your chances for now; they mention it to someone influential who takes notice.
+

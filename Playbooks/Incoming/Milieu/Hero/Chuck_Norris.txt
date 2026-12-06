@@ -1,0 +1,38 @@
+[II] Milieu | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Survival) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Combat)
+
+The lone, stoic warrior who talks tough and kicks harder. You trust no one but yourself, endure what would break others, and deliver devastating justice wrapped in dry wit. Your mythic self-image as the unkillable hero both saves you and puts you in over your head - because eventually even you run out of turns to keep moving.
+
+1) Roundhouse Kick (COMBAT +STR)
+When you unleash your signature spinning kick at an enemy, roll+STR.
+ WIN: You knock them out cold with devastating flair. They are done.
+ HIT: You knock them down, but the spin leaves you off-balance or you clip something nearby. Harm 1 to yourself or destroy one piece of gear in reach.
+ MISS: Your foot whistles past empty air. The enemy seizes your exposed flank for a free attack at +2.
+
+2) Lone Wolf (RISK +DEX)
+When you tackle a task entirely on your own, without backup or support, roll+DEX.
+ WIN: You handle it with effortless skill and slip away unnoticed. Gain 1 Clue about the situation.
+ HIT: You get it done, but someone takes notice of your solo work. A rival, authority figure, or curious bystander now knows what you are up to.
+ MISS: Without help, you overreach. You fail and find yourself isolated where you cannot easily retreat - surrounded by trouble you brought on yourself.
+
+3) Tough as Nails (RECOVERY)
+When you have taken Harm 2+ or are down to your last Heart, you can still press on as if barely scratched for one turn. After that turn, all accumulated Harm catches up at once. You do not roll; you simply grit your teeth and keep moving until you cannot.
+
+4) One-Liner (SOCIAL +CHA)
+When you taunt, intimidate, or crack a joke at someone under pressure, roll+CHA.
+ WIN: Your words land perfectly. They falter, laugh nervously, or back down - pick one concrete reaction from the GM.
+ HIT: You get their attention and rattle them slightly, but they are now focused on you rather than whatever else occupied them.
+ MISS: Your timing is off or your delivery falls flat. They smirk at you with renewed confidence while everyone nearby hears your misspoken quip.
+
+5) Sixth Sense (EXPLORATION +WIS)
+When you trust your gut about danger or opportunity ahead, roll+WIS.
+ WIN: You get a clear, accurate picture of what is coming and can prepare accordingly. Gain 1 Clue.
+ HIT: You sense something is there but it is vague - a shadow, a feeling, an incomplete impression that might be right or wrong.
+ MISS: Your instincts betray you with a false signal. You are certain about something that is not true while the real threat passes unnoticed.
+
+6) Action Hero (NARRATIVE +INT)
+When you attempt something impossible or wildly improbable, roll+INT.
+ WIN: Against all odds, you pull it off and everyone watching is stunned into silence.
+ HIT: You manage it, but at a steep cost - break one piece of equipment, take Harm 1, or create a new problem that will bite you later (GM's choice).
+ MISS: The impossible remains impossible. You fail spectacularly in front of witnesses who now doubt your abilities forever.
+

@@ -1,0 +1,41 @@
+[I] Chief Wiggum | Heart: 2
+Signature: Looks(Imposing) Background(Military) Drive(Protection) Weapon(Improvised) Mobility(Vehicle) Kit(Influence)
+
+Chief Clancy Wiggum commands the Springfield Police Department with a blend of blustering authority, gluttonous distraction, and genuine if awkward affection for his son Ralph. He solves crimes through lucky intuition rather than skill, accepts bribes without malice, and delegates to Officers Lou and Eddie with predictable results. His position is real even when his competence is not; he survives on charm, corruption, and the simple fact that nobody better wants the job.
+
+1) "Er, Um, That's Police Work!" (Social +CHA)
+When you assert your authority as Chief to command a situation, roll+CHA.
+ WIN: They obey immediately and without question.
+ HIT: They comply but exchange knowing looks; one person begins making notes for later.
+ MISS: Someone openly challenges your authority or calls for backup from above.
+
+2) Donut-Fueled Deduction (Exploration +INT)
+When you pursue a lead while indulging in pastries, roll+INT.
+ WIN: You stumble onto the crucial clue and gain 1 Clue.
+ HIT: You find something useful but it is smeared with jelly; take Harm 1 or lose the evidence to a minor mishap.
+ MISS: You miss the obvious entirely and the trail goes cold; someone else spots what you overlooked.
+
+3) "Release the Incompetence!" (Risk +WIS)
+When you dispatch Officers Lou and Eddie to handle a problem, roll+WIS.
+ WIN: They resolve it competently and report back with useful information.
+ HIT: They help but create a new minor complication - an alarm goes off, a witness is frightened, or paperwork is lost.
+ MISS: They misinterpret your orders completely; the situation worsens and you must personally intervene.
+
+4) Above the Law (Sort Of) (Social)
+When you cut corners, accept a bribe, or bend procedure for personal gain, choose one:
+- Take what you want now but someone discreetly records it for later leverage.
+- Get immediate results and owe a favour to whoever benefited.
+- Avoid scrutiny today by promising to overlook something bigger tomorrow.
+
+5) Oblivious Optimism (Thematic +CON)
+When you maintain cheerful ignorance during a crisis, roll+CON.
+ WIN: Your good-natured bumbling defuses tension; everyone relaxes and cooperation improves.
+ HIT: You avoid panic but miss a critical detail that will matter later.
+ MISS: Your obliviousness makes things worse; take Harm 1 from the overlooked danger.
+
+6) Family Man (Sort Of) (Narrative +WIS)
+When you try to protect or help Ralph Wiggum, roll+WIS.
+ WIN: Your genuine care shines through; you make a real difference and gain his trust.
+ HIT: Your efforts are well-meaning but awkward; Ralph is embarrassed but safe.
+ MISS: You backfire spectacularly; Ralph is hurt or humiliated and you must clean up the mess personally.
+

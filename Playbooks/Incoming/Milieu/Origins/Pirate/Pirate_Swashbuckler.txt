@@ -1,0 +1,29 @@
+[II] Pirate Swashbuckler | Heart: 2
+Signature: Looks(Striking) Background(Underworld) Drive(Ambition) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Combat)
+
+The swashbuckler treats every encounter as a stage, every opponent as a mark for their wit and blade. They crave not merely victory but applause - the gasp of onlookers, the telling tale that outlives them. Their bravado masks a genuine terror of obscurity; better to die dramatically than fade into forgettable mediocrity. They flirt with danger and with everyone else present, turning necessity into performance until sometimes even they believe their own act.
+
+1) Grand Entrance (Social +CHA)
+When you make a dramatic entrance to command attention, roll+CHA.
+ WIN: Everyone focuses on you; pick one: silence the room, draw weapons toward your enemies, or make someone blush and stammer.
+ HIT: You command attention but also draw the eye of someone who resents it - they remember this slight and will act on it later.
+ MISS: Your grand gesture falls flat or backfires; someone mocks you openly and others join in, leaving you exposed.
+
+2) Theatrical Duel (Combat +DEX)
+When you fight while bantering, treating combat as performance for an audience, roll+DEX.
+ WIN: You land a decisive blow while delivering a perfect quip; your opponent is humiliated and defeated before the crowd.
+ HIT: You wound them but they get in a good retort or counter-strike that deals Harm 1 to you.
+ MISS: Your flourish leaves you open; they exploit it for Harm 2 and the audience laughs at your expense.
+
+3) Wing It With Style (Risk +INT)
+When caught without proper tools or preparation, trade one thing you have for an improvised solution. Name what you sacrifice - a possession, your dignity, or a future opportunity - and gain a creative workaround that impresses onlookers. If the situation is dire, you may sacrifice something more permanent; the GM tells you what it costs after you succeed.
+
+4) Know Your Audience (Social +WIS)
+You always sense what will impress, offend, or move those around you - their tastes, prejudices, and hidden desires. Before acting socially, you may ask the GM one question about the audience's mindset to tailor your performance accordingly.
+
+5) Pose for the Moment (Narrative)
+When you have just performed a daring feat that drew genuine admiration, you may claim this moment as your legend. Describe how it will be remembered and gain a Clue about someone present who will carry this story forward - or twist it later to their advantage.
+
+6) The Curtain Falls (Thematic)
+When your performance fails spectacularly or is exposed as fraud, choose one: bow gracefully and accept the mockery, learning something true about yourself (gain a Clue); blame someone else present, making them your enemy but saving face; or double down with an even bolder claim - if it holds you are a genius, if not you take Harm 1 from stress or exposure.
+

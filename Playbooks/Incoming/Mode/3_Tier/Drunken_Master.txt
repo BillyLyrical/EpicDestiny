@@ -1,0 +1,41 @@
+[II] Drunken Master | Heart: 3
+Signature: Looks(Eccentric) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Combat)
+
+The Drunken Master fights through apparent chaos, turning clumsiness into technique and failure into feint. They wield whatever lies to hand - bottles, chairs, brooms - as extensions of their body, and read the environment's hidden opportunities where others see only obstacles. Their style confuses enemies who expect rigid form; instead they find a man who stumbles forward with purpose, drinking deeply from life's cup even as it spills over his fingers. The gap between how they appear and what they accomplish is their greatest weapon.
+
+1) Bottle and Chair Symphony (COMBAT +DEX)
+When you grab whatever lies nearby to fight with, roll+DEX.
+ WIN: You deal Harm 2 and your improvised weapon holds firm; describe how it strikes true.
+ HIT: You deal Harm 1 but the object breaks or flies from your grip; the GM names what replaces it in your hand.
+ MISS: Your swing misses entirely and you knock over something valuable nearby; take Harm 1 from the recoil of your own effort.
+
+2) The Floor is Lava (RISK +WIS)
+When you turn the environment into your ally through slips, spills, or unstable footing, roll+WIS.
+ WIN: All enemies in the area stumble and lose their footing; each takes Harm 1 and must spend their next action recovering balance.
+ HIT: Enemies take Harm 1 but you also slip; choose whether to fall prone yourself or knock over an ally who must stabilise you.
+ MISS: You lose your own footing spectacularly, taking Harm 2 and landing in a position that exposes you to attack from two directions.
+
+3) I Meant to Do That (THEMATIC +CHA)
+When you perform a martial technique disguised as an accident or clumsy moment, roll+CHA.
+ WIN: Your "accident" strikes true for Harm 2 and onlookers are convinced it was genuine clumsiness; no one suspects your skill.
+ HIT: You deal Harm 1 but draw unwanted attention; the GM names who now watches you with suspicion or interest.
+ MISS: The technique fails visibly; you look foolish, take Harm 1 from your own misstep, and an enemy laughs at you openly.
+
+4) Liquid Courage (RECOVERY +CON)
+When you down a drink to dull pain, boost courage, or confuse enemies with erratic behaviour, roll+CON.
+ WIN: You ignore all current Harm for the rest of the scene and move with renewed vigour; describe your swagger.
+ HIT: You ignore Harm 1-2 but your vision blurs slightly; the GM names one thing you now misperceive or overlook.
+ MISS: You drink too much, blacking out briefly; when you come to, the situation has worsened in a way the GM describes.
+
+5) Advancing Downward (COMBAT +DEX)
+When you intentionally fall, stumble, or roll to avoid danger and reposition, roll+DEX.
+ WIN: You evade harm entirely and land in a position of advantage; choose one enemy within reach and deal them Harm 1 as you rise.
+ HIT: You escape the immediate threat but end up somewhere inconvenient; the GM describes where you have landed and what is now near you.
+ MISS: Your fall goes wrong; you crash into something or someone, taking Harm 2 and creating a new hazard for everyone nearby.
+
+6) The Last Sip (NARRATIVE +INT)
+When you consume a legendary brew or reach transcendent clarity amid chaos, roll+INT.
+ WIN: For one perfect moment your movements become flawless; describe how you accomplish something extraordinary that changes the scene's outcome permanently.
+ HIT: You achieve your goal but age visibly in the process; lose 1 CON until you rest for a full day and night.
+ MISS: The brew overwhelms you; you collapse into a drunken stupor, vulnerable to any attack, while muttering profound nonsense that no one understands.
+

@@ -1,0 +1,42 @@
+[I] Milieu | Heart: 2
+Signature: Looks(Eccentric) Background(Academic) Drive(Justice) Weapon(None) Armour(None) Mobility(Foot) Kit(Scholarly)
+
+The lonely genius of Springfield, Lisa Simpson sees through every pretence and injustice but struggles to make anyone listen. Her brilliance isolates her from peers who prefer simpler pleasures, while her moral certainty clashes with the comfortable compromises of adults around her. She channels frustration into saxophone solos and cause-driven crusades, always seeking connection despite pushing people away with righteous conviction.
+
+1) Prodigy's Insight (Exploration +INT)
+When you analyse a problem, puzzle or mystery with your intellect, roll+INT.
+ WIN: You quickly find a clever solution or uncover a hidden truth others missed.
+ HIT: You get a useful clue, but it raises new questions or draws unwanted attention from someone who prefers ignorance.
+ MISS: Your overthinking leads you astray; you confidently state something wrong that others notice and exploit.
+
+2) Moral Compass (Social +WIS)
+When you stand up for what's right against friends or family, roll+WIS.
+ WIN: Your conviction inspires others and changes at least one mind permanently.
+ HIT: You make your point, but someone resents your stance and holds it against you later.
+ MISS: Your righteousness isolates you; they accuse you of being preachy and turn on each other instead.
+
+3) Lonely Genius (Social +CHA)
+When you try to connect with others despite feeling out of place, roll+CHA. On a 10+, choose two. On a 7-9, choose one.
+ - You find common ground and make a genuine friend or ally.
+ - They accept your company without requiring you to hide part of yourself.
+ - You learn something valuable about their inner life that surprises you.
+On a 6-, your efforts backfire; they mock your attempt and you feel more isolated than ever.
+
+4) Saxophone Blues (Performance +CHA)
+When you play your saxophone to express emotion or sway a crowd, roll+CHA.
+ WIN: Your music moves hearts and minds; everyone present gains Clue 1 about what truly matters in this situation.
+ HIT: You touch some listeners, but others are unmoved - or you attract the wrong kind of attention from someone nearby.
+ MISS: Your performance is interrupted or misinterpreted; take Harm 1 from embarrassment as chaos erupts around you.
+
+5) Cause Crusader (Narrative)
+When you champion a cause such as environmentalism, animal rights or feminism, choose one trade-off.
+ - Rally genuine support and make real progress, but spark lasting controversy that follows you.
+ - Gain widespread attention for your message, but sacrifice personal relationships in the process.
+ - Achieve immediate tangible results, but accept that the victory is temporary and superficial.
+
+6) Child's Vulnerability (Thematic +WIS)
+When your youth or naivety gets you into trouble and you seek help or try to solve it yourself, roll+WIS.
+ WIN: You navigate the situation with surprising maturity or find an adult who genuinely helps without condescension.
+ HIT: You muddle through, but not without a scare; take Harm 1 as you learn a hard lesson about the world.
+ MISS: Things spiral out of control; you must rely on your family - even Bart or Homer - to bail you out, and they make sure you remember it.
+

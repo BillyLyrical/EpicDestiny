@@ -1,0 +1,44 @@
+[II] Moon Elf | Heart: 2
+Caster: Level II: Primal (Flora, Fauna)
+Signature: Looks(Striking, Exotic) Background(Elite, Outsider) Drive(Ambition, Curiosity) Weapon(Light, Exotic) Armour(None, Light) Mobility(Foot, Augmented) Kit(Technical, Influence, Esoteric)
+
+Moon Elves are elegant, sophisticated beings from distant worlds whose technology is organic, crystalline, and in harmony with nature. They move with lunar grace, speak with diplomatic charm, and view themselves as the pinnacle of civilisation - a belief that often proves both their greatest asset and most tragic flaw. Their beauty masks formidable capability, and their pride frequently leads them to underestimate crude but effective opponents.
+
+Cantrips:
+- Shape a small crystal into any simple tool or ornament
+- Cause flowers to bloom instantly in barren soil
+- Make your voice echo with harmonic resonance for a moment
+- Create a brief shimmer of moonlight to illuminate darkness
+- Weave spider-silk threads into a temporary rope or net
+- Calm the heart of one frightened animal or person
+
+1) Crystalline Harmony (CRAFTING +INT)
+When you use your organic or crystalline technology to solve a problem or create something, roll+INT.
+ WIN: Your tech works flawlessly, functional and breathtaking. You gain a Clue about its deeper potential.
+ HIT: It works but requires rare materials or has an unintended side effect - choose one.
+ MISS: The tech malfunctions, becoming unstable or dangerous to you (Harm 1).
+
+2) Lunar Grace (COMBAT +DEX)
+When you move with otherworldly elegance to avoid danger or perform a delicate task under pressure, roll+DEX.
+ WIN: Your movements are flawless; you achieve your goal and leave the opposition off-balance.
+ HIT: You succeed but it requires a risky compromise that leaves you exposed for one turn.
+ MISS: Your grace fails; you're left off-balance and take Harm 1 from the situation.
+
+3) Diplomatic Charm (SOCIAL)
+You can always approach any social situation with sophistication and charm. When you do, you may ask the GM one question about the room's dynamics or a person's true intentions before acting. The GM must answer truthfully but cryptically if they wish.
+
+4) Nature's Ally (MAGIC +WIS)
+When you call on the natural world to aid you in a moment of need, roll+WIS.
+ WIN: Nature responds perfectly; choose one: gain a powerful ally among local creatures, receive valuable information from plants or weather, or have terrain shift slightly in your favour.
+ HIT: Nature helps but requires a sacrifice - offer something precious or accept a warning that comes too late to prevent minor trouble.
+ MISS: Nature turns against you; the environment becomes hostile and you take Harm 1.
+
+5) Sophisticated Superiority (PERFORMANCE +CHA)
+When you use your elegance and refinement to intimidate or impress someone important, roll+CHA.
+ WIN: Your presence overwhelms them; they're completely awed or intimidated and yield to your wishes.
+ HIT: They're impressed but it creates tension with others present who feel slighted.
+ MISS: Your superiority backfires; they see through your facade and turn hostile or dismissive.
+
+6) Lunar Insight (NARRATIVE)
+When you meditate under moonlight before a major decision, you may spend time communing with lunar energies. Choose one: gain clear insight into the best course of action (ask GM three questions), receive a cryptic warning about future danger, or feel renewed and recover from Harm 1.
+

@@ -1,0 +1,38 @@
+[II] Astronaut | Heart: 3
+Signature: Looks(Eccentric) Background(Military) Drive(Duty) Weapon(Improvised) Armour(Superior) Mobility(Augmented) Kit(Technical)
+
+Trained to survive the void and its absurdities, you operate by procedure until reality forces improvisation. Your pressurised suit is both lifeline and cage; your gadgets solve problems while creating new ones. You speak in clipped radio protocol even when alone, trust instruments over instinct, and maintain professional composure as everything around you drifts apart. The cosmos is indifferent to your training manual, but you keep trying anyway - because someone has to file the incident report.
+
+1) Houston, We Have a Problem (Exploration +INT)
+When you assess a dangerous situation through your visor HUD, roll+INT.
+ WIN: You identify the exact threat and one clever solution exploiting its weakness.
+ HIT: You spot the danger but pick one: analysis takes too long, info is half irrelevant trivia, or your helmet radio broadcasts it to enemies.
+ MISS: False alarm - sensors glitch. The "threat" was space dust... or something worse. Take Harm 1 from panic-induced suit malfunction.
+
+2) Infinite Wisdom of Mission Control (Narrative)
+Once per session, patch a call through to Mission Control and ask one question. They answer truthfully but in vague jargon requiring interpretation. You gain a Clue about the situation, but must choose whether to trust their reading or your own judgement - they are never wrong, but rarely clear.
+
+3) Multi-Tool Mastery (Crafting +DEX)
+When you improvise a solution with your suit's Swiss-army gadget arm, roll+DEX.
+ WIN: It works flawlessly - welding torch, laser scalpel, grappling hook, whatever the fiction demands.
+ HIT: It works but pick one: drains your suit battery, it is too effective (cuts through everything including what you wanted to keep), or malfunctions hilariously post-use.
+ MISS: The gadget arm jams or does something entirely wrong. Take Harm 1 from the backfire and lose a Clue about how to fix it.
+
+4) Zero-G Toss (Combat +STR)
+In low/zero gravity, when you throw or catch objects/people with precision, roll+STR.
+ WIN: The payload lands exactly where intended - ally saved, supply delivered, grenade detonated at the right spot.
+ HIT: It reaches the target but pick one: you drift awkwardly into view of enemies, the object spins uncontrollably (next person to grab it takes Harm 1), or you lose your grip on something else important.
+ MISS: You miss entirely and the payload floats off somewhere inconvenient - possibly toward an ally. They take Harm 1 unless they dodge.
+
+5) Retro Rocket Boots (Risk +WIS)
+When you use jetpack thrusters to evade danger or reach somewhere fast, roll+WIS.
+ WIN: You soar gracefully, dodging hazards and landing with a heroic pose that impresses witnesses.
+ HIT: You make it but pick one: crash into something harmless (take Harm 1), fuel sputters (one use lost this scene), or leave an obvious smoke trail marking your path.
+ MISS: Thrusters fire wrong direction. You spin out of control, take Harm 2, and land wedged somewhere cramped where you cannot easily get out.
+
+6) One Small Step (Exploration +CON)
+In low gravity, when you leap absurd distances or move silently across alien terrain, roll+CON.
+ WIN: You stick the landing like a pro - no noise, no wobble, perfectly positioned for whatever comes next.
+ HIT: You overshoot/undershoot by several metres, or your mag-boots screech loudly on metal (everyone nearby hears you). Pick one.
+ MISS: Your legs buckle under unfamiliar gravity. Take Harm 1 and land in an exposed position where enemies can clearly see and target you.
+

@@ -1,0 +1,35 @@
+[II] Mobster | Heart: 3
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+You maintain power through a web of favours owed and debts collected, projecting invulnerability while knowing one betrayal could end everything. Every deal creates an enemy; every favour binds someone to you or gives them leverage over you. You persist through small pleasures between schemes because the alternative is admitting you're just another nobody waiting to be disposed of.
+
+1) Make Them An Offer They Can't Refuse (Social +CHA)
+When you leverage your influence, reputation, or resources to persuade someone to do something for you, roll+CHA.
+ WIN: They agree to your terms and do as you ask.
+ HIT: They agree but demand a favour in return or impose their own condition.
+ MISS: They refuse outright and you've made an enemy who will act against you soon.
+
+2) I Know A Guy (Narrative)
+Once per session, when you need a service, information, or connection beyond your reach, call on your network. The GM tells you who can help and what they want in exchange - it's always something meaningful. You must honour the debt eventually.
+
+3) You'll Never See Him Again (Risk +DEX)
+When you dispose of a body, witness, or problem that needs to vanish, roll+DEX.
+ WIN: It's done cleanly and quietly; no one ever finds out.
+ HIT: It's done but there's risk - choose one: someone saw something, evidence remains, or it attracts unwanted attention.
+ MISS: You fail to dispose of them or someone discovers what you did before you finish.
+
+4) It's Not Personal, It's Business (Social +INT)
+When you order your crew or associates to carry out a risky or violent job, roll+INT.
+ WIN: They execute it well without casualties or mistakes.
+ HIT: They do the job but there's a complication - choose one: someone gets hurt, they demand more pay, or it draws attention from rivals.
+ MISS: They mess up badly or turn on you during the job.
+
+5) Keep Your Friends Close And Your Enemies Closer (Stealth)
+When you pretend loyalty to someone who is actually your enemy, choose one benefit: gain a Clue about their plans, or they lower their guard against your next move against them. If discovered, they will strike back with full force and no mercy.
+
+6) Leave The Gun, Take The Cannoli (Thematic +CON)
+When you indulge in a vice or pleasure as reward for your efforts, roll+CON.
+ WIN: You enjoy yourself fully and hear useful gossip or information while indulging (gain 1 Clue).
+ HIT: You enjoy it but at a cost - choose one: it costs more than expected, attracts the wrong attention, or you overdo it slightly (Harm 1).
+ MISS: You overindulge badly - take Harm 2 and something valuable is lost or compromised.
+

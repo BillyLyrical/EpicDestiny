@@ -1,0 +1,41 @@
+[I] The Fallen Blade | Heart: 2
+Signature: Looks(Ragged) Background(Military) Drive(Survival) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Survival)
+
+Once you cut for honour; now you cut for coin. The road remembers your name though you've buried it deep. Every village robbed is another step from the warrior you were, yet when the moon hangs low your sword still sings of bushido. The shame burns worse than any wound - you are a fallen samurai surviving as a bandit, haunted by honour's ghost.
+
+1) Bandit's Dignity (Social +CHA)
+When you rob someone while maintaining warrior's pride, roll+CHA.
+ WIN: Take what you need; they leave with respect for your bearing.
+ HIT: Choose: take less but keep honour, or take more and see their contempt.
+ MISS: They spit in your face and name you nukenin - runaway coward.
+
+2) Ghost of Bushido (Combat +WIS)
+When you face a true samurai and choose to fight with honour, roll+WIS.
+ WIN: Your blade sings bushido; deal Harm 2 and gain their grudging respect.
+ HIT: Deal Harm 1 but they recognise your fall; witnesses remember the fallen warrior.
+ MISS: They cut you down cleanly; take Harm 3 and face death as a warrior should.
+
+3) Dirty Work (Combat +DEX)
+When you fight without honour, using tricks and underhanded tactics, roll+DEX.
+ WIN: Deal Harm 2 with contemptible efficiency; your enemy never saw it coming.
+ HIT: Deal Harm 1 but confirm your disgrace - witnesses see the bandit, not the warrior.
+ MISS: Your trick backfires; take Harm 1 and your enemy gains the upper hand.
+
+4) Roadside Justice (Risk +STR)
+When you punish those worse than you, roll+STR.
+ WIN: You defeat them decisively; deal Harm 2 and they confess their crimes before dying.
+ HIT: Deal Harm 1 but kill needlessly; their family now seeks revenge against you.
+ MISS: Your victim's powerful friends ambush you; take Harm 1 and flee or fight.
+
+5) Stolen Honor (Social +INT)
+When you impersonate a samurai to gain entry or respect, roll+INT.
+ WIN: They accept your stolen mon; you move among them undetected.
+ HIT: You pass but must maintain the ruse perfectly; one slip means death by duel.
+ MISS: Challenged to a duel you cannot refuse; take Harm 2 from their first strike.
+
+6) Ronin's Reckoning (Narrative)
+When you stand at your absolute lowest point, choose one path and commit fully.
+ - Reclaim honour in one glorious, suicidal act; deal Harm 3 to your greatest enemy but take Harm 5 yourself.
+ - Embrace the bandit life entirely; command a gang of followers who will die for you, but abandon your true name forever.
+ Choose who will tell your tale: a peasant child spared, a rival who hated you, or the sword you abandoned.
+

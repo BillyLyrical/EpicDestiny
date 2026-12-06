@@ -1,0 +1,38 @@
+[I] Big Dumb Hero | Heart: 4
+Signature: Looks(Imposing) Background(Rural) Drive(Protection) Weapon(Heavy) Armour(Light) Mobility(Foot) Kit(Survival)
+
+You are the big dumb hero: strong, simple-minded, and lucky beyond reason. You act on instinct rather than strategy, charging in where clever folk hesitate. Your mind is too straightforward for magic or schemes to grasp, and your heart is as large as your fists. You protect those weaker than you, often at great personal cost, and somehow always survive against all odds - not through wisdom, but through dumb luck and sheer stubbornness.
+
+1) Act First, Think Later (Risk +STR)
+When you charge in without a plan or act on instinct rather than strategy, roll+STR.
+ WIN: You succeed at what you were trying to do and catch everyone off guard.
+ HIT: You succeed, but choose one: you cause collateral damage, you injure yourself for Harm 1, or you create a new problem for your allies.
+ MISS: Your impulsive action backfires spectacularly; the GM describes how things go wrong and you take Harm 2.
+
+2) Heroic Leap (Exploration +DEX)
+When you jump over or across something far or dangerous, roll+DEX.
+ WIN: You land exactly where you want to be, poised for action.
+ HIT: You make it across but choose one: you land hard and take Harm 1, you crash loudly drawing attention, or you land in a worse spot than before.
+ MISS: You fall short or overshoot; describe your tumble and take Harm 2.
+
+3) Mighty Blow (Combat +STR)
+When you hit something or someone with all your strength, roll+STR.
+ WIN: Deal Harm 3 to your target and choose two: stun or knock down your foe, break or smash something important nearby, impress or frighten onlookers, create an opening for someone else to act.
+ HIT: Deal Harm 2 to your target and choose one of those effects.
+ MISS: You swing wide; your target takes no harm but you overextend and take Harm 1.
+
+4) Dumb Luck (Thematic +CON)
+When you are in a hopeless situation and just hope for the best, roll+CON.
+ WIN: Something fortuitous happens that saves you or solves your problem entirely.
+ HIT: Something helps you but choose one: it is temporary, it costs you something valuable, or it creates a new complication.
+ MISS: Your luck runs out; something bad happens instead and you take Harm 1.
+
+5) Simple Mind (Magic)
+Once per scene, when magic or mind control tries to affect you, you shrug it off because your thoughts are too simple for it to grasp. No roll needed. The effect passes over you harmlessly.
+
+6) Big Heart (Social +CHA)
+When you help someone in need or stand up for someone weaker than you, roll+CHA.
+ WIN: They are grateful and will do something meaningful for you when you ask.
+ HIT: They are grateful but choose one: they still need more help, they have a problem that now involves you, or their enemy takes notice of you.
+ MISS: They are ungrateful or betray your trust; describe how they let you down.
+

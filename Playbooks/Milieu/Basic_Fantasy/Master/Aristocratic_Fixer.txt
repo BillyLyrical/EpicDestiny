@@ -1,0 +1,41 @@
+[III] Aristocratic Fixer | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(None) Armour(Light) Mobility(Foot) Kit(Influence)
+
+The Aristocratic Fixer navigates ballrooms like battlefields, turning whispers into weapons and favours into fortresses. Suave, observant, and perpetually calculating, they resolve crises not with steel but with secrets, debts, and perfectly timed interventions. Their power lies in knowing what everyone wants and who owes whom—and in sacrificing pawns without flinching. Yet for all their grand airs and velvet-gloved control, the Fixer is vulnerable to pride, petty slights, and the ironic twist of fate that turns their own schemes against them. They save kingdoms with a raised eyebrow, but often at the cost of something they cannot replace: trust, innocence, or someone they love.
+
+1) A Whisper in the Right Ear (Social +CHA)
+When you leverage your network to quietly resolve a social or bureaucratic obstacle, roll+CHA.
+ WIN: The problem vanishes without trace; name one person who now owes you a favour.
+ HIT: It is resolved, but choose: someone important remembers it happened, or you must publicly thank an unworthy ally.
+ MISS: Your whisper reaches the wrong ear; a rival gains leverage over you and announces their own agenda.
+
+2) Observe the Unspoken (Risk +INT)
+When you study a person or situation for hidden motives or vulnerabilities, roll+INT.
+ WIN: You discern one key secret or weakness; hold it as a Clue to exploit later.
+ HIT: You learn something useful but dangerous; the target senses your scrutiny and becomes wary.
+ MISS: You misread entirely; they expose one of your minor secrets to those around them and gain leverage over you.
+
+3) The Poisoned Gift (Social +WIS)
+When you offer aid, alliance, or a boon that carries hidden strings, roll+WIS.
+ WIN: They accept eagerly, unaware of the cost; you may activate the consequence at any dramatic moment.
+ HIT: They sense something is off but take it anyway; they will demand reciprocity before the debt can be called in.
+ MISS: They refuse or turn the gift against you; your reputation for generosity suffers and an enemy is made.
+
+4) The Graceful Exit (Risk +DEX)
+When you need to withdraw from a volatile situation without losing face, roll+DEX.
+ WIN: You depart with dignity intact, leaving behind a plausible excuse that protects your reputation.
+ HIT: You escape, but something valuable is left behind: a secret, an item, or a promise unkept.
+ MISS: Your poise cracks; you are forced to flee in haste or stay and face immediate Harm 1 from the fallout.
+
+5) The Last Toast (Narrative +CHA)
+When you raise a glass to seal a pact, toast an alliance, or commemorate a victory with full knowledge it may be your last chance, roll+CHA.
+ WIN: Your words resonate; all present are bound by the spirit of the moment and will act in concert against outside threats.
+ HIT: The moment is powerful but fragile; name one person who will break the pact first and why.
+ MISS: The toast rings hollow; distrust spreads, alliances fracture, and rival factions begin maneuvering openly against you.
+
+6) The Architect of Fate (Thematic +INT)
+When you orchestrate events so grand that factions shift, thrones tremble, or wars end—not by sword but by design—roll+INT.
+ WIN: Choose three: no blood is shed by your command; one great enemy is removed by disgrace or exile; you install an ally in supreme power; the common folk sing your name for generations.
+ HIT: Choose one of the above, but a faction rises in secret opposition blaming you, or the new ruler fears and resents you.
+ MISS: Your design succeeds but at terrible cost: someone you love is sacrificed, your legacy is tarnished forever, or civil war brews with you as its first target.
+

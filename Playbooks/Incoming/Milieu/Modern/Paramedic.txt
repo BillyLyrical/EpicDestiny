@@ -1,0 +1,35 @@
+[I] Paramedic | Heart: 2
+Signature: Looks(Unassuming) Background(Trade) Drive(Duty) Weapon(Improvised) Armour(Light) Mobility(Vehicle) Kit(Medical, Technical)
+
+You answer the call when things go wrong. Injuries, illness, panic - you show up with your kit and your calm, making split-second decisions about who lives and who suffers. You've seen people at their most broken and still function, still do the job. But the weight accumulates; every wound you treat reminds you how fragile everyone is, including yourself.
+
+1) Read The Wound (Exploration +WIS)
+When you examine an injury or illness, looking past surface symptoms to understand what's really wrong, roll+WIS.
+ WIN: You identify the true nature of the problem and gain a Clue about the best treatment approach.
+ HIT: You see the problem but need something specific - time, a particular tool, or someone else's help - to fix it properly.
+ MISS: You misjudge the severity; the condition worsens unexpectedly or you discover something worse than anticipated.
+
+2) Stabilize (Recovery +INT)
+When you treat an acute injury with your medical kit and training, roll+INT.
+ WIN: The patient is stable. Reduce their Harm by 1 and they can function normally again.
+ HIT: They're stable but at a cost - choose one: it takes significant time, uses up rare supplies, or attracts unwanted attention.
+ MISS: Your treatment fails or backfires; the patient suffers Harm 1 from your intervention in addition to their original injury.
+
+3) Under Fire (Risk +DEX)
+When you work while under direct pressure, threat, or chaotic conditions, roll+DEX.
+ WIN: You complete your task despite the circumstances and get everyone out safely.
+ HIT: You finish the job but pay a price - choose one: you take Harm 1, lose valuable equipment, or someone else gets hurt in the process.
+ MISS: The pressure overwhelms you; you fumble critically, causing Harm 1 to yourself or a patient, and scatter your medical supplies in the chaos.
+
+4) I've Seen Worse (Social)
+When comforting someone who is injured, terrified, or facing death, your professional calm reassures them without words. They gain the confidence to act, endure pain, or make a difficult choice they otherwise couldn't face alone. However, your detachment may seem cold; one person nearby might feel you don't truly care about their suffering.
+
+5) Adrenaline Shot (Thematic)
+When you need immediate capability beyond normal limits - for yourself or someone else - you can administer emergency stimulants or push through exhaustion. Choose: you or a nearby person can physically accomplish something extraordinary for a moment (lift a car door, sprint across rubble, overpower an attacker), OR you can perform a complex medical procedure flawlessly despite chaotic conditions. Later today, when the effects wear off, that person suffers Harm 1 from crash and fatigue unless they rest completely for an hour.
+
+6) Clinical Detachment (Social +CHA)
+When emotional overload threatens your ability to function - grief, fear, anger - you retreat into professional composure, roll+CHA.
+ WIN: You maintain perfect control; your steady presence helps everyone around you focus on what needs doing.
+ HIT: You function adequately but seem distant and cold; one person takes personal offense or feels shut out by your professionalism.
+ MISS: The detachment cracks entirely; you overreact emotionally, freeze up, or say something brutally honest that wounds someone's feelings.
+

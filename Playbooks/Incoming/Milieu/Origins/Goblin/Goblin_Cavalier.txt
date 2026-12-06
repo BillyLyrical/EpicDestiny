@@ -1,0 +1,49 @@
+[I] Goblin Cavalier | Heart: 2
+Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+A goblin who has decided that life is a stage and he must be its most dashing player. He swings from chandeliers, proposes toasts in the face of death, and challenges ogres to formal duels with rapiers made from bent spoons. His gallantry is genuine even when his grace is not; he risks everything for the gesture because the performance IS the substance. Where other goblins scuttle, he struts - and the world, amused or annoyed, must watch.
+
+Cantrips:
+- Make a coin vanish into your sleeve
+- Produce a single red rose from empty air
+- Cause candles to flare bright then gutter
+- Make your voice echo as if in a grand hall
+- Summon a brief shower of confetti
+- Make a glass clink without touching it
+
+1) Swaggering Lunge (COMBAT +DEX)
+When you leap dramatically into combat with a flourish, roll+DEX.
+ WIN: You land a devastating blow dealing Harm 2 and your entrance freezes one foe in awe.
+ HIT: You deal Harm 1 but your theatrics leave you off-balance; an enemy gets a free strike at you.
+ MISS: You crash spectacularly taking Harm 2 and become the laughingstock of everyone present, friend and foe alike.
+
+2) Chandelier Swing (RISK +STR)
+When you swing from a chandelier or precarious height to reach your target, roll+STR.
+ WIN: You land gracefully above your mark dealing Harm 1 and gain a clear path to escape or press the attack.
+ HIT: You make it but the fixture breaks; debris falls dealing Harm 1 to whoever stands beneath.
+ MISS: You fall painfully taking Harm 2 and land in a compromising position where anyone can see you.
+
+3) Honeyed Words (SOCIAL +CHA)
+When you attempt to charm or seduce someone with your silver tongue, roll+CHA.
+ WIN: They are captivated by your wit; they grant you one favour or reveal a secret of their choosing.
+ HIT: They are intrigued but suspicious; they demand a price or test before committing.
+ MISS: Your advances are rebuffed and you gain a powerful enemy who will remember this slight.
+
+4) Duelist's Gambit (THEMATIC +INT)
+When you challenge an opponent to a formal duel with stated terms, roll+INT.
+ WIN: You outmaneuver them; they must accept your terms or forfeit their honour publicly.
+ HIT: They accept but the duel attracts a crowd that will judge both of you harshly.
+ MISS: You are humiliated and lose face; you must forfeit your weapon or walk away empty-handed.
+
+5) Flamboyant Escape (PERFORMANCE +DEX)
+When you make a dramatic exit from a dangerous situation, roll+DEX.
+ WIN: You escape unscathed leaving your pursuers in awe of your daring.
+ HIT: You escape but leave behind something important or cause collateral damage that marks you.
+ MISS: Your escape fails spectacularly; you are caught in an even worse predicament than before.
+
+6) Toasting Toast (SOCIAL +CHA)
+When you propose a toast in a tense or dangerous situation, roll+CHA.
+ WIN: Your charm diffuses the tension; hostilities pause and all present must listen to your words.
+ HIT: The toast works but it emboldens your enemies who now feel entitled to speak their minds.
+ MISS: Your toast backfires causing a fight or revealing a secret that changes everyone's allegiance.
+

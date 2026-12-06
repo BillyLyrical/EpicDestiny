@@ -1,0 +1,38 @@
+[I] Hipster Auditor | Heart: 2
+Signature: Looks(Eccentric) Background(Trade) Drive(Curiosity) Weapon(None) Armour(Light) Mobility(Foot) Kit(Scholarly)
+
+The Hipster Auditor blends meticulous financial expertise with ironic detachment and subcultural savvy. They see through pretense to authentic value, wielding spreadsheets like weapons of persuasion while maintaining a carefully curated slacker aesthetic. Their real power lies in knowing who matters in every niche scene and how to leverage that knowledge without appearing to try.
+
+1) Artisanal Spreadsheet (CRAFTING +INT)
+When you craft a meticulous financial model or spreadsheet to expose hidden truth, roll+INT.
+ WIN: Your analysis reveals the pattern; everyone sees what you see and must respond.
+ HIT: You uncover something real but it's buried in jargon - pick one: they need an expert to explain it, or your rival gets time to spin their own version.
+ MISS: A critical error emerges under scrutiny; someone points out a flaw that undermines your whole argument.
+
+2) Retro Slacker Charm (SOCIAL +CHA)
+When you disarm someone with laid-back irony and faux-casual expertise, roll+CHA.
+ WIN: They're completely won over - they trust your judgement and follow your lead on this matter.
+ HIT: You win them over but owe a favour or must concede a minor point that irritates you.
+ MISS: Your irony reads as contempt; they withdraw or turn hostile to someone else in the room.
+
+3) Grunge Yuppie Network (THEMATIC)
+You maintain connections throughout the city's subcultures - record labels, indie publishers, artisanal food co-ops, underground galleries. When you need information, aid, or access through these networks, choose one: ask who knows what about a person, place, or deal; request a favour from your network (they provide it but expect reciprocity soon); or slip into an exclusive event or location unnoticed.
+
+4) Post-Ironic Insight (EXPLORATION +INT)
+When you cut through pretense to see what's really going on, roll+INT.
+ WIN: You perceive the hidden truth and can state it plainly - everyone present must acknowledge it.
+ HIT: You glimpse the truth but it's wrapped in ambiguity; pick one: you understand it fully but can't prove it, or you can demonstrate part of it but miss the bigger picture.
+ MISS: Your cynicism blinds you; you misread the situation and state your wrong conclusion confidently.
+
+5) Boutique Comptroller (RISK +DEX)
+When you juggle multiple business concerns under pressure, roll+DEX.
+ WIN: Everything stays balanced - finances flow, obligations are met, no one notices the strain.
+ HIT: You keep it together but must cut a corner or defer payment that will bite later.
+ MISS: Something snaps; pick one: a creditor calls in their debt immediately, or a key supplier walks out.
+
+6) Mild Managerial Influence (SOCIAL +CHA)
+When you steer a group decision through understated authority and curated consensus, roll+CHA.
+ WIN: The group adopts your position as if it were their own idea; no one resents the outcome.
+ HIT: You get what you want but someone keeps score - they'll remember this when next negotiating.
+ MISS: Your subtle pressure backfires; the group rallies against your proposal and picks a worse alternative.
+

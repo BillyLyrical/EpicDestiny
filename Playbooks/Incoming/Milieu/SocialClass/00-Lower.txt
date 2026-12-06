@@ -1,0 +1,38 @@
+[I] 00-Lower | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The errand boy, the scullery maid, the maintenance man who fixes pipes at three in the morning. You are nobody to everyone you meet - and that is your weapon. While lords posture and heroes charge, you slip through the cracks of attention, gathering what matters from the dustbins of history. Your body is small; your appetite for consequence is not.
+
+1) Nobody Notices Me (Stealth +CHA)
+When you blend into the background or pretend to be unimportant while avoiding detection: roll+CHA.
+ WIN: You become invisible to attention; slip past guards, eavesdrop freely, or vanish from a tense room entirely.
+ HIT: You avoid notice but must do something demeaning - scrub floors, carry luggage, address everyone as "sir" and "ma'am."
+ MISS: Someone notices you specifically and becomes suspicious of why you're trying so hard not to be seen; they watch you now.
+
+2) The Little Things (Exploration +WIS)
+When you examine the mundane details everyone else ignores - trash, ledgers, servant gossip, supply manifests: roll+WIS.
+ WIN: Discover a crucial clue hidden in plain sight that changes your understanding of the situation entirely.
+ HIT: Find something useful but ambiguous; gain 1 Clue but must spend time poring over it while others move on without you.
+ MISS: The detail leads you astray - false trail, planted misinformation, or you fixate on triviality while missing the real story unfolding around you.
+
+3) Errand Boy (Social)
+You can move through any establishment carrying supplies, delivering messages, or performing maintenance tasks without being questioned about your destination or purpose. You may enter restricted areas if genuinely engaged in a menial task; you cannot carry weapons openly or dress above station.
+
+4) Small Hands (Risk +DEX)
+When you manipulate objects, pick locks, disarm traps, or handle delicate items requiring precision rather than strength: roll+DEX.
+ WIN: Complete the task cleanly and quickly without triggering anything or leaving traces.
+ HIT: Succeed but it takes longer, makes noise, or leaves traces; gain advantage on a related task but risk detection by anyone nearby.
+ MISS: Break something, trigger a mechanism, or drop a crucial item - take Harm 1 from the mishap and your work is exposed.
+
+5) They Talk Down To Me (Social +INT)
+When you deliberately appear simple-minded or deferential to coax information from someone who underestimates you: roll+INT.
+ WIN: They reveal exactly what you want to know, confident they've fooled you; gain 2 Clues about their plans or secrets.
+ HIT: They share useful information but also test you with a probing question that requires a clever answer to maintain the act.
+ MISS: They see through the performance and become wary - now they'll be more careful around you and less likely to confide again.
+
+6) From Below (Combat +STR)
+When you attack someone who isn't watching, strike from an unexpected low angle, or use your small stature to get inside their guard: roll+STR.
+ WIN: Deal Harm 2 and they're momentarily stunned by the surprise; you can follow up immediately with another action.
+ HIT: Deal Harm 1 but they recover quickly and are now alert to your presence and tactics; their next attack against you is more dangerous.
+ MISS: They parry or dodge, and your attempt exposes you completely - take Harm 1 from their counterattack as they seize the advantage.
+

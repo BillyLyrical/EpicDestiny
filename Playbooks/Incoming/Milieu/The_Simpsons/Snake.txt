@@ -1,0 +1,41 @@
+[I] Snake Jailbird | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Vehicle) Kit(Subterfuge)
+
+A brilliant mind squandered on petty crime, perpetually one step ahead of the law until it isn't. Snake operates at street level with grand delusions, charming his way into schemes he cannot sustain and escaping consequences that always return. His academic past haunts every scheme; his son anchors him to something better than himself.
+
+1) Lil' Bandit Getaway (Risk +DEX)
+When you floor Lil' Bandit to escape pursuit or reach somewhere fast, roll+DEX.
+ WIN: You vanish into traffic, leaving pursuers cursing at your taillights.
+ HIT: You escape, but leave a trail - dropped papers, skid marks leading to your hideout, or a witness who saw your face.
+ MISS: Lil' Bandit sputters and dies or you crash into something conspicuous. Harm 1; the pursuit ends with you caught or cornered.
+
+2) Revolving Door (Social +CHA)
+When you try to wriggle out of legal trouble - bail, plea deal, or talking past a cop - roll+CHA.
+ WIN: The law shrugs and lets you go. Your record is mysteriously lightened.
+ HIT: You're released under conditions that restrict your freedom - ankle monitor, curfew, or community service with people who know your reputation.
+ MISS: They see through you. New charges pile up or an old warrant surfaces. Back in the cell, longer this time.
+
+3) Fast Cars, Fast Women (Social +CHA)
+When you charm someone into helping with a scheme - seducing, flattering, or promising them a cut - roll+CHA.
+ WIN: They're hooked and eager to assist, believing your story completely.
+ HIT: They help, but their own agenda complicates matters - they want more than promised, tell someone else, or make demands at the worst moment.
+ MISS: Your reputation precedes you; they've heard about your betrayals before. They double-cross you or expose your scheme to authority.
+
+4) The Professor Emeritus (Exploration +INT)
+When you apply your forgotten academic expertise - decoding, researching, or outsmarting a technical problem - roll+INT.
+ WIN: Your knowledge cuts through cleanly, revealing insights no one else would find. You gain a Clue.
+ HIT: You solve it, but your methods draw attention - someone notices an ex-archaeologist doing this work and asks questions about your past.
+ MISS: Your knowledge is outdated or misapplied. You make things worse, triggering a trap you should have recognised or misreading critical information.
+
+5) Soft Spot (Thematic +WIS)
+When you act to protect Jeremy, show unexpected kindness, or do something genuinely good despite yourself - roll+WIS.
+ WIN: Your softer side shines through; the person responds with genuine trust. You gain a loyal ally or valuable goodwill.
+ HIT: Your good deed is noticed but complicates your criminal life - someone sees you as vulnerable or your reputation takes an inexplicable turn.
+ MISS: Your attempt backfires embarrassingly. Jeremy (or whoever) is put at greater risk, and your tough-guy image cracks visibly.
+
+6) Reckless Abandon (Risk +CON)
+When you commit a bold, high-risk crime - robbery, heist, or scam that could go spectacularly wrong - roll+CON.
+ WIN: Your daring pays off big. You get what you came for and slip away clean.
+ HIT: You pull it off but not without cost - injury (Harm 2), a new nemesis who vows to catch you, or pursuit that won't end soon.
+ MISS: Your recklessness lands you in immediate danger. Harm 2; the crime fails publicly and humiliatingly, making you a target for cops and rivals alike.
+

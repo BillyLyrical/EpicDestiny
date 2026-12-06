@@ -1,0 +1,50 @@
+[II] The Frank | Heart: 2
+Caster: Level II - Arcane (Transmutation), Eldritch (Necromancy)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Technical, Medical)
+
+A mad tinkerer of flesh and brass who speaks in lilting Victorian cadence while stitching nightmares into motion. The Frank walks the line between genius and abomination, driven by an insatiable curiosity about what animates life and how to replicate it. Their workshop hums with voltaic energy, and their creations - patchwork, hissing, weeping things - shamble with borrowed life that remembers its former owners. Every act of creation demands sacrifice; every spark of animation carries the echo of death.
+
+Cantrips:
+- Stitch a wound shut with copper wire
+- Make a dead clock tick again briefly
+- Cause a corpse's fingers to twitch
+- Ignite a spark of static electricity
+- Make a broken gear turn once more
+- Fill an empty jar with the smell of ozone
+
+1) Scavenge for Parts (Exploration +INT)
+When you examine a corpse, broken machine, or ruined structure for usable components, roll+INT.
+ WIN: You find what you need and understand how it once worked.
+ HIT: You find parts but the dead thing whispers to you - a memory of its former owner that haunts your thoughts until dismissed.
+ MISS: The corpse reveals something about YOU instead - a secret your enemies could exploit, which the GM notes down.
+
+2) Graft and Mend (Crafting +WIS)
+When you replace a failing body part with a crude prosthetic or harvested organ, roll+WIS.
+ WIN: It works perfectly for now; the recipient functions normally.
+ HIT: It works but remembers its previous owner - the recipient experiences flashes of their memories during quiet moments.
+ MISS: The graft rejects violently, dealing Harm 2 to the recipient and attracting unwanted attention from nearby observers.
+
+3) Spark into Motion (Magic +CHA)
+When you attempt to animate a corpse or construct once per session, roll+CHA.
+ WIN: It stirs and obeys your voice for a short time, clumsy but functional.
+ HIT: It moves but bears an echo of its former self - it mutters disturbing memories and may hesitate when commanded to harm someone familiar.
+ MISS: It moves, but not for you. It shambles toward the nearest living thing with recognition in its empty eyes.
+
+4) Feed Your Creation (Risk +CON)
+When a creation of yours is about to be destroyed and you sacrifice part of yourself to save it, roll+CON.
+ WIN: The creation is saved and now bears a piece of you - it will never betray you.
+ HIT: It's saved but the bond goes both ways - when it suffers Harm, you feel it too as Harm 1.
+ MISS: Your sacrifice isn't enough; the creation dies AND takes your offering with it, leaving you permanently diminished in some way the GM decides.
+
+5) Commune with the Broken (Social +WIS)
+When you speak to a ruined object, corpse, or failed experiment, roll+WIS.
+ WIN: It tells you what broke it and how to fix it.
+ HIT: It reveals that plus something personal - a secret of its owner or a warning about your own work.
+ MISS: It lies to you with conviction, sending you down the wrong path entirely for at least one scene.
+
+6) Rise, My Children (Combat +INT)
+When cornered in your workshop, you call upon your creations to defend you, roll+INT.
+ WIN: Constructs rise and fight for you until destroyed or dismissed.
+ HIT: They obey but only until the fight ends - then they watch you with something like hunger, waiting for your next command.
+ MISS: They rise, remember every cut and suture, and turn on you first, dealing Harm 2 before anyone can react.
+

@@ -1,0 +1,38 @@
+[II] Orc Brute | Heart: 4
+Signature: Looks(Imposing) Background(Rural) Drive(Survival) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+The Orc Brute is not a noble savage or tragic hero but a creature of raw instinct and primal fury, shaped by a world of violence and hardship. Every triumph comes with a cost, every failure threatens to unravel hard-earned strength. This is a fairy tale of fire and fury where the happy ending is simply standing tall when the dust settles - big, dumb, and alive.
+
+1) Bonecrush Fury (COMBAT +STR)
+When you unleash your rage in battle, roll+STR.
+ WIN: Enter berserk state; deal Harm 3 to one enemy and ignore pain until fight ends.
+ HIT: Deal extra damage but cannot distinguish friend from foe - attack nearest creature.
+ MISS: Rage turns inward; collapse exhausted or injure yourself (take Harm 2).
+
+2) Ironhide Resilience (RECOVERY)
+You can endure one devastating blow without falling. When struck by an attack that would deal Harm 3 or more, you may choose to take only Harm 1 instead, but you must roar and stagger visibly - enemies know they wounded you.
+
+3) Bloodforged Strength (RISK +CON)
+When you consume the heart of a powerful enemy, roll+CON.
+ WIN: Absorb their strength; you can now overpower or break anything that previously resisted you - doors, chains, bones.
+ HIT: Gain their strength but inherit a fragment of their memories that haunt you.
+ MISS: The heart poisons you; take Harm 1 until you perform a cleansing ritual.
+
+4) Thunderstomp Dominance (SOCIAL)
+When you stomp the ground to intimidate enemies, choose one:
+- Deal Harm 1 to all nearby foes with your footfall
+- Terrify them into fleeing, but draw a greater threat's attention
+- Shake loose something hidden underground - gain one Clue
+
+5) Rageheart Infusion (MAGIC +WIS)
+When you tap into the primal fury of your ancestors, roll+WIS.
+ WIN: Gain power and inspire fear or frenzy in allies and enemies alike.
+ HIT: The fury grants power but clouds your judgment; become reckless.
+ MISS: The fury consumes you; lose control and attack friend and foe alike.
+
+6) Echoes of the Warband (NARRATIVE +CHA)
+When you have bled on the battlefield and call upon fallen comrades, roll+CHA.
+ WIN: Their spirits rise to fight beside you, dealing Harm 2 to your enemies.
+ HIT: They answer but demand a toll - your blood, voice, or a memory (choose one). In exchange they reveal a Clue about your enemy's weakness.
+ MISS: The spirits are angered; they turn on you and deal Harm 1 as they seek to drag you into the afterlife.
+

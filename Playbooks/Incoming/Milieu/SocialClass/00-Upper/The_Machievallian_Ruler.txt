@@ -1,0 +1,41 @@
+[III] The Machievallian Ruler | Heart: 3
+Signature: Looks(Imposing) Background(Elite) Drive(Ambition) Weapon(Martial) Armour(Standard) Mobility(Ridden) Kit(Influence)
+
+You rule through a blend of cunning and force, understanding that power demands constant vigilance and moral flexibility. Your domain thrives on your ability to read situations, seize opportunities, and make the hard choices others cannot face. Every victory you claim seeds the next crisis, but you have learned to dance with fortune rather than fear it.
+
+1) The Prince (Social +CHA)
+When you issue a decree or demand obedience from those under your authority, roll+CHA.
+ WIN: They obey without question and carry out your will fully.
+ HIT: They obey but choose one: they resent you openly, they fear you more than before, or they begin plotting against you in secret.
+ MISS: They defy your decree or rebel; you lose some of your authority and must face the consequences directly.
+
+2) The Art of War (Combat +INT)
+When you lead your forces into battle or plan a major military operation, roll+INT.
+ WIN: You achieve decisive victory; your enemies are routed and you gain clear strategic advantage for what comes next.
+ HIT: You win but at cost - choose one: you lose experienced troops, you suffer Harm 2 yourself, or you create a new powerful enemy from the defeated.
+ MISS: Your forces are defeated; face dire consequences including possible loss of territory or key allies turning against you.
+
+3) The End Justifies the Means (Thematic +WIS)
+When you commit an immoral or unethical act to achieve your goal, roll+WIS.
+ WIN: You succeed and escape any negative consequences; your reputation remains intact.
+ HIT: You succeed but choose one: guilt weighs on you affecting future judgement, unwanted attention from powerful observers, or you make a new enemy who knows what you did.
+ MISS: Your scheme backfires; the immoral act is exposed and brings backlash against you and your domain.
+
+4) The Fox and the Lion (Social +STR)
+When you combine cunning with force to manipulate or intimidate someone into compliance, roll+STR.
+ WIN: They do exactly what you want and you gain leverage over them for future use.
+ HIT: They comply but choose one: they demand something valuable in return, they attempt to deceive you about their true intentions, or they harbour deep hatred that will surface later.
+ MISS: They resist your pressure or retaliate; you lose their respect and possibly provoke open hostility.
+
+5) Fortuna (Risk +DEX)
+When you seize a golden opportunity or escape from peril through quick action, roll+DEX.
+ WIN: You succeed completely and gain an additional benefit - a Clue, advantage in position, or resource of your choice.
+ HIT: You succeed but choose one: you must leave something valuable behind, you expose yourself to future danger, or you miss an important detail that will matter later.
+ MISS: You fail to seize the opportunity or escape; face a worse outcome than if you had not tried at all.
+
+6) The Virtu (Social +CHA)
+When you inspire or impress someone with your words, deeds, or personal presence as a leader, roll+CHA.
+ WIN: They admire you deeply and act in ways that support your aims willingly.
+ HIT: They admire you but choose one: they envy your position and seek to match it, they doubt your true motives despite their admiration, or they challenge you to prove yourself further.
+ MISS: They despise what they see in you; this may cost you their loyalty or turn them into an active opponent.
+

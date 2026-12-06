@@ -1,0 +1,47 @@
+[II] Blood Elf | Heart: 3
+Caster: Level I: Illusion (Glamour)
+Signature: Looks(Striking) Background(Elite) Drive(Survival) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Blood Elf is a creature of vampiric elegance and aristocratic grace, a predator cloaked in glamour who has never worked a day in their life. White-skinned and sharp-toothed, they project an aura of effortless superiority while driven by insatiable hunger for the living. Their every movement is a dance between refined composure and feral need, maintaining the illusion of cultured nobility even as they stalk prey through shadow and court alike.
+
+Cantrips:
+- Cast a brief glamour to alter your appearance slightly
+- Produce an illusionary rose or trinket from thin air
+- Make your voice carry with unnatural resonance for a moment
+- Create a fleeting shadow that moves independently of you
+- Cause a small wound to close over as if by magic
+- Emit a cold, sweet scent that calms nearby creatures
+
+1) Glamour Of The Aristocrat (Social +CHA)
+When you use your charm and beauty to manipulate or deceive someone, roll+CHA.
+ WIN: They are utterly enchanted, believing your words without question.
+ HIT: They are swayed but sense something faintly wrong about you.
+ MISS: Your glamour falters; they see through your facade entirely.
+
+2) Feast Of The Predator (Risk +STR)
+When you feed on a living creature to satisfy your hunger, roll+STR.
+ WIN: You drain their life force, healing yourself and gaining advantage in the next encounter.
+ HIT: You feed but they resist, leaving you weakened or exposed to others nearby.
+ MISS: Your hunger overwhelms you; you attack indiscriminately, dealing Harm 2 to a friend or ally while feeding.
+
+3) Crimson Court's Majesty (Social)
+You command obedience through bloodline authority. When you assert yourself as noble of the blood in formal settings, those present must acknowledge your status or give a concrete reason why they defy you. They may comply out of fear or self-interest rather than genuine respect.
+
+4) Siphon Of Vitality (Magic +INT)
+When you drain life force from a creature at distance through your blood magic, roll+INT.
+ WIN: You deal Harm 2 to them and recover as if resting briefly.
+ HIT: You deal Harm 1 but they resist long enough to retaliate or call for help.
+ MISS: Your attempt backfires; you take Harm 1 instead while they feel a surge of energy.
+
+5) Elegance Under Pressure (Thematic +CON)
+When hunger threatens your composure in social situations, choose one:
+- Maintain perfect poise but grow visibly pale and weak over the next hour.
+- Excuse yourself to feed secretly, risking discovery by those who follow.
+- Let a flash of predatory intensity show; you gain confidence but mark yourself as dangerous.
+
+6) Veil Of Shadows (Stealth +DEX)
+When you blend into darkness to hide or ambush prey, roll+DEX.
+ WIN: You become one with the shadows until you choose to reveal yourself.
+ HIT: You remain hidden but leave a subtle clue like a faint shimmer or whisper.
+ MISS: Your presence is betrayed; enemies are alerted and prepare for your attack.
+

@@ -1,0 +1,49 @@
+[I] Merfolk | Heart: 2
+Signature: Looks(Exotic) Background(Outsider) Drive(Survival) Weapon(Light) Armour(None) Mobility(Augmented) Kit(Survival)
+
+The Merfolk are amphibious beings caught between two worlds, never fully at home in either. They move with liquid grace through water and awkward stiffness on land, their song enchanting all who hear it yet leaving them profoundly alone. They defend coastal places with fierce loyalty while calling upon ocean powers that demand ever-greater sacrifices. Their gift of reading the sea's signs brings wisdom but also knowledge of inevitable tides - what rises must fall. The tragedy of the Merfolk is that they can charm any shore-dweller into their arms yet remain forever outsiders, guardians of a realm most humans fear to approach.
+
+Cantrips:
+- Create a small bubble of air that lasts an hour.
+- Cause water to flow in a thin stream from your fingertips.
+- Make your voice carry clearly over the sound of waves.
+- Slightly cool or warm a cup of liquid.
+- Cause seaweed to grow briefly, then wither.
+- See dimly in underwater darkness for a short time.
+
+1) Amphibious Adaptation (RISK)
+You can live in both water and land, but never perfectly at home in either. When you must transition between environments, choose one:
+- Move quickly through the new environment but suffer Harm 1 from exposure.
+- Take time to acclimate safely; you arrive unharmed but behind schedule or noticed.
+- Push your body beyond normal limits; you adapt instantly but will need rest soon (Harm 1 later).
+
+2) Siren's Lure (SOCIAL +CHA)
+When you use your voice or presence to enchant or distract, roll+CHA.
+ WIN: They are captivated and act as you desire.
+ HIT: Choose one: the effect is short-lived; they become obsessed or overly attached; your actions draw unwanted attention from a nearby watcher.
+ MISS: Your song backfires - they recoil in fear or disgust, and a nearby watcher steps forward to confront you.
+
+3) Call of the Depths (THEMATIC)
+When you sing or chant to communicate with sea creatures, choose one:
+- Ask a simple question; they answer truthfully but cryptically.
+- Request aid; they help but expect payment in kind later.
+- Warn them of danger; they heed your warning and remember your kindness.
+
+4) Tidal Sense (EXPLORATION +INT)
+You naturally perceive tides, currents, weather patterns, and hidden underwater paths. When you need to act on this knowledge under pressure or against opposition, roll+INT.
+ WIN: Your reading is precise and timely; you gain 1 Clue about the situation.
+ HIT: You understand the signs but too late or partially - gain 1 Clue, but choose one: you are exposed while observing; your actions alert a hidden observer; you must act before fully understanding.
+ MISS: The waters deceive you - you misread critical signs and move based on false information (Harm 1 to yourself or an ally).
+
+5) Guardian of the Waves (COMBAT +STR)
+When you defend a place or creature of the sea, roll+STR.
+ WIN: You hold your ground and repel the threat completely.
+ HIT: Choose one: you suffer Harm 1 in the process; the threat is only temporarily driven off; your actions disrupt the natural balance of the area.
+ MISS: The threat overwhelms your position - it advances and strikes (Harm 2), forcing you to retreat or abandon what you were defending.
+
+6) Ocean's Blessing (MAGIC +WIS)
+When you call upon the power of the sea for aid, roll+WIS.
+ WIN: The ocean responds favourably with exactly what you need - calm waves, a guiding current, purified water, or a helpful sea creature.
+ HIT: The ocean helps, but in its own way - describe how the aid arrives and what small price it extracts (a trinket lost, a memory faded, a debt incurred).
+ MISS: The deep answers with cold indifference - your plea goes unheard and something nearby stirs awake (Harm 1 to you or an ally as it notices).
+

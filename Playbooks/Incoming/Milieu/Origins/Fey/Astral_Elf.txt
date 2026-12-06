@@ -1,0 +1,50 @@
+[II] Astral Elf | Heart: 2
+Caster: Level III: Arcane (Spatial, Evocation)
+Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Weapon(Exotic) Armour(Light) Mobility(Augmented) Kit(Esoteric)
+
+Born among the stars and exiled to mortal soil, the Astral Elf carries the cosmos within their fragile frame. They navigate by starlight, draw weapons from stellar fire, and commune with entities that dwell beyond the veil of reality. Each use of their power risks drawing attention from things that hunger in the void between worlds - vast, indifferent intelligences that view mortals as fleeting sparks. The Astral Elf walks a razor's edge between celestial grace and cosmic insignificance, forever reaching upward while anchored to earth by gravity, duty, or love.
+
+Cantrips:
+- Flicker into starlight briefly to distract or misdirect observers
+- Cause a small object to float weightlessly for a moment
+- Emit a soft, steady glow from your hands in darkness
+- Sense the direction of the nearest source of light
+- Make your footsteps silent as drifting dust motes
+- Create a brief shimmer that obscures vision
+
+1) Astral Step (Exploration +INT)
+When you travel between points of light in the Astral Sea, roll+INT.
+ WIN: You arrive precisely where intended, unharmed and unobserved.
+ HIT: Choose one: arrive safely but delayed; arrive off-target somewhere nearby; draw attention of an astral predator or curious entity.
+ MISS: The currents carry you to an unfamiliar location and something there notices your arrival.
+
+2) Celestial Radiance (Magic +CHA)
+When you unleash the light of the stars to blind foes or inspire allies, roll+CHA.
+ WIN: Choose two: foes are blinded and stumble back; allies stand firm against fear or pain; hidden truths or invisible creatures are revealed to all present.
+ HIT: Choose one of the above.
+ MISS: The radiance is too intense - you and your allies are all temporarily blinded, taking Harm 1 from the searing light.
+
+3) Astral Trance (Narrative +WIS)
+When you meditate to commune with the spirits of the Astral Sea, roll+WIS.
+ WIN: Choose one: learn a secret about your location or quest; gain a clear vision of what lies ahead; summon a minor astral ally to fight beside you.
+ HIT: The spirits answer but their message is cryptic - you receive one Clue but must also choose: take Harm 1 from mental strain, or accept a dire warning about an approaching threat.
+ MISS: You hear only static and distant whispers; take Harm 1 as your mind strains against the void, and something in the darkness takes notice of your intrusion.
+
+4) Gravity's Grace (Risk +DEX)
+When you manipulate gravity to defy danger or gain advantage, roll+DEX.
+ WIN: Choose one: float effortlessly above danger; leap great distances or hover out of reach; redirect a falling object to your benefit; create a gravity well that pulls enemies down.
+ HIT: You succeed but your control falters - choose one outcome above plus either you are left off-balance and vulnerable, or debris floats and structures strain around you.
+ MISS: Gravity rebels against you - you or a nearby ally take Harm 2 from the sudden shift, and the area becomes unstable for all present.
+
+5) Starforged Arsenal (Crafting +INT)
+When you summon a weapon or tool forged from starlight, roll+INT.
+ WIN: The creation is perfectly suited to your needs - it cuts through armour as if it were paper, or grants you exactly the advantage you require in this moment. It lasts until you dismiss it.
+ HIT: Choose one: the weapon/tool is flawed (it functions but with visible imperfections); it is temporary (dissipates after a single use); its light draws attention of nearby foes.
+ MISS: The starlight coalesces into something alien and hostile - take Harm 1 as it lashes out, then it fades away useless.
+
+6) Astral Beacon (Social +CHA)
+When you call for aid from the Astral Sea, roll+CHA.
+ WIN: Your call is answered by a powerful ally or force - choose one: a celestial being appears to fight by your side; a surge of astral energy empowers you and your allies; a portal opens allowing escape or reinforcements.
+ HIT: Help arrives but with a cost or complication - choose one outcome above plus either the aid demands something in return, or it attracts unwanted attention from other cosmic entities.
+ MISS: Your call echoes into emptiness, and the silence that follows is worse than any answer - take Harm 1 as despair washes over you, and your allies see their hope dim.
+

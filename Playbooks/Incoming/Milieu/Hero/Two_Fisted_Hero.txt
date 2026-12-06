@@ -1,0 +1,46 @@
+[II] Two-Fisted Hero | Heart: 3
+Signature: Looks(Imposing) Background(Underworld) Drive(Justice) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Combat)
+
+Square-jawed and cigarette-smoking, you stride through the Jazz Age in a fedora and rumpled suit, ready to punch fascists in the face. You believe in simple justice delivered with two fists and a clever word. Your bravado wins fights but your swagger creates bigger problems - you never back down, even when backing down would be wise.
+
+1) Square-Jawed Resolve (COMBAT +CON)
+When you stand firm against danger and refuse to retreat, roll+CON.
+ WIN: You hold ground; enemies hesitate or falter.
+ HIT: You stand firm but take Harm 2 or leave yourself exposed.
+ MISS: Your resolve crumbles; you are forced to retreat.
+
+2) Two-Fisted Fury (COMBAT +STR)
+When you charge into a fight against fascists or despicable foes, roll+STR.
+ WIN: You lay into them with righteous fury, dealing Harm 3 and leaving them reeling.
+ HIT: You land a solid hit for Harm 2 but they retaliate or the fight escalates.
+ MISS: Your charge backfires; you are overwhelmed or outmanoeuvred.
+
+3) Clever Maneuver (RISK +INT)
+When you use your wits and environment to gain an advantage in a fight, roll+INT. Choose one:
+ WIN: Your maneuver works perfectly; pick two from the list below.
+ HIT: Your maneuver works but requires a risky compromise; pick one.
+ MISS: Your plan backfires; the GM picks one for you.
+ - Gain the upper hand over an enemy
+ - Create an opening for an ally to strike
+ - Disable or destroy nearby equipment
+ - Force an enemy to reveal their position
+ - Escape immediate danger
+
+4) Jazz Age Charm (SOCIAL +CHA)
+When you use your charisma and quick wit to talk your way out of trouble, roll+CHA.
+ WIN: Your charm works flawlessly; they help you or let you go.
+ HIT: Your charm works but they want something in return or become suspicious later.
+ MISS: Your charm backfires; they see through your act or turn hostile.
+
+5) All for One (SOCIAL +WIS)
+When you rally your allies to fight together against a common foe, choose one:
+ - Inspire courage: Allies gain confidence and refuse to retreat this scene.
+ - Coordinate attack: Allies strike in unison; the next ally action deals Harm 1 more.
+ - Cover each other: Allies protect one another; the first Harm an ally takes is reduced by 1.
+
+6) Pulp Heroics (RISK +DEX)
+When you perform a daring, over-the-top feat of action, roll+DEX.
+ WIN: Your heroics succeed and you gain admiration from allies and fear from enemies.
+ HIT: Your feat works but it is risky; you take Harm 1 or create a new problem.
+ MISS: Your heroics backfire; you are left in a worse situation than before.
+

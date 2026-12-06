@@ -1,0 +1,44 @@
+[II] Saint | Heart: 2
+Caster: Level I: Divine (Restoration)
+Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(None) Armour(Light) Mobility(Foot) Kit(Medical)
+
+You do not command miracles - you channel mercy through your own wounds. The lame walk because you bear their lameness; the blind see because you have seen into darkness yourself. Every healing costs someone something, and often that someone is you. You are the wound through which grace enters the world, and every act of compassion leaves a scar on the healer.
+
+Cantrips: Mend minor tears in cloth or skin. Warm a room against chill. Still trembling hands and racing hearts. Reveal hidden paths through fog. Quench thirst beyond the water's measure. Fill hunger with lasting satisfaction.
+
+1) Lay Hands on the Sick (Recovery +WIS)
+When you lay hands on someone wounded or ill to heal them, roll+WIS.
+ WIN: They are healed of their wound or illness. No shadow follows the grace.
+ HIT: They heal, but the miracle leaves a trace - a glowing scar, an unshakable dream, or a debt owed to the divine that you must carry.
+ MISS: The illness resists. To heal them, offer something of yourself: take Harm 1 or lose a memory of joy.
+
+2) Speak Comfort to Despairing (Social +CHA)
+When you speak comfort to someone lost in despair, roll+CHA.
+ WIN: Hope returns to their eyes. They find strength and may aid you in return.
+ HIT: They are lifted but now look to you as savior. Accept their devotion (gain ally, become responsible for them) or gently refuse (they may falter again).
+ MISS: Your words ring hollow. Their despair deepens and they blame you for offering false hope.
+
+3) Enter Place of Suffering (Exploration +CON)
+When you enter a place of suffering uninvited, roll+CON.
+ WIN: Your presence brings calm. Wounds slow bleeding; tears dry before falling.
+ HIT: The suffering eases but the place clings to you. You feel its pain until you perform a ritual or leave something precious behind.
+ MISS: The anguish overwhelms your grace. Take Harm 1 and lose your next healing ability until you rest.
+
+4) Heal Beyond Mortal Aid (Magic +WIS)
+When someone begs you to heal a wound beyond mortal aid, roll+WIS.
+ WIN: Grace flows. The impossible is mended - but the healed must live with the weight of a second chance.
+ HIT: You heal them, but the miracle demands balance. Someone nearby falls ill or a light gutters out forever.
+ MISS: The divine remains silent. The desperate may not accept "no" - they might follow you or try to steal your grace.
+
+5) Refuse to Heal (Thematic +INT)
+When you refuse to heal out of fear, exhaustion, or doubt, roll+INT.
+ WIN: You recognize your limits. The person survives and learns resilience. Your humility strengthens your bond with the divine.
+ HIT: They suffer longer but not fatally. However, your hesitation is noted - by the faithful, enemies, or gods themselves.
+ MISS: Your refusal creates a wound in the world. A shrine cracks, a spring runs dry, or a child stops believing in miracles.
+
+6) Share Bread and Water (Performance +CHA)
+When you share bread or water with the hungry or thirsty, roll+CHA.
+ WIN: The meal nourishes body and soul. They feel seen, known, and blessed.
+ HIT: The food sustains them but they sense your grace in it. They will seek you out again - perhaps at great risk to both of you.
+ MISS: The offering is rejected or twisted. They accuse you of pity, or the food turns to ash in their hands.
+

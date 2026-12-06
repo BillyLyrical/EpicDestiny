@@ -1,0 +1,44 @@
+[II] Gloom Stalker Sharpshooter | Heart: 2
+Caster: Level II (Primal)
+Signature: Looks(Unassuming) Background(Rural) Drive(Survival) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Subterfuge, Combat)
+
+The Gloom Stalker Sharpshooter is death from beyond sight - a patient killer who strikes from the shadows with calculated precision. They crave the perfect moment when target, angle, and darkness align, then unleash devastation before anyone knows what hit them. Yet their power depends on remaining unseen while doing something inherently visible: killing. The more they succeed, the more they reveal themselves to those still breathing.
+
+Cantrips (learn 1 per level):
+- Thorns: Prickly growths sprout from your skin or gear; anyone who grabs you takes Harm 1.
+- Druidcraft: Make minor natural changes - rustle leaves to signal allies, dim light briefly, create a distracting smell.
+- Light of the Forest: Create a small source of light or darkness at will, lasting up to an hour.
+- Speak with Animals: Communicate basic ideas with nearby creatures; they can understand you and respond simply.
+- Warding Bond: Touch an ally to share your protective instincts; when they would take Harm 2 or more, reduce it by 1.
+- Ensnaring Strike: Your next ranged attack leaves a tangle of vines that slows the target's movement.
+
+1) The Long Shot (COMBAT +DEX)
+When you take a moment to line up a perfect shot at extreme range or through difficult conditions, roll+DEX.
+ WIN: Your bolt finds its mark with impossible precision, dealing Harm 3 and leaving no doubt about your skill.
+ HIT: You hit for Harm 2, but the effort reveals something - choose: your position is known to all who saw it fly, you're left winded and exposed (Harm 1), or your crossbow needs immediate attention before another shot.
+ MISS: The bolt sails wide, announcing your presence to everyone nearby. Your target now knows exactly where to look for you.
+
+2) Dread Ambusher (RISK +WIS)
+When you spring from darkness or concealment to strike first in a fight, roll+WIS.
+ WIN: You deal Harm 3 before anyone can react, and your sudden appearance makes one enemy freeze in terror - they lose their next action.
+ HIT: You strike for Harm 2, but your ambush isn't perfect - choose: you reveal yourself to all enemies present, you're left off-balance (take Harm 1), or only one enemy is surprised while others are ready.
+ MISS: Your attack misses and your position is exposed. Everyone now knows where you are and what you look like.
+
+3) Hunter's Mark (THEMATIC +INT)
+When you fixate on a single target, studying their movements and patterns over time...
+You gain a Clue about your marked target - their weakness, habit, or tell. While marked, when you hit them with a ranged attack, your bolt strikes deeper, dealing one additional step of Harm. But while focused on this one target, you notice nothing else; if another threat emerges, it catches you by surprise. You can drop the mark at any time.
+
+4) Vanish into Gloom (STEALTH +DEX)
+When darkness falls or you slip into shadow to disappear, roll+DEX.
+ WIN: You become invisible even to those with darkvision. No one can see you until you choose to be seen again.
+ HIT: You blend into the shadows, but choose one: you leave a faint trail (footprints or sound), your invisibility flickers occasionally, or it lasts only as long as you remain perfectly still.
+ MISS: The darkness doesn't hide you - instead, something in it notices you.
+
+5) Bolt of Fear (SOCIAL +CHA)
+When an enemy has already been hit by one of your shots and is looking around for the source...
+Fire another bolt at them from a different angle or position. They must choose: dive for cover (giving up their action) or stand their ground and take Harm 2. If they've been hit by two of your shots already, this one deals Harm 3 regardless - the fear has broken them.
+
+6) Pass Without Trace (EXPLORATION +WIS)
+When you move through an area wanting to leave no sign...
+You and anyone following your lead can cross any terrain without leaving tracks, sounds, or other signs of passage for one hour. Animals, trackers, and magical scrying cannot detect you during this time. But the moment you stop moving or engage in combat, the effect ends immediately.
+

@@ -1,0 +1,41 @@
+[II] Muckraking Journalist | Heart: 2
+Signature: Looks(Unassuming) Background(Trade) Drive(Curiosity, Justice) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly, Influence)
+
+You hunt the stories that powerful people pay to bury. Your office is wherever the truth hides - dusty archives, smoky backrooms, the frantic scramble of a newsroom deadline. You believe facts matter more than feelings, that exposure is its own form of justice. But every revelation creates enemies, and your relentless pursuit of what's really happening often blinds you to what should be left alone. Your byline is both weapon and target.
+
+1) Dig Into Records (Exploration +INT)
+When you pore over documents, files, or archives to uncover hidden facts, roll+INT.
+ WIN: You find what you're looking for plus a connection no one else has noticed. Gain 2 Clues.
+ HIT: You find the information but at a cost - choose: someone notices your research and takes note; you discover something disturbing that complicates your story; or you need more time, delaying publication.
+ MISS: The records are wrong, forged, or deliberately misleading. Someone wants you to believe this version. Gain 1 Clue about the deception but now they know you're looking.
+
+2) Press for the Truth (Social +WIS)
+When you question a source and refuse to accept their first answer, roll+WIS.
+ WIN: They break down and tell you what really happened. You get the full story.
+ HIT: They reveal something true but also lie about one crucial detail - your choice which is which; or they confess but demand protection in return.
+ MISS: They clam up completely and cut off contact. Worse, they warn their associates to expect questions from you.
+
+3) Publish Your Findings (Narrative +CHA)
+When you release your investigation to the public through articles, broadcasts, or pamphlets, roll+CHA.
+ WIN: The story breaks big. Public opinion shifts decisively and those exposed scramble to respond. Gain 2 Clues about their reactions.
+ HIT: The story runs but with a twist - choose: it focuses on a minor detail rather than the main corruption; your sources are revealed and face retaliation; or it angers powerful people who weren't involved in the scandal.
+ MISS: Your publication is suppressed, retracted under pressure, or mocked into irrelevance. Those you exposed laugh at you publicly.
+
+4) Chase the Scoop (Risk +DEX)
+When you race to break a story before your rivals or before events pass, roll+DEX.
+ WIN: You get there first with an exclusive that dominates headlines everywhere.
+ HIT: You make it in time but pay a price - choose: take Harm 1 from the rush; your equipment is damaged or stolen; or you miss important context that will be exposed later.
+ MISS: Someone beats you to it, and now their version of events is accepted as fact. Your story becomes obsolete before publication.
+
+5) Spread the Rumour (Social +CHA)
+When you plant gossip or amplify whispers to manipulate public perception or pressure targets, roll+CHA.
+ WIN: The rumour takes hold exactly as intended. People begin acting on it immediately.
+ HIT: The rumour spreads but mutates - choose: it becomes more damaging than planned; it backfires and implicates someone unexpected (possibly you); or it draws attention to the wrong target entirely.
+ MISS: No one believes your rumour, and worse, people start wondering where such a baseless story came from. You gain an enemy who traces it back to you.
+
+6) Trust No One's Word (Thematic +INT)
+When you examine an official statement, press release, or public narrative for hidden truth, roll+INT.
+ WIN: You identify exactly what's being concealed and why. Gain 2 Clues about the real situation beneath the words.
+ HIT: You sense something is wrong but can't pinpoint it yet - gain 1 Clue that more investigation will reveal; or you spot a lie but proving it will require dangerous evidence.
+ MISS: Your skepticism blinds you to what IS true. You dismiss genuine information as fabrication and pursue a false lead with confidence.
+

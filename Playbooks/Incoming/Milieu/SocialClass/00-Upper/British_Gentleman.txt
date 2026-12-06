@@ -1,0 +1,38 @@
+[Tier] British Gentleman | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Duty) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+A gentleman of breeding and bearing who navigates the world through wit, connections, and unshakeable composure. He projects effortless superiority while depending on servants, old contacts, and social conventions to carry him through genuine peril. His eccentricities and colonial assumptions both charm and offend in equal measure.
+
+1) Stiff Upper Lip (Social +WIS)
+When you keep your composure in the face of danger or adversity, roll+WIS.
+ WIN: You maintain perfect poise; gain a Clue about what's really happening.
+ HIT: You keep calm but reveal a personal vulnerability to someone nearby.
+ MISS: Your composure shatters; you blurt out something embarrassing or act rashly.
+
+2) Public School Connections (Social +INT)
+When you leverage your old boy network for assistance, roll+INT.
+ WIN: You get what you need and the contact offers ongoing assistance.
+ HIT: You get what you need but owe a favour that will be called at an inconvenient time.
+ MISS: The connection is unavailable or hostile; learn something unpleasant about your former school.
+
+3) Wooster's Way (Thematic +CHA)
+When you use wit and luck to wriggle out of trouble, roll+CHA.
+ WIN: You escape unscathed; no one holds it against you.
+ HIT: You escape but owe someone a favour or apology.
+ MISS: You make an enemy of yourself in the process.
+
+4) Eccentric Hobby (Exploration +WIS)
+When you pursue your eccentric hobby for insight or benefit, roll+WIS.
+ WIN: Gain a Clue about your surroundings or gain an edge in your current task.
+ HIT: You gain the benefit but attract unwanted attention from onlookers.
+ MISS: In your preoccupation, you lose or damage something valuable.
+
+5) Colonial Attitude (Risk +INT)
+When you deal with someone from a different culture or background, roll+INT.
+ WIN: You get them to do what you want; they respect or fear you for it.
+ HIT: You get compliance but breed resentment and mistrust that will fester.
+ MISS: You offend them badly; they react hostilely or violently toward you.
+
+6) Butler's Discretion (Recovery, non-rolled)
+When you're in a tight spot and your loyal butler is nearby, he handles the immediate problem for you. Choose one: he distracts pursuers with impeccable timing, produces a needed item from his pockets, or quietly removes an inconvenient witness. However, this costs you your dignity - everyone present sees how dependent you are on him.
+

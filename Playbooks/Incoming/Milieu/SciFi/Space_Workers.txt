@@ -1,0 +1,38 @@
+[I] Space Worker | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Technical)
+
+You're a blue-collar labourer in the cold, uncaring void of space. You live in a cramped shanty on some forgotten colony ring, owe money to someone who'll never let you forget it, and are scraping together enough credits for one last contract that might actually pay off your debts. The universe is vast, ancient, and full of horrors - but right now you're more worried about whether the air recycler on your ship will make it to the job site. You've seen things that would break lesser minds: corporate exploitation so thorough it borders on slavery, alien lifeforms that view humans as snacks, and the slow decay of everything into dust and silence. But you keep working because what else is there? The void doesn't care if you live or die; your employer certainly doesn't; and frankly, after a while, neither do you. You just want to finish the shift, get paid, and maybe afford a real cup of coffee instead of this synthetic sludge they pass off as drinkable.
+
+1) Debt's Shadow (Thematic +WIS)
+When you make a decision based on your crushing debt or financial obligations, roll+WIS.
+ WIN: You find a way to make it work - gain leverage over whoever owes you or discover a shortcut that saves time and money.
+ HIT: You scrape by but take on new obligation - owe a favour, sign away rights, or attract creditor attention.
+ MISS: Your debt catches up - creditor shows up demanding payment now, or your employer cuts your pay unexpectedly.
+
+2) Union Tough (Risk +CON)
+When you endure physical hardship or injury through sheer grit and determination, roll+CON.
+ WIN: You shrug it off completely - no Harm taken, keep working as if nothing happened.
+ HIT: You endure but suffer Harm 1 and gain a lasting mark of the ordeal (scar, limp, chronic pain).
+ MISS: Your body gives out - take Harm 2 and must stop what you're doing to recover or be carried off.
+
+3) Space Slum Savvy (Exploration +INT)
+You know every corridor, shanty, and back-alley of the space slums. You can always find someone or something in a slum environment given reasonable time - contacts, supplies, hiding places, information. The GM cannot say "it's not here" for anything that could plausibly exist in a sprawling space settlement.
+
+4) Last Contract Blues (Social +CHA)
+When you try to motivate yourself or your crew to finish one last job, choose:
+- Rally them with promises of future pay (they work harder now but expect the payout later)
+- Appeal to their shared suffering (they bond together but become more cynical about employers)
+- Threaten them with replacement (they comply but resent you and look for openings to betray you)
+
+5) Alien Horror Survival (Risk +WIS)
+When you confront the terrifying unknown of alien space, roll+WIS.
+ WIN: You keep your cool and find a way to survive or escape - gain a Clue about the horror's nature or weakness.
+ HIT: You survive but suffer mental strain - take Harm 1 and become fixated on the horror (it haunts your thoughts).
+ MISS: The horror overwhelms you - take Harm 2 and must flee or be protected by others; you're shaken for days.
+
+6) Ragtag Misfit Ingenuity (Crafting +INT)
+When you improvise a solution to a problem using whatever junk you have on hand, roll+INT.
+ WIN: Your solution works flawlessly - create a functional tool, weapon, or repair from scrap materials.
+ HIT: It works but is unstable - functions now but will fail later at an inconvenient moment (GM decides when).
+ MISS: Your improvisation makes things worse - the junk breaks, explodes, or creates a new problem to solve.
+

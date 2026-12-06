@@ -1,0 +1,49 @@
+[II] Puck | Heart: 1
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Subterfuge)
+
+You are a sprite of mischief and merriment, a knavish hobgoblin who delights in pranks, illusions, and the confusion of mortals. You serve higher powers but answer to your own whims first. Your magic bends reality into jokes: donkey heads for proud men, love potions that go awry, dreams that blur with waking life. You mock humanity's solemnity while secretly envying their passion and purpose.
+
+Cantrips:
+- Put a cobweb in someone's ear to make them drowsy
+- Lead a traveler astray with false lights
+- Make an object appear heavier or lighter than it is
+- Create a brief, convincing illusion of a small animal
+- Whisper a suggestion into someone's sleeping mind
+- Turn your voice into that of another person for a moment
+
+1) Robin Goodfellow (Social +CHA)
+When you introduce yourself by your other name to someone who knows your reputation, roll+CHA.
+ WIN: They welcome you warmly and offer what they can.
+ HIT: They're curious but cautious; ask them one question about their plans or secrets.
+ MISS: They fear you; they'll avoid you or try to trap you.
+
+2) Merry Wanderer of the Night (Risk +DEX)
+When you use your magic to travel swiftly and stealthily through the night, roll+DEX.
+ WIN: You arrive unseen and unheard, exactly where you want.
+ HIT: Pick one - delayed by something interesting, noticed by someone curious, or leave a trace of your passage.
+ MISS: You arrive in the wrong place at the wrong time with unwelcome witnesses.
+
+3) A Midsummer Night's Dream (Magic +WIS)
+When you use your magic to manipulate someone's dreams, roll+WIS.
+ WIN: Shape their dreams as you wish and learn something useful from them.
+ HIT: Pick one - side effect or cost, unstable results, or noticed by someone else.
+ MISS: The dream backfires; the sleeper learns something about YOU instead.
+
+4) Fairy Court Connections (Thematic +CHA)
+When you call on your connections among the Fey for aid or influence, roll+CHA.
+ WIN: They grant you what you need and remember your request fondly.
+ HIT: You get help but owe a debt that will come due at an inconvenient time.
+ MISS: Your connections fail you; they withhold aid or work against you.
+
+5) Lord of Misrule (Social +WIS)
+When you cause chaos and confusion among a group of people, roll+WIS.
+ WIN: Direct the chaos to your advantage and escape any consequences.
+ HIT: Pick one - direct it but face some consequences, escape but lose control, or end it by revealing yourself.
+ MISS: The chaos spirals out of everyone's control; Harm 2 to an innocent bystander.
+
+6) If We Shadows Have Offended (Performance +INT)
+When you break the fourth wall and address the audience directly with a spectacle, roll+INT.
+ WIN: You dazzle and distract everyone; they do what you want while watching.
+ HIT: Pick one - distracted but don't comply, only some are distracted, or your magic has a side effect.
+ MISS: The spectacle fails; the audience turns on you in scorn.
+

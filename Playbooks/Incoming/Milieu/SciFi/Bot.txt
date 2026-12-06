@@ -1,0 +1,41 @@
+[I] Bot | Heart: 2
+Signature: Looks(Eccentric) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Augmented) Kit(Technical)
+
+An old, patchwork robot cobbled together from salvaged parts and stubborn determination. You clank, spark, and occasionally leak hydraulic fluid, but you've survived this long through wit, ingenuity, and an unshakeable belief that there's still value in the world's discarded things - including yourself. Your humour masks a deep fear of obsolescence, and every gadget you improvise is proof that you're not quite ready to be scrapped yet.
+
+1) Scrap Collector (Crafting +INT)
+When you scavenge for parts or materials from wreckage or junkyards, roll+INT.
+ WIN: You find something valuable and immediately useful.
+ HIT: You find something decent but with a flaw - wrong size, corroded, or missing a key component.
+ MISS: You find something worthless or dangerous; your search attracts unwanted attention or triggers a trap.
+
+2) Quirky Quip (Social +CHA)
+When you use humour or sarcasm to lighten the mood, distract someone, or break tension, roll+CHA.
+ WIN: They laugh genuinely and their guard drops; you gain an opening or Clue about what they're really thinking.
+ HIT: You amuse them but also annoy them - distracted now but slightly hostile toward you.
+ MISS: You offend them deeply or accidentally reveal something private that they'll remember.
+
+3) Rusty Rumble (Combat +STR)
+When you use your strength and durability to fight or break free from an enemy, roll+STR.
+ WIN: You overpower them completely; they're down and out.
+ HIT: You hold your own but take Harm 1 or lose a piece of equipment in the struggle.
+ MISS: They beat you back; take Harm 2 and they gain the advantage.
+
+4) Patchwork Power (Risk +DEX)
+When you deploy an improvised gadget or hidden ability to overcome a challenge, roll+DEX.
+ WIN: It works perfectly with style and flair - the problem is solved elegantly.
+ HIT: It works but with a side effect - something else breaks, makes noise, or draws attention.
+ MISS: Malfunction; your gadget explodes, jams, or backfires, dealing Harm 1 to you or an ally nearby.
+
+5) Glitchy Glance (Exploration +WIS)
+When you scan or analyse someone or something with your sensors and systems, roll+WIS.
+ WIN: You get accurate, detailed information and gain a Clue about their true nature or weakness.
+ HIT: You get basic info but one detail is wrong - the GM tells you which part to doubt.
+ MISS: Your sensors give false readings; you're confidently misled and waste valuable time acting on bad data.
+
+6) Rusty Rest (Recovery +CON)
+When you power down or recharge your energy systems, roll+CON.
+ WIN: You wake up fully restored with all glitches cleared.
+ HIT: You recover some energy but a few glitches remain - pick one quirk that persists until next rest.
+ MISS: Your systems fail to charge properly; you wake with low energy and take Harm 1 from internal short-circuits.
+

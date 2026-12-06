@@ -1,0 +1,32 @@
+[I] Folk Hero Drunkard | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Folk Hero Drunkard is a lovable, hard-drinking rogue whose courage comes in bottles and wisdom arrives at last call. They stumble through danger with wit and luck rather than skill, turning disasters into triumphs through sheer drunken bravado. Their heroism is real but messy - every victory carries the seed of tomorrow's hangover, and their charm masks a deep fear of being sober enough to face what they've done.
+
+1) Liquid Courage (Risk +CON)
+When you down a drink to steel your nerves before facing something that frightens you, roll+CON.
+ WIN: The alcohol fuels genuine bravery; you act without hesitation and notice one detail others miss.
+ HIT: You feel brave but wobbly; pick one - you act boldly or you spot the danger clearly.
+ MISS: The drink hits too hard; you freeze for a moment while everyone watches, then lurch forward blindly.
+
+2) Stumble Into Fortune (Exploration +DEX)
+When your clumsiness or drunken misstep puts you in unexpected danger, roll+DEX.
+ WIN: Your stumble saves you; you land safely and discover something useful nearby.
+ HIT: You avoid the worst but create a new problem - attract attention, drop something important, or injure yourself (Harm 1).
+ MISS: Your clumsiness backfires badly; take Harm 2 and make the situation worse for everyone.
+
+3) Barfly's Charm (Social)
+You can always talk your way into a bar, out of a minor scrape, or onto someone's good side - but you owe them something. The GM tells you what favour you've incurred when you use this move.
+
+4) Last Call Heroism (Narrative +CHA)
+When everyone else has given up and you step forward drunk and desperate to save the day, roll+CHA.
+ WIN: Your reckless charge works; the immediate threat breaks or flees while others rally behind you.
+ HIT: You help but at a cost - take Harm 2, lose your drink money, or embarrass yourself publicly.
+ MISS: Your heroism backfires spectacularly; the threat grows bolder and someone blames you for it.
+
+5) Booze-Soaked Wisdom (Thematic +WIS)
+When you've been drinking long enough to see through pretence, choose one truth to speak aloud - but you must pick your target first: a person's hidden fear, a plan's fatal flaw, or the real reason someone is lying. They cannot deny what you say, though they may resent it deeply.
+
+6) Second Wind (Recovery +STR)
+When you're drunk, hurt, and told to give up, roll+STR. On a 10+, ignore all current Harm until the scene ends but then take Harm 3 as everything catches up with you. On a 7-9, push through for one more action before collapsing. On a miss, you try too hard - take Harm 2 now and again later when least expected.
+

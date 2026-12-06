@@ -1,0 +1,41 @@
+[I] Gypsy | Heart: 2
+Caster: Level I: Illusion (Charm, Divination)
+Signature: Looks(Exotic) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge, Esoteric)
+
+You read the world through performance and presence. Fortune-telling, dancing, singing, gifting - every interaction is a show where you weave others into obligations they happily accept. You project mastery over fate while remaining perpetually unsettled yourself, dependent on the next patron, the next bond, the next con. Your power lies in making people believe in what you create: curses that bite, gifts that bind, fortunes that foretell. The tragedy is simple - you can divine everyone's path but your own remains foggy, and every debt you collect brings you closer to owing one yourself.
+
+Cantrips: Make a coin vanish or reappear in someone's palm; read cards to reveal one true fact about the querent; sing a tune that makes listeners remember a forgotten detail; tie a knot that will not untie until spoken over three times; smell the wind and know if someone lies ahead on the path; make your voice carry twice as far or drop to a whisper heard by only one.
+
+1) Read Their Fate (Social +CHA)
+When you read someone's fortune, gaze into their eyes, or divine their path through cards or tea leaves, roll+CHA.
+ WIN: They must answer your question truthfully about their future or deepest desire. You gain a Clue about what will truly move them.
+ HIT: They answer truthfully but see something in your expression that troubles them; they ask you one question about yourself and you must answer honestly or take Harm 1.
+ MISS: Their fate reflects back at you - the GM tells you something true and unsettling about your own path, and they gain a Clue about your weakness.
+
+2) The Performance (Performance +DEX)
+When you put on a show for an audience - dance, sing, tell tales, work the crowd with spectacle - roll+DEX.
+ WIN: Choose two: mesmerise them into doing what you ask; steal something small from among them unnoticed; learn a secret whispered in the audience; slip away when it ends without anyone following.
+ HIT: Choose one of the above, but your performance reveals too much about yourself or draws unwanted attention from someone important who now remembers your face.
+ MISS: The show falls flat or goes wrong - you embarrass yourself publicly and whoever you were trying to impress gains social leverage over you.
+
+3) Curse Them Properly (Magic +INT)
+When you lay a curse on someone who has wronged you or your people, speaking the binding words with intent, roll+INT.
+ WIN: The curse takes hold immediately as you describe it; they feel its weight at once and know its source.
+ HIT: The curse will take hold, but not yet - the GM tells you when and how, and it may come in an unexpected form that surprises even you.
+ MISS: The curse finds someone else entirely - someone close to you or someone you need. You must lift it yourself or live with what you have done.
+
+4) Gift of Binding (Thematic)
+When you give someone a gift of real meaning - not bought but chosen, made, or inherited from your people - you may bind them to an obligation. Name the debt as you give the gift; they know exactly what it is. They can refuse both gift and debt together, but if they accept... they owe you. When you call in the debt, they must pay or suffer social ruin among their peers. The debt cannot exceed what a person of their standing could reasonably honour without destruction.
+
+5) Sleight and Swindle (Risk +CHA)
+When you run a con, pick pockets, palm objects, or work your hands while someone watches, roll+CHA.
+ WIN: You get what you came for clean; they never know and walk away satisfied.
+ HIT: You get it but leave something behind - a marked card, a witness who saw too much, or a trail that leads back to your camp. The GM tells you what.
+ MISS: Caught in the act with nothing gained and everyone's attention on you; they will not forget this.
+
+6) The Old Lore (Exploration +INT)
+When you need to know the customs, history, taboos, or hidden ways of any people - their sacred objects, old grudges, marriage laws, burial rites - roll+INT.
+ WIN: The GM tells you something true and useful that will help you navigate among them without offence.
+ HIT: You learn something true but it is not immediately useful; you must figure out how to apply this knowledge to your situation.
+ MISS: You learn something that sounds right but is wrong - a false custom, a made-up taboo, an invented history. You will not know until it causes trouble.
+

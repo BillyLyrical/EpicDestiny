@@ -1,0 +1,41 @@
+[II] Spy | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Duty) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The spy lives in shadows and second-hand identities, accomplishing great things through petty deceptions. They infiltrate, interrogate, recruit assets, and dispose of loose ends while maintaining elaborate cover stories that hang by threads of social convention. Their world is one of transactional relationships, constant pressure to perform, and the tragicomic irony that their importance rests on details so small no one else would notice - until it's too late.
+
+1) The Cover Story (Social +CHA)
+When you adopt or maintain an identity among those who might scrutinize you, roll+CHA. Your carefully constructed persona hangs by a thread of social convention and your own nerve.
+ WIN: You're accepted completely; no one suspects the fiction beneath your skin.
+ HIT: They accept you but notice something slightly off - a mannerism, accent, or detail that nags at someone's attention. The GM tells you what it is.
+ MISS: Your cover cracks at precisely the wrong moment; someone important sees through to who you really are and reacts accordingly.
+
+2) The Infiltration (Stealth +DEX)
+When you slip into a place where you're not expected or welcome, roll+DEX. Every shadow becomes your ally, every routine your opportunity.
+ WIN: You enter unseen and unheard, finding exactly what you came for without disturbing the careful balance of the place.
+ HIT: You get in but leave a trace - a displaced object, an altered schedule, or a momentary gap that someone might notice later. The GM tells you what you disturbed.
+ MISS: Your entrance is noticed; guards, cameras, or residents react to your presence and the element of surprise evaporates.
+
+3) The Interrogation (Social +INT)
+When you press someone for information they want to keep hidden, roll+INT. You read their tells, exploit their fears, and wear down their resistance with patient pressure.
+ WIN: They reveal the truth you seek, complete and unvarnished, often before they realize what they've given up.
+ HIT: They tell you what you need but withhold something crucial - a name, date, or connection that changes everything. The GM tells you what they're hiding.
+ MISS: They clam up or lie convincingly; worse, they now know you're probing their secrets and will be more careful next time.
+
+4) The Asset (Narrative +CHA)
+When you recruit someone to aid your mission or maintain contact with an existing source, roll+CHA. You offer them what they want most - money, protection, purpose, or revenge.
+ WIN: They commit fully and provide exactly what you need without question or hesitation.
+ HIT: They agree but have their own agenda running parallel to yours - the GM tells you what they're really after beneath the surface cooperation.
+ MISS: They balk or betray you; your network is compromised in a way that will come back to haunt you, as the GM reveals.
+
+5) The Disposal (Risk +DEX)
+When you eliminate a loose end, sabotage equipment, or clean up evidence of your operations, roll+DEX. Precision matters more than power here - one wrong move and everything unravels.
+ WIN: It's done perfectly - no trace remains and nothing else is affected. The world continues as if it never existed.
+ HIT: You accomplish it but create an unintended consequence - collateral damage, a broken mechanism, or a witness who shouldn't have been there. The GM tells you what went wrong.
+ MISS: The disposal fails catastrophically; the loose end tightens around you instead and becomes your problem to solve.
+
+6) The Debriefing (Thematic +WIS)
+When you report your findings or actions to your handlers and superiors, roll+WIS. You must present the truth in a way that serves both them and yourself - an art form unto itself.
+ WIN: They're impressed and reward you with resources, information, or advancement within the organization.
+ HIT: They accept your report but assign you a new task before you can rest - another mission, already planned by people who never got their hands dirty. The GM tells you what it is.
+ MISS: They're displeased; your mission is deemed inadequate and consequences follow as the GM decides - perhaps demotion, scrutiny, or worse.
+

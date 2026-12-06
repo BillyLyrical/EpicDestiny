@@ -1,0 +1,39 @@
+[I] Psychic | Heart: 2
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(None) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A Psychic perceives reality through layers of thought, memory, and possibility that others cannot see. They read minds like open books, glimpse futures as fragile threads, and heal wounds by reaching into the fabric of life itself. But their power comes at a cost - each use strains their mind, and those they influence often resent being touched without consent. Psychics walk between worlds: the physical realm where bodies suffer and die, and the mental realm where thoughts live forever. They are both healer and manipulator, prophet and intruder, always seeking to understand what lies beneath the surface of things.
+
+1) Precognition (Exploration +INT)
+When you have a moment of peace and quiet, you can glimpse the future. roll+INT.
+ WIN: Ask the GM one question about a possible future event or outcome. The GM answers truthfully.
+ HIT: Ask one question, but choose one: the vision is vague, it shows multiple possibilities, or you take Harm 1 (mental strain).
+ MISS: You see a vision of doom and take Harm 1 ongoing until you prevent it or it comes to pass.
+
+2) Psychic Eyes (Social +WIS)
+When you engage in conversation with someone, you may probe their surface thoughts. roll+WIS.
+ WIN: Ask one question from the list below; they must answer truthfully.
+ HIT: Ask one question, but choose one: they realize what you did, they give a vague answer, or someone else notices.
+ MISS: You get a false impression and they can probe your mind as well - ask them one question about yourself that you must answer truthfully.
+Questions: How are you most vulnerable? What are your present intentions? What do you not want me to know? What do you want from me? What secret pain do you carry with you?
+
+3) Psychic Surgery (Recovery +INT)
+When you touch someone who is hurt or sick and concentrate, roll+INT.
+ WIN: Heal them of 2 harm or one disease/condition/curse, and stabilize them if dying.
+ HIT: Heal them of 1 harm or one minor condition, but choose one: it's painful for them (Harm 1), it's exhausting for you (take Harm 1), or it leaves a visible mark on them.
+ MISS: You cause more harm or worsen their condition - they take Harm 1 and blame you for it.
+
+4) Telekinesis (Risk +DEX)
+When you use your psychic powers to manipulate physical objects or forces, roll+DEX.
+ WIN: You do it as you wish.
+ HIT: Choose one: it's unstable or temporary, it draws unwanted attention, or you take Harm 1 (ignore armour).
+ MISS: Something goes horribly wrong - the object breaks, flies in the wrong direction, or strikes someone nearby for Harm 1.
+
+5) Hypnosis (Social +CHA)
+When you look into someone's eyes and speak with authority, you can plant a suggestion in their mind. roll+CHA.
+ WIN: They do what you want, as long as it's not obviously harmful to them or others.
+ HIT: They do what you want, but choose one: they realize what you did later, they resist and take Harm 1 (ap), or someone else notices and intervenes.
+ MISS: They snap out of it and react badly - they become hostile or flee.
+
+6) Psychic Shield (Thematic)
+Your mind naturally resists psychic intrusion. When someone attempts to read your thoughts or control you psychically, they must overcome your mental resistance - the GM will call for them to roll+INT against your WIS modifier.
+

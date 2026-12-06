@@ -1,0 +1,44 @@
+[Tier II] Dragonborn Paladin | Heart: 4
+Caster: Level I: Divine (Holy, Restoration)
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Combat)
+
+A noble warrior whose draconic bloodline fuels sacred oaths sworn to protect the innocent. Their fire breath and divine smites make them a frontline champion, yet their grandiose vows often outpace their mortal endurance, leaving allies singed and enemies amused by the gap between proclamation and performance.
+
+Cantrips: Ignite a flame that burns without fuel; speak in an echoing voice from afar; close minor wounds with warmth; make eyes glow like embers briefly; produce an unsettling low rumble; bless a weapon to shine faintly for one hour.
+
+1) Draconic Breath (Combat +STR)
+When you unleash your breath weapon in combat, roll+STR.
+ WIN: Your fire scorches all enemies in the line; they take Harm 2 and must retreat or face you alone.
+ HIT: Choose one: deal Harm 1 to all targets but singe an ally's cloak; deal Harm 2 to foes but leave yourself gasping and exposed; your breath misses its mark, igniting something valuable instead.
+ MISS: The fire escapes control - take Harm 1 from the blast and an enemy seizes the opening to strike you.
+
+2) Divine Smite (Magic +WIS)
+When you channel holy power into a single devastating blow, roll+WIS.
+ WIN: Your weapon blazes with divine light; deal Harm 3 and your foe is stunned, unable to act until after you move.
+ HIT: Choose one: deal Harm 2 but the effort leaves you shaken (-1 ongoing); deal Harm 3 but your smite draws the attention of a lurking greater evil; your blow lands true but cracks your weapon.
+ MISS: The divine energy recoils - take Harm 1 and your holy radiance flickers out, leaving you vulnerable to unholy foes until you pray.
+
+3) Aura of Protection (Recovery +CHA)
+When you stand between harm and those you protect, roll+CHA.
+ WIN: Your presence shields everyone nearby; the next Harm they would take is reduced by one step.
+ HIT: Choose one: your aura protects them but leaves you open to a counterattack; your protection holds for only a moment before fading; your sacred glow reveals your position to hidden enemies.
+ MISS: Your aura wavers - the harm reaches its target and you feel their pain as Harm 1 yourself.
+
+4) Lay on Hands (Recovery +WIS)
+When you press your palms against wounds, yours or another's, roll+WIS.
+ WIN: Warmth flows through them; clear two steps of Harm from the wounded person.
+ HIT: Choose one: clear one step of Harm but exhaust yourself (-1 ongoing); clear two steps but the healing draws unwanted attention from dark forces; your touch mends flesh but leaves a faint permanent mark.
+ MISS: The wound resists - take Harm 1 as the injury's corruption touches you, and the wounded person feels no relief.
+
+5) Dragon's Resolve (Risk +CON)
+When a devastating blow strikes you down, roll+CON.
+ WIN: Your draconic blood surges; shrug off the damage entirely and rise again with Harm cleared.
+ HIT: Choose one: endure the blow but your scales crack, leaving you marked as a threat to all who know dragonkind; survive but take -1 ongoing until you rest; the wound closes but leaves you permanently changed in some small way.
+ MISS: The blow overwhelms you - take Harm 3 and fall prone, your draconic heritage offering no protection this time.
+
+6) Oath of Virtue (Social +CHA)
+When you invoke your sacred oath to inspire allies or intimidate foes, roll+CHA.
+ WIN: Your words strike like a hammer; allies gain courage to act boldly and enemies hesitate, giving you the advantage.
+ HIT: Choose one: your oath inspires but offends someone important present; your words rally allies temporarily before fading; your proclamation draws unwanted attention from powerful observers.
+ MISS: Your oath falls flat - an ally doubts your commitment or a foe laughs at your vows, and you feel the weight of that doubt as Harm 1 to your pride.
+

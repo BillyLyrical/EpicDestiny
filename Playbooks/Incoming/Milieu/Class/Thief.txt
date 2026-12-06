@@ -1,0 +1,38 @@
+[I] Thief | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A thief lives by taking what others guard and leaving before they realise it is gone. They move through the world as a shadow, reading people's greed and fear to find openings. Their hands are quick, their tongue quicker still; they know that most locks yield to patience and most secrets can be bought or stolen. A thief trusts no one completely but keeps friends everywhere - useful contacts who owe favours or hold compromising information. They crave security through possessions yet live precariously, always one mistake from exposure. Their art is not merely theft but the entire economy of hidden value: what things are worth versus what they cost to acquire, and how much leverage a well-timed secret carries.
+
+1) Sneak (Stealth +DEX)
+When you move unseen or unheard through an area where detection matters, roll+DEX.
+ WIN: You pass completely undetected and reach your destination in position to act.
+ HIT: You remain mostly hidden but choose one: leave a trace behind, make slight noise, or be partially visible from one direction.
+ MISS: Someone spots you clearly and knows exactly where you are standing.
+
+2) Steal (Risk +DEX)
+When you take something from someone's possession or secure location without permission, roll+DEX.
+ WIN: You acquire the item without anyone noticing it is missing.
+ HIT: You get the item but choose one: leave a clue to your involvement, make noise that draws attention elsewhere, or take Harm 1 in the process.
+ MISS: Your attempt fails and someone notices you trying; they now watch for further attempts.
+
+3) Lie (Social +CHA)
+When you tell someone something untrue as if it were fact, roll+CHA.
+ WIN: They believe you completely and act on your words without question.
+ HIT: They accept your story but choose one: harbour private doubts, plan to verify later independently, or demand something in return for their belief.
+ MISS: They see through the lie immediately and use your deception against you socially.
+
+4) Tinker (Exploration +INT)
+When you pick locks, disable traps, or manipulate mechanical devices with tools, roll+INT.
+ WIN: You succeed cleanly; choose one: leave no trace of your work, learn how the mechanism operates, or prepare it for future use.
+ HIT: You accomplish your goal but choose one: consume supplies in the attempt, create noise that might attract attention, or trigger a minor secondary effect.
+ MISS: The device breaks or malfunctions worse than before; if it was a trap, it activates fully against you.
+
+5) Backstab (Combat)
+When you attack someone who does not expect violence from your position at this moment, deal your damage and choose one: slip away unseen immediately, steal something visible from their person, or leave them stunned and unable to act for a few moments. They now know precisely where you struck from.
+
+6) Blackmail (Social +INT)
+When you threaten someone with information or evidence that would embarrass or harm them if revealed, roll+INT.
+ WIN: They comply fully with your demands; choose one: they erase all evidence of the transaction, keep silent permanently about what you know, or owe you a significant favour.
+ HIT: They agree to your terms but choose one: cheat you on minor details, demand something small in return later, or tell trusted associates about your methods eventually.
+ MISS: They reject your threat outright and expose your approach to someone who can retaliate against you.
+

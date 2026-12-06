@@ -1,0 +1,41 @@
+[II] Orc Engineer | Heart: 4
+Signature: Looks(Ragged) Background(Military) Drive(Curiosity) Weapon(Improvised) Armour(Heavy) Mobility(Vehicle) Kit(Technical)
+
+The Orc Engineer is a mad tinkerer driven by primal necessity to build war machines from battlefield scrap. Their creations are brutal, unstable extensions of themselves - often developing minds of their own or turning on their creator. Every triumph is tempered by the risk of disaster; every invention demands a price in blood, soul, or sanity. This is not brilliant engineering but desperate ingenuity forged in fire and desperation, where surviving the chaos you unleash counts as victory.
+
+1) Scrapheap Visionary (Crafting +INT)
+When you salvage materials from the battlefield to build something new, roll+INT.
+ WIN: You create a functional and deadly contraption that works as intended.
+ HIT: The machine works but is unstable - it may break or backfire at a critical moment.
+ MISS: The creation collapses; materials explode or crumble, dealing Harm 1 to you and nearby allies.
+
+2) Blood and Gears (Risk +CON)
+When you power a machine with your own blood or the blood of a fallen foe, roll+CON.
+ WIN: The machine roars to life with enhanced power and efficiency.
+ HIT: It works, but the blood fuels dark energy - it may develop a mind of its own or demand more blood soon.
+ MISS: Something terrible awakens within the machine; it turns on you for Harm 2.
+
+3) Rustborn Resilience (Recovery +WIS)
+When you repair a damaged machine in the heat of battle, roll+WIS.
+ WIN: The machine is fully restored and fights with renewed vigour.
+ HIT: Repaired but temporary - it will break down again soon under stress.
+ MISS: Your repairs cause catastrophic malfunction; the machine harms you or allies for Harm 1.
+
+4) Echoes of the Foundry (Magic +CHA)
+When you commune with the spirits of the forge to improve your designs, roll+CHA.
+ WIN: The spirits grant insight; your next creation is more powerful or efficient.
+ HIT: They help but demand a toll - a piece of your soul or sacrifice of precious materials.
+ MISS: The spirits are angered and curse your work; it fails or turns against you.
+
+5) Scrapmetal Titan (Combat +STR)
+When you pilot a massive war machine into battle, roll+STR.
+ WIN: You dominate the battlefield, dealing massive damage and shrugging off attacks.
+ HIT: Powerful but unwieldy - causes collateral damage or draws attention of greater threat.
+ MISS: The machine breaks down or goes out of control, becoming danger to everyone for Harm 2.
+
+6) Sparks of Madness (Risk +INT)
+When you push a machine beyond its limits, roll+INT.
+ WIN: The machine performs a miraculous feat that turns the tide of battle.
+ HIT: It succeeds but is damaged or destroyed in the process.
+ MISS: The machine explodes or malfunctions catastrophically for Harm 2 to nearby creatures.
+

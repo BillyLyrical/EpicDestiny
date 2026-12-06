@@ -1,0 +1,46 @@
+[II] The Terrorist | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Rebellion) Weapon(Improvised) Armour(None) Kit(Subterfuge)
+
+A fanatic who weaponises fear itself. You do not merely attack; you send messages written in smoke, shrapnel and silence. Your ideology demands sacrifice - others' first, yours eventually. You blend into crowds while planning their ruin, leaving calling cards that turn cities into trembling children waiting for the next knock at midnight.
+
+Cantrips:
+- Dead Man's Switch: Vest detonates if tampered with or code not entered regularly
+- Voice-Changer Payphone: Routes calls through multiple lines, disguising voice and location
+- False Flag Gear: Disguises and planted evidence framing rival groups or authorities
+- The Human Bomb: Coerced pawn unaware they carry a triggered explosive device
+- Media Circus: Pre-recorded messages timed to broadcast after you strike elsewhere
+- Smoke and Mirrors: Fake bomb threat at major event drawing security from real target
+
+1) You Should Be Afraid (Social +CHA)
+When you publicly announce a threat or ultimatum to authorities or the masses, roll+CHA.
+ WIN: Choose 2. Authorities waste resources on a decoy target. A prominent figure panics openly before the public. Your message spreads uncontrollably through media channels. You gain a temporary fanatic follower among listeners. Security tightens everywhere except your actual target.
+ HIT: Choose 1 from above.
+ MISS: Someone mocks your threat, exposes your bluff, or turns it into a joke that undermines all future warnings you issue.
+
+2) The Clock is Ticking (Risk +INT)
+When you set a timed explosive or trap for a specific target, roll+INT.
+ WIN: Perfectly placed and devastating. If not disarmed, the target suffers Harm 3 and the blast destroys their position entirely.
+ HIT: It works but choose one. Timer is visible, giving heroes a slim chance. Blast deals only Harm 1 instead of 3. You leave behind a clue to your next move. Detonation triggers alarms across the district. Someone nearby takes Harm 2 from shrapnel.
+ MISS: The device detonates early or fails entirely, exposing your position and alerting every enemy within earshot.
+
+3) A Message in Blood (Thematic +WIS)
+When you leave behind a gruesome signature or calling card after an attack, roll+WIS.
+ WIN: Your act paralyzes the city with dread. Authorities overreact, causing collateral damage to their own operations and morale. Gain a Clue about their response patterns and weaknesses.
+ HIT: The terror lands but someone recognizes a personal touch in your work - they gain a Clue pointing toward your identity or location.
+ MISS: The signature is misinterpreted or attributed to a rival faction, confusing your message entirely and emboldening those you meant to frighten.
+
+4) The Cause is Everything (Choice/Trade-Off)
+When you sacrifice something valuable for your ideology - a comrade, safehouse, gear, or personal safety - state what you give up and its fictional consequence. Gain a Clue about enemy vulnerabilities OR force an NPC to reveal their true position. If the sacrifice is truly irreplaceable, the GM must honour a greater fictional shift: enemies become visibly shaken, divided, or abandon their current operation in panic.
+
+5) Nowhere is Safe (Stealth +DEX)
+When you disappear into the city after an attack while being pursued, roll+DEX.
+ WIN: You vanish without a trace; pursuers lose you entirely and must regroup elsewhere.
+ HIT: You escape but choose one. Leave behind a minor clue for them to follow. Abandon gear or supplies you were carrying. Take Harm 1 from the pursuit itself.
+ MISS: They catch up to you - you must fight, flee into worse territory, or surrender something valuable to buy your freedom.
+
+6) The Puppetmaster (Social +CHA)
+When you manipulate others into acting on your behalf without revealing yourself, roll+CHA.
+ WIN: They obey perfectly, believing it is their own choice. You gain a Clue about what they learn through the task.
+ HIT: They comply but choose one. Hesitate at a key moment when pressure mounts. Later realize they were used and seek revenge against you. Report back to someone you know about the encounter.
+ MISS: They discover your manipulation immediately and turn on you or expose your scheme publicly to everyone involved.
+

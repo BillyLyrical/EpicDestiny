@@ -1,0 +1,49 @@
+[II] Chulainn | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+The Chulainn godling is both hero and monster, a storm of war wrapped in mortal flesh. You carry the blood of Lugh in your veins and the curse of the ríastrad in your bones. Every oath you swear binds you tighter to a destiny that demands glory at the cost of humanity itself. Will you die with honour, or live long enough to become a legend feared even by gods?
+
+Cantrips:
+- Hound's Snarl: Your voice carries the growl of Cu Chulainn's namesake, unnerving beasts within earshot.
+- Hero's Glow: In battle your skin gleams faintly, making you a beacon for allies to rally around.
+- Feat of the Fianna: Perform one impossible athletic stunt - leap across chasms or scale sheer walls as if gravity were suggestion.
+- Spear's Memory: Your weapon hums when near a foe it has wounded before, guiding your hand.
+- Warrior's Breath: Exhale mist that swirls like phantom armies, confusing and delaying pursuers.
+- Oath-Knot: Tie a knot that only the worthy can undo; use it to seal bargains or bar doors against the unproven.
+
+1) Ríastrad (COMBAT +CON)
+When you let the battle fury take hold of your body, roll+CON.
+ WIN: Your form warps into something monstrous and terrible. Deal Harm 3 to all enemies within reach; they must flee or face you alone - pick one enemy who stands firm.
+ HIT: The fury transforms you but clouds your mind. Deal Harm 2 to the nearest enemy, but you cannot tell friend from foe until this scene ends.
+ MISS: The ríastrad seizes you completely. You deal Harm 3 to everyone around you - enemies and allies alike - then collapse exhausted when it passes.
+
+2) Gáe Bolg's Curse (COMBAT +STR)
+When you hurl your spear at a named foe, declaring them marked for death, roll+STR.
+ WIN: The spear finds its mark unerringly. Deal Harm 4 to that foe; their wound cannot be healed by ordinary means until the spear is retrieved or they die.
+ HIT: The spear strikes true but hungers more. Deal Harm 3 to your target, and you must strike another enemy before retrieving it or take Harm 1 from its thirst.
+ MISS: The spear misses but the curse takes root elsewhere. Your target escapes unharmed, but someone else nearby - choose an ally or bystander - suffers Harm 2 as the curse seeks a new host.
+
+3) Oath of the Hound (SOCIAL +CHA)
+When you swear a geas upon yourself or another in the sight of witnesses, roll+CHA.
+ WIN: The oath binds all who hear it. You gain a Clue about how to fulfil it, and anyone who breaks faith with this vow suffers Harm 1 when next they lie.
+ HIT: The geas takes hold but at a cost. You learn what must be done, but your body marks the obligation - describe one physical change that reminds you until fulfilment.
+ MISS: The oath binds you too tightly. You gain no insight into how to fulfil it, and breaking any promise - even small ones - now inflicts Harm 1 on you until this geas is complete.
+
+4) Champion's Stand (THEMATIC +WIS)
+When you plant yourself at a threshold or chokepoint against overwhelming odds, roll+WIS.
+ WIN: None may pass while you draw breath. All enemies who attempt to advance must first deal with you, and they suffer Harm 1 from your unyielding presence each exchange.
+ HIT: You hold the line but pay for it. Enemies cannot pass without fighting through you, but after three exchanges you take Harm 2 as exhaustion claims you.
+ MISS: Your stand inspires others to join - or flee. Pick one: allies rally to fight beside you at this threshold, or enemies press forward with renewed fury dealing Harm 1 to all who stand with you.
+
+5) Lugh's Blood (MAGIC +INT)
+When you call upon your divine heritage in a moment of need, roll+INT.
+ WIN: The sun favours you directly. Choose one: your weapons blaze and deal an extra Harm 1, your words carry prophetic weight granting a Clue to all who hear, or you shine blindingly forcing enemies to look away.
+ HIT: Divine light touches you but briefly. Gain one of the above effects for this scene only, then shadows cling to you - you take Harm 1 as the borrowed power fades.
+ MISS: You reach too far into godhood. The light comes but it is wrong - describe how your divine heritage manifests in an unsettling way that frightens allies and enemies alike.
+
+6) Hero's Portion (RECOVERY +DEX)
+When you feast among warriors or claim your share of spoils after battle, roll+DEX.
+ WIN: The meal invigorates body and spirit. You and all who eat with you recover from Harm 1, and tales of your deeds spread - gain a Clue about someone who now knows your name.
+ HIT: The feast stirs rivalries as well as strength. Recover from Harm 1 yourself, but one companion challenges you to prove your worth through combat or boast.
+ MISS: Your portion draws unwanted attention. You recover nothing, and someone at the table - enemy or otherwise - makes a claim against you that must be settled before you leave.
+

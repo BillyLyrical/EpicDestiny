@@ -1,0 +1,38 @@
+[II] Navy SEAL | Heart: 3
+Signature: Looks(Unassuming) Background(Military) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Subterfuge)
+
+The Navy SEAL is a professional killer who has seen too much to believe in clean victories or honourable enemies. They operate in the grey zone between war and crime, using whatever tools work - silence, traps, pain, deception. Their cynicism is not bitterness but clarity; they know what people will do when pushed, and they are never surprised. This makes them invaluable on missions where failure means death and success means no one ever knows what happened. But it also isolates them, because their detachment reads as coldness to those who still care about the cost of getting things done.
+
+1) Silent Takedown (COMBAT +DEX)
+When you close with a target unseen and strike to kill, roll+DEX.
+ WIN: They drop dead without sound; no one notices.
+ HIT: You kill them but leave a trace - a dropped item, scuff mark, or witness who saw the aftermath.
+ MISS: Your attack is seen or heard; the target fights back or raises an alarm before dying.
+
+2) Booby Trap (CRAFTING +INT)
+When you rig an area to ambush or delay enemies, roll+INT.
+ WIN: The trap triggers perfectly, dealing Harm 3 and catching them completely off guard.
+ HIT: It works but is unstable - it deals Harm 1 to anyone nearby when triggered, including allies.
+ MISS: You misjudge the mechanism; it fails to trigger or harms you as you set it (Harm 2).
+
+3) Enhanced Interrogation (SOCIAL +CHA)
+When you apply pressure beyond polite questioning to extract information, roll+CHA.
+ WIN: They break and give you exactly what you need, plus one more detail they did not know you wanted.
+ HIT: They talk but the process leaves them hysterical or suicidal; your team must deal with the aftermath.
+ MISS: They dig in harder or die before talking; someone notices how far you went.
+
+4) Urban Ghost (STEALTH +WIS)
+When you move through hostile territory relying on instinct and experience rather than cover, roll+WIS.
+ WIN: You pass completely unseen, even by those actively searching for you.
+ HIT: You remain hidden but must abandon something valuable or take a longer route that costs time.
+ MISS: Your instincts mislead you; you walk into a patrol or trigger an alarm.
+
+5) Extraction Specialist (RISK +DEX)
+When you snatch a target from hostile ground and get them out alive, roll+DEX.
+ WIN: You bring them back clean and unharmed, leaving no trace of the operation.
+ HIT: The extraction is messy - the target takes Harm 1 or you leave behind evidence that will be found later.
+ MISS: You lose the target in the chaos; they are captured or killed while you escape alone.
+
+6) Cynical Detachment (THEMATIC)
+When you respond to stress, danger, or absurdity with professional dark humour or world-weary pragmatism instead of panic or idealism, choose one: gain Clue 1 about what is really going on; reduce Harm 1 you would take by not caring as much; or make an NPC hesitate by reflecting their pretensions back at them. However, someone nearby must notice your detachment and react - either bonding with you over shared cynicism or resenting your lack of empathy.
+

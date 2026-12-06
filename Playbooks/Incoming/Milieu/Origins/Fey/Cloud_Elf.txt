@@ -1,0 +1,56 @@
+[II] Cloud Elf | Heart: 2
+Caster: Level II: Primal (Weather)
+Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Weapon(Light) Armour(None) Mobility(Augmented) Kit(Esoteric)
+
+Born between earth and sky, the Cloud Elf drifts through mortal affairs like a wisp of high-altitude mist. They speak in weather metaphors, forget to eat when lost in contemplation, and treat gravity as a temporary inconvenience rather than law. Their detachment is genuine but not cold; they care deeply about mortals while remaining fundamentally unable to understand why anyone would choose the ground over the endless blue.
+
+Cantrips:
+- Summon a gentle breeze to cool the air or rustle papers
+- Create a small puff of mist that obscures vision briefly
+- Make your voice carry on the wind to distant ears
+- Cause raindrops to fall in a specific pattern
+- Lightly lift an object as if caught in updraft
+- Predict weather changes within the next hour
+
+1) Zephyr Step (Risk +DEX)
+When you move with the grace of the wind, roll+DEX.
+ WIN: Glide effortlessly across gaps or scale heights, leaving no trace and avoiding all harm.
+ HIT: Succeed but draw attention or leave yourself exposed to a threat.
+ MISS: The winds betray you; drift helplessly away from your destination into danger.
+
+2) Skyward Bond (Magic +WIS)
+When you call upon the spirits of the sky for aid, roll+WIS. Choose one effect:
+- Summon a gust to carry you or an ally to safety
+- Call down mist to obscure movements or extinguish flames
+- Request guidance, gaining insight into a hidden path or danger
+ WIN: The effect is powerful and precise.
+ HIT: Aid is partial or comes with a cost (wind too strong, mist too thick, guidance cryptic).
+ MISS: Spirits are angered; you attract unwanted attention or chaos.
+
+3) Cloudform (Stealth +INT)
+When you blend into the clouds or mist to hide, roll+INT.
+ WIN: Become nearly invisible as long as you stay still; may reveal yourself dramatically at any time.
+ HIT: Hidden but must hold your breath and stay perfectly still; effect ends if you move or act.
+ MISS: Your form flickers into a grotesque parody of yourself, drawing immediate attention from all nearby creatures.
+
+4) Stormcaller's Wrath (Combat +CHA)
+When you unleash the fury of the storm against foes, roll+CHA. Choose one effect:
+- Lightning strikes a single target for Harm 3
+- Thunderclap disorients all enemies within earshot
+- Localized storm obscures vision and hinders movement
+ WIN: The effect is devastating and precise.
+ HIT: Storm is wild; it may harm allies or yourself as well.
+ MISS: Storm spirals out of control, catching you in its chaos.
+
+5) Windsinger's Melody (Performance +CHA)
+When you sing or play a melody to calm or inspire, roll+CHA.
+ WIN: Powerful lasting effect; reduce an ally's current Harm by 1 or a hostile creature calms entirely.
+ HIT: Effect is temporary or limited to a single target only.
+ MISS: Your melody attracts unwanted attention or stirs up restless spirits nearby.
+
+6) Skyward Refuge (Exploration +WIS)
+When you create a safe haven floating in the clouds, roll+WIS.
+ WIN: Summon a sturdy, well-hidden refuge providing perfect safety for you and your allies.
+ HIT: Refuge is fragile or exposed; it may collapse or be discovered soon.
+ MISS: Refuge fails to form, or you accidentally summon a dangerous creature instead.
+

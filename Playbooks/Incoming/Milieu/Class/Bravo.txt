@@ -1,0 +1,41 @@
+[I] Bravo | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Italian Renaissance Bravo is a duelist, poet, and schemer as comfortable with a rapier as a sonnet. They thrive in the shadowy world of city-states where reputation is everything and every action is a performance for an audience real or imagined. Their grand artistic self-image constantly collides with petty reality - they crave admiration while working in shadows, swear by honour while relying on deception, and turn bloody violence into elegant theatre.
+
+1) The Duelist's Grace (COMBAT +DEX)
+When you engage in a one-on-one duel or test of skill against a single opponent, roll+DEX.
+ WIN: You disarm or disable them with lethal precision; they yield or fall.
+ HIT: You gain the upper hand but your flourish leaves you open - take Harm 1 or lose the crowd's favour.
+ MISS: Your arrogance betrays you; you are humiliated and wounded (Harm 2).
+
+2) A Whisper in the Piazza (SOCIAL +CHA)
+When you spread a rumour, secret, or half-truth to manipulate others' actions, roll+CHA.
+ WIN: They act as you desire, believing it their own idea; gain a Clue about their true intentions.
+ HIT: Choose one: they are swayed but become suspicious of you, or they demand a favour in return before acting.
+ MISS: Your scheme unravels publicly; your reputation takes a hit and they turn against you.
+
+3) A Mask of Many Faces (STEALTH +INT)
+When you adopt a disguise or false identity to infiltrate or deceive, roll+INT.
+ WIN: You blend in seamlessly; no one questions your presence or purpose.
+ HIT: Choose one: you pass unnoticed but slip up under pressure, or you attract the wrong kind of attention while maintaining cover.
+ MISS: Your disguise fails spectacularly and you are exposed to those you meant to fool.
+
+4) The Patron's Favour (THEMATIC)
+When you call upon a powerful ally or patron to bail you out of trouble, choose one:
+- They provide exactly what you need now; no strings attached.
+- They help, but expect something in return later.
+- You borrow their authority temporarily; repay the debt soon.
+
+5) Strike from the Shadows (RISK +DEX)
+When you ambush an enemy or exploit their momentary weakness from concealment, roll+DEX.
+ WIN: Your attack is swift and deadly; deal Harm 3 and leave no trace of your involvement.
+ HIT: You land your blow (Harm 2) but your presence is revealed - choose one: you are cornered by others, or you leave behind evidence linking you to the strike.
+ MISS: Your ambush fails; you are caught in a compromising position and take Harm 1 from their counter-attack.
+
+6) Invoke the Bravo's Code (SOCIAL +CON)
+When you invoke your personal honour or reputation to justify an action or command deference, roll+CON.
+ WIN: Your reputation shields you; others defer to your judgement and back down.
+ HIT: Choose one: you must make a sacrifice to uphold your honour (lose something of value), or you gain a rival who publicly seeks to undermine you.
+ MISS: Your actions are seen as hypocritical; your reputation suffers and someone calls you out as a fraud.
+

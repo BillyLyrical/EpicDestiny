@@ -1,0 +1,42 @@
+[II] Scout | Heart: 2
+Signature: Looks(Unassuming) Background(Rural) Drive(Survival) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The party's first eyes and last line of warning. You walk ahead where no one else wants to go, reading the land for signs of what hunts and what is hunted. Your value lies in being expendable - you get killed so they don't have to be. You know this, accept it, and still do it because someone has to see what's coming. The irony isn't lost on you: the more useful you are, the more alone you become.
+
+1) Scout Ahead (Exploration +WIS)
+When you move ahead of the party to spot danger or opportunity before it reaches them, roll+WIS.
+ WIN: You see both the threat and the opening; warn the party with time to prepare.
+ HIT: You spot one but not the other; the party is ready for what you saw but surprised by what you missed.
+ MISS: You walk straight into an ambush or trap yourself; the party must come to your aid or leave you behind.
+
+2) Read the Land (Exploration +INT)
+When you follow tracks, signs, or traces left by someone or something that passed through, roll+INT.
+ WIN: You find them and learn one useful detail about their condition, numbers, or intentions.
+ HIT: You find them but they know you're tracking them; they've prepared or are waiting for you.
+ MISS: You lose the trail entirely or follow it to something worse than what you were hunting.
+
+3) Vanish (Stealth +DEX)
+When you hide yourself from sight and sound in your surroundings, roll+DEX.
+ WIN: You become unseen and unheard; reposition freely without being detected.
+ HIT: You're hidden but must choose one cost: leave gear behind, expose yourself to environmental danger, or reveal your position to one ally.
+ MISS: You're spotted immediately at a disadvantage; take Harm 1 from the surprise attack.
+
+4) Snipe (Combat +DEX)
+When you fire a ranged weapon at someone from concealed position, roll+DEX.
+ WIN: Deal Harm 2 and remain hidden; choose one: avoid retaliation, create an opening for an ally, or impress a witness.
+ HIT: Deal Harm 1 but choose one cost: your position is revealed, the shot attracts unwanted attention, or you must move to a new spot immediately.
+ MISS: You miss entirely; all eyes turn toward your shot and you're exposed - take Harm 1 from return fire.
+
+5) Hunter's Rest (Recovery +WIS)
+When you establish a shelter in the wild for yourself or others, roll+WIS.
+ WIN: Choose three benefits.
+ HIT: Choose two benefits.
+ MISS: Choose one benefit, and something finds your shelter tonight.
+ Benefits: Ambuscade - hidden from those who don't know to look; Vantage Point - anyone staying sharp here always succeeds; Sanctuary - anyone resting here recovers fully instead of partially; Provisions - usable food or water nearby; Watchfire - early warning of any approach.
+
+6) Scout's Word (Social +CHA)
+When you make a promise to someone about what you'll find, do, or deliver, roll+CHA.
+ WIN: They believe you completely and commit fully to your word.
+ HIT: They believe you but demand something in return or attach conditions to their trust.
+ MISS: They don't trust you; suspect you're hiding information or setting them up for failure.
+

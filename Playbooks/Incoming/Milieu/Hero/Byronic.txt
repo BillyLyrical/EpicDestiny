@@ -1,0 +1,41 @@
+[I] Byronic | Heart: 2
+Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Byronic hero feels everything intensely and acts without hesitation. They cultivate mystery around their past, rebel against authority with bold gestures, and draw others in with magnetic charisma only to push them away through inner demons. Their grand romantic ideals constantly collide with petty reality, creating both comedy and tragedy. Every success carries a personal cost; every redemption attempt risks deeper sin.
+
+1) Byronic Passion (Performance +CHA)
+When you act on intense emotion - love, rage, grief, desire - roll+CHA.
+ WIN: Everyone present is moved by your feeling; they cheer if joyful, mourn if grieving, or fight alongside you if enraged.
+ HIT: You move them but choose one: you say something embarrassing that cannot be unsaid, you reveal a private truth about yourself to the group, or one person takes personal offence and will hold it against you.
+ MISS: Your passion blinds you; you misread everyone's reaction and your outburst makes things worse - someone flees, laughs at you, or turns on you in anger.
+
+2) Byronic Mystery (Social +INT)
+When you cultivate an air of enigma - hinting at secrets, concealing motives, revealing just enough to intrigue - roll+INT.
+ WIN: Someone becomes obsessed with understanding you; they offer you information, access, or a favour to learn more about your past.
+ HIT: They're intrigued but suspicious; choose one: they watch you closely for deception, they tell others about their suspicions, or they test you in a way that could expose you.
+ MISS: Your mystery reads as dishonesty; someone calls you out publicly and demands straight answers right now.
+
+3) Byronic Rebellion (Risk +DEX)
+When you defy authority, break convention, or risk everything on a bold gesture - roll+DEX.
+ WIN: You succeed spectacularly; witnesses are inspired to join your cause or at least admire your courage openly.
+ HIT: You succeed but choose one: you suffer Harm 1 from the backlash, you make a powerful enemy who will remember this, or you must flee before they can retaliate.
+ MISS: They crush your rebellion; you're captured, humiliated publicly, or forced to submit in a way that shames you deeply.
+
+4) Byronic Magnetism (Social +CHA)
+When you draw someone to you with your presence - charm, beauty, intensity, force of personality - roll+CHA.
+ WIN: They are captivated and agree to what you want; they follow you, trust you, or yield to your request.
+ HIT: They're drawn in but ask for something in return; choose one: a favour they'll call in later, physical intimacy, or personal information about yourself.
+ MISS: Your attempt backfires; they recoil from you with disgust or fear and tell others of your failed advance.
+
+5) Byronic Shadow (Thematic +CON)
+When you confront your inner demons - guilt, rage, lust, despair, the parts of yourself you hide - roll+CON.
+ WIN: You master your shadow; it strengthens you and you act with terrible clarity and purpose.
+ HIT: You face it but choose one: you suffer Harm 1 as it claws at you, you lose control for a moment and hurt someone nearby, or you're left shaken and vulnerable to it again soon.
+ MISS: Your shadow overwhelms you; you act on your worst impulse - cruelty, selfishness, violence - and cannot stop yourself.
+
+6) Byronic Redemption (Narrative +WIS)
+When you sacrifice something precious to atone for a sin or wrong - roll+WIS.
+ WIN: Your sacrifice is witnessed and meaningful; the debt is paid and you feel genuine peace for the first time in ages.
+ HIT: You find some redemption but choose one: it costs you dearly in material terms, someone else must suffer for your atonement, or the wrong is only partially righted.
+ MISS: Your attempt fails or makes things worse; the sin remains and now there's shame added to it - everyone sees your failure.
+

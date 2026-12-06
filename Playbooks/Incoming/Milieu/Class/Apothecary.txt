@@ -1,0 +1,47 @@
+[II] Apothecary | Heart: 2
+Caster: Level I - Primal (Flora)
+Signature: Looks(Eccentric) Background(Trade) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Medical)
+
+The apothecary walks between life and death with a mortar and pestle in one hand and a ledger of debts in the other. Every remedy is also a poison; every healing creates an obligation that can be collected later. You deal in humours, herbs, and hidden truths - diagnosing not just ailments but ambitions, prescribing not just cures but consequences. Nobles seek your poisons as eagerly as your antidotes, and you oblige with equal professionalism. Your shop is a parlour of secrets where the sick come to be saved or destroyed, depending on who pays and what they've promised.
+
+Cantrips:
+- Brew a cup of tea that calms or invigorates the drinker
+- Identify any herb, plant, or fungus by sight and smell alone
+- Cause a small wound to close with poultice and whispered words
+- Make a bitter draught taste pleasant enough to swallow willingly
+- Preserve fresh herbs so they never wilt or lose potency
+- Detect poison in food, drink, or salve within arm's reach
+
+1) Brew of Life and Death (CRAFTING +INT)
+When you craft a potion, poultice, or remedy for a specific purpose, roll+INT.
+ WIN: You create exactly what you intended - potent healing elixir, deadly poison, or transformative concoction ready to use.
+ HIT: It works but has an unintended side effect (Harm 1 to first user) or requires a rare ingredient you must source before it's complete.
+ MISS: The creation backfires - Harm 2 to whoever takes it first, and the recipe is ruined beyond salvage.
+
+2) The Physician's Bargain (SOCIAL +CHA)
+When you offer medical services in exchange for a favour, secret, or allegiance, roll+CHA.
+ WIN: They agree to your terms and uphold their end - for now. You gain Clue about their deepest vulnerability.
+ HIT: Choose 1: They agree but demand something extra; they twist the terms to their advantage; word of your tactics spreads among their circle.
+ MISS: They refuse, expose your manipulative approach publicly, and you lose access to them or their patronage entirely.
+
+3) Read the Humors (EXPLORATION +WIS)
+When you diagnose an ailment or assess someone's physical or emotional state through careful examination, roll+WIS.
+ WIN: You gain deep insight into their condition and how to treat it. Uncover hidden truth about their past or intentions (Clue).
+ HIT: You identify the problem but the cure is dangerous, expensive, or morally questionable - you must choose which path to pursue.
+ MISS: You misdiagnose them; their condition worsens by Harm 1 and they distrust your judgement entirely from now on.
+
+4) A Dose of Diplomacy (SOCIAL)
+When you use knowledge of herbs, poisons, or medicines to influence a social or political situation without rolling, you may offer a remedy that creates obligation, hint at poison's possibility, or provide antidote as leverage. The target must accept your "gift" willingly - they cannot be forced. Once per scene you may do this.
+
+5) The Last Resort (RISK +CON)
+When you administer a risky or experimental treatment to save a life against the odds, roll+CON.
+ WIN: The treatment works; patient recovers but bears permanent scar or owes you a debt you can call upon later.
+ HIT: It works but patient suffers lasting consequence (Harm 1 permanent) or you must sacrifice something valuable of yours to complete it.
+ MISS: Treatment fails catastrophically - patient takes Harm 3 and their condition worsens beyond normal healing methods.
+
+6) Apothecary's Secrets (EXPLORATION +INT)
+When you leverage your knowledge of rare herbs, poisons, or alchemical secrets to gain advantage in a situation, roll+INT.
+ WIN: You uncover a powerful substance or formula that can change the course of events. Gain Clue about its source and proper use.
+ HIT: Choose 1: Find something useful but it requires dangerous action to obtain; attract attention of rivals who now know what you seek; discover formula but it has hidden cost.
+ MISS: Your search leads into trouble - authorities or something worse takes notice, and you must flee or face them immediately.
+

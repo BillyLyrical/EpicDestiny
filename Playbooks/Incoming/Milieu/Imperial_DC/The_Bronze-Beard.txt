@@ -1,0 +1,38 @@
+[III] The Bronze-Beard | Heart: 3
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Improvised) Armour(None) Kit(Influence)
+
+Blood built Rome, but gold maintains it. You are the unseen hand that oils the gears of power - not with ideals, but with leverage, whispers, and the occasional corpse in the Tiber or Potomac. The Senate may wear suits now, but the game has not changed. You speak in grand rhetoric about civic virtue while buying votes, obstructing justice through favours, and manufacturing distractions to hide your schemes. Your tragedy is that you genuinely believe you are building something lasting; your comedy is that every solution creates three new problems, and everyone you betray eventually brings a knife to the meeting.
+
+1) Divide and Conquer (Social +CHA)
+When you bribe or incentivise an opponent's allies to defect, roll+CHA.
+ WIN: They flip sides publicly. You gain leverage - they must do one thing for you before acting against your interests.
+ HIT: They take the money but remain loyal in public. Choose: they leak your involvement, demand double next time, or secretly work both sides.
+ MISS: The bribe is discovered. Your opponent now holds proof of corruption and can expose you publicly at any moment.
+
+2) The Proconsul's Veto (Narrative +INT)
+When you call in favours to obstruct legislation or an investigation, roll+INT.
+ WIN: It is buried for now. Mark a Clue that it will resurface later in worse form.
+ HIT: It stalls temporarily. Choose: sacrifice a useful pawn to cover tracks, or leave an obvious paper trail for investigators.
+ MISS: Backlash arrives immediately - subpoenas land on desks, key figures resign, and your rival turns the tactic against you with equal success.
+
+3) Bread, Circuses, Lies (Performance +WIS)
+When you manufacture a public distraction to cover your schemes, roll+WIS.
+ WIN: Pick two: media swallows it whole, rivals take the bait, you control the narrative for one week.
+ HIT: Pick one - and the distraction spirals: a pundit war erupts, an unintended martyr emerges, or a meme mocks your scheme endlessly.
+ MISS: The truth leaks anyway. Everyone knows what you were hiding, plus they discover one additional secret about you that you thought was safe.
+
+4) Kompromat (Risk +STR)
+When you leverage blackmail material or physical threats to silence opposition, roll+STR.
+ WIN: They fold permanently - broken, disappeared, or now working for you. You gain a Clue about their deepest fear.
+ HIT: They comply but choose: plot revenge in secret, the evidence is flimsier than you thought, or someone else noticed your approach.
+ MISS: They go nuclear - whistleblowing with proof, a suicide note naming you, or hiring an investigator who will not stop until you are ruined.
+
+5) Fund the Puppet (Social +WIS)
+When you bankroll a proxy candidate or operation to advance your agenda, roll+WIS.
+ WIN: They succeed and owe you everything. You direct their next major decision without opposition.
+ HIT: They succeed but prove more independent than expected - they will follow your lead unless it conflicts with their own ambitions.
+ MISS: Your puppet becomes a liability - loose cannon, scandal-plagued, or worse: genuinely principled in ways that embarrass you publicly and cost you support.
+
+6) Et Tu? (Thematic)
+When you betray a long-term ally for greater gain, your new patron trusts you completely and shares one secret with you immediately. But mark this betrayal. The next time you face that former ally, they will have prepared something specifically to counter or destroy you - not generic opposition, but a tailored strike exploiting the exact weakness revealed by your treachery.
+

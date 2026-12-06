@@ -1,0 +1,46 @@
+[III] Frederick II | Heart: 4
+Signature: Looks(Imposing) Background(Academic) Drive(Ambition) Weapon(Martial) Armour(Heavy) Mobility(Ridden) Kit(Influence)
+
+Frederick II, Stupor Mundi, the Wonder of the World. Scholar-king who speaks six languages, hunts falcons across three continents, and rules through a combination of brilliant intellect and iron authority. Every display of his genius impresses but also exposes him to new enemies, obligations, and challenges to his rule. He is simultaneously admired and resented, feared and mocked - the greatest mind of his age perpetually proving himself against those who would see him as merely another ambitious prince.
+
+Cantrips:
+- Speak briefly in any language you have heard
+- Identify any animal or plant by sight alone
+- Recall one obscure historical fact relevant to the situation
+- Produce a small token of imperial authority from your person
+- Sense when someone nearby is lying to you
+- Command a bird of prey to land on your arm
+
+1) The Wonder of the World (Social +INT)
+When you impress or astonish someone with your knowledge, charisma, or ingenuity, roll+INT.
+ WIN: They are awestruck and will go out of their way to aid or support you.
+ HIT: They are impressed but choose one: they become jealous of your abilities; they demand a favour in return; your display draws unwanted attention from rivals.
+ MISS: Your attempt backfires - you are exposed as a fraud, manipulator, or both, and lose whatever advantage you sought.
+
+2) The Falconer's Gambit (Risk +WIS)
+When you use a clever stratagem or unexpected tactic to outmaneuver an opponent, roll+WIS.
+ WIN: Your plan works flawlessly; you gain the upper hand and may take one additional action.
+ HIT: Your plan works but choose one: a resource or ally is lost in the process; you reveal a secret weakness to your enemies; your victory costs more than it gains.
+ MISS: Your gambit fails catastrophically and your opponent turns the tables, gaining advantage over you.
+
+3) The Emperor's Decree (Narrative +CHA)
+When you issue a command or proclamation demanding absolute obedience, roll+CHA.
+ WIN: Your words carry imperial weight; your command is followed without question by all present.
+ HIT: Your decree is obeyed but choose one: allies question your judgment; enemies seize the opportunity to undermine you; enforcing it costs more than anticipated.
+ MISS: Your authority is challenged openly and your command is defied, weakening your position.
+
+4) The Scholar-King's Insight (Exploration +INT)
+When you draw upon your vast knowledge to solve a problem or uncover a secret, roll+INT.
+ WIN: You gain critical insight; ask the GM three questions about the situation and receive truthful answers.
+ HIT: You uncover the truth but choose one: the knowledge is dangerous or unsettling; acting on it requires sacrificing time, resources, or allies; your discovery draws attention from a powerful enemy.
+ MISS: Your pursuit of knowledge leads you astray; you uncover false information that misdirects your efforts.
+
+5) The Diplomat's Tongue (Social +CHA)
+When you negotiate between conflicting parties, choose one outcome and pay its cost:
+- Broker lasting agreement: both parties owe you a debt but must publicly acknowledge your mediation
+- Achieve temporary truce: tensions remain and one party secretly resents the outcome
+- Force costly concession: the weaker party yields but gains grounds for future grievance
+
+6) The Crown of Sicily (Thematic)
+When you invoke your royal authority to rally allies or intimidate foes, they must choose: accept your leadership and gain your protection, or defy you and face imperial wrath. Those who accept may not betray you without suffering Harm 2; those who defy you become marked enemies known throughout your domains.
+

@@ -1,0 +1,35 @@
+[I] Psycho Killer | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Psycho Killer is not a monster lurking in sewers or graveyards; they are the neighbour, the shop assistant, the quiet passenger on the train. They hunt with ritualistic patience, studying their prey's routines and fears before striking. Their weapon is as much psychological terror as it is steel - they want to see the moment recognition dawns, the instant when ordinary life shatters into primal panic. Methodical yet driven by an insatiable curiosity about human breaking points, they maintain impeccable ordinary appearances while conducting their private symphonies of dread.
+
+1) Ordinary Face (PERMISSION)
+You maintain an unassuming appearance that draws no attention. When observed by strangers or authorities, you pass as a harmless civilian going about mundane business. Your true nature remains invisible to those who do not know what to look for. This is your constant baseline state when in public view.
+
+2) Stalk and Strike (STEALTH +WIS)
+When you track and ambush prey from concealment, roll+WIS.
+ WIN: Surprise attack; deal Harm 3 and they are too shocked to react immediately.
+ HIT: Deal Harm 2, but they spot you as you strike.
+ MISS: They detect your approach and prepare a defence or flee.
+
+3) Blade Work (COMBAT +DEX)
+When you attack with a knife in close quarters, roll+DEX.
+ WIN: Deal Harm 3 and choose one: they bleed out over time, drop their weapon, or are pinned against a surface.
+ HIT: Deal Harm 2, but you remain within reach of their counterattack.
+ MISS: They wound you (Harm 1) or escape your grasp entirely.
+
+4) Terrorize (SOCIAL +CHA)
+When you use fear to break prey's will before striking, roll+CHA.
+ WIN: They freeze in terror, cower, or reveal a secret or vulnerability.
+ HIT: They hesitate and are shaken, but can still act if forced.
+ MISS: They steel themselves against fear and turn their attention aggressively toward you.
+
+5) Vanish (RISK +DEX)
+When you flee the scene after striking or when discovered, roll+DEX.
+ WIN: You escape completely; no one sees where you went.
+ HIT: You get away, but leave behind a trace such as blood, a dropped item, or a witness glimpse.
+ MISS: They catch up to you or wound you in flight (Harm 1).
+
+6) The Hunt Ritual (THEMATIC)
+Before pursuing a target, you prepare obsessively: study their habits, clean your blade, imagine their fear. Gain one Clue about the target's routine or vulnerability. However, once begun, abandoning this hunt feels like failure - if you give up, describe what petty thing bothers you that makes it hard to let go.
+

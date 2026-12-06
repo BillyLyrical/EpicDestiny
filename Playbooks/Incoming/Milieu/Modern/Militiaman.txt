@@ -1,0 +1,38 @@
+[II] Militiaman | Heart: 3
+Signature: Looks(Imposing) Background(Military, Rural) Drive(Rebellion, Duty) Weapon(Heavy) Armour(Standard) Kit(Survival, Combat)
+
+A successionist patriot who treats every encounter as a potential constitutional crisis. Armed to the teeth and drilled in tactical procedure, this character maintains that the original thirteen colonies never truly united - they merely agreed to disagree until tyranny appeared. They carry multiple firearms, legal documents, and emergency supplies at all times, viewing civilian life through the lens of preparedness for civil war. Their grand vision of restoring true liberty constantly collides with the petty realities of modern bureaucracy, making them simultaneously formidable and absurd.
+
+1) Patriot's Stand (Social +CHA)
+When you publicly defy an authority figure by citing constitutional principle, roll+CHA.
+ WIN: They back down visibly; gain a Clue about their real intentions or weaknesses.
+ HIT: They concede the point but mark you for later attention or file a formal complaint.
+ MISS: Your citation is wrong or irrelevant; they mock you openly and escalate their position against you.
+
+2) Tacti-Cool Preparedness (Risk)
+You always have the right tool, document, or piece of gear at hand - often something disproportionate to the situation. When a problem arises that requires specific equipment or knowledge, you possess it. However, your solution is typically overkill: bringing an AR-15 to a paperwork dispute, deploying smoke grenades in a crowded room, or citing obscure colonial law during a minor argument. This creates complications but never leaves you helpless.
+
+3) Second Amendment Enforcer (Combat +DEX)
+When you draw and fire your weapon in defence of principle, roll+DEX.
+ WIN: You hit your target precisely; no collateral damage occurs.
+ HIT: You hit your target, but bystanders are injured or property is destroyed; take Harm 1 from the chaos.
+ MISS: Your shot goes wild; take Harm 2 from recoil and blast, or you hit an unintended target who now has cause to pursue you.
+
+4) Constitutional Argument (Social +INT)
+When you use legal knowledge to justify your actions in formal debate or quasi-judicial proceedings, roll+INT.
+ WIN: Your argument is airtight; the matter is resolved in your favour and precedent is set.
+ HIT: You win the point but reveal pedantic obsession that alienates neutral parties; gain a Clue about opposing counsel's strategy.
+ MISS: Your legal reasoning contains a fatal flaw; you lose face and the proceedings continue against you with greater hostility.
+
+5) Lone Wolf Tactics (Exploration +STR)
+When you operate independently to accomplish a task others would attempt as a group, roll+STR.
+ WIN: You succeed without help and retain full control over the outcome and any rewards.
+ HIT: You succeed but are exhausted or injured; take Harm 2, or miss an opportunity that teamwork would have revealed.
+ MISS: Your isolation becomes a critical liability; you lose your objective and must retreat to regroup alone.
+
+6) Militia Mobilization (Narrative +WIS)
+When you rally fellow successionists to coordinated action through shared ideology, roll+WIS.
+ WIN: They respond immediately and effectively; gain their full cooperation for this scene and a Clue about local militia networks.
+ HIT: They come, but with competing agendas or demands that complicate your objective.
+ MISS: Your call is ignored or met with insubordination; you lose face among them and attract unwanted attention from authorities monitoring militia communications.
+

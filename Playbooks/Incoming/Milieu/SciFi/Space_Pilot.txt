@@ -1,0 +1,38 @@
+[II] Space Pilot | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Exotic) Armour(Light) Mobility(Vehicle) Kit(Technical)
+
+The space pilot lives for the open sky and the hum of engines, a freelance ace whose reputation precedes them across systems. They're equal parts daredevil and junkie, popping stimulants to stay sharp while their ship groans under the strain of every bold maneuver. To authorities they're an outlaw; to shady contacts they're a reliable professional. Their bond with their ship is almost spiritual - it's not just transportation but an extension of themselves, a partner in survival that they both love and abuse. They chart unknown worlds for profit, hotwire alien tech for fun, and always have one more fix or favour owed before they can truly rest.
+
+1) Bold Maneuver (COMBAT +DEX)
+When you fly your ship through danger or engage in space combat, roll+DEX.
+ WIN: You pull off the maneuver perfectly, dealing Harm 2 to one target while avoiding all damage yourself.
+ HIT: You deal Harm 1 to a target but take Harm 1 yourself from stress on the ship and body.
+ MISS: The ship groans under the strain; you take Harm 2 and your ship suffers a visible malfunction that everyone notices.
+
+2) Ship's Bond (THEMATIC)
+Your ship is an extension of yourself. You sense its systems, mood, and needs without instruments. When deciding whether to trust your ship's condition or push it further, you know the truth. Additionally, when another character asks about your ship's capabilities or status, you may answer with perfect accuracy even under pressure.
+
+3) Underworld Contacts (SOCIAL +CHA)
+When you leverage your reputation as a space outlaw or deal with shady contacts and black markets, roll+CHA.
+ WIN: You get what you want and they remember the favour.
+ HIT: You get what you want but now owe them something specific that will come due soon.
+ MISS: They betray you or sell you out to someone else; name who and how.
+
+4) Chart the Unknown (EXPLORATION +WIS)
+When you explore uncharted space, a new world, or unfamiliar territory, roll+WIS.
+ WIN: You discover something valuable and gain a Clue about its significance.
+ HIT: You find something interesting but also attract unwanted attention from something local.
+ MISS: You stumble into genuine danger; describe what finds you first.
+
+5) Hotwire Systems (RISK +INT)
+When you hack into or jury-rig electronic systems aboard your ship or elsewhere, roll+INT.
+ WIN: You gain full access and can do anything the system allows without detection.
+ HIT: You get in but trigger a minor alarm or leave traces that could be followed.
+ MISS: The system fights back; you're locked out and it now knows someone tried to breach it.
+
+6) Push Through It (RECOVERY +CON)
+When you pop stimulants or push past your limits to keep flying despite exhaustion or injury, roll+CON.
+ WIN: You're wide awake and steady; take no Harm from fatigue or stress this scene.
+ HIT: You function but your heart pounds like a turbine; at the end of the scene, take Harm 1 as it catches up with you.
+ MISS: Your hands shake so badly you can barely grip the controls; take Harm 2 and fumble something important in sight of others.
+

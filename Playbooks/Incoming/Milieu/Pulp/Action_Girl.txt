@@ -1,0 +1,41 @@
+[II] Action Girl | Heart: 3
+Signature: Looks(Striking) Background(Military) Drive(Rebellion) Weapon(Light) Armour(Light) Mobility(Foot) Kit(Combat)
+
+The Action Girl is fierce, capable, and perpetually underestimated. She kicks butt with style, takes names with precision, and defies every stereotype thrown at her. Whether spy, rebel leader, or reluctant hero, she turns action into performance and performance into victory - though her flair sometimes outpaces her caution, and her dramatic entrances occasionally arrive a heartbeat too late.
+
+1) Not Just A Pretty Face (Social +CHA)
+When you use your charm or looks to disarm or distract an opponent, roll+CHA.
+ WIN: They are completely taken off guard; you gain the upper hand and they hesitate.
+ HIT: It works, but they recover quickly or demand something in return before yielding.
+ MISS: Your attempt backfires; they see through it and become more determined to take you down.
+
+2) Elegant Violence (Combat +DEX)
+When you engage in a fight with style, flair, or precision, roll+DEX.
+ WIN: You take out your enemies with grace and efficiency, leaving them in awe; however, your display draws the attention of everyone nearby.
+ HIT: You win the fight but are left exposed, disarmed, or facing a new problem you created.
+ MISS: Your flashy moves leave you vulnerable; an enemy strikes back for Harm 2.
+
+3) Quick Thinking (Risk +INT)
+When you improvise a plan or solution in the heat of the moment, roll+INT.
+ WIN: Choose two: your plan saves the day; you gain a tactical advantage; you learn something useful about the situation; you create an opening for an ally.
+ HIT: Choose one from above.
+ MISS: Your improvisation backfires; you create a new immediate threat or lose something important to the plan.
+
+4) No Damsel Here (Combat +STR)
+When you physically break free from restraints, overpower an enemy, or lift something impossibly heavy, roll+STR.
+ WIN: You succeed with ease, leaving everyone stunned by your strength.
+ HIT: You succeed but it takes a toll; you are left exhausted and take Harm 1.
+ MISS: You fail spectacularly; the effort injures you for Harm 2 and your position worsens.
+
+5) Battlefield Awareness (Exploration +WIS)
+When you assess a dangerous situation and act on your instincts, roll+WIS.
+ WIN: You spot the hidden danger, weak point, or opportunity and act on it immediately with perfect timing; you gain a Clue about the situation.
+ HIT: You notice something important, but acting on it requires a tough choice or sacrifice from you or an ally.
+ MISS: You misread the situation; what you thought was safe proves dangerous and someone takes Harm 1.
+
+6) Iconic Entrance (Narrative +CHA)
+When you make a dramatic arrival to turn the tide of a situation, declare what you risk before rolling+CHA.
+ WIN: Your arrival inspires allies and demoralises enemies; you are in control now and your declared risk does not materialise.
+ HIT: Your entrance has an impact but draws unwanted attention or creates a new problem tied to your declared risk.
+ MISS: Your timing is off; you arrive too late or in the worst possible way, and your declared risk comes true immediately.
+

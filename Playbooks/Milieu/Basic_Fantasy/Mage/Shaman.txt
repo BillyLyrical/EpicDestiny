@@ -1,0 +1,54 @@
+[II] Basic Fantasy / Shaman | Heart: 2
+Caster: Level II: Primal (Fauna, Flora), Divine (Banishing, Blessing)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Duty) Weapon(Improvised) Armour(None) Kit(Esoteric)
+
+The Shaman stands between the world of flesh and the realm of spirits, bargaining for power at a price. They wear their eccentricity like armour, driven by duty to maintain balance through cunning, curse, and communion. Their magic is transactional; every boon demands payment, often in blood or sanity.
+
+Cantrips:
+- Summon a small flame that dances without fuel.
+- Make an object briefly weightless for a few seconds.
+- Cause a minor wound to knit shut with whispered words.
+- Create the illusion of a distant sound or voice.
+- Turn water into wine, or vice versa, in a cup.
+- Bind a spirit temporarily within a drawn circle.
+
+1) Spirit Talk (SOCIAL +WIS)
+When you commune with spirits, ancestors, or otherworldly beings to seek guidance or knowledge, roll+WIS.
+ WIN: Ask up to three questions; they must answer truthfully.
+ HIT: Ask one question; they must answer truthfully.
+ MISS: They lie, trick you, or possess your body (deal Harm 1).
+
+2) Hex (MAGIC +INT)
+When you curse a person or object with your magic, roll+INT. On a WIN choose two; on a HIT choose one.
+ - Deal Harm 2 to them or it.
+ - Inflict a condition such as sick, blind, or mute.
+ - Compel them or it to act against their will.
+ - Avoid unwanted attention or backlash from your magic.
+On a MISS, the curse backfires on you (deal Harm 1) or draws unwanted attention.
+
+3) Craft (CRAFTING +INT)
+When you use your skills and materials to create or repair an item, roll+INT.
+ WIN: It works as intended with no flaws.
+ HIT: It works but has a minor flaw or complication.
+ MISS: It fails or has a dangerous flaw that harms the user (deal Harm 1).
+
+4) Trickster (SOCIAL +CHA)
+When you use deception, illusion, or mischief to get what you want, roll+CHA.
+ WIN: They fall for it and do as you wish.
+ HIT: They fall for it but choose one: they have doubts, backup allies, or a complication arises.
+ MISS: They see through your trick or take offence at your mischief.
+
+5) Visions (MAGIC +WIS)
+When you open your mind to hidden truths and mysteries of the world, roll+WIS.
+ WIN: You see a clear, useful vision relevant to your situation.
+ HIT: You see a vague, cryptic vision relevant to your situation.
+ MISS: You see a disturbing, confusing vision irrelevant to your situation (deal Harm 1).
+
+6) Totem Rage (COMBAT +DEX)
+When you channel your spirit animal or act in an unpredictable, irrational manner, roll+DEX. On a WIN choose two; on a HIT choose one.
+ - Confuse or frighten someone nearby.
+ - Gain an insight or tactical advantage.
+ - Avoid harm or danger for the moment.
+ - Maintain control of yourself and your magic.
+On a MISS, you lose control (deal Harm 1 to self) or your magic backfires spectacularly.
+

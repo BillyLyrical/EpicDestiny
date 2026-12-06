@@ -1,0 +1,35 @@
+[I] PMC | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(None) Armour(Light) Mobility(Foot) Kit(Influence)
+
+The Professional Managerial Class character embodies the contradictions of modern enlightened privilege: educated, self-assured, and deeply invested in maintaining hierarchies while performing progressive values. They wield cultural capital as both weapon and shield, constantly navigating between genuine conviction and calculated performance. Their greatest strength - intellectual authority - is also their vulnerability, for every assertion of superiority risks exposing pretension, hypocrisy, or complicity with the very structures they claim to transcend.
+
+1) Moral Authority (PERFORMANCE +CHA)
+When you invoke your education, cultural knowledge, or progressive credentials to assert moral superiority over someone, roll+CHA.
+ WIN: They yield to your authority; you gain a Clue about their insecurities.
+ HIT: They defer but choose one: they resent you openly, or they test your position later.
+ MISS: Your pretensions are exposed; they mock you and gain leverage over you.
+
+2) Managerial Speak (THEMATIC)
+You may use corporate jargon, buzzwords, and euphemisms to reframe any situation as a "process," "initiative," or "opportunity." No roll required. The GM must honour that your words successfully obscure the truth for at least one listener - but they may also reveal something unintended about your own position or motives.
+
+3) Enlightened Guidance (THEMATIC)
+When you offer advice or mentorship to someone you consider less educated, choose one:
+- You gain their loyalty and a Clue about their plans; they must follow your guidance exactly.
+- You expose their ignorance publicly; they feel shame and deference toward you.
+- You take responsibility for their failures; if they stumble, it reflects on you.
+
+4) Humble Self-Critique (RISK +INT)
+When you perform self-critical examination of your own privilege or failings to disarm criticism from others, roll+INT.
+ WIN: Your vulnerability disarms them completely; they accept your position and reveal their true intentions.
+ HIT: They are impressed but choose one: they see through the performance as calculated, or they demand concrete change.
+ MISS: Your self-critique rings hollow; they call out your hypocrisy and turn others against you.
+
+5) Cultural Gatekeeping (SOCIAL +WIS)
+When you use knowledge of high culture, academic theory, or elite social codes to exclude someone, roll+WIS.
+ WIN: They are shut out completely; the group accepts your judgement and they withdraw.
+ HIT: They are excluded but choose one: they vow revenge, or they expose a flaw in your cultural understanding.
+ MISS: Your gatekeeping backfires; you reveal your own ignorance and lose standing with everyone present.
+
+6) Reproduce the System (NARRATIVE)
+When you have established authority over others through any of your other moves, and you act to maintain existing power structures rather than challenge them, you gain a Clue about how the system truly operates - its hidden mechanisms or unspoken rules. Those who hoped for genuine change from you will recognise this betrayal when it happens.
+

@@ -1,0 +1,47 @@
+[II] Drow Conquistador | Heart: 2
+Caster: Level II: Eldritch (Pact)
+Signature: Looks(Exotic) Background(Military) Drive(Devotion) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Influence)
+
+A fanatical agent of the dark empire, draped in pompous rhetoric about racial destiny and divine purification. You move like a marionette wound too tight - jerking, precise, unnerving. Your grand speeches about collective purpose mask a serial killer's grin that splits your face when violence approaches. You believe yourself refined and purposeful, yet your death will sprout into a screaming black tree of corruption. The gap between your self-image as conqueror and your reality as grotesque puppet is the joke you never hear.
+
+Cantrips:
+- Whisper a curse that makes skin crawl for an hour
+- Summon a momentary shadow to obscure one face
+- Make eyes glow red with unnatural light briefly
+- Cause a wound to weep black ichor instead of blood
+- Speak in two voices at once, echoing and discordant
+- Make fingers elongate into needle points temporarily
+
+1) By the Will of Lolth (Social +CHA)
+When you invoke divine authority to command or intimidate, roll+CHA.
+ WIN: Your target obeys your order or cowers in fear.
+ HIT: They acknowledge your authority but demand proof or a concession before complying.
+ MISS: They see through your pompous bluster and mock your invocation openly, turning others against you.
+
+2) Forest of Screams (Thematic +WIS)
+When a foe you have slain begins sprouting into a twisted black tree with screaming faces, roll+WIS.
+ WIN: The tree's presence steadies your allies; they gain a Clue about the enemy's weakness or retreat route.
+ HIT: The tree unnerves everyone nearby, including your allies, who must act quickly before panic sets in.
+ MISS: The tree grows uncontrollably, lashing out at friend and foe alike with its writhing branches for Harm 2.
+
+3) Marionette's Grace (Risk +DEX)
+When you move with unnatural jerking precision to evade danger or close on a target, roll+DEX.
+ WIN: Your movements are flawless; you reach your position unseen and unharmed.
+ HIT: You arrive safely but your creepy dance draws the attention of everyone in range.
+ MISS: Your joints seize mid-motion; you stumble grotesquely into view, taking Harm 1 from the fall or exposure.
+
+4) Pact with the Abyss (Magic +INT)
+When you call on your infernal patrons for aid beyond mortal reach, roll+INT.
+ WIN: Your patron grants a powerful boon - a summoned demon, dark energy burst, or prophetic vision of your choice.
+ HIT: Aid arrives but demands immediate payment: sacrifice an item, reveal a secret, or accept a lasting debility named by the GM.
+ MISS: Your patron claims more than promised; they seize control of one ally's actions for the scene or curse you with Harm 2.
+
+5) Purge the Impure (Narrative +CHA)
+When you lead a ritual or campaign to cleanse an area of the unworthy, roll+CHA.
+ WIN: The purge succeeds; all targets are driven out or destroyed and your allies gain firm footing in the cleansed space.
+ HIT: Most targets fall but one escapes wounded and vengeful, or the area becomes unstable and dangerous to occupy.
+ MISS: Your grand purification backfires spectacularly; the area grows more corrupted than before and hostile forces pour in.
+
+6) The Joker's Smile (Permission)
+When you are about to strike a foe, you may first fix them with your unnerving grin and cruel taunt. They must react before acting - flee, hesitate, or lunge at you in fear. If they hesitate, you gain the advantage of striking first without roll.
+

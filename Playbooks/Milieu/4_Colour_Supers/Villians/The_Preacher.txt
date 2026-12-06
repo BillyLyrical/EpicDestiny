@@ -1,0 +1,47 @@
+[I] The Preacher | Heart: 2
+Caster: Level I Divine (Holy, Blessing)
+Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+A fire-and-brimstone evangelist who claims divine authority while staging miracles with hidden tricks and manufactured faith. They exploit desperation for salvation, blackmail confessors, and demand tests of devotion from their flock - all while their own guilt manifests as unsettling visions that blur the line between fraud and genuine prophet.
+
+Cantrips:
+- The Burning Verse: scripture read aloud sears a target's skin like branding iron
+- Sanctified Handcuffs: rusted manacles grow heavier as prisoner resists confession
+- Hymn of the Fallen: whispered dirge makes weak-willed relive worst regrets trembling
+- The Shepherd's Crook: gnarled staff trips guilty with uncanny precision when swung
+- Oil of Penitence: anointing compels truth spoken in agonized screams from brow
+- The Last Rope: noose placed but not tightened shows visions of own hanging
+
+1) Sermon of Conviction (Social +CHA)
+When you deliver a fiery speech to sway a crowd or group, roll+CHA.
+ WIN: They believe with fanatical devotion and act - choose two: turn against a target you name, spread your message beyond the room, or act recklessly in your cause.
+ HIT: Choose one effect above; a skeptic in the crowd begins documenting what they have seen.
+ MISS: The crowd turns on you or your chosen target escapes their grip; take Harm 1 from thrown objects or trampling feet.
+
+2) Lay Hands on the Sinner (Risk +WIS)
+When you lay hands upon someone and pronounce judgement, roll+WIS.
+ WIN: They are struck with divine dread - they must flee, confess a secret to you, or collapse in guilt at your feet.
+ HIT: They resist but reveal their darkest secret; however, the vision of their sin also burns into your own mind.
+ MISS: The judgement rebounds - you see your own sins laid bare and take Harm 1 as guilt seizes you.
+
+3) Call Upon the Light Unseen (Exploration +INT)
+When you seek divine guidance through darkness or deceit, roll+INT.
+ WIN: The GM reveals the true nature of a person, place, or object to you clearly.
+ HIT: You see the truth but it shakes your faith - the GM tells you one unsettling detail that complicates your understanding.
+ MISS: You glimpse something beyond comprehension and take Harm 1; your certainty about God's plan wavers visibly.
+
+4) Strike in God's Name (Combat +STR)
+When you strike a foe while invoking divine authority, roll+STR.
+ WIN: Your blow carries unnatural weight - they are staggered or disarmed and suffer Harm 2.
+ HIT: They suffer Harm 1 but your weapon shatters or the zeal of your strike draws unwanted attention from nearby witnesses.
+ MISS: You miss or your weapon breaks; take Harm 1 as your own fervour turns against you.
+
+5) Demand a Test of Faith (Social)
+When you demand a follower prove their devotion through an immediate act, they must choose: perform the act recklessly in your name, gaining an opening but risking harm; or refuse and lose your favour, suffering social consequences around you. Either way, you learn something about their character that you can exploit - gain one Clue about them.
+
+6) Threaten with the Last Rope (Risk +WIS)
+When you place a noose around a foe's neck without tightening it, roll+WIS.
+ WIN: They are filled with visions of their own hanging and yield to your demands or flee in terror.
+ HIT: The visions come but they cling to life - however, the GM reveals one fear that will haunt them going forward.
+ MISS: The noose slips or they break free; take Harm 1 as they struggle against you in panic.
+

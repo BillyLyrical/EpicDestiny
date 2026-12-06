@@ -1,0 +1,35 @@
+[I] Trickster | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Rebellion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Trickster thrives on cleverness over force, believing that wit can unravel any knot that muscle cannot. They habitually deceive, disguise themselves, and set elaborate schemes in motion, finding joy in the moment when their mark realises they have been played. Yet beneath the pranks lies a genuine desire to see justice done - not through law or order, but through poetic irony where the proud are humbled and the deserving punished. Their mischief often spirals beyond intention, creating complications for allies as much as enemies, and their greatest schemes sometimes unravel due to petty details they overlooked in their hubris. Still, when all seems lost, the Trickster can find a way through laughter, absurdity, or one last clever trick that no one saw coming.
+
+1) Master of Disguise (Stealth +DEX)
+When you assume a false identity or disguise yourself to blend in or deceive, roll+DEX.
+ WIN: You are convincing; no one questions your identity and you gain access as if genuine.
+ HIT: Choose one: someone notices a flaw but says nothing, you must maintain the ruse without breaking character for an hour, or you leave behind a trace that could identify you later.
+ MISS: Your disguise fails and you are exposed; whoever sees through it gains leverage over you or calls for help.
+
+2) Tongue of Silver (Social +CHA)
+When you lie or deceive someone with charm and wit to get what you want, roll+CHA.
+ WIN: They believe you completely and act on your words as if they were truth.
+ HIT: Choose one: they believe you but expect something in return, their belief will waver when tested by facts, or your lie creates a new obligation for you to maintain the fiction.
+ MISS: Your deceit is uncovered; they react with suspicion or anger and may expose you to others nearby.
+
+3) The Long Con (Narrative +INT)
+When you invest time in setting up an elaborate scheme or long-term deception, state what you are building toward and pay a cost now: reveal a secret about yourself, give away something valuable, or take on a visible obligation. You gain Clues equal to the complexity of your scheme as determined by the GM. When the moment comes to spring it, spend those Clues to ensure key elements fall into place exactly as planned.
+
+4) Pockets Full of Tricks (Risk +DEX)
+When you use a clever gadget, tool, or improvised item to solve an immediate problem, roll+DEX.
+ WIN: Your trick works perfectly and the problem is solved without further complication.
+ HIT: Choose one: the item breaks after use, your solution creates a minor new problem elsewhere, or you draw unwanted attention from someone nearby.
+ MISS: Your trick backfires; take Harm 1 and the situation becomes more difficult than before.
+
+5) Rule of Funny (Performance +CHA)
+When tension freezes everyone in place or formality prevents action, you may break the spell with humor, absurdity, or wit without rolling. The GM must describe how your words or antics shift the mood and create an opening for someone to act. However, those who value dignity above all will resent you afterward and may hold a grudge.
+
+6) Karmic Trickster (Thematic +WIS)
+When you use mischief or deception to punish someone who truly deserves it, roll+WIS.
+ WIN: Your scheme succeeds and the deserving party suffers fitting consequences; you feel a deep satisfaction.
+ HIT: Choose one: your punishment works but draws scrutiny onto yourself, an innocent bystander is caught in the crossfire, or the punished party vows revenge that may come later.
+ MISS: You misjudge who deserves it; your target escapes unharmed while you expose your hand and take Harm 1 from their retaliation.
+

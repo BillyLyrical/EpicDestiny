@@ -1,0 +1,51 @@
+[I] The Swindler | Heart: 2
+Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge, Influence)
+
+A silver-tongued con artist who ruins lives with fake investments, fraudulent schemes, and long cons. Charming and opportunistic, they thrive on chaos but remain perpetually one misstep from spectacular disaster. Their grand airs constantly collide with petty reality - the bribe runs out, the forgery smudges, the mark's wife shows up early. Yet their greed drives them to ever more elaborate schemes, each riskier than the last, because a swindler who stops conning is just a desperate person waiting to be exposed.
+
+Cantrips:
+- Loaded dice always land in your favour... but occasionally whisper numbers you did not roll
+- Your wallet looks full of cash at a glance; it is empty when anyone else opens it
+- A hip flask with a false bottom lets you swap liquids or dose drinks unnoticed
+- Hand someone your business card and they briefly forget your face unless they focus hard
+- Your suit reverses colours instantly, letting you vanish into any crowd
+- The Judas Contract compels signatories to fulfil their end no matter how ruinous
+
+1) Silver-Tongued Devil (Social +CHA)
+When you fast-talk past suspicion or smooth over a mistake, roll+CHA.
+ WIN: They believe you completely - for now. Scrutiny deflects entirely.
+ HIT: They buy it, but you must offer something to seal the deal: a fake promise, distracting lie, or small bribe of your choice.
+ MISS: They see through you and call you out in front of others. You take Harm 1 from their reaction.
+
+2) The Long Con (Thematic +INT)
+When you lay groundwork for an elaborate scheme targeting someone specific, roll+INT. Describe your mark and what they want most.
+ WIN: Your mark takes the bait. Gain two Clues about their vulnerabilities; establish that they will approach you within a week.
+ HIT: They are interested but cautious. Gain one Clue, and an unexpected complication arises - choose: a rival swindler notices, an overly cautious ally questions the plan, or unforeseen expenses drain your resources.
+ MISS: Your mark rejects the approach and warns associates to watch for strangers offering deals like yours.
+
+3) Smoke and Mirrors (Stealth +DEX)
+When you create a convincing distraction or illusion to cover your tracks, roll+DEX.
+ WIN: The deception is flawless. Everyone's attention shifts exactly where you want it.
+ HIT: It works, but you leave behind a clue - a dropped item, smudged print, or lingering scent someone sharp might notice later.
+ MISS: The distraction backfires spectacularly, drawing all eyes to you instead of away. You take Harm 1 from the commotion.
+
+4) Pocket Full of Lies (Crafting +INT)
+When you need a forged document or counterfeit item on short notice, roll+INT. On a WIN choose two; on a HIT choose one:
+- It passes casual scrutiny without question
+- Authentic-looking details build credibility over time
+- You produce it instantly from your coat pocket
+- It contains a hidden compartment for your use
+On a MISS the forgery is convincing at first glance but collapses under close inspection within minutes.
+
+5) Exit Stage Left (Risk +DEX)
+When you make a swift escape from a botched scheme or collapsing situation, roll+DEX.
+ WIN: You slip away cleanly, leaving no trail behind you.
+ HIT: You escape, but must leave something valuable behind - your best suit, briefcase of documents, or a useful contact.
+ MISS: They catch up to you just as you reach safety. You take Harm 2 and they seize whatever you were carrying.
+
+6) The Devil's Bargain (Social +CHA)
+When you offer someone a deal too good to refuse, roll+CHA. Describe what you offer and want in return.
+ WIN: They accept immediately; the terms favour you heavily as promised.
+ HIT: They agree but demand collateral - something of yours they can keep if things go wrong. Name it now.
+ MISS: They reject the deal and insult your character before witnesses. Future deals with this circle start at a disadvantage.
+

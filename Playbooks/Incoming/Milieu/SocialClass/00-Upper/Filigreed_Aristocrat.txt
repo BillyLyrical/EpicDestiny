@@ -1,0 +1,41 @@
+[II] Filigreed Aristocrat | Heart: 2
+Signature: Looks(Polished, Striking) Background(Elite) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Filigreed Aristocrat is a statuesque sociopath draped in verdigris patrician elegance. Your beauty and charm mask a cold, calculating heart that views all social interaction as a game of leverage and obligation. You thrive on the treacherous waters of high society, using wealth, influence, and cunning to manipulate those around you while indulging in vices that slowly erode your stately composure. Every gesture is calculated; every word is a weapon wrapped in silk. Yet beneath the filigree of manners lies something ancient and hungry - a creature that feeds on admiration and excretes ruin.
+
+1) Gilded Tongue (Social +CHA)
+When you use eloquence, wit, or social grace to persuade or manipulate someone in a formal setting, roll+CHA.
+ WIN: They do exactly as you suggest and feel it was their own idea. You gain a Clue about what they truly want.
+ HIT: They agree but demand something specific in return - name your price or accept theirs.
+ MISS: Your words reveal too much of yourself; they learn a private truth about you that could embarrass you publicly.
+
+2) Patron's Ledger (Exploration +INT)
+When you consult your knowledge of who owes what to whom among the elite, roll+INT.
+ WIN: You identify exactly who can help and how to approach them without raising suspicion. Gain a Clue about their current vulnerability.
+ HIT: You find someone willing, but they're currently indebted to a rival faction - approaching them risks alerting that rival.
+ MISS: Your information is outdated; the person you targeted has recently fallen from favour or died under suspicious circumstances.
+
+3) Stately Dissolution (Risk +WIS)
+When you indulge in your favourite vice to gain clarity, courage, or inspiration during a crisis, roll+WIS.
+ WIN: You achieve profound insight or renewed energy. The vice leaves no trace on your appearance or demeanour.
+ HIT: You gain what you need, but take Harm 1 from excess and leave behind physical evidence of your indulgence.
+ MISS: Your indulgence spirals; take Harm 2 and lose track of time - when you come to, the situation has worsened significantly.
+
+4) Cold Elegance (Performance +DEX)
+When scandal, danger, or social catastrophe strikes and you must maintain your composure, roll+DEX.
+ WIN: You remain perfectly poised. Everyone present is impressed; gain a Clue about who else is hiding their own panic.
+ HIT: You keep your cool but must suppress a genuine reaction - choose to either bite your tongue when speaking matters or freeze when action is needed.
+ MISS: Your mask slips completely. Someone notices your true fear or contempt, and they will remember it.
+
+5) Web of Influence (Narrative +INT)
+When you call in a favour from someone high up to alter the course of events, roll+INT.
+ WIN: The favour is granted immediately and without strings. The person who helped gains no credit - your hand remains invisible.
+ HIT: The favour works, but it creates a new obligation or leaves someone suspicious of how things went so smoothly for you.
+ MISS: Your call reaches the wrong ears; instead of help, you attract unwanted attention from someone powerful and unfriendly.
+
+6) Statuesque Sociopath (Thematic +CHA)
+When you abandon charm entirely and reveal your cold, calculating nature to intimidate or command, roll+CHA.
+ WIN: They are cowed into submission. You may demand one thing of them, and they will comply without question.
+ HIT: They submit but vow revenge - this person will now actively work against you in subtle ways.
+ MISS: Your display comes across as unhinged rather than commanding; they call for help or flee, alerting others to your presence.
+

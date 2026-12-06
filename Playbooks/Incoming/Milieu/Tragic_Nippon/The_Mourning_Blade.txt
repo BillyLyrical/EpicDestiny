@@ -1,0 +1,47 @@
+[II] The Mourning Blade | Heart: 2
+Caster: Level I: Eldritch (Necromancy)
+Signature: Looks(Polished) Background(Elite) Drive(Duty) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The edge of your tongue is sharper than your steel. Each syllable, a cut; each verse, a wound that never heals. You walk the path of bushido yet your soul is ink-stained, seeking honour through beauty and finding only deeper sorrow. Your poetry does not merely describe death - it invites it, courts it, makes it beautiful enough to embrace.
+
+Cantrips:
+- Whisper a haiku that momentarily silences all sound within earshot.
+- Make ink flow from your brush in patterns revealing hidden writing or symbols.
+- Speak a single word that causes a candle flame to leap and brighten.
+- Write a character on paper that lifts off the page as a tiny floating glyph.
+- Hum a tone that makes tea leaves dance and settle into prophetic shapes.
+- Cause your sword's edge to gleam with cold moonlight for a brief moment.
+
+1) Elegy of the Fallen (Performance +CHA)
+When you speak a haiku for a defeated foe at their deathbed or over their body, roll+CHA.
+ WIN: Their spirit yields one truth - a secret they kept, a warning about what comes next, or the name of someone who betrayed them.
+ HIT: They reveal something true but it costs you; their dying words weigh on your conscience and you take Harm 1 from the emotional blow.
+ MISS: The haiku offends their ghost; it rises momentarily to curse you, and their allies see this as an insult - they press the attack with renewed fury.
+
+2) The Cutting Verse (Combat Permission)
+When reciting poetry in battle, you may trade your next action for a verse that strikes at the soul rather than the body. Choose one:
+- Your words freeze a foe's strike mid-air; they lose their attack this round.
+- You turn an enemy's blow into a theatrical flourish; reduce Harm dealt to you by 1 step.
+- Your verse wounds pride itself; your next attack deals Harm 2 instead of Harm 1.
+
+3) Moonlit Duel of Wits (Social +INT)
+Before steel is drawn, challenge an opponent to settle matters through poetic exchange. Roll+INT.
+ WIN: Their resolve shatters under the weight of your verse; they yield without fighting or grant you a Clue about their plans.
+ HIT: They match your wit but are shaken; both of you gain respect for each other, and either may call off the duel - or press on with greater intensity.
+ MISS: Your words fall flat; they see through your artifice and strike first while you fumble for inspiration.
+
+4) Blood-Ink Pact (Thematic Choice)
+Inscribe a vow as haiku upon your flesh in your own blood, stating the oath aloud. Until fulfilled, you carry its weight. When acting in service of the pact, you may spend a Clue to gain an opening that would otherwise be closed. Each time you act against it, take Harm 1 and the ink burns - if broken entirely, suffer a permanent scar (physical or spiritual) chosen by the GM.
+
+5) Ghost-Katana's Lament (Magic +WIS)
+When meditating with your sword at twilight or dawn, roll+WIS to commune with spirits bound within its steel.
+ WIN: The dead grant you three answers about a looming threat; ask any questions you wish.
+ HIT: They answer but their voices are mournful and cryptic; you gain one Clue but must also carry their sorrow - take Harm 1 from the weight of their regrets.
+ MISS: The dead cling to you too tightly; you emerge haunted, seeing phantoms where none exist and hearing whispers that distract you from real dangers.
+
+6) Dance of the Doomed (Narrative +CHA)
+When embracing death in battle, compose your jisei - a death poem spoken as your final act. Roll+CHA.
+ WIN: Your words outlive you; choose one lasting effect: inspire all allies to press on with renewed purpose, curse a specific foe to never find peace, or leave a mark upon the land that will be remembered for generations.
+ HIT: Your end is beautiful but fleeting; your allies may carry on your will, but only if they act immediately while your words still echo.
+ MISS: Even death denies you peace; your spirit is bound to unresolved karma and you haunt the place of your dying, unable to pass on until your unfinished business is settled.
+

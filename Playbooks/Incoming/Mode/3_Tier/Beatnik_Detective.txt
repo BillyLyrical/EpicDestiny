@@ -1,0 +1,38 @@
+[I] Beatnik Detective | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+You are the city's poet of corruption, a hardboiled investigator who writes truth in verse and bourbon. You follow leads through neon-lit alleyways, read souls in smoky bars, and call on a network of snitches, bartenders, and washed-up jazzmen. Your notebook captures what others miss; your words become weapons or shields depending on who reads them. You walk away from scenes you should have stopped, carrying ghosts that haunt your next case. The city screams and you answer - not with justice but with poetry written in gunsmoke.
+
+1) Follow the Rhythm (Stealth +DEX)
+When you tail a suspect or chase a lead through the city's underbelly, roll+DEX.
+ WIN: You arrive unseen and learn one hidden truth about your quarry. Gain 1 Clue.
+ HIT: You get there but are noticed, or arrive too late to stop something ugly. Choose one.
+ MISS: You're led into a trap, or lose yourself in the city's pulse and forget why you came.
+
+2) The Bottle Talks (Social +WIS)
+When you drown your sorrows or loosen a tongue with liquor and lament, roll+WIS.
+ WIN: You pry loose a secret or confession. Gain 1 Clue about their plans.
+ HIT: You get the truth but black out, wake up indebted, or make a dangerous new friend. Choose one.
+ MISS: You remember nothing except the hangover and the feeling you sold something vital.
+
+3) Write It Down (Narrative +INT)
+When you scribble notes, poetry, or confessions in the heat of chaos, your words capture something true. Gain 1 Clue that anyone who reads them must believe. You can spend this Clue later to convince someone of a fact they would otherwise doubt.
+
+4) Call In a Favour (Social +CHA)
+When you call in a favour from the gutter - a snitch, bartender, or washed-up jazzman - roll+CHA.
+ WIN: They come through clean and owe you nothing in return.
+ HIT: They help but now you're tangled in their mess. Take Harm 1 when they inevitably get caught up with you.
+ MISS: They betray you, or worse - they're already dead.
+
+5) See the Ghosts (Exploration +WIS)
+When you look into someone's eyes and try to read their truth, choose one:
+- Ask one question; they answer truthfully, learning your deepest fear in return.
+- Perceive their secret desire; take Harm 1 from the weight of knowing.
+- Leave unsettled and suspicious of you, but learn nothing yourself.
+
+6) Walk Away (Risk +DEX)
+When you walk away from a scene you should have stopped or a person you should have saved, roll+DEX.
+ WIN: You bury it deep. When you next act cold and detached in this case, gain 1 Clue about what to do.
+ HIT: You walk but the ghost walks with you. Name one way it will haunt your next case.
+ MISS: You freeze. You go back. And you make everything worse - take Harm 2 from the renewed confrontation.
+

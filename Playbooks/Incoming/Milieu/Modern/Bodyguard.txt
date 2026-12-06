@@ -1,0 +1,35 @@
+[I] Bodyguard | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Protection) Weapon(Light) Armour(Standard) Kit(Combat)
+
+A professional protector who makes themselves expendable so someone else can live. You read rooms for threats before they strike, throw yourself into harm's path without hesitation, and carry a reputation that makes enemies think twice. Your loyalty is absolute - which means you can be betrayed without recourse. The job demands constant vigilance that borders on paranoia; you see danger everywhere because missing it once means failure. You're trained to be invulnerable but designed to be cannon fodder, taking hits so your charge never has to.
+
+1) Take the Hit (RISK +CON)
+When you throw yourself between a threat and your charge, roll+CON.
+ WIN: You absorb the blow; they're untouched and you can still act.
+ HIT: You take Harm 2 but shield them completely.
+ MISS: You take Harm 3 and they take Harm 1 - you weren't fast enough to block it all.
+
+2) Read the Room (EXPLORATION +WIS)
+When you scan a location or situation for threats, roll+WIS.
+ WIN: Name every danger present and how it might strike.
+ HIT: You sense something's wrong but can't identify what - gain 1 Clue to investigate later.
+ MISS: Your instincts mislead you; the real threat is exactly where you feel safest.
+
+3) My Reputation Precedes Me (SOCIAL +CHA)
+When you use your presence, record, or words to make someone back down, roll+CHA.
+ WIN: They yield completely and avoid crossing you again.
+ HIT: They comply now but will look for revenge when you're not watching.
+ MISS: They call your bluff or react with unexpected violence - Harm 1 to you from their response.
+
+4) Clean Up the Problem (COMBAT +DEX)
+When you use professional skills to eliminate or neutralise a threat efficiently, roll+DEX.
+ WIN: The threat is removed cleanly and quietly; no one else notices.
+ HIT: You remove the threat but it's messy - witnesses see, or it draws attention.
+ MISS: Your attempt backfires; the threat escalates or you create a bigger problem.
+
+5) Reflexes (THEMATIC)
+When danger strikes suddenly, you can act before anyone else in the scene without rolling - your training makes it automatic. This happens once per encounter. If used against an unexpected threat type, roll+DEX instead: WIN still act first, HIT act simultaneously with others, MISS react after everyone else.
+
+6) The Oath (NARRATIVE)
+When you sacrifice something of real value to yourself - safety, opportunity, pride - to protect someone under your charge, gain 1 Clue about their situation or needs. If at any point you abandon or betray someone you've sworn to protect, they learn it and can expose you; your reputation takes a lasting mark that the GM will remind you of when relevant.
+

@@ -1,0 +1,35 @@
+[I] Hunter | Heart: 2
+Signature: Looks(Ragged) Background(Rural) Drive(Survival) Weapon(Light) Armour(None) Mobility(Foot) Kit(Survival)
+
+The Hunter does not fight; they stalk. Patient, observant, and ruthlessly efficient, they turn the world into a hunting ground where every creature leaves signs that can be read. They mark their quarry with obsessive focus, set traps with cunning precision, and strike when the moment is perfect - then process the kill to waste nothing. Their gift is seeing what others miss: the faint track, the hidden weakness, the dying heartbeat beneath the noise of life.
+
+1) Mark Your Quarry (Thematic)
+When you decide to hunt something specific, name it as your quarry. The GM must honour this choice in the fiction. You gain a clear edge against your quarry - they cannot hide from you without active effort, and you notice signs of them that others miss. However, your obsession is now visible: if your quarry appears while you are with others, you may act on it even when group goals demand otherwise.
+
+2) Read the Signs (Exploration +WIS)
+When you spend time carefully observing tracks, disturbed ground, or other signs left by a creature, roll+WIS.
+ WIN: You find fresh, clear signs and learn where the creature is heading and what it is doing.
+ HIT: You find signs but they are old, misleading, or lead to something else entirely - your choice which.
+ MISS: You follow false signs into danger or waste precious time; the GM describes how you have been led astray.
+
+3) Set Your Trap (Crafting +INT)
+When you spend time preparing an ambush, snare, or trap for a specific target using available materials, roll+INT. On any result, describe your trap concretely before rolling.
+ WIN: Your trap works perfectly. Choose two: deal Harm 2 to the first creature that triggers it; ensnare them so they cannot escape without breaking free; trigger a loud alarm you will hear anywhere nearby; cripple their ability to run or flee.
+ HIT: Your trap works but with a flaw - choose one effect above, and either it is easily spotted by careful observers or it might catch something other than your intended target.
+ MISS: Your trap fails catastrophically - it catches the wrong creature entirely, alerts your quarry without harming them, or backfires on you dealing Harm 1.
+
+4) Take the Shot (Combat +DEX)
+When you make a precise ranged attack at a surprised, stationary, or marked target, roll+DEX. You must describe exactly what you are aiming for.
+ WIN: You hit your mark and deal Harm 2. Choose one: they drop whatever they are holding; they are pinned in place until the next round; you wound them so badly they cannot run away.
+ HIT: You deal Harm 1 but expose yourself - your quarry or their allies now know exactly where you are, or you have used your last good ammunition.
+ MISS: You miss entirely and your position is revealed. Your quarry gains the advantage - they can flee, attack first, or call for help.
+
+5) Heartseeker (Thematic +CON)
+When you have killed prey and tasted its blood, you gain an unnatural sense of where wounded creatures are. For the rest of the day, you can ask the GM "Is anything nearby dying or mortally wounded?" once per scene. The GM must answer honestly. However, this gift comes at a price: each time you use it, you feel their pain as your own - take Harm 1 that cannot be reduced by armour.
+
+6) Process the Kill (Recovery +INT)
+When you spend time carefully butchering and preserving a freshly slain creature, roll+INT.
+ WIN: You extract maximum value. Choose three: edible rations for several days; preserved hides or materials worth trading; medicinal salves or poultices; insight into the creature's habits (ask GM one question); tools made from bones and sinew.
+ HIT: Choose two benefits above, but you attract scavengers or predators to your location.
+ MISS: You waste time and effort - choose only one benefit, and either you cut yourself dealing Harm 1 or you spoil some of the materials.
+

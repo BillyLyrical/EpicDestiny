@@ -1,0 +1,49 @@
+[I] The Kung Fu | Heart: 2
+Signature: Looks(Exotic) Background(Outsider) Drive(Duty) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Combat)
+
+A disciplined fighter from abroad, more Jackie Chan's slapstick ingenuity than superhuman power. You bring ancient technique to a city that cares only about results. Your foreignness marks you as suspect; your skill makes you dangerous. You fight with whatever is at hand - ladders, teapots, laundry poles - turning the mundane into weapons through years of practice and an unshakeable belief in the way things should be done.
+
+Cantrips:
+- Ladder Fu: wield everyday objects like legendary weapons
+- The Whispering Step: move silently even in cluttered spaces
+- Teahouse Tactics: use porcelain, steam, loose rugs to disorient
+- Monkey's Theft: disarm or pick pockets mid-combat with flourish
+- Dragon's Tail Sweep: low kicks topple multiple foes at once
+- Unbreakable Rice Bowl: a humble dish that always survives the fight
+
+1) Flow Like Water (COMBAT +DEX)
+When you evade or redirect an attack with martial grace, roll+DEX.
+ WIN: You turn their force against them - they stumble, overextend, or strike an ally instead. They are off-balance and exposed to your next action.
+ HIT: You avoid harm but leave yourself open elsewhere; choose one: take Harm 1, drop whatever you hold, or give up your position of advantage.
+ MISS: Your evasion fails; the attack lands for Harm 2 and you are knocked prone.
+
+2) The Student's Humility (EXPLORATION +WIS)
+When you seek wisdom from an unexpected source - a child, enemy, street dog, or broken radio - roll+WIS.
+ WIN: You gain genuine insight into your foe, the city's underbelly, or yourself. The GM reveals one true fact that changes how you see the situation.
+ HIT: You learn something useful but at personal cost; choose one: lose face publicly, spend valuable time, or accept a truth you dislike about yourself.
+ MISS: The source mocks you or leads you astray; you gain a false Clue and everyone nearby notices your confusion.
+
+3) One Inch Punch (COMBAT +STR)
+When you strike with precision over power - targeting pressure points, joints, or weak spots - roll+STR.
+ WIN: Your blow staggers the target; they are winded, disarmed, or forced to kneel. They cannot act effectively until their next turn.
+ HIT: You hit your mark but expose yourself; the target is staggered but lands a glancing counter for Harm 1 before recovering.
+ MISS: You miss entirely and overcommit; the target seizes the opening for Harm 2 while you scramble to recover your stance.
+
+4) No Weapons, Only Tools (RISK +INT)
+When you improvise a weapon from the environment - ladder, rope, teapot, chair leg - roll+INT.
+ WIN: You find and wield the perfect object masterfully; it functions as a superior improvised weapon for this fight and may be used to disarm or entangle.
+ HIT: It works but breaks after one use or draws unwanted attention from bystanders who now know you are fighting.
+ MISS: Your chosen tool fails catastrophically - it shatters, slips, or backfires, dealing Harm 1 to you and leaving you empty-handed.
+
+5) The Dragon's Stare (SOCIAL +CHA)
+When you challenge a foe with silent intensity - holding their gaze without speaking or moving - roll+CHA.
+ WIN: They hesitate, rethink their actions, or reveal their intentions through nervous speech or gesture. You learn what they truly want.
+ HIT: They resist but you still discern something useful about their character or plans; however, your silence is interpreted as arrogance.
+ MISS: Your stare is read as weakness or madness; the target laughs at you openly and gains confidence for Harm 1 worth of advantage in any coming conflict.
+
+6) Wounded Snake Strikes Fastest (RECOVERY +CON)
+When you turn an injury into tactical advantage - fighting through pain, using your wound to bait or distract - roll+CON.
+ WIN: Your suffering sharpens your focus; you act with renewed clarity and inflict Harm 2 on your nearest foe while ignoring your own injuries for this scene.
+ HIT: The adrenaline helps but fades fast; you gain one moment of heightened performance but then take an additional Harm 1 as the pain crashes back.
+ MISS: You push too far; your injury worsens to Harm 3 and you must stop fighting or risk collapsing entirely.
+

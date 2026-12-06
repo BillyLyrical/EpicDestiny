@@ -1,0 +1,49 @@
+[I] The Saboteur | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+A master of unseen influence who turns order into chaos with a scalpel's precision. No superpowers, just skill, patience, and the willingness to let others take the fall. The Saboteur works in shadows, exploiting weak points and leaving trails that lead nowhere but back to someone else's doorstep.
+
+Cantrips:
+- Silent Spark: Ignite fires with no visible flame source
+- Delayed Malfunction: Corrosive agent causes failure hours later
+- False Blueprint: Sabotaged schematics create new problems
+- Vanishing Lockpick: Dissolvable tool melts away in minutes
+- Proxy Hack: Pre-programmed device attacks then self-destructs
+- Echo Charge: Deafening noise masks your real work
+
+1) Precision Chaos (Risk +INT)
+When you trigger a carefully planned disaster, roll+INT.
+ WIN: Your sabotage unfolds perfectly - structural collapse, cascading failure, or timed distraction exactly as designed.
+ HIT: It works, but you leave behind a clue to your methods that investigators can follow.
+ MISS: The disaster strikes the wrong target entirely, drawing unwanted attention to yourself.
+
+2) Ghost in the Machine (Stealth +DEX)
+When you corrupt or override a security system, roll+DEX.
+ WIN: Cameras loop, alarms stay silent, doors unlock on command - complete control with no trace.
+ HIT: You gain access, but the system logs something anomalous that will be noticed later.
+ MISS: The system detects your intrusion and locks down completely, trapping you inside.
+
+3) The Wrong Wire (Crafting +WIS)
+When you booby-trap an object or location, roll+WIS.
+ WIN: The trap is undetectable until it triggers - perfectly concealed and lethal.
+ HIT: It works, but an observant victim might spot the danger at the last second if they're careful.
+ MISS: The trap misfires harmlessly, revealing your presence to whoever found it.
+
+4) A Professional's Patience (Risk +DEX)
+When you wait for the perfect moment to strike, roll+DEX.
+ WIN: Your target is isolated and vulnerable; you vanish before anyone realises what happened.
+ HIT: You get your shot, but something unexpected complicates your escape route.
+ MISS: You miss entirely and your target now knows exactly where you are.
+
+5) Cut the Strings (Exploration +INT)
+When you disrupt an enemy's plans before they begin, roll+INT.
+ WIN: You dismantle their strategy - missing supplies, sabotaged communications, turned allies. They blame the wrong person.
+ HIT: Their plans falter, but they suspect you and begin searching for your involvement.
+ MISS: Your interference backfires, strengthening their position or alerting them to a better approach.
+
+6) The Unseen Hand (Social +CHA)
+When you frame someone else for your sabotage, roll+CHA.
+ WIN: Evidence points squarely at your patsy; they confess under pressure and accept blame.
+ HIT: They deny it, but the more they protest, the guiltier they appear to everyone watching.
+ MISS: Your patsy exposes the frame-up publicly, turning suspicion back toward you with fury.
+

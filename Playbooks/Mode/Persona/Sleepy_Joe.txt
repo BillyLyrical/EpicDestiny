@@ -1,0 +1,41 @@
+[I] Sleepy Joe | Heart: 2
+Signature: Looks(Ragged) Background(Elite) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+Sleepy Joe is a figure of tragic decline, once a beacon of hope now stumbling through a world he no longer fully understands. His mind frays at the edges but occasionally snaps into startling clarity. He clings to remnants of authority while his body and spirit decay, creating situations where confusion becomes both vulnerability and unexpected weapon.
+
+1) The Long Pause (Social +WIS)
+When you take a moment to collect your thoughts before speaking or acting in a tense situation, roll+WIS.
+ WIN: Perfect words cut through confusion; gain a Clue about the real issue at hand.
+ HIT: Garbled statement but someone interprets it meaningfully; choose who and what they hear.
+ MISS: Forget your point entirely; everyone waits awkwardly while you search for it.
+
+2) The Ten Percent Cut (Social +CHA)
+When you negotiate a deal, claim your share, or leverage past influence for personal gain, roll+CHA.
+ WIN: Secure favourable terms and the other party is satisfied.
+ HIT: Get what you want but forget one detail of the agreement; the GM tells you which.
+ MISS: Someone else takes advantage of your confusion; you lose track of what was agreed.
+
+3) In the Room (Thematic +CON)
+When you deliberately drift in and out of awareness during an important event to conserve energy or avoid attention, roll+CON.
+ WIN: Catch enough at the crucial moment to contribute meaningfully.
+ HIT: Contribution is flawed but still shifts things; choose how it helps despite being wrong.
+ MISS: Miss it entirely; situation worsens while you're absent.
+
+4) The Forgotten Fact (Exploration +INT)
+When trying to recall information that should be known, roll+INT.
+ WIN: Remember correctly and use it effectively.
+ HIT: Recall something close but not quite right; gain a Clue but also spread misinformation.
+ MISS: Confabulate - invent a plausible-sounding fact everyone believes is wrong.
+
+5) The Accidental Insight (Narrative +WIS)
+When you deliberately say or do something seemingly innocuous to probe for truth, roll+WIS.
+ WIN: Your remark exposes hidden truth; gain two Clues about the situation.
+ HIT: Confusing statement leads to discovery through discussion; gain one Clue but cause confusion.
+ MISS: Insight misleads everyone including yourself; lose any relevant Clues you held.
+
+6) The Sleep of Kings (Recovery +CON)
+When you deliberately fall asleep despite urgent circumstances, trusting that rest will solve more than worry, roll+CON.
+ WIN: Avoid danger entirely; wake refreshed with renewed clarity and purpose.
+ HIT: Wake groggy but immediate problem has changed or passed; Harm 1 from exhaustion.
+ MISS: Problem grows worse while you sleep; wake to find things significantly deteriorated.
+

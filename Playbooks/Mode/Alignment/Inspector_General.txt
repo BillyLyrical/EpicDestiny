@@ -1,0 +1,38 @@
+[II] Inspector General | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+The Inspector General maintains order through a careful balance of public virtue and private compromise. You project calm authority while managing a web of favours, secrets, and shortcuts that keep your jurisdiction functioning - or at least appearing to function. Every day brings new threats: superiors who might inspect too closely, rivals who scheme against you, and the constant risk that some scandal will surface and destroy everything. You survive by reading people accurately, improvising under pressure, and burying problems before they grow. But the facade requires constant maintenance, and one misstep could expose the rot beneath.
+
+1) Command the Room (Social +CHA)
+When you project calm authority to steady a situation or impress observers, roll+CHA.
+ WIN: All present are reassured; they look to you for direction and accept your lead.
+ HIT: They are calmed but one person privately doubts your composure and watches for cracks.
+ MISS: Your attempt reveals your own agitation; someone notices you're rattled and loses confidence in you.
+
+2) The Quick Fix (Risk +INT)
+When you improvise a solution to a problem that should have been handled properly, roll+INT.
+ WIN: It works perfectly; no one notices the shortcut or lack of due process.
+ HIT: It solves the immediate problem but creates a new complication requiring attention soon.
+ MISS: The fix fails spectacularly, worsening the original problem and drawing scrutiny to your methods.
+
+3) Invoke Your Authority (Social +CHA)
+When you command someone using the weight of your office, roll+CHA.
+ WIN: They obey without question or delay.
+ HIT: They comply but harbour resentment that will surface as sabotage or a complaint later.
+ MISS: They defy you openly, citing rules or higher authority; your position weakens in their eyes.
+
+4) Bury the Scandal (Risk +WIS)
+When you try to conceal a scandal, misdeed, or irregularity from public view, roll+WIS.
+ WIN: The matter is buried completely; no one will ever know.
+ HIT: It's concealed for now, but the GM gives you a Clue about how it might resurface later.
+ MISS: The truth emerges in an ugly way; someone produces concrete evidence damaging your reputation.
+
+5) Read the Room's Loyalties (Exploration)
+You can always tell who is loyal to you, who is scheming against you, and who is simply afraid. When entering a situation involving multiple parties, ask the GM one question: Who here wants me to fail? Who here could be bought or intimidated? Or who here knows something they're not saying?
+
+6) The Reckoning (Narrative +WIS)
+When confronted with undeniable evidence of your corruption or failure, roll+WIS.
+ WIN: You reframe the situation, shift blame, or escape consequences entirely.
+ HIT: You survive but must make a lasting sacrifice - give up an ally, accept demotion, or publicly condemn someone else.
+ MISS: Your position ends; you are arrested by superiors, forced into scandalous retirement, or publicly exposed as corrupt.
+

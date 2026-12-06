@@ -1,0 +1,46 @@
+[III] King Mob | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Rebellion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+You are the spark in the powder keg, the voice that turns grumbling into action. You stir discontent into fury and lead the charge against every throne, mill owner, and priest who hoards power while others starve. Your victories bring liberation and slaughter alike; you cannot control what you ignite, only where to strike the match. The mob is your weapon, your shield, and eventually your judge.
+
+Cantrips:
+- Anonymous Handbills - Pamphlets you scatter spread your message like wildfire through an entire district overnight.
+- Graffiti of the Discontent - Marks you leave inflame passions or reveal hidden truths to all who read them.
+- Rioter's Luck - A thrown stone or bottle always finds its mark, striking where it matters most.
+- Crowd's Embrace - Slip through grasping hands as if they were smoke; no grip holds you in a press of bodies.
+- Unyielding Chant - Your slogans linger for hours, rallying even the hesitant who hear them echo on the wind.
+- Pitchfork's Promise - A humble weapon in your hands strikes with uncanny precision, finding gaps in any armour.
+
+1) The Spark That Ignites (Social +CHA)
+When you turn a crowd's discontent into action, roll+CHA.
+ WIN: They rally behind you with fervour, becoming a dangerous force that strikes where you direct.
+ HIT: They follow hesitantly - choose one: their anger is unfocused and lashes out at random targets; they demand immediate proof of your leadership before committing fully.
+ MISS: The crowd's fury outpaces your control - they turn on the nearest authority figure, ally or enemy alike.
+
+2) Voice of the Voiceless (Social +INT)
+When you speak hard truths to power in public, roll+INT.
+ WIN: The powerful are shaken and the oppressed take heart; gain a Clue about their vulnerabilities.
+ HIT: Your words hit their mark but draw dangerous attention - choose one: an enforcer is sent to silence you; your identity is exposed to those who would harm you.
+ MISS: You are branded a traitor by both sides; the powerful hunt you and the people fear association with you.
+
+3) Bloody-Handed Justice (Combat +STR)
+When you lead a violent uprising against an oppressor, roll+STR.
+ WIN: The tyrant falls and the people claim their due without unnecessary slaughter.
+ HIT: You win but at terrible cost - choose one: the mob turns on allies in their fury; the old regime's enforcers swear vengeance that will come soon.
+ MISS: The uprising is crushed in blood; Harm 2 to you as you fight to your last breath defending the fallen.
+
+4) The Mask of Many Faces (Stealth)
+When you disappear into a crowd to evade capture, you vanish without trace. Choose one consequence: leave behind a clue that leads pursuers elsewhere; abandon an item or companion you were protecting; emerge at a different location hours later with no memory of the journey.
+
+5) No Gods, No Masters (Thematic +WIS)
+When you reject an attempt to control or command you in front of others, roll+WIS.
+ WIN: Their authority shatters visibly; those watching see their own chains break and gain courage.
+ HIT: You resist but expose yourself - choose one: they mark you as their personal enemy; your defiance inspires imitation that spirals beyond your control.
+ MISS: Your rejection is met with swift, brutal force; Harm 2 as they make an example of you for all to see.
+
+6) A Crown of Straw (Narrative +CHA)
+When the mob proclaims you their leader after a victory you led, roll+CHA.
+ WIN: Their faith grants you unnatural charisma and resilience; Harm to you is reduced by one step until your leadership ends.
+ HIT: Their devotion is fickle - choose one: they will abandon you the moment you falter; they expect impossible results and grow restless already.
+ MISS: The crown becomes a noose; the mob sees you as just another ruler and their loyalty curdles into resentment.
+

@@ -1,0 +1,41 @@
+[I] Milieu | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence)
+
+Moe Szyslak is a grumpy, lonely bartender who runs a dive bar full of misfits and drunks. He schemes desperately for love that never comes, maintains shady underworld connections he barely understands, and secretly cares about his regulars despite complaining about them constantly. His grand romantic plans collapse into humiliation, yet he keeps trying - because the alternative is facing the empty apartment waiting at home.
+
+1) Bartender's Ear (Social +WIS)
+When you listen to a patron's troubles at the bar and offer gruff wisdom or a free drink, roll+WIS.
+ WIN: You learn a valuable secret, rumor, or blackmail material. The patron leaves feeling understood.
+ HIT: You gain useful information, but word spreads that you pry into personal business. Someone expects a favor from you now.
+ MISS: You misread the situation and offend them. They reveal something embarrassing about themselves instead - act on it immediately or forget it forever.
+
+2) Dive Bar Diplomacy (Narrative +CHA)
+When you step in to break up a bar fight, calm an unruly crowd, or command attention with gruff authority, roll+CHA.
+ WIN: Order is restored. The crowd respects you and backs down. You may comp one round of drinks at no cost.
+ HIT: Peace holds, but someone holds a grudge against you for interfering. They will remember this slight later.
+ MISS: Your intervention escalates the situation. Someone swings at you - take Harm 1 as you scramble behind the bar.
+
+3) Shady Connections (Risk +INT)
+When you call in a favor from your underworld contacts, roll+INT.
+ WIN: Your network delivers exactly what you need, no questions asked. The job is done cleanly.
+ HIT: You get help, but now you owe a favor back. Or the police show up asking questions about your associates.
+ MISS: Your contact double-crosses you or sends someone incompetent. The deal collapses and you have made an enemy.
+
+4) Lovelorn Schemer (Thematic +CHA)
+When you hatch a desperate plan to win affection or impress a date, choose one then roll+CHA: dress up fancy, write heartfelt poetry, hire fake entourage, buy expensive gift, tell tall tale about exciting life.
+ WIN: Your awkward charm actually works. You gain their attention, affection, or at least a second date.
+ HIT: You get a shot, but make a fool of yourself in the process. They see past your scheme to the lonely truth beneath.
+ MISS: Your plan blows up spectacularly. Humiliation follows you for days - and they never forget it.
+
+5) "Get Outta My Bar!" (Combat +STR)
+When you physically eject a troublemaker from the tavern, roll+STR.
+ WIN: You toss them out with satisfying flair. No one is hurt and the rest of the bar watches in approval.
+ HIT: They are out, but something gets broken in the process - your property or theirs. Someone new now dislikes you.
+ MISS: You are overpowered or outnumbered. Take Harm 2 as they rough you up before finally leaving.
+
+6) Lonely Heart, Loyal Friend (Social)
+When you pour your heart out to a regular or foot the bill for them when broke, choose one:
+- They owe you a genuine favor - call on it once and it is paid
+- You learn something true about yourself from their honest perspective
+- Your loneliness eases briefly; describe how that feels in this moment
+

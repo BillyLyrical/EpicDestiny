@@ -1,0 +1,41 @@
+[III] Milieu / The Censor | Heart: 2
+Signature: Looks(Unassuming) Background(Rural, Academic) Drive(Justice, Duty) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Influence, Scholarly)
+
+You are the last honest man in a den of thieves, an unbending pillar in a swamp of compromise. Your virtue is a weapon, your stubbornness a shield, and your enemies would rather burn the republic than endure another of your speeches. You document every sin, invoke every precedent, and obstruct every deal until corruption itself grows weary. Carthago delenda est - and so is modern politics, with all its backroom deals, media spin, and carefully managed scandals. You play the simple farmer from the provinces while plotting like a Roman senator, and when you finally achieve your crusades' goals, you discover that victory merely makes room for worse.
+
+1) Relentless Obstruction (Risk +CON)
+When you grind proceedings to a halt with procedural nitpicking or filibustering, roll+CON.
+ WIN: The vote, scandal, or deal is delayed indefinitely; pick one - expose a hidden flaw in their plan, rally public outrage against them, or force a damaging concession from your opponents.
+ HIT: You delay them but they adapt; choose one - you expose a minor flaw that costs them face, you stir some public grumbling, or you extract a small concession that barely matters.
+ MISS: They find a way around your obstruction and paint you as the problem blocking progress for petty reasons.
+
+2) Ledger of Shame (Social +INT)
+When you call out corruption with meticulously documented evidence, roll+INT.
+ WIN: The target is publicly shamed; choose one - they resign in disgrace, flip on a bigger fish to save themselves, or become a laughingstock whose word means nothing.
+ HIT: You damage them but not fatally; pick one - they're forced to step back temporarily, they betray a lesser associate, or their reputation takes a dent that will heal over time.
+ MISS: Your evidence contains an error that undermines your credibility; now you look like the smear artist and they counter-attack with proof of your mistake.
+
+3) The Farmer's Feint (Performance +WIS)
+When you play the rustic moralist to hide your political cunning, roll+WIS.
+ WIN: Enemies underestimate you until it is too late; you gain a Clue about their true intentions and position yourself for a decisive strike.
+ HIT: You bait them into attacking your apparent naivety, exposing some of their decadence or overreach to observers.
+ MISS: The act sticks too well; you're sidelined as a harmless relic and lose your chance to influence events directly.
+
+4) Carthage Must Be Destroyed (Thematic +WIS)
+When you fixate on destroying a person, policy, or institution beyond all reason, roll+WIS.
+ WIN: Your crusade succeeds; the target falls. Reveal what new evil your victory has unleashed in its place.
+ HIT: You wound the target significantly but it survives; mark that your obsession has grown and note one way your single-mindedness has blinded you to other threats.
+ MISS: Your crusade backfires spectacularly, strengthening the very thing you sought to destroy; gain a Clue about how deeply entrenched it truly is.
+
+5) The Porcian Shield (Narrative +CON)
+When you invoke tradition, precedent, or "the founders' vision" to deflect accusations against yourself, roll+CON.
+ WIN: Your hypocrisy is dismissed as principled consistency; your accusers lose momentum and must find new grounds for attack.
+ HIT: You deflect the immediate accusation but your past sins are noted by sharp observers; gain a Clue about who is watching you closely.
+ MISS: Your past sins resurface with concrete evidence; turns out you're human after all, and your opponents now have proof to exploit publicly.
+
+6) The Unbending Stance (Social +CHA)
+When you refuse to compromise even as disaster looms around you, roll+CHA.
+ WIN: Your defiance inspires a faction to stand with you openly; they commit resources or public support that shifts the balance of power in your favour.
+ HIT: Some are inspired but others see your stubbornness as reckless; gain their loyalty but create new enemies among pragmatists who blame you for what follows.
+ MISS: The republic burns and everyone knows it was because you would not yield; at least you kept your hands clean, but no one else will follow your lead again.
+

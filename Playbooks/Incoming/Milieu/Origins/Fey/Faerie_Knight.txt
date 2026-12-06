@@ -1,0 +1,41 @@
+[II] Faerie Knight | Heart: 3
+Caster: Level II: Arcane (Runic)
+Signature: Looks(Polished) Background(Outsider) Drive(Duty, Devotion) Weapon(Martial) Armour(Superior) Mobility(Foot) Kit(Esoteric)
+
+A Faerie Knight walks between worlds, bound by oaths sworn to lords and ladies whose nature blends beauty with cruelty. They pursue noble quests through realms where courtesy conceals traps and every gift demands payment in riddles, memories, or blood. Their enchanted gear hums with otherworldly power that answers to honour rather than logic, making them formidable against foes who break faith but vulnerable to the petty malice of beings who thrive on technicalities. They inspire loyalty through example yet remain perpetually indebted to patrons whose favour is as fickle as it is potent.
+
+Cantrips:
+- Summon a brief, beautiful light that reveals hidden paths or traps for one moment.
+- Cause flowers to bloom instantly from barren ground, creating cover or distraction.
+- Speak briefly in the tongue of birds and small animals to gather gossip or warnings.
+- Make an object taste of honey or ash, influencing appetite or aversion.
+- Create a fleeting illusion of yourself standing elsewhere for three heartbeats.
+- Bind a minor wound with living moss that knits flesh together over one hour.
+
+1) Noble Pursuit (Risk +CON)
+When you commit to a quest or declare your purpose before others, roll+CON.
+ WIN: You press forward unshaken; the GM gives you an opening toward your goal and you take Harm 0 from immediate pressure.
+ HIT: You advance but pay a price - choose: take Harm 1, lose a piece of gear, or attract a rival's attention.
+ MISS: Your purpose falters; the GM names what distracts, tempts, or derails you, and you must react before resuming your quest.
+
+2) Courtly Manners (Social +CHA)
+When you observe faerie etiquette in tense social situations, you may declare one of the following as fact: they accept your gift, they honour your word for this scene, or they grant you safe passage through their domain. The GM decides what that costs you later.
+
+3) Enchanted Edge (Combat +STR)
+When you strike with your enchanted weapon against a foe who has wronged you or broken faith, roll+STR.
+ WIN: You deal Harm 2 and the wound bears faerie marks - it will not heal naturally until atoned for.
+ HIT: You deal Harm 1 but your enchantment flickers; describe how the magic misfires or overreaches.
+ MISS: The enchantment rebounds; you take Harm 1 and the GM describes how your own weapon betrays you momentarily.
+
+4) Faerie Bargain (Thematic +INT)
+When you seek aid from a faerie lord or lady, name what you want and offer something of genuine value in return. The GM tells you if they accept. If accepted, the aid arrives but with one ironic twist that serves their interests as well as yours.
+
+5) Worthy Bond (Social +WIS)
+When you share your loyalty or devotion with someone who has proven themselves worthy through action, not words, they gain the courage to act boldly in this scene. The GM must give them an opening to do something daring that would otherwise be beyond them.
+
+6) Lore of the Otherworld (Exploration +INT)
+When you consult your knowledge of faerie customs, inhabitants, or places, roll+INT.
+ WIN: You learn something useful and relevant; the GM gives you a Clue about what to expect or how to navigate the situation.
+ HIT: You learn it but also reveal something dangerous - choose: expose yourself to a hidden threat, attract unwanted attention from a faerie creature, or uncover a wondrous truth that complicates your plans.
+ MISS: Your knowledge is wrong, outdated, or deliberately misled; the GM tells you what reality actually is and how it differs.
+

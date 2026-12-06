@@ -1,0 +1,49 @@
+[I] Fairy | Heart: 1
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Esoteric)
+
+A tiny, mischievous creature who sees the world through a lens of whimsy and wonder. You prove that size doesn't matter when you have cleverness, magic, and an unshakeable belief in the power of play. Your grand ambitions often clash with your small stature, leading to hilarious misunderstandings and unexpected triumphs.
+
+Cantrips:
+- Sprinkle dust to make a flower bloom instantly.
+- Create a puff of glittering smoke to obscure vision.
+- Whisper a secret that only one person can hear.
+- Turn a crumb into a feast for insects.
+- Make a small object float briefly.
+- Leave a trail of glowing footprints.
+
+1) Pixie Logic (Social +CHA)
+When you explain a complex situation using fairy logic and metaphors, roll+CHA.
+ WIN: Everyone grasps the core truth through your whimsical tale; they act accordingly.
+ HIT: They understand, but their interpretation is hilariously skewed; gain a Clue about their mindset.
+ MISS: Your metaphor takes on a life of its own, creating a new, bizarre problem for everyone involved.
+
+2) Gossamer Glimpse (Exploration +WIS)
+When you focus on sensing hidden magic or unseen creatures, roll+WIS.
+ WIN: You perceive the exact nature and location of what's concealed; gain a Clue.
+ HIT: You see it, but your gaze alerts it to your presence; it reacts defensively.
+ MISS: The magic recoils from your scrutiny, manifesting as a sudden, harmless but distracting spectacle (e.g., rain of petals).
+
+3) Dust of Whimsy (Magic +INT)
+When you sprinkle fairy dust to achieve a small, immediate magical effect, roll+INT.
+ WIN: The effect occurs precisely as intended.
+ HIT: It works, but choose one: the effect is too strong, lasts too long, or affects an unintended target.
+ MISS: The dust backfires whimsically; describe a charming but troublesome consequence (e.g., ally's hair turns blue).
+
+4) Tiny but Fierce (Combat +STR)
+When you wield an object far too large for your stature as a weapon, roll+STR.
+ WIN: You strike with surprising force; deal Harm 2 to your target.
+ HIT: You hit, but the recoil staggers you; take Harm 1 and drop the weapon.
+ MISS: The weight overwhelms you; you fumble the attack and take Harm 1 from the strain.
+
+5) Zigzag Flight (Risk +DEX)
+When you use your flight to dodge an attack or squeeze through a narrow gap, roll+DEX.
+ WIN: You evade effortlessly, even taunting your pursuer as you go.
+ HIT: You make it, but shed glittering scales that mark your path; enemies can track you easily.
+ MISS: You crash into the obstacle; take Harm 1 and are momentarily stunned by the impact.
+
+6) Petal Path (Thematic)
+When you leave behind a trail of magical flora or light, choose one effect:
+- Allies following the trail gain protection from one minor hazard.
+- Lure a creature or person toward a specific location; they feel compelled to follow.
+- Brighten a gloomy area, lifting spirits and reducing fear among those present.
+

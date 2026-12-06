@@ -1,0 +1,41 @@
+[II] Ghost Hunter | Heart: 3
+Signature: Looks(Unassuming) Background(Trade) Drive(Duty) Weapon(Improvised) Armour(Light) Kit(Technical)
+
+A working-class professional who kills supernatural entities with salt, iron, and paperwork. You treat ancient evils like plumbing problems: identify the source, contain it, bill the client. Your van is stocked with rock salt, cold-iron nails, chalk, and a shotgun that has seen more use than your office chair. You believe in receipts as much as rituals.
+
+1) Salt And Iron (COMBAT +DEX)
+When you throw salt, brandish iron, or otherwise deploy mundane materials against an entity, roll+DEX.
+ WIN: The entity recoils visibly and loses its footing; it cannot act until the next round.
+ HIT: It stumbles back but snarls at your cheap supplies; it gains +1 to its next attack.
+ MISS: Your materials scatter uselessly; the entity laughs and closes distance, dealing Harm 1.
+
+2) Trap And Contain (RISK +INT)
+When you set a trap using chalk circles, iron filings, or similar professional apparatus, roll+INT.
+ WIN: The entity is caught fast and furious; it cannot leave until released or destroyed.
+ HIT: It's trapped but chewing through the bindings; each round it makes an escape attempt.
+ MISS: The trap triggers prematurely, alerting the entity to your methods; it becomes wary of all future traps you set this session.
+
+3) Field Research (EXPLORATION +INT)
+When you examine a haunting site for traces, patterns, or weaknesses, roll+INT.
+ WIN: You identify one clear weakness and gain 2 Clues about the entity's nature.
+ HIT: You find a potential weakness but also discover something unsettling; gain 1 Clue and the GM reveals one disturbing detail.
+ MISS: Your notes are wrong; you misidentify the entity type, and your prepared countermeasures prove ineffective this session.
+
+4) Exorcism Protocol (MAGIC +WIS)
+When you perform a formal banishment using manuals, incantations, or established procedure, roll+WIS.
+ WIN: The entity is expelled completely from the location; it cannot return for 24 hours.
+ HIT: It's driven out but leaves behind a residue - a stain, smell, or echo that lingers and unsettles everyone nearby.
+ MISS: The ritual backfires; the entity draws on your invocation to strengthen itself, gaining +1 Armour until banished by other means.
+
+5) Improvised Weaponry (COMBAT +DEX)
+When you fashion a weapon from whatever is at hand - a pipe wrench, kitchen knife, or car battery - roll+DEX.
+ WIN: Your improvised weapon strikes true; deal Harm 2 and the entity is momentarily stunned.
+ HIT: You hit but your weapon breaks on impact; deal Harm 1 and you're left empty-handed.
+ MISS: You fumble the swing; the entity seizes your makeshift weapon and hurls it back at you for Harm 1.
+
+6) Cold Iron Resolve (RISK +CON)
+When you stand your ground against an entity's fear-inducing presence or illusion, roll+CON.
+ WIN: You remain steady and clear-headed; nearby allies also resist the effect.
+ HIT: You hold firm but sweat through your shirt; you gain 1 Clue about what the entity is trying to hide behind its illusions.
+ MISS: Your knees buckle; you freeze for a moment as the entity presses its advantage, dealing Harm 1 to your composure and resolve.
+

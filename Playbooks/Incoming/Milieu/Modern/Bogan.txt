@@ -1,0 +1,41 @@
+[I] Bogan | Heart: 2
+Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
+
+The Bogan is a rough-around-the-edges working-class antihero who thrives in chaos, drinks too much, and has a heart of tarnished brass. Black jeans, old band tees, and a knack for getting into trouble define this archetype - equal parts lovable larrikin and hot mess who somehow always scrapes through by sheer determination and dumb luck.
+
+1) She'll Be Right, Mate (Social +WIS)
+When you brush off danger or hardship with a casual attitude to steady yourself and your mates, roll+WIS.
+ WIN: Your laid-back confidence steadies everyone nearby; they act without panic and the immediate threat passes.
+ HIT: You keep your cool but choose one: you downplay something serious that will resurface later, or you accidentally offend someone who was trying to help.
+ MISS: Your nonchalance makes things worse; the threat takes advantage of your distraction and strikes first while everyone watches.
+
+2) Pissed as a Newt (Risk +CON)
+When you drink heavily to numb pain or steel your nerves before facing something tough, roll+CON.
+ WIN: The alcohol clears your head and steadies your hands; take Harm 1 from the drinking but gain clarity for what comes next.
+ HIT: It works, but choose one: you say something regrettable that someone remembers, or you black out briefly and wake up in a worse spot.
+ MISS: You spiral out of control; take Harm 2 and cause chaos for everyone around you as you stumble through the situation.
+
+3) Too Ugly to Die (Combat +CON)
+When you take a beating but refuse to go down, roll+CON.
+ WIN: You shrug off the damage and turn the tables; your opponent is rattled and you gain the upper hand in the fight.
+ HIT: You survive, but choose one: you're left with a lasting injury or scar, or you lose something important in the fight.
+ MISS: You go down hard; take Harm 3 and your enemies make sure you stay down for now as they pile on.
+
+4) Fair Dinkum Bloke (Social +INT)
+When you call someone out directly for being dishonest or not playing fair, roll+INT.
+ WIN: They're caught off guard; they back down, lose face, or give you what you want without further argument.
+ HIT: They react badly; choose one: they turn the tables and call you out instead, or they escalate making things physical or personal.
+ MISS: They laugh in your face and expose a weakness in your position that others immediately notice and exploit.
+
+5) Backyard Mechanic (Crafting +DEX)
+When you rig up a solution using whatever scraps are lying around, roll+DEX.
+ WIN: Your jury-rigged contraption works perfectly; it does exactly what you need, for now at least.
+ HIT: It works, but choose one: it's unstable and could fail at any moment, or it's loud and messy, drawing unwanted attention.
+ MISS: Your creation backfires spectacularly; take Harm 1 and cause more problems than it solves as pieces fly everywhere.
+
+6) No Worries, I'll Sort It (Risk +CHA)
+When you volunteer to handle a problem that's way above your pay grade, roll+CHA.
+ WIN: You somehow pull it off through sheer determination and dumb luck; gain a reputation for being a legend among those who know.
+ HIT: You manage to sort it, but choose one: you owe someone a massive favour for helping you out, or you cut corners and it will come back to haunt you later.
+ MISS: You bite off more than you can chew; the situation collapses under the weight of your overconfidence and everyone blames you for it.
+

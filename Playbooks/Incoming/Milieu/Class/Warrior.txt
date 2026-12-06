@@ -1,0 +1,38 @@
+[II] Warrior | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty, Honour) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+A battle-hardened fighter whose honour, fury, and reputation are as much weapons as their blade. You have survived wars that broke lesser men, and you carry the scars - physical and otherwise - as proof. Your code governs your conduct; your companion stands beside you in life and death. But pride is a double-edged sword: it commands respect yet blinds to weakness, and fury that overwhelms enemies can consume allies too.
+
+1) Battle-Hardened (Risk +CON)
+When you stand your ground against danger or press on despite wounds, roll+CON.
+ WIN: You face it down unscathed; the threat wavers before you.
+ HIT: You endure but take Harm 1 or leave yourself exposed to a follow-up strike.
+ MISS: The danger breaks through - take Harm 2 and stumble back, off-balance.
+
+2) Weapon Master (Combat +DEX)
+When you swing your signature weapon with skill in combat, roll+DEX.
+ WIN: Your blade finds its mark; deal Harm 2 and gain the upper hand.
+ HIT: You strike true for Harm 1 but leave yourself open to a counter-attack.
+ MISS: Your blow is parried or misses; take Harm 1 from their riposte.
+
+3) Warrior's Honour (Thematic +WIS)
+When you act according to your warrior's code in a tense moment, roll+WIS.
+ WIN: Your honour commands respect; gain an advantage and discover a weakness in your opponent's position.
+ HIT: You gain an advantage but must make a sacrifice or accept a burden.
+ MISS: Your rigid code blinds you - you miss something vital and lose your footing.
+
+4) Warrior's Fury (Combat +STR)
+When you unleash your berserk rage on an enemy, roll+STR.
+ WIN: You overwhelm them with furious strikes; deal Harm 3 and they must yield or flee.
+ HIT: Your fury breaks through for Harm 2 but you're left exhausted and vulnerable.
+ MISS: You lose control - strike wildly and take Harm 1 from your own overreach or an ally's intervention.
+
+5) Warrior's Pride (Social)
+Your reputation as a formidable warrior precedes you. When entering new company or facing potential foes, declare one true thing about how they perceive you: they fear you, respect you, or underestimate you. This perception shapes their initial behaviour toward you for the scene.
+
+6) Warrior's Bond (Social +CHA)
+When you call on your trusted fighting companion in a moment of need, roll+CHA.
+ WIN: They arrive at the perfect moment; gain their help and protection without cost to them.
+ HIT: They help but need something from you in return or get themselves into trouble.
+ MISS: They fail to arrive or their help comes too late; you face this alone and take Harm 1 from the setback.
+

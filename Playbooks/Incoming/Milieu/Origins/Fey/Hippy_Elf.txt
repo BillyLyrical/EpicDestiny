@@ -1,0 +1,44 @@
+[II] Hippy Elf | Heart: 2
+Caster: Level II: Primal (Flora)
+Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Light) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+A groovy, psychedelic flower child who has expanded their mind to perceive the interconnected web of all existence. They seek peace through love and understanding, often with hilariously impractical results. Their flowing garments and serene expression belie a genuine cosmic awareness that can heal wounds, charm enemies into friendship, or accidentally cause someone to sprout roots.
+
+Cantrips:
+- Grow a vine to trip foes or create improvised rope
+- Make flowers bloom instantly for poultices and salves
+- Cause small objects to float weightlessly in the air
+- Sing so beautifully listeners forget their troubles briefly
+- Amplify your voice as if echoed by nature itself
+- Turn any liquid into mildly alcoholic mead
+
+1) Bloom Where Planted (Recovery +WIS)
+When you commune with nearby plants or flowers to heal yourself or an ally, roll+WIS.
+ WIN: The target recovers from Harm 2 worth of wounds as vines and blossoms knit flesh together.
+ HIT: They recover from Harm 1, but a strange flower grows on them that blooms once daily for a week - each bloom reveals one truth about their deepest desire to anyone nearby.
+ MISS: You heal yourself instead; your ally sprouts roots anchoring them in place until someone cuts them free or they take Harm 2 breaking loose.
+
+2) Peace Sign (Social +CHA)
+When you radiate an aura of peace and love to calm a tense situation or charm hostile creatures, roll+CHA.
+ WIN: All within earshot must treat each other as friends; any violence breaks the spell and causes Harm 1 to everyone involved.
+ HIT: One creature becomes so charmed they reveal their most guarded secret - but now they're suspicious of you for knowing it.
+ MISS: Your aura backfires; everyone becomes irrationally angry at the nearest living thing, including possibly you.
+
+3) See Beyond (Exploration)
+You can perceive beyond the material realm. When you focus your mind during meditation or a moment of stillness, you see invisible creatures and objects, detect magic within 30 feet, and glimpse emotional auras surrounding people. This lasts until startled or you choose to stop. While seeing beyond, mundane details blur - you might miss an obvious trap while perceiving the ghost haunting it.
+
+4) Groovy Groove (Performance +DEX)
+When you perform a carefree dance to distract, mesmerize, or confuse enemies in combat, roll+DEX.
+ WIN: All creatures within 30 feet have their attacks against you miss until your next turn; they're too busy watching you move.
+ HIT: Your dance works, but you can't stop - you must continue dancing for another round before taking any other action.
+ MISS: You trip over your own flowing garments and fall flat on your face, taking Harm 1 while everyone laughs at you.
+
+5) We Are One (Social +WIS)
+When you share a moment of communal harmony with allies before facing danger, each ally within earshot gains one benefit: they can sense when someone nearby is lying, or their next attack deals Harm 2 instead of its normal value, or they become immune to fear for the encounter. However, you must give up something equal - a cherished possession, a secret you've kept, or your own ability to speak until sunset.
+
+6) Cosmic Vibes (Magic +INT)
+When you attune yourself to cosmic vibrations to communicate telepathically or gain insight into someone's thoughts, roll+INT.
+ WIN: You can read surface thoughts of any creature within 30 feet and send simple mental messages back; they know something is in their mind but not what it says.
+ HIT: You learn what you need, but the creature also receives a fragment of your most embarrassing memory.
+ MISS: A cosmic entity notices your attempt to tap into universal vibrations and sends you a message - one you're not ready to understand. It haunts your dreams for a week, causing Harm 1 each night until you seek help or accept the vision.
+

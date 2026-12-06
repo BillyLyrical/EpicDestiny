@@ -1,0 +1,50 @@
+[II] Sage | Heart: 2
+Caster: Level II: Arcane (Transmutation, Runic)
+Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvised) Armour(None) Kit(Technical, Esoteric)
+
+The Enlightened Sage pursues immortality through a blend of mad science and occult bargaining, replacing failing flesh with arcane mechanisms while trading forbidden knowledge for aid. Each step toward eternal life costs a piece of their humanity - memory, emotion, or flesh itself. They study obsessively, experiment on themselves without hesitation, and commune with dead scholars who demand ever-greater prices for their wisdom. Their grand ambition to outwit death collides constantly with petty reality: maintenance needs, side effects, and the whispering agenda of their own creations.
+
+Cantrips:
+- Ghost Ink: Write a message visible only to the intended recipient or the dead.
+- Borrowed Breath: Stop breathing for an hour, appearing dead to observers.
+- Calculated Luck: Reroll one die but accept that your next failure will be worse.
+- Fingerbone Key: Unlock any mundane mechanism, though it remembers your touch.
+- Echo of the Past: Hear the last words spoken in a room by pressing your ear to its surface.
+- Soul Lantern: A floating orb of light that dims in the presence of lies.
+
+1) Clockwork Heart (Crafting +INT)
+When you replace a failing organ or limb with an arcane mechanism, roll+INT.
+ WIN: The mechanism functions flawlessly and gains one hidden function (sensory boost, emergency tool, or self-repair). It provokes no suspicion.
+ HIT: Choose one: it works but requires painful weekly maintenance; it draws revulsion from those who discover it; it has a single-use hidden function that may fail at the worst moment.
+ MISS: The mechanism takes on its own agenda, whispering in a dead language and urging you toward unknown ends. You take Harm 1 as it rejects your flesh.
+
+2) Scholar's Bargain (Social +CHA)
+When you trade a secret or forbidden knowledge for aid from a dangerous party, roll+CHA.
+ WIN: The deal is honored fairly. They provide what was promised without further claim on you.
+ HIT: They demand an additional price - choose one: immediate payment of something valuable to you; a delayed obligation they will call in at their convenience; they keep a copy of the knowledge for themselves.
+ MISS: The knowledge spreads beyond your control to dangerous ears who now know what you know and want what you have.
+
+3) Thousand-Year Equation (Exploration +WIS)
+When you spend uninterrupted hours in deep study on a pressing problem, roll+WIS.
+ WIN: You uncover a profound truth or elegant solution that resolves the immediate crisis.
+ HIT: The revelation comes with a cost - choose one: severe mental strain leaving you vulnerable; a hidden flaw in your understanding that will matter later; an unintended consequence affecting someone else.
+ MISS: Your study fractures your mind temporarily. You gain a Clue but lose track of time, and something has changed in the world while you were absorbed.
+
+4) Undying Experiment (Risk +CON)
+When you test a dangerous procedure or elixir on yourself to extend your life or abilities, roll+CON.
+ WIN: It works as intended. You gain a lasting boon such as slowed aging, toxin immunity, or enhanced capacity.
+ HIT: It works but with a side effect - your skin turns translucent revealing clockwork beneath, you must consume a rare substance weekly or decay, or your shadow moves independently.
+ MISS: The experiment backfires catastrophically. You take Harm 3 and suffer a permanent flaw that death itself now notices.
+
+5) Whispering Library (Magic +INT)
+When you commune with the spirits of dead scholars or ancient texts for forgotten lore, roll+INT.
+ WIN: They provide accurate prophecy or obscure knowledge directly applicable to your situation.
+ HIT: They give you what you need but demand a favor in return - something personal that will cost you when called upon.
+ MISS: The voices lie or lead you into peril. You gain a Clue but it is deliberately misleading, and the spirits now haunt your waking hours.
+
+6) Lich's Lesson (Thematic +WIS)
+When you defy death through occult or mechanical means at a moment of mortal danger, roll+WIS.
+ WIN: You cheat death entirely but must permanently replace one part of yourself - a memory, an emotion, or a piece of flesh with something artificial.
+ HIT: You survive but are marked by death - your body begins decaying, you become cursed, or the dead now recognize and pursue you as one of their own.
+ MISS: Death claims what you tried to save instead. A companion dies in your place, and their ghost binds itself to you demanding vengeance from whoever killed them.
+

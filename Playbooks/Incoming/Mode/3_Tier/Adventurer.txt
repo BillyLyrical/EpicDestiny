@@ -1,0 +1,40 @@
+[Tier III] Adventurer | Heart: 3
+Signature: Looks(Ragged) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The adventurer is a mercenary monster hunter, dungeon delver, and relic thief who dances on the edge of blades. They trade in bold gambles, theatrical bravado, and dirty tricks - always chasing glory while barely escaping death. Their grand airs constantly collide with petty reality: shortchanged bounties, broken weapons, and enemies who laugh before killing them.
+
+1) Dance of Blades (COMBAT +DEX)
+When you fight multiple foes at once with theatrical flair, drawing their attention, roll+DEX.
+ WIN: Deal Harm 2 to two enemies; they're too busy watching you to attack others.
+ HIT: Deal Harm 1 to two enemies; choose one - your blade snaps or you lose your hat.
+ MISS: Overextend; take Harm 2 from a hidden wound and an enemy grabs you.
+
+2) A Pirate's Honour (SOCIAL +CHA)
+When you call out a rival or defy tyranny with theatrical flourish before witnesses, roll+CHA.
+ WIN: They hesitate or yield; gain leverage - they must answer to your terms.
+ HIT: They respect your guts but demand proof - name the price they'll accept.
+ MISS: They laugh in your face and try to kill you on the spot.
+
+3) I've Read About This! (EXPLORATION +WIS)
+When you recall lore about a dungeon, monster, or forgotten relic, roll+WIS.
+ WIN: Ask GM two questions from list below.
+ HIT: Ask one question; the knowledge comes with a cost - it hunts those who know.
+ MISS: The truth is worse than ignorance - reveal something dreadful about your situation.
+
+Questions: What's its weakness? What's hidden here? How did previous victims die? Who else sought this?
+
+4) No Such Thing as Overkill (COMBAT +STR)
+When you go all-out with a reckless, extravagant attack that risks everything, roll+STR.
+ WIN: Deal Harm 3 and describe the spectacle; enemy is stunned or broken.
+ HIT: Deal Harm 2 but exhaust yourself - take Condition: Winded for the scene.
+ MISS: Embarrass yourself horribly; enemy capitalizes with free attack (Harm 1).
+
+5) Fortune Favours the Bold (RISK)
+When you press your luck on a risky gamble - doubling down, snatching treasure from under a trap, or charging into worse odds - declare it's a bold move. If you succeed at the underlying action, gain Clue about enemy weakness or hidden treasure. If you fail, the danger escalates dramatically: GM adds one new threat to the scene.
+
+6) Exit, Pursued by a Monster (RISK +CON)
+When you cut and run from certain doom through dangerous terrain, roll+CON.
+ WIN: Escape cleanly; leave behind false trail or decoy that distracts pursuers.
+ HIT: Barely make it; choose one - lose gear, take Harm 1, or end up somewhere worse.
+ MISS: Don't escape; the danger catches you (take Harm 2 and they're on top of you).
+

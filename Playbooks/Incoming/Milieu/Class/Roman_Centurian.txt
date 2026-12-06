@@ -1,0 +1,41 @@
+[II] Roman Centurion | Heart: 3
+Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Martial) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+A veteran of Rome's legions who believes order is the only thing standing between civilization and the howling dark. He drills, inspects, commands, and punishes - not from cruelty but from the conviction that discipline saves lives. His authority rests on his men's willingness to follow, a fact he never admits aloud. In crisis he becomes almost superhuman in his ability to organize chaos into formation, yet his rigid methods alienate civilians and creative allies alike. He gives speeches about eternal glory while his soldiers go hungry and unpaid.
+
+1) Drill Sergeant's Eye (Social +INT)
+When you inspect someone's technique, gear, or preparation and correct them harshly, roll+INT.
+ WIN: They perform flawlessly under pressure; their confidence is restored through your severity.
+ HIT: They improve but reveal a deeper insecurity or resentment that may surface later.
+ MISS: Your criticism backfires; they see you as petty or cruel, not wise.
+
+2) Hold the Line (Risk +CON)
+When you order your unit to stand fast against overwhelming force, roll+CON.
+ WIN: They hold; the enemy's momentum breaks against their shields like water on stone.
+ HIT: They hold but at terrible cost - casualties mount or one man cracks visibly.
+ MISS: The line buckles; someone runs or fights back wrong, and panic spreads.
+
+3) The Vine Staff (Combat +STR)
+When you strike with your sign of authority in anger during a dispute or battle, roll+STR.
+ WIN: Devastating blow that silences dissent instantly; all eyes turn to you.
+ HIT: You wound them but they see your fury, not just discipline - respect wavers.
+ MISS: You overreach; the staff breaks or you look like a bully lashing out in fear.
+
+4) Read the Field (Exploration +WIS)
+When you survey a battlefield or crisis situation and identify its decisive factor, roll+WIS.
+ WIN: You perceive what everyone else misses - the weak point, the trap, the opportunity.
+ HIT: You see it but acting requires sacrificing something valuable: time, men, or position.
+ MISS: Your experience misleads you; you read old patterns into new circumstances.
+
+5) Accountability (Social +CHA)
+When you demand someone answer for their actions, failures, or insubordination, roll+CHA.
+ WIN: They confess, accept blame, or make amends immediately before the group.
+ HIT: They answer but shift blame elsewhere or reveal inconvenient truths about others.
+ MISS: Your interrogation exposes your own vulnerability or creates a new enemy where none existed.
+
+6) Lead From the Front (Risk +DEX)
+When you charge into danger to inspire your men rather than command from safety, roll+DEX.
+ WIN: They follow with renewed courage; the moment turns in your favour.
+ HIT: You inspire them but put yourself in mortal peril they must now rescue.
+ MISS: Your boldness looks like recklessness; they hesitate, unsure if this is leadership or suicide.
+

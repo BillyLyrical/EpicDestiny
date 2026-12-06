@@ -1,0 +1,38 @@
+[I] Flashman | Heart: 2
+Signature: Looks(Polished) Background(Military) Drive(Survival) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Subterfuge)
+
+A cowardly adventurer who survives through charm, luck, and cunning rather than bravery or skill. The Flashman bluffs his way into danger, runs when it gets real, and somehow always emerges celebrated as a hero for deeds he barely performed. His elaborate schemes succeed through accident more than design, yet he maintains the appearance of competence with theatrical flair.
+
+1) Bluff Your Way Out (Social +CHA)
+When you pretend to be braver, more skilled, or more important than you are in a tense situation, roll+CHA.
+ WIN: They believe you completely and treat you accordingly.
+ HIT: They believe you but choose one: they test your claim soon, someone watches skeptically, or you must maintain the bluff at all costs.
+ MISS: They see through you and react with contempt or hostility.
+
+2) Run Like the Wind (Risk +DEX)
+When you flee from danger with calculated speed rather than panic, roll+DEX.
+ WIN: You escape cleanly, putting real distance between yourself and the threat.
+ HIT: You escape but choose one: you leave something valuable behind, you attract pursuit, or you wind up somewhere worse.
+ MISS: Your escape route fails; you are cornered or captured.
+
+3) Lucky Break (Thematic +DEX)
+When you rely on fortune to save your skin in a desperate moment, roll+DEX.
+ WIN: Something fortuitous happens that saves you completely - a distraction, an accident, a timely arrival.
+ HIT: Fortune helps but choose one: it is obvious how lucky you were, someone else benefits too, or bad luck strikes later today.
+ MISS: Bad luck strikes instead; your situation worsens in an ironic way.
+
+4) Put On A Face (Stealth +INT)
+When you adopt a disguise or false identity to infiltrate or deceive, roll+INT.
+ WIN: You fool everyone and can act freely in your new role.
+ HIT: Most believe you but choose one: one person is suspicious, you must avoid a specific test, or the disguise requires constant maintenance.
+ MISS: Someone recognizes you through the disguise and exposes you.
+
+5) Deal With Honour (Social +CHA)
+When you make a deal with someone whose word you respect, roll+CHA.
+ WIN: The deal holds firm; both sides benefit as agreed.
+ HIT: You keep your word but choose one: it costs you something valuable, you take Harm 1 keeping it, or you make an enemy in the process.
+ MISS: The deal breaks down badly and trust is shattered.
+
+6) Moment of Courage (Performance +WIS)
+When pushed beyond endurance, you can find genuine bravery despite your nature. Once per session, when facing a threat that would normally make you flee, declare this move. You act with real courage for the duration of the encounter. Afterward, choose one: you are exhausted and vulnerable (Harm 1), everyone saw how unusual it was, or you realise you could have faced it sooner.
+

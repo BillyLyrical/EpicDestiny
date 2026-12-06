@@ -1,0 +1,35 @@
+[II] Halfling Calvinist | Heart: 2
+Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Influence)
+
+A stout, starched-collar zealot who believes in predestination, thrift, and the righteous burning of heretics. You cannot know if you are among the Elect or the Damned, so you make yourself arbiter of everyone else's fate instead. Your faith is a ledger of sins and tithes; your community is both flock and fuel for the eternal flame. Cleanliness is next to godliness, and godliness requires a strict purge of the unclean - preferably while wearing your Sunday best.
+
+1) Name the Heretic (Social +CHA)
+When you publicly accuse someone of heresy or moral laxity before witnesses, roll+CHA.
+ WIN: The community turns on them - shunned, fined, or tied to a stake, your choice.
+ HIT: They defend themselves but are branded suspicious; they must make public amends or face escalation next time.
+ MISS: They turn the accusation back on you with equal force before the same witnesses.
+
+2) Tithe for Truth (Social +INT)
+When you donate coin to the church and ask about a person's hidden sins, roll+INT.
+ WIN: Learn two secrets about them useful for blackmail or forcing repentance.
+ HIT: Learn one secret, but they know someone inquired; they'll be wary of you.
+ MISS: The church reveals a sin of yours instead; confess it publicly or pay double to keep it hidden.
+
+3) Stern Providence (Risk +WIS)
+When you face disaster with grim acceptance rather than fighting it, roll+WIS.
+ WIN: This suffering is a test; you emerge unscathed and gain a Clue about what's truly at stake.
+ HIT: You endure but must discard one worldly comfort to prove your devotion.
+ MISS: This isn't a test - this is punishment for something specific. The GM tells you what sin it's for.
+
+4) The Watchful Eye (Exploration)
+You maintain knowledge of who in your settlement is faithful and who isn't. When planning any action involving community members, you know their religious standing, recent sins, and vulnerabilities. This grants you a Clue about how to approach or manipulate them.
+
+5) The Burning Hymn (Performance +CHA)
+When you lead a congregation in song to stir them to action, roll+CHA.
+ WIN: They're moved to do exactly what you intend - march, boycott, riot, or convert.
+ HIT: They're moved but fixate on the wrong enemy or cause; they act with fervor toward something inconvenient.
+ MISS: The hymn curdles into discord; someone begins asking uncomfortable questions about doctrine that trouble everyone present.
+
+6) Predestined Pocket (Thematic)
+At the start of each day, declare one small object to be "meant for you" by divine providence. The GM tells you where it is - likely in possession of someone who doesn't deserve it. You may claim it through any means necessary, and no one can prove it wasn't fated for you.
+

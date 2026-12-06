@@ -1,0 +1,39 @@
+[III] The Magnate | Heart: 2
+Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Vehicle) Kit(Influence)
+
+You don't bribe senators - you own the railway that delivers their bribes. The Capitol is your chessboard, the Treasury your poker chip. While others beg for votes, you're quietly cornering the market on democracy itself. A Roman patrician reborn in Washington, you treat politics as commerce and commerce as war.
+
+1) The Erie Maneuver (Thematic +INT)
+When you exploit legislative loopholes or regulatory gaps to render a rival's position obsolete, roll+INT.
+ WIN: Their business model collapses overnight; you're already positioned to buy their assets at fire-sale prices. You gain a Clue about their next move before they make it.
+ HIT: It works, but a furious competitor takes it personally and vows revenge beyond mere business competition. They now target your reputation, not just your profits.
+ MISS: The loophole closes before you can exploit it - someone else spotted it first. You learn who, and that person is already moving against you.
+
+2) Corner the Gold Standard (Risk +WIS)
+When you engineer an artificial crisis to profit from the resulting panic, roll+WIS.
+ WIN: The system convulses exactly as planned. Your coffers swell while others beg for bailouts you control. You gain leverage over whoever holds emergency powers during the crisis.
+ HIT: The scheme works, but the President mobilises the National Guard to restore order. You've made money but created a precedent that can be used against you next time.
+ MISS: The panic spreads beyond your control. Markets crash in ways you didn't anticipate, and you're caught on the wrong side of your own creation. Take Harm 1 from stress as your empire wobbles.
+
+3) The Tammany Handshake (Social)
+When you convert political favours into monopoly power through backroom deals, choose one:
+- Secure a bill passing with your amendments; regulators look away for a year
+- Buy the loyalty of three mayors; they kiss your ring when needed
+- Create a regulatory body staffed by your people; it rubber-stamps your ventures
+The deal sticks, but a muckraker journalist starts connecting dots. You gain a Clue about what they've discovered so far.
+
+4) Bear Raid Special (Narrative +DEX)
+When you spread rumours to destroy a competitor's market valuation, roll+DEX.
+ WIN: The market panics; you buy their assets for pennies on the pound. The crisis miraculously ends once you've acquired what you want. No one can prove your involvement.
+ HIT: The raid succeeds, but your name surfaces in angry shareholder lawsuits. You'll need lawyers and time, but the acquisition is yours.
+ MISS: The rumour backfires - it sticks to you instead of them. Your own stock takes a hit while theirs remains steady. Take Harm 1 from the stress of explaining yourself to investors.
+
+5) Vanderbilt Vendetta (Risk +STR)
+When you turn a business rival into a permanent enemy through decisive, personal action, roll+STR.
+ WIN: They're ruined financially, socially, and historically. You rewrite their obituary before they're even dead. No one will do business with them again.
+ HIT: They fall, but their heirs swear a blood oath against you. The vendetta continues beyond this generation - you've made an enemy that time won't erase.
+ MISS: Your attack is too obvious; it looks like bullying rather than strategy. Public opinion turns against you, and your rival gains sympathy they didn't deserve before.
+
+6) Phantom Corporation (Stealth)
+When you conduct dirty business through untraceable shell companies and front organisations, you can hide the true source of funds, ownership of assets, or responsibility for actions behind layers of corporate fiction. Investigators hit dead ends; paper trails evaporate into Bermuda Triangle accounting. A disgruntled accountant always keeps one copy - if you push too hard or get greedy, someone inside your web will eventually leak information to the press or authorities.
+

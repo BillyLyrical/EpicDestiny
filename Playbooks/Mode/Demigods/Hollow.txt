@@ -1,0 +1,50 @@
+[II] Hollow Saint | Heart: 2
+Signature: Looks(Polished) Background(Clerical) Drive(Devotion) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
+
+The Hollow Saint walks a razor's edge - every miracle borrowed, every prayer a theft. You perform wonders in gods' names while your own divinity remains an empty vessel waiting to be filled or consumed. Your holy wounds bleed dust, your halo flickers with false light, and each blessing you give creates a debt that must be repaid. Will you fill the void with stolen faith, or will the emptiness eventually swallow you whole?
+
+Cantrips:
+- Flickering Mirage: Your hands glow with false healing light that eases pain but does not cure wounds.
+- Penitent's Shadow: Your silhouette briefly bears the stigmata of a saint you have never met.
+- Hollow Prayer: Whisper a prayer to no god; sometimes something whispers back one word.
+- Borrowed Voice: Speak with the authority of a dead priest for a moment, making listeners hesitate.
+- Fading Stigmata: Your wounds open and close like holy marks but bleed only grey dust.
+- False Resurrection: A corpse you bless sits up and speaks one truth before collapsing empty again.
+
+1) False Light (Magic +CHA)
+When you perform a miracle in another god's name, roll+CHA.
+ WIN: The power answers fully; choose two effects.
+ HIT: It answers but choose one complication.
+ MISS: The true god notices your theft and sends a sign of displeasure to all nearby.
+Effects: Heal Harm 3 to one person or object; create a divine sign that convinces observers; shield an ally from the next attack against them; banish one minor spirit or curse for a scene; make your voice carry with unquestionable authority.
+Complications: The miracle bears the true god's mark, not yours; you must later fulfil an obligation to their faith; a believer witnesses it and knows you are a fraud; the light leaves you hollow - take Harm 1.
+
+2) Borrowed Grace (Recovery +WIS)
+When you invoke a blessing beyond your station, roll+WIS.
+ WIN: Full success; the blessing holds without cost.
+ HIT: It works but mark one visible debility - a tremor, grey skin, weeping eyes, or hollow voice. Clear it by public atonement or deceiving a congregation into absolving you.
+ MISS: The blessing twists; your target gains Harm 1 and the true power behind it takes note of you.
+
+3) Martyr's Facade (Risk +CON)
+When you let others inflict suffering upon you to prove your divinity, roll+CON.
+ WIN: Your wounds glow with borrowed sanctity; choose one effect.
+ HIT: The suffering is real and the marks linger visibly for a day.
+ MISS: You break under the pain; take Harm 2 and your facade cracks before witnesses.
+Effects: Your blood heals another of Harm 3; your pain transfigures into a divine sign visible to all nearby; you absorb the next harmful act against an ally, nullifying it entirely.
+
+4) Faith Parasite (Social +INT)
+When you consume the devotion of a true believer, roll+INT.
+ WIN: Their faith sustains you; steal one fragment.
+ HIT: They sense the theft or their god does - choose which.
+ MISS: The believer's faith turns to doubt about all divinity, including yours; they become openly hostile.
+Fragments: A spell or blessing from their god (use once); a memory of theirs (ask one question and know the answer); their conviction (they doubt everything until you fail them publicly).
+
+5) Saint's Theft (Stealth +DEX)
+When you take a relic or holy symbol from a sacred place, roll+DEX.
+ WIN: It obeys you for a scene before crumbling or betraying you.
+ HIT: Its true owner senses the theft and sends someone to retrieve it immediately.
+ MISS: The relic reveals your hollowness; those who see it know you are a fraud without doubt.
+
+6) Hollow Benediction (Thematic)
+When you bless someone without true divinity behind it, the blessing works but binds them to you. The next time they need divine aid, they must call on you and you must answer - or the blessing becomes a curse bringing them Harm 2. This debt persists until settled one way or another, giving you leverage over their faith and fate.
+

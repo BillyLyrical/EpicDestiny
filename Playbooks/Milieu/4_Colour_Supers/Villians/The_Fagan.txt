@@ -1,0 +1,46 @@
+[I] The Fagin | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Fagin is a low-level supervillain mastermind who operates through others - specifically, desperate children he recruits as pickpockets, informants, and distractions. Charismatic and cunning, he presents himself as a kindly father figure while systematically exploiting his "family" for profit. He never gets his hands dirty; instead, he manipulates from behind the scenes, calling in favours, fencing stolen goods through corrupt shopkeepers, and always keeping an escape route planned. His operation is squalid and small-time, yet he dreams of respectability and grander schemes - a tragicomic figure whose elaborate machinations are constantly threatened by the very children he manipulates developing consciences or getting caught.
+
+Cantrips:
+- Pocket Lint Bomb: A smokescreen grenade disguised as a harmless wad of trash.
+- Beggar's Whispers: A network of homeless informants who trade secrets for coin.
+- Lockpick Cane: A walking stick with hidden tools inside.
+- Decoy Wallet: Filled with counterfeit bills and a hidden razor blade.
+- The 'Innocent' Urchin: A kid who accidentally bumps into a mark, lifting their keys.
+- False Friend: A forged letter or fake ally that leads enemies into a trap.
+
+1) My Lovely Little Shadows (Social +CHA)
+When you send your gang of street urchins to case a location or cause a distraction, roll+CHA.
+ WIN: They do it flawlessly. Choose 2: remain unnoticed, bring back valuable intel, sow perfect chaos among guards.
+ HIT: They succeed but choose 1 complication: a kid gets caught (but won't talk), they leave an obvious clue pointing to you, the distraction draws unwanted reinforcements.
+ MISS: The kids panic and scatter; one is captured and will talk under police pressure.
+
+2) A Favour Owed (Social +INT)
+When you call in a debt from a crook, informant, or corrupt official, roll+INT.
+ WIN: They comply without hesitation or complaint.
+ HIT: They'll do it but demand something now - cash, a future favour, or for you to take the heat off them personally.
+ MISS: They refuse and mention your name to someone who matters in the underworld.
+
+3) The Artful Dodge (Stealth +DEX)
+When you escape pursuit through back alleys, crowds, or improvised tricks, roll+DEX.
+ WIN: You vanish without a trace, leaving pursuers confused and empty-handed.
+ HIT: You escape but must leave behind something valuable or a clear clue to your identity.
+ MISS: You're caught, but manage to slip one of your urchins into the pursuers' hands instead.
+
+4) A Knife in the Dark (Combat +STR)
+When you ambush someone from the shadows with an improvised weapon, roll+STR.
+ WIN: You take them down silently and efficiently. Harm 2.
+ HIT: You hurt them badly - Harm 1 - but they cry out or land a lucky blow back at you for Harm 1.
+ MISS: Your attack misses; your target is now alert and armed with knowledge of your presence.
+
+5) The Puppetmaster's Grin (Risk +WIS)
+When you manipulate someone into doing your dirty work by exploiting their fears or desires, roll+WIS.
+ WIN: They don't realise they're being played until it's too late to back out.
+ HIT: They go along with it but suspect something is off; they'll watch you more carefully next time.
+ MISS: They see through the manipulation and turn on you immediately, revealing your scheme to others nearby.
+
+6) The Rat's Escape (Thematic)
+When cornered with no good options, you can betray an ally or pawn to save yourself. You slip away unscathed immediately. That person now actively resents you and will work against your interests whenever possible - tell the GM who it is so they know what trouble this creates later.
+

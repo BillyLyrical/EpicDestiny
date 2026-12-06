@@ -1,0 +1,43 @@
+[II] Warlord | Heart: 4
+Signature: Looks(Imposing) Background(Military) Drive(Survival) Weapon(Heavy) Armour(Standard) Mobility(Foot) Kit(Combat)
+
+You are a force of nature, a living embodiment of strength and dominance who thrives in conflict. Your actions are guided by instinct, power, and the unshakeable belief that might makes right - that leadership belongs to whoever can best defend it with their fists. You lead not through wisdom or charm but through demonstrated might, and you know full well that your position is always provisional, always up for grabs by whoever dares to challenge you. Your followers respect you because they fear what happens when you lose patience; your enemies underestimate you until it is too late. But strength alone does not make a warlord - it merely makes a target. The true test comes when you must prove yourself not just in battle but in the eyes of those who watch, judge, and wait for your moment of weakness.
+
+1) Might Makes Right (Social +STR)
+When you impose your will through sheer physical presence, roll+STR.
+ WIN: They submit to your demands without question.
+ HIT: They submit, but one makes a note to settle this later - the GM tells you who and how they will try.
+ MISS: Your strength fails to impress; they laugh or sneer, and someone steps forward to challenge you publicly.
+
+2) Pack Leader (Social +CHA)
+When you gather your followers and set their course, choose one:
+- Demand loyalty: They follow your orders, but if you show weakness before them, the GM picks one who turns traitor.
+- Inspire courage: They fight with reckless bravery, expecting to share in whatever spoils come.
+- Test them: One follower proves themselves worthy; the rest watch and judge you by your choice.
+
+3) Brutal Strike (Combat +STR)
+When you attack with overwhelming force meant to end things now, roll+STR.
+ WIN: You deal Harm 3 and knock them prone or disorient them - they are finished unless help arrives.
+ HIT: You deal Harm 2, but your swing leaves you open; the next attacker against you deals +1 Harm.
+ MISS: You overreach and miss; they strike back for Harm 1 while everyone watches your failure.
+
+4) Trophy Hunter (Exploration +WIS)
+When you claim a trophy from a defeated enemy, roll+WIS. On a 10+, pick two. On a 7-9, pick one. On a 6-, the GM picks one drawback and you take Harm 1.
+- A useful piece of gear or weapon
+- An intimidating display that unnerves lesser foes
+- A clue about the enemy's network or plans
+- Resources to trade or barter with
+Drawback: The trophy is cursed, stolen from someone powerful, or marks you as a target for their kin.
+
+5) Warlord's Roar (Performance +CHA)
+When you rally allies with a display of strength before battle, roll+CHA.
+ WIN: Your allies fight with renewed vigour and you draw the attention of any watching in your favour.
+ HIT: Your allies are inspired, but your display draws unwanted attention from a rival faction or authority.
+ MISS: Your roar falls flat; your allies hesitate, and a rival steps forward to claim their loyalty instead.
+
+6) Alpha Predator (Risk +CON)
+When you challenge the strongest enemy to single combat before all who watch, roll+CON.
+ WIN: You defeat them decisively; their allies are demoralised and flee or surrender.
+ HIT: You defeat them, but they die cursing your name - their kin will hunt you, and the GM tells you when.
+ MISS: They best you publicly; you take Harm 2 and lose face before everyone watching, including your own followers.
+

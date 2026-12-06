@@ -1,0 +1,50 @@
+[II] Femme Fatale | Heart: 2
+Caster: Level II: Divine (Curse)
+Signature: Looks(Striking) Background(Outsider) Drive(Revenge) Weapon(Light) Armour(None) Mobility(Foot) Kit(Influence)
+
+A godling of beauty, spite and tragic allure who thrives on the ruin she inspires. Every triumph sows seeds of her own undoing; every lover becomes a victim or a ghost. She moves through the world leaving wreckage dressed as romance, forever chasing the next betrayal to punish and the next heart to break.
+
+Cantrips:
+- Gilded Tears: Your tears become liquid gold that enchants or curses those who drink them.
+- Whispered Slander: A single word lingers in the air, poisoning minds against its target.
+- Fading Beauty: With a touch you steal another's youth for an hour, leaving them withered.
+- Crown of Thorns: A painful diadem appears on a rival's head, marking them for misfortune.
+- Lover's Noose: A spectral ribbon coils around a desired target's throat when they resist you.
+- Mirror of Vanity: A handheld mirror shows the viewer their greatest insecurity.
+
+1) Veil of Allure (Social +CHA)
+When you flaunt your divine beauty to enthrall a mortal, roll+CHA.
+ WIN: They are utterly captivated, obeying your every word until you betray them.
+ HIT: Drawn to you but fragile devotion; choose one: suspicious, already spoken for, or obsessive to madness.
+ MISS: They see through the glamour and recognise your true nature; they flee or turn hostile.
+
+2) Poisoned Gift (Magic +CHA)
+When you bestow a "blessing" upon someone who desires you, roll+CHA.
+ WIN: They gain a superficial boon with hidden curse; they do not realise the source.
+ HIT: They sense something wrong but cannot resist taking it anyway.
+ MISS: The curse manifests immediately, revealing your hand and drawing their wrath.
+
+3) Spiteful Retribution (Risk +WIS)
+When you punish someone who has scorned or betrayed you, roll+WIS.
+ WIN: Their reputation crumbles, love turns to ash, or body withers; fate worse than death.
+ HIT: Brutal vengeance but leaves evidence of your divine pettiness; someone knows it was you.
+ MISS: Your retribution backfires, striking an innocent bystander instead (Harm 1).
+
+4) Gilded Cage (Magic +INT)
+When you trap someone in an illusion of their deepest desire, roll+INT.
+ WIN: They are lost in ecstasy, unable to perceive reality or escape your control.
+ HIT: Fragile illusion; they may break free if they witness suffering or hear their true name.
+ MISS: The illusion traps you instead for a moment; they escape with knowledge of your weakness (Clue).
+
+5) Fatal Embrace (Risk +CON)
+When you kiss a mortal with divine intent, roll+CON.
+ WIN: Consumed by divine ecstasy; their soul flickers between rapture and death. You learn their deepest secret (Clue).
+ HIT: They survive but are forever marked: lips rot, voice fades, or they become your thrall against their will.
+ MISS: The kiss transfers the mark to you instead (Harm 1); they remember everything with horror.
+
+6) Serpent's Tongue (Social +INT)
+When you spread a rumor designed to ruin a life, roll+INT.
+ WIN: The lie takes root and spreads like wildfire with no trace back to you.
+ HIT: It works, but someone knows you are behind it and is coming for revenge.
+ MISS: The rumor mutates into something worse about you; your reputation suffers (Harm 1).
+

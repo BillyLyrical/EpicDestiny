@@ -1,0 +1,49 @@
+[I] The Guilty | Heart: 2
+Signature: Looks(Unassuming) Background(Underworld) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
+
+The Guilty is not a mastermind but an anxious schemer consumed by the fear of discovery. They commit crimes and then spend their lives constructing elaborate deceptions to hide them, driven less by malice than by a neurotic need to be absolutely certain no one knows. Their paranoia makes them brilliant at covering tracks but also reckless - they take bigger risks in hiding smaller sins, and their guilt often betrays them through overreaction or self-sabotage. They want to be caught even as they desperately avoid it.
+
+Cantrips:
+- Leave latex fingerprints molded from an innocent person at any scene
+- Play a pre-recorded alibi call through a burner phone at the perfect moment
+- Make a document dissolve after being read, leaving no proof of its contents
+- Loop old security footage to erase your presence from recent recordings
+- Administer a cocktail that makes someone believe they committed an act they didn't
+- Create a digital trail of fake transactions leading to a dead hacker's identity
+
+1) The Perfect Alibi (Social +CHA)
+When you fabricate an airtight alibi for your whereabouts, roll+CHA.
+ WIN: Your story holds under any scrutiny; even close examination reveals nothing.
+ HIT: It works, but someone involved remembers a tiny inconsistency they can't quite place.
+ MISS: The alibi collapses under pressure and draws more attention to you than silence would have.
+
+2) The Wrong Man (Risk +INT)
+When you frame an innocent party for your crime, roll+INT.
+ WIN: The evidence points squarely at them; investigators move on without a second thought.
+ HIT: They're suspected, but they protest - and the more they do, the guiltier they appear to everyone watching.
+ MISS: Your patsy has an unassailable alibi of their own, and now you've made an enemy who knows what you did.
+
+3) Burn the Evidence (Stealth +DEX)
+When you destroy the last trace of your misdeed, roll+DEX.
+ WIN: It's gone without a whisper; no one will ever know it existed.
+ HIT: You erase the proof, but someone saw you doing it - they just don't know what you were hiding.
+ MISS: In your haste to clean up, you leave behind something worse than what was there before.
+
+4) The Unreliable Witness (Social +WIS)
+When you gaslight or discredit someone who suspects you, roll+WIS.
+ WIN: Their testimony is dismissed as unreliable; no one takes their word seriously again.
+ HIT: They're silenced publicly, but privately they begin digging on their own - and they're getting closer.
+ MISS: Your attempt backfires; now they're certain of your guilt and more determined than ever.
+
+5) The Phantom Lead (Exploration +INT)
+When you plant a false trail for investigators to follow, roll+INT.
+ WIN: They waste valuable time chasing shadows while you slip away unnoticed.
+ HIT: They realize it's a dead end eventually - but not before you've gained crucial ground.
+ MISS: The false lead points back at you in an unexpected way.
+
+6) A Shadow of Doubt (Narrative +CHA)
+When you turn suspicion back on your accuser, roll+CHA.
+ WIN: The room shifts against them; they're the one being questioned now.
+ HIT: They're rattled and momentarily distracted - but their eyes tell you they still know.
+ MISS: Your deflection is so transparent it reveals your own guilt to everyone in the room.
+

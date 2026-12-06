@@ -1,0 +1,39 @@
+[III] Baron | Heart: 3
+Signature: Looks(Imposing) Background(Elite) Drive(Ambition) Weapon(Martial) Armour(Standard) Mobility(Ridden) Kit(Influence)
+
+You have claimed land as your own and built a domain where loyal subjects pay taxes and obey your laws. Your power rests on oaths sworn and witnessed, on the weight of tradition and the promise of protection in exchange for service. Every gesture you make carries the burden of example; every word echoes through your halls and fields. You walk a narrow path between generosity that bankrupts and stinginess that breeds rebellion, while rivals watch for any sign of weakness to challenge your claim.
+
+1) Noblesse Oblige (Social +CHA)
+When you make a public gesture of generosity or patronage to win favour or create obligation, roll+CHA.
+ WIN: They owe you a debt they cannot easily repay; the MC tells you what it is.
+ HIT: They accept your gift but the cost to you is greater than expected, or someone else notices and takes note.
+ MISS: Your gesture is seen as condescending or manipulative; you lose face and gain an enemy instead of a friend.
+
+2) Feudal Contract (Social +INT)
+When you invoke a shared oath, allegiance, or binding agreement to compel action, roll+INT.
+ WIN: They must act as you demand, or publicly break their word before witnesses.
+ HIT: They comply but find a loophole that limits your gain, or the obligation binds you equally.
+ MISS: The oath is revealed as broken or meaningless; both parties lose honour and the MC names who suffers most.
+
+3) Courtly Intrigue (Exploration)
+When you attend a political gathering or negotiation and wish to discern hidden motives, choose: ask the MC one question about what lies beneath the surface and gain a Clue, or make a bold public accusation that forces someone to react but risks exposing your own hand. If you are later proven wrong in your accusation, you lose face and gain an enemy.
+
+4) Divine Right (Magic +WIS)
+When you pray to your patron deity during a crisis in your domain and ask for intervention, roll+WIS.
+ WIN: The MC describes how divine favour manifests in your favour.
+ HIT: Divine aid comes but with a price; the MC tells you what must be paid or sacrificed.
+ MISS: Your prayer goes unanswered, or worse - your rival's prayer is answered instead.
+
+5) Royal Blood (Risk +CON)
+When you publicly assert your claim to a throne or title against rivals who dispute it, roll+CON.
+ WIN: Your claim is recognised; rivals must acknowledge your authority or face consequences.
+ HIT: Your claim gains traction but draws the ire of powerful enemies who now actively plot against you.
+ MISS: Your assertion backfires; you're exposed as illegitimate and lose support from key factions.
+
+6) Levy (Combat +STR)
+When you invoke your feudal right to call your tenants to arms against a threat to your domain, roll+STR. On a 10+, choose 3. On a 7-9, choose 2. On a miss, choose 1 and the MC names one additional problem with your levy.
+- Your tenants arrive well-equipped and battle-ready.
+- Your tenants fight with fierce loyalty to you personally.
+- Your tenants number sufficient to overwhelm the enemy.
+- Your tenants possess specialised skills or weapons effective against this foe.
+

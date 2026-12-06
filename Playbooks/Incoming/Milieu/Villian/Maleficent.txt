@@ -1,0 +1,44 @@
+[III] Maleficent | Heart: 3
+Caster: Level III: Eldritch (Curse)
+Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+The self-proclaimed Mistress of All Evil is not truly evil but deeply wounded, her grandiose malice a performance masking envy and pride. She pronounces elaborate curses with theatrical ceremony, gifts poisoned boons wrapped in beauty, and transforms into monstrous forms when petty magic fails. Her power is real but her self-image inflated - the tragicomic gap between her kingdom-shaking ambitions and the banal slights that provoke them drives every move she makes.
+
+Cantrips:
+- Whisper a curse making someone's food taste of ash
+- Turn your tears into venomous drops
+- Make flowers wilt and blacken at your touch
+- Summon a brief shadow to carry small objects
+- Speak in the voice of someone recently deceased
+- Cause a mirror to show an ugly, aged reflection
+
+1) Curse of Eternal Slumber (Social +CHA)
+When you pronounce a curse on someone who has wronged or slighted you, roll+CHA.
+ WIN: They fall into magical slumber that only a specific, near-impossible act can break - name it.
+ HIT: The curse takes hold but contains a loophole the GM will reveal to your enemies.
+ MISS: Your pride makes you announce the curse too loudly; everyone present learns its terms and one enemy gains a Clue about breaking it.
+
+2) Thorns of Betrayal (Magic +WIS)
+When you summon enchanted thorns to block or entangle, roll+WIS.
+ WIN: The thorns grow thick and impenetrable; anyone crossing takes Harm 2 and cannot pass.
+ HIT: The thorns form but are brittle in one spot the GM chooses; enemies can find a way through with effort.
+ MISS: Your haste makes the thorns unstable; they lash out at you or an ally for Harm 1 before settling.
+
+3) Green Flame of Envy (Combat +INT)
+When you unleash your emerald fire on a target, roll+INT. On a 10+, choose two. On a 7-9, choose one. On a miss, the flames spiral toward you or an ally instead.
+- They take Harm 2 and their gear is singed or ruined.
+- They are marked by your power; all who see them know they faced you.
+- The fire reveals hidden things about them - grant yourself a Clue.
+
+4) Shape of the Nightmare (Risk)
+When petty magic fails and you need true terror, transform into your colossal dragon form. You gain immense power and can breathe fire that deals Harm 3 to all in its path, but after one scene in this form you must rest or suffer Harm 1 from strain. Your enemies see not a fairy but an ancient monster - some will fight, others will flee in genuine terror.
+
+5) Gift of Despair (Social +WIS)
+When you bestow a gift wrapped in beauty that conceals a curse, roll+WIS.
+ WIN: They accept it gratefully and are bound to you by unspoken debt; they must do one thing for you when asked.
+ HIT: The curse is obvious but irresistible; they take the gift knowing its cost, and the GM chooses what that cost will be later.
+ MISS: Your malice shows through; the gift transforms into something grotesque in their hands, revealing your treacherous nature to all present.
+
+6) Mistress of All Evil (Narrative +INT)
+When you have publicly asserted your dominion through some grand act of malice, lesser evils in the region answer to you. Choose one group - imps, shadows, or cursed creatures - and command them to do one specific task this session: guard a place, harass enemies, or deliver a message. If they fail, it is because your assertion was insufficient; make your next act louder.
+

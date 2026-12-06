@@ -1,0 +1,41 @@
+[I] Faerie Fly | Heart: 1
+Caster: Level I: Primal (Flora, Fauna)
+Signature: Looks(Exotic) Background(Outsider) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Augmented) Kit(Esoteric)
+
+A tiny glowing faerie that flits between the cracks of the world, too small to notice but too clever to ignore. You wield pixie dust, make binding bargains, and inspire wonder in those foolish enough to look down. Your power lies in being overlooked - you slip where giants cannot reach, deal with creatures they dismiss, and create fleeting magic that proves your worth despite your size. But every bargain has a string, every light reveals something, and every creation fades.
+
+Cantrips: Flicker briefly invisible; brighten or dim your glow at will; burst distracting sparkles; hum to calm small creatures; leave glowing dust trail; float objects no larger than an apple.
+
+1) Pixie Dust Flight (MAGIC +DEX)
+When you sprinkle pixie dust to grant flight to someone or something, roll+DEX.
+ WIN: They fly smoothly and effortlessly for as long as needed in the scene.
+ HIT: They fly but clumsily; they must land soon or risk crashing.
+ MISS: The dust backfires - they float uncontrollably upward or attract nearby flying creatures' attention.
+
+2) Glow of Wonder (SOCIAL +WIS)
+When you flare your inner light to inspire, guide, or reveal, roll+WIS and choose one:
+ WIN: Pick two: illuminate a hidden path, calm a frightened creature, heal Harm 1 to an ally, reveal a secret detail.
+ HIT: Pick one.
+ MISS: Your light reveals something best left hidden or attracts unwanted attention from above.
+
+3) Tiny but Mighty (STEALTH)
+Permission: You can slip through any gap large enough for a coin, hide in plain sight among clutter, and land unnoticed on shoulders, ledges, or ceilings. Larger creatures must actively look for you to spot you; they assume you're an insect or dust mote until you reveal yourself.
+
+4) Faerie's Bargain (SOCIAL +CHA)
+When you strike a deal with any creature, roll+CHA.
+ WIN: They agree and honour the terms fully, holding no ill will.
+ HIT: They agree but expect something in return - now or later. The GM names what they want.
+ MISS: They're offended by your offer; the situation escalates and you owe them a favour to smooth things over.
+
+5) Nature's Whisper (EXPLORATION +WIS)
+When you ask plants or small animals for aid or information, roll+WIS.
+ WIN: They provide useful help or reveal a critical detail about their surroundings.
+ HIT: Their aid is limited or comes with a cost - they demand a favour or attract predators nearby.
+ MISS: The flora and fauna turn hostile; vines snare you, insects swarm, or birds dive at your head for Harm 1.
+
+6) Spark of Creativity (CRAFTING +INT)
+When you weave faerie magic to create or mend something small, roll+INT.
+ WIN: Your creation functions perfectly - a useful trinket, mended object, or momentary magical effect that delights and distracts.
+ HIT: It works but is flawed or temporary; it breaks at a critical moment or lasts only briefly.
+ MISS: Your magic goes awry, creating something chaotic or dangerous that must be dealt with immediately.
+
